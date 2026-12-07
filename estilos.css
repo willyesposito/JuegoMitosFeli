@@ -1400,6 +1400,22 @@ button.capitulo--navegable .capitulo-pista { color: rgba(255, 233, 168, .75); }
   height: 100%;
   object-fit: cover;
   object-position: center;
+  transition: opacity .45s ease;
+}
+/* Mientras baja (ver aparecerIlustracion en app.js) se ve el color de la carta. */
+.frente-imagen.cargando { opacity: 0; }
+
+/* Aro de luz del color de cada mitología alrededor de la ilustración (mismos
+   acentos que MITO_VISUAL en app.js). Las cartas de oro y plata ya traen su
+   borde metálico, por eso quedan afuera. */
+.frente-caja.mito-griega:not(.tier-dorada):not(.tier-plateada) {
+  box-shadow: 0 12px 40px rgba(0, 0, 0, .5), 0 0 0 1.5px rgba(255, 216, 103, .5), 0 0 26px rgba(255, 216, 103, .2);
+}
+.frente-caja.mito-nordica:not(.tier-dorada):not(.tier-plateada) {
+  box-shadow: 0 12px 40px rgba(0, 0, 0, .5), 0 0 0 1.5px rgba(214, 236, 255, .5), 0 0 26px rgba(214, 236, 255, .2);
+}
+.frente-caja.mito-romana:not(.tier-dorada):not(.tier-plateada) {
+  box-shadow: 0 12px 40px rgba(0, 0, 0, .5), 0 0 0 1.5px rgba(232, 168, 132, .5), 0 0 26px rgba(232, 168, 132, .2);
 }
 
 /* Sin imagen, el nombre ocupa el lugar de la ilustración. Lo que distingue una

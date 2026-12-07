@@ -451,7 +451,7 @@ function cajaIlustracionHTML(p, completa) {
   // punteado de "todavía por revelar" mientras la historia no está completa
   // (lo aplica activarIcono() al abrir esta cara, ver abrirDetalle).
   const dentro = p.imagen
-    ? `<img class="frente-imagen" src="${p.imagen}" alt="${p.nombre}, ${p.titulo}" width="780" height="1040">`
+    ? `<img class="frente-imagen" src="${p.imagen}" alt="${p.nombre}, ${p.titulo}" width="780" height="1040" decoding="async">`
     : `
       <div class="frente-sin-imagen" style="--acento-mito:${(MITO_VISUAL[p.mitologia] || MITO_VISUAL.griega).acento}">
         ${ornamentoMito(p.mitologia)}
@@ -603,6 +603,18 @@ function caraCapitulosHTML(p) {
     <div class="capitulos">${lista}</div>`;
 }
 
+/* La ilustración entra con un fundido sobre el color de la carta cuando
+   termina de bajar, en vez de aparecer de golpe. Si ya estaba en caché se
+   muestra directo. El CSS (.frente-imagen.cargando) la deja transparente
+   solo mientras esta función la espera. */
+function aparecerIlustracion(img) {
+  if (!img || img.complete) return;
+  img.classList.add("cargando");
+  const listo = () => img.classList.remove("cargando");
+  img.addEventListener("load", listo, { once: true });
+  img.addEventListener("error", listo, { once: true });
+}
+
 /* ---------- Apertura y navegación entre caras ---------- */
 
 function abrirDetalle(id, recienRevelada = false, cara = "frente") {
@@ -621,6 +633,7 @@ function abrirDetalle(id, recienRevelada = false, cara = "frente") {
   else {
     contenido.innerHTML = caraFrenteHTML(p, completa);
     if (!p.imagen) activarIcono(contenido.querySelector(".frente-sin-imagen .ilustracion"), p);
+    else aparecerIlustracion(contenido.querySelector(".frente-imagen"));
   }
 
   contenido.querySelectorAll(".capitulo--navegable").forEach(boton => {
