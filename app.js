@@ -203,7 +203,26 @@ function crearCartaGaleria(p) {
     ${barraCapitulosMini(p)}`;
   carta.addEventListener("click", () => abrirDetalleConTransicion(p.id));
   activarIcono(carta.querySelector(".ilustracion"), p);
+  ponerMiniatura(carta.querySelector(".ilustracion"), p);
   return carta;
+}
+
+/* La carta descubierta muestra su ilustración en el medallón, no solo el ícono.
+   Usa una copia chica (imagenes/mini/<id>.jpg, ~11 KB) y no el original, que
+   pesa hasta 2,7 MB: la grilla puede tener decenas de cartas a la vez. Si la
+   miniatura no existe o falla, se saca y queda el ícono de siempre. Las cartas
+   veladas no pasan por acá, así que no se adelanta ningún personaje. */
+function ponerMiniatura(medallon, p) {
+  if (!medallon || !p.imagen) return;
+  const img = new Image();
+  img.className = "ilustracion-mini";
+  img.alt = "";
+  img.loading = "lazy";
+  img.decoding = "async";
+  img.addEventListener("error", () => img.remove(), { once: true });
+  img.src = `imagenes/mini/${p.id}.jpg`;
+  medallon.classList.add("ilustracion--con-foto");
+  medallon.appendChild(img);
 }
 
 /* Casillero de una carta todavía no descubierta (spec_funcional §2, "cuatro
