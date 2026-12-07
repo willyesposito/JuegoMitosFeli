@@ -51,7 +51,7 @@ Nada de acá se construye sin instrucción explícita.
 **Abiertas por el formato de carta v2 (septiembre 2026):**
 
 * **Miniaturas de imagen en la grilla.** Hoy la grilla sigue con los SVG de `iconos.js`, por decisión de Willy. Cuando haya varias ilustraciones, evaluar si la miniatura pasa a ser un recorte de la imagen.
-* **Peso del lote de ilustraciones.** Zeus a 780 px de ancho pesa 143 KB. Por 85 personajes son ~12 MB, contra menos de 1 MB que pesa hoy el juego entero. Hay que decidir si las imágenes siguen en la precarga de `sw.js` (que hoy las baja todas al instalar) o si pasan a caché bajo demanda. Con una sola imagen no molesta; con veinte sí.
+* **Peso del lote de ilustraciones.** Decidido en diciembre 2026 (instrucción de Willy: "que se puedan ver sin conexión"): las 85 ilustraciones (~22 MB) van en la precarga de `sw.js`, en una lista aparte del resto. Si alguna no baja, el juego igual queda offline y esa imagen se guarda la primera vez que se ve con internet. Las 57 que llegaron en PNG (1,4 a 2,7 MB cada una) se pasaron a JPG calidad 85 sin cambiar tamaño (1086×1448) ni contenido; toda imagen nueva entra en JPG y se suma a la lista `IMAGENES` de `sw.js`.
 
 **Decididas, esperando su ola:**
 
