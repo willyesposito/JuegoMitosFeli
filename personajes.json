@@ -370,7 +370,7 @@
   },
   {
     "id": "odiseo",
-    "imagen": "imagenes/odiseo.png",
+    "imagen": "imagenes/odiseo.jpg",
     "nombre": "Odiseo",
     "mitologia": "griega",
     "titulo": "El más astuto de los griegos",
@@ -743,11 +743,11 @@
       "Su astucia toca el máximo de la escala; su fuerza es de las más bajas.",
       "Construyó con sus propias manos el laberinto que un héroe después logró atravesar."
     ],
-    "imagen": "imagenes/dedalo.png"
+    "imagen": "imagenes/dedalo.jpg"
   },
   {
     "id": "thor",
-    "imagen": "imagenes/thor.png",
+    "imagen": "imagenes/thor.jpg",
     "nombre": "Thor",
     "mitologia": "nordica",
     "titulo": "El dios del trueno",
@@ -1279,7 +1279,7 @@
   },
   {
     "id": "tyr",
-    "imagen": "imagenes/tyr.png",
+    "imagen": "imagenes/tyr.jpg",
     "nombre": "Tyr",
     "mitologia": "nordica",
     "titulo": "El más valiente de los dioses",
@@ -1550,7 +1550,7 @@
   },
   {
     "id": "poseidon",
-    "imagen": "imagenes/poseidon.png",
+    "imagen": "imagenes/poseidon.jpg",
     "nombre": "Poseidón",
     "mitologia": "griega",
     "titulo": "El señor del mar",
@@ -1978,11 +1978,11 @@
       "Su bondad es máxima, y su astucia iguala exactamente a su valentía.",
       "Cada casa griega guardaba, solo para ella, un fuego que nunca debía apagarse."
     ],
-    "imagen": "imagenes/hestia.png"
+    "imagen": "imagenes/hestia.jpg"
   },
   {
     "id": "apolo",
-    "imagen": "imagenes/apolo.png",
+    "imagen": "imagenes/apolo.jpg",
     "nombre": "Apolo",
     "mitologia": "griega",
     "titulo": "El dios del sol y la música",
@@ -2153,7 +2153,7 @@
   },
   {
     "id": "ares",
-    "imagen": "imagenes/ares.png",
+    "imagen": "imagenes/ares.jpg",
     "nombre": "Ares",
     "mitologia": "griega",
     "titulo": "El dios de la guerra",
@@ -2323,7 +2323,7 @@
   },
   {
     "id": "hefesto",
-    "imagen": "imagenes/hefesto.png",
+    "imagen": "imagenes/hefesto.jpg",
     "nombre": "Hefesto",
     "mitologia": "griega",
     "titulo": "El herrero de los dioses",
@@ -2564,11 +2564,11 @@
       "Su magia es el doble exacto de su fuerza.",
       "En sus festivales nació el arte de representar historias frente a todo un pueblo."
     ],
-    "imagen": "imagenes/dioniso.png"
+    "imagen": "imagenes/dioniso.jpg"
   },
   {
     "id": "nike",
-    "imagen": "imagenes/nike.png",
+    "imagen": "imagenes/nike.jpg",
     "nombre": "Nike",
     "mitologia": "griega",
     "titulo": "La victoria alada",
@@ -2703,7 +2703,7 @@
   },
   {
     "id": "helios",
-    "imagen": "imagenes/helios.png",
+    "imagen": "imagenes/helios.jpg",
     "nombre": "Helios",
     "mitologia": "griega",
     "titulo": "El dios que conduce el sol",
@@ -2770,7 +2770,7 @@
   },
   {
     "id": "selene",
-    "imagen": "imagenes/selene.png",
+    "imagen": "imagenes/selene.jpg",
     "nombre": "Selene",
     "mitologia": "griega",
     "titulo": "La diosa que conduce la luna",
@@ -2837,7 +2837,7 @@
   },
   {
     "id": "pan",
-    "imagen": "imagenes/pan.png",
+    "imagen": "imagenes/pan.jpg",
     "nombre": "Pan",
     "mitologia": "griega",
     "titulo": "El dios de los pastores y los bosques",
@@ -2905,7 +2905,7 @@
   },
   {
     "id": "prometeo",
-    "imagen": "imagenes/prometeo.png",
+    "imagen": "imagenes/prometeo.jpg",
     "nombre": "Prometeo",
     "mitologia": "griega",
     "titulo": "El titán que regaló el fuego",
@@ -2997,7 +2997,7 @@
   },
   {
     "id": "aquiles",
-    "imagen": "imagenes/aquiles.png",
+    "imagen": "imagenes/aquiles.jpg",
     "nombre": "Aquiles",
     "mitologia": "griega",
     "titulo": "El guerrero casi invencible",
@@ -3098,7 +3098,7 @@
   },
   {
     "id": "hector",
-    "imagen": "imagenes/hector.png",
+    "imagen": "imagenes/hector.jpg",
     "nombre": "Héctor",
     "mitologia": "griega",
     "titulo": "El defensor de Troya",
@@ -3174,7 +3174,7 @@
   },
   {
     "id": "jason",
-    "imagen": "imagenes/jason.png",
+    "imagen": "imagenes/jason.jpg",
     "nombre": "Jasón",
     "mitologia": "griega",
     "titulo": "El capitán de los Argonautas",
@@ -3274,7 +3274,7 @@
   },
   {
     "id": "orfeo",
-    "imagen": "imagenes/orfeo.png",
+    "imagen": "imagenes/orfeo.jpg",
     "nombre": "Orfeo",
     "mitologia": "griega",
     "titulo": "El músico que encantaba al mundo",
@@ -3349,7 +3349,7 @@
   },
   {
     "id": "ariadna",
-    "imagen": "imagenes/ariadna.png",
+    "imagen": "imagenes/ariadna.jpg",
     "nombre": "Ariadna",
     "mitologia": "griega",
     "titulo": "La princesa del hilo",
@@ -3425,7 +3425,7 @@
   },
   {
     "id": "atalanta",
-    "imagen": "imagenes/atalanta.png",
+    "imagen": "imagenes/atalanta.jpg",
     "nombre": "Atalanta",
     "mitologia": "griega",
     "titulo": "La corredora más veloz de Grecia",
@@ -3572,7 +3572,7 @@
       "Su valentía es tres veces su magia.",
       "Domó a un caballo alado con una brida de oro para enfrentar a un monstruo combinado."
     ],
-    "imagen": "imagenes/belerofonte.png"
+    "imagen": "imagenes/belerofonte.jpg"
   },
   {
     "id": "pandora",
@@ -3652,7 +3652,7 @@
   },
   {
     "id": "aracne",
-    "imagen": "imagenes/aracne.png",
+    "imagen": "imagenes/aracne.jpg",
     "nombre": "Aracne",
     "mitologia": "griega",
     "titulo": "La mejor tejedora del mundo",
@@ -3727,7 +3727,7 @@
   },
   {
     "id": "midas",
-    "imagen": "imagenes/midas.png",
+    "imagen": "imagenes/midas.jpg",
     "nombre": "Midas",
     "mitologia": "griega",
     "titulo": "El rey del toque de oro",
@@ -3794,7 +3794,7 @@
   },
   {
     "id": "pegaso",
-    "imagen": "imagenes/pegaso.png",
+    "imagen": "imagenes/pegaso.jpg",
     "nombre": "Pegaso",
     "mitologia": "griega",
     "titulo": "El caballo alado",
@@ -3870,7 +3870,7 @@
   },
   {
     "id": "quiron",
-    "imagen": "imagenes/quiron.png",
+    "imagen": "imagenes/quiron.jpg",
     "nombre": "Quirón",
     "mitologia": "griega",
     "titulo": "El centauro sabio",
@@ -4009,11 +4009,11 @@
       "Su magia es máxima, cinco veces mayor que su liderazgo.",
       "Cuando su vida termina, vuelve a nacer de sus propias cenizas, con las plumas más brillantes."
     ],
-    "imagen": "imagenes/fenix.png"
+    "imagen": "imagenes/fenix.jpg"
   },
   {
     "id": "cerbero",
-    "imagen": "imagenes/cerbero.png",
+    "imagen": "imagenes/cerbero.jpg",
     "nombre": "Cerbero",
     "mitologia": "griega",
     "titulo": "El guardián de tres cabezas",
@@ -4081,7 +4081,7 @@
   },
   {
     "id": "medusa",
-    "imagen": "imagenes/medusa.png",
+    "imagen": "imagenes/medusa.jpg",
     "nombre": "Medusa",
     "mitologia": "griega",
     "titulo": "El desafío del espejo",
@@ -4221,11 +4221,11 @@
       "Su astucia es máxima, y su valentía es exactamente el doble de su liderazgo.",
       "Solo dejaba pasar a quien resolviera su acertijo sobre las tres edades del ser humano."
     ],
-    "imagen": "imagenes/esfinge.png"
+    "imagen": "imagenes/esfinge.jpg"
   },
   {
     "id": "minotauro",
-    "imagen": "imagenes/minotauro.png",
+    "imagen": "imagenes/minotauro.jpg",
     "nombre": "Minotauro",
     "mitologia": "griega",
     "titulo": "El habitante del laberinto",
@@ -4301,7 +4301,7 @@
   },
   {
     "id": "frigg",
-    "imagen": "imagenes/frigg.png",
+    "imagen": "imagenes/frigg.jpg",
     "nombre": "Frigg",
     "mitologia": "nordica",
     "titulo": "La reina de Asgard",
@@ -4386,7 +4386,7 @@
   },
   {
     "id": "balder",
-    "imagen": "imagenes/balder.png",
+    "imagen": "imagenes/balder.jpg",
     "nombre": "Balder",
     "mitologia": "nordica",
     "titulo": "El dios más querido de Asgard",
@@ -4471,7 +4471,7 @@
   },
   {
     "id": "njord",
-    "imagen": "imagenes/njord.png",
+    "imagen": "imagenes/njord.jpg",
     "nombre": "Njörd",
     "mitologia": "nordica",
     "titulo": "El dios del mar calmo",
@@ -4556,7 +4556,7 @@
   },
   {
     "id": "skadi",
-    "imagen": "imagenes/skadi.png",
+    "imagen": "imagenes/skadi.jpg",
     "nombre": "Skadi",
     "mitologia": "nordica",
     "titulo": "La giganta de las montañas",
@@ -4794,7 +4794,7 @@
   },
   {
     "id": "ratatosk",
-    "imagen": "imagenes/ratatosk.png",
+    "imagen": "imagenes/ratatosk.jpg",
     "nombre": "Ratatosk",
     "mitologia": "nordica",
     "titulo": "La ardilla mensajera",
@@ -4862,7 +4862,7 @@
   },
   {
     "id": "fenrir",
-    "imagen": "imagenes/fenrir.png",
+    "imagen": "imagenes/fenrir.jpg",
     "nombre": "Fenrir",
     "mitologia": "nordica",
     "titulo": "El lobo gigante",
@@ -4938,7 +4938,7 @@
   },
   {
     "id": "cronos",
-    "imagen": "imagenes/cronos.png",
+    "imagen": "imagenes/cronos.jpg",
     "nombre": "Cronos",
     "mitologia": "griega",
     "titulo": "El titán que temía ser reemplazado",
@@ -5014,7 +5014,7 @@
   },
   {
     "id": "medea",
-    "imagen": "imagenes/medea.png",
+    "imagen": "imagenes/medea.jpg",
     "nombre": "Medea",
     "mitologia": "griega",
     "titulo": "La mente táctica de los Argonautas",
@@ -5090,7 +5090,7 @@
   },
   {
     "id": "hel",
-    "imagen": "imagenes/hel.png",
+    "imagen": "imagenes/hel.jpg",
     "nombre": "Hel",
     "mitologia": "nordica",
     "titulo": "La administradora del inframundo",
@@ -5175,7 +5175,7 @@
   },
   {
     "id": "eneas",
-    "imagen": "imagenes/eneas.png",
+    "imagen": "imagenes/eneas.jpg",
     "nombre": "Eneas",
     "mitologia": "romana",
     "titulo": "El puente entre Troya y Roma",
@@ -5259,7 +5259,7 @@
   },
   {
     "id": "edipo",
-    "imagen": "imagenes/edipo.png",
+    "imagen": "imagenes/edipo.jpg",
     "nombre": "Edipo",
     "mitologia": "griega",
     "titulo": "El que resolvió el acertijo de la Esfinge",
@@ -5483,11 +5483,11 @@
       "Su astucia, su valentía y su magia son exactamente iguales.",
       "Nadie le creyó jamás, aunque todo lo que anunciaba se cumplía tal cual."
     ],
-    "imagen": "imagenes/casandra.png"
+    "imagen": "imagenes/casandra.jpg"
   },
   {
     "id": "circe",
-    "imagen": "imagenes/circe.png",
+    "imagen": "imagenes/circe.jpg",
     "nombre": "Circe",
     "mitologia": "griega",
     "titulo": "La maga de la isla",
@@ -5787,7 +5787,7 @@
       "Su magia es más de cuatro veces su fuerza.",
       "Se enamoró en secreto de una mortal: su historia tiene pruebas, curiosidad y un reencuentro final."
     ],
-    "imagen": "imagenes/eros.png"
+    "imagen": "imagenes/eros.jpg"
   },
   {
     "id": "dido",
@@ -5855,11 +5855,11 @@
       "Su valentía iguala exactamente a su liderazgo.",
       "Fundó una ciudad en el norte de África que se convirtió en una potencia del Mediterráneo."
     ],
-    "imagen": "imagenes/dido.png"
+    "imagen": "imagenes/dido.jpg"
   },
   {
     "id": "andromeda",
-    "imagen": "imagenes/andromeda.png",
+    "imagen": "imagenes/andromeda.jpg",
     "nombre": "Andrómeda",
     "mitologia": "griega",
     "titulo": "La princesa que llegó a las estrellas",
@@ -5935,7 +5935,7 @@
   },
   {
     "id": "nausicaa",
-    "imagen": "imagenes/nausicaa.png",
+    "imagen": "imagenes/nausicaa.jpg",
     "nombre": "Nausícaa",
     "mitologia": "griega",
     "titulo": "La princesa que ayudó a un náufrago",
@@ -6139,7 +6139,7 @@
   },
   {
     "id": "dafne",
-    "imagen": "imagenes/dafne.png",
+    "imagen": "imagenes/dafne.jpg",
     "nombre": "Dafne",
     "mitologia": "griega",
     "titulo": "La ninfa que se volvió laurel",
@@ -6207,7 +6207,7 @@
   },
   {
     "id": "eco",
-    "imagen": "imagenes/eco.png",
+    "imagen": "imagenes/eco.jpg",
     "nombre": "Eco",
     "mitologia": "griega",
     "titulo": "La ninfa que solo podía repetir palabras",
@@ -6275,7 +6275,7 @@
   },
   {
     "id": "narciso",
-    "imagen": "imagenes/narciso.png",
+    "imagen": "imagenes/narciso.jpg",
     "nombre": "Narciso",
     "mitologia": "griega",
     "titulo": "El joven que no podía dejar de mirar su reflejo",
@@ -6343,7 +6343,7 @@
   },
   {
     "id": "pentesilea",
-    "imagen": "imagenes/pentesilea.png",
+    "imagen": "imagenes/pentesilea.jpg",
     "nombre": "Pentesilea",
     "mitologia": "griega",
     "titulo": "La reina guerrera de las amazonas",
@@ -6411,7 +6411,7 @@
   },
   {
     "id": "paris",
-    "imagen": "imagenes/paris.png",
+    "imagen": "imagenes/paris.jpg",
     "nombre": "Paris",
     "mitologia": "griega",
     "titulo": "El juez de las tres diosas",
@@ -6533,11 +6533,11 @@
       "Su astucia es el doble de su liderazgo.",
       "Un hechizo injusto la convirtió en la osa que vigila el cielo sin ponerse nunca."
     ],
-    "imagen": "imagenes/calisto.png"
+    "imagen": "imagenes/calisto.jpg"
   },
   {
     "id": "casiopea",
-    "imagen": "imagenes/casiopea.png",
+    "imagen": "imagenes/casiopea.jpg",
     "nombre": "Casiopea",
     "mitologia": "griega",
     "titulo": "La reina en su trono",
@@ -6587,7 +6587,7 @@
   },
   {
     "id": "orion",
-    "imagen": "imagenes/orion.png",
+    "imagen": "imagenes/orion.jpg",
     "nombre": "Orión",
     "mitologia": "griega",
     "titulo": "El cazador del cielo",
@@ -6645,7 +6645,7 @@
   },
   {
     "id": "castor_polux",
-    "imagen": "imagenes/castor_polux.png",
+    "imagen": "imagenes/castor_polux.jpg",
     "nombre": "Cástor y Pólux",
     "mitologia": "griega",
     "titulo": "Los gemelos inseparables",
