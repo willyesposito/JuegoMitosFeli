@@ -265,7 +265,7 @@ function mostrarToast(texto) {
 
 /* ---------- Consulta: abanico + deseo + acceso dorada ----------
    Nuevo punto de entrada. En vez de arrancar el desafío contra un secreto al
-   azar, se muestran TAM_ABANICO cartas veladas para que Feli elija a quién
+   azar, se muestran TAM_ABANICO cartas veladas para que la jugadora elija a quién
    perseguir; el desafío que ya existía corre recién al elegir una. */
 
 function poolComun()   { return candidatosSinDescubrir().filter(p => p.tier !== "dorado"); }
@@ -394,7 +394,7 @@ function pistaFacilDe(p) {
 }
 
 /* Entrada del modo fácil: abre el abanico. El desafío corre recién cuando
-   Feli elige una carta velada (elegirDelAbanico → desafioFacil). */
+   La jugadora elige una carta velada (elegirDelAbanico → desafioFacil). */
 function iniciarFacil() { iniciarConsulta(); }
 
 /* El desafío de siempre, pero contra el id ya elegido en el abanico. */
@@ -549,6 +549,9 @@ function abrirConsultaDorada() {
 
   const p = porId(doradaEnConsulta);
   preguntaDorada = (p.preguntas && p.preguntas.length) ? alAzar(p.preguntas) : null;
+  // En el JSON la correcta suele venir primera: se mezclan las opciones para
+  // que no se pueda acertar tocando siempre la de arriba.
+  if (preguntaDorada) preguntaDorada = mezclarOpciones(preguntaDorada);
 
   // Sin pregunta escrita: nunca bloquear por falta de contenido, se revela directo.
   if (!preguntaDorada) { revelar(doradaEnConsulta, false); return; }
@@ -572,6 +575,17 @@ function abrirConsultaDorada() {
     b.addEventListener("click", () => responderGuardian(Number(b.dataset.i), b)));
   document.getElementById("oraculo-dorada-luego")
     .addEventListener("click", () => iniciarConsulta());
+}
+
+/* Devuelve una copia de la pregunta con las opciones en orden al azar y el
+   índice de la correcta actualizado. */
+function mezclarOpciones(pregunta) {
+  const indices = pregunta.opciones.map((_, i) => i);
+  for (let i = indices.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [indices[i], indices[j]] = [indices[j], indices[i]];
+  }
+  return { ...pregunta, opciones: indices.map(i => pregunta.opciones[i]), correcta: indices.indexOf(pregunta.correcta) };
 }
 
 function responderGuardian(indice, boton) {

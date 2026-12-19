@@ -182,6 +182,7 @@ function crearCartaGaleria(p) {
   carta.className = resumida ? "carta carta-resumida" : "carta";
   if (tieneMaterial) carta.classList.add(p.tier === "dorado" ? "carta--dorada" : "carta--plateada");
   if (!tieneMaterial && casiCompleta(p)) carta.classList.add("carta--casi-completa");
+  const leida = cartaLeida(p);
   carta.dataset.id = p.id;
   carta.classList.add("mito-" + p.mitologia);
   if (!tieneMaterial) carta.style.background = fondoCarta(p.colorCarta);
@@ -191,12 +192,14 @@ function crearCartaGaleria(p) {
     ${medallonTier(p)}
     <span class="ilustracion">${svgIcono(p.icono)}</span>
     <span class="nombre">${p.nombre}</span>
+    ${leida ? '<span class="marca-leida" title="Historia leída">📖</span>' : ""}
     <span class="chip-mito-mini">${NOMBRE_MITO_CORTO[p.mitologia] || p.mitologia.toUpperCase()}</span>
     ${barraCapitulosMini(p)}` : `
     ${tieneMaterial ? capasMaterialHTML(p.tier === "dorado" ? "oro" : "plata") : ""}
     ${medallonTier(p)}
     <span class="ilustracion">${svgIcono(p.icono)}</span>
     <span class="nombre">${p.nombre}</span>
+    ${leida ? '<span class="marca-leida" title="Historia leída">📖</span>' : ""}
     <span class="subtitulo-mito">${p.titulo}</span>
     ${divisorMito(p)}
     ${donesCartaHTML(p)}
@@ -558,6 +561,114 @@ function iconoCapituloVelado(capitulo, destino) {
    vínculo ya alcanzable) se muestran como <button>: un tap navega directo al
    módulo que los enciende (doc de olas §2, regla transversal de UI).
    Los encendidos son <details>: el primero abierto, el resto plegado. */
+/* ---------- Preguntas de lectura (solo partida difícil) ----------
+   Cada capítulo encendido tiene una pregunta sobre lo que dice su texto
+   (preguntas_lectura.json; solo se usan las publicadas). Acertar lo marca
+   como leído; una carta queda "leída" cuando todos sus capítulos ganados que
+   tienen pregunta están leídos. Errar no castiga: la pregunta se cierra sin
+   decir cuál era la correcta y vuelve a ofrecerse la próxima vez que se abra
+   la historia, para que haya que releer en vez de probar opciones. */
+
+let preguntasLectura = {}; // "personaje|capitulo" → pregunta publicada
+let falladasEnEstaApertura = new Set();
+
+async function cargarPreguntasLectura() {
+  try {
+    const todas = await (await fetch("preguntas_lectura.json")).json();
+    preguntasLectura = {};
+    todas.filter(q => q.estado === "publicado")
+      .forEach(q => { preguntasLectura[q.personaje + "|" + q.capitulo] = q; });
+  } catch (e) { preguntasLectura = {}; }
+}
+
+function lecturaActiva() {
+  return dificultadActual() === "dificil";
+}
+
+function estadoLectura() {
+  if (!estado.lectura || !Array.isArray(estado.lectura.leidos)) estado.lectura = { leidos: [] };
+  return estado.lectura;
+}
+
+function preguntaDe(pid, cid) {
+  return preguntasLectura[pid + "|" + cid] || null;
+}
+
+function capituloLeido(pid, cid) {
+  return estadoLectura().leidos.includes(pid + "|" + cid);
+}
+
+/* Capítulos ganados de la carta que tienen pregunta publicada. */
+function capitulosConPregunta(p) {
+  return capitulosGanadosDe(p).filter(c => preguntaDe(p.id, c.id));
+}
+
+function capitulosLeidosDe(p) {
+  return capitulosConPregunta(p).filter(c => capituloLeido(p.id, c.id)).length;
+}
+
+function cartaLeida(p) {
+  if (!lecturaActiva()) return false;
+  const conPregunta = capitulosConPregunta(p);
+  return conPregunta.length > 0 && conPregunta.every(c => capituloLeido(p.id, c.id));
+}
+
+function bloqueLecturaHTML(personaje, capitulo) {
+  if (!lecturaActiva() || !preguntaDe(personaje.id, capitulo.id)) return "";
+  if (capituloLeido(personaje.id, capitulo.id)) return `<p class="lectura-hecha">✓ Leído</p>`;
+  if (falladasEnEstaApertura.has(personaje.id + "|" + capitulo.id)) {
+    return `<p class="lectura-releer">Esa no era. Releé el capítulo con calma: la próxima vez que abras su historia, la pregunta vuelve.</p>`;
+  }
+  return `
+    <div class="lectura" data-lectura="${capitulo.id}">
+      <button class="lectura-boton" data-accion="preguntar">📖 ¿Lo leíste? Respondé una pregunta</button>
+    </div>`;
+}
+
+function mostrarPreguntaLectura(contenedor, personaje, capituloId) {
+  const q = preguntaDe(personaje.id, capituloId);
+  if (!q) return;
+  const orden = mezclar(q.opciones.map((_, i) => i));
+  contenedor.innerHTML = `
+    <p class="lectura-pregunta">${q.texto}</p>
+    <div class="lectura-opciones">
+      ${orden.map(i => `<button class="lectura-opcion" data-i="${i}">${q.opciones[i]}</button>`).join("")}
+    </div>`;
+  contenedor.querySelectorAll(".lectura-opcion").forEach(boton => {
+    boton.addEventListener("click", () => responderLectura(contenedor, personaje, capituloId, Number(boton.dataset.i)));
+  });
+}
+
+function responderLectura(contenedor, personaje, capituloId, indice) {
+  const q = preguntaDe(personaje.id, capituloId);
+  const clave = personaje.id + "|" + capituloId;
+  if (indice === q.correcta) {
+    const lectura = estadoLectura();
+    if (!lectura.leidos.includes(clave)) lectura.leidos.push(clave);
+    guardarEstado();
+    sonar("correcto");
+    contenedor.outerHTML = `<p class="lectura-hecha lectura-hecha--nueva">✓ ¡Leído!</p>`;
+    actualizarProgresoLectura(personaje);
+    if (cartaLeida(personaje)) mostrarToast(`📖 Leíste toda la historia de ${personaje.nombre}`);
+    return;
+  }
+  // Sin revelar la correcta: hay que volver al texto.
+  sonar("error");
+  falladasEnEstaApertura.add(clave);
+  contenedor.outerHTML = `<p class="lectura-releer">Esa no era. Releé el capítulo con calma: la próxima vez que abras su historia, la pregunta vuelve.</p>`;
+}
+
+function textoProgresoLectura(p) {
+  if (!lecturaActiva() || !capitulosConPregunta(p).length) return "";
+  const n = capitulosLeidosDe(p);
+  return ` · ${n} ${n === 1 ? "leído" : "leídos"}`;
+}
+
+function actualizarProgresoLectura(p) {
+  const el = document.getElementById("progreso-lectura");
+  if (el) el.textContent = textoProgresoLectura(p);
+}
+
 function bloqueCapitulo(capitulo, encendido, personaje, abierto) {
   if (capitulo.pendienteDeDiseno) {
     return `
@@ -592,6 +703,7 @@ function bloqueCapitulo(capitulo, encendido, personaje, abierto) {
           <h4>💡 ¿Por qué?</h4>
           <p>${capitulo.porque}</p>
         </div>` : ""}
+        ${bloqueLecturaHTML(personaje, capitulo)}
       </div>
     </details>`;
 }
@@ -614,7 +726,7 @@ function caraCapitulosHTML(p) {
         <button class="boton-volver" data-accion="atras">←</button>
         <div class="capitulos-titulo">
           <strong id="detalle-nombre">${p.nombre}</strong>
-          <span>Su historia · ${capitulosGanadosDe(p).length} de ${capitulos.length} capítulos</span>
+          <span>Su historia · ${capitulosGanadosDe(p).length} de ${capitulos.length} capítulos<span id="progreso-lectura">${textoProgresoLectura(p)}</span></span>
         </div>
       </div>
       ${barraCapitulos(p)}
@@ -640,6 +752,8 @@ function abrirDetalle(id, recienRevelada = false, cara = "frente") {
   const p = porId(id);
   if (!p) return;
 
+  // Una pregunta errada vuelve recién en la próxima apertura de la historia.
+  if (cara !== "capitulos" || document.getElementById("detalle").dataset.personajeId !== id) falladasEnEstaApertura = new Set();
   caraDetalle = cara;
   const detalle = document.getElementById("detalle");
   const cartaDetalle = document.getElementById("detalle-carta");
@@ -657,6 +771,10 @@ function abrirDetalle(id, recienRevelada = false, cara = "frente") {
 
   contenido.querySelectorAll(".capitulo--navegable").forEach(boton => {
     boton.addEventListener("click", () => { location.href = boton.dataset.destino; });
+  });
+  contenido.querySelectorAll('[data-accion="preguntar"]').forEach(boton => {
+    const caja = boton.closest(".lectura");
+    boton.addEventListener("click", () => mostrarPreguntaLectura(caja, p, caja.dataset.lectura));
   });
   contenido.querySelectorAll("[data-cara]").forEach(boton => {
     boton.addEventListener("click", () => abrirDetalle(id, false, boton.dataset.cara));
@@ -1141,6 +1259,7 @@ async function iniciar() {
   cargarEstado();
   await cargarNombresConstelaciones();
   await cargarCatalogosDestino();
+  await cargarPreguntasLectura();
   reconciliarVinculos();
   sembrarEstrellas();
   inyectarKeyframesIconos();
