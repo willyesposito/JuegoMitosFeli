@@ -6,7 +6,7 @@
 1. Vínculos entre personajes entra a **Ola 1**.
 2. El Desafío del Héroe queda **descartado**; su lugar lo ocupa **La Encrucijada** (Ola 3).
 3. Mapa del Héroe, Espejo de los Mundos y Las Reliquias quedan confirmados (Olas 2 y 3).
-4. El Mapa del Héroe se diseña **para enseñar geografía, no para evaluarla**: Feli no maneja ese dato.
+4. El Mapa del Héroe se diseña **para enseñar geografía, no para evaluarla**: la jugadora no maneja ese dato.
 5. La Encrucijada presenta **entre 5 y 10 cartas candidatas** para elegir; nunca la colección entera.
 
 ---
@@ -76,7 +76,7 @@ Alcance ya spec'd (hub, perfiles, Colección refactor, Oráculo 2 modos, Cielo, 
 
 **Producción de contenido (Willy + este contexto):** definir la tabla de vínculos. Candidatos evidentes: Teseo↔Ariadna, Odiseo↔Penélope, Perseo↔Andrómeda, Perseo↔Medusa, Orfeo↔Eurídice, Heracles↔Quirón, Aquiles↔Quirón, Jasón↔Medea, Dédalo↔Minotauro, Eneas↔Dido, Zeus↔Hera, Odín↔Frigg, Thor↔Loki, Loki↔Fenrir, Hades↔Perséfone. La tabla definitiva se produce como anexo de este documento antes de tocar el JSON.
 
-**Consecuencia de diseño:** con vínculos + Cielo + Oráculo difícil, en Ola 1 Feli ya puede completar plateados y 2-3 dorados. El efecto dorado holográfico, el plateado y el sello "Historia completa" deben estar funcionando en Ola 1 (el spec ya lo contempla; se ratifica que no es opcional).
+**Consecuencia de diseño:** con vínculos + Cielo + Oráculo difícil, en Ola 1 la jugadora ya puede completar plateados y 2-3 dorados. El efecto dorado holográfico, el plateado y el sello "Historia completa" deben estar funcionando en Ola 1 (el spec ya lo contempla; se ratifica que no es opcional).
 
 ---
 
@@ -84,13 +84,14 @@ Alcance ya spec'd (hub, perfiles, Colección refactor, Oráculo 2 modos, Cielo, 
 
 ### 4.1 Mapa del Héroe (`mapa:`)
 
-**Qué es:** el hermano geográfico del Cielo. Un mapa SVG estilizado del Mediterráneo (y una variante nórdica si algún viaje lo pide) donde Feli traza el recorrido de un héroe, parada por parada.
+**Qué es:** el hermano geográfico del Cielo. Un mapa SVG estilizado del Mediterráneo (y una variante nórdica si algún viaje lo pide) donde la jugadora traza el recorrido de un héroe, parada por parada.
 
-**Restricción de diseño (decisión de Willy):** el módulo **enseña** geografía, no la evalúa. Feli no maneja ese dato y no debe frustrarse por eso. Reglas derivadas:
+**Restricción de diseño (decisión de Willy):** el módulo **enseña** geografía, no la evalúa. La jugadora no maneja ese dato y no debe frustrarse por eso. Reglas derivadas:
 - Mapa estilizado, no realista: siluetas simples, mar de un color, 4-6 paradas por viaje como puntos grandes y visibles.
 - El orden del trazado es **guiado**: la próxima parada pulsa suavemente. Ella conecta, no adivina.
 - Cada parada, al llegar, se nombra sola y muestra una línea de contexto ("Isla de los Cíclopes — acá Odiseo se enfrentó a Polifemo"). El aprendizaje es por exposición, no por examen.
 - Tolerancia de trazo generosa, igual criterio que el Cielo.
+- **Excepción en partida difícil (decisión de Willy, diciembre 2026):** ahí el Mapa sí desafía. La próxima parada no pulsa; un panel da su nombre y su `ubicacionReferencia`, y hay que leer la pista para encontrarla. La cámara muestra el viaje entero para no delatar la parada que sigue. A los 3 errores seguidos la parada se marca, así que nunca bloquea. Fácil y Normal siguen guiados.
 - Al completar el viaje se enciende el capítulo del héroe con su "¿Por qué?" (el porqué geográfico: los mitos griegos pasan en lugares reales que hoy se pueden señalar).
 
 **Motor:** reusa el motor de trazado SVG del Cielo (puntos con coordenadas 0-100, orden de trazo, tolerancia). La diferencia es la piel (mapa en vez de cielo nocturno) y el modo guiado. **Estado (julio 2026): hecho.** El motor quedó desacoplado en `motor-trazado.js` (ver PR de refactor) y `cielo.js` ya lo consume; `mapa.js` lo reusa con `pistaPorDefecto: true` (modo guiado, sin señuelos).
@@ -109,7 +110,7 @@ Alcance ya spec'd (hub, perfiles, Colección refactor, Oráculo 2 modos, Cielo, 
 
 ### 4.2 Espejo de los Mundos (`espejo:`)
 
-**Qué es:** el módulo del pensamiento comparativo — la tesis antropológica del juego hecha mecánica. Dos columnas: personajes griegos y nórdicos **ya descubiertos** por Feli. Ella aparea equivalentes (Zeus↔Odín, Afrodita↔Freyja, Hermes↔Loki).
+**Qué es:** el módulo del pensamiento comparativo — la tesis antropológica del juego hecha mecánica. Dos columnas: personajes griegos y nórdicos **ya descubiertos** por la jugadora. Ella aparea equivalentes (Zeus↔Odín, Afrodita↔Freyja, Hermes↔Loki).
 
 **Mecánica:** matching simple. Acertar un par lo ilumina con una animación de espejo y enciende **un capítulo en ambas cartas**: la misma idea humana contada dos veces ("dos pueblos que nunca se conocieron inventaron un dios del trueno — ¿por qué?"). Errar no castiga: las cartas vuelven a su lugar con una pista suave.
 
@@ -174,7 +175,7 @@ Sin cambios sobre lo spec'd en `spec_funcional.md` §5. Se ratifica su rol: cap�
 - Solo personajes **descubiertos** (nunca spoilear).
 - Siempre incluye al menos una respuesta correcta. Los desafíos admiten **más de un héroe válido** cuando tiene sentido (un desafío de astucia lo resuelven Odiseo, Dédalo o Penélope): la solución se define por atributos y tags, no por un único id hardcodeado.
 - El resto son distractores plausibles, priorizando variedad de atributos para que la elección sea razonada.
-- Si la colección de Feli no alcanza para armar un set válido (mínimo 5 candidatos con al menos un correcto), el desafío no se ofrece todavía.
+- Si la colección de la jugadora no alcanza para armar un set válido (mínimo 5 candidatos con al menos un correcto), el desafío no se ofrece todavía.
 
 **Resolución:** elegir un héroe válido enciende un capítulo **en el héroe elegido** — el capítulo cuenta cómo ese héroe resolvió (o habría resuelto) ese tipo de desafío, con su "¿Por qué?". Elegir uno no válido no castiga: el héroe "lo intenta" y la escena devuelve una pista con humor ("Heracles rompió el laberinto de un golpe... pero ahora hay dos laberintos. ¿Quién pensaría antes de entrar?") y permite volver a elegir. Resolver al primer intento marca el desafío con una estrella (cosmético, sin recompensa extra: la recompensa es siempre la historia).
 
@@ -240,7 +241,7 @@ El Desafío del Héroe queda descartado. "¿Qué hubiera pasado si...?" queda an
 
 ## 10. Estado de producción — qué está hecho y qué falta (seguimiento)
 
-Tabla viva. Actualizar en cada sesión que cierre o empiece un módulo. "Publicado" = visible para Feli (registrado en el hub y con contenido en `estado: "publicado"`).
+Tabla viva. Actualizar en cada sesión que cierre o empiece un módulo. "Publicado" = visible para la jugadora (registrado en el hub y con contenido en `estado: "publicado"`).
 
 | Módulo / fuente | Ola | Construido | Contenido | En el hub | Estado |
 |---|---|---|---|---|---|

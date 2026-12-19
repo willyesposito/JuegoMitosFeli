@@ -26,8 +26,20 @@ let tokenSecuencia = 0;
 let ultimaParadaTocada = -1;
 
 /* Modo guiado: la próxima parada se resalta desde el arranque, sin
-   necesidad de errar primero (a diferencia de El Cielo). */
-const motor = crearMotorTrazado({ pistaPorDefecto: true, alCambiar: () => render() });
+   necesidad de errar primero (a diferencia de El Cielo).
+
+   PARTIDA DIFÍCIL: el Mapa deja de guiar y pasa a desafiar. La próxima
+   parada no se resalta; en su lugar, el panel muestra su nombre y dónde
+   queda (`ubicacionReferencia`), y hay que leer esa pista para encontrarla.
+   La cámara muestra el viaje entero, así la parada que sigue no queda
+   delatada por el encuadre. Después de 3 errores seguidos el mapa la marca,
+   igual que El Cielo: nunca bloquea. El motor se rearma en iniciar(),
+   cuando ya se sabe la dificultad de la partida. */
+let motor = crearMotorTrazado({ pistaPorDefecto: true, alCambiar: () => render() });
+
+function esDificil() {
+  return dificultadActual() === "dificil";
+}
 
 function actual() {
   return catalogo[idx];
@@ -121,7 +133,7 @@ function medirLienzo() {
    sigue (con la anterior de contexto). Terminado el viaje, se abre y muestra
    el recorrido entero. */
 function paradasAEncuadrar(v) {
-  if (fase !== "trazando") return v.paradas;
+  if (fase !== "trazando" || esDificil()) return v.paradas;
   const desde = Math.max(0, motor.paso - 1);
   const hasta = Math.min(v.paradas.length - 1, motor.paso + 1);
   return v.paradas.slice(desde, hasta + 1);
@@ -275,9 +287,13 @@ function tocarParada(i) {
     sonar("estrella", motor.paso);
     if (resultado.completo) ceremonia(v);
     else { encuadrar(true); render(); }
+  } else if (resultado.error && esDificil()) {
+    // En difícil el error se muestra (sacudida suave y aviso), para que
+    // cuente hacia la pista que llega a los 3 errores seguidos.
+    render();
   }
-  // No hay señuelos ni tap fuera de orden penalizado visualmente más allá
-  // de simplemente no avanzar: el modo guiado ya marca cuál sigue.
+  // En el modo guiado no hay tap fuera de orden penalizado visualmente más
+  // allá de simplemente no avanzar: ya se marca cuál sigue.
 }
 
 function ceremonia(v) {
@@ -396,6 +412,11 @@ function textoInstruccion() {
   if (fase === "ceremonia") return `¡El viaje de ${v.nombre.replace(/^(La |El |De |Los )/, "")} está completo! 🗺️`;
   if (fase === "capitulo") return "";
   if (fase === "completada") return `${v.nombre} recorrido ✓ · Elegí otro viaje`;
+  if (esDificil() && paso < v.paradas.length) {
+    if (motor.conPista()) return "El mapa te marca la parada ✨";
+    if (motor.errorKey !== null) return "Esa no es · releé dónde queda y buscala de nuevo";
+    return `Leé la pista y tocá la parada en el mapa · ${paso} de ${v.paradas.length}`;
+  }
   if (paso === 0) return `Empezá por la parada que brilla y seguí el camino de ${personajeDelViaje(v).nombre}`;
   if (paso > 0 && paso < v.paradas.length) return `Seguí el camino · ${paso} de ${v.paradas.length} paradas`;
   return "";
@@ -410,6 +431,16 @@ function personajeDelViaje(v) {
 function renderParadaActual() {
   const panel = document.getElementById("mapa-nombre-viaje");
   const v = actual();
+  // En difícil el panel no cuenta la parada tocada: da la pista de la que sigue.
+  if (esDificil()) {
+    const siguiente = fase === "trazando" && v.paradas[motor.paso];
+    if (!siguiente) { panel.classList.add("oculto"); return; }
+    document.getElementById("mapa-nombre-viaje-texto").textContent = `Próxima: ${siguiente.nombre}`;
+    document.getElementById("mapa-sub-viaje").textContent = siguiente.ubicacionReferencia;
+    panel.classList.remove("oculto");
+    return;
+  }
+
   const mostrar = fase === "trazando" && ultimaParadaTocada >= 0;
 
   if (!mostrar) { panel.classList.add("oculto"); return; }
@@ -515,6 +546,7 @@ async function iniciar() {
   }
 
   cargarEstado();
+  if (esDificil()) motor = crearMotorTrazado({ pistaPorDefecto: false, umbralErroresParaPista: 3, alCambiar: () => render() });
 
   // Igual que El Cielo: solo se ofrecen viajes de héroes que ya están en
   // la colección. El Mapa enciende capítulos adicionales, no es una vía

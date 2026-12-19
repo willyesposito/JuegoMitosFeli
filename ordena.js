@@ -6,7 +6,14 @@
    Sin motor de trazado: la interacción es tocar dos escenas para
    intercambiarlas. El barajado inicial vive en código, no en el JSON — un
    JSON guarda datos, no funciones — y garantiza que el mito nunca abra ya
-   resuelto. */
+   resuelto.
+
+   PARTIDA DIFÍCIL: el tablero no avisa nada mientras se ordena (ni tarjetas
+   que se marcan en su lugar ni contador "vas bien"). La jugadora propone el
+   orden completo, toca Confirmar y el juego le dice cuántas escenas están en
+   su lugar, sin decir cuáles. Así no alcanza con probar intercambios hasta
+   que algo se marque: hay que leer las escenas. Sin límite de intentos ni
+   castigo, igual que en las otras dificultades. */
 
 let catalogo = [];
 let idx = 0;
@@ -16,6 +23,15 @@ let orden = [];
 let solucion = [];
 let seleccionada = -1;
 let recienMovidas = [];
+let ultimoResultado = null; // partida difícil: cuántas estaban en su lugar en la última confirmación
+
+function esDificil() {
+  return dificultadActual() === "dificil";
+}
+
+function cuantasEnSuLugar() {
+  return orden.filter((e, k) => e.texto === solucion[k].texto).length;
+}
 
 function actual() {
   return catalogo[idx];
@@ -91,6 +107,14 @@ function tocarEscena(i) {
   seleccionada = -1;
   recienMovidas = [a, b];
 
+  // En difícil el orden se valida solo al confirmar.
+  if (esDificil()) {
+    sonar("dosNotas");
+    render();
+    setTimeout(() => { recienMovidas = []; render(); }, 500);
+    return;
+  }
+
   const completo = orden.every((e, k) => e.texto === solucion[k].texto);
   if (completo) {
     sonar("correcto");
@@ -100,6 +124,21 @@ function tocarEscena(i) {
     render();
     setTimeout(() => { recienMovidas = []; render(); }, 500);
   }
+}
+
+function confirmarOrden() {
+  if (fase !== "ordenando") return;
+  seleccionada = -1;
+  const bien = cuantasEnSuLugar();
+  if (bien === orden.length) {
+    ultimoResultado = null;
+    sonar("correcto");
+    ceremonia(actual());
+    return;
+  }
+  ultimoResultado = bien;
+  sonar("dosNotas");
+  render();
 }
 
 function ceremonia(mito) {
@@ -122,6 +161,7 @@ function prepararMito() {
   solucion = mito.ordenCorrecto.map(i => mito.escenas[i]);
   seleccionada = -1;
   recienMovidas = [];
+  ultimoResultado = null;
   const hecho = estadoOrdena().completados.includes(mito.id);
   if (hecho) {
     orden = [...solucion];
@@ -146,6 +186,7 @@ function reiniciar() {
   orden = escenasParaMostrar(actual());
   seleccionada = -1;
   recienMovidas = [];
+  ultimoResultado = null;
   fase = "ordenando";
   render();
 }
@@ -165,6 +206,10 @@ function textoInstruccion() {
   if (fase === "capitulo") return "";
   if (fase === "completada") return `Mito ordenado ✓ · Elegí otro mito`;
   if (seleccionada !== -1) return "Tocá otra escena para intercambiarla con la elegida";
+  if (esDificil()) {
+    if (ultimoResultado === null) return "Leé las escenas, armá el orden completo y tocá Confirmar";
+    return `${ultimoResultado} de ${orden.length} en su lugar, no te digo cuáles · leé de nuevo y volvé a confirmar`;
+  }
   const correctas = orden.filter((e, i) => e.texto === solucion[i].texto).length;
   if (correctas === 0) return "Tocá dos escenas para intercambiarlas · ¿qué pasó primero?";
   return `Vas bien: ${correctas} de ${orden.length} en su lugar · seguí intercambiando`;
@@ -196,7 +241,8 @@ function renderTarjetas() {
   const interactivo = fase === "ordenando";
 
   orden.forEach((escena, i) => {
-    const correcta = fase !== "ordenando" || escena.texto === solucion[i].texto;
+    // En difícil ninguna tarjeta se marca sola mientras se ordena.
+    const correcta = fase !== "ordenando" || (!esDificil() && escena.texto === solucion[i].texto);
     const tarjeta = document.createElement("button");
     tarjeta.className = "ordena-tarjeta"
       + (interactivo && seleccionada === i ? " seleccionada" : "")
@@ -273,6 +319,7 @@ function render() {
   renderCatalogo();
   renderTarjetas();
   renderHoja();
+  document.getElementById("boton-confirmar-ordena").classList.toggle("oculto", !(esDificil() && fase === "ordenando"));
 }
 
 /* ---------- Arranque ---------- */
@@ -309,6 +356,7 @@ async function iniciar() {
   montarDeslizador(document.getElementById("ordena-catalogo"));
 
   document.getElementById("boton-reiniciar-ordena").addEventListener("click", reiniciar);
+  document.getElementById("boton-confirmar-ordena").addEventListener("click", confirmarOrden);
 
   idx = 0;
   const parametros = new URLSearchParams(location.search);
