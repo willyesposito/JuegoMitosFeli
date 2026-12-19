@@ -94,6 +94,7 @@ Cielo nocturno SVG. Feli conecta estrellas siguiendo el patrón real simplificad
 - Catálogo inicial (10): Perseo, Andrómeda, Casiopea, Pegaso, Osa Mayor (Calisto), Orión, Escorpio, Leo (→ Heracles), Corona Boreal (→ Ariadna y Teseo), Géminis. Nota v3: 4 de las 10 tocan el ciclo de Perseo — por eso Perseo es tier dorado.
 - Doble función: si el personaje asociado no está descubierto, completar la constelación lo **descubre** (capítulo base). Si ya está descubierto, **enciende un capítulo adicional**. Sin límite diario: el límite lo pone el catálogo finito.
 - Dominancia griega a propósito: los nombres reales de las constelaciones vienen de ahí, y ese es el porqué del módulo. Tolerancia de trazo generosa en táctil; nunca frustrar por precisión.
+- Partida difícil: +5 estrellas señuelo por constelación y la pista recién a los 5 errores seguidos (en vez de 3).
 
 ## 5. Módulo Ordená el Mito (Ola 2 — enciende capítulos)
 
@@ -101,6 +102,7 @@ Las escenas de un mito aparecen desordenadas como mini-tarjetas ilustradas. Feli
 
 - Datos: cada mito secuenciable define personaje, escenas (con texto corto e ícono), orden correcto, capituloQueEnciende, estado (borrador/publicado), y el "¿Por qué?" que se revela al completar.
 - Es el tutorial encubierto de la estructura narrativa: entrena secuencia causa-efecto, base de todo lo demás.
+- Partida difícil: ninguna tarjeta se marca mientras se ordena y no hay contador "vas bien". Se propone el orden completo y se toca **Confirmar orden**: el juego dice cuántas escenas están en su lugar, sin decir cuáles. Sin límite de intentos. Motivo: con las marcas en vivo se resolvía probando intercambios sin leer.
 - Sin castigo: una escena mal puesta vuelve a su lugar con una animación suave y una pista ("¿qué tuvo que pasar antes de esto?").
 - Candidato natural a alojar capítulos de bonificación de héroes narrativos (Odiseo, Penélope, Jasón, Orfeo) y, en Ola 2+, la mecánica de absorción de mitos menores (ver CLAUDE.md).
 

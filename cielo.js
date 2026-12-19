@@ -22,7 +22,16 @@ let tokenSecuencia = 0;
 /* El Cielo no regala la pista de entrada — hacía el trazado demasiado
    fácil. Recién se enciende sola después de varios errores seguidos
    (ver crearMotorTrazado, pistaPorDefecto: false). */
-const motor = crearMotorTrazado({ pistaPorDefecto: false, umbralErroresParaPista: 3, alCambiar: () => render() });
+let motor = crearMotorTrazado({ pistaPorDefecto: false, umbralErroresParaPista: 3, alCambiar: () => render() });
+
+/* PARTIDA DIFÍCIL: más estrellas señuelo (+5 por constelación) y la pista
+   recién a los 5 errores seguidos en vez de 3. El motor se rearma en
+   iniciar(), cuando ya se sabe la dificultad de la partida. */
+const SENUELOS_EXTRA_DIFICIL = 5;
+
+function esDificil() {
+  return dificultadActual() === "dificil";
+}
 
 /* Namespace propio dentro del estado compartido, inicializado en forma
    perezosa: nucleo.js no necesita saber nada de constelaciones. */
@@ -36,7 +45,8 @@ function actual() {
 }
 
 function decoysDeConstelacion(c) {
-  const cant = c.dificultad === 1 ? 7 : c.dificultad === 2 ? 10 : 13;
+  const cant = (c.dificultad === 1 ? 7 : c.dificultad === 2 ? 10 : 13)
+    + (esDificil() ? SENUELOS_EXTRA_DIFICIL : 0);
   return decoysDe(c.estrellas, DECOY_POOL, cant);
 }
 
@@ -285,6 +295,7 @@ async function iniciar() {
   }
 
   cargarEstado();
+  if (esDificil()) motor = crearMotorTrazado({ pistaPorDefecto: false, umbralErroresParaPista: 5, alCambiar: () => render() });
 
   // Solo se ofrecen constelaciones de cartas que ya están en la colección:
   // el Cielo enciende capítulos adicionales, no es una vía de descubrimiento.

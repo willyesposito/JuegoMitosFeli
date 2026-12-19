@@ -373,6 +373,15 @@ button { font-family: inherit; cursor: pointer; }
   text-align: center;
 }
 
+.ordena-confirmar {
+  position: relative;
+  z-index: 2;
+  align-self: center;
+  margin: 4px 16px 10px;
+  min-width: 220px;
+  min-height: 48px;
+}
+
 .ordena-boton-primario { background: #f0c078; color: #2a1c10; box-shadow: 0 4px 14px rgba(240, 192, 120, .3); }
 .ordena-boton-secundario { background: rgba(255, 255, 255, .14); color: #fdf6ec; }
 
