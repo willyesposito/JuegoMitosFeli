@@ -1667,3 +1667,103 @@ details.capitulo--encendido[open] .capitulo-chevron { transform: rotate(-135deg)
 }
 
 @keyframes aparece-lectura { from { opacity: 0; transform: scale(.9); } to { opacity: 1; transform: none; } }
+
+/* ============ Carta leída (partida Difícil) ============
+   Cuando acierta la pregunta de todos los capítulos de una carta: ceremonia
+   arcoíris (barrido + destello + rayos + sello "Leída") y, desde entonces,
+   borde arcoíris con brillo holográfico en la grilla y en el frente. El
+   arcoíris es exclusivo de "leída": el dorado ya significa historia completa. */
+:root {
+  --arco: linear-gradient(90deg, #ff5a6e, #ff9f43, #ffd867, #6ee7a0, #5ec8ff, #7b8cff, #c77dff, #ff5a6e);
+  --holo-arco: linear-gradient(115deg, rgba(255,90,110,.34) 8%, rgba(255,216,103,.30) 24%, rgba(110,231,160,.30) 40%, rgba(94,200,255,.34) 56%, rgba(199,125,255,.34) 72%, rgba(255,90,110,.30) 90%);
+}
+
+.holo--leida { background-image: var(--holo-arco); mix-blend-mode: overlay; }
+
+/* Borde arcoíris permanente (anillo con máscara: no toca el contenido). */
+.carta.carta--leida:not(.carta-lanzador)::before,
+.frente-caja.frente--leida::before {
+  content: "";
+  display: block;
+  position: absolute;
+  inset: 0;
+  padding: 3px;
+  border: none;
+  border-radius: inherit;
+  background: var(--arco);
+  background-size: 600px 100%;
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
+  pointer-events: none;
+  z-index: 4;
+  animation: leida-arco 6s linear infinite;
+}
+.carta.carta--leida { box-shadow: 0 10px 24px rgba(0, 0, 0, .45), 0 0 16px rgba(199, 125, 255, .35); }
+@keyframes leida-arco { from { background-position: 0 0; } to { background-position: 600px 0; } }
+
+/* Ceremonia a pantalla completa */
+.leida-fondo {
+  position: fixed; inset: 0; z-index: 400;
+  display: flex; align-items: center; justify-content: center;
+  background: radial-gradient(circle at 50% 28%, rgba(44,34,96,.96) 0%, rgba(25,17,66,.97) 58%, rgba(18,13,51,.98) 100%);
+  animation: leida-aparece .3s ease-out both;
+}
+.leida-escena { position: relative; display: flex; flex-direction: column; align-items: center; gap: 16px; padding: 24px; }
+.leida-marco {
+  position: relative; z-index: 1; padding: 4px; border-radius: 24px;
+  background: var(--arco); background-size: 600px 100%;
+  box-shadow: 0 0 28px rgba(199,125,255,.45), 0 12px 40px rgba(0,0,0,.5);
+  animation: leida-marco-in .8s ease-out 2s backwards, leida-arco 6s linear infinite;
+}
+.leida-carta {
+  position: relative; overflow: hidden; border-radius: 20px; background: #241c4d;
+  width: min(255px, 62vw); aspect-ratio: 3 / 4;
+  display: flex; align-items: center; justify-content: center;
+}
+.leida-carta img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.leida-carta .holo { animation: leida-aparece 1s ease-out 2s backwards, holo-mov 6s ease-in-out infinite alternate; }
+.leida-barrido {
+  position: absolute; top: -20%; left: 0; width: 70%; height: 140%; z-index: 3; pointer-events: none; opacity: 0;
+  background: linear-gradient(90deg, transparent, rgba(255,90,110,.6), rgba(255,159,67,.6), rgba(255,216,103,.65), rgba(110,231,160,.6), rgba(94,200,255,.6), rgba(123,140,255,.6), rgba(199,125,255,.6), transparent);
+  mix-blend-mode: screen; transform: translateX(260%) skewX(-18deg);
+  animation: leida-barrido 1.7s ease-in-out .3s both;
+}
+@keyframes leida-barrido {
+  0% { transform: translateX(-200%) skewX(-18deg); opacity: 1; }
+  46% { transform: translateX(260%) skewX(-18deg); opacity: 1; }
+  47% { transform: translateX(-200%) skewX(-18deg); opacity: 1; }
+  96% { transform: translateX(260%) skewX(-18deg); opacity: 1; }
+  100% { transform: translateX(260%) skewX(-18deg); opacity: 0; }
+}
+.leida-destello { position: absolute; z-index: 2; pointer-events: none; animation: leida-aparece .5s ease-out calc(2.6s + var(--d)) backwards; }
+.leida-destello span { display: block; animation: leida-titila 2.4s ease-in-out infinite; text-shadow: 0 0 6px rgba(255,255,255,.8); }
+.leida-flash { position: absolute; inset: 0; z-index: 3; background: #fff; opacity: 0; pointer-events: none; animation: leida-flash .7s ease-out 1.95s both; }
+.leida-rayos {
+  position: absolute; top: 42%; left: 50%; z-index: 0; width: 560px; height: 560px; margin: -280px 0 0 -280px; border-radius: 50%; pointer-events: none; opacity: 0;
+  background: repeating-conic-gradient(rgba(255,90,110,.55) 0deg 5deg, transparent 5deg 14.4deg, rgba(255,216,103,.55) 14.4deg 19.4deg, transparent 19.4deg 28.8deg, rgba(110,231,160,.55) 28.8deg 33.8deg, transparent 33.8deg 43.2deg, rgba(94,200,255,.55) 43.2deg 48.2deg, transparent 48.2deg 57.6deg, rgba(199,125,255,.55) 57.6deg 62.6deg, transparent 62.6deg 72deg);
+  -webkit-mask: radial-gradient(circle, #000 25%, transparent 68%); mask: radial-gradient(circle, #000 25%, transparent 68%);
+  animation: leida-rayos 1.8s ease-out 2s both;
+}
+.leida-sello {
+  position: absolute; bottom: 14px; left: 50%; z-index: 4; margin-left: -58px; width: 116px; height: 36px; border-radius: 999px;
+  display: flex; align-items: center; justify-content: center; gap: 6px;
+  font: 800 15px "Cinzel", serif; color: #241c4d;
+  background: linear-gradient(90deg, #ffb3c0, #ffe39a, #b8f5d2, #b3e6ff, #dcc0ff, #ffb3c0); background-size: 300px 100%;
+  box-shadow: 0 4px 14px rgba(0,0,0,.4), 0 0 0 2px rgba(255,255,255,.7); transform: rotate(-6deg);
+  animation: leida-estampa .6s ease-out 3s backwards, leida-arco 5s linear infinite;
+}
+.leida-texto { margin: 0; text-align: center; font-weight: 700; color: var(--texto); animation: leida-aparece .5s ease-out 3.2s backwards; }
+.leida-cerrar { font-size: 13px; opacity: .7; margin: 0; animation: leida-aparece .5s ease-out 3.4s backwards; }
+@keyframes leida-aparece { from { opacity: 0; } }
+@keyframes leida-marco-in { from { filter: saturate(0) brightness(.45); } }
+@keyframes leida-titila { 0%, 100% { opacity: .35; transform: scale(.6); } 50% { opacity: 1; transform: scale(1.1); } }
+@keyframes leida-flash { 0% { opacity: 0; } 25% { opacity: .9; } 100% { opacity: 0; } }
+@keyframes leida-rayos { 0% { opacity: 0; transform: rotate(0) scale(.5); } 25% { opacity: 1; } 100% { opacity: 0; transform: rotate(110deg) scale(1.15); } }
+@keyframes leida-estampa { from { transform: scale(2.6) rotate(-18deg); opacity: 0; } 60% { transform: scale(.92) rotate(-4deg); opacity: 1; } }
+@keyframes leida-chispa { 0% { opacity: 0; transform: translate(0,0) scale(1); } 8% { opacity: 1; } 100% { opacity: 0; transform: translate(var(--dx), var(--dy)) scale(.3); } }
+@media (prefers-reduced-motion: reduce) {
+  .leida-fondo *, .leida-fondo { animation-delay: 0s !important; }
+  .leida-barrido, .leida-flash, .leida-rayos { display: none; }
+}
+.frente-caja .holo--leida { z-index: 2; }
