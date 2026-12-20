@@ -46,6 +46,8 @@ Presupuesto vigente: 85 personajes (13 dorados, 37 plateados, 35 normales), 206 
 
 * **Íconos propios de Ordená el Mito.** `mitos_ordena.json` tiene ~250 campos `icono` en emoji del sistema operativo (mismo problema que se corrigió en hub/atributos/mitología/tier/dificultad: se ven distinto por dispositivo, rompen el registro Cinzel/oro, y alguno mete error de sentido — el caso testigo era el mono tapándose los oídos para "los otros cíclopes escuchan"). Es una producción de volumen (~250 SVG propios), no un ajuste de una sesión: queda pendiente como frente aparte.
 
+* **Reescritura de los 206 capítulos (diciembre 2026).** Propuesta con más contexto y densidad en `Documentacion/contenido para mergear/capitulos_reescritos_2026-12.json` (texto, ¿Por qué?, fuente solo autor y obra, nota de suavizado y dudas). **No está volcada a `personajes.json`**: espera la revisión de Willy, y al volcarla hay que rehacer `preguntas_lectura.json` sobre los textos nuevos. Las `dudas` marcan datos sin confirmar y correcciones al texto actual.
+
 ## 4. Ideas abiertas (esperando decisión de Willy)
 
 Nada de acá se construye sin instrucción explícita.
