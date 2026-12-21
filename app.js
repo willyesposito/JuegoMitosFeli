@@ -183,19 +183,20 @@ function crearCartaGaleria(p) {
   if (tieneMaterial) carta.classList.add(p.tier === "dorado" ? "carta--dorada" : "carta--plateada");
   if (!tieneMaterial && casiCompleta(p)) carta.classList.add("carta--casi-completa");
   const leida = cartaLeida(p);
+  if (leida) carta.classList.add("carta--leida");
   carta.dataset.id = p.id;
   carta.classList.add("mito-" + p.mitologia);
   if (!tieneMaterial) carta.style.background = fondoCarta(p.colorCarta);
   carta.setAttribute("aria-label", `Ver la carta de ${p.nombre}`);
   carta.innerHTML = resumida ? `
-    ${tieneMaterial ? capasMaterialHTML(p.tier === "dorado" ? "oro" : "plata") : ""}
+    ${tieneMaterial ? capasMaterialHTML(p.tier === "dorado" ? "oro" : "plata") : (leida ? '<i class="holo holo--leida" aria-hidden="true"></i>' : "")}
     ${medallonTier(p)}
     <span class="ilustracion">${svgIcono(p.icono)}</span>
     <span class="nombre">${p.nombre}</span>
     ${leida ? '<span class="marca-leida" title="Historia leída">📖</span>' : ""}
     <span class="chip-mito-mini">${NOMBRE_MITO_CORTO[p.mitologia] || p.mitologia.toUpperCase()}</span>
     ${barraCapitulosMini(p)}` : `
-    ${tieneMaterial ? capasMaterialHTML(p.tier === "dorado" ? "oro" : "plata") : ""}
+    ${tieneMaterial ? capasMaterialHTML(p.tier === "dorado" ? "oro" : "plata") : (leida ? '<i class="holo holo--leida" aria-hidden="true"></i>' : "")}
     ${medallonTier(p)}
     <span class="ilustracion">${svgIcono(p.icono)}</span>
     <span class="nombre">${p.nombre}</span>
@@ -464,7 +465,8 @@ const ICONO_LEER = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" s
 
 function cajaIlustracionHTML(p, completa) {
   const material = clasesMaterial(p, completa);
-  const clases = ["frente-caja", "mito-" + p.mitologia, material.clase].filter(Boolean).join(" ");
+  const leida = cartaLeida(p);
+  const clases = ["frente-caja", "mito-" + p.mitologia, material.clase, leida ? "frente--leida" : ""].filter(Boolean).join(" ");
   const estilo = material.tieneMaterial ? "" : ` style="background:${fondoCarta(p.colorCarta)}"`;
 
   // Sin imagen, el ícono evolutivo (el mismo de la grilla, en iconos.js)
@@ -482,7 +484,8 @@ function cajaIlustracionHTML(p, completa) {
         <span class="divisor-mito"><i></i>${iconoUI(p.mitologia, "icono-ui--inline")}<span>${NOMBRE_MITO_CORTO[p.mitologia] || p.mitologia.toUpperCase()}</span><i></i></span>
       </div>`;
 
-  return `<div class="${clases}"${estilo}>${material.capas}${dentro}${esquinasHTML()}</div>`;
+  const holoLeida = leida && !material.tieneMaterial ? '<i class="holo holo--leida" aria-hidden="true"></i>' : "";
+  return `<div class="${clases}"${estilo}>${material.capas}${holoLeida}${dentro}${esquinasHTML()}</div>`;
 }
 
 function caraFrenteHTML(p, completa) {
@@ -613,6 +616,93 @@ function cartaLeida(p) {
   return conPregunta.length > 0 && conPregunta.every(c => capituloLeido(p.id, c.id));
 }
 
+/* Ceremonia "Carta leída" (variante 4 de la maqueta): barrido arcoíris, destello,
+   rayos y chispas de colores, sello "Leída". Se festeja una sola vez por carta
+   (estado.lectura.festejadas). El arcoíris queda después como borde y brillo
+   holográfico de la carta (carta--leida / frente--leida). */
+const COLORES_ARCO = ["#ff5a6e", "#ff9f43", "#ffd867", "#6ee7a0", "#5ec8ff", "#7b8cff", "#c77dff"];
+const DESTELLOS_LEIDA = [[8, 12, 16], [14, 78, 12], [30, 88, 18], [46, 6, 12], [58, 84, 14], [72, 14, 18], [84, 70, 12], [22, 40, 10], [90, 30, 14]];
+
+function festejoLeidaPendiente(p) {
+  const lectura = estadoLectura();
+  if (!Array.isArray(lectura.festejadas)) lectura.festejadas = [];
+  return !lectura.festejadas.includes(p.id);
+}
+
+function ceremoniaCartaLeida(p) {
+  const lectura = estadoLectura();
+  if (!Array.isArray(lectura.festejadas)) lectura.festejadas = [];
+  lectura.festejadas.push(p.id);
+  guardarEstado();
+
+  const quieto = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const destellos = DESTELLOS_LEIDA.map(([t, l, s], i) =>
+    `<span class="leida-destello" style="top:${t}%;left:${l}%;--d:${(i * .12).toFixed(2)}s"><span style="font-size:${s}px;color:${COLORES_ARCO[i % 7]};animation-delay:${(i * .37).toFixed(2)}s">✦</span></span>`).join("");
+  const dentro = p.imagen
+    ? `<img src="${p.imagen}" alt="${p.nombre}, ${p.titulo}">`
+    : `<span class="ilustracion" aria-hidden="true">${svgIcono(p.icono)}</span>`;
+  const fondo = document.createElement("div");
+  fondo.className = "leida-fondo";
+  fondo.setAttribute("role", "dialog");
+  fondo.setAttribute("aria-label", `Leíste toda la historia de ${p.nombre}`);
+  fondo.innerHTML = `
+    <div class="leida-escena">
+      <i class="leida-rayos" aria-hidden="true"></i>
+      <div class="leida-marco"><div class="leida-carta">
+        ${dentro}
+        <i class="holo holo--leida" aria-hidden="true"></i>
+        <i class="leida-barrido" aria-hidden="true"></i>
+        <i class="leida-flash" aria-hidden="true"></i>
+        ${destellos}
+        <span class="leida-sello">✓ Leída</span>
+      </div></div>
+      <p class="leida-texto">Leíste toda la historia de ${p.nombre}</p>
+      <p class="leida-cerrar">Tocá para seguir</p>
+    </div>`;
+  document.body.appendChild(fondo);
+
+  const carta = fondo.querySelector(".leida-carta");
+  const marco = fondo.querySelector(".leida-marco");
+  const timers = [];
+  let cerrado = false;
+  const cerrar = () => {
+    if (cerrado) return;
+    cerrado = true;
+    timers.forEach(clearTimeout);
+    fondo.remove();
+    actualizarMarcaLeida(p);
+  };
+  fondo.addEventListener("click", cerrar);
+
+  if (quieto) return;
+  const en = (ms, fn) => timers.push(setTimeout(() => { if (!cerrado) fn(); }, ms));
+  sonar("carga");
+  en(2000, () => {
+    sonar("impacto");
+    vibrar([30, 50, 30]);
+    const chispas = 14;
+    for (let i = 0; i < chispas; i++) {
+      const ang = (2 * Math.PI * i) / chispas, r = 150 + (i % 3) * 18;
+      const el = document.createElement("i");
+      el.style.cssText = `position:absolute;top:50%;left:50%;z-index:3;width:10px;height:10px;margin:-5px 0 0 -5px;border-radius:50%;pointer-events:none;background:${COLORES_ARCO[i % 7]};box-shadow:0 0 8px rgba(255,255,255,.7);animation:leida-chispa 1.1s ease-out both`;
+      el.style.setProperty("--dx", `${Math.cos(ang) * r}px`);
+      el.style.setProperty("--dy", `${Math.sin(ang) * r}px`);
+      marco.appendChild(el);
+      setTimeout(() => el.remove(), 1300);
+    }
+  });
+  en(3000, () => sonar("sello"));
+  en(9000, cerrar);
+}
+
+/* Después de la ceremonia (o si ya estaba leída) la carta lleva borde y brillo
+   arcoíris. Se aplica al frente abierto y a la carta de la grilla. */
+function actualizarMarcaLeida(p) {
+  document.querySelectorAll(`.carta[data-id="${p.id}"]`).forEach(c => c.classList.add("carta--leida"));
+  const frente = document.querySelector(".frente-caja");
+  if (frente && document.getElementById("detalle")?.dataset.personajeId === p.id) frente.classList.add("frente--leida");
+}
+
 function bloqueLecturaHTML(personaje, capitulo) {
   if (!lecturaActiva() || !preguntaDe(personaje.id, capitulo.id)) return "";
   if (capituloLeido(personaje.id, capitulo.id)) return `<p class="lectura-hecha">✓ Leído</p>`;
@@ -649,7 +739,10 @@ function responderLectura(contenedor, personaje, capituloId, indice) {
     sonar("correcto");
     contenedor.outerHTML = `<p class="lectura-hecha lectura-hecha--nueva">✓ ¡Leído!</p>`;
     actualizarProgresoLectura(personaje);
-    if (cartaLeida(personaje)) mostrarToast(`📖 Leíste toda la historia de ${personaje.nombre}`);
+    if (cartaLeida(personaje)) {
+      if (festejoLeidaPendiente(personaje)) ceremoniaCartaLeida(personaje);
+      else mostrarToast(`📖 Leíste toda la historia de ${personaje.nombre}`);
+    }
     return;
   }
   // Sin revelar la correcta: hay que volver al texto.
