@@ -1,15 +1,17 @@
-# Héroes y Dioses — Cartas de Mitología para Feli
+# Mundo de Mitos — Hub de Mitología
 
-Juego web de colección de cartas de héroes y dioses de la mitología griega, nórdica y romana.
-Sin backend, sin build, sin dependencias: HTML, CSS y JavaScript puros.
+Hub web offline de mini-juegos de mitología griega, nórdica y romana, pensado para una lectora fuerte que disfruta el desafío intelectual y entender el porqué de cada mito.
+
+Sin backend, sin build y sin dependencias de red en tiempo de ejecución: HTML, CSS y JavaScript puros.
 
 ## Cómo jugarlo
 
-Necesita servirse por HTTP (el `fetch` de `personajes.json` no funciona abriendo el
-archivo directo). Cualquiera de estas opciones sirve:
+En línea (GitHub Pages): https://willyesposito.github.io/JuegoMitosFeli/
+
+Para probarlo localmente (necesita servirse por HTTP porque los módulos cargan datos con `fetch`):
 
 ```bash
-# Opción 1: Python (viene instalado en casi cualquier máquina)
+# Opción 1: Python
 python3 -m http.server 8000
 # y abrir http://localhost:8000
 
@@ -17,55 +19,58 @@ python3 -m http.server 8000
 npx serve .
 ```
 
-O publicarlo en **GitHub Pages**: Settings → Pages → Deploy from a branch → rama
-principal, carpeta `/ (root)`. Queda online en `https://<usuario>.github.io/MundodeMitos/`
-y funciona offline después de la primera carga (tiene service worker).
+El juego funciona sin conexión después de la primera carga gracias al service worker (`sw.js`). El progreso se guarda solo en el navegador (`localStorage`, clave `feli-mitos-v2`, hasta 5 perfiles con migración automática desde `feli-cartas-v1`). Cada perfil elige su dificultad (`facil`, `normal`, `dificil`) al crearse y arranca en 0 cartas; desde **Opciones** se puede cargar manualmente el mazo inicial curado o reiniciar el perfil activo.
 
-## Cómo se juega
+## Módulos y contenido actual
 
-- La colección arranca con **3 cartas desbloqueadas**: Teseo, Heracles y Thor.
-- Las demás aparecen veladas (silueta con `???`).
-- Al tocar una carta velada, hay que responder una **pregunta sobre una carta que ya
-  está en la colección**. Respuesta correcta = carta nueva desbloqueada, para siempre.
-- Cada carta tiene su historia, sus dones, sus atributos y la sección **"¿Por qué?"**:
-  qué explicaba o enseñaba ese mito.
-- El progreso se guarda solo en el navegador (`localStorage`, key `feli-cartas-v1`).
-- El engranaje ⚙️ de abajo a la derecha abre el menú de opciones con el botón de
-  reinicio (para Willy, no para Feli 😄).
+El roster vigente tiene **85 personajes** (66 griega, 16 nórdica, 3 romana — 13 dorados, 37 plateados, 35 normales) y **206 capítulos** publicados, con sus versiones densas para partida Difícil (`capitulos_dificil.json`) y preguntas de comprensión (`preguntas_lectura.json`, también publicadas).
 
-## Cómo agregar un personaje nuevo
+| Módulo | Archivos principales | Datos | Función |
+|---|---|---|---|
+| **Hub** | `index.html`, `hub.css`, `hub.js` | `personajes.json`, `nucleo.js` | Portada, constelación de módulos, perfiles y opciones |
+| **Colección** | `coleccion.html`, `estilos.css`, `app.js` | `personajes.json`, `datos_ola1.json`, `capitulos_dificil.json`, `preguntas_lectura.json` | Galería por tier, carta de 3 caras (frente, dorso, capítulos) y sets latentes |
+| **Oráculo** | `oraculo.html`, `oraculo.css`, `oraculo.js` | `personajes.json` | Descubrimiento de cartas (fácil y difícil; 85 capítulos base) |
+| **El Cielo de los Mitos** | `cielo.html`, `cielo.css`, `cielo.js`, `motor-trazado.js`, `carrusel.js` | `constelaciones.json` | 10 constelaciones que encienden capítulos `cielo:` |
+| **El Mapa del Héroe** | `mapa.html`, `mapa.css`, `mapa.js`, `mapa-geo.js`, `motor-trazado.js`, `carrusel.js` | `viajes.json` | 12 viajes geográficos reales que encienden capítulos `mapa:` |
+| **Ordená el Mito** | `ordena.html`, `ordena.css`, `ordena.js` | `mitos_ordena.json` | 49 mitos secuenciables que encienden capítulos `ordena:` |
+| **Espejo de los Mundos** | `espejo.html`, `espejo.css`, `espejo.js` | `espejos.json` | 12 pares comparativos que encienden 24 capítulos `espejo:` |
 
-1. Agregar un objeto a `personajes.json` con la misma estructura que los existentes
-   (ver la ficha modelo en `spec_funcional.md`). Incluye la `pregunta` de desbloqueo.
-2. Si se quiere un dibujo propio, agregar una entrada en `ICONOS` dentro de
-   `iconos.js` y referenciarla en el campo `icono`. Si el icono no existe, la carta
-   muestra el comodín de misterio.
-3. Subir la constante `VERSION` en `sw.js` para que los navegadores actualicen la caché.
+**Archivos compartidos en raíz:** `nucleo.js` (estado, perfiles, dificultad, audio, registro de mitologías y textos Difícil), `iconos.js` (ilustraciones SVG por personaje), `iconos-ui.js` (glifos SVG chicos de UI), `sw.js` (caché offline) y `fonts/` (Cinzel local).
 
-**Antes de agregar contenido, leer las reglas de contenido en `CLAUDE.md`** (suavizado
-obligatorio, sección "¿Por qué?" obligatoria, registro cálido sin infantilizar).
+## Ilustraciones y respaldo visual
 
-## Archivos
+Regla única de imagen y proporción:
 
-| Archivo | Qué es |
-|---|---|
-| `index.html` | Estructura de la app (galería, detalle, modales) |
-| `estilos.css` | Estilos mobile-first de la Colección |
-| `app.js` | Lógica de la Colección: galería, filtros, búsqueda, desbloqueo, ceremonias |
-| `nucleo.js` | Estado y persistencia compartidos por todos los módulos (progreso, personajes, audio) |
-| `iconos.js` | Ilustraciones SVG generadas en código, una por personaje |
-| `personajes.json` | **Los datos.** Agregar héroes = editar solo este archivo |
-| `constelaciones.json` | Datos del módulo El Cielo de los Mitos (coordenadas, dificultad, qué capítulo enciende cada una) |
-| `cielo.html` / `cielo.css` / `cielo.js` | Módulo "El Cielo de los Mitos" (constelaciones). Todavía no está linkeado desde `index.html`: se construye y se deja listo, se publica cuando Willy lo decida (ver regla de despliegue en `CLAUDE.md`) |
-| `fonts/` | Cinzel (700/800) en `.woff2`, servida en forma local para no depender de red en runtime |
-| `sw.js` | Service worker para que funcione offline |
-| `CLAUDE.md` | Contexto del proyecto y reglas de contenido (no negociables) |
-| `roster_personajes.md` | Fichas heredadas (v1) de cada personaje |
-| `roster_personajes_v3.md` | Roster vigente: composición, tiers y estado de capítulos |
-| `spec_funcional.md` | Spec funcional del hub y los módulos de Ola 1 y 2 |
+- **Frente de carta abierta:** si el personaje tiene `imagen` en `personajes.json`, se muestra la ilustración raster `imagenes/<id>.jpg` en proporción **3:4** (entera, sin recorte agresivo). Si no tiene imagen, se muestra el respaldo SVG de `iconos.js` con el tratamiento de su mitología.
+- **Grilla de colección:** usa las miniaturas livianas `imagenes/mini/<id>.jpg` (~11 KB c/u) dentro del medallón; si una miniatura falla, cae automáticamente al SVG de `iconos.js`.
+- **Glifos de UI:** `iconos-ui.js` se reserva para íconos chicos repetidos (hub, atributos, mitologías, tiers, dificultad).
+- **Peso y formato:** las 85 ilustraciones y sus 85 miniaturas están en JPG (~23 MB en total) y se precargan en una lista aparte dentro de `sw.js` para funcionar offline sin bloquear el shell si una imagen falla. Para cambiar una imagen existente o aprobar una variante, consultar primero `Documentacion/seguimiento_personajes.md`.
 
-## Roadmap (post-MVP, no construido)
+## Validación antes de hacer push
 
-- Fase 2: modo duelo tipo Top Trumps (los atributos ya están en el JSON).
-- Fase 3: modo historia / elegí-tu-camino.
-- Fase 4: editor de cartas para que Feli cree sus propios héroes.
+```bash
+python3 herramientas/validar_repo.py
+```
+
+Verifica que todos los `.json` de la raíz sean válidos, que cada personaje tenga su imagen y miniatura en disco y su entrada en `iconos.js`, que los capítulos no tengan anclas rotas, que `preguntas_lectura.json` y `capitulos_dificil.json` cubran los 206 capítulos, que los HTML no apunten a URLs viejas y que `sw.js` contemple todos los archivos en raíz e `imagenes/`.
+
+También se pueden correr los tests existentes de herramientas de producción visual:
+
+```bash
+python3 -m unittest discover -s herramientas -p 'test_*.py'
+```
+
+Al publicar un cambio real en archivos de runtime (HTML, CSS, JS, JSON o imágenes), subir `VERSION` en `sw.js` para que los navegadores actualicen la caché offline.
+
+## Qué archivo manda (guía para personas y asistentes)
+
+Si abrís este repositorio con Claude, Gemini, Antigravity u otro asistente, seguí este orden de autoridad para no mezclar reglas viejas con vigentes:
+
+1. **`AGENTS.md` y `CLAUDE.md`** — Guardrails operativos no negociables: privacidad (sin datos personales en el repo público), suavizado de contenido, estado `"borrador"` para contenido nuevo, stack Vanilla JS y flujo de deploy.
+2. **`MEMORY.md`** — Preferencias de trabajo, reglas de negocio aprendidas y correcciones vigentes. Leer al inicio de cada sesión.
+3. **`ROADMAP.md`** — Estado vivo por ola, módulos en producción, deuda de contenido e ideas abiertas (por ejemplo, expansión a nuevas mitologías).
+4. **`Documentacion/olas_y_fuentes_de_capitulos.md`** — Contrato mecánico y presupuesto de capítulos. Prevalece sobre resúmenes.
+5. **`Documentacion/seguimiento_personajes.md` y `Documentacion/estilo_visual_aprobado.md`** — Estado central de las 85 imágenes, aprobaciones documentadas y calibración visual vigente.
+6. **`Documentacion/spec_funcional.md` y `Documentacion/roster_personajes_v3.md`** — Especificación funcional de módulos y composición del roster.
+7. **`Produccion/`** — Órdenes precompiladas de generación de imágenes y lotes históricos de propuestas.
+8. **`Archivos anteriores/`** — Material superado. **No partir de estos archivos para tomar decisiones.**

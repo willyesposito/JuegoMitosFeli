@@ -4,8 +4,8 @@
    grilla, detalle de carta, sets temáticos y ceremonias de material. El
    descubrimiento (Oráculo, ambos modos) vive en oraculo.html/oraculo.js. */
 
-const NOMBRE_MITO = { griega: "Griega", nordica: "Nórdica", romana: "Romana" };
-const NOMBRE_MITO_CORTO = { griega: "GRIEGA", nordica: "NÓRDICA", romana: "ROMANA" };
+const NOMBRE_MITO = Object.fromEntries(MITOLOGIAS.map(m => [m.id, m.nombre]));
+const NOMBRE_MITO_CORTO = Object.fromEntries(MITOLOGIAS.map(m => [m.id, m.corto]));
 const ATRIBUTOS = [
   { clave: "fuerza",    icono: "fuerza",    nombre: "Fuerza" },
   { clave: "astucia",   icono: "astucia",   nombre: "Astucia" },
@@ -119,11 +119,7 @@ function sembrarEstrellas() {
 
 /* Una barra por mitología (pedido de Hidalgo2): cada cultura muestra su propio
    progreso en vez de un único total general. */
-const MITOS_CONTADOR = [
-  { id: "griega",  icono: "griega",  nombre: "Griega" },
-  { id: "nordica", icono: "nordica", nombre: "Nórdica" },
-  { id: "romana",  icono: "romana",  nombre: "Romana" }
-];
+const MITOS_CONTADOR = MITOLOGIAS.map(m => ({ id: m.id, icono: m.id, nombre: m.nombre }));
 
 function renderContador() {
   const contador = document.getElementById("contador");
@@ -328,11 +324,12 @@ let caraDetalle = "frente";
 /* Identidad visual de cada mitología en la carta sin imagen: ornamento, acento
    y línea. La textura de fondo la sigue poniendo estilos.css (.mito-*).
    El acento romano no venía del repo: se derivó de los colorCarta romanos. */
-const MITO_VISUAL = {
-  griega:  { acento: "#ffd867", suave: "rgba(255, 236, 170, .9)",  linea: "rgba(255, 216, 103, .45)", ornamento: "greca" },
-  nordica: { acento: "#d6ecff", suave: "rgba(214, 236, 255, .92)", linea: "rgba(214, 236, 255, .45)", ornamento: "nudo" },
-  romana:  { acento: "#e8a884", suave: "rgba(232, 168, 132, .92)", linea: "rgba(232, 168, 132, .45)", ornamento: "laurel" }
-};
+const MITO_VISUAL = Object.fromEntries(MITOLOGIAS.map(m => [m.id, {
+  acento: m.acento,
+  suave: m.suave,
+  linea: m.linea,
+  ornamento: m.ornamento
+}]));
 
 /* Bandas ornamentales, dibujadas en SVG para que escalen y se recoloreen.
    Griega: greca. Nórdica: entrelazado. Romana: laurel. */
@@ -394,7 +391,10 @@ function clasesMaterial(p, completa) {
 function pintarMarcoDetalle(p, completa, cara) {
   const cartaDetalle = document.getElementById("detalle-carta");
   const material = clasesMaterial(p, completa);
-  cartaDetalle.classList.remove("tier-plateada", "tier-dorada", "mito-griega", "mito-nordica", "mito-romana",
+  for (const c of [...cartaDetalle.classList]) {
+    if (c.startsWith("mito-")) cartaDetalle.classList.remove(c);
+  }
+  cartaDetalle.classList.remove("tier-plateada", "tier-dorada",
                                 "cara--frente", "cara--dorso", "cara--capitulos");
   cartaDetalle.classList.add("cara--" + cara);
   cartaDetalle.classList.add("mito-" + p.mitologia);
@@ -1322,6 +1322,14 @@ function configurarMenusControles() {
 
 function configurarControles() {
   configurarMenusControles();
+
+  const panelFiltro = document.getElementById("panel-filtro");
+  if (panelFiltro && !panelFiltro.querySelector('.chip[data-filtro]:not([data-filtro="todas"])')) {
+    const chipsMito = MITOLOGIAS.map(m =>
+      `<button class="chip" data-filtro="${m.id}">${iconoUI(m.id, "icono-ui--inline")} ${m.nombre}</button>`
+    ).join("");
+    panelFiltro.insertAdjacentHTML("beforeend", chipsMito);
+  }
 
   document.querySelectorAll(".chip[data-filtro]").forEach(chip => {
     chip.addEventListener("click", () => {

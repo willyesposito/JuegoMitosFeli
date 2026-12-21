@@ -1,0 +1,251 @@
+#!/usr/bin/env python3
+"""Valida integridad del repositorio Mundo de Mitos antes de hacer push.
+
+Chequea, sin dependencias externas:
+1. Que todos los .json de la raíz sean válidos.
+2. Que personajes.json tenga IDs únicos, tiers válidos, mitologías declaradas
+   en nucleo.js, íconos en iconos.js e ilustraciones/miniaturas existentes.
+3. Que ningún capítulo publicado tenga un ancla rota (cielo:, mapa:, ordena:,
+   espejo:, vinculo:).
+4. Que preguntas_lectura.json y capitulos_dificil.json cubran los capítulos.
+5. Que sw.js incluya todos los archivos de runtime en raíz y todas las
+   imágenes en imagenes/ (incluyendo miniaturas y subcarpetas), sin rutas rotas.
+6. Que los HTML de la raíz no conserven la URL vieja /MundodeMitos/.
+"""
+
+from __future__ import annotations
+
+import json
+import re
+import sys
+from pathlib import Path
+
+RAIZ = Path(__file__).resolve().parent.parent
+TIERS_VALIDOS = {"dorado", "plateado", "normal"}
+EXTENSIONES_RUNTIME = {".html", ".css", ".js", ".json"}
+EXTENSIONES_IMAGEN = {".jpg", ".jpeg", ".png", ".webp", ".svg", ".gif"}
+ARCHIVOS_EXCLUIDOS_SW = {"sw.js"}
+
+
+def extraer_lista_js(texto: str, nombre: str) -> list[str]:
+    m = re.search(rf"const\s+{nombre}\s*=\s*\[(.*?)\];", texto, re.S)
+    if not m:
+        raise ValueError(f"No se encontró `const {nombre} = [...]` en sw.js")
+    return re.findall(r'"([^"]+)"', m.group(1))
+
+
+def extraer_claves_iconos(ruta: Path) -> set[str]:
+    texto = ruta.read_text(encoding="utf-8")
+    m = re.search(r"const\s+ICONOS\s*=\s*\{(.*?)\n\};", texto, re.S)
+    if not m:
+        return set()
+    return set(re.findall(r"^\s{2}([a-zA-Z0-9_]+)\s*:", m.group(1), re.M))
+
+
+def extraer_mitologias_nucleo(ruta: Path) -> set[str]:
+    texto = ruta.read_text(encoding="utf-8")
+    m = re.search(r"const\s+MITOLOGIAS\s*=\s*\[(.*?)\];", texto, re.S)
+    if not m:
+        return set()
+    return set(re.findall(r'\bid\s*:\s*"([^"]+)"', m.group(1)))
+
+
+def validar() -> tuple[list[str], list[str]]:
+    errores: list[str] = []
+    avisos: list[str] = []
+
+    # 1. Validar todos los JSON de la raíz
+    datos_json: dict[str, object] = {}
+    for archivo in sorted(RAIZ.glob("*.json")):
+        try:
+            datos_json[archivo.name] = json.loads(archivo.read_text(encoding="utf-8"))
+        except json.JSONDecodeError as exc:
+            errores.append(f"JSON inválido: {archivo.name} ({exc})")
+
+    if "personajes.json" not in datos_json:
+        errores.append("Falta personajes.json en la raíz")
+        return errores, avisos
+
+    personajes = datos_json["personajes.json"]
+    if not isinstance(personajes, list):
+        errores.append("personajes.json debe ser una lista")
+        return errores, avisos
+
+    # Catálogos de anclas
+    constelaciones = {
+        c["id"] for c in (datos_json.get("constelaciones.json") or [])
+        if isinstance(c, dict) and "id" in c
+    }
+    viajes = {
+        v["id"] for v in (datos_json.get("viajes.json") or [])
+        if isinstance(v, dict) and "id" in v
+    }
+    mitos_ordena = {
+        m["id"] for m in (datos_json.get("mitos_ordena.json") or [])
+        if isinstance(m, dict) and "id" in m
+    }
+    pares_espejo: set[tuple[str, str]] = set()
+    for e in (datos_json.get("espejos.json") or []):
+        if isinstance(e, dict) and "griego" in e and "nordico" in e:
+            pares_espejo.add((e["griego"], e["nordico"]))
+            pares_espejo.add((e["nordico"], e["griego"]))
+
+    iconos_disponibles = extraer_claves_iconos(RAIZ / "iconos.js")
+    if not iconos_disponibles:
+        avisos.append("No se pudieron extraer claves de ICONOS en iconos.js")
+
+    mitologias_nucleo = extraer_mitologias_nucleo(RAIZ / "nucleo.js")
+
+    # 2. Validar personajes.json
+    ids_vistos: set[str] = set()
+    capitulos_por_clave: set[str] = set()
+    for p in personajes:
+        if not isinstance(p, dict) or "id" not in p:
+            errores.append("Entrada inválida en personajes.json sin campo `id`")
+            continue
+        pid = p["id"]
+        if pid in ids_vistos:
+            errores.append(f"ID duplicado en personajes.json: {pid}")
+        ids_vistos.add(pid)
+
+        tier = p.get("tier")
+        if tier not in TIERS_VALIDOS:
+            errores.append(f"{pid}: tier inválido `{tier}`")
+
+        mito = p.get("mitologia")
+        if mitologias_nucleo and mito not in mitologias_nucleo:
+            errores.append(f"{pid}: mitología `{mito}` no declarada en MITOLOGIAS de nucleo.js")
+
+        icono = p.get("icono")
+        if iconos_disponibles and icono not in iconos_disponibles:
+            errores.append(f"{pid}: ícono `{icono}` no existe en iconos.js")
+
+        imagen = p.get("imagen")
+        if imagen:
+            if not (RAIZ / imagen).is_file():
+                errores.append(f"{pid}: falta imagen `{imagen}`")
+            mini = RAIZ / "imagenes" / "mini" / f"{pid}.jpg"
+            if not mini.is_file():
+                errores.append(f"{pid}: falta miniatura `imagenes/mini/{pid}.jpg`")
+        else:
+            avisos.append(f"{pid}: sin imagen raster (usa fallback SVG de iconos.js)")
+
+        for cap in p.get("capitulos", []):
+            cid = cap.get("id")
+            if cid:
+                capitulos_por_clave.add(f"{pid}|{cid}")
+
+    # 3. Validar anclas de capítulos
+    for p in personajes:
+        if not isinstance(p, dict) or "id" not in p:
+            continue
+        pid = p["id"]
+        for cap in p.get("capitulos", []):
+            fuente = cap.get("fuente", "")
+            cid = cap.get("id", "?")
+            if ":" not in fuente:
+                if fuente != "descubrimiento":
+                    errores.append(f"{pid}|{cid}: fuente desconocida `{fuente}`")
+                continue
+            modulo, destino = fuente.split(":", 1)
+            if modulo == "cielo" and destino not in constelaciones:
+                errores.append(f"{pid}|{cid}: ancla `cielo:{destino}` no existe en constelaciones.json")
+            elif modulo == "mapa" and destino not in viajes:
+                errores.append(f"{pid}|{cid}: ancla `mapa:{destino}` no existe en viajes.json")
+            elif modulo == "ordena" and destino not in mitos_ordena:
+                errores.append(f"{pid}|{cid}: ancla `ordena:{destino}` no existe en mitos_ordena.json")
+            elif modulo == "vinculo" and destino not in ids_vistos:
+                errores.append(f"{pid}|{cid}: ancla `vinculo:{destino}` no existe en personajes.json")
+            elif modulo == "espejo":
+                if destino not in ids_vistos:
+                    errores.append(f"{pid}|{cid}: ancla `espejo:{destino}` no existe en personajes.json")
+                elif (pid, destino) not in pares_espejo:
+                    errores.append(f"{pid}|{cid}: par espejo ({pid}, {destino}) no existe en espejos.json")
+
+    # 4. Validar cobertura de preguntas_lectura.json y capitulos_dificil.json
+    if "capitulos_dificil.json" in datos_json and isinstance(datos_json["capitulos_dificil.json"], dict):
+        dificil_keys = set(datos_json["capitulos_dificil.json"].keys())
+        faltan = sorted(capitulos_por_clave - dificil_keys)
+        sobran = sorted(dificil_keys - capitulos_por_clave)
+        if faltan:
+            errores.append(f"capitulos_dificil.json: faltan {len(faltan)} capítulos ({faltan[:5]})")
+        if sobran:
+            avisos.append(f"capitulos_dificil.json: {len(sobran)} claves sin capítulo ({sobran[:5]})")
+
+    if "preguntas_lectura.json" in datos_json and isinstance(datos_json["preguntas_lectura.json"], list):
+        preg_keys = set()
+        for q in datos_json["preguntas_lectura.json"]:
+            if isinstance(q, dict):
+                clave = f"{q.get('personaje')}|{q.get('capitulo')}"
+                if clave in preg_keys:
+                    errores.append(f"preguntas_lectura.json: pregunta duplicada para {clave}")
+                preg_keys.add(clave)
+        faltan = sorted(capitulos_por_clave - preg_keys)
+        sobran = sorted(preg_keys - capitulos_por_clave)
+        if faltan:
+            errores.append(f"preguntas_lectura.json: faltan {len(faltan)} capítulos ({faltan[:5]})")
+        if sobran:
+            avisos.append(f"preguntas_lectura.json: {len(sobran)} preguntas huérfanas ({sobran[:5]})")
+
+    # 5. Validar sw.js
+    sw_texto = (RAIZ / "sw.js").read_text(encoding="utf-8")
+    try:
+        sw_archivos = set(extraer_lista_js(sw_texto, "ARCHIVOS"))
+        sw_imagenes = set(extraer_lista_js(sw_texto, "IMAGENES"))
+    except ValueError as exc:
+        errores.append(str(exc))
+        sw_archivos, sw_imagenes = set(), set()
+
+    for entry in sorted(sw_archivos):
+        if entry == "./":
+            continue
+        if not (RAIZ / entry).is_file():
+            errores.append(f"sw.js ARCHIVOS apunta a ruta inexistente: {entry}")
+
+    for entry in sorted(sw_imagenes):
+        if not (RAIZ / entry).is_file():
+            errores.append(f"sw.js IMAGENES apunta a ruta inexistente: {entry}")
+
+    archivos_runtime_raiz = {
+        p.name for p in RAIZ.iterdir()
+        if p.is_file() and p.suffix in EXTENSIONES_RUNTIME and p.name not in ARCHIVOS_EXCLUIDOS_SW
+    }
+    faltan_sw = sorted(archivos_runtime_raiz - sw_archivos)
+    for f in faltan_sw:
+        errores.append(f"Archivo en raíz no listado en sw.js ARCHIVOS: {f}")
+
+    imagenes_disco = {
+        p.relative_to(RAIZ).as_posix()
+        for p in (RAIZ / "imagenes").rglob("*")
+        if p.is_file() and p.suffix.lower() in EXTENSIONES_IMAGEN
+    }
+    faltan_img_sw = sorted(imagenes_disco - sw_imagenes)
+    for img in faltan_img_sw:
+        errores.append(f"Imagen en disco no listada en sw.js IMAGENES: {img}")
+
+    # 6. Validar URLs viejas en HTML de raíz
+    for html in sorted(RAIZ.glob("*.html")):
+        contenido = html.read_text(encoding="utf-8")
+        if "MundodeMitos" in contenido:
+            errores.append(f"{html.name}: contiene URL vieja `MundodeMitos`")
+
+    return errores, avisos
+
+
+def main() -> int:
+    errores, avisos = validar()
+    if avisos:
+        print("Avisos:")
+        for a in avisos:
+            print(f"  - {a}")
+    if errores:
+        print(f"ERRORES ({len(errores)}):")
+        for e in errores:
+            print(f"  - {e}")
+        return 1
+    print("OK: validación completa sin errores.")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
