@@ -94,7 +94,7 @@ let estado = null;  // atajo: datos.perfiles[datos.perfilActivo]
 function perfilNuevo(nombre, dificultad) {
   const global = { descubiertos: [], capitulos: {}, completas: [], logros: [] };
   return {
-    nombre: nombre || "Feli",
+    nombre: nombre || "Jugadora",
     dificultad: DIFICULTADES.includes(dificultad) ? dificultad : "normal",
     creado: new Date().toISOString().slice(0, 10),
     global,
@@ -139,6 +139,8 @@ function normalizarPerfil(p) {
   if (p.mapa && Array.isArray(p.mapa.completados)) base.mapa = p.mapa;
   if (p.ordena && Array.isArray(p.ordena.completados)) base.ordena = p.ordena;
   if (p.espejo && Array.isArray(p.espejo.completados)) base.espejo = p.espejo;
+  // Preguntas de lectura de la partida difícil (app.js, estadoLectura()).
+  if (p.lectura && Array.isArray(p.lectura.leidos)) base.lectura = p.lectura;
   for (const id of base.global.descubiertos) {
     if (!base.global.capitulos[id]) base.global.capitulos[id] = ["base"];
   }
@@ -232,7 +234,7 @@ function cargarEstado() {
   } catch (e) { /* estado corrupto: se sigue con la migración o un perfil nuevo */ }
 
   // Migración obligatoria desde feli-cartas-v1 (CLAUDE.md): el progreso viejo
-  // se convierte en el primer perfil. Feli no pierde nada.
+  // se convierte en el primer perfil. La jugadora no pierde nada.
   if (!datos) {
     try {
       const viejo = localStorage.getItem(CLAVE_VIEJA_V1);
@@ -242,7 +244,7 @@ function cargarEstado() {
           datos = {
             perfilActivo: 0,
             perfiles: [normalizarPerfil({
-              nombre: "Feli",
+              nombre: "Jugadora",
               global: {
                 descubiertos: v1.desbloqueadas,
                 capitulos: v1.capitulosEncendidos && typeof v1.capitulosEncendidos === "object" ? v1.capitulosEncendidos : {},
@@ -256,7 +258,7 @@ function cargarEstado() {
     } catch (e) { /* v1 corrupto: perfil nuevo */ }
   }
 
-  if (!datos) datos = { perfilActivo: 0, perfiles: [perfilNuevo("Feli")] };
+  if (!datos) datos = { perfilActivo: 0, perfiles: [perfilNuevo("Jugadora")] };
   estado = datos.perfiles[datos.perfilActivo];
   aplicarTextosDificil();
 

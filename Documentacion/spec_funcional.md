@@ -73,6 +73,10 @@ El álbum. Muestra, filtra (Todas / Griega / Nórdica / Romana — confirmado, 3
 - Vitrina de sets revelados (ver punto 6).
 - Contador de historias completas junto al de descubiertas.
 
+### Preguntas de lectura (partida difícil)
+
+En partida difícil, cada capítulo encendido cierra con "¿Lo leíste? Respondé una pregunta": una pregunta de opción múltiple que se contesta con el texto de ese capítulo (`preguntas_lectura.json`). Acertar marca el capítulo como leído; el encabezado de la historia cuenta los leídos y la carta con todos sus capítulos ganados leídos lleva 📖 en la grilla. Errar no revela la correcta ni castiga: la pregunta se cierra con una invitación a releer y vuelve la próxima vez que se abre la historia. Las opciones se mezclan en cada intento. Fácil y Normal no muestran preguntas.
+
 ## 3. Módulo Oráculo de Delfos (descubrimiento)
 
 Dos modos, elegibles con un toggle claro al entrar.

@@ -1610,3 +1610,60 @@ details.capitulo--encendido[open] .capitulo-chevron { transform: rotate(-135deg)
 .frente-caja .esquina-tr { top: 10px; right: 10px; border-top-width: 2px; border-right-width: 2px; }
 .frente-caja .esquina-bl { bottom: 10px; left: 10px; border-bottom-width: 2px; border-left-width: 2px; }
 .frente-caja .esquina-br { bottom: 10px; right: 10px; border-bottom-width: 2px; border-right-width: 2px; }
+
+/* ---------- Preguntas de lectura (partida difícil) ---------- */
+.lectura { margin-top: 14px; }
+
+.lectura-boton {
+  width: 100%;
+  min-height: 48px;
+  border: 1.5px solid rgba(255, 216, 103, .55);
+  border-radius: 14px;
+  background: rgba(255, 216, 103, .12);
+  color: var(--texto);
+  font: inherit;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.lectura-pregunta { margin: 0 0 10px; font-weight: 800; line-height: 1.4; }
+
+.lectura-opciones { display: flex; flex-direction: column; gap: 8px; }
+
+.lectura-opcion {
+  min-height: 46px;
+  padding: 10px 14px;
+  border: 1px solid rgba(255, 255, 255, .28);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, .1);
+  color: var(--texto);
+  font: inherit;
+  font-size: 14px;
+  text-align: left;
+}
+
+.lectura-hecha {
+  margin: 14px 0 0;
+  font-weight: 800;
+  color: #ffd867;
+}
+
+.lectura-hecha--nueva { animation: aparece-lectura .5s ease-out both; }
+
+.lectura-releer {
+  margin: 14px 0 0;
+  font-size: 13.5px;
+  line-height: 1.45;
+  opacity: .85;
+}
+
+.marca-leida {
+  position: absolute;
+  top: 6px;
+  left: 6px;
+  font-size: 14px;
+  line-height: 1;
+  filter: drop-shadow(0 1px 2px rgba(0, 0, 0, .5));
+}
+
+@keyframes aparece-lectura { from { opacity: 0; transform: scale(.9); } to { opacity: 1; transform: none; } }

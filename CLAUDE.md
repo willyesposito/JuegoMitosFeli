@@ -90,7 +90,8 @@ Campos base: `id`, `nombre`, `mitologia`, `titulo`, `dones`, `historia`, `porque
 - **Capítulos por tier:** dorado piso 3 sin techo; plateado 2-4; normal 1-3. Un personaje no está terminado hasta cubrir su piso. Los contadores publicados no se recalculan hacia abajo.
 - `tags_secretos`: clasificadores latentes para sets temáticos. Nunca se muestran como texto plano.
 - `pistas_deduccion`: 3 strings, de lo amplio a lo singular (Oráculo difícil).
-- `preguntas`: pregunta guardián de la consulta dorada.
+- `preguntas`: pregunta guardián de la consulta dorada. La correcta se guarda en `correcta`; el Oráculo mezcla las opciones al mostrarlas.
+- Preguntas de lectura (otro archivo, `preguntas_lectura.json`): una por capítulo, `{ personaje, capitulo, texto, opciones, correcta, estado }`. Solo partida difícil, en la cara de capítulos de la Colección. Tienen que poder contestarse con el texto del propio capítulo, sin saber nada de afuera.
 - `constelacion`, `espejo`: ids opcionales de vínculo con módulos.
 
 ---
@@ -109,7 +110,7 @@ Cuando diseñes o documentes un módulo nuevo, usá esta estructura en `ROADMAP.
 
 ## 6. Mapa de Archivos
 
-**Código y datos (raíz):** `index.html`/`app.js`/`estilos.css` (Colección) · `nucleo.js` (estado y persistencia compartidos, key `feli-mitos-v2`, 5 perfiles) · `cielo.*`, `mapa.*`, `ordena.*`, `espejo.*`, `oraculo.*`, `hub.js` (módulos) · `motor-trazado.js` (motor SVG desacoplado, lo usan Cielo y Mapa) · `personajes.json`, `capitulos_dificil.json` (textos densos de capítulos, solo partida Difícil), `constelaciones.json`, `espejos.json`, `viajes.json`, `mitos_ordena.json`, `datos_ola1.json` · `iconos.js` · `sw.js` · `fonts/`.
+**Código y datos (raíz):** `index.html`/`app.js`/`estilos.css` (Colección) · `nucleo.js` (estado y persistencia compartidos, key `feli-mitos-v2`, 5 perfiles) · `cielo.*`, `mapa.*`, `ordena.*`, `espejo.*`, `oraculo.*`, `hub.js` (módulos) · `motor-trazado.js` (motor SVG desacoplado, lo usan Cielo y Mapa) · `personajes.json`, `capitulos_dificil.json` (textos densos de capítulos, solo partida Difícil), `preguntas_lectura.json`, `constelaciones.json`, `espejos.json`, `viajes.json`, `mitos_ordena.json`, `datos_ola1.json` · `iconos.js` · `sw.js` · `fonts/`.
 
 **Documentación:**
 
