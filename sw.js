@@ -15,6 +15,7 @@ const ARCHIVOS = [
   "iconos-ui.js",
   "personajes.json",
   "preguntas_lectura.json",
+  "capitulos_dificil.json",
   "datos_ola1.json",
   "oraculo.html",
   "oraculo.css",

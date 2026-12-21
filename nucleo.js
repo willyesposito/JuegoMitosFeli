@@ -174,6 +174,7 @@ function cambiarPerfil(indice) {
   if (indice < 0 || indice >= datos.perfiles.length) return false;
   datos.perfilActivo = indice;
   estado = datos.perfiles[indice];
+  aplicarTextosDificil();
   guardarEstado();
   return true;
 }
@@ -259,6 +260,7 @@ function cargarEstado() {
 
   if (!datos) datos = { perfilActivo: 0, perfiles: [perfilNuevo("Jugadora")] };
   estado = datos.perfiles[datos.perfilActivo];
+  aplicarTextosDificil();
 
   guardarEstado();
   // La key vieja se borra recién después de guardar la nueva con éxito.
@@ -283,7 +285,38 @@ async function cargarPersonajes() {
   const todos = await respuesta.json();
   personajes = todos.filter(p => (p.capitulos || []).some(c => c.estado === "publicado"));
   cargarSuperPorques();
+  await cargarTextosDificil();
   return personajes;
+}
+
+/* Textos más densos para la partida Difícil. Viven aparte, en
+   capitulos_dificil.json (clave "personaje|capitulo" con titulo, texto y
+   porque), para que Fácil y Normal sigan leyendo personajes.json tal cual.
+   aplicarTextosDificil() cambia en el lugar los campos del capítulo según la
+   dificultad del perfil activo; así ningún módulo necesita saber que existen
+   dos versiones. Si el archivo falta, todos leen el texto de siempre. */
+let textosDificil = {};
+
+async function cargarTextosDificil() {
+  try {
+    const r = await fetch("capitulos_dificil.json");
+    textosDificil = await r.json();
+  } catch (e) { textosDificil = {}; }
+  aplicarTextosDificil();
+}
+
+function aplicarTextosDificil() {
+  if (!estado || !personajes.length) return; // se vuelve a llamar desde cargarEstado
+  const dificil = dificultadActual() === "dificil";
+  for (const p of personajes) {
+    for (const c of p.capitulos || []) {
+      if (!c._base) c._base = { titulo: c.titulo, texto: c.texto, porque: c.porque };
+      const nuevo = dificil ? textosDificil[`${p.id}|${c.id}`] : null;
+      c.titulo = nuevo && nuevo.titulo ? nuevo.titulo : c._base.titulo;
+      c.texto = nuevo && nuevo.texto ? nuevo.texto.replace(/\n\n/g, "<br><br>") : c._base.texto;
+      c.porque = nuevo && nuevo.porque ? nuevo.porque : c._base.porque;
+    }
+  }
 }
 
 /* Los Súper ¿Por qué? de los sets viven en datos_ola1.json para no inflar
