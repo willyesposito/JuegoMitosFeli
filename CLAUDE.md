@@ -109,7 +109,7 @@ Cuando diseñes o documentes un módulo nuevo, usá esta estructura en `ROADMAP.
 
 ## 6. Mapa de Archivos
 
-**Código y datos (raíz):** `index.html`/`app.js`/`estilos.css` (Colección) · `nucleo.js` (estado y persistencia compartidos, key `feli-mitos-v2`, 5 perfiles) · `cielo.*`, `mapa.*`, `ordena.*`, `espejo.*`, `oraculo.*`, `hub.js` (módulos) · `motor-trazado.js` (motor SVG desacoplado, lo usan Cielo y Mapa) · `personajes.json`, `constelaciones.json`, `espejos.json`, `viajes.json`, `mitos_ordena.json`, `datos_ola1.json` · `iconos.js` · `sw.js` · `fonts/`.
+**Código y datos (raíz):** `index.html`/`app.js`/`estilos.css` (Colección) · `nucleo.js` (estado y persistencia compartidos, key `feli-mitos-v2`, 5 perfiles) · `cielo.*`, `mapa.*`, `ordena.*`, `espejo.*`, `oraculo.*`, `hub.js` (módulos) · `motor-trazado.js` (motor SVG desacoplado, lo usan Cielo y Mapa) · `personajes.json`, `capitulos_dificil.json` (textos densos de capítulos, solo partida Difícil), `constelaciones.json`, `espejos.json`, `viajes.json`, `mitos_ordena.json`, `datos_ola1.json` · `iconos.js` · `sw.js` · `fonts/`.
 
 **Documentación:**
 
