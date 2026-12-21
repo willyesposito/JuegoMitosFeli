@@ -1,7 +1,7 @@
 /* Service worker: deja el juego disponible offline una vez cargado.
    Al cambiar cualquier archivo, subir la versión para que se actualice la caché. */
 
-const VERSION = "feli-mitos-v3.8.3";
+const VERSION = "feli-mitos-v3.8.4";
 const ARCHIVOS = [
   "./",
   "index.html",
@@ -15,6 +15,7 @@ const ARCHIVOS = [
   "iconos-ui.js",
   "personajes.json",
   "preguntas_lectura.json",
+  "galeria_obras.json",
   "capitulos_dificil.json",
   "datos_ola1.json",
   "oraculo.html",
@@ -49,6 +50,8 @@ const ARCHIVOS = [
 // igual queda disponible sin conexión y esa carta se reintenta en la próxima
 // apertura con internet.
 const IMAGENES = [
+  "imagenes/galeria/medusa-1.jpg",
+  "imagenes/galeria/medusa-2.jpg",
   "imagenes/afrodita.jpg",
   "imagenes/agamenon.jpg",
   "imagenes/andromeda.jpg",

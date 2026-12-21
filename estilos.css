@@ -1767,3 +1767,38 @@ details.capitulo--encendido[open] .capitulo-chevron { transform: rotate(-135deg)
   .leida-barrido, .leida-flash, .leida-rayos { display: none; }
 }
 .frente-caja .holo--leida { z-index: 2; }
+
+/* ============ Galería "Cómo lo imaginaron otros" ============ */
+.boton-galeria { gap: 8px; min-height: 44px; padding: 8px 16px; font-size: .92rem; border-color: rgba(199, 125, 255, .6); background: rgba(199, 125, 255, .14); color: var(--texto); }
+.leida-galeria {
+  min-height: 48px; padding: 0 22px; border-radius: 999px; cursor: pointer;
+  border: 1px solid rgba(255,255,255,.4); background: rgba(255,255,255,.1); color: var(--texto);
+  font: 700 15px ui-rounded, "Segoe UI", system-ui, sans-serif;
+  animation: leida-aparece .5s ease-out 3.3s backwards;
+}
+.galeria-obras {
+  position: fixed; inset: 0; z-index: 420; display: flex; flex-direction: column;
+  background: radial-gradient(circle at 50% 20%, #2c2260 0%, #191142 60%, #120d33 100%);
+}
+.galeria-obras-barra { display: flex; align-items: center; justify-content: space-between; padding: 14px 16px 8px; }
+.galeria-obras-barra p { margin: 0; font-family: "Cinzel", serif; font-weight: 800; font-size: 17px; }
+.galeria-obras-cerrar {
+  width: 44px; height: 44px; border-radius: 50%; border: 1px solid rgba(255,255,255,.3);
+  background: rgba(255,255,255,.1); color: var(--texto); font-size: 18px;
+}
+.galeria-obras-lista {
+  flex: 1; min-height: 0; display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none;
+}
+.galeria-obras-lista::-webkit-scrollbar { display: none; }
+.galeria-obra {
+  flex: 0 0 100%; scroll-snap-align: center; margin: 0; padding: 8px 18px 12px;
+  display: flex; flex-direction: column; align-items: center; gap: 12px; min-height: 0;
+}
+.galeria-obra img {
+  flex: 1; min-height: 0; max-width: 100%; object-fit: contain; border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(0,0,0,.5); background: #fff;
+}
+.galeria-obra figcaption { display: flex; flex-direction: column; gap: 3px; text-align: center; max-width: 420px; }
+.galeria-obra figcaption span { opacity: .85; font-size: 14px; }
+.galeria-obra figcaption small { opacity: .65; font-size: 12px; line-height: 1.4; }
+.galeria-obras-pista { margin: 0; padding: 0 0 14px; text-align: center; font-size: 13px; opacity: .7; }
