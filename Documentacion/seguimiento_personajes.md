@@ -14,7 +14,7 @@ Este es el punto de entrada para retomar la producción visual en un chat nuevo.
 
 10 imágenes entregadas para cargar junto con los personajes. No se registra aprobación estética. No se ven en el juego hasta que se publiquen.
 
-Diferencias entre carta y dibujo a resolver antes de publicar: Isis no tiene el trono en la cabeza y Maat no tiene alas ni balanza.
+Isis y Maat se reemplazaron el mismo día por versiones que coinciden con la carta (trono; alas y balanza).
 
 | Personaje (ID) | Imagen integrada | Estado de aprobación |
 |---|---|---|
