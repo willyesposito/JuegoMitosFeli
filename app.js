@@ -503,6 +503,7 @@ function caraFrenteHTML(p, completa) {
       ${chipsIdentidad(p)}
       <div class="frente-espaciador"></div>
       <div class="frente-progreso">${progresoHistoria(p)}</div>
+      ${obrasDe(p).length ? `<button class="boton-cara boton-galeria" data-accion="galeria">🎨<span>Cómo lo imaginaron otros</span></button>` : ""}
       ${botonCara("dorso", "Dar vuelta la carta", ICONO_GIRAR)}
     </div>`;
 }
@@ -584,6 +585,55 @@ async function cargarPreguntasLectura() {
   } catch (e) { preguntasLectura = {}; }
 }
 
+/* ---------- Galería "Cómo lo imaginaron otros" ----------
+   Obras de otros artistas (dominio público) que se ven desde una carta leída.
+   Vive en galeria_obras.json; solo se usan las publicadas. Cada obra lleva su
+   crédito (artista, año, obra de origen y fuente). */
+let obrasGaleria = {}; // personaje → [obra]
+
+async function cargarGaleriaObras() {
+  try {
+    const todas = await (await fetch("galeria_obras.json")).json();
+    obrasGaleria = {};
+    todas.filter(o => o.estado === "publicado")
+      .forEach(o => { (obrasGaleria[o.personaje] = obrasGaleria[o.personaje] || []).push(o); });
+  } catch (e) { obrasGaleria = {}; }
+}
+
+function obrasDe(p) {
+  return cartaLeida(p) ? (obrasGaleria[p.id] || []) : [];
+}
+
+function abrirGaleriaObras(p) {
+  const obras = obrasDe(p);
+  if (!obras.length) return;
+  const fondo = document.createElement("div");
+  fondo.className = "galeria-obras";
+  fondo.setAttribute("role", "dialog");
+  fondo.setAttribute("aria-label", `Cómo imaginaron a ${p.nombre} otros artistas`);
+  const figuras = obras.map((o, i) => `
+    <figure class="galeria-obra" aria-label="Obra ${i + 1} de ${obras.length}">
+      <img src="${o.archivo}" alt="${o.titulo}, de ${o.artista}" loading="lazy">
+      <figcaption>
+        <strong>${o.titulo}</strong>
+        <span>${o.artista}, ${o.anio}</span>
+        <small>${o.obra}. ${o.licencia}. Fuente: ${o.fuente}.</small>
+      </figcaption>
+    </figure>`).join("");
+  fondo.innerHTML = `
+    <div class="galeria-obras-barra">
+      <p>Cómo lo imaginaron otros</p>
+      <button class="galeria-obras-cerrar" aria-label="Cerrar">✕</button>
+    </div>
+    <div class="galeria-obras-lista">${figuras}</div>
+    ${obras.length > 1 ? `<p class="galeria-obras-pista">Deslizá para ver ${obras.length === 2 ? "la otra" : "las demás"}</p>` : ""}`;
+  document.body.appendChild(fondo);
+  const cerrar = () => fondo.remove();
+  fondo.querySelector(".galeria-obras-cerrar").addEventListener("click", cerrar);
+  fondo.addEventListener("click", e => { if (e.target === fondo) cerrar(); });
+  fondo.querySelector(".galeria-obras-cerrar").focus();
+}
+
 function lecturaActiva() {
   return dificultadActual() === "dificil";
 }
@@ -657,6 +707,7 @@ function ceremoniaCartaLeida(p) {
         <span class="leida-sello">✓ Leída</span>
       </div></div>
       <p class="leida-texto">Leíste toda la historia de ${p.nombre}</p>
+      ${obrasDe(p).length ? `<button class="leida-galeria" type="button">🎨 Cómo lo imaginaron otros</button>` : ""}
       <p class="leida-cerrar">Tocá para seguir</p>
     </div>`;
   document.body.appendChild(fondo);
@@ -673,6 +724,8 @@ function ceremoniaCartaLeida(p) {
     actualizarMarcaLeida(p);
   };
   fondo.addEventListener("click", cerrar);
+  const botonGaleria = fondo.querySelector(".leida-galeria");
+  if (botonGaleria) botonGaleria.addEventListener("click", e => { e.stopPropagation(); cerrar(); abrirGaleriaObras(p); });
 
   if (quieto) return;
   const en = (ms, fn) => timers.push(setTimeout(() => { if (!cerrado) fn(); }, ms));
@@ -868,6 +921,9 @@ function abrirDetalle(id, recienRevelada = false, cara = "frente") {
   contenido.querySelectorAll('[data-accion="preguntar"]').forEach(boton => {
     const caja = boton.closest(".lectura");
     boton.addEventListener("click", () => mostrarPreguntaLectura(caja, p, caja.dataset.lectura));
+  });
+  contenido.querySelectorAll('[data-accion="galeria"]').forEach(boton => {
+    boton.addEventListener("click", () => abrirGaleriaObras(p));
   });
   contenido.querySelectorAll("[data-cara]").forEach(boton => {
     boton.addEventListener("click", () => abrirDetalle(id, false, boton.dataset.cara));
@@ -1361,6 +1417,7 @@ async function iniciar() {
   await cargarNombresConstelaciones();
   await cargarCatalogosDestino();
   await cargarPreguntasLectura();
+  await cargarGaleriaObras();
   reconciliarVinculos();
   sembrarEstrellas();
   inyectarKeyframesIconos();
