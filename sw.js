@@ -1,7 +1,7 @@
 /* Service worker: deja el juego disponible offline una vez cargado.
    Al cambiar cualquier archivo, subir la versión para que se actualice la caché. */
 
-const VERSION = "feli-mitos-v3.9.0";
+const VERSION = "feli-mitos-v3.10.0";
 const ARCHIVOS = [
   "./",
   "index.html",
@@ -137,6 +137,16 @@ const IMAGENES = [
   "imagenes/tyr.jpg",
   "imagenes/valquirias.jpg",
   "imagenes/zeus.jpg",
+  "imagenes/ra.jpg",
+  "imagenes/osiris.jpg",
+  "imagenes/isis.jpg",
+  "imagenes/horus.jpg",
+  "imagenes/set.jpg",
+  "imagenes/anubis.jpg",
+  "imagenes/bastet.jpg",
+  "imagenes/thot.jpg",
+  "imagenes/hathor.jpg",
+  "imagenes/maat.jpg",
   // Miniaturas de la grilla (~11 KB c/u), una por personaje.
   "imagenes/mini/afrodita.jpg",
   "imagenes/mini/agamenon.jpg",
@@ -222,7 +232,17 @@ const IMAGENES = [
   "imagenes/mini/thor.jpg",
   "imagenes/mini/tyr.jpg",
   "imagenes/mini/valquirias.jpg",
-  "imagenes/mini/zeus.jpg"
+  "imagenes/mini/zeus.jpg",
+  "imagenes/mini/ra.jpg",
+  "imagenes/mini/osiris.jpg",
+  "imagenes/mini/isis.jpg",
+  "imagenes/mini/horus.jpg",
+  "imagenes/mini/set.jpg",
+  "imagenes/mini/anubis.jpg",
+  "imagenes/mini/bastet.jpg",
+  "imagenes/mini/thot.jpg",
+  "imagenes/mini/hathor.jpg",
+  "imagenes/mini/maat.jpg"
 ];
 
 function guardar(cache, url) {

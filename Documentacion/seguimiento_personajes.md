@@ -10,6 +10,25 @@ Este es el punto de entrada para retomar la producción visual en un chat nuevo.
 
 [Teseo, candidata de Zeus y revisión visual](atlas_visual/README.md). La candidata del Egeo sigue pendiente. El [elenco visual](atlas_visual/elenco.md) identifica las 40 imágenes integradas como aprobadas por el [PR #59](https://github.com/willyesposito/JuegoMitosFeli/pull/59), posterior al inventario individual de abajo. Para esas versiones prevalece el registro de ese PR. Teseo fija el acabado de toda la colección.
 
+## Egipcia en borrador (21/12/2026)
+
+10 imágenes entregadas para cargar junto con los personajes. No se registra aprobación estética. No se ven en el juego hasta que se publiquen.
+
+Diferencias entre carta y dibujo a resolver antes de publicar: Isis no tiene el trono en la cabeza, Maat no tiene alas ni balanza, y el sistro de Bastet tiene tres varillas y la carta dice cuatro.
+
+| Personaje (ID) | Imagen integrada | Estado de aprobación |
+|---|---|---|
+| Ra (`ra`) | [imagenes/ra.jpg](../imagenes/ra.jpg) | Sin constancia (cargada en borrador) |
+| Osiris (`osiris`) | [imagenes/osiris.jpg](../imagenes/osiris.jpg) | Sin constancia (cargada en borrador) |
+| Isis (`isis`) | [imagenes/isis.jpg](../imagenes/isis.jpg) | Sin constancia (cargada en borrador) |
+| Horus (`horus`) | [imagenes/horus.jpg](../imagenes/horus.jpg) | Sin constancia (cargada en borrador) |
+| Set (`set`) | [imagenes/set.jpg](../imagenes/set.jpg) | Sin constancia (cargada en borrador) |
+| Anubis (`anubis`) | [imagenes/anubis.jpg](../imagenes/anubis.jpg) | Sin constancia (cargada en borrador) |
+| Bastet (`bastet`) | [imagenes/bastet.jpg](../imagenes/bastet.jpg) | Sin constancia (cargada en borrador) |
+| Thot (`thot`) | [imagenes/thot.jpg](../imagenes/thot.jpg) | Sin constancia (cargada en borrador) |
+| Hathor (`hathor`) | [imagenes/hathor.jpg](../imagenes/hathor.jpg) | Sin constancia (cargada en borrador) |
+| Maat (`maat`) | [imagenes/maat.jpg](../imagenes/maat.jpg) | Sin constancia (cargada en borrador) |
+
 ## Inventario histórico del 7/11/2026
 
 - **85/85 personajes tienen imagen integrada y archivo existente.** El cierre del 2026-11-04 acredita carga y decodificación de las 85 cartas en local y en el sitio publicado, y 57/57 verificaciones visuales de la campaña. Esta reconciliación comprobó rutas y registros; no repitió aquellas pruebas.

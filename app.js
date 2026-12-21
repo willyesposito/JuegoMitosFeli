@@ -126,7 +126,8 @@ function renderContador() {
   const tengoTotal = personajes.filter(p => estaDesbloqueada(p.id)).length;
   const subioDesdeUltimoRender = Number(contador.dataset.tengo || 0) < tengoTotal;
 
-  contador.innerHTML = MITOS_CONTADOR.map(m => {
+  const conCartas = MITOS_CONTADOR.filter(m => personajes.some(p => p.mitologia === m.id));
+  contador.innerHTML = conCartas.map(m => {
     const delMito = personajes.filter(p => p.mitologia === m.id);
     const tengo = delMito.filter(p => estaDesbloqueada(p.id)).length;
     const total = delMito.length;
@@ -1325,7 +1326,7 @@ function configurarControles() {
 
   const panelFiltro = document.getElementById("panel-filtro");
   if (panelFiltro && !panelFiltro.querySelector('.chip[data-filtro]:not([data-filtro="todas"])')) {
-    const chipsMito = MITOLOGIAS.map(m =>
+    const chipsMito = MITOLOGIAS.filter(m => personajes.some(p => p.mitologia === m.id)).map(m =>
       `<button class="chip" data-filtro="${m.id}">${iconoUI(m.id, "icono-ui--inline")} ${m.nombre}</button>`
     ).join("");
     panelFiltro.insertAdjacentHTML("beforeend", chipsMito);

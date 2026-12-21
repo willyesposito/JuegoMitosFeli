@@ -54,6 +54,17 @@ const MITOLOGIAS = [
     linea: "rgba(232, 168, 132, .45)",
     estallido: { acc: "#ffb08a", acc2: "#ffd867" },
     ornamento: "laurel"
+  },
+  {
+    id: "egipcia",
+    nombre: "Egipcia",
+    corto: "EGIPCIA",
+    gentilicio: "egipcia",
+    acento: "#5fd3c4",
+    suave: "rgba(95, 211, 196, .92)",
+    linea: "rgba(95, 211, 196, .45)",
+    estallido: { acc: "#4fe0cc", acc2: "#ffd867" },
+    ornamento: "greca"
   }
 ];
 

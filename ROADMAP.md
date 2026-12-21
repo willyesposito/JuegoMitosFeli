@@ -66,7 +66,7 @@ Nada de acá se construye sin instrucción explícita.
 
 **En evaluación:**
 
-* **Expansión del roster a nuevas mitologías.** Egipcia (Ra, Anubis, Isis, Horus, Bastet, Thot), japonesa (Amaterasu como ancla, Susanoo, Raijin/Fujin, Momotarō), azteca/mexica (Quetzalcóatl, Conejo de la Luna), celta/escocesa (Fionn mac Cumhaill, selkies, Cú Chulainn, kelpie). Sin decisión de cuándo ni de cuántas entran.
+* **Expansión del roster a nuevas mitologías.** Egipcia (10 personajes cargados en borrador, sin publicar: Ra, Osiris, Isis, Horus, Set, Anubis, Bastet, Thot, Hathor, Maat), japonesa (Amaterasu como ancla, Susanoo, Raijin/Fujin, Momotarō), azteca/mexica (Quetzalcóatl, Conejo de la Luna), celta/escocesa (Fionn mac Cumhaill, selkies, Cú Chulainn, kelpie). Sin decisión de cuándo ni de cuántas entran.
 * **Modular la exigencia del guardián de la consulta dorada por dificultad.** Hoy funciona igual en las tres. Anotado como fuera de alcance por ahora.
 * **Laboratorio de Mitos en modo lector.** Estaba en Ola 2 y quedó sin construir. Definir si sigue vivo o se descarta.
 * **Expansión de Espejo de los Mundos.** Un personaje que refleje en más de una categoría (Loki con Hermes y con Prometeo — requiere rediseñar el contrato de `espejos.json`); modo difícil del módulo por perfil de dificultad (Ordená, Mapa y Cielo ya lo tienen desde diciembre 2026; Espejo todavía no); tercera columna romana. Anotado como fuera de alcance en la sesión de subida de exigencia (agosto 2026), sin evaluar todavía.

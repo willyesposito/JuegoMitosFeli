@@ -119,6 +119,7 @@ button { font-family: inherit; cursor: pointer; }
 .contador-mito--griega  .contador-barra i { background: linear-gradient(90deg, #7fc8ff, #cfe9ff); }
 .contador-mito--nordica .contador-barra i { background: linear-gradient(90deg, #9d8bff, #d8ceff); }
 .contador-mito--romana  .contador-barra i { background: linear-gradient(90deg, #ff9e6b, #ffd867); }
+.contador-mito--egipcia .contador-barra i { background: linear-gradient(90deg, #5fd3c4, #ffd867); }
 
 @keyframes contador-pop { 0% { transform: scale(1); } 40% { transform: scale(1.18); } 100% { transform: scale(1); } }
 .contador--pop { animation: contador-pop .45s ease-out; }
@@ -1428,6 +1429,9 @@ button.capitulo--navegable .capitulo-pista { color: rgba(255, 233, 168, .75); }
 }
 .frente-caja.mito-romana:not(.tier-dorada):not(.tier-plateada) {
   box-shadow: 0 12px 40px rgba(0, 0, 0, .5), 0 0 0 1.5px rgba(232, 168, 132, .5), 0 0 26px rgba(232, 168, 132, .2);
+}
+.frente-caja.mito-egipcia:not(.tier-dorada):not(.tier-plateada) {
+  box-shadow: 0 12px 40px rgba(0, 0, 0, .5), 0 0 0 1.5px rgba(95, 211, 196, .5), 0 0 26px rgba(95, 211, 196, .2);
 }
 
 /* Sin imagen, el nombre ocupa el lugar de la ilustración. Lo que distingue una

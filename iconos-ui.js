@@ -29,6 +29,7 @@ const ICONOS_UI = {
   // ---------- Mitología ----------
   griega: `<path d="M4 20h16M5 20V10M9 20V10M15 20V10M19 20V10M3 10l9-6 9 6"/>`,
   nordica: `<path d="M13 2 6 13h5l-2 9 9-13h-5l2-9Z"/>`,
+  egipcia: `<ellipse cx="12" cy="7" rx="3.4" ry="4.5"/><path d="M12 11.5V21M6.5 13.5h11"/>`,
   romana: `<path d="M12 4v16"/><path d="M12 6c-2.4.3-4 2-4 4s1.6 3.2 4 3c-2.4.4-4 2-4 3.8"/><path d="M12 6c2.4.3 4 2 4 4s-1.6 3.2-4 3c2.4.4 4 2 4 3.8"/>`,
 
   // ---------- Tier ----------

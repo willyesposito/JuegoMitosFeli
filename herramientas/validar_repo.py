@@ -169,7 +169,12 @@ def validar() -> tuple[list[str], list[str]]:
     # 4. Validar cobertura de preguntas_lectura.json y capitulos_dificil.json
     if "capitulos_dificil.json" in datos_json and isinstance(datos_json["capitulos_dificil.json"], dict):
         dificil_keys = set(datos_json["capitulos_dificil.json"].keys())
-        faltan = sorted(capitulos_por_clave - dificil_keys)
+        # Un capítulo en borrador puede no tener todavía su versión difícil.
+        borradores = {
+            f"{p['id']}|{c.get('id')}" for p in personajes if isinstance(p, dict) and "id" in p
+            for c in p.get("capitulos", []) if c.get("estado") == "borrador"
+        }
+        faltan = sorted(capitulos_por_clave - dificil_keys - borradores)
         sobran = sorted(dificil_keys - capitulos_por_clave)
         if faltan:
             errores.append(f"capitulos_dificil.json: faltan {len(faltan)} capítulos ({faltan[:5]})")
