@@ -17,6 +17,65 @@ const DIFICULTADES = ["facil", "normal", "dificil"];
 const NOMBRE_DIFICULTAD = { facil: "Fácil", normal: "Normal", dificil: "Difícil" };
 const ICONO_DIFICULTAD = { facil: "facil", normal: "normal", dificil: "dificil" };
 
+/* Registro único de mitologías soportadas. Al sumar una nueva (p. ej. egipcia),
+   agregarla acá y sumar su glifo en iconos-ui.js y sus estilos `.mito-<id>` /
+   `.contador-mito--<id>` en estilos.css. Colección y Oráculo leen esta lista
+   en lugar de mantener nombres, filtros y paletas duplicados. */
+const MITOLOGIAS = [
+  {
+    id: "griega",
+    nombre: "Griega",
+    corto: "GRIEGA",
+    gentilicio: "griega",
+    acento: "#ffd867",
+    suave: "rgba(255, 236, 170, .9)",
+    linea: "rgba(255, 216, 103, .45)",
+    estallido: { acc: "#ffd867", acc2: "#ff9e6b" },
+    ornamento: "greca"
+  },
+  {
+    id: "nordica",
+    nombre: "Nórdica",
+    corto: "NÓRDICA",
+    gentilicio: "nórdica",
+    acento: "#d6ecff",
+    suave: "rgba(214, 236, 255, .92)",
+    linea: "rgba(214, 236, 255, .45)",
+    estallido: { acc: "#8fd3ff", acc2: "#e8f4ff" },
+    ornamento: "nudo"
+  },
+  {
+    id: "romana",
+    nombre: "Romana",
+    corto: "ROMANA",
+    gentilicio: "romana",
+    acento: "#e8a884",
+    suave: "rgba(232, 168, 132, .92)",
+    linea: "rgba(232, 168, 132, .45)",
+    estallido: { acc: "#ffb08a", acc2: "#ffd867" },
+    ornamento: "laurel"
+  }
+];
+
+function mitologiaPorId(id) {
+  return MITOLOGIAS.find(m => m.id === id) || null;
+}
+
+function nombreMitologia(id) {
+  const m = mitologiaPorId(id);
+  return m ? m.nombre : id;
+}
+
+function nombreMitologiaCorto(id) {
+  const m = mitologiaPorId(id);
+  return m ? m.corto : String(id || "").toUpperCase();
+}
+
+function gentilicioMitologia(id) {
+  const m = mitologiaPorId(id);
+  return m ? m.gentilicio : id;
+}
+
 /* Mazo inicial curado por Willy (ver Documentacion/sesion_actual.md, que es
    su versión legible). Ya no se aplica solo: un perfil nuevo o recién
    reiniciado arranca en 0 cartas. Esta lista se carga a mano desde Opciones

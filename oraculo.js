@@ -14,13 +14,9 @@ const ATRIBUTOS_ORACULO = [
   { clave: "liderazgo", icono: "liderazgo", nombre: "Liderazgo" },
   { clave: "bondad",    icono: "bondad",    nombre: "Bondad" }
 ];
-const NOMBRE_MITO_ORACULO = { griega: "Griega", nordica: "Nórdica", romana: "Romana" };
+const NOMBRE_MITO_ORACULO = Object.fromEntries(MITOLOGIAS.map(m => [m.id, m.nombre]));
 /* Acentos por mitología para el estallido del flip de revelación. */
-const ACENTO_MITO = {
-  griega:  { acc: "#ffd867", acc2: "#ff9e6b" },
-  nordica: { acc: "#8fd3ff", acc2: "#e8f4ff" },
-  romana:  { acc: "#ffb08a", acc2: "#ffd867" }
-};
+const ACENTO_MITO = Object.fromEntries(MITOLOGIAS.map(m => [m.id, m.estallido]));
 
 const TAM_ABANICO = 3;    // cartas veladas por consulta
 const PIEDAD_DESEO = 4;   // consultas sin el deseado antes de forzar su entrada
@@ -390,7 +386,7 @@ function elegirDelAbanico(id) {
 
 function pistaFacilDe(p) {
   if (Array.isArray(p.pistas_deduccion) && p.pistas_deduccion[2]) return p.pistas_deduccion[2];
-  return `Un héroe o dios de mitología ${p.mitologia === "griega" ? "griega" : p.mitologia === "nordica" ? "nórdica" : "romana"}, con dones como «${(p.dones || [])[0] || "algo especial"}».`;
+  return `Un héroe o dios de mitología ${gentilicioMitologia(p.mitologia)}, con dones como «${(p.dones || [])[0] || "algo especial"}».`;
 }
 
 /* Entrada del modo fácil: abre el abanico. El desafío corre recién cuando
@@ -448,7 +444,7 @@ function pistasDe(p) {
   // Sin pistas escritas todavía: el desafío sigue jugable solo con el
   // feedback paramétrico de atributos (fallback genérico, nunca romper).
   return [
-    `Un héroe o dios de mitología ${p.mitologia}.`,
+    `Un héroe o dios de mitología ${gentilicioMitologia(p.mitologia)}.`,
     "Sus atributos van a aparecer al comparar cada intento.",
     `Uno de sus dones es «${(p.dones || [])[0] || "un don propio"}».`
   ];
