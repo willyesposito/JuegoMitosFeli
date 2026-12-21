@@ -340,7 +340,7 @@ function guardarEstado() {
    vivir tranquilo en personajes.json, listo para cuando Willy lo publique. */
 
 async function cargarPersonajes() {
-  const respuesta = await fetch("personajes.json");
+  const respuesta = await fetch("data/personajes.json");
   const todos = await respuesta.json();
   personajes = todos.filter(p => (p.capitulos || []).some(c => c.estado === "publicado"));
   cargarSuperPorques();
@@ -358,7 +358,7 @@ let textosDificil = {};
 
 async function cargarTextosDificil() {
   try {
-    const r = await fetch("capitulos_dificil.json");
+    const r = await fetch("data/capitulos_dificil.json");
     textosDificil = await r.json();
   } catch (e) { textosDificil = {}; }
   aplicarTextosDificil();
@@ -383,7 +383,7 @@ function aplicarTextosDificil() {
    genérico: nunca bloquear el juego por un texto. */
 async function cargarSuperPorques() {
   try {
-    const r = await fetch("datos_ola1.json");
+    const r = await fetch("data/datos_ola1.json");
     const d = await r.json();
     for (const s of SETS_TEMATICOS) {
       if (d.superPorques && d.superPorques[s.id]) s.superPorque = d.superPorques[s.id];
@@ -645,7 +645,7 @@ let paresEspejoPublicados = null;
 async function cargarParesEspejo() {
   if (paresEspejoPublicados) return paresEspejoPublicados;
   try {
-    const arr = await (await fetch("espejos.json")).json();
+    const arr = await (await fetch("data/espejos.json")).json();
     paresEspejoPublicados = arr.filter(par => par.estado === "publicado");
   } catch (e) { paresEspejoPublicados = null; }
   return paresEspejoPublicados;
@@ -683,7 +683,7 @@ async function cargarCatalogosDestino() {
   // fue descubierta.
   const leerCielo = async () => {
     try {
-      const arr = await (await fetch("constelaciones.json")).json();
+      const arr = await (await fetch("data/constelaciones.json")).json();
       const mapa = new Map();
       arr.filter(x => x.estado === "publicado").forEach(x => mapa.set(x.id, x.personajeId));
       return mapa;

@@ -578,7 +578,7 @@ let falladasEnEstaApertura = new Set();
 
 async function cargarPreguntasLectura() {
   try {
-    const todas = await (await fetch("preguntas_lectura.json")).json();
+    const todas = await (await fetch("data/preguntas_lectura.json")).json();
     preguntasLectura = {};
     todas.filter(q => q.estado === "publicado")
       .forEach(q => { preguntasLectura[q.personaje + "|" + q.capitulo] = q; });
@@ -593,7 +593,7 @@ let obrasGaleria = {}; // personaje → [obra]
 
 async function cargarGaleriaObras() {
   try {
-    const todas = await (await fetch("galeria_obras.json")).json();
+    const todas = await (await fetch("data/galeria_obras.json")).json();
     obrasGaleria = {};
     todas.filter(o => o.estado === "publicado")
       .forEach(o => { (obrasGaleria[o.personaje] = obrasGaleria[o.personaje] || []).push(o); });
@@ -1397,7 +1397,7 @@ function configurarControles() {
    "cielo:<id>" (doc de olas §2: la pista tiene que decir el nombre real). */
 async function cargarNombresConstelaciones() {
   try {
-    const todas = await (await fetch("constelaciones.json")).json();
+    const todas = await (await fetch("data/constelaciones.json")).json();
     nombresConstelaciones = {};
     todas.forEach(c => { nombresConstelaciones[c.id] = c.nombre; });
   } catch (e) { /* sin archivo: la pista genérica alcanza */ }

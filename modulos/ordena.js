@@ -328,7 +328,7 @@ async function iniciar() {
   let publicados = [];
   try {
     await cargarPersonajes();
-    const respuesta = await fetch("mitos_ordena.json");
+    const respuesta = await fetch("data/mitos_ordena.json");
     const todos = await respuesta.json();
     publicados = todos.filter(m => m.estado === "publicado");
   } catch (e) {

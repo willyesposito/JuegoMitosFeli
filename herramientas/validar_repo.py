@@ -54,16 +54,20 @@ def validar() -> tuple[list[str], list[str]]:
     errores: list[str] = []
     avisos: list[str] = []
 
-    # 1. Validar todos los JSON de la raíz
+    # 1. Validar todos los JSON de data/
     datos_json: dict[str, object] = {}
-    for archivo in sorted(RAIZ.glob("*.json")):
+    dir_data = RAIZ / "data"
+    if not dir_data.is_dir():
+        errores.append("Falta la carpeta data/")
+        return errores, avisos
+    for archivo in sorted(dir_data.glob("*.json")):
         try:
             datos_json[archivo.name] = json.loads(archivo.read_text(encoding="utf-8"))
         except json.JSONDecodeError as exc:
-            errores.append(f"JSON inválido: {archivo.name} ({exc})")
+            errores.append(f"JSON inválido: data/{archivo.name} ({exc})")
 
     if "personajes.json" not in datos_json:
-        errores.append("Falta personajes.json en la raíz")
+        errores.append("Falta data/personajes.json")
         return errores, avisos
 
     personajes = datos_json["personajes.json"]
@@ -206,13 +210,19 @@ def validar() -> tuple[list[str], list[str]]:
         if not (RAIZ / entry).is_file():
             errores.append(f"sw.js IMAGENES apunta a ruta inexistente: {entry}")
 
-    archivos_runtime_raiz = {
+    archivos_runtime = {
         p.name for p in RAIZ.iterdir()
         if p.is_file() and p.suffix in EXTENSIONES_RUNTIME and p.name not in ARCHIVOS_EXCLUIDOS_SW
     }
-    faltan_sw = sorted(archivos_runtime_raiz - sw_archivos)
+    for sub in ("data", "modulos"):
+        sub_dir = RAIZ / sub
+        if sub_dir.is_dir():
+            for p in sub_dir.iterdir():
+                if p.is_file() and p.suffix in EXTENSIONES_RUNTIME:
+                    archivos_runtime.add(p.relative_to(RAIZ).as_posix())
+    faltan_sw = sorted(archivos_runtime - sw_archivos)
     for f in faltan_sw:
-        errores.append(f"Archivo en raíz no listado en sw.js ARCHIVOS: {f}")
+        errores.append(f"Archivo de runtime no listado en sw.js ARCHIVOS: {f}")
 
     imagenes_disco = {
         p.relative_to(RAIZ).as_posix()

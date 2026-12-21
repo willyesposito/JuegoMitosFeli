@@ -332,7 +332,7 @@ function render() {
 async function iniciar() {
   try {
     await cargarPersonajes();
-    const respuesta = await fetch("espejos.json");
+    const respuesta = await fetch("data/espejos.json");
     const todos = await respuesta.json();
     publicadosTodos = todos.filter(par => par.estado === "publicado");
   } catch (e) {

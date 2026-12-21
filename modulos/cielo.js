@@ -284,7 +284,7 @@ async function iniciar() {
   let publicadas = [];
   try {
     await cargarPersonajes();
-    const respuesta = await fetch("constelaciones.json");
+    const respuesta = await fetch("data/constelaciones.json");
     const todas = await respuesta.json();
     publicadas = todas.filter(c => c.estado === "publicado");
   } catch (e) {
