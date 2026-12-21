@@ -1,0 +1,24 @@
+[
+  {
+    "personaje": "medusa",
+    "archivo": "imagenes/galeria/medusa-1.jpg",
+    "titulo": "Perseo y las Gorgonas",
+    "artista": "Walter Crane",
+    "anio": 1892,
+    "obra": "Ilustración de A Wonder-Book for Girls and Boys, de Nathaniel Hawthorne",
+    "fuente": "Project Gutenberg, ebook 32242",
+    "licencia": "Dominio público",
+    "estado": "publicado"
+  },
+  {
+    "personaje": "medusa",
+    "archivo": "imagenes/galeria/medusa-2.jpg",
+    "titulo": "Perseo mostrando la cabeza de la Gorgona",
+    "artista": "Walter Crane",
+    "anio": 1892,
+    "obra": "Ilustración de A Wonder-Book for Girls and Boys, de Nathaniel Hawthorne",
+    "fuente": "Project Gutenberg, ebook 32242",
+    "licencia": "Dominio público",
+    "estado": "publicado"
+  }
+]
