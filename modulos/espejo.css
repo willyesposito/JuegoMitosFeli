@@ -9,7 +9,7 @@
 
 @font-face {
   font-family: "Cinzel";
-  src: url("fonts/cinzel-700.woff2") format("woff2");
+  src: url("../fonts/cinzel-700.woff2") format("woff2");
   font-weight: 700;
   font-display: swap;
 }

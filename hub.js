@@ -45,7 +45,7 @@ async function progresoColeccion() {
 
 async function progresoCielo() {
   try {
-    const todas = await (await fetch("constelaciones.json")).json();
+    const todas = await (await fetch("data/constelaciones.json")).json();
     todas.forEach(c => { nombresConstelaciones[c.id] = c.nombre; });
     const publicadas = todas.filter(c => c.estado === "publicado" && estaDesbloqueada(c.personajeId));
     const completadas = (estado.cielo?.completadas || []).filter(id => publicadas.some(c => c.id === id)).length;
@@ -55,7 +55,7 @@ async function progresoCielo() {
 
 async function progresoMapa() {
   try {
-    const todos = await (await fetch("viajes.json")).json();
+    const todos = await (await fetch("data/viajes.json")).json();
     const publicados = todos.filter(v => v.estado === "publicado" && estaDesbloqueada(v.personajeAsociado));
     const completados = (estado.mapa?.completados || []).filter(id => publicados.some(v => v.id === id)).length;
     return fraccion(completados, publicados.length, "por abrir");
@@ -64,7 +64,7 @@ async function progresoMapa() {
 
 async function progresoOrdena() {
   try {
-    const todos = await (await fetch("mitos_ordena.json")).json();
+    const todos = await (await fetch("data/mitos_ordena.json")).json();
     const publicados = todos.filter(m => m.estado === "publicado" && estaDesbloqueada(m.personaje));
     const completados = (estado.ordena?.completados || []).filter(id => publicados.some(m => m.id === id)).length;
     return fraccion(completados, publicados.length, "por abrir");

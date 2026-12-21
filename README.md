@@ -27,15 +27,15 @@ El roster vigente tiene **85 personajes** (66 griega, 16 nórdica, 3 romana — 
 
 | Módulo | Archivos principales | Datos | Función |
 |---|---|---|---|
-| **Hub** | `index.html`, `hub.css`, `hub.js` | `personajes.json`, `nucleo.js` | Portada, constelación de módulos, perfiles y opciones |
-| **Colección** | `coleccion.html`, `estilos.css`, `app.js` | `personajes.json`, `datos_ola1.json`, `capitulos_dificil.json`, `preguntas_lectura.json` | Galería por tier, carta de 3 caras (frente, dorso, capítulos) y sets latentes |
-| **Oráculo** | `oraculo.html`, `oraculo.css`, `oraculo.js` | `personajes.json` | Descubrimiento de cartas (fácil y difícil; 85 capítulos base) |
-| **El Cielo de los Mitos** | `cielo.html`, `cielo.css`, `cielo.js`, `motor-trazado.js`, `carrusel.js` | `constelaciones.json` | 10 constelaciones que encienden capítulos `cielo:` |
-| **El Mapa del Héroe** | `mapa.html`, `mapa.css`, `mapa.js`, `mapa-geo.js`, `motor-trazado.js`, `carrusel.js` | `viajes.json` | 12 viajes geográficos reales que encienden capítulos `mapa:` |
-| **Ordená el Mito** | `ordena.html`, `ordena.css`, `ordena.js` | `mitos_ordena.json` | 49 mitos secuenciables que encienden capítulos `ordena:` |
-| **Espejo de los Mundos** | `espejo.html`, `espejo.css`, `espejo.js` | `espejos.json` | 12 pares comparativos que encienden 24 capítulos `espejo:` |
+| **Hub** | `index.html`, `hub.css`, `hub.js` | `data/personajes.json`, `nucleo.js` | Portada, constelación de módulos, perfiles y opciones |
+| **Colección** | `coleccion.html`, `estilos.css`, `app.js` | `data/personajes.json`, `data/datos_ola1.json`, `data/capitulos_dificil.json`, `data/preguntas_lectura.json`, `data/galeria_obras.json` | Galería por tier, carta de 3 caras (frente, dorso, capítulos), sets latentes y galería de obras |
+| **Oráculo** | `oraculo.html`, `modulos/oraculo.css`, `modulos/oraculo.js` | `data/personajes.json` | Descubrimiento de cartas (fácil y difícil; 85 capítulos base) |
+| **El Cielo de los Mitos** | `cielo.html`, `modulos/cielo.css`, `modulos/cielo.js`, `modulos/motor-trazado.js`, `modulos/carrusel.js` | `data/constelaciones.json` | 10 constelaciones que encienden capítulos `cielo:` |
+| **El Mapa del Héroe** | `mapa.html`, `modulos/mapa.css`, `modulos/mapa.js`, `modulos/mapa-geo.js`, `modulos/motor-trazado.js`, `modulos/carrusel.js` | `data/viajes.json` | 12 viajes geográficos reales que encienden capítulos `mapa:` |
+| **Ordená el Mito** | `ordena.html`, `modulos/ordena.css`, `modulos/ordena.js` | `data/mitos_ordena.json` | 49 mitos secuenciables que encienden capítulos `ordena:` |
+| **Espejo de los Mundos** | `espejo.html`, `modulos/espejo.css`, `modulos/espejo.js` | `data/espejos.json` | 12 pares comparativos que encienden 24 capítulos `espejo:` |
 
-**Archivos compartidos en raíz:** `nucleo.js` (estado, perfiles, dificultad, audio, registro de mitologías y textos Difícil), `iconos.js` (ilustraciones SVG por personaje), `iconos-ui.js` (glifos SVG chicos de UI), `sw.js` (caché offline) y `fonts/` (Cinzel local).
+**Estructura principal:** puntos de entrada HTML y núcleo compartido en raíz (`nucleo.js`, `iconos.js`, `iconos-ui.js`, `sw.js`, `fonts/`); datos JSON en `data/`; CSS y JS de cada módulo en `modulos/`; ilustraciones en `imagenes/` y miniaturas en `imagenes/mini/`.
 
 ## Ilustraciones y respaldo visual
 

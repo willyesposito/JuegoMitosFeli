@@ -55,7 +55,7 @@ Si falta información para completar un capítulo, un módulo o un mapeo, decilo
 
 ### 2.5 Stack (lockeado)
 
-Vanilla JS + HTML + CSS. No migrar a React. Mobile-first, cero dependencias de red en runtime, cero texto visible en inglés, español rioplatense sin diminutivos forzados. Los archivos de código y datos viven en la raíz; la documentación en `Documentacion/`.
+Vanilla JS + HTML + CSS. No migrar a React. Mobile-first, cero dependencias de red en runtime, cero texto visible en inglés, español rioplatense sin diminutivos forzados. Los puntos de entrada HTML y el núcleo compartido viven en la raíz; los JSON de datos en `data/`; el código/estilos de cada módulo en `modulos/`; la documentación en `Documentacion/`.
 
 ### 2.6 Seguridad de datos
 
