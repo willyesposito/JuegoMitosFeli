@@ -38,7 +38,7 @@ Todas las imágenes de la columna «Imagen integrada» están integradas. La col
 | Apolo (`apolo`) | [imagenes/apolo.png](../imagenes/apolo.png) | — | Aprobada documentada; mismo blob | 2026-10-02 23:23:45 (UTC−03) | [A] |
 | Aquiles (`aquiles`) | [imagenes/aquiles.png](../imagenes/aquiles.png) | — | Sin constancia | — | [C] |
 | Aracne (`aracne`) | [imagenes/aracne.png](../imagenes/aracne.png) | — | Sin constancia | — | [C] |
-| Ares (`ares`) | [imagenes/ares.png](../imagenes/ares.png) | — | Sin constancia | — | [C] |
+| Ares (`ares`) | [imagenes/ares.jpg](../imagenes/ares.jpg) | — | Aprobada por Willy. Escudo con relieve de carro de guerra y acompañantes (alusión a Fobos y Deimos, Ilíada; interpretación artística) | 2026-12-21 | Conversación del proyecto |
 | Ariadna (`ariadna`) | [imagenes/ariadna.png](../imagenes/ariadna.png) | — | Sin constancia | — | [C] |
 | Artemisa (`artemisa`) | [imagenes/artemisa.jpg](../imagenes/artemisa.jpg) | — | Sin constancia | — | [C] |
 | Atalanta (`atalanta`) | [imagenes/atalanta.png](../imagenes/atalanta.png) | — | Sin constancia | — | [C] |
