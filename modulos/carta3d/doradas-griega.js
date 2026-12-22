@@ -208,7 +208,7 @@ class Cola extends T.Mesh {
       vO=clamp(uOjo*7.-aA.w*6.,0.,1.);float a=aA.x*1.92*uAb,L=uLp*aA.y*(.90+.10*cos(aA.x*1.5));vec2 d=vec2(sin(a),cos(a));vec3 f=vec3(0.,-1.05,-.55-aA.y*.35)+vec3(d*L,0.);f.xy+=vec2(d.y,-d.x)*sin(uT*1.6+h*9.+aA.x*3.)*.018;
       vec3 c=mix(aB+vec3(0.,sin(uT*.9+h*20.)*.03,0.),f,v);c.z+=sin(v*3.1416)*.9;float e=mix(.20+.10*h,.27,v);float g=a*v+sin(v*3.1416)*(h-.5)*3.;
       vec2 l=vec2(position.x*e,mix(position.y*e,(position.y>.99?1.:position.y*2.9-1.9)*e,v));vQ=vec2(position.x,l.y/e);l=vec2(l.x*cos(g)+l.y*sin(g),-l.x*sin(g)+l.y*cos(g));gl_Position=projectionMatrix*modelViewMatrix*vec4(c+vec3(l,0.),1.);}`,
-      fragmentShader: RUIDO + `uniform float uK,uLuz;varying vec2 vQ;varying float vO,vV,vH;void main(){if(vO<=.01||uK<.01)discard;vec2 q=vQ;float r=length(q*vec2(1.12,.92)-vec2(0.,.02));
+      fragmentShader: RUIDO + `uniform float uK,uLuz,uOr;varying vec2 vQ;varying float vO,vV,vH;void main(){if(vO<=.01||uK<.01)discard;vec2 q=vQ;float r=length(q*vec2(1.12,.92)-vec2(0.,.02));
         // el ojo de un guardián: párpados que se abren, iris y pupila que miran alrededor
         float ab=vO*(1.-.95*exp(-pow((fract(uT*.21+vH)-.5)*26.,2.)))*(1.-vV);float pa=.46*ab*(1.-q.x*q.x*1.5);float en=smoothstep(.03,-.03,abs(q.y)-pa)*step(abs(q.x),.80);vec2 m=q-vec2(sin(floor(uT*.7+vH*5.)*4.+vH*30.)*.20,.02);float ri=length(m);float a=atan(m.y,m.x);
         vec3 oj=mix(vec3(.80,.86,.80),vec3(.30,.40,.42),smoothstep(.3,.8,abs(q.x)));vec3 ir=mix(vec3(1.3,.85,.20),vec3(.05,.62,.55),smoothstep(.12,.34,ri))*(.65+.5*sin(a*22.+fb(m)*4.)*.4+.3);oj=mix(oj,ir,smoothstep(.37,.34,ri));oj*=1.-.92*smoothstep(.16,.13,ri);oj+=vec3(1.4)*smoothstep(.07,.03,length(m-vec2(-.10,.12)));oj*=.35+.65*smoothstep(0.,.22,pa-abs(q.y));
@@ -216,9 +216,9 @@ class Cola extends T.Mesh {
         // la pluma: ocelo azul, turquesa, bronce y verde, y las barbas hacia abajo
         vec2 k=q-vec2(0.,.05);float o=length(k*vec2(1.15,.95));float cz=length((k-vec2(0.,-.10))*vec2(1.2,1.))+.10*smoothstep(.12,.0,abs(k.x))*step(0.,k.y);float irz=.75+.5*sin(vH*20.+q.y*2.+uT*.8);
         float ba=.5+.5*sin((q.y*1.1+abs(q.x)*1.7)*34.);vec3 pl=mix(vec3(.03,.20,.10),vec3(.10,.50,.20),ba)*irz;pl=mix(pl,vec3(.34,.40,.08),smoothstep(.95,.70,o)*.6);pl=mix(pl,vec3(.95,.55,.16)*(.7+.4*ba),smoothstep(.70,.64,o));pl=mix(pl,vec3(.03,.72,.72)*irz,smoothstep(.47,.42,o));pl=mix(pl,vec3(.03,.05,.36),smoothstep(.31,.26,cz));pl+=vec3(.5,.42,.2)*exp(-abs(q.x)*30.)*step(q.y,-.4);
-        float w=q.y>-.1?1.-smoothstep(.93,1.,o):(.80+.12*ba)*smoothstep(-4.6,-.4,q.y)*.9;float ap=q.y>-.1?w:smoothstep(.04,-.04,abs(q.x)-w)*smoothstep(-4.75,-3.6,q.y)*(.55+.45*ba);pl*=.42+uLuz*(.55+.5*smoothstep(.75,.1,o));
+        float w=q.y>-.1?1.-smoothstep(.93,1.,o):(.80+.12*ba)*smoothstep(-4.6,-.4,q.y)*.9;float ap=q.y>-.1?w:smoothstep(.04,-.04,abs(q.x)-w)*smoothstep(-4.75,-3.6,q.y)*(.55+.45*ba);pl*=.42+uLuz*(.55+.5*smoothstep(.75,.1,o));{float lu=dot(pl,vec3(.45,.45,.35));pl=mix(pl,vec3(2.5,1.45,.42)*(lu*1.5+.10*ba)+vec3(1.6,1.,.35)*exp(-abs(o-.68)*18.)*.5,uOr);}
         float av=max(en,bo*.35)*(1.-vV),A=max(av,ap*smoothstep(.05,.6,vV));vec3 c=mix(mix(vec3(.55,.40,.12),oj*.9,en)*max(en,bo*.7),pl*ap,smoothstep(.15,.75,vV));if(A<.01)discard;gl_FragColor=vec4(c*uK,A*uK);}`,
-      uniforms: { uT: G.uT, uN: G.uN, uOjo: { value: 0 }, uVa: { value: 0 }, uAb: { value: .12 }, uLp: { value: lp }, uLuz: { value: .4 }, uK: { value: 1 } }, ...MEZCLA, depthTest: false }));
+      uniforms: { uT: G.uT, uN: G.uN, uOjo: { value: 0 }, uVa: { value: 0 }, uAb: { value: .12 }, uLp: { value: lp }, uLuz: { value: .4 }, uOr: { value: 0 }, uK: { value: 1 } }, ...MEZCLA, depthTest: false }));
     this.frustumCulled = false; this.renderOrder = 7; this.u = this.material.uniforms;
   }
 }
@@ -234,7 +234,10 @@ class Hera extends Dorada {
       .set(s, { ver: 1 }, Tc - .42).to(s, { e: 1, ry: 0, duration: .42, ease: 'power2.in' }, Tc - .42).to(s, { lz: .85, g: .5, duration: 1.4 }, Tc + .3).to(s, { ck: .8, duration: 1 }, Tc + .5);
     this.remate({ golpe: { flash: .2, temblor: .35 } });
   }
-  vive() { const s = this.s, u = this.cola.u; u.uOjo.value = s.ojo; u.uVa.value = s.va; u.uAb.value = s.ab; u.uLuz.value = s.lz; u.uK.value = s.ck; }
+  vive() { const s = this.s, u = this.cola.u; u.uOjo.value = s.ojo; u.uVa.value = s.va; u.uAb.value = s.ab; u.uLuz.value = s.lz; u.uK.value = s.ck;
+    // la transformación: las plumas se doran, se pliegan detrás de la carta y vuelven a abrirse
+    if (this.oro) { this.lp ??= u.uLp.value; const f = s.funde; u.uAb.value = s.ab * (1 - .8 * f); u.uLp.value = this.lp * (1 - .62 * Math.max(0, f)); u.uOr.value = s.conv * (1 - .8 * s.vida); u.uK.value = s.ck * suave((1.02 - f) * 9); u.uLuz.value = s.lz * (1 + 1.3 * Math.max(0, f)); }
+  }
 }
 
 /* Apolo: en el templo de Delfos suenan las siete cuerdas de la lira, una por una, y con el acorde sale el sol. */
