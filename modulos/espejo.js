@@ -249,13 +249,15 @@ async function ceremonia(par) {
     sonar("fanfarria");
     mostrarIdea(par);
   }
-  await new Promise(listo => setTimeout(listo, 1300));
+  await pausaConToque(1300);
   document.getElementById("espejo-idea").classList.add("oculto");
   sonar("sello");
   fase = "capitulo";
   selG = null; selN = null;
   render();
 }
+
+addEventListener("pointerdown", () => { if (fase === "ceremonia" && mundos) mundos.salta(); });
 
 function mostrarIdea(par) {
   const el = document.getElementById("espejo-idea");

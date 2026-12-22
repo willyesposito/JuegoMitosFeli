@@ -32,7 +32,8 @@ button { font-family: inherit; cursor: pointer; }
   display: flex;
   flex-direction: column;
 }
-/* sin el agua en 3D, los dos cielos quietos */
+/* sin el agua en 3D, los dos cielos quietos y el par al centro */
+body:not(.con-agua) .espejo-categoria { top: 60px; display: flex; flex-direction: column; justify-content: center; }
 body:not(.con-agua) .espejo-pantalla { background: linear-gradient(180deg, #2b1720 0%, #6b3a22 44%, #14304a 56%, #0b1119 100%); }
 
 /* ---------- Encabezado ---------- */
@@ -382,8 +383,12 @@ body:not([data-fase="apareando"]) .espejo-mundo { opacity: 0; pointer-events: no
 @media (min-aspect-ratio: 1/1) {
   .espejo-mundo { --alto: clamp(74px, calc((100dvh - 210px) / 2.3), 170px); }
   .espejo-fila { grid-template-rows: auto; }
+  .espejo-carta-nombre { font-size: 13px; }
+  .con-agua .espejo-idea { left: 54%; bottom: 40%; }
   .con-agua .espejo-categoria { left: 54%; top: 0; display: flex; flex-direction: column; justify-content: center; background: linear-gradient(90deg, transparent, #070c14d9 24%); }
   .espejo-hoja { left: 54%; max-height: 100%; top: 0; border-radius: 22px 0 0 22px; }
 }
+
+@media (max-width: 370px) { .espejo-titulo { font-size: 15px; } }
 
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }

@@ -4,8 +4,8 @@
    comparten se cierran como un libro, estallan y se abren unidas.
    Si el dispositivo no puede con el 3D, abrirMundos rechaza y el módulo sigue
    con su tablero común. */
-import { Motor, T, G } from './motor.js';
-import { Base, cargarComun, puede, paso, mezcla, encuadra } from './base.js';
+import { T, G } from './motor.js';
+import { Base, vivir, mezcla, encuadra } from './base.js';
 import { Carta, suelta } from './carta.js';
 import { Particulas, Halo, Anillo, Haces, Fondo } from './efectos.js';
 
@@ -91,8 +91,15 @@ class Escena extends Base {
     });
     this.fondo.prepara(M);
   }
+  get activa() { return !!this.cartas; }
+  alMedir() { this.zona = this.dondeVan(); }
+  dondeVan() { return this.zona; }
+  despues(t) {
+    if (this.choque && t > this.va + CIERRA) { const f = this.choque; this.choque = null; f(); if (!this.M.reducido) for (const x of [-.6, .6]) this.onda(x, .6, 1.8); }
+    if (this.fin && t > this.va + this.final) { const f = this.fin; this.fin = null; f(); }
+  }
   // el reflejo: las mismas cartas dadas vuelta contra el agua, en una foto chica que el fondo deforma
-  refleja() {
+  antes() {
     const { M, grupo: g, foto } = this, w = Math.max(2, M.W >> 1), h = Math.max(2, M.H >> 1), r = M.r; if (foto.width !== w || foto.height !== h) foto.setSize(w, h);
     r.setRenderTarget(foto); r.setClearColor(0, 0); r.clear();
     if (this.cartas) { g.scale.y = -1; g.position.y = 2 * AGUA; g.updateMatrixWorld(true); this.cartas.forEach(c => c.prepara(M.cam)); r.render(g, M.cam); g.scale.y = 1; g.position.y = 0; g.updateMatrixWorld(true); this.cartas.forEach(c => c.prepara(M.cam)); }
@@ -101,34 +108,20 @@ class Escena extends Base {
 
 /* Arranca el agua en `lienzo` y devuelve con qué manejarla. */
 export async function abrirMundos(lienzo) {
-  if (!puede()) throw new Error('sin 3D');
-  await cargarComun();
-  const M = new Motor(lienzo), E = new Escena(M); let t = 0, antes = 0, n = 0, vivo = true, cuadros = [], fin = null, choque = null, zona = () => [.5, .5, 300];
-  M.reducido = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const medir = () => { M.medida(innerWidth, innerHeight, devicePixelRatio || 1); E.zona = zona(); };
-  const cuadro = dt => { t += dt; M.mueve(dt, t); E.avanza(t); E.refleja(); M.dibuja(E.esc); if (choque && t > E.va + CIERRA) { const f = choque; choque = null; f(); if (!M.reducido) for (const x of [-.6, .6]) E.onda(x, .6, 1.8); } if (fin && t > E.va + E.final) { const f = fin; fin = null; f(); } };
-  // con el tablero a la vista alcanza con la mitad de los cuadros: el agua se mueve lento
-  const bucle = ms => {
-    if (!vivo) return; requestAnimationFrame(bucle); if (document.hidden) { antes = 0; return; } if (!E.cartas && n++ % 2) return;
-    const d = antes ? ms - antes : 0; antes = ms; if (E.cartas && d && d < 250) { cuadros.push(d); if (cuadros.length >= 50) { const m = cuadros.sort((a, b) => a - b)[25]; cuadros = []; if (m > 19 && M.calidad > .5) { M.calidad *= .82; medir(); } } }
-    cuadro(Math.min(d / 1000, .05));
-  };
-  const mueve = e => { M.puntero.activo = e.type !== 'pointerup' && e.type !== 'pointercancel'; M.puntero.x = e.clientX / innerWidth * 2 - 1; M.puntero.y = 1 - e.clientY / innerHeight * 2; };
-  for (const x of ['pointerdown', 'pointermove', 'pointerup', 'pointercancel']) addEventListener(x, e => { if (E.cartas) mueve(e); }, { passive: true });
-  addEventListener('resize', medir); medir(); M.r.setRenderTarget(M.rt); M.r.compile(E.esc, M.cam); requestAnimationFrame(bucle);
+  const v = await vivir(lienzo, M => new Escena(M)), { M, E } = v;
   const enMundo = x => (x / innerWidth - .5) * 2 * (E.vista?.[2] ? 1.4 * innerWidth / E.vista[2] : 2);
   return {
-    alCortarse(f) { lienzo.addEventListener('webglcontextlost', e => { e.preventDefault(); vivo = false; const c = choque, g = fin; choque = fin = null; f(); c?.(); g?.(); }); },
-    zona(f) { zona = f; E.zona = f(); },
+    alCortarse(f) { v.alCortarse(() => { const c = E.choque, g = E.fin; E.choque = E.fin = null; f(); c?.(); g?.(); }); },
+    zona(f) { E.dondeVan = f; E.zona = f(); },
     toca(x, lado) { E.onda(enMundo(x), 1.2, 1); if (lado != null) E.pide[lado] = 1; },
     suelta(lado) { E.pide[lado] = 0; },
     choca() { E.onda(-1.1, 1, 1.5); E.onda(1.1, 1, 1.5); E.pide = [0, 0]; },
     // baja las dos cartas; rechaza si falta un archivo
-    async enfrenta(g, n) { const c = await Promise.all([g, n].map(p => Carta.crea(p, 'bronce'))); E.pon(c); E.caidas = 0; E.va = 1e9; E.llega = t + .05; E.pide = [1, 1]; },
+    async enfrenta(g, n) { const c = await Promise.all([g, n].map(p => Carta.crea(p, 'bronce'))); E.pon(c); E.caidas = 0; E.va = 1e9; E.llega = v.t + .05; E.pide = [1, 1]; },
     // une los dos mundos; se cumple cuando la escena termina
-    funde(alEstallar) { E.va = M.reducido ? t - E.final : t; choque = alEstallar; return new Promise(ok => { fin = ok; }); },
-    salta() { if (fin && t < E.va + E.final) E.va = t - E.final; },
+    funde(alEstallar) { E.va = M.reducido ? v.t - E.final : v.t; E.choque = alEstallar; return new Promise(ok => { E.fin = ok; }); },
+    salta() { if (E.fin) E.va = Math.min(E.va, v.t - E.final); },
     vacia() { E.quita(); E.va = E.llega = 1e9; E.pide = [0, 0]; },
-    prueba: { cuadro, E, M, ir(d) { vivo = false; let q = d; while (q > 0) { cuadro(Math.min(.05, q)); q -= .05; } return lienzo.toDataURL('image/jpeg', .9); } },
+    prueba: v,
   };
 }

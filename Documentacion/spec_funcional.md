@@ -107,7 +107,7 @@ Cielo nocturno SVG. La jugadora conecta estrellas siguiendo el patrón real simp
 
 ## 5. Módulo Ordená el Mito (Ola 2 — enciende capítulos)
 
-Las escenas de un mito aparecen desordenadas como mini-tarjetas ilustradas. La jugadora las secuencia en orden **causal** (qué causa qué, no cronología plana). Al ordenar bien, se enciende un capítulo del personaje protagonista de ese mito.
+Las escenas de un mito aparecen desordenadas como tarjetas de texto, con la ilustración del protagonista detrás, que toma color a medida que se ordenan. La jugadora las secuencia en orden **causal** (qué causa qué, no cronología plana). Al ordenar bien, se enciende un capítulo del personaje protagonista de ese mito.
 
 - Datos: cada mito secuenciable define personaje, escenas (con texto corto e ícono), orden correcto, capituloQueEnciende, estado (borrador/publicado), y el "¿Por qué?" que se revela al completar.
 - Es el tutorial encubierto de la estructura narrativa: entrena secuencia causa-efecto, base de todo lo demás.

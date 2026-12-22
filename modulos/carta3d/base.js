@@ -1,4 +1,4 @@
-import { T, G, azar, mezcla, paso, textura } from './motor.js';
+import { Motor, T, G, azar, mezcla, paso, textura } from './motor.js';
 // GSAP viene como script clásico, no como módulo: se carga con una etiqueta y se espera.
 await new Promise((ok, falla) => { const e = document.createElement('script'); e.src = new URL('../../lib/gsap.min.js', import.meta.url).href; e.onload = ok; e.onerror = falla; document.head.append(e); });
 export const gsap = window.gsap;
@@ -49,3 +49,27 @@ export class Base {
 export function borde(s, lado = 1, an = 2.1, al = 2.8) { const a = s * Math.PI, x = Math.sin(a), y = Math.cos(a), k = Math.min(an / 2 / Math.max(1e-4, Math.abs(x)), al / 2 / Math.max(1e-4, Math.abs(y))); return [x * k * lado, y * k, 0]; }
 // ubica la carta en una zona de la pantalla: centro (0 a 1) y alto en píxeles
 export function encuadra(M, s, cx, cy, alto) { s.camZ = 2.8 * M.h / alto / 2 / Math.tan(M.cam.fov * Math.PI / 360) / M.dist; s.miraY = 0; M.cam.setViewOffset(M.w, M.h, (.5 - cx) * M.w, (.5 - cy) * M.h, M.w, M.h); }
+
+/* Una escena siempre viva detrás de la pantalla de un módulo (Espejo, Ordená).
+   `crea` recibe el motor y devuelve la escena, que tiene que decir si está `activa`
+   (todos los cuadros) o de fondo (la mitad: alcanza y gasta menos batería).
+   Rechaza si el dispositivo no puede con el 3D. */
+export async function vivir(lienzo, crea) {
+  if (!puede()) throw new Error('sin 3D');
+  await cargarComun();
+  const M = new Motor(lienzo), E = crea(M), v = { M, E, t: 0, vivo: true, cuadro, medir }; let antes = 0, n = 0, cuadros = [];
+  function medir() { M.medida(innerWidth, innerHeight, devicePixelRatio || 1); E.alMedir?.(); }
+  function cuadro(dt) { v.t += dt; M.mueve(dt, v.t); E.avanza(v.t); E.antes?.(); M.dibuja(E.esc); E.despues?.(v.t); }
+  const bucle = ms => {
+    if (!v.vivo) return; requestAnimationFrame(bucle); if (document.hidden) { antes = 0; return; } if (!E.activa && n++ % 2) return;
+    const d = antes ? ms - antes : 0; antes = ms; if (E.activa && d && d < 250) { cuadros.push(d); if (cuadros.length >= 50) { const m = cuadros.sort((a, b) => a - b)[25]; cuadros = []; if (m > 19 && M.calidad > .5) { M.calidad *= .82; medir(); } } }
+    cuadro(Math.min(d / 1000, .05));
+  };
+  const mueve = e => { M.puntero.activo = e.type !== 'pointerup' && e.type !== 'pointercancel'; M.puntero.x = e.clientX / innerWidth * 2 - 1; M.puntero.y = 1 - e.clientY / innerHeight * 2; };
+  for (const x of ['pointerdown', 'pointermove', 'pointerup', 'pointercancel']) addEventListener(x, e => { if (E.activa) mueve(e); }, { passive: true });
+  addEventListener('resize', medir); medir(); M.r.setRenderTarget(M.rt); M.r.compile(E.esc, M.cam); requestAnimationFrame(bucle);
+  v.alCortarse = f => lienzo.addEventListener('webglcontextlost', e => { e.preventDefault(); v.vivo = false; f(); });
+  // para las pruebas: avanza `d` segundos y devuelve la imagen
+  v.ir = d => { v.vivo = false; while (d > 0) { cuadro(Math.min(.05, d)); d -= .05; } return lienzo.toDataURL('image/jpeg', .9); };
+  return v;
+}

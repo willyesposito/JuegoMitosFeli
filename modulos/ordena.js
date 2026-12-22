@@ -13,17 +13,71 @@
    orden completo, toca Confirmar y el juego le dice cuántas escenas están en
    su lugar, sin decir cuáles. Así no alcanza con probar intercambios hasta
    que algo se marque: hay que leer las escenas. Sin límite de intentos ni
-   castigo, igual que en las otras dificultades. */
+   castigo, igual que en las otras dificultades.
+
+   Lo que se ve: la ilustración del protagonista detrás, apagada, que toma
+   color con cada escena en su lugar (modulos/carta3d/cuadro.js). En difícil
+   solo cambia al confirmar, para no delatar nada. Sin 3D, la misma
+   ilustración queda quieta y toma color igual. */
 
 let catalogo = [];
 let idx = 0;
-let fase = "ordenando"; // ordenando | ceremonia | capitulo | completada
-let tokenSecuencia = 0;
+let fase = "ordenando"; // ordenando | cadena | ceremonia | capitulo | completada
 let orden = [];
 let solucion = [];
 let seleccionada = -1;
-let recienMovidas = [];
+let tarjetas = new Map();   // escena → su botón: es siempre el mismo, así se la puede ver viajar
 let ultimoResultado = null; // partida difícil: cuántas estaban en su lugar en la última confirmación
+
+/* La ilustración en 3D. Queda en null si el dispositivo no puede. */
+let cuadro = null;
+import("./carta3d/cuadro.js")
+  .then(m => m.abrirCuadro(document.getElementById("ordena-lienzo")))
+  .then(c => {
+    cuadro = c;
+    c.zona(zonaDelCuadro);
+    c.alCortarse(sinCuadro);
+    document.body.classList.add("con-cuadro");
+    if (catalogo.length) { ponerIlustracion(); pintar(); }
+  })
+  .catch(() => {});
+
+function sinCuadro() {
+  if (cuadro) cuadro.apaga();
+  cuadro = null;
+  document.body.classList.remove("con-cuadro");
+}
+
+/* Dónde va la ilustración: centro (0 a 1) y alto en píxeles. */
+function zonaDelCuadro() {
+  const W = innerWidth, H = innerHeight, ancho = W > H;
+  if (ancho) {
+    const alto = fase === "ceremonia" ? H * 1.04 : Math.max(H * 1.02, W * .5 / .75);
+    return [fase === "ceremonia" ? .5 : .24, alto / 2 / H, alto];
+  }
+  if (fase === "ceremonia") return [.5, .47, Math.max(H * .8, W * 1.2 / .75)];
+  const alto = W * 1.1 / .75;
+  return [.5, (44 + alto / 2) / H, alto];
+}
+
+function ponerIlustracion() {
+  requestAnimationFrame(() => {
+    const chip = document.querySelector(".ordena-chip.activo");
+    if (chip) chip.parentElement.scrollLeft = chip.offsetLeft - (chip.parentElement.clientWidth - chip.offsetWidth) / 2;
+  });
+  const p = porId(actual().personaje);
+  const lamina = document.getElementById("ordena-lamina");
+  if (p.imagen && lamina.getAttribute("src") !== p.imagen) lamina.src = p.imagen;
+  if (cuadro) cuadro.pon(p).catch(sinCuadro);
+}
+
+/* Cuánto color le toca a la ilustración. En difícil, lo de la última confirmación. */
+function pintar() {
+  const bien = fase !== "ordenando" ? orden.length : esDificil() ? (ultimoResultado || 0) : cuantasEnSuLugar();
+  const k = bien / orden.length;
+  document.getElementById("ordena-lamina").style.setProperty("--color", k);
+  if (cuadro) cuadro.color(k);
+}
 
 function esDificil() {
   return dificultadActual() === "dificil";
@@ -103,27 +157,29 @@ function tocarEscena(i) {
   }
 
   const a = seleccionada, b = i;
+  const antes = [a, b].filter(enSuLugar);
   [orden[a], orden[b]] = [orden[b], orden[a]];
   seleccionada = -1;
-  recienMovidas = [a, b];
 
   // En difícil el orden se valida solo al confirmar.
-  if (esDificil()) {
-    sonar("dosNotas");
-    render();
-    setTimeout(() => { recienMovidas = []; render(); }, 500);
+  if (!esDificil() && cuantasEnSuLugar() === orden.length) {
+    ceremonia(actual());
     return;
   }
+  sonar("dosNotas");
+  render();
+  if (!esDificil()) [a, b].filter(k => enSuLugar(k) && !antes.includes(k)).forEach(k => soltarChispas(orden[k]));
+}
 
-  const completo = orden.every((e, k) => e.texto === solucion[k].texto);
-  if (completo) {
-    sonar("correcto");
-    ceremonia(actual());
-  } else {
-    sonar("dosNotas");
-    render();
-    setTimeout(() => { recienMovidas = []; render(); }, 500);
-  }
+function enSuLugar(k) {
+  return orden[k].texto === solucion[k].texto;
+}
+
+/* Las chispas salen de donde la tarjeta va a quedar. */
+function soltarChispas(escena) {
+  if (!cuadro) return;
+  const t = tarjetas.get(escena), r = t.parentElement.getBoundingClientRect();
+  cuadro.chispas(r.left + t.offsetLeft + t.offsetWidth / 2, r.top + t.offsetTop - t.parentElement.scrollTop, t.offsetWidth);
 }
 
 function confirmarOrden() {
@@ -131,8 +187,6 @@ function confirmarOrden() {
   seleccionada = -1;
   const bien = cuantasEnSuLugar();
   if (bien === orden.length) {
-    ultimoResultado = null;
-    sonar("correcto");
     ceremonia(actual());
     return;
   }
@@ -141,27 +195,52 @@ function confirmarOrden() {
   render();
 }
 
-function ceremonia(mito) {
+/* Se guarda apenas acierta: si cierra el juego en plena animación, ya es suyo. */
+async function ceremonia(mito) {
+  completarMito(mito);
+  ultimoResultado = null;
+  fase = "cadena";
+  render();
+  sonar("correcto");
+  // las escenas se encienden una por una, en el orden de la historia
+  const paso = 150;
+  orden.forEach((e, i) => {
+    tarjetas.get(e).style.setProperty("--turno", `${i * paso}ms`);
+    setTimeout(() => { if (fase === "cadena") { sonar("estrella", i); soltarChispas(e); } }, 250 + i * paso);
+  });
+  await pausaConToque(700 + orden.length * paso);
   fase = "ceremonia";
   render();
-  vibrar([30, 50, 30]);
-  const token = ++tokenSecuencia;
-  setTimeout(() => { if (token === tokenSecuencia) sonar("fanfarria"); }, 250);
-  setTimeout(() => {
-    if (token !== tokenSecuencia) return;
-    sonar("sello");
-    fase = "capitulo";
-    completarMito(mito);
-    render();
-  }, 1900);
+  if (cuadro) {
+    sonar("carga");
+    await cuadro.completa(() => { mostrarNombre(mito); sonar("impacto"); sonar("fanfarria"); vibrar([30, 50, 30]); });
+  } else {
+    mostrarNombre(mito);
+    sonar("fanfarria");
+    vibrar([30, 50, 30]);
+  }
+  await pausaConToque(1200);
+  document.getElementById("ordena-nombre").classList.add("oculto");
+  sonar("sello");
+  fase = "capitulo";
+  render();
+}
+
+addEventListener("pointerdown", () => { if (fase === "ceremonia" && cuadro) cuadro.salta(); });
+
+function mostrarNombre(mito) {
+  const capitulo = capituloDeMito(mito);
+  const el = document.getElementById("ordena-nombre");
+  el.textContent = capitulo && capituloListoParaMostrar(capitulo, true) ? capitulo.titulo : nombrePersonaje(mito);
+  el.classList.remove("oculto");
 }
 
 function prepararMito() {
   const mito = actual();
   solucion = mito.ordenCorrecto.map(i => mito.escenas[i]);
   seleccionada = -1;
-  recienMovidas = [];
   ultimoResultado = null;
+  if (cuadro) cuadro.calma();
   const hecho = estadoOrdena().completados.includes(mito.id);
   if (hecho) {
     orden = [...solucion];
@@ -173,27 +252,26 @@ function prepararMito() {
 }
 
 function elegir(id) {
-  tokenSecuencia++;
   const i = catalogo.findIndex(m => m.id === id);
   if (i === -1) return;
   idx = i;
   prepararMito();
+  ponerIlustracion();
   render();
 }
 
 function reiniciar() {
-  tokenSecuencia++;
+  if (cuadro) cuadro.calma();
   orden = escenasParaMostrar(actual());
   seleccionada = -1;
-  recienMovidas = [];
   ultimoResultado = null;
   fase = "ordenando";
   render();
 }
 
 function cerrarHoja() {
-  tokenSecuencia++;
   fase = "completada";
+  if (cuadro) cuadro.calma();
   orden = [...solucion];
   render();
 }
@@ -202,17 +280,17 @@ function cerrarHoja() {
 
 function textoInstruccion() {
   const m = actual();
-  if (fase === "ceremonia") return `¡El mito se ordena! ${nombrePersonaje(m)} 📜`;
-  if (fase === "capitulo") return "";
-  if (fase === "completada") return `Mito ordenado ✓ · Elegí otro mito`;
-  if (seleccionada !== -1) return "Tocá otra escena para intercambiarla con la elegida";
+  if (fase === "cadena") return "¡Así pasó!";
+  if (fase === "ceremonia" || fase === "capitulo") return "";
+  if (fase === "completada") return "Mito ordenado ✓ Elegí otro";
+  if (seleccionada !== -1) return "Ahora tocá la escena que va en su lugar";
   if (esDificil()) {
-    if (ultimoResultado === null) return "Leé las escenas, armá el orden completo y tocá Confirmar";
-    return `${ultimoResultado} de ${orden.length} en su lugar, no te digo cuáles · leé de nuevo y volvé a confirmar`;
+    if (ultimoResultado === null) return "Armá el orden completo y tocá Confirmar";
+    return `${ultimoResultado} de ${orden.length} en su lugar, pero no te digo cuáles`;
   }
-  const correctas = orden.filter((e, i) => e.texto === solucion[i].texto).length;
-  if (correctas === 0) return "Tocá dos escenas para intercambiarlas · ¿qué pasó primero?";
-  return `Vas bien: ${correctas} de ${orden.length} en su lugar · seguí intercambiando`;
+  const correctas = cuantasEnSuLugar();
+  if (correctas === 0) return "¿Qué pasó primero? Tocá dos escenas para cambiarlas";
+  return `Vas bien: ${correctas} de ${orden.length} en su lugar`;
 }
 
 /* ---------- Catálogo ---------- */
@@ -226,7 +304,8 @@ function renderCatalogo() {
     const activo = m.id === actual().id;
     const hecho = hechos.includes(m.id);
     boton.className = "ordena-chip" + (activo ? " activo" : "") + (hecho ? " hecho" : "");
-    boton.textContent = `📜 ${nombrePersonaje(m)}${hecho ? " ✓" : ""}`;
+    const p = porId(m.personaje);
+    boton.innerHTML = `${p.imagen ? `<img src="imagenes/mini/${p.id}.jpg" alt="" loading="lazy" onerror="this.remove()">` : ""}<span>${p.nombre}${hecho ? " ✓" : ""}</span>`;
     boton.setAttribute("aria-pressed", String(activo));
     boton.addEventListener("click", () => elegir(m.id));
     cont.appendChild(boton);
@@ -237,26 +316,45 @@ function renderCatalogo() {
 
 function renderTarjetas() {
   const cont = document.getElementById("ordena-tarjetas");
-  cont.innerHTML = "";
   const interactivo = fase === "ordenando";
+  const arriba = new Map([...tarjetas].filter(([, t]) => t.isConnected).map(([e, t]) => [e, t.offsetTop]));
 
+  // otro mito: tarjetas nuevas
+  if (!orden.every(e => tarjetas.has(e))) {
+    tarjetas = new Map(orden.map(e => [e, tarjetaDe(e)]));
+    cont.replaceChildren();
+    cont.scrollTop = 0;
+    arriba.clear();
+  }
+
+  const foco = document.activeElement;
   orden.forEach((escena, i) => {
+    const t = tarjetas.get(escena);
+    if (cont.children[i] !== t) cont.insertBefore(t, cont.children[i] || null);
     // En difícil ninguna tarjeta se marca sola mientras se ordena.
-    const correcta = fase !== "ordenando" || (!esDificil() && escena.texto === solucion[i].texto);
-    const tarjeta = document.createElement("button");
-    tarjeta.className = "ordena-tarjeta"
-      + (interactivo && seleccionada === i ? " seleccionada" : "")
-      + (correcta ? " correcta" : "")
-      + (recienMovidas.includes(i) ? " recien-movida" : "");
-    tarjeta.disabled = !interactivo;
-    tarjeta.setAttribute("aria-label", `Posición ${i + 1} de ${orden.length}: ${escena.texto}`);
-    tarjeta.innerHTML = `
-      <span class="ordena-tarjeta-numero">${i + 1}</span>
-      <span class="ordena-tarjeta-icono">${escena.icono}</span>
-      <span class="ordena-tarjeta-texto">${escena.texto}</span>`;
-    if (interactivo) tarjeta.addEventListener("click", () => tocarEscena(i));
-    cont.appendChild(tarjeta);
+    t.classList.toggle("correcta", !interactivo || (!esDificil() && enSuLugar(i)));
+    t.classList.toggle("seleccionada", interactivo && seleccionada === i);
+    t.disabled = !interactivo;
+    t.setAttribute("aria-label", `Posición ${i + 1} de ${orden.length}: ${escena.texto}`);
+    t.firstElementChild.textContent = i + 1;
   });
+  if (foco && cont.contains(foco)) foco.focus({ preventScroll: true });
+
+  // las que cambiaron de lugar viajan hasta el nuevo
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  orden.forEach(escena => {
+    const t = tarjetas.get(escena), d = arriba.has(escena) ? arriba.get(escena) - t.offsetTop : 0;
+    if (Math.abs(d) > 1) t.animate([{ transform: `translateY(${d}px)`, zIndex: 2 }, { transform: `translateY(${d * .4}px) scale(1.04)`, zIndex: 2, offset: .45 }, { transform: "none", zIndex: 2 }], { duration: 420, easing: "cubic-bezier(.3, .8, .3, 1)" });
+  });
+}
+
+function tarjetaDe(escena) {
+  const t = document.createElement("button");
+  t.type = "button";
+  t.className = "ordena-tarjeta";
+  t.innerHTML = `<span class="ordena-tarjeta-numero"></span><span class="ordena-tarjeta-texto">${escena.texto}</span>`;
+  t.addEventListener("click", () => tocarEscena(orden.indexOf(escena)));
+  return t;
 }
 
 /* ---------- Hoja de capítulo revelado ----------
@@ -279,18 +377,14 @@ function renderHoja() {
   hoja.innerHTML = `
     <div class="ordena-hoja-agarre"></div>
     <div class="ordena-hoja-encabezado">
-      <span class="ordena-hoja-badge">📜 ${listo ? `Nuevo capítulo: ${capitulo.titulo}` : `¡Encendiste algo de ${personaje.nombre}!`}</span>
-      <span class="ordena-hoja-modulo">🧩 Encendido en Ordená el Mito</span>
+      <span class="ordena-hoja-badge">${listo ? capitulo.titulo : `¡Encendiste algo de ${personaje.nombre}!`}</span>
+      <span class="ordena-hoja-modulo">Nuevo capítulo de ${personaje.nombre}</span>
     </div>
     <div class="ordena-hoja-cuerpo">
       ${listo ? `
-        <div class="ordena-hoja-titulo-fila">
-          <span class="ordena-hoja-numero">✦</span>
-          <strong>${capitulo.titulo} · <span class="ordena-hoja-personaje">${personaje.nombre}</span></strong>
-        </div>
         <p class="ordena-hoja-texto">${capitulo.texto}</p>
         <div class="ordena-hoja-porque">
-          <strong>💡 ¿Por qué?</strong>
+          <strong>¿Por qué?</strong>
           <p>${capitulo.porque}</p>
         </div>
       ` : `
@@ -298,7 +392,7 @@ function renderHoja() {
       `}
     </div>
     <div class="ordena-hoja-clave">
-      <strong>🧩 Lo que enseña este orden</strong>
+      <strong>Lo que enseña este orden</strong>
       <p>${m.porque}</p>
     </div>
     <div class="ordena-hoja-botones">
@@ -313,12 +407,15 @@ function renderHoja() {
 /* ---------- Render general ---------- */
 
 function render() {
-  document.getElementById("ordena-contador").textContent = `${estadoOrdena().completados.length} de ${catalogo.length} 📜`;
+  document.getElementById("ordena-contador").textContent = `${estadoOrdena().completados.length} de ${catalogo.length}`;
   document.getElementById("ordena-instruccion").textContent = textoInstruccion();
 
   renderCatalogo();
   renderTarjetas();
   renderHoja();
+  document.body.dataset.fase = fase;
+  pintar();
+  if (cuadro) cuadro.zona(zonaDelCuadro);
   document.getElementById("boton-confirmar-ordena").classList.toggle("oculto", !(esDificil() && fase === "ordenando"));
 }
 
@@ -366,6 +463,7 @@ async function iniciar() {
     if (i !== -1) idx = i;
   }
   prepararMito();
+  ponerIlustracion();
   render();
 
   if ("serviceWorker" in navigator && location.protocol.startsWith("http")) {

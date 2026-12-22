@@ -785,6 +785,15 @@ function vibrar(patron) {
 
 /* ---------- Utilidades genéricas ---------- */
 
+/* Espera `ms`. Un toque en la pantalla la corta: ninguna animación obliga a esperar. */
+function pausaConToque(ms) {
+  return new Promise(listo => {
+    const fin = () => { clearTimeout(reloj); removeEventListener("pointerdown", fin); listo(); };
+    const reloj = setTimeout(fin, ms);
+    addEventListener("pointerdown", fin);
+  });
+}
+
 function normalizar(texto) {
   return texto.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
 }
