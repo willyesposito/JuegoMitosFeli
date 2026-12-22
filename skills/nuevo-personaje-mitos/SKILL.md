@@ -6,7 +6,9 @@ description: Genera una única ilustración de personaje de Mundo de Mitos estri
 
 # Skill — Nuevo personaje Mitos
 
-**Regla vigente — 2026-11-04: riqueza narrativa e identidad mítica.** Priorizar que se entienda quién es el personaje y qué episodio representa. Se permiten prendas de cortes distintos, capas, tejidos, bordados, cierres, equipo, desgaste y objetos narrativos cuando aporten identidad o sentido a la escena; no hay un máximo fijo de prendas ni de detalles. Antes de generar, registrar los detalles elegidos en la ficha o el preflight y distinguir: (a) atributo o episodio respaldado, citando fuente; (b) interpretación artística autorizada, sin presentarla como dato del mito. La autorización general de Willy permite estas decisiones de diseño sin pedir aprobación por cada cierre o material. Para nuevos poderes, animales, símbolos de identidad o hechos narrativos, verificar la fuente y actualizar la ficha antes de dibujarlos. No agregar por rutina ni copiar el mismo kit entre personajes. Mantener rostro, identificador, acción, silueta y jerarquía legibles. Revisar también las omisiones de elementos exigidos; respetar condiciones y alternativas. Esta regla reemplaza las prohibiciones generales de adornos, el inventario cerrado absoluto y la base lisa obligatoria. Las exclusiones específicas contra errores míticos, anacronismos y clones siguen vigentes salvo decisión posterior expresa. Frigg puede conservar el acabado fotográfico aceptado por Willy; esta excepción no cambia el estilo general de la colección.
+**Regla vigente — 2026-11-04: riqueza narrativa e identidad mítica.** Priorizar que se entienda quién es el personaje y qué episodio representa. Se permiten prendas de cortes distintos, capas, tejidos, bordados, cierres, equipo, desgaste y objetos narrativos cuando aporten identidad o sentido a la escena; no hay un máximo fijo de prendas ni de detalles. Antes de generar, registrar los detalles elegidos en la ficha o el preflight y distinguir: (a) atributo o episodio respaldado, citando fuente; (b) interpretación artística autorizada, sin presentarla como dato del mito. La autorización general de Willy permite estas decisiones de diseño sin pedir aprobación por cada cierre o material. Para nuevos poderes, animales, símbolos de identidad o hechos narrativos, verificar la fuente y actualizar la ficha antes de dibujarlos. No agregar por rutina ni copiar el mismo kit entre personajes. Mantener rostro, identificador, acción, silueta y jerarquía legibles. Revisar también las omisiones de elementos exigidos; respetar condiciones y alternativas. Esta regla reemplaza las prohibiciones generales de adornos, el inventario cerrado absoluto y la base lisa obligatoria. Las exclusiones específicas contra errores míticos, anacronismos y clones siguen vigentes salvo decisión posterior expresa. La excepción fotográfica de Frigg terminó en diciembre de 2026: su imagen vigente usa el acabado común.
+
+**Regla vigente, 2026-12-22: más magia, sin llegar a dar miedo y fiel al mito.** Está en `Documentacion/estilo_visual_aprobado.md` §7 y vale para toda ilustración nueva o rehecha.
 
 Detalle y decisiones individuales: `Documentacion/criterio_riqueza_narrativa_2026-11-04.md`. Ante contradicción con restricciones anteriores de detalle, rige esta decisión.
 
@@ -134,6 +136,16 @@ Para generar un personaje nuevo:
 
 La generación de un personaje nuevo empieza **desde texto y desde cero**, siempre.
 
+### Rehacer una ilustración que ya existe (2026-12-22)
+
+Es la única excepción: se adjunta **la imagen actual del mismo personaje**, nunca la de otro, y se pide una edición. Así se hicieron las ocho aprobadas en diciembre. El pedido lleva tres bloques:
+
+- **CAMBIAR:** el episodio elegido, con fuente, y qué se tiene que ver de él.
+- **NO TOCAR:** rostro, edad, pose y todo lo que ya funciona.
+- **REGLAS:** formato 3:4, sin texto, acabado de animación, sin miedo ni violencia.
+
+Un pedido por conversación. Si el resultado trae un detalle que contradice el mito, se corrige o se descarta. En los pedidos a herramientas externas no va ningún dato de la jugadora.
+
 ---
 
 ## 3. Extracción del ADN del personaje
@@ -202,7 +214,7 @@ Aplicar siempre estas prohibiciones salvo autorización expresa del personaje ob
 - cuernos inventados;
 - alas inventadas;
 - armas inventadas;
-- animales acompañantes inventados;
+- animales acompañantes inventados (valen los que son del episodio, con fuente);
 - efectos mágicos inventados o decorativos agregados por fuera del identificador (partículas,
   chispas, estelas, purpurina, runas flotando, aura de cuerpo entero, halo detrás de la cabeza).
   **No confundir con la manifestación del don de `estilo_visual_aprobado.md` §7**, que sí está
