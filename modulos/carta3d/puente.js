@@ -117,9 +117,19 @@ function lanka() {
   for (let i = 0; i < 26; i++) { const x = -6.4 + i * .512; const y = .75 + 1.35 * Math.cos(x / 6.4 * 1.35) ** 1.4, z = 3.9 - Math.abs(x) * .12; L.push(pieza(caja(.53, .9, .30), { c: por(ORO, .8), m: 1, p: [x, y - .15, z] }), pieza(caja(.56, .07, .38), { c: ORO, m: 1, p: [x, y + .32, z] })); for (const k of [-.15, .15]) L.push(pieza(caja(.14, .16, .22), { c: ORO, m: 1, p: [x + k, y + .42, z] })); if (i % 3 === 1) L.push(pieza(caja(.12, .20, .04), { c: [2.6, 1.4, .5], e: 1.2, p: [x, y - .05, z + .16] })); } return junta(L);
 }
 
+// la ardilla del día 4, con sus tres rayas: 0,3 de alto, mirando a Lanka
+function ardillita() {
+  const c = [.62, .40, .22], claro = [.86, .70, .50], L = [], b = (r, o) => L.push(pieza(bola(r, 2), { c, ...o }));
+  b(.10, { p: [0, .11, 0], s: [.85, .85, 1.35] }); b(.068, { p: [0, .19, -.13] }); b(.034, { p: [0, .172, -.185], c: claro });
+  for (const s of [-1, 1]) { b(.020, { p: [s * .042, .252, -.115], s: [.7, 1.2, .6] }); b(.010, { p: [s * .040, .205, -.183], c: [.03, .02, .02] }); b(.030, { p: [s * .055, .03, -.08], s: [.8, .6, 1.3] }); b(.040, { p: [s * .065, .04, .07], s: [.8, .7, 1.3] }); }
+  for (const x of [-.034, 0, .034]) L.push(pieza(new T.TubeGeometry(new T.CatmullRomCurve3([[x, .165, -.09], [x * 1.15, .198, 0], [x, .165, .10]].map(v => new T.Vector3(...v))), 10, .010, 6), { c: [.16, .09, .05] }));
+  L.push(pieza(new T.TubeGeometry(new T.CatmullRomCurve3([[0, .10, .11], [0, .13, .22], [0, .27, .25], [0, .36, .18]].map(v => new T.Vector3(...v))), 16, .048, 8), { c: [.70, .48, .28] }), pieza(bola(.056, 2), { c: claro, p: [0, .37, .165] }));
+  return junta(L);
+}
+
 class Mar extends Base {
   constructor(M) {
-    super(M); const { esc, s } = this; Object.assign(s, { vin: .40, brillo: .55, croma: .0010 }); this.luzC = [1.5, .8, .4]; this.luzD = [0, .25, -1]; this.flashC = [1, .9, .7]; this.zona = () => null; this.k = 0; this.desde = 0; this.filas = 5; this.ver = 0; this.verM = 0; this.cam0 = null; this.fiesta = 0; this.fiestaM = 0; this.salpica = [];
+    super(M); const { esc, s } = this; Object.assign(s, { vin: .40, brillo: .55, croma: .0010 }); this.luzC = [1.5, .8, .4]; this.luzD = [0, .25, -1]; this.flashC = [1, .9, .7]; this.zona = () => null; this.k = 0; this.atras = 0; this.desde = 0; this.filas = 5; this.ver = 0; this.verM = 0; this.cam0 = null; this.fiesta = 0; this.fiestaM = 0; this.salpica = [];
     this.oc = new Uint8Array(7 * 41 * 4); this.tO = new T.DataTexture(this.oc, 7, 41, T.RGBAFormat, T.UnsignedByteType); this.tO.minFilter = this.tO.magFilter = T.LinearFilter; this.tO.needsUpdate = true; this.dia = new T.Vector4(0, 5, 0, 0);
     this.fondo = new Fondo(F_MAR, { uK: { value: 0 }, uFiesta: { value: 0 }, tO: { value: this.tO }, uDia: { value: this.dia }, uSol: { value: new T.Vector3(-.20, .075, -1).normalize() }, uLanka: { value: 1 } }); Object.assign(this.fondo.material, { transparent: false, depthTest: true }); this.fondo.renderOrder = 1; esc.add(this.fondo);
     // la piedra se tiñe del color del agua cuando se hunde
@@ -137,7 +147,9 @@ class Mar extends Base {
   }
   // el polvo de oro que deja Hanuman: cada mota nace donde él pasa
   rastro() { const n = 160, g = new T.BufferGeometry; this.rp = new Float32Array(n * 3).fill(-99); this.rt = new Float32Array(n).fill(-99); g.setAttribute('position', new T.BufferAttribute(this.rp, 3)); g.setAttribute('aT', new T.BufferAttribute(this.rt, 1)); const m = new T.ShaderMaterial({ transparent: true, depthWrite: false, blending: T.CustomBlending, blendSrc: T.OneFactor, blendDst: T.OneFactor, uniforms: { uT: G.uT, uA: { value: 800 } }, vertexShader: 'attribute float aT;uniform float uT,uA;varying float v;void main(){v=clamp((uT-aT)/1.5,0.,1.);vec3 p=position;p.y-=v*v*.35;gl_Position=projectionMatrix*viewMatrix*vec4(p,1.);gl_PointSize=uA*.10*(1.-v*.7)/gl_Position.w;}', fragmentShader: 'varying float v;void main(){float r=length(gl_PointCoord-.5)*2.;gl_FragColor=vec4(vec3(2.4,1.4,.45)*pow(max(0.,1.-r),2.5)*(1.-v)*(1.-v),0.);}' }), p = new T.Points(g, m); p.frustumCulled = false; p.renderOrder = 21; this.esc.add(p); this.ri = 0; return p; }
-  get activa() { return true; }
+  // quieta, alcanza con la mitad de los cuadros
+  get activa() { return !!(this.vuela || this.viaja || this.tiro || this.lista || this.fiestaM) || this.k < .97 || (this.tA ?? 0) < (this.hasta ?? 0); }
+  alLiviano() { [this.motas].forEach(h => { h.visible = false; }); }
   alMedir() { const { M } = this; this.z = this.zona() ?? { x: M.w / 2, y: M.h * .42, ancho: M.w, alto: M.h * .55 }; this.chispas.material.uniforms.uA.value = M.H; }
   marca(casillas, canal, v) { for (const [x, y] of casillas) { const i = ((y + 3) * 7 + x + 3) * 4 + canal; if (y > -4 && y < 38) this.oc[i] = v; } this.tO.needsUpdate = true; }
   chapuzon(x, z, k = 1) { const a = this.agua[this.nA++ % 3]; a.t = this.tA; a.p.position.set(x, 0, z); a.n.position.set(x, .04, z); a.p.scale.setScalar(k); a.n.tam = 2.4 * k; }
@@ -152,10 +164,12 @@ class Mar extends Base {
     p.lerp(p1, v); m.lerp(m1, v); p.x += M.incl.x * .30 * q + Math.sin(t * 63) * this.s.temblor * .02; p.y += M.incl.y * .16 * q; c.position.copy(p); c.lookAt(m); c.updateMatrixWorld();
   }
   cada(t) {
-    const { M } = this, q = M.reducido ? 0 : 1, dt = Math.min(.05, Math.max(0, t - (this.tA ?? t))), va = k => q ? 1 - Math.exp(-dt * k) : 1; this.tA = t; this.k += (1 - this.k) * va(2); this.ver += (this.verM - this.ver) * va(2.0); this.fiesta += (this.fiestaM - this.fiesta) * va(1); const ce = this.desde + (this.filas - 1) / 2; this.cen = this.cen == null ? ce : this.cen + (ce - this.cen) * va(2.2); this.filR = this.filR == null ? this.filas : this.filR + (this.filas - this.filR) * va(2.2);
+    const { M } = this, q = M.reducido ? 0 : 1, dt = Math.min(.05, Math.max(0, t - (this.tA ?? t))), va = k => q ? 1 - Math.exp(-dt * k) : 1; this.tA = t; this.k += (1 - this.k) * va(2); this.ver += (this.verM - this.ver) * va(2.0); this.fiesta += (this.fiestaM - this.fiesta) * va(1); const ce = this.desde + (this.filas - 1 - this.atras) / 2, R = this.filas + this.atras; this.cen = this.cen == null ? ce : this.cen + (ce - this.cen) * va(2.2); this.filR = this.filR == null ? R : this.filR + (R - this.filR) * va(2.2);
     if (this.viaja) { const f = (t - this.viaja.t) / 7.5; this.vuelo = f * f * (3 - 2 * f); if (f >= 1) { this.vuelo = 1; const g = this.viaja.f; this.viaja = null; g(); } }
     this.camara(t, q); this.s.temblor *= Math.exp(-dt * 6);
     this.dia.set(this.desde, this.desde + this.filas, 1 - this.ver, 0);
+    if (this.tiro) { const w = this.tiro, f = Math.min(1, (t - w.t) / w.d); w.o.x = mezcla(w.a[0], w.b[0], f); w.o.z = mezcla(w.a[1], w.b[1], f); w.o.y = .5 * (1 - f) + Math.sin(f * Math.PI) * 1.7; w.o.g.position.set(w.o.x, w.o.y, w.o.z); if (f >= 1) { this.tiro = null; w.f(); } }
+    this.cadaArena(t, dt, va);
     for (const o of this.piezas.values()) this.muevePieza(o, t, dt, q);
     for (const a of this.agua) { const e = t - a.t; a.p.visible = e < 1.4; a.p.u.uT.value = e; a.n.pone(Math.min(1, Math.max(0, e / 1.1))); }
     // la gente espera al borde de lo construido; al festejar, salta
@@ -164,6 +178,13 @@ class Mar extends Base {
     // Hanuman
     if (this.vuela) { const w = this.vuela, f = Math.min(1, Math.max(0, (t - w.t) / w.d)), p = w.c.getPoint(f), n = w.c.getTangent(f); this.han.visible = f < 1; this.han.position.copy(p); this.han.rotation.set(-1.05 + n.y * .5, Math.atan2(-n.x, -n.z), 0, 'YXZ'); this.han.scale.setScalar(w.e); if (q) for (let j = 0; j < 2; j++) { const i = this.ri++ % this.rt.length, r = () => (Math.random() - .5) * .22 * w.e; this.rp.set([p.x + r(), p.y + r() + .1, p.z + r()], i * 3); this.rt[i] = t; } const A = this.chispas.geometry.attributes; A.position.needsUpdate = A.aT.needsUpdate = true; w.cada?.(f, p); if (f >= 1) { this.vuela = null; w.f?.(); } }
     this.motas.position.z = -this.cen + 3; G.uLuzK.value = .9; this.fondo.u.uK.value = this.k; this.u.uFx.value = this.k; this.fondo.u.uFiesta.value = this.fiesta; this.resL.material.uniforms.uK.value = .28 + .30 * this.ver; this.fondo.prepara(M);
+  }
+  // la arena que va dejando la ardilla, y ella saltando de hueco en hueco
+  cadaArena(t, dt, va) {
+    const C = this.camino, n = C?.length || 0; if (!this.ardilla) { if (!n) return; const g = bola(.40, 3); g.scale(1.08, .34, 1.08); const P = g.attributes.position; for (let i = 0; i < P.count; i++) P.setY(i, P.getY(i) + ruido(P.getX(i) * 7, 3, P.getZ(i) * 7) * .03); g.computeVertexNormals(); this.gArena = junta([pieza(g, { c: [.86, .66, .40] })]); this.montones = []; this.ardilla = malla(ardillita(), this.mat({ uK: { value: 1.1 } })); this.ardilla.scale.setScalar(1.7); this.esc.add(this.ardilla); }
+    this.ardilla.visible = n > 0 && this.vuelo == null; while (this.montones.length < n) { const m = malla(this.gArena, this.m0); m.scale.setScalar(.01); this.esc.add(m); this.montones.push(m); }
+    this.montones.forEach((m, i) => { m.visible = i < n; if (i >= n) { m.scale.setScalar(.01); return; } m.position.set(C[i][0] - 1, .03, -(C[i][1] + this.desde)); m.scale.setScalar(m.scale.x + (1 - m.scale.x) * va(9)); }); if (!n) return;
+    const a = this.ardilla, [x, y] = C[n - 1], X = x - 1, Z = -(y + this.desde), d = Math.hypot(X - a.position.x, Z - a.position.z), k = va(12); if (d > 6) a.position.set(X, .16, Z); if (d > .05) a.rotation.y = Math.atan2(a.position.x - X, a.position.z - Z); a.position.x += (X - a.position.x) * k; a.position.z += (Z - a.position.z) * k; a.position.y = .16 + Math.min(.22, d * .3) + Math.abs(Math.sin(t * 3)) * .02;
   }
   muevePieza(o, t, dt, q) {
     const m = o.g, k = q ? 1 - Math.exp(-dt * 16) : 1; if (o.cae != null) {
@@ -191,22 +212,33 @@ export async function abrirMar(lienzo) {
   function saca(id) { const o = E.piezas.get(id); if (!o) return; if (o.cae != null) E.marca(o.cel, 0, 0); o.cae = null; o.vale = false; }
   function quita(id) { const o = E.piezas.get(id); if (!o) return; saca(id); E.esc.remove(o.g); o.g.traverse(m => m.geometry?.dispose()); E.piezas.delete(id); }
   function escollo(x, y) { const g = bola(.40, 4), P = g.attributes.position; for (let i = 0; i < P.count; i++) { const a = P.getX(i), b = P.getY(i), c = P.getZ(i), k = 1 + .35 * ruido(a * 5 + x * 3, b * 5, c * 5 + y); P.setXYZ(i, a * k * 1.05, b * k * 1.15, c * k * 1.05); } g.computeVertexNormals(); const m = malla(junta([pieza(g, { c: [.24, .27, .25] })]), E.m0); m.position.set(x - 1, .05, -(y + E.desde)); E.escollos.add(m); E.marca([[x, y + E.desde]], 0, 255); }
-  return {
-    alCortarse(f) { v.alCortarse(() => { E.viaja?.f(); E.vuela?.f?.(); E.piezas.forEach(o => o.alCaer?.()); f(); }); },
+  const manejo = {
+    alCortarse(f) { v.alCortarse(() => { E.viaja?.f(); E.vuela?.f?.(); E.tiro?.f(); E.piezas.forEach(o => o.alCaer?.()); f(); }); },
     zona(f) { E.zona = f; E.alMedir(); },
     // arranca un día: `desde` es la primera fila, contada desde la costa
-    dia({ desde, filas, escollos, hechos }) {
-      [...E.piezas.keys()].forEach(id => { if (!hechos || !id.startsWith('hecho')) quita(id); }); Object.assign(E, { desde, filas, verM: 0, vuelo: null, fiestaM: 0, frente: desde - .6 });
+    // `base` son las casillas que ya vienen hechas; `atras`, cuánta costa se ve
+    dia({ desde, filas, escollos, base = [], hechos, atras = 0 }) {
+      [...E.piezas.keys()].forEach(id => { if (!hechos || !id.startsWith('hecho')) quita(id); }); Object.assign(E, { desde, filas, atras, camino: null, tiro: null, verM: 0, vuelo: null, fiestaM: 0, frente: desde - .6 });
       E.escollos.clear(); E.tramos.clear(); E.oc.fill(0); E.tO.needsUpdate = true;
       // los tramos de los días anteriores
       const m = E.mat({ uLp: { value: new T.Vector3(0, .6, -desde) }, uK: { value: .7 } }); for (const h of hechos) { E.tramos.add(malla(roca(h.casillas, h.desde + 3, [.56, .42, .36]), E.m0)); const r = E.tramos.children.at(-1); r.position.set(-1, 0, -h.desde); E.tramos.add(malla(barandas(h.filas, h.desde), m)); E.marca(h.casillas.map(([x, y]) => [x, y + h.desde]), 0, 255); }
       E.marca([[0, -1], [1, -1], [2, -1], [0, -2], [1, -2], [2, -2]], 0, 0); escollos.forEach(([x, y]) => escollo(x, y));
+      if (base.length) { const r = malla(roca(base, desde + 5, [.56, .42, .36]), E.m0); r.position.set(-1, 0, -desde); E.tramos.add(r); E.marca(mundo(base), 0, 255); }
     },
     // la casilla (con decimales) que está debajo de un punto de la pantalla
     casilla(px, py) { const z = new T.Vector2(px / M.w * 2 - 1, 1 - py / M.h * 2); M.cam.updateMatrixWorld(); rayoDe.setFromCamera(z, M.cam); const p = new T.Vector3; return rayoDe.ray.intersectPlane(new T.Plane(new T.Vector3(0, 1, 0), -ALTO), p) ? { x: p.x + 1, y: -p.z - E.desde } : { x: -9, y: -9 }; },
     // la piedra en la mano; si `vale`, se marcan las casillas donde caería
     lleva(id, forma, x, y, vale) { const nueva = !E.piezas.has(id), o = E.piedra(id, forma); o.cae = null; o.x = x - 1; o.z = -(y + E.desde); o.y = vale ? .42 : .75; o.vale = vale; if (nueva) o.g.position.set(o.x, 1.0, o.z); if (previas.length) E.marca(previas, 1, 0); previas = vale ? mundo(forma.map(c => [c[0] + x, c[1] + y])) : []; if (vale) E.marca(previas, 1, 255); },
     suelta, saca, quita,
+    // día 2: la roca que espera en la punta del puente, la mira mientras se apunta y el tiro
+    lista(id) { const o = E.piedra(id, [[0, 0]]); o.x = 0; o.z = 1 - E.desde; o.y = .5; o.g.position.set(0, 1.2, o.z); E.lista = o; },
+    apunta(arco, pull) {
+      if (!E.mira) { const g = bola(.075, 1), m = new T.ShaderMaterial({ transparent: true, depthTest: false, depthWrite: false, vertexShader: 'void main(){gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}', fragmentShader: 'void main(){gl_FragColor=vec4(2.2,1.5,.6,1.);}' }); E.mira = Array.from({ length: 12 }, () => { const q = malla(g, m); q.renderOrder = 30; E.esc.add(q); return q; }); }
+      E.mira.forEach((q, i) => { q.visible = !!arco; if (arco) q.position.set(arco[i].x - 1, .5 + arco[i].alto, -(arco[i].y + E.desde)); }); if (E.lista) { E.lista.x = pull ? pull.dx * .3 : 0; E.lista.z = 1 - E.desde + (pull ? pull.dy * .22 : 0); }
+    },
+    lanza(id, x, y, entra) { const o = E.piedra(id, [[0, 0]]), a = [o.g.position.x, o.g.position.z], b = [x - 1, -(y + E.desde)]; E.lista = null; return new Promise(ok => { const fin = () => { if (entra) return suelta(id, [[0, 0]], x, y, .3).then(ok); E.chapuzon(b[0], b[1], .7); E.s.temblor = .5; quita(id); ok(); }; if (M.reducido) return fin(); E.tiro = { t: v.t, d: .55 + Math.hypot(b[0] - a[0], b[1] - a[1]) * .07, o, a, b, f: fin }; }); },
+    // día 4: los huecos que la ardilla ya llenó, en orden
+    arena(camino) { if (E.camino) E.marca(mundo(E.camino), 0, 0); E.camino = camino.map(c => [...c]); E.marca(mundo(E.camino), 0, 255); },
     // Hanuman trae la piedra volando y la deja en su lugar
     trae(id, forma, x, y) { const o = E.piedra(id, forma), X = x - 1 + o.cx, Z = -(y + E.desde + o.cy); if (M.reducido) return suelta(id, forma, x, y); return new Promise(ok => { E.vuela = { t: v.t, d: 1.9, e: 1.7, c: curva([[5, 3.4, Z - 5], [2.4, 2.4, Z - 1.6], [X, 1.5, Z], [-3, 2.8, Z + .2], [-7, 4.5, Z - 3]]), cada(f, p) { if (f < .5) { o.cae = null; o.x = p.x - o.cx; o.y = p.y - .62; o.z = p.z + o.cy; o.g.position.set(o.x, o.y, o.z); } else if (!o.dejo) { o.dejo = 1; suelta(id, forma, x, y, .9).then(ok); } } }; }); },
     // el tramo quedó firme: barandas, lámparas y vista a Lanka
@@ -216,4 +248,8 @@ export async function abrirMar(lienzo) {
     salta() { if (E.viaja) E.viaja.t = Math.min(E.viaja.t, v.t - 7.4); },
     prueba: v,
   };
+  // cada orden despierta la escena por unos segundos
+  for (const [k, f] of Object.entries(manejo)) if (typeof f === 'function') manejo[k] = (...a) => { E.hasta = v.t + 3; return f(...a); };
+  if (M.liviano) E.alLiviano();
+  return manejo;
 }

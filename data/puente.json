@@ -6,79 +6,54 @@
       "texto": "Rama tiene que cruzar el mar para rescatar a Sita, y le pide paso al Océano. Espera tres días y no le contestan. Cuando tensa el arco, el Océano sale del agua y le da una idea: «Nala es hijo del constructor de los dioses. Que haga un puente, y yo lo voy a sostener».",
       "logro": "Catorce yojanas en un solo día. Nala marca el camino y los vanaras, el pueblo mono, corren a buscar más piedra.",
       "filas": 5,
-      "escollos": [[1, 2]],
       "yojanas": 14,
-      "piedras": [
-        [[0, 0], [0, 1], [0, 2]],
-        [[0, 0], [0, 1], [0, 2], [1, 0]],
-        [[0, 0], [0, 1], [0, 2], [1, 2]],
-        [[0, 0], [0, 1], [1, 0]]
-      ],
-      "sobra": [[0, 0], [0, 1], [1, 0], [1, 1]]
+      "tipo": "encastre",
+      "piedras": 4,
+      "hechas": {
+        "facil": 1,
+        "normal": 0,
+        "dificil": 0
+      },
+      "guia": "Tocá una piedra para girarla. Arrastrala al agua para ponerla."
     },
     {
       "titulo": "Un bosque al hombro",
-      "texto": "Los vanaras traen los árboles enteros, algunos con las raíces y todo: palmeras, mangos, bambúes, granados en flor.",
+      "texto": "Los vanaras arrancan árboles enteros, algunos con las raíces y todo, y levantan rocas grandes como elefantes. Desde la punta del puente las tiran al mar. Hoy tirás vos.",
       "logro": "Treinta y cuatro yojanas. Cada roca que cae levanta el agua hasta el cielo.",
       "filas": 7,
-      "escollos": [[0, 4]],
       "yojanas": 20,
-      "piedras": [
-        [[0, 0], [0, 1], [0, 2], [1, 0]],
-        [[0, 0], [0, 1], [0, 2], [1, 0], [1, 2]],
-        [[0, 0], [0, 1], [1, 0]],
-        [[0, 0], [0, 1], [1, 1], [1, 2]],
-        [[0, 0], [1, 0], [1, 1], [2, 1]]
-      ],
-      "sobra": [[0, 0], [0, 1], [0, 2], [1, 2]]
+      "tipo": "lanzar"
     },
     {
       "titulo": "Las cuerdas y las varas",
-      "texto": "Para que el puente no se tuerza, unos vanaras tienden cuerdas larguísimas. Otros sostienen varas para medir.",
+      "texto": "Para que el puente no se tuerza, unos vanaras tienden cuerdas larguísimas. Otros sostienen varas para medir. El tramo de hoy mide veintiuna yojanas, ni una más ni una menos.",
       "logro": "Cincuenta y cinco yojanas. El puente va derecho como la raya de un peinado: así lo cuenta el poema.",
       "filas": 7,
-      "escollos": [],
       "yojanas": 21,
-      "piedras": [
-        [[0, 0], [0, 1], [0, 2], [0, 3]],
-        [[0, 0], [0, 1], [0, 2], [1, 0]],
-        [[0, 0], [0, 1], [0, 2], [1, 1], [1, 2]],
-        [[0, 0], [0, 1], [1, 0]],
-        [[0, 0], [0, 1], [1, 1], [1, 2], [2, 1]]
-      ],
-      "sobra": [[0, 0], [0, 1], [1, 0], [1, 1]]
+      "tipo": "varas"
     },
     {
       "titulo": "La ardilla",
       "texto": "Cuentan en la India que una ardilla también quiso ayudar. Se mojaba, se revolcaba en la arena y la sacudía entre las piedras, para rellenar los huecos. Rama le acarició el lomo, y por eso las ardillas de allá tienen tres rayas.",
       "logro": "Setenta y siete yojanas. Ninguna ayuda es demasiado chica.",
       "filas": 8,
-      "escollos": [[2, 2], [0, 5]],
       "yojanas": 22,
-      "piedras": [
-        [[0, 0], [0, 1], [0, 2]],
-        [[0, 0], [0, 1], [0, 2], [1, 0], [1, 2]],
-        [[0, 0], [0, 1], [0, 2], [1, 0], [2, 0]],
-        [[0, 0], [0, 1], [0, 2], [1, 2]],
-        [[0, 0], [0, 1], [1, 1], [1, 2], [2, 1]]
-      ],
-      "sobra": [[0, 0], [0, 1], [0, 2], [1, 0], [1, 1]]
+      "tipo": "ardilla"
     },
     {
       "titulo": "La otra orilla",
-      "texto": "Ya se ven las torres de Lanka. Faltan veintitrés yojanas, el tramo más largo de todos.",
+      "texto": "Ya se ven las torres de Lanka. Faltan veintitrés yojanas, el tramo más largo de todos. Los vanaras trabajaron hasta de noche.",
       "logro": "¡Cien yojanas en cinco días! Los dioses se asoman para mirar.",
       "filas": 8,
-      "escollos": [[1, 4]],
       "yojanas": 23,
-      "piedras": [
-        [[0, 0], [0, 1], [0, 2], [0, 3]],
-        [[0, 0], [0, 1], [0, 2], [0, 3], [1, 3]],
-        [[0, 0], [0, 1], [0, 2], [1, 0], [1, 1]],
-        [[0, 0], [0, 1], [0, 2], [1, 0], [2, 0]],
-        [[0, 0], [0, 1], [0, 2], [1, 2]]
-      ],
-      "sobra": [[0, 1], [1, 0], [1, 1], [1, 2], [2, 1]]
+      "tipo": "encastre",
+      "piedras": 6,
+      "hechas": {
+        "facil": 3,
+        "normal": 2,
+        "dificil": 1
+      },
+      "guia": "Los vanaras trabajaron de noche. Poné las piedras que faltan."
     }
   ],
   "final": {

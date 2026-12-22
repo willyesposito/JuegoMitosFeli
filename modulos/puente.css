@@ -17,12 +17,24 @@ body { background: linear-gradient(180deg, #2b1a52 0%, #a14a48 16%, #17565f 30%,
 .puente-bandeja { flex: none; padding: 10px 12px calc(14px + env(safe-area-inset-bottom)); background: linear-gradient(180deg, transparent, rgba(var(--tinte), .82) 26%); }
 .puente-piedras { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 6px; min-height: 172px; }
 .puente-piedra { position: relative; display: grid; place-items: center; width: 82px; height: 82px; touch-action: none; border-radius: 14px; transition: opacity .25s, scale .2s; }
-.puente-piedra svg { width: 74px; height: 74px; overflow: visible; filter: drop-shadow(0 5px 5px rgba(0, 0, 0, .45)); transition: rotate .24s cubic-bezier(.3, 1.5, .5, 1); }
+.puente-piedra svg { width: 74px; height: 74px; overflow: visible; transition: rotate .24s cubic-bezier(.3, 1.5, .5, 1); }
 .puente-piedra .canto { fill: #6f4d3a; }
 .puente-piedra .tapa { fill: var(--c, #b98d68); stroke: var(--c, #b98d68); stroke-width: .10; stroke-linejoin: round; }
 .puente-piedra .brillo { fill: none; stroke: #ffe3b4; stroke-width: .035; opacity: .8; }
 .puente-piedra.puesta { opacity: .16; pointer-events: none; }
 .puente-piedra.en-mano { opacity: .25; }
+/* Los días de lanzar, medir y la ardilla */
+.puente-dato { flex: 1 0 100%; text-align: center; font: 700 1.125rem/1.3 var(--voz); color: var(--marfil-suave); }
+.puente-dato b { font-size: 1.5rem; color: var(--oro); }
+.puente-vara { display: grid; grid-template-columns: 1.6ch auto; align-items: center; gap: 8px; min-height: 48px; padding: 6px 12px; border-radius: 12px; border: 1.5px solid rgba(255, 216, 103, .45); background: rgba(var(--tinte), .7); }
+.puente-vara b { font: 800 1.25rem/1 var(--voz); color: var(--oro); text-align: right; }
+.puente-vara span { width: calc(var(--n) * 11px); height: 14px; border-radius: 4px; background: repeating-linear-gradient(90deg, #d9a566 0 9.5px, #6f4d3a 9.5px 11px); }
+.puente-vara.puesta { border-color: var(--oro); background: rgba(255, 216, 103, .22); }
+#puente-svg .otra { fill: #c79a74; stroke: #c79a74; }
+#puente-svg .mira { fill: #ffe3b4; }
+#puente-svg .arena { fill: none; stroke: #e0b878; stroke-width: .72; stroke-linecap: round; stroke-linejoin: round; }
+#puente-svg .ardilla { fill: #8a5630; stroke: #ffe3b4; stroke-width: .05; }
+
 .puente-acciones { display: grid; grid-template-columns: 48px 1fr auto; align-items: center; gap: 14px; margin-top: 8px; }
 .puente-acciones .boton { min-height: 48px; padding: 8px 16px; }
 .puente-acciones .progreso i { height: 10px; }

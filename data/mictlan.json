@@ -82,8 +82,9 @@
       "id": "serpiente",
       "titulo": "La que cuida el camino",
       "papel": "Segundo papel",
-      "texto": "Una serpiente enorme guarda el camino. No los persigue: da siempre la misma ronda, y eso se puede aprender.",
-      "guia": "La serpiente avanza una casilla por cada paso tuyo. Cuidá también al viajero, que viene un paso atrás.",
+      "texto": "Una serpiente enorme guarda el camino. No los persigue: da siempre la misma ronda, y eso se puede aprender. Miren bien ahora, porque enseguida se apaga la luz.",
+      "mirar": "Mirá por dónde pasa la serpiente.",
+      "guia": "Ella avanza una casilla por cada paso tuyo. El viajero viene un paso atrás.",
       "golpe": "La serpiente pasó justo por ahí.",
       "logro": "La serpiente termina otra vuelta. Atrás de ella, el camino queda libre.",
       "tableros": [
@@ -218,86 +219,18 @@
       "titulo": "El viento de obsidiana",
       "papel": "Cuarto papel",
       "texto": "Después de ocho llanuras y ocho cerros empieza el viento. Es tan frío y tan filoso que parece hecho de obsidiana, el vidrio negro de los volcanes. Para abrigarse de ese viento, la familia le había dado al viajero ropa y mantas.",
-      "guia": "Cuando sople, los dos tienen que estar detrás de una piedra.",
+      "guia": "Corré de piedra en piedra. Cuando sople, los dos tienen que estar atrás de una.",
       "golpe": "El viento los hizo volver atrás.",
-      "logro": "El viento queda atrás. Adelante se oye agua.",
-      "tableros": [
-        {
-          "mapa": [
-            ".M...",
-            "..#..",
-            "..#..",
-            ".....",
-            "#..#.",
-            "#.#..",
-            "..P..",
-            "..V.."
-          ],
-          "peligro": {
-            "tipo": "viento",
-            "ciclo": [0, 0, 0, 1]
-          }
-        },
-        {
-          "mapa": [
-            ".M...",
-            "...#.",
-            "...#.",
-            "##...",
-            "....#",
-            ".##..",
-            "..P..",
-            "..V.."
-          ],
-          "peligro": {
-            "tipo": "viento",
-            "ciclo": [0, 0, 1, 0, 0, -1]
-          }
-        }
-      ]
+      "logro": "El viento queda atrás. Adelante se oye agua."
     },
     {
       "id": "rio",
       "titulo": "Chiconahuapan, los nueve ríos",
       "papel": "Quinto papel",
       "texto": "En la orilla esperan muchos perros. El blanco no cruza: dice que recién se lavó. El negro tampoco: dice que está manchado. Solo el bermejo se tira al agua cuando reconoce a su dueño. Entonces el viajero se sube a tu lomo.",
-      "guia": "El viajero va sobre tu lomo. Al final de cada paso, la corriente los lleva una casilla.",
+      "guia": "Nadá contra la corriente hasta el paso libre entre las piedras. No para nunca.",
       "golpe": "La corriente los llevó de vuelta.",
-      "logro": "Cuatro años duró el viaje, y no lo hizo solo ni un día.",
-      "tableros": [
-        {
-          "mapa": [
-            "..M..",
-            ".....",
-            "#..#.",
-            "#....",
-            ".....",
-            "....#",
-            "..P..",
-            "....."
-          ],
-          "peligro": {
-            "tipo": "rio",
-            "corrientes": [0, 0, 1, 1, 0, 0, 1, 0]
-          }
-        },
-        {
-          "mapa": [
-            "M....",
-            ".##..",
-            ".....",
-            "...##",
-            "....#",
-            "#....",
-            "..P..",
-            "....."
-          ],
-          "peligro": {
-            "tipo": "rio",
-            "corrientes": [0, 0, -1, -1, -1, 1, 1, 0]
-          }
-        }
-      ]
+      "logro": "Cuatro años duró el viaje, y no lo hizo solo ni un día."
     }
   ],
   "final": {
@@ -307,6 +240,6 @@
       "Allá no se llegaba por haber sido bueno o malo. Casi todos hacían ese camino, los señores y los que trabajaban la tierra. Por eso importaba tanto lo que cada uno llevaba: los papeles, el abrigo y un perro que lo quisiera."
     ],
     "porque": "Los mexicas pensaban la muerte como un viaje largo, y a un viaje largo se va preparado. La familia no podía acompañar a quien se iba, pero sí podía ayudarlo: le daba papeles, ropa y un perro que supiera nadar. Cada regalo era una manera de seguir cuidándolo desde lejos.",
-    "nota": "Lo contaron ancianos mexicas a fray Bernardino de Sahagún, en el siglo XVI. Los tableros y los turnos los inventó este juego."
+    "nota": "Lo contaron ancianos mexicas a fray Bernardino de Sahagún, en el siglo XVI. Los tableros, los turnos y las ráfagas los inventó este juego."
   }
 }

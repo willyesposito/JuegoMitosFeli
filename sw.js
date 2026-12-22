@@ -1,7 +1,7 @@
 /* Service worker: deja el juego disponible offline una vez cargado.
    Al cambiar cualquier archivo, subir la versión para que se actualice la caché. */
 
-const VERSION = "feli-mitos-v3.21.6";
+const VERSION = "feli-mitos-v3.22.0";
 const ARCHIVOS = [
   "./",
   "index.html",
@@ -93,6 +93,7 @@ const ARCHIVOS = [
   "puente.html",
   "modulos/puente.css",
   "modulos/puente.js",
+  "modulos/puente-dias.js",
   "modulos/carta3d/puente.js",
   "data/puente.json",
   "mictlan.html",

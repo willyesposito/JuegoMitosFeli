@@ -135,7 +135,9 @@ class Sala extends Base {
     this.polvo = golpe('chispa', [.95, .70, .55], [.35, .22, .30], 60, r => { const a = r() * TAU, v = .3 + r() * .7; return { p: [Math.cos(a) * .13, -CADENA + .03, Math.sin(a) * .13], v: [Math.cos(a) * v, .3 + r() * .7, Math.sin(a) * v], t0: 0, vida: .35 + r() * .5, tam: .005 + r() * .009 }; }, { arr: 2.5, grav: [0, -2.2, 0], estira: .02 });
     this.anillo = new Anillo([2.2, 1.5, .6], { piso: true, tam: 1.0 }); this.anillo.position.y = -CADENA + .02; this.platos[0].add(this.anillo); this.aT = -99;
   }
-  get activa() { return true; }
+  // quieta, alcanza con la mitad de los cuadros
+  get activa() { return !!this.viaje || this.k < .97 || (this.tA ?? 0) < (this.hasta ?? 0); }
+  alLiviano() { [this.humo, this.motas].forEach(h => { h.visible = false; }); }
   alMedir() {
     const { M } = this, c = M.cam, z = this.zona() ?? { x: M.w / 2, y: M.h * .4, ancho: M.w, alto: M.h * .6 }, tg = Math.tan(c.fov * Math.PI / 360);
     // entra la balanza completa: 1,95 de ancho por 1,85 de alto
@@ -164,7 +166,7 @@ class Sala extends Base {
 export async function abrirSala(lienzo) {
   const v = await vivir(lienzo, M => new Sala(M), { inclina: true }), { M, E } = v;
   const manda = f => { if (M.reducido) { f(); return Promise.resolve(); } return new Promise(ok => { E.viaje = { t: v.t, f: () => { f(); ok(); } }; }); };
-  return {
+  const manejo = {
     alCortarse(f) { v.alCortarse(() => { const x = E.viaje; f(); x?.f(); }); },
     // dónde entra la balanza: centro (x, y), ancho y alto en píxeles
     zona(f) { E.zona = f; E.alMedir(); },
@@ -182,4 +184,8 @@ export async function abrirSala(lienzo) {
     luz(si) { E.claroM = si ? 1 : 0; },
     prueba: v,
   };
+  // cada orden despierta la escena por unos segundos
+  for (const [k, f] of Object.entries(manejo)) if (typeof f === 'function') manejo[k] = (...a) => { E.hasta = v.t + 3; return f(...a); };
+  if (M.liviano) E.alLiviano();
+  return manejo;
 }
