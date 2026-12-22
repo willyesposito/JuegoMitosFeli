@@ -88,10 +88,10 @@ Todas las imágenes de la columna «Imagen integrada» están integradas. La col
 | Eros (`eros`) | [imagenes/eros.jpg](../imagenes/eros.jpg) | — | Rehecha en diciembre de 2026; se aprueba al mergear su PR. Alas doradas y flecha de punta dorada; lámpara y mariposas por Psique | — | Tanda 2, [episodios y fuentes](criterio_riqueza_narrativa_2026-11-04.md) |
 | Esfinge (`esfinge`) | [imagenes/esfinge.jpg](../imagenes/esfinge.jpg) | — | Rehecha en diciembre de 2026; se aprueba al mergear su PR. Cuerpo de león y alas, misma figura que en la carta de Edipo (Apolodoro 3.5.8); el acertijo en luz es interpretación | — | Tanda 2, [episodios y fuentes](criterio_riqueza_narrativa_2026-11-04.md) |
 | Fénix (`fenix`) | [imagenes/fenix.png](../imagenes/fenix.png) | — | Sin constancia | — | [C] |
-| Fenrir (`fenrir`) | [imagenes/fenrir.png](../imagenes/fenrir.png) | — | Sin constancia | — | [C] |
+| Fenrir (`fenrir`) | [imagenes/fenrir.png](../imagenes/fenrir.png) | — | Rehecha en diciembre de 2026. Tira de Gleipnir en la isla, con las cadenas de hierro rotas | — | Cuarta tanda, [episodios y fuentes](criterio_riqueza_narrativa_2026-11-04.md) |
 | Freya (`freya`) | [imagenes/freya.jpg](../imagenes/freya.jpg) | — | Sin constancia | — | [C] |
 | Frigg (`frigg`) | [imagenes/frigg.jpg](../imagenes/frigg.jpg) | — | Rehecha en diciembre de 2026; se aprueba al mergear el PR #75. Juramento de todas las cosas, menos el muérdago (Gylfaginning 49); hilos de luz: interpretación artística | — | [PR #75](https://github.com/willyesposito/JuegoMitosFeli/pull/75) |
-| Hades (`hades`) | [imagenes/hades.jpg](../imagenes/hades.jpg) | — | Integrada el 2026-12-21 con OK de Willy, que quiere volver a revisarla. Casco en la mano, en su reino | — | Archivo `28_hades_TESEO_20261107T1720.png` de Drive |
+| Hades (`hades`) | [imagenes/hades.jpg](../imagenes/hades.jpg) | — | Rehecha en diciembre de 2026. Con el casco que lo vuelve invisible y Cerbero ante las puertas | — | Cuarta tanda, [episodios y fuentes](criterio_riqueza_narrativa_2026-11-04.md) |
 | Héctor (`hector`) | [imagenes/hector.jpg](../imagenes/hector.jpg) | — | Retocada en diciembre de 2026 sobre la anterior, con más magia; se aprueba al mergear su PR. | — | Tercera tanda |
 | Hefesto (`hefesto`) | [imagenes/hefesto.jpg](../imagenes/hefesto.jpg) | — | Retocada en diciembre de 2026 sobre la anterior, con más magia; se aprueba al mergear su PR. | — | Tercera tanda |
 | Heimdall (`heimdall`) | [imagenes/heimdall.jpg](../imagenes/heimdall.jpg) | — | Sin constancia | — | [C] |
@@ -114,7 +114,7 @@ Todas las imágenes de la columna «Imagen integrada» están integradas. La col
 | Nausícaa (`nausicaa`) | [imagenes/nausicaa.jpg](../imagenes/nausicaa.jpg) | — | Retocada en diciembre de 2026 sobre la anterior, con más magia; se aprueba al mergear su PR. | — | Tercera tanda |
 | Nike (`nike`) | [imagenes/nike.png](../imagenes/nike.png) | — | Sin constancia | — | [C] |
 | Njörd (`njord`) | [imagenes/njord.jpg](../imagenes/njord.jpg) | — | Retocada en diciembre de 2026 sobre la anterior, con más magia; se aprueba al mergear su PR. | — | Tercera tanda |
-| Odín (`odin`) | [imagenes/odin.jpg](../imagenes/odin.jpg) | — | Integrada el 2026-12-21 con OK de Willy, que quiere volver a revisarla. Lanza, dos cuervos y nieve | — | Archivo `20_odin_TESEO_20261107T1720.png` de Drive |
+| Odín (`odin`) | [imagenes/odin.jpg](../imagenes/odin.jpg) | — | Rehecha en diciembre de 2026. Inclinado sobre el pozo de Mímir, con su ojo en el agua, los dos cuervos y Gungnir; la visión del lobo es interpretación | — | Cuarta tanda, [episodios y fuentes](criterio_riqueza_narrativa_2026-11-04.md) |
 | Odiseo (`odiseo`) | [imagenes/odiseo.jpg](../imagenes/odiseo.jpg) | — | Rehecha en diciembre de 2026; se aprueba al mergear su PR. Atado al mástil frente a las sirenas (Odisea 12); el canto como cintas de luz es interpretación. Pecho de las sirenas cubierto con plumas en el repo | — | Tanda 2, [episodios y fuentes](criterio_riqueza_narrativa_2026-11-04.md) |
 | Orfeo (`orfeo`) | [imagenes/orfeo.png](../imagenes/orfeo.png) | — | Sin constancia | — | [C] |
 | Orión (`orion`) | [imagenes/orion.jpg](../imagenes/orion.jpg) | — | Rehecha en diciembre de 2026; se aprueba al mergear su PR. Tres estrellas en el cinturón, maza de bronce, perro y escorpión en el cielo | — | Tanda 2, [episodios y fuentes](criterio_riqueza_narrativa_2026-11-04.md) |
@@ -131,7 +131,7 @@ Todas las imágenes de la columna «Imagen integrada» están integradas. La col
 | Psique (`psique`) | [imagenes/psique.jpg](../imagenes/psique.jpg) | — | Sin constancia | — | [C] |
 | Quirón (`quiron`) | [imagenes/quiron.jpg](../imagenes/quiron.jpg) | — | Rehecha en diciembre de 2026; se aprueba al mergear su PR. Cueva del Pelión con hierbas, mapa de estrellas y Aquiles con la lira (Aquileida) | — | Tanda 2, [episodios y fuentes](criterio_riqueza_narrativa_2026-11-04.md) |
 | Ratatosk (`ratatosk`) | [imagenes/ratatosk.png](../imagenes/ratatosk.png) | — | Sin constancia | — | [C] |
-| Rómulo y Remo (`romulo_remo`) | [imagenes/romulo_remo.jpg](../imagenes/romulo_remo.jpg) | — | Sin constancia | — | [C] |
+| Rómulo y Remo (`romulo_remo`) | [imagenes/romulo_remo.jpg](../imagenes/romulo_remo.jpg) | — | Rehecha en diciembre de 2026. Discuten por los buitres: doce para Rómulo y seis para Remo; la loba de luz es interpretación | — | Cuarta tanda, [episodios y fuentes](criterio_riqueza_narrativa_2026-11-04.md) |
 | Selene (`selene`) | [imagenes/selene.jpg](../imagenes/selene.jpg) | — | Rehecha en diciembre de 2026; se aprueba al mergear su PR. Carro de plata con dos caballos de luz y corona (Himno homérico 32) | — | Tanda 2, [episodios y fuentes](criterio_riqueza_narrativa_2026-11-04.md) |
 | Sif (`sif`) | [imagenes/sif.jpg](../imagenes/sif.jpg) | — | Sin constancia | — | [C] |
 | Sigurd (`sigurd`) | [imagenes/sigurd.jpg](../imagenes/sigurd.jpg) | — | Sin constancia | — | [C] |
