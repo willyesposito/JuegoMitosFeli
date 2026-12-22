@@ -64,11 +64,11 @@ function cierra(que) {
 
 /* ---------- La entrada propia de cada dorado ----------
    Si algo falla (un archivo que falta, un equipo que no la puede armar) se usa la apertura común. */
-async function traeDorada(p, c) {
+async function traeDorada(p, c, oro = false) {
   if (p.tier !== 'dorado' || matchMedia('(prefers-reduced-motion: reduce)').matches) return null;
   try {
     const { entradaDe } = await import('./doradas.js'); if (!M.w) M.medida(innerWidth, innerHeight, devicePixelRatio || 1);
-    const E = await entradaDe(p, M, c); if (!E) return null;
+    const E = await entradaDe(p, M, c, oro); if (!E) return null;
     // los dibujos se preparan antes de empezar, así el primer segundo no se traba
     M.r.setRenderTarget(M.rt); await M.r.compileAsync(E.esc, M.cam); return E;
   } catch (e) { console.warn('Sin entrada dorada:', e); return null; }
@@ -104,7 +104,11 @@ export const revelar = o => entra(o.personaje, 'bronce', async c => {
   guardaDorada(); dorada = await traeDorada(o.personaje, c);
   return { ...o, tipo: 'abrir', titulo: 'Se abre la carta', escena: dorada ?? (ap ??= new Apertura(M)).pon(c, o.personaje.mitologia).directa(), arma() { if (M.reducido && !dorada) ap.ev.abre = -ap.final; } };
 });
-export const convertir = o => entra(o.personaje, TIPO_METAL[o.personaje.tier] ?? 'bronce', c => ({ ...o, titulo: 'La carta se convierte', escena: (cv[o.tipo] ??= new Convierte(M, o.tipo)).pon(c), arma() { if (M.reducido) t = actual.final; } }));
+// un dorado se vuelve de oro en su propio mundo; los demás, y el arcoíris, usan la conversión común
+export const convertir = o => entra(o.personaje, TIPO_METAL[o.personaje.tier] ?? 'bronce', async c => {
+  guardaDorada(); if (o.tipo === 'oro') dorada = await traeDorada(o.personaje, c, true);
+  return { ...o, titulo: 'La carta se convierte', escena: dorada ?? (cv[o.tipo] ??= new Convierte(M, o.tipo)).pon(c), arma() { t = M.reducido ? actual.final : actual.desde ?? 0; } };
+});
 
 /* Nombres para elegir: el correcto y hasta cuatro de `pozo`. Dos son de otra
    mitología, para que la pista de «no es de...» sirva. No entra nadie nombrado
@@ -156,7 +160,7 @@ function cuadro(dt) {
   if (!juego.listo && t > fin() - .7) termina();
   M.mueve(dt, t); actual.avanza(t);
   // de la sala de las pistas al mundo del héroe se pasa por un fundido
-  if (actual === dorada) M.mFin.uniforms.expo.value *= Math.min(1, t / .35); else if (juego.cambia) M.mFin.uniforms.expo.value *= Math.max(0, (juego.cambia - t) / .4);
+  if (actual === dorada) M.mFin.uniforms.expo.value *= Math.min(1, (t - (dorada.desde ?? 0)) / .35); else if (juego.cambia) M.mFin.uniforms.expo.value *= Math.max(0, (juego.cambia - t) / .4);
   M.dibuja(actual.esc);
 }
 function bucle(ms) {

@@ -2,7 +2,7 @@
 
 Cómo funciona Mundo de Mitos hoy: qué desbloquea qué, cuándo hay premio, qué pasa al fallar y qué cambia con la dificultad.
 
-Al día con la versión **3.30.1** (22/12/2026). Describe lo que está publicado. Lo que está en borrador figura aparte, al final.
+Al día con la versión **3.31.0** (22/12/2026). Describe lo que está publicado. Lo que está en borrador figura aparte, al final.
 
 ## 1. El juego en un minuto
 
@@ -98,7 +98,7 @@ Cada capítulo se enciende de una manera fija, y la carta dice cuál:
 
 Los premios que se ven en la carta:
 
-1. **Historia completa:** con todos sus capítulos encendidos, la carta lleva el sello. Las de plata y oro además **cambian de marco**, con una animación que aparece en el momento, en el mismo juego que encendió el último capítulo (si el equipo no tiene 3D, en la Colección). Hasta entonces se ven con marco de bronce. El metal ganado no se pierde: si más adelante la carta suma capítulos, sigue de plata u oro y dice "Hay historia nueva".
+1. **Historia completa:** con todos sus capítulos encendidos, la carta lleva el sello. Las de plata y oro además **cambian de marco** (las doradas, dentro del mundo de su personaje), con una animación que aparece en el momento, en el mismo juego que encendió el último capítulo (si el equipo no tiene 3D, en la Colección). Hasta entonces se ven con marco de bronce. El metal ganado no se pierde: si más adelante la carta suma capítulos, sigue de plata u oro y dice "Hay historia nueva".
 2. **Leída** (solo Difícil): cada capítulo tiene una pregunta sobre su texto. Con todos los encendidos contestados bien, la carta lleva un libro y abre "Cómo lo imaginaron otros" si tiene obras cargadas (hoy, 14 personajes).
 3. **Arcoíris** (solo Difícil): historia completa **y** leída.
 
