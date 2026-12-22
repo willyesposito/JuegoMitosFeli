@@ -25,8 +25,9 @@ export class Base {
   avanza(t) {
     const { M, s } = this, c = M.cam; G.uT.value = t; this.tl.time(Math.min(Math.max(0, this.reloj ? this.reloj(t) : t), this.tl.duration()));
     const q = s.temblor * s.temblor * .16, n = (a, b) => Math.sin(t * a) * .6 + Math.sin(t * b + 1.3) * .4;
-    c.position.set(s.camX + n(61, 97) * q + M.incl.x * .35 * s.ctrl, s.camY + n(73, 113) * q, M.dist * s.camZ);
-    c.lookAt(n(57, 89) * q * .6, s.miraY + n(67, 101) * q * .6, 0); c.rotation.z += n(43, 71) * q * .09; c.updateMatrixWorld();
+    const v = this.enfoca?.(t) ?? s; // las entradas doradas llevan la cámara de su mundo al lugar final de la carta
+    c.position.set(v.camX + n(61, 97) * q + M.incl.x * .35 * s.ctrl, v.camY + n(73, 113) * q, M.dist * v.camZ);
+    c.lookAt(n(57, 89) * q * .6, v.miraY + n(67, 101) * q * .6, 0); c.rotation.z += n(43, 71) * q * .09; c.updateMatrixWorld();
     G.uLuz.value.setRGB(...this.luzC); G.uLuzDir.value.set(...this.luzD).normalize(); G.uLuzK.value = s.luz;
     this.cada?.(t);
     const u = M.mFin.uniforms, f = M.pantalla(new T.Vector3(...this.foco));

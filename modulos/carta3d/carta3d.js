@@ -16,7 +16,7 @@ const TIPO_METAL = { dorado: 'oro', plateado: 'plata' };
 const mezclar = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [a[i], a[j]] = [a[j], a[i]]; } return a; };
 
 const ritmo = new Ritmo;
-let M, raiz, lienzo, $, ap, cv = {}, actual = null, carta = null, t = 0, corre = 0, baja = null, juego = null;
+let M, raiz, lienzo, $, ap, cv = {}, actual = null, carta = null, dorada = null, t = 0, corre = 0, baja = null, juego = null;
 
 /* ---------- Preparación ----------
    Los botones y las letras son los de tema.css; los íconos, de iconos-ui.js. */
@@ -40,7 +40,7 @@ function armar() {
   addEventListener('resize', () => { if (juego) medir(); });
 }
 // el contexto se perdió: la próxima vez se arma todo de nuevo
-function reinicia() { cancelAnimationFrame(corre); raiz.remove(); document.body.classList.remove('c3d-abierto'); M = ap = actual = carta = juego = null; cv = {}; }
+function reinicia() { cancelAnimationFrame(corre); dorada = null; raiz.remove(); document.body.classList.remove('c3d-abierto'); M = ap = actual = carta = juego = null; cv = {}; }
 
 const mueve = e => { const [x, y] = actual?.vista && actual.ev.abre > 1e8 ? actual.vista : [.5, .5]; M.puntero.x = (e.clientX / innerWidth - x) * 2; M.puntero.y = (y - e.clientY / innerHeight) * 2; };
 
@@ -49,7 +49,7 @@ async function entra(p, metal, elige) {
   if (juego) cierra('otra');
   if (!p.imagen) throw new Error('Sin ilustración');
   armar(); const [c] = await Promise.all([Carta.crea(p, metal), cargarComun()]);
-  const vieja = carta; carta = c; const nueva = elige(c); actual = nueva.escena; if (vieja && vieja.idp !== c.idp) suelta(vieja);
+  const vieja = carta; carta = c; const nueva = await elige(c); actual = nueva.escena; if (vieja && vieja.idp !== c.idp) suelta(vieja);
   raiz.hidden = false; raiz.setAttribute('aria-label', nueva.titulo); document.body.classList.add('c3d-abierto'); $('fin').classList.remove('c3d-ve'); $('panel').classList.add('c3d-fuera'); $('volver').hidden = true;
   M.reducido = matchMedia('(prefers-reduced-motion: reduce)').matches; t = 0; ritmo.reinicia();
   return new Promise((ok, falla) => {
@@ -59,8 +59,28 @@ async function entra(p, metal, elige) {
   });
 }
 function cierra(que) {
-  if (!juego) return; const j = juego; juego = null; cancelAnimationFrame(corre); raiz.hidden = true; document.body.classList.remove('c3d-abierto'); j.foco?.isConnected && j.foco.focus?.({ preventScroll: true }); j.ok(que);
+  if (!juego) return; const j = juego; juego = null; cancelAnimationFrame(corre); raiz.hidden = true; guardaDorada(); document.body.classList.remove('c3d-abierto'); j.foco?.isConnected && j.foco.focus?.({ preventScroll: true }); j.ok(que);
 }
+
+/* ---------- La entrada propia de cada dorado ----------
+   Si algo falla (un archivo que falta, un equipo que no la puede armar) se usa la apertura común. */
+async function traeDorada(p, c) {
+  if (p.tier !== 'dorado' || matchMedia('(prefers-reduced-motion: reduce)').matches) return null;
+  try {
+    const { entradaDe } = await import('./doradas.js'); if (!M.w) M.medida(innerWidth, innerHeight, devicePixelRatio || 1);
+    const E = await entradaDe(p, M, c); if (!E) return null;
+    // los dibujos se preparan antes de empezar, así el primer segundo no se traba
+    M.r.setRenderTarget(M.rt); await M.r.compileAsync(E.esc, M.cam); return E;
+  } catch (e) { console.warn('Sin entrada dorada:', e); return null; }
+}
+function guardaDorada() { const d = dorada; if (!d) return; dorada = null; d.suelta(); if (d.carta !== carta) d.carta.traverse(o => { o.geometry?.dispose(); [o.material].flat().forEach(m => m?.dispose()); }); }
+// en modo fácil se arma mientras ella piensa, con otra copia de la carta
+async function preparaDorada(j) {
+  if (j.p.tier !== 'dorado') return; await new Promise(f => setTimeout(f, 900)); if (juego !== j) return;
+  const c = await Carta.crea(j.p, 'bronce'), d = await traeDorada(j.p, c); if (!d) return;
+  if (juego !== j || j.cambia || ap.ev.abre < 1e8) { d.suelta(); return; } dorada = d;
+}
+function pasaADorada() { juego.cambia = null; juego.nombres = null; actual = dorada; t = 0; medir(); }
 
 /* ---------- Las tres entradas ---------- */
 
@@ -75,10 +95,13 @@ export const abrirConPistas = o => entra(o.personaje, 'bronce', c => ({
   arma() {
     $('pistas').innerHTML = '<li class="c3d-nueva">¿Quién es? Contestá cuando quieras</li>'; $('ayuda').hidden = false; $('volver').hidden = false;
     $('nombres').replaceChildren(...o.nombres.map(x => { const b = document.createElement('button'); b.type = 'button'; b.className = 'boton'; b.textContent = x.nombre; b.dataset.id = x.id; b.addEventListener('click', () => contesta(x.id, b)); return b; }));
-    $('panel').classList.remove('c3d-fuera');
+    $('panel').classList.remove('c3d-fuera'); preparaDorada(juego).catch(() => { });
   },
 }));
-export const revelar = o => entra(o.personaje, 'bronce', c => ({ ...o, tipo: 'abrir', titulo: 'Se abre la carta', escena: (ap ??= new Apertura(M)).pon(c, o.personaje.mitologia).directa(), arma() { if (M.reducido) ap.ev.abre = -ap.final; } }));
+export const revelar = o => entra(o.personaje, 'bronce', async c => {
+  guardaDorada(); dorada = await traeDorada(o.personaje, c);
+  return { ...o, tipo: 'abrir', titulo: 'Se abre la carta', escena: dorada ?? (ap ??= new Apertura(M)).pon(c, o.personaje.mitologia).directa(), arma() { if (M.reducido && !dorada) ap.ev.abre = -ap.final; } };
+});
 export const convertir = o => entra(o.personaje, TIPO_METAL[o.personaje.tier] ?? 'bronce', c => ({ ...o, titulo: 'La carta se convierte', escena: (cv[o.tipo] ??= new Convierte(M, o.tipo)).pon(c), arma() { if (M.reducido) t = actual.final; } }));
 
 /* Nombres para elegir: el correcto y hasta cuatro de `pozo`. Dos son de otra
@@ -97,7 +120,7 @@ function zonas() {
   actual.zonaF = ancho ? caja(.33, arriba, H - 28, W * .42) : caja(.5, arriba + 10, H - Math.max(146, $('fin').offsetHeight + 24), W * .74);
   if (juego.nombres) actual.zonaM = ancho ? caja(.27, arriba, H - 24, W * .40) : caja(.5, arriba + 6, Math.max(240, H - $('panel').offsetHeight - 14), W * .70); else if (actual === ap) ap.zonaM = actual.zonaF;
 }
-function medir() { M.medida(innerWidth, innerHeight, devicePixelRatio || 1); if (M.liviano) aliviaHumo(actual.esc); zonas(); }
+function medir() { M.medida(innerWidth, innerHeight, devicePixelRatio || 1); if (M.liviano) { aliviaHumo(actual.esc); actual.alLiviano?.(); } zonas(); }
 
 function dice(f) {
   const L = $('pistas'), pon = x => { const li = document.createElement('li'); li.className = 'c3d-nueva'; li.textContent = x; L.append(li); };
@@ -112,11 +135,11 @@ function otraPista() { if (!adivinando()) return; const e = ap.ev, f = FASES.fin
 function contesta(id, b) {
   if (!adivinando()) return;
   if (id !== juego.p.id) { b.disabled = true; ap.ev.mal = t; juego.alErrar?.(); const j = juego; setTimeout(() => { if (juego === j) otraPista(); }, M.reducido ? 0 : 450); return; }
-  ap.ev.abre = M.reducido ? t - ap.final : t; $('panel').classList.add('c3d-fuera'); $('volver').hidden = true; juego.alAcertar?.();
+  ap.ev.abre = M.reducido ? t - ap.final : t; if (dorada) juego.cambia = t + .4; $('panel').classList.add('c3d-fuera'); $('volver').hidden = true; juego.alAcertar?.();
 }
 const fin = () => actual === ap ? ap.ev.abre + ap.final : actual.final;
 // un toque adelanta la primera pista o el final de la animación
-function toca() { if (adivinando()) { if (ap.ev.p1 > t) otraPista(); } else if (t < fin()) t = fin(); }
+function toca() { if (juego.cambia) pasaADorada(); if (adivinando()) { if (ap.ev.p1 > t) otraPista(); } else if (t < fin()) t = fin(); }
 
 function termina() {
   juego.listo = true; const S = $('sello'), A = $('acciones'), r = juego.alFinal();
@@ -125,11 +148,14 @@ function termina() {
   $('fin').classList.add('c3d-ve'); zonas();
 }
 function cuadro(dt) {
-  t += dt;
+  t += dt; if (juego.cambia && t > juego.cambia) pasaADorada();
   if (juego.nombres) for (const f of FASES) if (t >= ap.ev[f] && t < ap.ev.abre + .01 && !juego.vistas.has(f)) { juego.vistas.add(f); dice(f); }
   if (!juego.estallo && t > fin() - 1.55) { juego.estallo = true; juego.alEstallar?.(); }
   if (!juego.listo && t > fin() - .7) termina();
-  M.mueve(dt, t); actual.avanza(t); M.dibuja(actual.esc);
+  M.mueve(dt, t); actual.avanza(t);
+  // de la sala de las pistas al mundo del héroe se pasa por un fundido
+  if (actual === dorada) M.mFin.uniforms.expo.value *= Math.min(1, t / .35); else if (juego.cambia) M.mFin.uniforms.expo.value *= Math.max(0, (juego.cambia - t) / .4);
+  M.dibuja(actual.esc);
 }
 function bucle(ms) {
   if (!juego) return; corre = requestAnimationFrame(bucle); if (document.hidden) { ritmo.reinicia(); return; }
@@ -137,4 +163,4 @@ function bucle(ms) {
 }
 
 // para mirar un instante exacto en las pruebas de herramientas/
-export const prueba = { cuadro(x, dt = 0) { cancelAnimationFrame(corre); if (actual === ap) ap.salta = true; t = x; cuadro(dt); actual.avanza(x); M.dibuja(actual.esc); return lienzo.toDataURL('image/jpeg', .9); }, ev: () => ap.ev, motor: () => M };
+export const prueba = { cuadro(x, dt = 0) { cancelAnimationFrame(corre); if (actual === ap) ap.salta = true; t = x; cuadro(dt); actual.avanza(x); M.dibuja(actual.esc); return lienzo.toDataURL('image/jpeg', .9); }, ev: () => ap.ev, motor: () => M, escena: () => actual, dorada: () => dorada };
