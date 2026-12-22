@@ -134,6 +134,8 @@ dialog.ventana::backdrop { background: rgba(8, 5, 24, .74); backdrop-filter: blu
 .ventana h2 { font: 800 1.45rem/1.2 var(--inscripcion); color: var(--oro); text-wrap: balance; }
 .ventana p { color: var(--marfil-suave); text-wrap: pretty; }
 .ventana .botones { margin-top: 20px; }
+.ventana p + .renglones { margin-top: 14px; }
+.ventana .ventana-aparte { margin: 18px 0 8px; font-size: 1rem; }
 @keyframes tema-llega { from { opacity: 0; transform: translateY(18px) scale(.96); } }
 
 /* Renglón de una lista de opciones: ícono, texto y, si hace falta, estado */
@@ -215,7 +217,9 @@ dialog.ventana::backdrop { background: rgba(8, 5, 24, .74); backdrop-filter: blu
 
 @media (max-height: 480px) and (orientation: landscape) {
   .barra { padding-top: 8px; padding-bottom: 2px; }
-  .hoja { max-height: 94%; }
+  /* poco alto: se desliza la hoja entera, botones incluidos */
+  .hoja { max-height: 94%; overflow-y: auto; }
+  .hoja-cuerpo { flex: none; overflow: visible; }
 }
 
 @media (prefers-reduced-motion: reduce) {

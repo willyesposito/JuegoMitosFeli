@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <meta name="theme-color" content="#2a1c10">
+  <meta name="theme-color" content="#0b0720">
   <title>Ordená el Mito — Mundo de Mitos</title>
   <meta name="description" content="Juego de cartas de héroes y dioses de la mitología griega, nórdica y romana. Coleccioná, respondé y descubrí sus historias.">
   <meta property="og:type" content="website">
@@ -19,47 +19,46 @@
   <meta name="twitter:description" content="Juego de cartas de héroes y dioses de la mitología griega, nórdica y romana. Coleccioná, respondé y descubrí sus historias.">
   <meta name="twitter:image" content="https://willyesposito.github.io/JuegoMitosFeli/og-image.jpg">
   <link rel="icon" href="icono.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="tema.css">
   <link rel="stylesheet" href="modulos/ordena.css">
 </head>
 <body>
-
   <img class="ordena-lamina" id="ordena-lamina" alt="" aria-hidden="true">
-  <canvas class="ordena-lienzo" id="ordena-lienzo" aria-hidden="true"></canvas>
+  <canvas class="lienzo" id="ordena-lienzo" aria-hidden="true"></canvas>
 
-  <div class="ordena-pantalla">
-
-    <header class="ordena-header">
-      <a class="ordena-volver" href="index.html" aria-label="Volver al hub">‹</a>
-      <div class="ordena-titulo-grupo">
-        <span class="ordena-titulo">Ordená el Mito</span>
-      </div>
-      <span class="ordena-contador" id="ordena-contador" aria-live="polite"></span>
+  <div class="pantalla ordena">
+    <header class="barra">
+      <a class="moneda" href="index.html" aria-label="Volver al inicio"><i data-icono="volver"></i></a>
+      <h1 class="barra-titulo">Ordená el Mito</h1>
+      <span class="barra-cuenta" id="ordena-contador" aria-live="polite"></span>
     </header>
 
-    <p class="ordena-instruccion" id="ordena-instruccion" aria-live="polite"></p>
+    <p class="guia" id="ordena-instruccion" aria-live="polite"></p>
 
     <div class="ordena-mundo oculto" id="ordena-area">
       <div class="ordena-tarjetas" id="ordena-tarjetas"></div>
-      <button class="ordena-reiniciar" id="boton-reiniciar-ordena" aria-label="Barajar de nuevo">↺</button>
+      <button class="moneda ordena-reiniciar" id="boton-reiniciar-ordena" aria-label="Barajar de nuevo"><i data-icono="reiniciar"></i></button>
     </div>
 
-    <button class="ordena-boton-primario ordena-confirmar oculto" id="boton-confirmar-ordena">Confirmar orden</button>
+    <button class="boton boton--oro ordena-confirmar oculto" id="boton-confirmar-ordena">Confirmar</button>
 
-    <p class="ordena-vacio oculto" id="ordena-vacio">
-      Todavía no hay mitos para ordenar acá — Willy está terminando de escribir sus historias.
-      <br><br>
-      <a href="index.html" style="color:#f0c078">← Volver al hub</a>
-    </p>
+    <div class="vacio placa oculto" id="ordena-vacio">
+      <i data-icono="ordena"></i>
+      <h2>Todavía no hay mitos para ordenar</h2>
+      <p id="ordena-vacio-texto">Los mitos aparecen cuando descubrís a sus personajes. Abrí cartas en el Oráculo y volvé.</p>
+      <a class="boton boton--oro" href="oraculo.html">Ir al Oráculo</a>
+    </div>
 
-    <div class="ordena-catalogo oculto" id="ordena-catalogo"></div>
+    <div class="catalogo oculto" id="ordena-catalogo"></div>
 
     <p class="ordena-nombre oculto" id="ordena-nombre" role="status"></p>
 
-    <div class="ordena-hoja oculto" id="ordena-hoja"></div>
-
+    <div class="oculto" id="ordena-hoja"></div>
   </div>
 
   <script src="nucleo.js"></script>
+  <script src="iconos-ui.js"></script>
+  <script src="pantalla.js"></script>
   <script src="modulos/carrusel.js"></script>
   <script src="modulos/ordena.js"></script>
 </body>

@@ -70,8 +70,9 @@ function pedirNombre({ titulo, valor = "", si = "Seguir" }) {
 }
 
 /* La hoja que sube con el capítulo nuevo. `capitulo` va en null si su texto
-   todavía no está publicado: se festeja igual, sin mostrarlo. */
-function hojaCapitulo(hoja, { personaje, capitulo, tambien = "", seguir = "Seguir jugando", alSeguir }) {
+   todavía no está publicado: se festeja igual, sin mostrarlo. `clave` agrega un
+   recuadro más, con lo que enseña el módulo: { icono, titulo, texto }. */
+function hojaCapitulo(hoja, { personaje, capitulo, clave = null, tambien = "", seguir = "Seguir jugando", alSeguir }) {
   hoja.classList.add("hoja");
   hoja.setAttribute("role", "dialog");
   hoja.setAttribute("aria-label", capitulo ? capitulo.titulo : personaje.nombre);
@@ -87,6 +88,7 @@ function hojaCapitulo(hoja, { personaje, capitulo, tambien = "", seguir = "Segui
         <div class="porque"><h3>${iconoUI("porque")}¿Por qué?</h3><p>${capitulo.porque}</p></div>
         ${tambien ? `<p class="hoja-tambien">${iconoUI("capitulo", "icono-ui--inline")}${tambien}</p>` : ""}` : `
         <p class="relato">Esta historia todavía se está terminando de escribir. En cuanto esté lista, la vas a poder leer completa en tu colección.</p>`}
+      ${clave ? `<div class="porque"><h3>${iconoUI(clave.icono)}${clave.titulo}</h3><p>${clave.texto}</p></div>` : ""}
     </div>
     <div class="hoja-pie botones">
       <a class="boton boton--oro" href="coleccion.html?ver=${encodeURIComponent(personaje.id)}">Ver la carta de ${personaje.nombre}</a>
