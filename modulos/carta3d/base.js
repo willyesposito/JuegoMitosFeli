@@ -72,7 +72,7 @@ export async function vivir(lienzo, crea, { inclina = false } = {}) {
   function medir() { M.medida(innerWidth, innerHeight, devicePixelRatio || 1); E.alMedir?.(); if (M.liviano && !v.liviana) { v.liviana = true; aliviaHumo(E.esc); E.alLiviano?.(); } }
   function cuadro(dt, ver = true) { v.t += dt; M.mueve(dt, v.t); E.avanza(v.t); if (ver) { E.antes?.(); M.dibuja(E.esc); } E.despues?.(v.t); }
   const bucle = ms => {
-    if (!v.vivo) return; requestAnimationFrame(bucle); if (document.hidden || E.quieta) { ritmo.reinicia(); return; }
+    if (!v.vivo) return; requestAnimationFrame(bucle); if (document.hidden || E.quieta || document.body.classList.contains('c3d-abierto')) { ritmo.reinicia(); return; }
     const d = ritmo.toca(ms, E.activa); if (d < 0) return;
     if (EQUIPO.plano) { v.vivo = false; M.r.forceContextLoss(); return; } // no llega ni liviano: siguen las imágenes fijas
     if (M.cambios !== EQUIPO.cambios) medir();

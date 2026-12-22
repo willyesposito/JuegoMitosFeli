@@ -52,12 +52,13 @@ function hojaCuento(hoja, { previo, titulo, texto, porque, encendidos = [], jueg
       ${texto.map(p => `<p class="relato">${p}</p>`).join("")}
       <div class="porque"><h3>${iconoUI("porque")}¿Por qué?</h3><p>${porque}</p></div>
       ${encendidos.map(({ personaje, capitulo }) => `<p class="hoja-tambien">Se encendió un capítulo de ${personaje.nombre}: «${capitulo.titulo}». <a href="coleccion.html?ver=${encodeURIComponent(personaje.id)}">Ver la carta</a></p>`).join("")}
+      ${fraseCompleta(...encendidos.map(e => e.personaje.id))}
       ${avisoDeSobre()}
       ${regalo === "listo" ? `<p class="hoja-tambien">¡Terminaste el juego! Ganaste un ${AVENTURAS[juego].dorado}. <a href="oraculo.html">Descubrir quién es</a></p>`
         : regalo ? `<p class="hoja-tambien">¡Terminaste el juego! Ganaste un ${AVENTURAS[juego].dorado}. Todavía está en camino: el Oráculo te lo guarda.</p>` : ""}
     </div>
     <div class="hoja-pie botones">${botones.map((b, i) => `<button class="boton${i ? "" : " boton--oro"}" type="button">${b.texto}</button>`).join("")}</div>`;
-  hoja.querySelectorAll("button").forEach((b, i) => b.addEventListener("click", () => { cerrarHoja(hoja); botones[i].alTocar(); }));
+  hoja.querySelectorAll("button").forEach((b, i) => b.addEventListener("click", trasFestejar(() => { cerrarHoja(hoja); botones[i].alTocar(); })));
   hoja.querySelector("button").focus({ preventScroll: true });
 }
 function cerrarHoja(hoja) { hoja.className = "oculto"; hoja.innerHTML = ""; }

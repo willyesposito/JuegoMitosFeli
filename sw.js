@@ -1,12 +1,13 @@
 /* Service worker: deja el juego disponible offline una vez cargado.
    Al cambiar cualquier archivo, subir la versión para que se actualice la caché. */
 
-const VERSION = "feli-mitos-v3.29.0";
+const VERSION = "feli-mitos-v3.30.0";
 const ARCHIVOS = [
   "./",
   "index.html",
   "tema.css",
   "pantalla.js",
+  "festejo.js",
   "icono.svg",
   "manifest.webmanifest",
   "hub.css",

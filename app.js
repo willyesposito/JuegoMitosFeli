@@ -29,11 +29,6 @@ const alTocar = (id, f) => document.getElementById(id).addEventListener("click",
    dice cuánto se avanzó: bronce hasta completar la historia, después plata u
    oro según el tier. El arcoíris va encima de cualquiera de los tres. */
 
-function metalDe(p) {
-  if (!historiaCompleta(p)) return "bronce";
-  return p.tier === "dorado" ? "oro" : p.tier === "plateado" ? "plata" : "bronce";
-}
-
 function cartaPlana(p, { grande = false, metal = metalDe(p), arco = cartaArcoiris(p) } = {}) {
   const brilla = metal !== "bronce" || arco;
   return `
@@ -219,7 +214,8 @@ function marcasDe(p, completa) {
     <p class="marcas">
       <span>${iconoUI(p.mitologia)}${NOMBRE_MITO[p.mitologia] || p.mitologia}</span>
       ${NOMBRE_TIER[p.tier] ? `<span>${iconoUI(p.tier)}${NOMBRE_TIER[p.tier]}</span>` : ""}
-      ${completa ? `<span class="marcas-completa">${iconoUI("laurel")}Historia completa</span>` : ""}
+      ${completa ? `<span class="marcas-completa">${iconoUI("laurel")}Historia completa</span>`
+        : metalDe(p) !== "bronce" ? `<span class="marcas-completa">${iconoUI("capitulo")}Hay historia nueva</span>` : ""}
     </p>`;
 }
 
@@ -710,23 +706,11 @@ function mostrarLogroSet(setId) {
 
 let tokenCeremonia = 0;
 
-/* La conversión en 3D (modulos/carta3d), una sola para plata, oro y arcoíris.
-   Queda en null si el dispositivo no puede: ahí sale ceremoniaPlana. */
-const carta3d = import("./modulos/carta3d/carta3d.js")
-  .then(m => m.puede() ? m : null)
-  .catch(() => null);
 
-/* La carta cambia de metal. Se resuelve cuando se cierra, con lo que se eligió. */
+/* La carta cambia de metal (festejo.js). Si el dispositivo no puede con el 3D, sale ceremoniaPlana. */
 async function convertirCarta(p, tipo, final) {
-  const m = await carta3d;
-  sonar("carga");
-  if (m) try {
-    return await m.convertir({
-      personaje: p, tipo, alFinal: () => final,
-      alEstallar: () => { sonar("impacto"); sonar("fanfarria"); vibrar([30, 50, 30, 50, 60]); }
-    });
-  } catch (e) { /* no se pudo mostrar en 3D: va la plana */ }
-  return ceremoniaPlana(p, tipo, final);
+  try { return await convertirEn3D(p, tipo, final); }
+  catch (e) { sonar("carga"); return ceremoniaPlana(p, tipo, final); }
 }
 
 /* La misma ceremonia sin 3D: la carta de bronce, un destello y el metal nuevo. */
@@ -776,8 +760,7 @@ async function procesarColaCeremonias() {
   procesandoCeremonias = true;
   while (colaCeremonias.length) {
     const p = porId(colaCeremonias.shift());
-    await convertirCarta(p, p.tier === "dorado" ? "oro" : "plata",
-      { sello: "Historia completa", texto: `Reuniste todos los capítulos de ${p.nombre}`, acciones: [["seguir", "Seguir"]] });
+    await convertirCarta(p, METAL_DE_TIER[p.tier], finalDeCompleta(p));
     renderGaleria();
     if (document.getElementById("detalle").dataset.personajeId === p.id && caraDetalle === "frente") mostrarEnVitrina(p);
   }
