@@ -7071,7 +7071,7 @@
         "titulo": "La cerveza que calmó al Ojo",
         "texto": "Ra había reinado tanto tiempo que las personas empezaron a murmurar: decían que estaba viejo, que sus huesos eran de plata, su carne de oro y su pelo de lapislázuli. Ra reunió en secreto a los dioses en la Gran Casa de Heliópolis y, por consejo de ellos, mandó a su Ojo, en forma de la diosa Hathor, a castigar a los rebeldes. El Ojo se lanzó con tanta furia que después ni Ra pudo detenerla. Entonces ideó un plan: mandó traer del sur un fruto que da sueño, y las mujeres de Heliópolis prepararon siete mil jarras de cerveza de cebada teñida de rojo. Al amanecer la derramaron sobre los campos. La diosa la vio, creyó que era lo que había venido a buscar, bebió hasta quedar dormida y se olvidó de su furia. Ra le dijo: «Ven en paz, dulce». Poco después, cansado, subió al lomo de Nut convertida en vaca y se fue al cielo. Allí creó los Campos de Juncos y las estrellas.",
         "porque": "El mito cuenta que un poder desatado no siempre se frena con otro poder: Ra detiene a su Ojo con astucia, sin pelear. También explica por qué el dios del sol vive en el cielo y no entre las personas, y por qué en las fiestas de Hathor se tomaba una cerveza especial para recordarlo.",
-        "fuente": "vinculo:hathor",
+        "fuente": "ordena:cerveza_roja",
         "estado": "borrador"
       },
       {
@@ -7156,7 +7156,7 @@
         "titulo": "Catorce lugares, un solo rey",
         "texto": "Isis recuperó el cofre en Biblos y lo escondió, pero una noche Set, que cazaba a la luz de la luna, lo encontró. Reconoció el cuerpo de su hermano y, fuera de sí, lo dividió en catorce partes y las tiró por todo el país. Isis salió a buscarlas en una barca de papiro por los pantanos, y cuentan que por eso los cocodrilos no tocan a quien navega en una barca de papiro. Donde encontraba un trozo, hacía un funeral, y por eso en Egipto había muchos lugares donde se decía que descansaba Osiris. Otros cuentan que hizo muchas imágenes y las mandó a cada ciudad, para que Set no supiera cuál era el verdadero cuerpo. Osiris, desde el otro mundo, volvió a entrenar a su hijo Horus para el combate, y se quedó como rey de los muertos. Abidos y Menfis se disputaban el honor de guardarlo, y muchos egipcios querían ser enterrados cerca de él.",
         "porque": "El mito explica por qué Osiris tiene tantos santuarios, y también por qué los egipcios querían ser enterrados cerca de él. Convierte una pérdida en una presencia que se reparte por todo el país. A diferencia de otras historias de inmortalidad, Osiris no vuelve a reinar entre los vivos: reina entre los muertos y, desde allí, cuida a los suyos.",
-        "fuente": "vinculo:isis",
+        "fuente": "mapa:busqueda_isis",
         "estado": "borrador"
       },
       {
@@ -7165,6 +7165,14 @@
         "texto": "Al fondo de la Sala de la Doble Verdad, Osiris está sentado en un trono dentro de un santuario con forma de cofre, y detrás de él están Isis y Neftis. Los difuntos llegaban hasta él después de pasar por una balanza donde se pesaba su corazón, mientras Thot, el escriba de los dioses, anotaba el resultado. Si el corazón no pesaba más que la pluma de la verdad, Thot decía ante los dioses: «No se encontró maldad en él». Los dioses repetían que su nombre no olía mal y que le correspondía una casa para siempre en el Campo de las Ofrendas. A ese difunto se lo llamaba «Osiris», con su propio nombre detrás, porque en su pureza se parecía al dios que había vuelto de la muerte. Por eso en los papiros funerarios el difunto aparece siempre como «el Osiris Ani».",
         "porque": "El Libro de los Muertos presenta a Osiris como un modelo y no solo como un juez: quien vive con verdad se vuelve igual a él. Esa idea hacía de la justicia una promesa para cada persona y no un privilegio del faraón. Es una forma de decirle a quien leía el papiro: tu vida sirve de prueba.",
         "fuente": "vinculo:thot",
+        "estado": "borrador"
+      },
+      {
+        "id": "estrellas_sah",
+        "titulo": "En las estrellas de Sah",
+        "texto": "Los egipcios veían en las estrellas de Orión a una figura que llamaban Sah. En el Libro de los Muertos, quien habla dice que es Osiris, y también que es Sah, que recorre sus dominios delante de las estrellas del cielo. Otro texto, que se presenta como escrito por Isis para su hermano, pide que el cuerpo de él brille en las estrellas de Orión, en el pecho de Nut, la diosa del cielo.",
+        "porque": "Si Osiris volvió de la muerte, ponerlo en el cielo era decir que sigue presente: cada noche que Orión aparece, ahí está. Y los egipcios querían lo mismo para los suyos: brillar junto a él.",
+        "fuente": "cielo:sah",
         "estado": "borrador"
       }
     ],
@@ -7241,7 +7249,7 @@
         "titulo": "Isis y los siete escorpiones",
         "texto": "Un atardecer, Thot llamó a Isis para que saliera de su casa, y ella salió con siete escorpiones que la escoltaban y le abrían camino, y les ordenó que no miraran a ningún niño ni a ningún ser pequeño. Llegaron a las marismas del norte, y allí una mujer llamada Gloria vio a Isis cansada y le cerró la puerta, por miedo a los escorpiones. Otra mujer de las marismas la dejó entrar. Los escorpiones, enojados, juntaron el veneno de todos y se lo dieron a uno de ellos, Tefen, que se coló por una rendija y picó al hijo de Gloria. El niño enfermó gravemente y Gloria pidió ayuda, pero nadie la escuchó. Isis oyó el llanto, volvió y dijo: «El niño vivirá y el veneno morirá». Con sus palabras de poder sacó el veneno, y el niño se curó. Gloria, arrepentida, llevó todas sus joyas a la casa de la mujer que había recibido a Isis.",
         "porque": "La historia dice que cerrarle la puerta a alguien que llega cansado tiene consecuencias, y que la magia de Isis cura incluso a quien la rechazó. Los egipcios la recitaban sobre las picaduras de escorpión, y este era el relato que respaldaba el conjuro. Por eso Isis aparece como sanadora de gente común y no solo de reyes.",
-        "fuente": "vinculo:thot",
+        "fuente": "ordena:escorpiones_isis",
         "estado": "borrador"
       },
       {
@@ -7250,6 +7258,14 @@
         "texto": "Cuando Horus creció, la guerra contra Set duró varios días y terminó con Horus como ganador. Isis recibió a Set atado, pero en lugar de castigarlo lo soltó y lo dejó ir. Horus no lo pudo soportar y, enojado, le arrancó de la cabeza la corona real. Entonces intervino Thot, el escriba de los dioses, y puso en su lugar una cabeza de vaca a modo de casco. Cuando Set acusó a Horus de no ser hijo legítimo de Osiris, Thot actuó como su defensor y los dioses declararon que sí lo era. Después, Set perdió otras dos batallas. En este relato Isis es la protectora de Horus y también la que quiere frenar la venganza.",
         "porque": "Es de los pocos momentos donde madre e hijo no coinciden: ella perdona a Set, él no. Plutarco lo cuenta como parte de una guerra que Horus gana y de un juicio donde un dios sabio lo defiende. El mito deja ver que incluso los dioses discuten qué es la justicia y cuándo vale perdonar.",
         "fuente": "vinculo:horus",
+        "estado": "borrador"
+      },
+      {
+        "id": "estrella_sotis",
+        "titulo": "La estrella de Isis",
+        "texto": "Plutarco cuenta lo que decían los sacerdotes egipcios: los cuerpos de los dioses descansan en la tierra, pero sus almas brillan en el cielo como estrellas. La de Isis es la que ellos llamaban Sotis y los griegos, la estrella del Perro: Sirio, la que más brilla en la noche. Entre todas, era la de Isis porque traía la crecida del Nilo. Cada año el río subía, cubría los campos y dejaba la tierra lista para sembrar.",
+        "porque": "Para un pueblo que vivía de la crecida, la estrella de Isis anunciaba que el agua volvía. El mito une lo que pasa arriba con lo que pasa abajo: la diosa que en las historias busca y repara es también la que avisa que la tierra va a revivir.",
+        "fuente": "cielo:sotis",
         "estado": "borrador"
       }
     ],
@@ -7334,7 +7350,15 @@
         "titulo": "El disco alado de Edfu",
         "texto": "Se cuenta que en el año trescientos sesenta y tres del reinado de Ra estalló una gran guerra entre Horus y Set. Ra navegaba con su ejército por el Nilo, hasta que desembarcó en el sur. Allí lo encontró Horus de Edfu, que llevaba mucho tiempo buscando a Set, quien siempre se le escapaba. Horus entró en la presencia de Thot, el dios de la magia, y Thot le dio el poder de transformarse en un gran disco alado, brillante como una bola de fuego, con alas como el cielo al atardecer. Así, Horus se sentó en la proa de la barca de Ra y su luz cayó sobre los enemigos escondidos. Con su maldición, los enemigos dejaron de reconocerse unos a otros y huyeron confundidos. Ra lo abrazó y le dio una copa de vino mezclado con agua. Desde entonces, en el templo, se hacen ofrendas de vino con agua para Horus. Y el disco alado quedó tallado sobre las puertas de los templos.",
         "porque": "Murray cuenta que, hasta hoy, el disco alado se talla sobre las puertas de los templos y se hace en joyas de oro con turquesa, cornalina y lapislázuli. El mito le da una historia a esa imagen: un dios que, con ayuda de Thot, cambia de forma para defender el orden.",
-        "fuente": "vinculo:ra",
+        "fuente": "mapa:batallas_horus",
+        "estado": "borrador"
+      },
+      {
+        "id": "alma_en_orion",
+        "titulo": "El alma en Orión",
+        "texto": "Según lo que Plutarco escuchó de los sacerdotes, los dioses tienen el cuerpo en la tierra y el alma en las estrellas, y la de Horus brilla en Orión. Otros textos egipcios ponen en esas mismas estrellas a Osiris, con el nombre de Sah. El mismo dibujo del cielo servía para hablar del padre y del hijo.",
+        "porque": "En Egipto no había un solo mapa del cielo: distintos textos, de distintas épocas, ponían a distintos dioses en las mismas estrellas. Que padre e hijo compartan Orión tiene sentido en una historia donde Horus hereda el lugar de Osiris.",
+        "fuente": "cielo:sah",
         "estado": "borrador"
       }
     ],
@@ -7411,7 +7435,7 @@
         "titulo": "El banquete de Set",
         "texto": "Cuando Osiris volvió de recorrer el mundo, Set decidió quitarle el trono. Reunió a setenta y dos cómplices y se alió con una reina de Etiopía llamada Aso. En secreto, tomó la medida del cuerpo de Osiris y mandó a fabricar un cofre magnífico, exactamente de ese tamaño. Lo llevó a un banquete y todos lo admiraron. Entonces Set, en tono de broma, prometió que se lo regalaría a quien entrara en él justo. Uno por uno los invitados lo probaron, y a ninguno le quedó bien. Al final, Osiris se acostó y calzó perfecto. Murray cuenta que Set se mostraba siempre amable y que Isis desconfiaba de sus palabras, pero que Osiris no creía que su hermano fuera capaz de hacer algo malo.",
         "porque": "Desde el lado de Set, la trampa muestra a un personaje paciente que usa un regalo y una broma como arma. Los egipcios la contaban para explicar el origen de la muerte de Osiris y del primer funeral, pero también como una advertencia sobre las trampas que se esconden en lo que parece una fiesta.",
-        "fuente": "vinculo:osiris",
+        "fuente": "ordena:cofre_set",
         "estado": "borrador"
       },
       {
@@ -7420,6 +7444,14 @@
         "texto": "En el relato del templo de Edfu, Set se rebeló contra Ra y se convirtió en un enorme hipopótamo rojo. Viajó desde el sur con sus aliados para encontrarse con Horus de Edfu. En Elefantina se paró y lanzó una maldición contra Horus y contra Isis: pidió un viento furioso y una tormenta feroz. Su voz sonó como un trueno en el cielo del este. De pronto se levantó una tormenta sobre los barcos de Horus: el viento rugía y las olas sacudían las barcas como briznas de paja. Pero Horus siguió adelante, y a través de la oscuridad y la espuma brillaba la proa dorada de su barca, como los rayos del sol. Horus tomó la forma de un joven de ocho codos de altura y lanzó un arpón enorme. Así, en esta versión, Horus venció a Set. En otras versiones lo deja con vida y solo lo expulsa.",
         "porque": "La tormenta y el hipopótamo del Nilo asustaban a los egipcios, y Set era su rostro. El mito dice que incluso el viento más fuerte puede ser enfrentado con un plan, un barco y unos aliados. Por eso, en los templos, las fiestas de Horus recordaban esta victoria con cantos y tambores.",
         "fuente": "vinculo:horus",
+        "estado": "borrador"
+      },
+      {
+        "id": "alma_en_la_osa",
+        "titulo": "El alma en la Osa",
+        "texto": "Plutarco cuenta que, según los sacerdotes egipcios, las almas de los dioses brillan en el cielo como estrellas: la de Isis en Sirio, la de Horus en Orión y la de Set, a quien él llama Tifón, en la Osa. El dios de las tormentas no desaparece después de pelear con Horus: queda allá arriba, en el cielo del norte, dando vueltas toda la noche.",
+        "porque": "El mito no borra a Set aunque pierda. Se puede leer así: el desorden sigue existiendo, pero tiene un lugar, a la vista de todos, y no se sale de su vuelta.",
+        "fuente": "cielo:osa_set",
         "estado": "borrador"
       }
     ],
@@ -7650,7 +7682,7 @@
         "titulo": "Los cinco días ganados a la luna",
         "texto": "Cuenta Plutarco que el Sol descubrió que Rea (Nut) y Cronos (Geb) se habían encontrado en secreto, y la maldijo: no podría dar a luz en ningún mes ni en ningún año. Pero Hermes, que los egipcios llaman Thot, se hizo amigo de la diosa y, para ayudarla, fue a jugar a los dados con la luna. Le ganó la setentava parte de cada día, y con todas esas partes juntó cinco días nuevos que agregó a los trescientos sesenta del año. Los egipcios todavía los llaman los días añadidos y los celebran como los cumpleaños de sus dioses: en el primero nació Osiris, en el segundo el Horus mayor, en el tercero Set, en el cuarto Isis y en el quinto Neftis. Así los hijos de la diosa pudieron nacer, porque ese tiempo no pertenecía a ningún mes ni a ningún año.",
         "porque": "El mito explica de dónde salen los cinco días extra de un calendario de trescientos sesenta días, y lo hace con una apuesta: la astucia de Thot consigue tiempo de la luna sin pelear. Para quien mira el cielo, la luna cambia y el calendario necesita ajustes; este relato le da a ese ajuste un origen en un juego de dados.",
-        "fuente": "vinculo:osiris",
+        "fuente": "ordena:dados_thot",
         "estado": "borrador"
       },
       {
@@ -7658,7 +7690,7 @@
         "titulo": "El libro que escribió Thot",
         "texto": "Se cuenta que Thot escribió con su propia mano un libro con toda la magia del mundo. Quien leyera la primera página encantaría el cielo, la tierra, el abismo, las montañas y el mar, y entendería el idioma de los pájaros y de los animales. Quien leyera la segunda vería el sol, la luna y las estrellas, y las formas de los dioses. Un sacerdote le dijo a un príncipe curioso llamado Nefer-ka-ptah dónde estaba: en Koptos, dentro de una caja de oro, dentro de una de plata, de marfil y ébano, de madera, de bronce y de hierro, rodeada de serpientes y escorpiones. Nefer-ka-ptah lo encontró, pero Thot descubrió lo que había pasado y se lo contó a Ra, y el libro le trajo grandes desgracias. Muchos años después, el príncipe Setna lo quiso. El rey le advirtió que lo devolviera a la tumba, y Setna tardó en escucharlo.",
         "porque": "El cuento advierte que el saber poderoso es un regalo peligroso: Nefer-ka-ptah lo consigue, pero paga por haberlo tomado, y el libro vuelve a su dueño. Es una historia sobre la curiosidad que no mide las consecuencias. Para los egipcios, un conocimiento tan grande tenía un dueño: Thot, y no se podía llevar por la fuerza.",
-        "fuente": "vinculo:ra",
+        "fuente": "ordena:libro_thot",
         "estado": "borrador"
       }
     ],
@@ -7735,7 +7767,7 @@
         "titulo": "Las Hathors y el príncipe del destino",
         "texto": "Había un rey que no tenía hijos, y rezó a los dioses para que le dieran uno. Los dioses se lo concedieron. Cuando el niño nació, llegaron las siete Hathors para fijar su destino y dijeron que correría tres peligros: un cocodrilo, una serpiente y un perro. El rey, asustado, mandó construir una casa en el desierto para que el niño no saliera nunca. Un día, ya grande, el príncipe vio desde el techo a un perro que seguía a un hombre, y pidió uno igual. Su padre le dio un cachorro. Entonces el príncipe pidió salir a vivir lo que le tocara, y se fue con su perro. Conoció a la hija de un jefe de Naharaina, que vivía en una torre con setenta ventanas, y llegó hasta su ventana. Después su esposa lo salvó de la serpiente. El texto se corta cuando el cocodrilo le dice: «Yo soy tu destino». El papiro está dañado y no se sabe cómo termina.",
         "porque": "Aquí las siete Hathors aparecen cuando nace un niño y fijan su destino. El cuento muestra que anunciar los peligros no basta para esquivarlos: el príncipe prefiere salir al mundo antes que vivir encerrado, y en el camino lo ayudan su perro, su esposa y su ingenio. Como el final se perdió, nadie sabe si el destino se cumplió.",
-        "fuente": "vinculo:horus",
+        "fuente": "ordena:principe_destino",
         "estado": "borrador"
       }
     ],

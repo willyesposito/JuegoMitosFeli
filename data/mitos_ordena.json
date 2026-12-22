@@ -1793,5 +1793,245 @@
     ],
     "porque": "Dos personas —o dos sistemas— pueden respetarse e incluso quererse sin que eso signifique forzar una convivencia que no funciona. Ordenar el intento muestra que reconocer una incompatibilidad, después de probar en serio, no es un fracaso.",
     "estado": "publicado"
+  },
+  {
+    "id": "cerveza_roja",
+    "personaje": "ra",
+    "escenas": [
+      {
+        "texto": "Las mujeres de Heliópolis preparan miles de jarras de cerveza roja.",
+        "icono": "🏺"
+      },
+      {
+        "texto": "La gente se ríe de Ra porque está viejo.",
+        "icono": "😏"
+      },
+      {
+        "texto": "La diosa bebe, se duerme y olvida su furia.",
+        "icono": "😴"
+      },
+      {
+        "texto": "Ra reúne en secreto a los dioses y manda a su Ojo a castigar a los rebeldes.",
+        "icono": "🦁"
+      },
+      {
+        "texto": "Al amanecer, derraman la cerveza sobre los campos.",
+        "icono": "🌅"
+      },
+      {
+        "texto": "La diosa está tan furiosa que ni Ra puede frenarla.",
+        "icono": "🔥"
+      }
+    ],
+    "ordenCorrecto": [
+      1,
+      3,
+      5,
+      0,
+      4,
+      2
+    ],
+    "porque": "Cada paso nace del anterior: primero la burla, después el castigo, y recién cuando nadie puede frenarlo aparece el plan. La cerveza solo tiene sentido si antes la fuerza no alcanzó.",
+    "estado": "borrador"
+  },
+  {
+    "id": "escorpiones_isis",
+    "personaje": "isis",
+    "escenas": [
+      {
+        "texto": "Ese escorpión se cuela bajo la puerta y pica al hijo de la primera mujer.",
+        "icono": "😢"
+      },
+      {
+        "texto": "Otra mujer de los pantanos la deja entrar a descansar.",
+        "icono": "🏠"
+      },
+      {
+        "texto": "Isis sale de su casa escoltada por siete escorpiones.",
+        "icono": "🦂"
+      },
+      {
+        "texto": "Isis oye el llanto, vuelve y cura al chico.",
+        "icono": "✨"
+      },
+      {
+        "texto": "Los escorpiones juntan su veneno en uno solo, para vengar el portazo.",
+        "icono": "🧪"
+      },
+      {
+        "texto": "Una mujer la ve llegar cansada y le cierra la puerta.",
+        "icono": "🚪"
+      }
+    ],
+    "ordenCorrecto": [
+      2,
+      5,
+      1,
+      4,
+      0,
+      3
+    ],
+    "porque": "El portazo parece un detalle, pero es lo que pone en marcha todo lo demás. Y el final vuelve sobre el principio: quien cerró la puerta termina llevando sus joyas a quien sí la abrió.",
+    "estado": "borrador"
+  },
+  {
+    "id": "cofre_set",
+    "personaje": "set",
+    "escenas": [
+      {
+        "texto": "En un banquete, promete regalarlo a quien le calce justo.",
+        "icono": "🍷"
+      },
+      {
+        "texto": "Cierran la tapa y el cofre va a parar al Nilo.",
+        "icono": "🌊"
+      },
+      {
+        "texto": "Manda hacer un cofre precioso, justo de ese tamaño.",
+        "icono": "🎁"
+      },
+      {
+        "texto": "Los invitados lo prueban uno por uno y a nadie le queda bien.",
+        "icono": "🙅"
+      },
+      {
+        "texto": "Set toma en secreto la medida del cuerpo de Osiris.",
+        "icono": "📏"
+      },
+      {
+        "texto": "Osiris se acuesta adentro y calza perfecto.",
+        "icono": "👑"
+      }
+    ],
+    "ordenCorrecto": [
+      4,
+      2,
+      0,
+      3,
+      5,
+      1
+    ],
+    "porque": "La trampa se arma mucho antes de la fiesta: sin la medida tomada en secreto, el juego del cofre no sirve de nada. Set gana por preparar cada paso antes de dar el siguiente.",
+    "estado": "borrador"
+  },
+  {
+    "id": "dados_thot",
+    "personaje": "thot",
+    "escenas": [
+      {
+        "texto": "Partida tras partida, le gana un pedacito de cada día.",
+        "icono": "🌙"
+      },
+      {
+        "texto": "En esos días nacen Osiris, Horus, Set, Isis y Neftis.",
+        "icono": "👶"
+      },
+      {
+        "texto": "El Sol maldice a Nut: no podrá dar a luz en ningún día del año.",
+        "icono": "☀️"
+      },
+      {
+        "texto": "Desafía a la luna a jugar a los dados.",
+        "icono": "🎲"
+      },
+      {
+        "texto": "Con lo ganado arma cinco días nuevos, fuera de todos los meses.",
+        "icono": "📅"
+      },
+      {
+        "texto": "Thot decide ayudar a la diosa.",
+        "icono": "🤝"
+      }
+    ],
+    "ordenCorrecto": [
+      2,
+      5,
+      3,
+      0,
+      4,
+      1
+    ],
+    "porque": "Primero el problema, después la solución: la maldición habla de meses y años, así que Thot fabrica días que no están en ninguno. Recién entonces los dioses pueden nacer.",
+    "estado": "borrador"
+  },
+  {
+    "id": "libro_thot",
+    "personaje": "thot",
+    "escenas": [
+      {
+        "texto": "La vuelta termina en desgracia y el libro queda en su tumba.",
+        "icono": "🕯️"
+      },
+      {
+        "texto": "Abre un hueco en el río y vence a la serpiente que cuida el libro.",
+        "icono": "🐍"
+      },
+      {
+        "texto": "Thot descubre lo que pasó y se queja ante Ra.",
+        "icono": "⚖️"
+      },
+      {
+        "texto": "Un sacerdote le cuenta a un príncipe dónde está el libro de Thot.",
+        "icono": "📜"
+      },
+      {
+        "texto": "Su esposa le ruega que no vaya, pero él parte igual.",
+        "icono": "🙏"
+      },
+      {
+        "texto": "Abre las cajas, una dentro de otra, y lee el libro.",
+        "icono": "📦"
+      }
+    ],
+    "ordenCorrecto": [
+      3,
+      4,
+      1,
+      5,
+      2,
+      0
+    ],
+    "porque": "El aviso llega antes de cada paso peligroso. El príncipe puede con la serpiente y con las cajas, pero no con el dueño del libro, que se entera después.",
+    "estado": "borrador"
+  },
+  {
+    "id": "principe_destino",
+    "personaje": "hathor",
+    "escenas": [
+      {
+        "texto": "El rey lo encierra en una casa en el desierto.",
+        "icono": "🏜️"
+      },
+      {
+        "texto": "Trepa hasta la ventana de una princesa y se casan.",
+        "icono": "🪟"
+      },
+      {
+        "texto": "Ya grande, ve un perro desde el techo y pide uno.",
+        "icono": "🐕"
+      },
+      {
+        "texto": "Ella lo salva de la serpiente, y después aparece el cocodrilo.",
+        "icono": "🐊"
+      },
+      {
+        "texto": "Las Hathors anuncian que un cocodrilo, una serpiente o un perro serán el fin del niño.",
+        "icono": "🔮"
+      },
+      {
+        "texto": "El príncipe se va de su casa con su perro.",
+        "icono": "🎒"
+      }
+    ],
+    "ordenCorrecto": [
+      4,
+      0,
+      2,
+      5,
+      1,
+      3
+    ],
+    "porque": "El anuncio de las Hathors explica el encierro, y el encierro explica las ganas de salir. Los peligros llegan recién cuando el príncipe vive su propia vida, y ahí es donde alguien puede ayudarlo.",
+    "estado": "borrador"
   }
 ]

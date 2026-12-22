@@ -595,5 +595,124 @@
     ],
     "porque": "El recorrido de Rómulo y Remo es corto pero termina en un punto que sigue existiendo: la colina donde empezó Roma, una ciudad de verdad que se puede visitar hoy.",
     "estado": "publicado"
+  },
+  {
+    "id": "busqueda_isis",
+    "nombre": "La búsqueda de Isis",
+    "personajeAsociado": "osiris",
+    "capituloQueEnciende": "catorce_lugares",
+    "paradas": [
+      {
+        "nombre": "La boca del Nilo",
+        "x": 36,
+        "y": 35,
+        "contexto": "Acá el cofre dejó el río y salió al mar.",
+        "ubicacionReferencia": "La boca de Tanis, uno de los brazos del Nilo en el este del delta, junto al mar.",
+        "lat": 31.2,
+        "lon": 32.2
+      },
+      {
+        "nombre": "Koptos",
+        "x": 45,
+        "y": 71,
+        "contexto": "Acá Isis se enteró, se cortó un mechón de pelo y se puso ropa de duelo.",
+        "ubicacionReferencia": "Una ciudad del sur, sobre el Nilo, un poco al norte de la actual Luxor.",
+        "lat": 25.99,
+        "lon": 32.82
+      },
+      {
+        "nombre": "Biblos",
+        "x": 85,
+        "y": 15,
+        "contexto": "Acá el mar había dejado el cofre, escondido dentro de un árbol.",
+        "ubicacionReferencia": "Un puerto antiquísimo en la costa del actual Líbano, al este del Mediterráneo.",
+        "lat": 34.12,
+        "lon": 35.65
+      },
+      {
+        "nombre": "Buto",
+        "x": 15,
+        "y": 35,
+        "contexto": "Acá crecía el pequeño Horus, y acá Set encontró el cofre.",
+        "ubicacionReferencia": "Una ciudad en los pantanos del oeste del delta del Nilo.",
+        "lat": 31.2,
+        "lon": 30.74
+      },
+      {
+        "nombre": "Abidos",
+        "x": 32,
+        "y": 70,
+        "contexto": "Acá muchos querían ser enterrados, cerca de Osiris.",
+        "ubicacionReferencia": "Una ciudad sagrada del sur, sobre la orilla oeste del Nilo, al norte de Luxor.",
+        "lat": 26.18,
+        "lon": 31.92
+      },
+      {
+        "nombre": "La isla de File",
+        "x": 46,
+        "y": 85,
+        "contexto": "Acá los sacerdotes cuidaban una de sus tumbas, bajo un árbol.",
+        "ubicacionReferencia": "Una isla pequeña en el Nilo, en la frontera sur de Egipto, junto a la actual Asuán.",
+        "lat": 24.02,
+        "lon": 32.88
+      }
+    ],
+    "porque": "El relato ata la historia a lugares que cualquier egipcio podía visitar: ciudades del delta y del sur, una isla con su tumba y un puerto extranjero. Seguirlo en el mapa muestra por qué Osiris era un dios de todo el país.",
+    "estado": "borrador"
+  },
+  {
+    "id": "batallas_horus",
+    "nombre": "Las batallas de Horus",
+    "personajeAsociado": "horus",
+    "capituloQueEnciende": "disco_alado",
+    "paradas": [
+      {
+        "nombre": "Edfu",
+        "x": 84,
+        "y": 73,
+        "contexto": "Acá Thot le da a Horus el poder de convertirse en un disco alado.",
+        "ubicacionReferencia": "Una ciudad del sur sobre el Nilo, entre Luxor y Asuán, con un gran templo de Horus.",
+        "lat": 24.98,
+        "lon": 32.87
+      },
+      {
+        "nombre": "Dendera",
+        "x": 76,
+        "y": 64,
+        "contexto": "Acá Horus alcanza a los enemigos y después se levanta un santuario para recordarlo.",
+        "ubicacionReferencia": "La ciudad de Hathor, sobre el Nilo, al norte de Luxor.",
+        "lat": 26.14,
+        "lon": 32.67
+      },
+      {
+        "nombre": "Tharu",
+        "x": 62,
+        "y": 24,
+        "contexto": "Acá Horus toma forma de león con cara de persona y vuelve a vencer.",
+        "ubicacionReferencia": "Una fortaleza en el borde este del delta, en el camino hacia Asia.",
+        "lat": 30.86,
+        "lon": 32.35
+      },
+      {
+        "nombre": "El Gran Verde",
+        "x": 15,
+        "y": 15,
+        "contexto": "Acá Thot pronuncia palabras que dejan el mar en calma.",
+        "ubicacionReferencia": "Así llamaban al mar: en este caso el Mediterráneo, al norte del delta.",
+        "lat": 31.9,
+        "lon": 31.2
+      },
+      {
+        "nombre": "La frontera de Nubia",
+        "x": 85,
+        "y": 85,
+        "contexto": "Acá Horus vuelve a ser disco alado, con dos diosas serpiente a los lados.",
+        "ubicacionReferencia": "El límite sur de Egipto. El relato nombra un pueblo, Shaïs, que no se sabe dónde estaba.",
+        "lat": 23.6,
+        "lon": 32.9
+      }
+    ],
+    "porque": "El templo de Edfu contaba una guerra que recorre Egipto de punta a punta. Al nombrar cada lugar, el relato explicaba por qué ahí había un santuario, una fiesta o un disco alado tallado sobre una puerta.",
+    "estado": "borrador"
   }
 ]
