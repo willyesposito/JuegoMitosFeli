@@ -14,6 +14,12 @@ function seMuestra(cosa) {
   return esEnsayo || cosa.estado === "publicado";
 }
 
+/* El capítulo publicado sale de la carta, que ya trae el texto de la dificultad
+   de la partida. En borrador, del archivo del módulo. */
+function capituloParaLeer(personaje, capitulo) {
+  return personaje.capitulos.find(c => c.id === capitulo.id) || (seMuestra(capitulo) ? capitulo : null);
+}
+
 /* Reemplaza la partida por una de práctica que vive solo en memoria.
    `completados`: lo que ya se jugó en los otros módulos, por módulo. */
 function prepararEnsayo(completados = {}) {

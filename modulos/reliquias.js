@@ -107,7 +107,7 @@ function leer() {
   const otra = siguiente();
   hojaCapitulo(el("reliquias-hoja"), {
     personaje: porId(r.personaje),
-    capitulo: seMuestra(r.capitulo) ? r.capitulo : null,
+    capitulo: capituloParaLeer(porId(r.personaje), r.capitulo),
     seguir: otra ? "Rescatar otra reliquia" : "Volver a la cámara",
     alSeguir: () => abrir(otra || r)
   });
@@ -234,5 +234,6 @@ function completadosDeEnsayo(reliquias) {
   for (const id of ["reliquia-escena", "reliquia-placa", "reliquias-catalogo"]) el(id).classList.remove("oculto");
   montarDeslizador(el("reliquias-catalogo"));
   conectarDedo();
-  abrir(catalogo.find(r => situacion(r) === "piedra") || catalogo.find(r => situacion(r) === "entera") || catalogo[0]);
+  const pedida = new URLSearchParams(location.search).get("reliquia");
+  abrir(catalogo.find(r => r.id === pedida) || catalogo.find(r => situacion(r) === "piedra") || catalogo.find(r => situacion(r) === "entera") || catalogo[0]);
 })();

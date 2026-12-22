@@ -116,7 +116,7 @@ Cuando diseñes o documentes un módulo nuevo, usá esta estructura en `ROADMAP.
 
 ## 6. Mapa de Archivos
 
-**En la raíz:** los HTML de entrada (`index.html`, `coleccion.html`, `oraculo.html`, `cielo.html`, `mapa.html`, `ordena.html`, `espejo.html`), `nucleo.js` (estado y persistencia compartidos, key `feli-mitos-v2`, 5 perfiles), `app.js` y `estilos.css` (Colección), `hub.js` y `hub.css` (portada), `tema.css` y `pantalla.js` (lenguaje visual común de todas las pantallas), `iconos.js`, `iconos-ui.js`, `sw.js` y `fonts/`. Las librerías (Three.js y GSAP) viven en `lib/`.
+**En la raíz:** los HTML de entrada (`index.html`, `coleccion.html`, `oraculo.html`, `cielo.html`, `mapa.html`, `ordena.html`, `espejo.html`, `encrucijada.html`, `reliquias.html`), `nucleo.js` (estado y persistencia compartidos, key `feli-mitos-v2`, 5 perfiles), `app.js` y `estilos.css` (Colección), `hub.js` y `hub.css` (portada), `tema.css` y `pantalla.js` (lenguaje visual común de todas las pantallas), `iconos.js`, `iconos-ui.js`, `sw.js` y `fonts/`. Las librerías (Three.js y GSAP) viven en `lib/`.
 
 **Minijuegos de las mitologías nuevas (diciembre 2026):** `balanza.html`, `puente.html` y `mictlan.html`, con sus archivos del mismo nombre en `modulos/`, `modulos/carta3d/` y `data/`. Comparten `modulos/aventura.js`. Ver `ROADMAP.md` §4 bis.
 
@@ -142,7 +142,7 @@ Cuando diseñes o documentes un módulo nuevo, usá esta estructura en `ROADMAP.
 | `skills/nuevo-personaje-mitos/SKILL.md` | Skill de producción visual controlada para generar una única imagen desde el ADN del repo y con preflight anti-clonación. |
 | `herramientas/capas_carta3d.py` | Regenera las capas 3D de un personaje. Correrla siempre que cambie su ilustración. |
 | `herramientas/capturar-pantallas.js` | No es parte del juego. Herramienta de Claude Code para sembrar un perfil de prueba y sacar capturas de las pantallas principales, así una revisión visual arranca viendo el juego real en vez de leer CSS. |
-| `herramientas/volcar_ola3.py` | Pasa los capítulos de La Encrucijada y Las Reliquias a `personajes.json`. Solo al publicar. |
+| `herramientas/volcar_ola3.py` | Pasa los capítulos nuevos de La Encrucijada y Las Reliquias a `personajes.json`. Solo al publicar. |
 | `modulos/ensayo.js` | Prueba de módulos en borrador con `?borrador` en la dirección, sin tocar ninguna partida. |
 | `Archivos anteriores/` | Superado. **No partir de estos archivos.** |
 
