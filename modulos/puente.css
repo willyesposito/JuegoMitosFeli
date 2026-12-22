@@ -34,8 +34,14 @@ body { background: linear-gradient(180deg, #2b1a52 0%, #a14a48 16%, #17565f 30%,
 
 @media (max-height: 700px) { .puente-piedra { width: 66px; height: 66px; } .puente-piedra svg { width: 58px; height: 58px; } .puente-piedras { min-height: 138px; gap: 4px; } }
 @media (min-width: 700px) { .puente-piedras { min-height: 96px; } .puente-bandeja { background: none; } }
-@media (max-height: 480px) and (orientation: landscape) {
+@media (max-height: 480px) and (orientation: landscape), (min-width: 900px) and (min-height: 600px) and (orientation: landscape) {
   .pantalla { max-width: none; }
   .puente-mar, .guia { margin-right: 50%; }
   .puente-bandeja, .puente-placa { position: absolute; right: 8px; top: 62px; width: 49%; margin: 0; }
+}
+@media (min-width: 900px) and (min-height: 600px) and (orientation: landscape) {
+  .puente-placa, .puente-bandeja { top: 50%; right: 24px; translate: 0 -50%; }
+  .puente-piedras { gap: 14px; }
+  .puente-piedra { width: 112px; height: 112px; }
+  .puente-piedra svg { width: 100px; height: 100px; }
 }

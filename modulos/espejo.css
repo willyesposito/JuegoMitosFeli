@@ -80,3 +80,15 @@ body:not(.con-lienzo) .espejo-categoria { top: 60px; display: flex; flex-directi
   body:not([data-fase="apareando"]) .espejo :is(.barra-titulo, .barra-cuenta) { visibility: hidden; }
   .espejo .hoja { left: 54%; top: 0; max-height: 100%; border-radius: 0; }
 }
+
+/* ---------- Tablet y pantallas grandes ---------- */
+@media (min-width: 600px) and (min-height: 600px) {
+  .espejo-mundo, .espejo-mundo:has(.espejo-mundos:not(.oculto)) { --alto: clamp(100px, min((100dvh - 24rem) / 4, 34vw), 250px); }
+  .espejo-fila { gap: 14px 18px; }
+  .espejo-agua { flex-basis: 48px; }
+  .espejo-cat-opciones { max-width: 32rem; }
+}
+@media (min-width: 600px) and (min-height: 600px) and (min-aspect-ratio: 1/1) {
+  .espejo-mundo, .espejo-mundo:has(.espejo-mundos:not(.oculto)) { --alto: clamp(100px, min((100dvh - 19rem) / 2, 18vw), 300px); }
+  .espejo .hoja { width: 46%; margin: 0; }
+}

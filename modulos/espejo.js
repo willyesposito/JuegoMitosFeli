@@ -18,6 +18,10 @@
    convertía el tablero en prueba y error (corrección de Willy, septiembre
    2026).
 
+   Se juega en rondas de hasta RONDA pares, para que todo el tablero entre en la
+   pantalla sin deslizar (pedido de Willy, diciembre 2026). Al completar una, la
+   siguiente trae pares nuevos. Con todos encontrados se ven todos juntos.
+
    Un tablero por mundo: Grecia siempre arriba y abajo el norte o Egipto. En el
    código el lado de abajo se llama "nordico" en los dos casos. El selector
    aparece solo cuando hay dos tableros que se pueden jugar.
@@ -31,12 +35,14 @@ const MUNDOS = {
   nordica: { lamina: "espejo", nombre: "El norte", en: "en el norte", heroes: "Héroes del norte" },
   egipcia: { lamina: "espejo-egipto", nombre: "Egipto", en: "en Egipto", heroes: "Héroes de Egipto" },
 };
+const RONDA = 6;
 let mundo = "nordica";
 let jugables = [];        // pares publicados y con ambos personajes descubiertos, de todos los mundos
 let abiertos = [];        // mundos con suficientes pares para armar tablero
 
 let publicadosTodos = []; // todos los pares publicados de espejos.json, sin filtrar por descubrimiento
 let catalogo = [];        // los jugables del mundo elegido
+let ronda = [];           // los del catálogo que están ahora en el tablero
 let ordenG = [];           // orden fijo de la columna griega para esta apertura
 let ordenN = [];           // ídem columna nórdica
 let idx = 0;               // par en ceremonia / hoja
@@ -105,30 +111,43 @@ function hecho(par) {
 function columnaJugable(lado) {
   const vistos = new Set();
   const out = [];
-  catalogo.forEach(par => {
+  ronda.forEach(par => {
     const id = par[lado];
     if (!vistos.has(id)) { vistos.add(id); out.push(id); }
   });
   return out;
 }
 
-/* Arma el orden de las dos columnas para esta apertura del módulo. Se mezcla
-   una sola vez, no en cada render (si se mezclara ahí, el tablero saltaría
-   cuando ella toca una carta) ni se persiste: cada entrada al módulo es un
-   tablero nuevo. Solo entran personajes de `catalogo`, así que toda carta en
-   pantalla tiene su reflejo del otro lado. */
+/* Elige los pares de la ronda. Los que faltan se reparten parejo (8 son 4 y 4,
+   no 6 y 2, que se resolvería por descarte) y los lugares libres se completan
+   con pares ya encontrados. */
+function elegirRonda() {
+  const faltan = mezclar(catalogo.filter(par => !hecho(par)));
+  if (!faltan.length) return catalogo;
+  const nuevos = faltan.slice(0, Math.ceil(faltan.length / Math.ceil(faltan.length / RONDA)));
+  return [...nuevos, ...mezclar(catalogo.filter(hecho)).slice(0, RONDA - nuevos.length)];
+}
+
+const rondaCompleta = () => ronda.every(hecho);
+const todoEncontrado = () => catalogo.every(hecho);
+
+/* Arma el orden de las dos columnas para esta ronda. Se mezcla una sola vez, no
+   en cada render (si se mezclara ahí, el tablero saltaría cuando ella toca una
+   carta) ni se persiste: cada entrada al módulo es un tablero nuevo. Toda carta
+   en pantalla tiene su reflejo del otro lado. */
 function armarTablero() {
+  ronda = elegirRonda();
   ordenG = mezclar(columnaJugable("griego"));
   ordenN = mezclar(columnaJugable("nordico"));
 }
 
 function parDe(g, n) {
-  return catalogo.find(par => par.griego === g && par.nordico === n);
+  return ronda.find(par => par.griego === g && par.nordico === n);
 }
 
 /* Un personaje ya está apareado si su par (de cualquier lado) está completo. */
 function idHecho(lado, id) {
-  return catalogo.some(par => par[lado] === id && hecho(par));
+  return ronda.some(par => par[lado] === id && hecho(par));
 }
 
 function capituloDe(personajeId, capituloId) {
@@ -300,6 +319,10 @@ function cerrarHoja() {
   parEnCurso = null;
   enEscena = false;
   if (mundos) mundos.vacia();
+  if (rondaCompleta()) {
+    armarTablero();
+    if (!todoEncontrado()) avisar("Una ronda nueva de reflejos", "espejo");
+  }
   render();
 }
 
@@ -384,7 +407,7 @@ function renderHoja() {
       <div class="porque"><h3>${iconoUI("espejo")}Lo que comparten</h3><p>${par.porque}</p></div>
     </div>
     <div class="hoja-pie botones">
-      <button class="boton boton--oro" type="button">Buscar otro reflejo</button>
+      <button class="boton boton--oro" type="button">${todoEncontrado() ? "Ver todos los reflejos" : rondaCompleta() ? "Siguiente ronda" : "Buscar otro reflejo"}</button>
       ${sobreRecienGanado ? `<a class="boton" href="oraculo.html">${iconoUI("sobre")}Abrir el sobre que ganaste</a>` : ""}
       <div class="espejo-cartas">
         <a class="boton" href="coleccion.html?ver=${encodeURIComponent(par.griego)}">Ver a ${nombre(par.griego)}</a>

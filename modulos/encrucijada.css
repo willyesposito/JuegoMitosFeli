@@ -83,3 +83,18 @@
   .cruce-planteo { padding: 9px 14px 10px; }
   .cruce-planteo p { line-height: 1.25; }
 }
+
+/* Tablet: las cartas más grandes, con lugar para ver la ilustración */
+@media (min-width: 600px) and (min-height: 760px) {
+  .cruce-planteo, .cruce-mano { width: 100%; max-width: 54rem; margin-inline: auto; }
+  .cruce-planteo { width: calc(100% - 36px); }
+  .cruce-carta, .cruce-mano[data-cartas] .cruce-carta { height: 15dvh; }
+}
+@media (min-width: 900px) and (min-height: 600px) and (orientation: landscape) {
+  .cruce { display: grid; grid-template: "planteo mano" auto "paso mano" 1fr "paso accion" auto / 1fr 1fr; }
+  .cruce-planteo { grid-area: planteo; }
+  .cruce-paso { grid-area: paso; }
+  .cruce-mano { grid-area: mano; align-content: center; }
+  .cruce-accion { grid-area: accion; }
+  .cruce-carta, .cruce-mano[data-cartas] .cruce-carta { height: 19dvh; }
+}
