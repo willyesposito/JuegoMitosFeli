@@ -158,7 +158,7 @@ Publicados el 22/12/2026 por pedido de Willy. Decisión final de Willy, del mism
 
 ## Romanos: propuesta guardada para más adelante
 
-Willy la consideró válida (2026-12-22) y eligió sumar de a poco: primero Sibila de Cumas, Camila y Numa Pompilio (en borrador). Quedan anotados, con fuentes citadas de memoria y sin verificar:
+Willy la consideró válida (2026-12-22) y eligió sumar de a poco: primero Sibila de Cumas, Camila y Numa Pompilio (publicados el 2026-12-22). Quedan anotados, con fuentes citadas de memoria y sin verificar:
 
 | Personaje | Tier propuesto | Fuente a verificar |
 |---|---|---|

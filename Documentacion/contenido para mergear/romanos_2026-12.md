@@ -1,6 +1,6 @@
 # Romanos: Sibila de Cumas, Camila y Numa Pompilio
 
-Cargados en `data/` en estado `borrador`. Fuentes abiertas y leídas en Project Gutenberg (traducciones al inglés, dominio público).
+Publicados el 2026-12-22. Fuentes abiertas y leídas en Project Gutenberg (traducciones al inglés, dominio público).
 
 - Virgilio, Eneida, trad. J. W. Mackail: https://www.gutenberg.org/ebooks/22456 (libros 3 y 6 para la Sibila; 7 y 11 para Camila).
 - Ovidio, Metamorfosis 14, trad. H. T. Riley: https://www.gutenberg.org/ebooks/26073 (los granos de polvo).
