@@ -8331,7 +8331,7 @@
         "texto": "Los dioses habían perdido su fuerza y su buena fortuna, y los demonios les ganaban cada batalla. Fueron a pedirle ayuda a Vishnu, el que sostiene el mundo. Él les propuso algo inesperado: batir el océano de leche hasta que diera el néctar de la inmortalidad. Como palo para batir usarían la montaña Mandara, y como cuerda, la serpiente gigante Vasuki. Y había que hacerlo junto con los demonios, porque solos no alcanzaban. Dioses de un lado y demonios del otro tiraron de la serpiente. Pero una montaña no se sostiene sola en medio del mar, así que Vishnu tomó la forma de una tortuga inmensa, se metió debajo y la apoyó sobre su caparazón. Del océano fueron saliendo maravillas, entre ellas la diosa de la fortuna y, al final, el néctar.",
         "porque": "El mito muestra un orden que se recupera trabajando, incluso con el adversario, y un dios que no hace todo desde arriba: se pone abajo y sostiene. Para quienes lo contaban, Vishnu es justamente eso, lo que mantiene las cosas en pie mientras el mundo se mueve.",
         "fuente": "descubrimiento",
-        "estado": "borrador"
+        "estado": "publicado"
       },
       {
         "id": "dhruva",
@@ -8339,7 +8339,7 @@
         "texto": "Dhruva era hijo de un rey. Un día quiso sentarse en las rodillas de su padre, como su hermano, pero la segunda esposa del rey lo echó: ese lugar, dijo, no era para él. Dhruva se fue temblando de bronca a ver a su mamá, Suniti, que le aconsejó ser bueno y paciente. Él contestó que no quería nada regalado: iba a ganarse con sus actos un lugar que ni su padre había tenido. Salió de la ciudad y encontró a siete sabios, que le dijeron que solo Vishnu podía dárselo. Dhruva se sentó a pensar en él con tanta concentración que nada logró distraerlo. Vishnu se le apareció y le concedió un lugar más alto que el del sol, la luna y las estrellas, desde donde el chico brilla para siempre.",
         "porque": "La historia convierte una humillación en una meta: Dhruva no le quita el lugar a nadie, busca uno propio. Su nombre quedó unido a la estrella polar, la que no se mueve mientras todo el cielo gira, imagen de una voluntad que no se desvía.",
         "fuente": "vinculo:lakshmi",
-        "estado": "borrador"
+        "estado": "publicado"
       },
       {
         "id": "tres_pasos",
@@ -8347,7 +8347,7 @@
         "texto": "Cuando el mundo se desordena, Vishnu baja a él con una forma nueva. A esas visitas se las llama avatares, que quiere decir descensos. Una de las más sorprendentes es Vamana. Vishnu nació como hijo del sabio Kashyapa y de Aditi, la madre de los dioses, y era un ser pequeño. Nadie hubiera dicho que ese cuerpo chico podía arreglar un problema tan grande: los dioses habían perdido el mando de los mundos. Pero Vamana dio tres pasos, y con esos tres pasos ganó los mundos enteros. Los libró de lo que los perturbaba y no se quedó con ellos: se los devolvió a Indra, el rey de los dioses. Después de una hazaña así, el que parecía pequeño resultó ser quien abarca todo.",
         "porque": "El mito juega con la medida: lo que parece chico puede contener todo. También fija una idea central del culto a Vishnu, que el poder se usa para restituir el orden y no para acapararlo.",
         "fuente": "vinculo:hanuman",
-        "estado": "borrador"
+        "estado": "publicado"
       }
     ],
     "pistas_deduccion": [
@@ -8387,7 +8387,8 @@
         ],
         "correcta": 0
       }
-    ]
+    ],
+    "imagen": "imagenes/vishnu.jpg"
   },
   {
     "id": "shiva",

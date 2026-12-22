@@ -150,6 +150,7 @@ Todas las imágenes de la columna «Imagen integrada» están integradas. La col
 | Eneas | 2026-11-05 | Aprobar rostro, resistencia y equipo de viaje; los detalles de equipo son diseño artístico autorizado. |
 | Frigg | 2026-11-04; conservada el 2026-11-05 | Aprobar la variante de tejido grueso y porte regio. La copia `referencia.png` es el mismo blob que `reconstrucciones_2026-11-04/frigg/propuesta.png`; no es otra generación. |
 | Selene | 2026-11-05 | Aprobar acabado, vestido y carro; perspectiva del eje y recorte de estola siguen observados. |
+| Vishnu (`vishnu`) | [imagenes/vishnu.jpg](../imagenes/vishnu.jpg) | Aprobada 2026-12-22, hilo del proyecto |
 
 Las revisiones individuales y hashes están en [el registro de coherencia][R] y su [manifest](../Produccion/revision_coherencia_2026-11-05/manifest.json). Las propuestas del 4/11 de Andrómeda y Casiopea se conservan como antecedentes en [reconstrucciones](../Produccion/reconstrucciones_2026-11-04/); las últimas localizadas son las del 5/11 de la tabla. No se localizaron propuestas adicionales de Selene o Eneas del 4/11.
 

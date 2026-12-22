@@ -6,7 +6,7 @@ Uso:
 Por cada id exige imagenes/<id>.jpg y imagenes/mini/<id>.jpg; pone el campo
 `imagen`, pasa sus capítulos y preguntas de lectura a "publicado", suma las dos
 imágenes a la precarga de sw.js y sube VERSION. Correr solo con la instrucción
-de publicar (CLAUDE.md 2.3). Las capas 3D van aparte, con capas_carta3d.py.
+de publicar (CLAUDE.md 2.3). Las capas 3D se generan antes, con capas_carta3d.py.
 """
 
 import json
@@ -47,6 +47,11 @@ def main(ids):
         for f in (f"imagenes/{i}.jpg", f"imagenes/mini/{i}.jpg"):
             if f'"{f}"' not in sw:
                 sw = sw.replace("const IMAGENES = [\n", f'const IMAGENES = [\n  "{f}",\n', 1)
+    # Capas 3D: van en otra lista, al lado de las de los demás personajes.
+    for i in ids:
+        for f in (f"imagenes/carta3d/{i}-capas.webp", f"imagenes/carta3d/{i}-fondo.webp"):
+            if (RAIZ / f).is_file() and f'"{f}"' not in sw:
+                sw = sw.replace('  "imagenes/carta3d/ra-capas.webp",\n', f'  "{f}",\n  "imagenes/carta3d/ra-capas.webp",\n', 1)
     sw = re.sub(r'(VERSION = "feli-mitos-v\d+\.\d+\.)(\d+)', lambda m: m[1] + str(int(m[2]) + 1), sw, count=1)
     ruta.write_text(sw, encoding="utf-8")
     print("Publicados:", ", ".join(ids))
