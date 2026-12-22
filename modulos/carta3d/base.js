@@ -1,0 +1,39 @@
+import { T, G, azar, mezcla, paso } from './motor.js';
+// GSAP viene como script clásico, no como módulo: se carga con una etiqueta y se espera.
+await new Promise((ok, falla) => { const e = document.createElement('script'); e.src = new URL('../../lib/gsap.min.js', import.meta.url).href; e.onload = ok; e.onerror = falla; document.head.append(e); });
+export const gsap = window.gsap;
+export { T, G, azar, mezcla, paso };
+export class Base {
+  constructor(M) {
+    this.M = M; this.esc = new T.Scene(); this.tl = gsap.timeline({ paused: true });
+    // estado que anima la línea de tiempo
+    this.s = { ctrl: 0, temblor: 0, camX: 0, camY: 0, camZ: 1, miraY: -.12, zoom: 0, expo: 1, flash: 0, onda: 0, ondaR: 0, brillo: .5, croma: .0018, calor: 0, vin: .55, x: 0, y: 0, z: 0, rx: 0, ry: 0, rz: 0, e: 1, luz: 0 };
+    this.flashC = [1, 1, 1]; this.luzC = [1, .8, .5]; this.luzD = [0, -.6, .8]; this.foco = [0, 0, 0];
+  }
+  avanza(t) {
+    const { M, s } = this, c = M.cam; G.uT.value = t; this.tl.time(Math.min(Math.max(0, this.reloj ? this.reloj(t) : t), this.tl.duration()));
+    const q = s.temblor * s.temblor * .16, n = (a, b) => Math.sin(t * a) * .6 + Math.sin(t * b + 1.3) * .4;
+    c.position.set(s.camX + n(61, 97) * q + M.incl.x * .35 * s.ctrl, s.camY + n(73, 113) * q, M.dist * s.camZ);
+    c.lookAt(n(57, 89) * q * .6, s.miraY + n(67, 101) * q * .6, 0); c.rotation.z += n(43, 71) * q * .09; c.updateMatrixWorld();
+    G.uLuz.value.setRGB(...this.luzC); G.uLuzDir.value.set(...this.luzD).normalize(); G.uLuzK.value = s.luz;
+    this.cada?.(t);
+    const u = M.mFin.uniforms, f = M.pantalla(new T.Vector3(...this.foco));
+    u.zoom.value = s.zoom; u.expo.value = s.expo; u.flash.value.set(...this.flashC, Math.max(0, s.flash)); u.onda.value.set(f.x, f.y, s.ondaR, s.onda); u.foco.value.copy(f); u.brillo.value = s.brillo; u.croma.value = s.croma; u.calor.value = s.calor; u.vin.value = s.vin;
+  }
+  pose(carta, s = this.s, t = G.uT.value) {
+    const i = this.M.incl, k = s.ctrl;
+    carta.position.set(s.x, s.y + Math.sin(t * 1.15) * .03 * k, s.z); carta.rotation.set(s.rx - i.y * .75 * k, s.ry + i.x * .95 * k, s.rz); carta.scale.setScalar(s.e); carta.prepara(this.M.cam);
+  }
+  golpe(t, { flash = .8, temblor = 1, onda = .05, zoom = .25, expo = 1.6 } = {}) {
+    const { tl, s } = this;
+    tl.fromTo(s, { flash }, { flash: 0, duration: .45, ease: 'power2.out', immediateRender: false }, t);
+    if (temblor) tl.fromTo(s, { temblor }, { temblor: 0, duration: 1.0, ease: 'power1.out', immediateRender: false }, t);
+    if (onda) tl.fromTo(s, { onda, ondaR: 0 }, { onda: 0, ondaR: 1.1, duration: .95, ease: 'power2.out', immediateRender: false }, t);
+    if (zoom) tl.fromTo(s, { zoom }, { zoom: 0, duration: .6, ease: 'power3.out', immediateRender: false }, t);
+    tl.fromTo(s, { expo }, { expo: 1, duration: .7, ease: 'power2.out', immediateRender: false }, t);
+  }
+}
+// punto del borde de la carta: 0 arriba al centro, 1 abajo al centro
+export function borde(s, lado = 1, an = 2.1, al = 2.8) { const a = s * Math.PI, x = Math.sin(a), y = Math.cos(a), k = Math.min(an / 2 / Math.max(1e-4, Math.abs(x)), al / 2 / Math.max(1e-4, Math.abs(y))); return [x * k * lado, y * k, 0]; }
+// ubica la carta en una zona de la pantalla: centro (0 a 1) y alto en píxeles
+export function encuadra(M, s, cx, cy, alto) { s.camZ = 2.8 * M.h / alto / 2 / Math.tan(M.cam.fov * Math.PI / 360) / M.dist; s.miraY = 0; M.cam.setViewOffset(M.w, M.h, (.5 - cx) * M.w, (.5 - cy) * M.h, M.w, M.h); }

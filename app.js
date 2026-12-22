@@ -700,11 +700,20 @@ function festejoLeidaPendiente(p) {
   return !lectura.festejadas.includes(p.id);
 }
 
-function ceremoniaCartaLeida(p) {
+async function ceremoniaCartaLeida(p) {
   const lectura = estadoLectura();
   if (!Array.isArray(lectura.festejadas)) lectura.festejadas = [];
   lectura.festejadas.push(p.id);
   guardarEstado();
+
+  const acciones = [["seguir", "Seguir"]];
+  if (obrasDe(p).length) acciones.push(["galeria", "Cómo lo imaginaron otros"]);
+  const hecha = await convertirEn3D(p, "arco", { sello: "Leída", texto: `Leíste toda la historia de ${p.nombre}`, acciones });
+  if (hecha) {
+    actualizarMarcaLeida(p);
+    if (hecha === "galeria") abrirGaleriaObras(p);
+    return;
+  }
 
   const quieto = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   const destellos = DESTELLOS_LEIDA.map(([t, l, s], i) =>
@@ -1055,6 +1064,25 @@ function mostrarLogroSet(setId) {
 
 let tokenCeremonia = 0;
 
+/* La conversión en 3D (modulos/carta3d), una sola para plata, oro y arcoíris.
+   Queda en null si el dispositivo no puede: ahí salen las ceremonias en CSS. */
+const carta3d = import("./modulos/carta3d/carta3d.js")
+  .then(m => m.puede() ? m : null)
+  .catch(() => null);
+
+/* Devuelve lo que eligió al cerrar, o null si no se pudo mostrar. */
+async function convertirEn3D(p, tipo, final) {
+  const m = await carta3d;
+  if (!m) return null;
+  sonar("carga");
+  try {
+    return await m.convertir({
+      personaje: p, tipo, alFinal: () => final,
+      alEstallar: () => { sonar("impacto"); sonar("fanfarria"); vibrar([30, 50, 30, 50, 60]); }
+    });
+  } catch (e) { return null; }
+}
+
 /* Helpers de efectos efímeros de la ceremonia (partículas, anillo, flash,
    rayos). Duplicados en oraculo.js: coleccion.html y oraculo.html no
    comparten JS más allá de nucleo.js. */
@@ -1200,7 +1228,7 @@ function marcarCompletaSiCorresponde(personajeId) {
 let colaCeremonias = [];
 let procesandoCeremonias = false;
 
-function procesarColaCeremonias() {
+async function procesarColaCeremonias() {
   if (procesandoCeremonias) return;
   const personajeId = colaCeremonias.shift();
   if (!personajeId) return;
@@ -1215,6 +1243,10 @@ function procesarColaCeremonias() {
     procesarColaCeremonias();
   };
   if (!p || !carta) { siguiente(); return; }
+
+  const hecha = await convertirEn3D(p, p.tier === "dorado" ? "oro" : "plata",
+    { sello: "Historia completa", texto: `Reuniste todos los capítulos de ${p.nombre}`, acciones: [["seguir", "Seguir"]] });
+  if (hecha) { siguiente(); return; }
 
   carta.classList.remove("carta--dorada", "carta--plateada");
   carta.querySelectorAll(".holo, .brillo-sweep, .destello-permanente").forEach(n => n.remove());
