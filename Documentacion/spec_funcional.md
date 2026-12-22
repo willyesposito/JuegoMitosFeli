@@ -86,7 +86,7 @@ En partida difícil, cada capítulo encendido cierra con "¿Lo leíste? Respond�
 
 **Sobres e hilos del destino (decisión de Willy, 2026-12-22).** Las cartas salen al azar de un sobre, y todo lo que sale hay que adivinarlo. Reemplaza al abanico de tres cartas y a la consulta dorada. La lógica está en `nucleo.js`, sección "Sobres e hilos del destino".
 
-- **De dónde salen los sobres:** 3 de regalo por perfil y uno por cada aventura terminada por primera vez, en cualquier módulo. En el Puente de Rama y el Viaje al Mictlán la aventura es el recorrido entero; en La Balanza, cada caso; en La Encrucijada, cada desafío. Si no queda ninguna aventura nueva, repetir también da.
+- **De dónde salen los sobres:** 3 de regalo por perfil y uno por cada aventura terminada por primera vez, en cualquier módulo. En La Encrucijada, cada desafío. En los tres minijuegos, cada parte (Willy, 2026-12-22): cada día del Puente de Rama, cada etapa del Viaje al Mictlán y cada caso de La Balanza. Si no queda ninguna aventura nueva, repetir también da; en el Puente y el Mictlán, solo por el recorrido entero.
 - **Qué trae cada uno:** 2 cartas de bronce cerradas, 2 hilos de plata y 1 de oro. Si un metal se acabó, su lugar lo ocupa otro. No hay repetidas.
 - **Bronce:** la carta sale entera y se la adivina con el modo fácil o el difícil.
 - **Plateados y dorados:** se juntan de a hilos, 3 y 4. Cada hilo trae una pista, que queda colgada del tapiz, y una pregunta sobre su historia. El último es decir quién es. El tapiz crece de abajo hacia arriba y la cara no se ve hasta el final.

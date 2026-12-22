@@ -54,6 +54,20 @@ function preguntar({ titulo, texto = "", si = "Sí", no = "No", peligro = false 
     </form>`, valor => listo(valor === "si")));
 }
 
+/* Una ventana para elegir entre varias cosas. Devuelve el `valor` de la elegida,
+   o null si se cancela. */
+function elegirOpcion({ titulo, texto = "", opciones, no = "Cancelar" }) {
+  return new Promise(listo => abrirVentana(`
+    <h2>${titulo}</h2><i class="greca" aria-hidden="true"></i>
+    ${texto ? `<p>${texto}</p>` : ""}
+    <form method="dialog">
+      <div class="renglones">
+        ${opciones.map(o => `<button class="renglon" value="${o.valor}">${iconoUI(o.icono)}<span>${o.nombre}<small>${o.detalle}</small></span></button>`).join("")}
+      </div>
+      <div class="botones"><button class="boton" value="" autofocus>${no}</button></div>
+    </form>`, valor => listo(valor || null)));
+}
+
 const informar = (titulo, texto) => preguntar({ titulo, texto, si: "Entendido", no: "" });
 
 function pedirNombre({ titulo, valor = "", si = "Seguir" }) {

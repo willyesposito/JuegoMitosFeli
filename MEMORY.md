@@ -112,6 +112,8 @@
 * [2026-12] **Todo el juego comparte un solo lenguaje visual.** Pedido de Willy: rediseñar cada pantalla, cada opción y cada botón. Un módulo nuevo no inventa sus propios botones, ventanas ni encabezados: usa los de `tema.css` y `pantalla.js`, documentados en `Documentacion/lenguaje_visual.md`.
 * [2026-12] **Lo que todavía no está disponible se muestra en gris o en construcción, no se esconde.** Pedido de Willy al publicar todo junto. El criterio y cómo se enciende: `Documentacion/lenguaje_visual.md`, "Lo que todavía no está".
 * [2026-12] **La Balanza, El Puente y El Mictlán se juegan desde el principio y regalan un héroe dorado al azar de su cultura al terminarlos.** Decisión final de Willy, que reemplaza a la del mismo día de pedir la carta. Ordená, Cielo, Mapa y los demás siguen abriéndose con su carta.
+* [2026-12] **En los minijuegos, cada parte terminada da su sobre.** Willy: uno solo al final de los cinco días del Puente era muy poco para lo largo que es. Se paga la primera vez que se completa cada parte; repetir una parte no da.
+* [2026-12] **Una ayuda corrige, no resuelve.** Willy terminó el Puente apretando solo el botón de Hanuman. Ninguna ayuda puede completar un juego a fuerza de repetirla: corrige un error o da un empujón, con un límite por parte.
 * [2026-12] **Errar nunca da un sobre.** Corrección de Willy: el hilo enredado terminaba en un sobre de regalo y era muy fácil. Los sobres se ganan solo terminando aventuras.
 * [2026-12] **Un cambio en cómo se juega se le explica a Willy en una línea**, qué hace la jugadora y qué recibe. La primera versión de La Balanza se descartó porque no se había entendido.
 

@@ -9,7 +9,7 @@
    Reglas: modulos/mictlan-reglas.js. Datos: data/mictlan.json. */
 
 const $m = id => document.getElementById("mictlan-" + id);
-let datosMictlan = null, etapa = 0, tablero = 0, nivel = null, ahora = null, historia = [], mundo = null, quieto = true, sigueA = null, tactoCamino = null;
+let datosMictlan = null, etapa = 0, tablero = 0, nivel = null, ahora = null, historia = [], mundo = null, quieto = true, puedeOlfatear = true, sigueA = null, tactoCamino = null;
 
 const laEtapa = () => datosMictlan.etapas[etapa];
 const tablerosDe = e => dificultadActual() === "facil" ? e.tableros.slice(0, 1) : e.tableros;
@@ -89,8 +89,11 @@ async function deshacer() {
   mostrarTurno();
 }
 
+// una vez por tablero, para que la ayuda no haga el camino entero
 async function olfatear() {
-  if (quieto) return;
+  if (quieto || !puedeOlfatear) return;
+  puedeOlfatear = false;
+  $m("olfatear").disabled = true;
   let c = MICTLAN.camino(nivel, ahora), pasos = 0;
   // si desde acá ya no hay salida, retrocede hasta donde la hubo
   while (!c && historia.length) { ahora = historia.pop(); pasos++; c = MICTLAN.camino(nivel, ahora); }
@@ -122,7 +125,8 @@ function placaMictlan(html, alTocar) {
 
 function armarTablero() {
   nivel = MICTLAN.preparar(tablerosDe(laEtapa())[tablero]);
-  ahora = MICTLAN.inicio(nivel); historia = []; sigueA = null;
+  ahora = MICTLAN.inicio(nivel); historia = []; sigueA = null; puedeOlfatear = true;
+  $m("olfatear").disabled = false;
   if (mundo) mundo.nivel(nivel, ahora);
   mostrarTurno();
 }
@@ -144,7 +148,7 @@ async function llegar() {
   if (quedan) { tablero++; armarTablero(); jugar(); return; }
   completarAventura("mictlan", laEtapa().id);
   const ultima = etapa === datosMictlan.etapas.length - 1;
-  placaMictlan(`<p class="mictlan-papel">Etapa ${etapa + 1} cumplida</p><p class="relato">${laEtapa().logro}</p><button class="boton boton--oro" type="button">${ultima ? "Llegar al final" : "Usar el próximo papel"}</button>`, ultima ? terminar : () => empezarEtapa(etapa + 1));
+  placaMictlan(`<p class="mictlan-papel">Etapa ${etapa + 1} cumplida</p><p class="relato">${laEtapa().logro}</p>${avisoDeSobre()}<button class="boton boton--oro" type="button">${ultima ? "Llegar al final" : "Usar el próximo papel"}</button>`, ultima ? terminar : () => empezarEtapa(etapa + 1));
 }
 
 async function terminar() {
@@ -186,7 +190,7 @@ async function iniciar() {
     guia("No pude cargar el camino. Probá de nuevo con conexión.");
     return;
   }
-  await prepararAventura();
+  await prepararAventura("mictlan");
   $m("camino").addEventListener("pointerdown", bajaDedo);
   addEventListener("pointerup", subeDedo);
   addEventListener("pointercancel", () => { tactoCamino = null; });

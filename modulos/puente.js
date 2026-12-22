@@ -3,13 +3,13 @@
    hicieron ese día en el poema (14, 20, 21, 22 y 23: cien en total).
 
    Un toque gira la piedra y arrastrarla la pone. Se puede sacar y volver a probar
-   cuantas veces haga falta. Hanuman siempre puede traer una piedra a su lugar.
+   cuantas veces haga falta. Una vez por día, Hanuman corrige una piedra mal puesta.
    En Fácil la primera ya viene puesta; en Difícil llega una piedra de más.
    Datos: data/puente.json. Escena: modulos/carta3d/puente.js. */
 
 const $p = id => document.getElementById("puente-" + id);
 const COLORES_PIEDRA = ["#c79a74", "#b58478", "#cfa972", "#a97a63", "#bd9685", "#b38c6a"];
-let datosPuente = null, dia = 0, piedras = [], mar = null, ocupado = false, mano = null;
+let datosPuente = null, dia = 0, piedras = [], mar = null, ocupado = false, mano = null, hanumanListo = true;
 
 const hoy = () => datosPuente.dias[dia];
 const filaDesde = d => datosPuente.dias.slice(0, d).reduce((s, x) => s + x.filas, 0);
@@ -174,31 +174,49 @@ function poner(p, en, trae) {
 
 /* ---------- Hanuman ---------- */
 
+/* Corrige una sola piedra mal puesta, una vez por día. Nunca trae una que falta
+   poner: el puente lo construye la jugadora. */
 async function llamarHanuman() {
-  if (ocupado || mano) return;
-  let quedan = piedras.filter(p => !p.en), plan = resolver(libres(), quedan);
-  ocupado = true;
-  if (!plan) {
-    // con lo que hay puesto no se puede: saca de a una, de la última a la primera
-    const puestas = piedras.filter(p => p.en && !p.fija);
-    while (!plan && puestas.length) {
-      const p = puestas.pop();
-      if (mar) mar.quita(idPiedra(p));
-      p.en = null;
-      quedan = piedras.filter(q => !q.en);
-      plan = resolver(libres(), quedan);
-    }
-    avisar("Hanuman sacó lo que no dejaba cerrar el puente", "pista");
-  }
-  if (!plan) { ocupado = false; return; }
-  const { p, forma, x, y } = plan[0];
-  p.forma = forma; p.fija = true;
+  if (ocupado || mano || !hanumanListo) return;
+  const puestas = piedras.filter(p => p.en && !p.fija);
+  if (!puestas.length) return avisar("Poné algunas piedras primero: Hanuman corrige una que esté mal", "pista");
+  const { mal, plan } = piedrasMal(puestas);
+  if (!mal.length) return avisar("Hanuman miró todo: las piedras que pusiste van bien", "pista");
+  hanumanListo = false;
+  $p("ayuda").disabled = true;
   sonar("arpegio");
-  ocupado = false;
-  const lleno = plan.length === 1;
+  // de las que están mal, la que tenga su lugar sin otra piedra encima
+  const lugarDe = p => plan.find(q => q.p === p);
+  const cabe = p => { const q = lugarDe(p); return q && entra(q.forma, q.x, q.y, libres(p)); };
+  const p = mal.find(cabe) || mal[0], bien = cabe(p) && lugarDe(p);
+  if (mar) mar.quita(idPiedra(p));
+  p.en = null;
+  if (!bien) {
+    avisar(lugarDe(p) ? "Hanuman sacó una piedra que no iba ahí" : "Hanuman sacó una piedra que hoy sobra", "pista");
+    dibujarBandeja(); dibujarTablero(); contar();
+    return;
+  }
+  p.forma = bien.forma; p.fija = true;
+  avisar("Hanuman corrigió una piedra", "pista");
   ocupado = true;
-  await poner(p, { x, y }, true);
+  const lleno = libres().size === p.forma.length;
+  await poner(p, bien, true);
   if (!lleno) ocupado = false;
+}
+
+/* Las puestas que hay que mover para que el tramo se pueda cerrar: la menor cantidad
+   posible, y dónde irían. Con ninguna mal, devuelve la lista vacía. */
+function piedrasMal(puestas) {
+  const grupos = [[]];
+  for (const p of puestas) grupos.push(...grupos.map(g => [...g, p]));
+  for (const mal of grupos.sort((a, b) => a.length - b.length)) {
+    const lugares = mal.map(p => p.en);
+    mal.forEach(p => { p.en = null; });
+    const plan = resolver(libres(), piedras.filter(p => !p.en));
+    mal.forEach((p, i) => { p.en = lugares[i]; });
+    if (plan) return { mal, plan };
+  }
+  return { mal: [], plan: [] };
 }
 
 /* ---------- Un día de trabajo ---------- */
@@ -221,7 +239,8 @@ function placaPuente(html) {
 }
 
 function empezarDia(d) {
-  dia = d; ocupado = false; mano = null;
+  dia = d; ocupado = false; mano = null; hanumanListo = true;
+  $p("ayuda").disabled = false;
   cerrarHoja($p("hoja"));
   const n = dificultadActual();
   piedras = hoy().piedras.map((f, i) => ({ n: i, forma: giros(f)[(i * 2 + d) % giros(f).length], en: null }));
@@ -260,7 +279,7 @@ async function terminarDia() {
   await pausaConToque(900);
   if (mar) mar.firme();
   const ultimo = dia === datosPuente.dias.length - 1;
-  placaPuente(`<p class="puente-dia">Fin del día ${dia + 1}</p><p class="relato">${hoy().logro}</p><button class="boton boton--oro" type="button">${ultimo ? "Cruzar a Lanka" : `Empezar el día ${dia + 2}`}</button>`)
+  placaPuente(`<p class="puente-dia">Fin del día ${dia + 1}</p><p class="relato">${hoy().logro}</p>${avisoDeSobre()}<button class="boton boton--oro" type="button">${ultimo ? "Cruzar a Lanka" : `Empezar el día ${dia + 2}`}</button>`)
     .querySelector("button").addEventListener("click", ultimo ? cruzar : () => empezarDia(dia + 1), { once: true });
 }
 
@@ -288,7 +307,7 @@ async function iniciar() {
     guia("No pude cargar el puente. Probá de nuevo con conexión.");
     return;
   }
-  await prepararAventura();
+  await prepararAventura("puente");
   addEventListener("pointermove", moverMano);
   addEventListener("pointerup", soltarMano);
   addEventListener("pointercancel", soltarMano);
