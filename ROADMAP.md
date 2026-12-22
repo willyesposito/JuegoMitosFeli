@@ -128,7 +128,7 @@ Publicados el 22/12/2026 por pedido de Willy. Decisión final de Willy, del mism
 | 3 | `final` | Completa los cinco días | Vuelo sobre el puente, historia y ¿Por qué? |
 
 * **Fuente de capítulos:** `puente:final`, 1 capítulo: `puente` de Rama. Al terminar, un héroe dorado hindú.
-* **Excepciones:** se puede sacar y probar sin límite. Hanuman siempre puede traer una piedra a su lugar. En Fácil la primera viene puesta; en Difícil sobra una.
+* **Excepciones:** se puede sacar y probar sin límite. Hanuman corrige una sola piedra mal puesta por día y nunca pone una que falta. En Fácil la primera viene puesta; en Difícil sobra una.
 
 ### El Viaje al Mictlán (azteca) — `mictlan.html`
 
@@ -143,7 +143,7 @@ Publicados el 22/12/2026 por pedido de Willy. Decisión final de Willy, del mism
 | 3 | `final` | Completa las cinco etapas | Llegada ante Mictlantecuhtli y ¿Por qué? |
 
 * **Fuente de capítulos:** `mictlan:final`, 1 capítulo: `guardian` de Mictlantecuhtli. Al terminar, un héroe dorado azteca.
-* **Excepciones:** si algo los alcanza, se vuelve un solo paso. "Olfatear" muestra el próximo paso bueno. En Fácil hay un tablero por etapa; en Difícil no se marca el peligro del turno siguiente.
+* **Excepciones:** si algo los alcanza, se vuelve un solo paso. "Olfatear" muestra el próximo paso bueno, una vez por tablero. En Fácil hay un tablero por etapa; en Difícil no se marca el peligro del turno siguiente.
 
 ## 5. Checklist antes de publicar algo en vivo
 
