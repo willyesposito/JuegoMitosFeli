@@ -2,7 +2,7 @@
 
 Cómo funciona Mundo de Mitos hoy: qué desbloquea qué, cuándo hay premio, qué pasa al fallar y qué cambia con la dificultad.
 
-Al día con la versión **3.26.1** (22/12/2026). Describe lo que está publicado. Lo que está en borrador figura aparte, al final.
+Al día con la versión **3.26.2** (22/12/2026). Describe lo que está publicado. Lo que está en borrador figura aparte, al final.
 
 ## 1. El juego en un minuto
 
@@ -174,7 +174,7 @@ El progreso vive en cada aparato: el celular y la tablet no comparten partida sa
 
 ## 7. Cargado pero todavía no publicado
 
-Nada por ahora.
+29 capítulos nuevos con sus preguntas: un segundo capítulo para las 28 cartas que tenían uno solo y el tercero de Tláloc. Cada uno se va a encender al tener otra carta relacionada. Se leen en `Documentacion/contenido para mergear/segundos_capitulos_2026-12.md`.
 
 ## 8. Cosas para revisar
 
