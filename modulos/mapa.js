@@ -37,6 +37,15 @@ let ultimaParadaTocada = -1;
    cuando ya se sabe la dificultad de la partida. */
 let motor = crearMotorTrazado({ pistaPorDefecto: true, alCambiar: () => render() });
 
+/* La escena 3D (modulos/carta3d/mapa.js). En null si el dispositivo no puede:
+   ahí el mapa lo dibuja el SVG. */
+let mapa3d = null;
+let puesto = null; // el viaje que está dibujado ahora
+
+/* Los viajes que se hicieron por mar van en barco; en los demás (los que vuelan,
+   los que caminan) avanza una luz. */
+const EN_BARCO = ["odisea", "argonautas", "heracles_doce_trabajos", "teseo", "eneas"];
+
 function esDificil() {
   return dificultadActual() === "dificil";
 }
@@ -81,9 +90,27 @@ function proyectar(lon, lat) {
   ];
 }
 
+/* De unidades del mapa a unidades del lienzo, pasando por la cámara. Con 3D la
+   cámara está inclinada, así que la cuenta la hace la escena. */
+function enLienzo([x, y]) {
+  if (!mapa3d) return [x * camara.k + camara.tx, y * camara.k + camara.ty];
+  const caja = document.getElementById("mapa-svg").getBoundingClientRect();
+  const [px, py] = mapa3d.donde(...aMundo([x, y]));
+  return [(px - caja.left) / caja.width * 100, (py - caja.top) / caja.width * 100];
+}
+
 function enPantalla(lon, lat) {
-  const p = proyectar(lon, lat);
-  return [p[0] * camara.k + camara.tx, p[1] * camara.k + camara.ty];
+  return enLienzo(proyectar(lon, lat));
+}
+
+// La escena 3D cuenta la altura hacia el norte y no depende del alto del lienzo.
+function aMundo([x, y]) {
+  return [x, LIENZO.origenY - y];
+}
+
+function camara3d(c) {
+  const [x, y] = aMundo([(50 - c.tx) / c.k, (LIENZO.alto / 2 - c.ty) / c.k]);
+  return { x, y, k: c.k };
 }
 
 /* Recalcula el lienzo cuando cambia el tamaño de la pantalla y rearma los
@@ -98,10 +125,6 @@ function medirLienzo() {
   LIENZO.origenY = mercatorY(VISTA.latCentro) * LIENZO.escala + LIENZO.alto / 2;
 
   svg.setAttribute("viewBox", `0 0 100 ${LIENZO.alto}`);
-  document.querySelectorAll("#mapa-svg .mapa-fondo").forEach(rect => {
-    rect.setAttribute("width", 100);
-    rect.setAttribute("height", LIENZO.alto);
-  });
 
   caminoTierra = GEO_COSTAS.map(anillo => {
     let d = "";
@@ -124,8 +147,6 @@ function medirLienzo() {
 
   document.getElementById("mapa-tierras").setAttribute("d", caminoTierra);
   document.getElementById("mapa-graticula").setAttribute("d", caminoGraticula);
-  document.getElementById("mapa-rosa")
-    .setAttribute("transform", `translate(11,${Math.round((LIENZO.alto - 12) * 10) / 10})`);
   return true;
 }
 
@@ -143,7 +164,7 @@ function encuadrar(animado) {
   const v = actual();
   const puntos = paradasAEncuadrar(v).map(p => proyectar(p.lon, p.lat));
   const xs = puntos.map(p => p[0]), ys = puntos.map(p => p[1]);
-  const margen = 16;
+  const margen = mapa3d ? 34 : 24;
   // Ancho/alto mínimos: si todas las paradas caen casi en el mismo punto
   // (Rómulo y Remo, por ejemplo) la cámara no se va al infinito.
   const ancho = Math.max(Math.max(...xs) - Math.min(...xs), 6);
@@ -157,13 +178,14 @@ function encuadrar(animado) {
 
   tokenCamara++;
   const svg = document.getElementById("mapa-svg");
-  if (!animado || prefiereSinMovimiento()) { camara = objetivo; svg.classList.remove("moviendo"); aplicarCamara(); return; }
+  if (!animado || prefiereSinMovimiento()) { camara = objetivo; svg.classList.remove("moviendo"); aplicarCamara(objetivo); return; }
 
   // Mientras la cámara viaja, el trazado se redibuja en cada cuadro: la clase
   // .moviendo apaga las animaciones de línea y halo para que no se reinicien
   // sesenta veces por segundo (ver mapa.css).
   svg.classList.add("moviendo");
-  const token = tokenCamara, desde = { ...camara }, t0 = performance.now(), dur = 700;
+  if (mapa3d) mapa3d.camara(camara3d(camara), camara3d(objetivo));
+  const token = tokenCamara, desde = { ...camara }, t0 = performance.now(), dur = mapa3d ? 1100 : 700;
   requestAnimationFrame(function paso(t) {
     if (token !== tokenCamara) return;
     const u = Math.min(1, (t - t0) / dur);
@@ -184,7 +206,8 @@ function prefiereSinMovimiento() {
   return window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 }
 
-function aplicarCamara() {
+function aplicarCamara(destino) {
+  if (mapa3d) mapa3d.camara(camara3d(camara), destino && camara3d(destino));
   document.getElementById("mapa-camara")
     .setAttribute("transform", `translate(${camara.tx},${camara.ty}) scale(${camara.k})`);
   // El grosor de línea se compensa para que la costa no engorde al acercar.
@@ -228,31 +251,28 @@ function crearSvg(tag, attrs) {
 function pintarRotulos() {
   const grupo = document.getElementById("mapa-rotulos");
   grupo.innerHTML = "";
-  const puestos = [];
+  // un nombre nunca pisa una parada
+  const puestos = puntosDe(actual()).map(([x, y]) => ({ x0: x - 6, x1: x + 6, y0: y - 9, y1: y + 4 }));
+  // 16 píxeles de verdad, sea cual sea el ancho del lienzo
+  const cuerpo = 1600 / document.getElementById("mapa-svg").getBoundingClientRect().width;
 
   /* Los rótulos se colocan por orden de prioridad (primero las regiones) y
      el que pisaría a uno ya puesto no se dibuja: con zoom, media docena de
      nombres pueden caer sobre el mismo pedazo de mar. */
-  function colocar(texto, lon, lat, estilo, cuerpo) {
+  function colocar(texto, lon, lat, clase) {
     const [x, y] = enPantalla(lon, lat);
-    if (x < -4 || x > 104 || y < 3 || y > LIENZO.alto - 3) return;
-    const ancho = texto.length * cuerpo * 0.62, alto = cuerpo * 1.5;
+    const ancho = texto.length * cuerpo * 0.7, alto = cuerpo * 1.5;
+    if (x < ancho / 2 || x > 100 - ancho / 2 || y < 5 || y > LIENZO.alto - 5) return;
     const caja = { x0: x - ancho / 2, x1: x + ancho / 2, y0: y - alto / 2, y1: y + alto / 2 };
     if (puestos.some(p => caja.x0 < p.x1 && caja.x1 > p.x0 && caja.y0 < p.y1 && caja.y1 > p.y0)) return;
     puestos.push(caja);
-    const t = crearSvg("text", Object.assign({ x, y, "font-size": cuerpo, "text-anchor": "middle" }, estilo));
+    const t = crearSvg("text", { x, y, class: clase, style: `font-size:${cuerpo}px` });
     t.textContent = texto;
     grupo.appendChild(t);
   }
 
-  REGIONES.forEach(r => colocar(r.t, r.lon, r.lat, {
-    fill: "#6b4f2a", "font-family": "'Cinzel', serif", "font-weight": 700,
-    "letter-spacing": 0.25, opacity: 0.72
-  }, 2.2));
-
-  MARES.forEach(m => colocar(m.t, m.lon, m.lat, {
-    fill: "#9a8259", "font-family": "Georgia, serif", "font-style": "italic", opacity: 0.75
-  }, 2.1));
+  REGIONES.forEach(r => colocar(r.t, r.lon, r.lat, "region"));
+  MARES.forEach(m => colocar(m.t, m.lon, m.lat, "mar"));
 }
 
 /* ---------- Doble función: descubre o enciende un capítulo adicional ---------- */
@@ -284,6 +304,7 @@ function tocarParada(i) {
   const resultado = motor.tocarPunto(i, v.paradas.length);
   if (resultado.avanzo) {
     ultimaParadaTocada = i;
+    if (mapa3d) mapa3d.toca(i);
     sonar("estrella", motor.paso);
     if (resultado.completo) ceremonia(v);
     else { encuadrar(true); render(); }
@@ -296,20 +317,25 @@ function tocarParada(i) {
   // allá de simplemente no avanzar: ya se marca cuál sigue.
 }
 
-function ceremonia(v) {
+async function ceremonia(v) {
   fase = "ceremonia";
   encuadrar(true); // se abre para mostrar el recorrido entero
   render();
   vibrar([30, 50, 30]);
   const token = ++tokenSecuencia;
-  setTimeout(() => { if (token === tokenSecuencia) sonar("fanfarria"); }, 250);
-  setTimeout(() => {
-    if (token !== tokenSecuencia) return;
-    sonar("sello");
-    fase = "capitulo";
-    completarViaje(v);
-    render();
-  }, 1900);
+  const fanfarria = () => { if (token === tokenSecuencia) sonar("fanfarria"); };
+  if (mapa3d) {
+    addEventListener("pointerdown", () => mapa3d && mapa3d.salta(), { once: true });
+    await mapa3d.completa(fanfarria);
+  } else {
+    setTimeout(fanfarria, 250);
+    await new Promise(listo => setTimeout(listo, 1900));
+  }
+  if (token !== tokenSecuencia) return;
+  sonar("sello");
+  fase = "capitulo";
+  completarViaje(v);
+  render();
 }
 
 function elegir(id) {
@@ -323,12 +349,14 @@ function elegir(id) {
   else motor.reiniciar();
   ultimaParadaTocada = hecho ? v.paradas.length - 1 : -1;
   fase = hecho ? "completada" : "trazando";
+  puesto = null;
   encuadrar(true);
   render();
 }
 
 function reiniciar() {
   tokenSecuencia++;
+  puesto = null;
   motor.reiniciar();
   ultimaParadaTocada = -1;
   fase = "trazando";
@@ -346,10 +374,10 @@ function cerrarHoja() {
 /* ---------- Dibujo del mapa ---------- */
 
 const TEMA_MAPA = {
-  colorTrazoCompleto: "#9c3b28", colorTrazoParcial: "rgba(156,59,40,.85)",
-  colorPunto: "#9c3b28", colorPuntoInactivo: "#b98b52", colorError: "#c0532f",
-  colorHalo: "rgba(156,59,40,.18)", colorOnda: "rgba(156,59,40,.75)",
-  colorPista: "#c58a2e"
+  colorTrazoCompleto: "#ffd867", colorTrazoParcial: "rgba(255,216,103,.9)",
+  colorPunto: "#ffb347", colorPuntoInactivo: "#f4ead0", colorError: "#ff7d52",
+  colorHalo: "rgba(255,190,90,.30)", colorOnda: "rgba(255,216,103,.75)",
+  colorPista: "#ffe28a"
 };
 
 /* Cuando dos paradas caen casi en el mismo punto en pantalla (Alba Longa y el
@@ -380,13 +408,20 @@ function separar(puntos) {
   });
 }
 
+// Las paradas ya separadas, en unidades del mapa: al ancho de la cámara de ahora.
+function lugaresDe(v) {
+  const k = camara.k;
+  return separar(v.paradas.map(p => proyectar(p.lon, p.lat).map(n => n * k))).map(p => p.map(n => n / k));
+}
+
 function puntosDe(v) {
-  return separar(v.paradas.map(p => enPantalla(p.lon, p.lat)));
+  return lugaresDe(v).map(enLienzo);
 }
 
 function renderMapa() {
   const v = actual();
   const completo = fase !== "trazando";
+  const pista = fase === "trazando" && motor.conPista();
 
   renderTrazado({
     grupoId: "mapa-dinamico",
@@ -395,12 +430,21 @@ function renderMapa() {
     paso: motor.paso,
     completo,
     errorKey: motor.errorKey,
-    conPista: fase === "trazando" && motor.conPista(),
+    conPista: pista,
     etiquetaPunto: (i, total) => `Parada ${i + 1} de ${total}: ${v.paradas[i].nombre}`,
     onTocarPunto: tocarParada,
     onTocarDecoy: () => {},
     tema: TEMA_MAPA
   });
+
+  if (!mapa3d) return;
+  const reales = v.paradas.map(p => aMundo(proyectar(p.lon, p.lat)));
+  if (puesto !== v.id) {
+    puesto = v.id;
+    mapa3d.pon({ paradas: reales, barco: EN_BARCO.includes(v.id), hecho: fase === "completada" });
+  }
+  mapa3d.paradas(lugaresDe(v).map(aMundo), reales);
+  mapa3d.muestra({ paso: motor.paso, error: motor.errorKey, pista, guia: pista, completo });
 }
 
 /* ---------- Texto e instrucciones ---------- */
@@ -409,64 +453,52 @@ function textoInstruccion() {
   const v = actual();
   const paso = motor.paso;
 
-  if (fase === "ceremonia") return `¡El viaje de ${v.nombre.replace(/^(La |El |De |Los )/, "")} está completo! 🗺️`;
+  if (fase === "ceremonia") return "¡Viaje completo!";
   if (fase === "capitulo") return "";
-  if (fase === "completada") return `${v.nombre} recorrido ✓ · Elegí otro viaje`;
-  if (esDificil() && paso < v.paradas.length) {
-    if (motor.conPista()) return "El mapa te marca la parada ✨";
-    if (motor.errorKey !== null) return "Esa no es · releé dónde queda y buscala de nuevo";
-    return `Leé la pista y tocá la parada en el mapa · ${paso} de ${v.paradas.length}`;
+  if (fase === "completada") return completados().length < catalogo.length ? "Elegí otro viaje" : "¡Recorriste todos los viajes!";
+  if (esDificil()) {
+    if (motor.conPista()) return "El mapa te marca la parada";
+    if (motor.errorKey !== null) return "Esa no es. Releé dónde queda y buscala de nuevo";
+    return `Leé la pista y tocá la parada en el mapa: ${paso} de ${v.paradas.length}`;
   }
-  if (paso === 0) return `Empezá por la parada que brilla y seguí el camino de ${personajeDelViaje(v).nombre}`;
-  if (paso > 0 && paso < v.paradas.length) return `Seguí el camino · ${paso} de ${v.paradas.length} paradas`;
-  return "";
+  if (paso === 0) return `Tocá el haz de luz y seguí el camino de ${personajeDelViaje(v).nombre}`;
+  return `Seguí el camino: ${paso} de ${v.paradas.length} paradas`;
 }
 
 function personajeDelViaje(v) {
   return porId(v.personajeAsociado);
 }
 
-/* ---------- Panel de la última parada tocada ---------- */
+/* ---------- La placa de la parada ---------- */
 
 function renderParadaActual() {
-  const panel = document.getElementById("mapa-nombre-viaje");
   const v = actual();
-  // En difícil el panel no cuenta la parada tocada: da la pista de la que sigue.
-  if (esDificil()) {
-    const siguiente = fase === "trazando" && v.paradas[motor.paso];
-    if (!siguiente) { panel.classList.add("oculto"); return; }
-    document.getElementById("mapa-nombre-viaje-texto").textContent = `Próxima: ${siguiente.nombre}`;
-    document.getElementById("mapa-sub-viaje").textContent = siguiente.ubicacionReferencia;
-    panel.classList.remove("oculto");
-    return;
+  let titulo = v.nombre, texto = "";
+  if (fase === "completada" || fase === "ceremonia") texto = `Recorriste las ${v.paradas.length} paradas del viaje.`;
+  if (v.paradas.length === 1 && texto) texto = "Llegaste hasta el final.";
+  if (fase === "trazando") {
+    const siguiente = v.paradas[motor.paso], ultima = v.paradas[ultimaParadaTocada];
+    // En difícil la placa no cuenta la parada tocada: da la pista de la que sigue.
+    if (esDificil()) { titulo = `Próxima: ${siguiente.nombre}`; texto = siguiente.ubicacionReferencia; }
+    else if (ultima) { titulo = ultima.nombre; texto = ultima.contexto; }
+    else texto = v.paradas.length === 1 ? "Un viaje de una sola parada, muy lejos." : `Un viaje de ${v.paradas.length} paradas.`;
   }
-
-  const mostrar = fase === "trazando" && ultimaParadaTocada >= 0;
-
-  if (!mostrar) { panel.classList.add("oculto"); return; }
-
-  const p = v.paradas[ultimaParadaTocada];
-  document.getElementById("mapa-nombre-viaje-texto").textContent = p.nombre;
-  document.getElementById("mapa-sub-viaje").textContent = p.contexto;
-  panel.classList.remove("oculto");
+  const placa = document.getElementById("mapa-parada"), nombre = document.getElementById("mapa-parada-nombre");
+  if (nombre.textContent === titulo && !placa.classList.contains("oculto")) return;
+  nombre.textContent = titulo;
+  document.getElementById("mapa-parada-texto").textContent = texto;
+  placa.classList.remove("oculto", "llega");
+  void placa.offsetWidth; // reinicia la entrada del texto
+  placa.classList.add("llega");
 }
 
 /* ---------- Catálogo ---------- */
 
 function renderCatalogo() {
-  const cont = document.getElementById("mapa-catalogo");
   const hechos = completados();
-  cont.innerHTML = "";
-  catalogo.forEach(v => {
-    const boton = document.createElement("button");
-    const activo = v.id === actual().id;
-    const hecho = hechos.includes(v.id);
-    boton.className = "mapa-chip" + (activo ? " activo" : "") + (hecho ? " hecho" : "");
-    boton.textContent = `🗺️ ${v.nombre}${hecho ? " ✓" : ""}`;
-    boton.setAttribute("aria-pressed", String(activo));
-    boton.addEventListener("click", () => elegir(v.id));
-    cont.appendChild(boton);
-  });
+  llenarCatalogo(document.getElementById("mapa-catalogo"), catalogo.map(v => fichaCatalogo({
+    nombre: v.nombre, personaje: personajeDelViaje(v), activa: v.id === actual().id, hecha: hechos.includes(v.id), alElegir: () => elegir(v.id)
+  })));
 }
 
 /* ---------- Hoja de capítulo revelado ----------
@@ -483,36 +515,11 @@ function renderHoja() {
   const capitulo = personaje && capitulosDe(personaje).find(x => x.id === v.capituloQueEnciende);
   if (!personaje || !capitulo) { hoja.classList.add("oculto"); return; }
 
-  const listo = capituloListoParaMostrar(capitulo, true);
-
-  hoja.innerHTML = `
-    <div class="mapa-hoja-agarre"></div>
-    <div class="mapa-hoja-encabezado">
-      <span class="mapa-hoja-badge">🗺️ ${listo ? `Nuevo capítulo: ${capitulo.titulo}` : `¡Encendiste algo de ${personaje.nombre}!`}</span>
-      <span class="mapa-hoja-modulo">🧭 Encendido en El Mapa del Héroe</span>
-    </div>
-    <div class="mapa-hoja-cuerpo">
-      ${listo ? `
-        <div class="mapa-hoja-titulo-fila">
-          <span class="mapa-hoja-numero">✦</span>
-          <strong>${capitulo.titulo} · <span class="mapa-hoja-personaje">${personaje.nombre}</span></strong>
-        </div>
-        <p class="mapa-hoja-texto">${capitulo.texto}</p>
-        <div class="mapa-hoja-porque">
-          <strong>💡 ¿Por qué?</strong>
-          <p>${capitulo.porque}</p>
-        </div>
-      ` : `
-        <p class="mapa-hoja-texto">Esta historia todavía se está terminando de escribir. En cuanto esté lista, la vas a poder leer completa en tu colección.</p>
-      `}
-    </div>
-    <div class="mapa-hoja-botones">
-      <a class="mapa-boton-primario" href="coleccion.html?ver=${encodeURIComponent(personaje.id)}">Ver la carta de ${personaje.nombre}</a>
-      <button class="mapa-boton-secundario" id="mapa-boton-seguir">Seguir explorando</button>
-    </div>`;
-
-  hoja.classList.remove("oculto");
-  document.getElementById("mapa-boton-seguir").addEventListener("click", cerrarHoja);
+  hojaCapitulo(hoja, {
+    personaje,
+    capitulo: capituloListoParaMostrar(capitulo, true) ? capitulo : null,
+    seguir: "Seguir explorando", alSeguir: cerrarHoja
+  });
 }
 
 /* ---------- Render general ---------- */
@@ -520,8 +527,9 @@ function renderHoja() {
 function render() {
   const v = actual();
 
-  document.getElementById("mapa-contador").textContent = `${completados().length} de ${catalogo.length} 🗺️`;
+  document.getElementById("mapa-contador").innerHTML = `${iconoUI("mapa")}${completados().length} de ${catalogo.length}`;
   document.getElementById("mapa-instruccion").textContent = textoInstruccion();
+  document.getElementById("boton-reiniciar-mapa").classList.toggle("oculto", motor.paso === 0 || fase === "ceremonia");
 
   renderParadaActual();
   renderCatalogo();
@@ -531,6 +539,27 @@ function render() {
 
 /* ---------- Arranque ---------- */
 
+async function encender3d() {
+  try {
+    const { abrirMapa } = await import("./carta3d/mapa.js");
+    const escena = await abrirMapa(document.getElementById("mapa-lienzo"), GEO_COSTAS, (lon, lat) => {
+      const escala = 100 / ((VISTA.lon1 - VISTA.lon0) * GRADOS);
+      return [(lon - VISTA.lon0) * GRADOS * escala, mercatorY(lat) * escala];
+    });
+    escena.zona(() => {
+      const r = document.getElementById("mapa-svg").getBoundingClientRect();
+      return r.width ? [r.left + r.width / 2, r.top + r.height / 2, r.width, r.height] : [innerWidth / 2, innerHeight / 2, innerWidth, innerHeight];
+    });
+    const sin3d = () => { mapa3d = null; document.body.classList.remove("con-lienzo"); if (catalogo.length) { encuadrar(false); render(); } };
+    escena.alCortarse(sin3d);
+    document.body.classList.add("con-lienzo");
+    if (!catalogo.length) return;
+    mapa3d = escena;
+    encuadrar(false);
+    render();
+  } catch { /* sin 3D: queda el mapa SVG */ }
+}
+
 async function iniciar() {
   let publicados = [];
   try {
@@ -539,7 +568,7 @@ async function iniciar() {
     const todos = await respuesta.json();
     publicados = todos.filter(v => v.estado === "publicado");
   } catch (e) {
-    document.getElementById("mapa-vacio").textContent =
+    document.getElementById("mapa-vacio-texto").textContent =
       "No pude cargar el mapa. Si abriste el archivo directo, probá servirlo con un servidor local (ver README).";
     document.getElementById("mapa-vacio").classList.remove("oculto");
     return;
@@ -555,7 +584,7 @@ async function iniciar() {
 
   if (catalogo.length === 0) {
     document.getElementById("mapa-vacio").classList.remove("oculto");
-    document.getElementById("mapa-contador").classList.add("oculto");
+    encender3d();
     return;
   }
 
@@ -577,9 +606,12 @@ async function iniciar() {
   ultimaParadaTocada = hecho ? actual().paradas.length - 1 : -1;
   fase = hecho ? "completada" : "trazando";
 
+  // la placa ocupa su lugar antes de medir el mapa
+  document.getElementById("mapa-parada").classList.remove("oculto");
   medirLienzo();
   encuadrar(false);
   render();
+  encender3d();
 
   // Rotar el teléfono o abrir el teclado cambia la caja: se recalcula todo.
   let tempo = null;

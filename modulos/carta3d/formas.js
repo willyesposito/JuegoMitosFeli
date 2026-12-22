@@ -1,7 +1,9 @@
 /* Piezas para construir lugares en 3D sin modelos descargados: se arman con
    formas simples y se juntan en una sola malla por lugar, que es lo que hace
    que la portada ande liviana en el celular. */
-import { T } from './motor.js';
+import { T, G, RUIDO } from './motor.js';
+import { AMBIENTE } from './carta.js';
+import { LUZ } from './efectos.js';
 
 export const caja = (w, h, d) => new T.BoxGeometry(w, h, d);
 export const cil = (r1, r2, h, lados = 24) => new T.CylinderGeometry(r1, r2, h, lados);
@@ -65,3 +67,52 @@ export function cipres(h, x, z, y = 0, s = 1) {
 }
 // escalera cónica de `n` escalones, redonda o cuadrada
 export const escalones = (n, r, alto, { c = MARMOL, w, d } = {}) => Array.from({ length: n }, (_, i) => { const k = 1 - i * .075; return pieza(w ? caja(w * (1 + (n - 1 - i) * .09), alto, d * (1 + (n - 1 - i) * .09)) : cil(r * k, r * k, alto, 48), { c, p: [0, alto * (i + .5), 0] }); });
+
+// Nave griega: casco largo, espolón de bronce y ojo en la proa, popa alta que se curva hacia adentro
+export function nave() {
+  const g = new T.BoxGeometry(1, .16, .24, 28, 5, 6), P = g.attributes.position, MAD = [.30, .17, .10], ORO = [1, .70, .30], BRONCE = [.80, .50, .28]; for (let i = 0; i < P.count; i++) { const x = P.getX(i) * 2, y = P.getY(i) / .16 + .5, z = P.getZ(i), k = Math.max(0, 1 - Math.abs(x) ** 3); P.setXYZ(i, x * .54, y * .15 + (x < 0 ? (-x) ** 3 * .20 : x ** 5 * .07), z * (.08 + .92 * k) * (.35 + .65 * y)); } g.computeVertexNormals();
+  const tubo = (p, r, o) => pieza(new T.TubeGeometry(new T.CatmullRomCurve3(p.map(v => new T.Vector3(...v))), 16, r, 8), o), B = [pieza(g, { c: MAD }), tubo([[-.52, .30, 0], [-.62, .44, 0], [-.58, .58, 0], [-.46, .60, 0]], .017, { c: ORO, m: 1 }), tubo([[-.52, .28, .02], [-.58, .42, .03], [-.53, .51, .04], [-.44, .51, .05]], .010, { c: ORO, m: 1 }), tubo([[-.52, .28, -.02], [-.58, .42, -.03], [-.53, .51, -.04], [-.44, .51, -.05]], .010, { c: ORO, m: 1 }), tubo([[.53, .16, 0], [.57, .27, 0], [.55, .36, 0]], .017, { c: MAD }), pieza(new T.ConeGeometry(.035, .20, 10), { c: BRONCE, m: 1, p: [.62, .045, 0], r: [0, 0, -Math.PI / 2] }), pieza(cil(.011, .017, .86, 8), { c: MAD, p: [0, .50, 0] }), pieza(cil(.010, .010, .70, 8), { c: MAD, p: [0, .88, 0], r: [Math.PI / 2, 0, 0] })];
+  for (const s of [-1, 1]) { B.push(pieza(bola(.026, 2), { c: [.95, .92, .85], p: [.45, .135, s * .040], s: [1.3, .8, .5], r: [0, s * .3, 0] }), pieza(bola(.012, 1), { c: [.05, .12, .30], p: [.455, .135, s * .054] })); for (let i = 0; i < 9; i++) B.push(pieza(cil(.005, .005, .30, 5), { c: [.42, .28, .17], p: [-.30 + i * .075, .06, s * .175], r: [s * .95, 0, 0] })); }
+  const vg = new T.PlaneGeometry(.66, .50, 20, 20), Q = vg.attributes.position, cs = []; for (let i = 0; i < Q.count; i++) { const x = Q.getX(i), y = Q.getY(i); Q.setXYZ(i, .17 * (1 - (x / .33) ** 2) * (1 - (y / .30) ** 2 * .8), y, x * (1 - (.25 - y) * .14)); } const vela = vg.toNonIndexed(); vela.computeVertexNormals();
+  const V = vela.attributes.position; for (let i = 0; i < V.count; i += 3) { const y = (V.getY(i) + V.getY(i + 1) + V.getY(i + 2)) / 3, r = y > -.20 && y < -.15; for (let j = 0; j < 3; j++) cs.push(...(r ? [.14, .30, .50] : [.98, .92, .80])); }
+  B.push({ g: vela.translate(.02, .62, 0), c: cs, m: 0, e: .10 });
+  return junta(B);
+}
+
+/* ---------- El material: piedra, pasto, metal, agua y luz propia en uno solo ---------- */
+const V_PIEDRA = `attribute vec3 aC;attribute vec2 aX;varying vec3 vL,vN,vW,vNw,vC;varying vec2 vX;void main(){vL=position;vN=normal;vC=aC;vX=aX;vec4 w=modelMatrix*vec4(position,1.);vW=w.xyz;vNw=mat3(modelMatrix)*normal;gl_Position=projectionMatrix*viewMatrix*w;}`;
+const F_PIEDRA = RUIDO + AMBIENTE + /* glsl */`
+varying vec3 vL,vN,vW,vNw,vC;varying vec2 vX;uniform vec3 uLp,uLc;uniform float uK,uEsc,uFx;
+float tri(vec3 p,vec3 w){return fb(p.zy)*w.x+fb(p.xz)*w.y+fb(p.xy)*w.z;}
+void main(){
+  vec3 N=normalize(vNw),V=normalize(cameraPosition-vW),w=abs(normalize(vN));w=w*w;w/=w.x+w.y+w.z;
+  float ag=step(1.5,vX.x),me=step(.5,vX.x)*(1.-ag);
+  float h=tri(vL*.55,w)*.7+tri(vL*2.1,w)*.3;if(ag>.5)h=fb(vL.xz*.8+uT*vec2(.02,.013))*.6+fb(vL.xz*1.9-uT*vec2(.03,.02))*.4;
+  vec3 a=dFdx(vW),b=dFdy(vW),r1=cross(b,N),r2=cross(N,a);float de=dot(a,r1);vec3 g=sign(de)*(dFdx(h)*r1+dFdy(h)*r2);if(ag<.5)N=normalize(abs(de)*N-g*uEsc*mix(.13-.07*smoothstep(.45,.70,vC.g),.03,me));
+  else{vec2 q=vL.xz*.55,e=vec2(.012,0.);vec2 v=uT*vec2(.010,.007);
+#define OLA(p) (fb((p)+v)+fb((p)*1.7-v*1.6+.4)*.6)
+  float o=OLA(q);N=normalize(N+vec3(o-OLA(q+e.xy),0.,o-OLA(q+e.yx))*7.);}
+  float cl=smoothstep(.45,.70,vC.g);vec3 al=vC*mix(.42+1.05*h,.82+.32*h,cl);
+  vec3 l=uLp-vL;float r=dot(l,l);l/=sqrt(r+1e-4);vec3 nl=normalize(vN+(N-normalize(vNw))*.8);float pt=max(0.,dot(nl,l)*.75+.25)/(1.+r*2.6)*uK;
+  float lu=max(0.,dot(N,normalize(vec3(-.52,.62,.42))));float cielo=N.y*.5+.5;
+  vec3 c=al*(mix(vec3(.045,.030,.095),vec3(.17,.17,.34),cielo)+vec3(.62,.70,1.05)*lu*.95+uLc*pt*2.3);
+  c+=vec3(.36,.40,.85)*pow(1.-max(dot(N,V),0.),3.5)*.34*(.4+.6*cielo);
+  if(me>.5)c=metalico(N,V,vC,.85)*.62+al*uLc*pt*2.6+vC*pow(max(0.,dot(reflect(-V,N),normalize(mat3(1.)*l))),12.)*uLc*uK*.8;
+  if(ag>.5){vec3 R=reflect(-V,N);float f=pow(1.-max(dot(N,V),0.),3.);c=mix(vec3(.012,.085,.16),vec3(.20,.27,.55),f)*(.8+.6*h)+vC*pt*2.+uLc*uK*pow(max(0.,dot(R,normalize(uLp-vL))),40.)*1.1+vec3(.8,.9,1.2)*pow(max(0.,dot(R,normalize(vec3(-.4,.7,.5)))),50.);}
+  c+=vC*vX.y*(.22+uK*1.5);
+  // la bruma de abajo se come la raíz de la isla
+  c=mix(c,vec3(.17,.12,.30),smoothstep(-.35,-1.55,vL.y)*.72);
+  gl_FragColor=vec4(c*uFx,1.);}
+`;
+const V_PLANO = `varying vec2 vP;void main(){vP=position.xy;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}`;
+const V_CARTEL = `varying vec2 vP;uniform vec2 uTa;void main(){vP=position.xy;vec4 c=modelViewMatrix*vec4(0.,0.,0.,1.);float e=length(modelMatrix[1].xyz);c.xy+=vec2(position.x,position.y)*uTa*e;gl_Position=projectionMatrix*c;}`;
+// `uniforms` propios: uLp y uLc (dónde está la luz del lugar y de qué color), uK (cuánta), uEsc (tamaño) y uFx (fundido)
+export const materialPiedra = u => new T.ShaderMaterial({ vertexShader: V_PIEDRA, fragmentShader: F_PIEDRA, uniforms: { uT: G.uT, uN: G.uN, uLuz: G.uLuz, uLuzDir: G.uLuzDir, uLuzK: G.uLuzK, ...u } });
+export const malla = (g, m) => { const q = new T.Mesh(g, m); q.frustumCulled = false; return q; };
+
+/* ---------- Luces: siempre de frente a la cámara, paradas sobre su base ---------- */
+export const plano = (frag, u, extra, vert = V_PLANO) => new T.ShaderMaterial({ vertexShader: vert, fragmentShader: RUIDO + 'varying vec2 vP;' + frag, uniforms: { uT: G.uT, uN: G.uN, uK: { value: 1 }, ...u }, ...LUZ, ...extra });
+export const cartel = (frag, c, w, h, y = 0) => { const g = new T.PlaneGeometry(1, 1); g.translate(0, y, 0); const m = new T.Mesh(g, plano('uniform vec3 uC;uniform float uK;' + frag, { uC: { value: new T.Vector3(...c) }, uTa: { value: new T.Vector2(w, h) } }, {}, V_CARTEL)); m.frustumCulled = false; m.renderOrder = 12; return m; };
+export const resplandor = (c, t) => cartel(`void main(){float r=length(vP)*2.;gl_FragColor=vec4(uC*uK*(exp(-r*5.)*.55+exp(-r*18.)*.9)*smoothstep(1.,.6,r),0.);}`, c, t, t);
+export const rayo = (c, w, h) => cartel(`void main(){float y=vP.y+.0;float x=abs(vP.x)*2.;float n=fb(vec2(vP.x*.6+uT*.01,y*.25-uT*.05));float k=exp(-x*x*(9.+y*6.))*(.35+n)+exp(-x*24.)*.7;gl_FragColor=vec4(uC*uK*k*smoothstep(0.,.05,y)*pow(1.-y,1.5),0.);}`, c, w, h, .5);
+export const fuego = (c, w, h) => cartel(`void main(){float y=vP.y;float n=fb(vec2(vP.x*.5,y*.35-uT*.42))-.5,m=fb(vec2(vP.x*1.3+.4,y*.8-uT*.75))-.5;float x=vP.x*2.+(n*1.5+m*.7)*y*1.3;float an=mix(.62,.0,pow(y,.75))*smoothstep(-.02,.16,y);float k=smoothstep(an,an*.25,abs(x))*smoothstep(1.,.35,y+m*.5);gl_FragColor=vec4((uC*k+vec3(1.,.85,.5)*pow(k,3.)*(1.-y)*1.6)*uK,0.);}`, c, w, h, .5);
