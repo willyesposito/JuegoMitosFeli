@@ -24,6 +24,7 @@ body.c3d-abierto { overflow: hidden; }
 .c3d-ve .c3d-sello { animation: c3d-sello .55s cubic-bezier(.2, 1.5, .4, 1) both; }
 @keyframes c3d-sello { from { opacity: 0; transform: scale(2.1) rotate(-7deg); } }
 .c3d-sello [class^="c3d-m-"] { display: inline-block; padding: 7px 20px; border-radius: 20px; font-size: 1.05rem; color: #1d1430; text-shadow: none; }
+.c3d-m-bronce { background: #e3a27a; }
 .c3d-m-oro { background: #f3cf7a; }
 .c3d-m-plata { background: linear-gradient(100deg, #fff, #b9c4da); }
 .c3d-m-arco { background: linear-gradient(90deg, #ff8b98, #ffbf7a, #ffe48f, #97efb9, #8fd8ff, #a7b2ff, #dcaaff); }

@@ -13,7 +13,7 @@ export { T };
    no deje marca. */
 const CLAVE = 'mitos-equipo', AQUI = location.pathname.split('/').pop() || 'index.html';
 // nunca menos que poco más de medio punto por punto de pantalla: por debajo se ven los cuadraditos
-const piso = () => Math.max(.45, .55 / Math.min(2, devicePixelRatio || 1));
+export const piso = () => Math.max(.45, .55 / Math.min(2, devicePixelRatio || 1));
 export const EQUIPO = { calidad: 1, liviano: false, plano: false, techo: 1, cambios: 0 };
 let tope = 0, paginas = {}; try { tope = +sessionStorage.getItem(CLAVE) || 0; } catch { /* sin memoria */ }
 const hoy = () => new Date().toLocaleDateString('sv');

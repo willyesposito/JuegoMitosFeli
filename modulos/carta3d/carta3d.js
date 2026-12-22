@@ -73,6 +73,10 @@ async function traeDorada(p, c, oro = false) {
     M.r.setRenderTarget(M.rt); await M.r.compileAsync(E.esc, M.cam); return E;
   } catch (e) { console.warn('Sin entrada dorada:', e); return null; }
 }
+async function traeCierre(p, c) {
+  const { cierreDe } = await import('./lugares.js'); if (!M.w) M.medida(innerWidth, innerHeight, devicePixelRatio || 1);
+  const E = cierreDe(p, M, c); M.r.setRenderTarget(M.rt); await M.r.compileAsync(E.esc, M.cam); return E;
+}
 function guardaDorada() { const d = dorada; if (!d) return; dorada = null; d.suelta(); if (d.carta !== carta) d.carta.traverse(o => { o.geometry?.dispose(); [o.material].flat().forEach(m => m?.dispose()); }); }
 // en modo fácil se arma mientras ella piensa, con otra copia de la carta
 async function preparaDorada(j) {
@@ -104,10 +108,11 @@ export const revelar = o => entra(o.personaje, 'bronce', async c => {
   guardaDorada(); dorada = await traeDorada(o.personaje, c);
   return { ...o, tipo: 'abrir', titulo: 'Se abre la carta', escena: dorada ?? (ap ??= new Apertura(M)).pon(c, o.personaje.mitologia).directa(), arma() { if (M.reducido && !dorada) ap.ev.abre = -ap.final; } };
 });
-// un dorado se vuelve de oro en su propio mundo; los demás, y el arcoíris, usan la conversión común
+// un dorado se vuelve de oro en su propio mundo; una de bronce no cambia de metal y tiene su cierre
+// corto (lugares.js); las de plata, y el arcoíris, usan la conversión común
 export const convertir = o => entra(o.personaje, TIPO_METAL[o.personaje.tier] ?? 'bronce', async c => {
-  guardaDorada(); if (o.tipo === 'oro') dorada = await traeDorada(o.personaje, c, true);
-  return { ...o, titulo: 'La carta se convierte', escena: dorada ?? (cv[o.tipo] ??= new Convierte(M, o.tipo)).pon(c), arma() { t = M.reducido ? actual.final : actual.desde ?? 0; } };
+  guardaDorada(); if (o.tipo === 'oro') dorada = await traeDorada(o.personaje, c, true); else if (o.tipo === 'bronce') dorada = await traeCierre(o.personaje, c);
+  return { ...o, titulo: o.tipo === 'bronce' ? 'Historia completa' : 'La carta se convierte', escena: dorada ?? (cv[o.tipo] ??= new Convierte(M, o.tipo)).pon(c), arma() { t = M.reducido ? actual.final : actual.desde ?? 0; } };
 });
 
 /* Nombres para elegir: el correcto y hasta cuatro de `pozo`. Dos son de otra

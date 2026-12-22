@@ -17,12 +17,13 @@ La primera implementación aprobada es la carta en 3D, probada en dos páginas: 
 | Abrir una carta | **La apertura común.** La carta cerrada suelta luz y pistas hasta que se la adivina, y ahí gira y estalla. | La usan bronce y plata. Cambian el color de la luz, el marco y la ilustración. |
 | Conseguir una dorada | **Una entrada propia, sacada de su mito.** Al decir quién es en el último hilo, o al recibirla de regalo en un minijuego, la pantalla pasa al mundo de ese personaje y la carta llega desde ahí. | Solo dorados. La carta llega tapada y se descubre recién al final. Dura entre 7 y 8 segundos y un toque la saltea. Detalle en 2 bis. |
 | Convertir a plata u oro | **Las de plata, una sola conversión:** la carta se apaga, el metal trepa por el marco y estalla. **Las doradas, en su propio mundo** (ver 2 bis). | Se dispara al completar la historia de un plateado o un dorado, en el momento y en el mismo juego que encendió el último capítulo (`festejo.js`, Willy 2026-12-22). El metal ganado no se pierde si la carta suma capítulos. |
+| Completar una de bronce | **Un cierre corto** (ver 2 ter). La luz sube por el marco y estalla en el lugar del personaje. | Unos tres segundos. No cambia de metal. Sin 3D queda solo el sello. |
 | Arcoíris | La misma conversión, con el metal en arcoíris. | Solo en partida Difícil, y solo con la **historia completa y leída**. Es el último escalón. |
 | Leer un capítulo | Marca de leído, sin ceremonia. | La marca y la galería de obras aparecen al leer lo ganado hasta el momento. |
 | Abrir un sobre en el Oráculo | El sobre flota delante del fuego, se rasga de lado a lado con luz y chispas, y lo de adentro sale volando a su lugar. | Dura unos 2 segundos. Lo que salió ya quedó guardado antes de empezar. |
 | Elegir una carta en el Oráculo | Las cartas cerradas y los hilos flotan alrededor del fuego sagrado. La carta elegida va al centro y lo demás se apaga. | Siempre muestran el dorso: nada delata al personaje. |
 | Ganar un hilo | El tapiz crece en el telar, con una línea de luz en el borde que se teje. | Antes del último hilo nunca se ve la cara. La tela va teñida de su metal. |
-| Mirar una carta en la Colección | La carta flota en una vitrina, sigue al dedo y se da vuelta. | Lleva el metal que ganó. |
+| Mirar una carta en la Colección | La carta flota en una vitrina, sigue al dedo y se da vuelta. | Lleva el metal que ganó. Con la historia completa queda **viva**, en el lugar de su personaje (ver 2 ter). |
 | Trazar en El Cielo | Las estrellas se unen con luz y, al terminar, aparece la figura sobre el cielo. | El cielo está vivo desde el principio. |
 | Recorrer un viaje en El Mapa | El Mediterráneo en relieve, con el mar en movimiento. Un haz de luz marca la próxima parada. | La geografía es real: la forma de las costas no se inventa. |
 | Encontrar un par en Espejo de los Mundos | Las dos cartas bajan y quedan enfrentadas sobre el agua que separa Grecia del norte. Al nombrar la idea que comparten, se cierran como un libro, estallan y se abren unidas. | El agua está viva detrás del tablero. Un par equivocado solo la agita. |
@@ -93,6 +94,17 @@ Jasón y la Sibila pasaron a plata y usan la apertura común. Sus escenas quedan
 **Sumar un dorado nuevo:** su escena va en `modulos/carta3d/doradas-<mitología>.js`, sobre la clase `Dorada` de `doradas.js`, y se anota en la lista del final del archivo. Las piezas (rayos, rocas, aves, alas, hojas, serpientes, trazos de luz, cielos y pisos) están en `efectos-dorados.js`. Un dorado sin escena usa la apertura común, así que nunca queda sin abrir. Lo mismo pasa si el equipo no tiene 3D, si está activado "reducir movimiento" o si la escena falla.
 
 **Relámpagos:** el cielo se ilumina una vez por rayo y se apaga parejo. Nunca titila.
+
+## 2 ter. La carta completa queda viva
+
+Pedido de Willy (2026-12-22). Una carta con la historia completa, al abrirla en la Colección, ya no flota en la vitrina común: tiene atrás un lugar que se mueve. Al darla vuelta, el lugar se atenúa para que se lean los datos.
+
+- **Las doradas** usan el mundo de su entrada (2 bis), sin repetir la animación.
+- **Las de plata y bronce** combinan un lugar y algo que cae o flota: el bosque con hojas de laurel de Dafne, la nieve de Skadi, el cielo con plumas de Pegaso. Son 18 lugares, en `modulos/carta3d/lugares.js`, y la tabla `DE` dice cuál lleva cada personaje. **Una carta nueva de plata o bronce necesita su renglón en `DE`**; si falta, sale una noche con destellos. Es ambientación, no un dato del mito: el lugar sale de su ilustración o de su historia.
+- **El cierre de las de bronce** usa ese mismo lugar y no cambia el metal.
+- La luz que da sobre el marco es casi blanca, para que el bronce y la plata no se tiñan.
+- Con movimiento reducido, sin 3D o en un equipo que ya bajó al mínimo de calidad, la carta se ve en la vitrina común.
+
 
 ## 3. Las pistas son el desafío
 
