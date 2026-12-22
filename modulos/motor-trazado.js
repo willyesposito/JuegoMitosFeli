@@ -104,8 +104,12 @@ function renderTrazado({
     colorPista = "rgba(255,233,168,.9)"
   } = tema;
 
-  const grupo = document.getElementById(grupoId);
-  grupo.innerHTML = "";
+  // Dos capas: lo que se ve y, encima, las zonas de toque. Así una escena 3D
+  // puede reemplazar el dibujo sin tocar cómo se juega.
+  const raiz = document.getElementById(grupoId);
+  const grupo = crearElSvg("g", { class: "trazado-dibujo" });
+  const toques = crearElSvg("g", { class: "trazado-toques" });
+  raiz.replaceChildren(grupo, toques);
 
   if (completo) {
     const xs = puntos.map(p => p[0]), ys = puntos.map(p => p[1]);
@@ -161,7 +165,7 @@ function renderTrazado({
     const tapDecoy = crearElSvg("circle", { cx: d[0], cy: d[1], r: 6, fill: "rgba(0,0,0,0)" });
     tapDecoy.style.cursor = "pointer";
     tapDecoy.addEventListener("click", () => { if (!completo && onTocarDecoy) onTocarDecoy(j); });
-    grupo.appendChild(tapDecoy);
+    toques.appendChild(tapDecoy);
   });
 
   // Capa visual de cada punto (halo + circulo). Las zonas de toque van
@@ -169,7 +173,7 @@ function renderTrazado({
   puntos.forEach((p, i) => {
     const tocado = i < paso;
     const esError = errorKey === "e" + i;
-    const base = i === puntoBrillante ? 2 : (i === 0 ? 1.8 : 1.6);
+    const base = i === puntoBrillante ? 2.4 : (i === 0 ? 1.8 : 1.6);
 
     if (tocado) {
       const glow = crearElSvg("circle", { cx: p[0], cy: p[1], r: 4, fill: colorHalo });
@@ -203,6 +207,6 @@ function renderTrazado({
       tap.setAttribute("role", "button");
       tap.setAttribute("aria-label", etiquetaPunto(i, puntos.length));
       tap.addEventListener("click", () => onTocarPunto && onTocarPunto(i));
-      grupo.appendChild(tap);
+      toques.appendChild(tap);
     });
 }

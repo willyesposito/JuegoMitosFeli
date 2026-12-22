@@ -129,27 +129,27 @@ const NOMBRE_MODULO_FUENTE = {
    se completa desde datos_ola1.json al cargar personajes. */
 const SETS_TEMATICOS = [
   {
-    id: "mentes_maestras", nombre: "Mentes Maestras", icono: "🧠",
+    id: "mentes_maestras", nombre: "Mentes Maestras",
     integrantes: ["odiseo", "loki", "dedalo", "prometeo", "hermes"],
     superPorque: "", estado: "publicado"
   },
   {
-    id: "senores_clima", nombre: "Señores del Clima", icono: "⛈️",
+    id: "senores_clima", nombre: "Señores del Clima",
     integrantes: ["zeus", "thor", "poseidon", "njord"],
     superPorque: "", estado: "publicado"
   },
   {
-    id: "tejedoras_destino", nombre: "Tejedoras del Destino", icono: "🧵",
+    id: "tejedoras_destino", nombre: "Tejedoras del Destino",
     integrantes: ["penelope", "aracne", "ariadna", "frigg"],
     superPorque: "", estado: "publicado"
   },
   {
-    id: "guardianes", nombre: "Guardianes", icono: "🛡️",
+    id: "guardianes", nombre: "Guardianes",
     integrantes: ["heimdall", "cerbero", "atlas", "esfinge"],
     superPorque: "", estado: "publicado"
   },
   {
-    id: "mensajeros", nombre: "Mensajeros", icono: "🕊️",
+    id: "mensajeros", nombre: "Mensajeros",
     integrantes: ["hermes", "iris", "ratatosk"],
     superPorque: "", estado: "publicado"
   }
@@ -209,6 +209,8 @@ function normalizarPerfil(p) {
   if (p.mapa && Array.isArray(p.mapa.completados)) base.mapa = p.mapa;
   if (p.ordena && Array.isArray(p.ordena.completados)) base.ordena = p.ordena;
   if (p.espejo && Array.isArray(p.espejo.completados)) base.espejo = p.espejo;
+  if (p.reliquias && Array.isArray(p.reliquias.completados)) base.reliquias = p.reliquias;
+  if (p.encrucijada && Array.isArray(p.encrucijada.completados)) base.encrucijada = p.encrucijada;
   // Preguntas de lectura de la partida difícil (app.js, estadoLectura()).
   if (p.lectura && Array.isArray(p.lectura.leidos)) base.lectura = p.lectura;
   for (const id of base.global.descubiertos) {

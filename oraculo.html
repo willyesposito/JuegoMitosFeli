@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <meta name="theme-color" content="#191142">
+  <meta name="theme-color" content="#0b0720">
   <title>El Oráculo de Delfos — Mundo de Mitos</title>
   <meta name="description" content="Juego de cartas de héroes y dioses de la mitología griega, nórdica y romana. Coleccioná, respondé y descubrí sus historias.">
   <meta property="og:type" content="website">
@@ -18,35 +18,36 @@
   <meta name="twitter:title" content="El Oráculo de Delfos — Mundo de Mitos">
   <meta name="twitter:description" content="Juego de cartas de héroes y dioses de la mitología griega, nórdica y romana. Coleccioná, respondé y descubrí sus historias.">
   <meta name="twitter:image" content="https://willyesposito.github.io/JuegoMitosFeli/og-image.jpg">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔮</text></svg>">
-  <link rel="stylesheet" href="estilos.css">
+  <link rel="icon" href="icono.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="tema.css">
   <link rel="stylesheet" href="modulos/oraculo.css">
   <link rel="stylesheet" href="modulos/carta3d/carta3d.css">
 </head>
-<body class="oraculo-body">
+<body>
 
-  <div class="oraculo-pantalla">
+  <img class="lamina" src="imagenes/pantallas/oraculo.webp" alt="" aria-hidden="true">
+  <canvas class="lienzo" id="oraculo-lienzo" aria-hidden="true"></canvas>
 
-    <header class="oraculo-header">
-      <a class="boton-volver-hub" href="index.html" aria-label="Volver al hub">‹</a>
-      <div class="oraculo-titulo-grupo">
-        <span class="oraculo-titulo">El Oráculo de Delfos</span>
-        <span class="oraculo-subtitulo" id="oraculo-subtitulo">Consultá para descubrir un héroe nuevo</span>
-      </div>
+  <div class="pantalla">
+
+    <header class="barra">
+      <a class="moneda" href="index.html" aria-label="Volver al inicio"><i data-icono="volver"></i></a>
+      <h1 class="barra-titulo">El Oráculo de Delfos</h1>
+      <span class="barra-cuenta" id="oraculo-cuenta" aria-live="polite"></span>
     </header>
 
-    <div class="oraculo-toggle" role="group" aria-label="Modo del Oráculo">
-      <button class="oraculo-toggle-boton activo" data-modo="facil" id="toggle-facil">✨ Fácil</button>
-      <button class="oraculo-toggle-boton" data-modo="dificil" id="toggle-dificil">🧩 Difícil</button>
+    <div class="dilema oraculo-dilema" id="oraculo-dilema" role="group" aria-label="Modo del Oráculo">
+      <button id="modo-facil"><i data-icono="facil"></i>Fácil</button>
+      <button id="modo-dificil"><i data-icono="dificil"></i>Difícil</button>
     </div>
 
     <main class="oraculo-main" id="oraculo-main"></main>
 
   </div>
 
-  <script src="iconos.js"></script>
   <script src="nucleo.js"></script>
   <script src="iconos-ui.js"></script>
+  <script src="pantalla.js"></script>
   <script src="modulos/oraculo.js"></script>
 </body>
 </html>

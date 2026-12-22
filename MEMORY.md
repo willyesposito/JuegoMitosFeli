@@ -109,6 +109,7 @@
 * [2026-12] **Los textos se prueban al tamaño real del celular.** El título dibujado dentro de la carta en 3D no se leía. En la carta va solo el nombre, claro sobre fondo oscuro; todo lo demás es texto común de la pantalla, de 16 px para arriba.
 * [2026-12] **El arcoíris pide historia completa y leída.** Antes saltaba al leer los capítulos ganados hasta el momento, y una carta a medio descubrir ya mostraba el premio máximo.
 * [2026-12] **Una pregunta nunca nombra la respuesta que está tapada.** Casi todas las del guardián decían el nombre del personaje de la carta que protegían. Vale para cualquier pista, pregunta o etiqueta que se muestre antes de revelar una carta.
+* [2026-12] **Todo el juego comparte un solo lenguaje visual.** Pedido de Willy: rediseñar cada pantalla, cada opción y cada botón. Un módulo nuevo no inventa sus propios botones, ventanas ni encabezados: usa los de `tema.css` y `pantalla.js`, documentados en `Documentacion/lenguaje_visual.md`.
 
 ## Corrección vigente — 2026-11-04
 

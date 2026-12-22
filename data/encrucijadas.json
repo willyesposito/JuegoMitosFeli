@@ -1,0 +1,565 @@
+[
+  {
+    "id": "camino_bandidos",
+    "titulo": "El camino de los bandidos",
+    "planteo": "Hay dos maneras de llegar a Atenas. Por mar es corto y seguro. Por tierra, el camino está tomado por bandidos y nadie lo cruza hace años. Alguien tiene que ir por tierra a propósito, para que después puedan pasar todos.",
+    "pista": "Buscá a alguien joven, que quiera ganarse su nombre antes de llegar a la ciudad de su padre.",
+    "estado": "borrador",
+    "noMostrar": [
+      "heracles",
+      "hermes",
+      "perseo",
+      "atalanta",
+      "jason"
+    ],
+    "respuestas": [
+      {
+        "personaje": "teseo",
+        "exito": "Eligió el camino largo para que los demás pudieran usar el corto.",
+        "capitulo": {
+          "id": "encrucijada_camino",
+          "titulo": "El camino que nadie quería",
+          "texto": "A los dieciséis años, Teseo levantó la roca donde su padre había escondido una espada y unas sandalias. Era la señal: ya podía ir a buscarlo a Atenas. Su mamá y su abuelo le rogaron que fuera en barco. Por tierra había un bandido en cada tramo, y su abuelo se los nombró uno por uno.\n\nTeseo pensó en Heracles, su héroe preferido, que limpiaba los caminos de gente así. Le dio vergüenza la idea de esquivar por mar lo que Heracles hubiera ido a buscar. Eligió la tierra. Se prometió no atacar a nadie que no lo atacara primero, y enfrentó a los bandidos de a uno. A cada uno lo venció con la misma trampa que ese bandido usaba contra los viajeros.\n\nCuando llegó a Atenas todavía no conocía a su padre. Pero la ciudad ya conocía su nombre, porque por primera vez en años la gente podía viajar tranquila.",
+          "porque": "Los atenienses contaban esta historia para explicar cómo se hace un héroe: no alcanza con ser hijo de un rey, hay que elegir algo difícil que les sirva a otros. También hablaban de su propia época. Un camino seguro cambia un país entero, porque permite comerciar, visitar y aprender. Para ellos, abrir una ruta era una hazaña tan grande como vencer a un monstruo.",
+          "fuente": "encrucijada:camino_bandidos",
+          "estado": "borrador"
+        }
+      }
+    ],
+    "errores": {
+      "fuerza": "{nombre} despejó el camino a los golpes, con tanto entusiasmo que ahora tampoco hay camino. Hace falta alguien que quiera llegar, no solo pelear.",
+      "astucia": "{nombre} encontró un atajo brillante y llegó a Atenas sin ver un solo bandido. Buenísimo para {nombre}, pero el camino sigue tomado.",
+      "magia": "{nombre} pasó entre los bandidos sin que nadie se diera cuenta. Los bandidos siguen ahí, esperando al próximo.",
+      "bondad": "{nombre} les pidió a los bandidos, con toda amabilidad, que se fueran. Se lo están pensando desde hace tres días."
+    }
+  },
+  {
+    "id": "dos_caminos",
+    "titulo": "Los dos caminos",
+    "planteo": "El camino se abre en dos y en cada uno espera una mujer. La primera promete una vida cómoda, sin esfuerzo y sin penas. La segunda promete trabajo, cansancio y, al final, algo de lo que estar orgulloso. ¿Quién elegiría el segundo camino y lo caminaría hasta el final?",
+    "pista": "Buscá a quien cumplió una lista larguísima de trabajos imposibles.",
+    "estado": "borrador",
+    "noMostrar": [
+      "teseo",
+      "aquiles",
+      "psique",
+      "prometeo",
+      "atlas",
+      "quiron",
+      "odiseo",
+      "sigurd",
+      "penelope",
+      "tyr"
+    ],
+    "respuestas": [
+      {
+        "personaje": "heracles",
+        "exito": "Escuchó a las dos hasta el final, y recién entonces eligió.",
+        "capitulo": {
+          "id": "encrucijada_caminos",
+          "titulo": "Heracles en la encrucijada",
+          "texto": "Antes de ser famoso, cuando recién dejaba de ser un chico, Heracles se fue a un lugar tranquilo a pensar qué iba a hacer con su vida. Se le acercaron dos mujeres. La primera llegó corriendo para hablar antes: le prometió comida rica, siestas largas y que otros trabajarían por él. Heracles le preguntó cómo se llamaba. «Mis amigos me dicen Felicidad», contestó, «y los que no me quieren me llaman Pereza».\n\nLa segunda no lo apuró. Le dijo que no lo iba a engañar: nada que valga la pena llega sin esfuerzo. Si quería amigos, tenía que ayudar a sus amigos. Si quería cosechar, tenía que cuidar la tierra. Y si quería un cuerpo fuerte, tenía que entrenarlo con la cabeza al mando. Se llamaba Virtud.\n\nHeracles tomó el segundo camino. Los doce trabajos vinieron después.",
+          "porque": "Esta historia no la inventó un poeta sino un maestro, Pródico, para sus alumnos. Usó al héroe más fuerte de todos para mostrar una decisión donde la fuerza no servía de nada. De acá viene la idea de «estar en una encrucijada» cuando hay que elegir algo importante. Los griegos creían que el carácter no viene de nacimiento: se arma eligiendo.",
+          "fuente": "encrucijada:dos_caminos",
+          "estado": "borrador"
+        }
+      }
+    ],
+    "errores": {
+      "fuerza": "{nombre} agarró el camino difícil corriendo... y a la primera cuesta preguntó cuánto faltaba. Se necesita a alguien que aguante uno, y otro, y otro más.",
+      "astucia": "{nombre} se sentó a buscar el tercer camino, el que fuera fácil y también diera orgullo. Todavía lo está buscando.",
+      "magia": "{nombre} hizo aparecer el final del camino ahí mismo. Quedó precioso, pero nadie lo caminó.",
+      "bondad": "{nombre} no quiso ofender a ninguna de las dos y se quedó charlando en el medio. Son las ocho de la noche y siguen ahí."
+    }
+  },
+  {
+    "id": "sirenas",
+    "titulo": "El canto que hace olvidar",
+    "planteo": "El barco tiene que pasar al lado de la isla de las sirenas. Su canto es tan hermoso que quien lo escucha se olvida de su casa, de sus amigos y de adónde iba, y no vuelve más. No hay otra ruta. ¿Quién puede cruzar?",
+    "pista": "Hay dos soluciones. Una es prepararse antes de escuchar. La otra es una música todavía mejor.",
+    "estado": "borrador",
+    "noMostrar": [
+      "circe",
+      "medea",
+      "jason",
+      "apolo",
+      "penelope",
+      "dedalo",
+      "persefone"
+    ],
+    "respuestas": [
+      {
+        "personaje": "odiseo",
+        "exito": "Sabía que no iba a poder resistirse, y lo planeó de antemano.",
+        "capitulo": {
+          "id": "encrucijada_sirenas",
+          "titulo": "Atado al mástil",
+          "texto": "Circe le había avisado a Odiseo: nadie que escuche a las sirenas vuelve a su casa. Él podía taparse los oídos como todos y pasar de largo. Pero quería escuchar. Entonces pensó un plan para dos personas distintas: el Odiseo de ahora, que podía decidir, y el Odiseo de después, que iba a perder la cabeza.\n\nAblandó cera al sol y les tapó los oídos a sus compañeros. Después les pidió que lo ataran al mástil con nudos bien firmes y les dio una orden rara: «Si les ruego que me suelten, atenme más fuerte».\n\nLas sirenas cantaron que sabían todo lo que pasaba en la tierra, y Odiseo suplicó con señas que lo soltaran. Dos compañeros se levantaron y le agregaron vueltas a la soga. Recién cuando el canto se perdió en el mar lo desataron. Fue el único que lo escuchó y pudo contarlo.",
+          "porque": "Lo más astuto de Odiseo acá no es vencer a las sirenas, es conocerse. Sabía que en un rato iba a querer algo malo para él, y dejó la decisión tomada antes. Todavía hoy se usa «atarse al mástil» para hablar de eso: poner tus propias reglas mientras pensás con claridad, para cuando no puedas.",
+          "fuente": "encrucijada:sirenas",
+          "estado": "borrador"
+        }
+      },
+      {
+        "personaje": "orfeo",
+        "exito": "No tapó el canto: tocó algo mejor.",
+        "capitulo": {
+          "id": "encrucijada_sirenas",
+          "titulo": "La canción que ganó",
+          "texto": "Mucho antes que Odiseo, el Argo pasó junto a la isla de las sirenas. Los mejores héroes de Grecia iban a bordo y ninguno de sus talentos servía: ni la fuerza, ni la velocidad, ni la puntería. El canto llegó por el agua, suave como un lirio, y los Argonautas ya estaban preparando las sogas para bajar a tierra.\n\nOrfeo no gritó ni tapó oídos. Agarró la lira y tocó una melodía rápida, alegre, llena de vueltas, para que las orejas de todos se llenaran de ese ritmo. Las dos músicas chocaron en el aire, y la lira ganó. El viento empujó el barco y las sirenas quedaron atrás, cantando para nadie.\n\nSolo uno saltó al agua, Butes, que ya se había enamorado del canto. Afrodita se apiadó de él y lo salvó antes de que llegara a la isla.",
+          "porque": "Hay dos historias con el mismo peligro y dos respuestas distintas. Odiseo resiste con sogas; Orfeo le gana a una cosa hermosa con otra más hermosa. Los griegos creían que la música podía ordenar lo que uno siente por dentro, y por eso la enseñaban a los chicos junto con las letras y la gimnasia.",
+          "fuente": "encrucijada:sirenas",
+          "estado": "borrador"
+        }
+      }
+    ],
+    "errores": {
+      "fuerza": "{nombre} se tapó las orejas con las manos, y ahí descubrió que nadie estaba remando. El problema se arregla antes de llegar, no durante.",
+      "astucia": "{nombre} tenía un plan excelente. Lástima que con la primera nota se olvidó cuál era. Hace falta un plan que funcione aunque se te olvide.",
+      "magia": "{nombre} preparó un hechizo de silencio, pero las sirenas cantaban tan lindo que pidió silencio para escuchar mejor.",
+      "bondad": "{nombre} aplaudió al final de cada canción. Las sirenas, encantadas, están empezando de nuevo."
+    }
+  },
+  {
+    "id": "frenar_pelea",
+    "titulo": "Un segundo antes de la pelea",
+    "planteo": "Dos jefes del mismo ejército discuten a los gritos. Uno, furioso, ya empezó a sacar la espada. Si la saca del todo, no hay vuelta atrás. Alguien tiene que frenarlo sin humillarlo y sin que los demás se den cuenta.",
+    "pista": "Buscá a alguien que piense en frío en medio de la guerra y que cuide a los héroes desde cerca.",
+    "estado": "borrador",
+    "noMostrar": [
+      "hestia",
+      "quiron",
+      "agamenon",
+      "aquiles",
+      "hera",
+      "penelope",
+      "hermes",
+      "iris",
+      "balder",
+      "frigg",
+      "orfeo",
+      "tyr",
+      "andromeda",
+      "nausicaa"
+    ],
+    "respuestas": [
+      {
+        "personaje": "atenea",
+        "exito": "Lo frenó con una promesa, y nadie más la vio.",
+        "capitulo": {
+          "id": "encrucijada_freno",
+          "titulo": "La mano en el pelo",
+          "texto": "En Troya, el rey Agamenón amenazó a Aquiles delante de todos con sacarle lo que era suyo. Aquiles sintió que el pecho se le partía en dos: una mitad quería sacar la espada, la otra quería calmarse. La espada ya estaba saliendo de la vaina.\n\nEntonces alguien le tiró del pelo desde atrás. Era Atenea, y solo él podía verla. No le dijo que no tenía razón. Le dijo que guardara la espada y usara las palabras: podía contestarle a Agamenón todo lo que quisiera. Y le prometió que un día, por ese insulto, le iban a ofrecer regalos tres veces más valiosos.\n\nAquiles contestó que, por más enojo que uno tenga, conviene escuchar a los dioses. Empujó la espada adentro. Siguió gritando, y mucho, pero no lastimó a nadie. Atenea volvió al Olimpo sin que el ejército supiera que había estado ahí.",
+          "porque": "Para los griegos, Atenea era esa voz que llega justo antes de hacer algo irreparable. Fijate que no le pide a Aquiles que deje de estar enojado: le muestra otra manera de estarlo. El mito distingue dos cosas que suelen confundirse, lo que sentís y lo que hacés con eso.",
+          "fuente": "encrucijada:frenar_pelea",
+          "estado": "borrador"
+        }
+      }
+    ],
+    "errores": {
+      "fuerza": "{nombre} los separó de un empujón. Ahora hay tres personas furiosas.",
+      "astucia": "{nombre} explicó con siete argumentos por qué la pelea no convenía. En el segundo argumento ya nadie escuchaba. Con alguien furioso hace falta decir poco y prometer algo concreto.",
+      "magia": "{nombre} hizo volar la espada por el aire, a la vista de todo el ejército. La pelea paró. La vergüenza, no.",
+      "bondad": "{nombre} les pidió que se dieran un abrazo. Todavía no era el momento."
+    }
+  },
+  {
+    "id": "ojo_compartido",
+    "titulo": "El secreto de las tres hermanas",
+    "planteo": "Tres hermanas viejísimas conocen un camino que nadie más conoce, y no piensan contarlo. Comparten un solo ojo, que se van pasando de mano en mano. Hay un momento, cortito, en el que ninguna de las tres ve. ¿Quién sabría aprovecharlo sin lastimarlas?",
+    "pista": "Buscá a alguien que tuvo que vencer a un monstruo sin mirarlo.",
+    "estado": "borrador",
+    "noMostrar": [
+      "odiseo",
+      "hermes",
+      "loki",
+      "heracles",
+      "teseo",
+      "medusa",
+      "atenea",
+      "edipo",
+      "belerofonte"
+    ],
+    "respuestas": [
+      {
+        "personaje": "perseo",
+        "exito": "Esperó el instante justo, y después cumplió su parte del trato.",
+        "capitulo": {
+          "id": "encrucijada_grayas",
+          "titulo": "El ojo de las tres hermanas",
+          "texto": "Perseo sabía a quién buscaba, pero no dónde. Hermes y Atenea lo llevaron hasta las Grayas, tres hermanas de las Gorgonas que habían nacido ya viejas. Tenían un solo ojo y un solo diente para las tres, y se los iban pasando por turno.\n\nPedirles ayuda no tenía sentido: jamás iban a traicionar a sus hermanas. Perseo miró las manos. Una se sacaba el ojo, la otra estiraba el brazo, y durante un instante el ojo no era de nadie. En ese instante lo agarró.\n\nLas Grayas lo reclamaron a los gritos. Perseo propuso un trato: se los devolvía si le mostraban el camino hacia las ninfas. Ellas eran las que guardaban las sandalias con alas, la bolsa mágica y el casco de invisibilidad. Las hermanas hablaron, y Perseo cumplió: les devolvió el ojo y el diente antes de seguir viaje.",
+          "porque": "El arma de Perseo no es la espada, es la atención. Antes de vencer a Medusa sin mirarla, tuvo que aprender a mirar lo que nadie miraba. Y el detalle del final importa: quien hace un trato y lo cumple puede seguir su camino sin dejar enemigos atrás. A los griegos les gustaba un héroe que supiera esperar el momento justo, y para ese momento tenían una palabra: kairós.",
+          "fuente": "encrucijada:ojo_compartido",
+          "estado": "borrador"
+        }
+      }
+    ],
+    "errores": {
+      "fuerza": "{nombre} exigió la respuesta golpeando la mesa. Las tres hermanas, que tienen más años que la mesa, ni se movieron.",
+      "astucia": "{nombre} preparó una pregunta con trampa. Las hermanas preparan preguntas con trampa desde antes de que existieran las trampas. Había que mirarles las manos.",
+      "magia": "{nombre} les ofreció dos ojos más. Se ofendieron: el de ellas funciona perfecto.",
+      "bondad": "{nombre} les hizo compañía toda la tarde. Le contaron de todo: el clima, las primas, los achaques. Del camino, ni una palabra."
+    }
+  },
+  {
+    "id": "sostener",
+    "titulo": "No soltar",
+    "planteo": "Hay algo que pesa más que cualquier otra cosa en el mundo, y alguien tiene que agarrarlo. No alcanza con levantarlo un segundo: hay que aguantar, aunque se hundan los pies y tiemblen los brazos. ¿Quién no soltaría?",
+    "pista": "En esta hay dos campeones, uno de cada mundo: el sur y el norte.",
+    "estado": "borrador",
+    "noMostrar": [
+      "atlas",
+      "fenrir",
+      "minotauro",
+      "hefesto",
+      "poseidon",
+      "zeus",
+      "cronos",
+      "orion",
+      "aquiles",
+      "ares"
+    ],
+    "respuestas": [
+      {
+        "personaje": "thor",
+        "exito": "Sus pies atravesaron el barco, y ni así soltó.",
+        "capitulo": {
+          "id": "encrucijada_serpiente",
+          "titulo": "La pesca de la serpiente",
+          "texto": "Thor salió a pescar con el gigante Hymir. El gigante quería quedarse cerca de la costa, donde siempre sacaba peces planos. Thor remó más lejos, y más lejos todavía, hasta que Hymir se puso pálido: ahí abajo vivía la serpiente de Midgard, tan larga que rodea el mundo entero.\n\nEra justo a quien Thor buscaba. Enganchó una cabeza de buey en un anzuelo enorme y la tiró al fondo. La serpiente mordió. El tirón fue tan fuerte que los puños de Thor golpearon contra el borde del barco. Entonces hizo toda la fuerza que tenía, y sus pies atravesaron la madera hasta apoyarse en el fondo del mar. Así, parado en el suelo del océano, la subió hasta que se miraron a los ojos.\n\nThor levantó el martillo. Pero Hymir, muerto de miedo, cortó la línea, y la serpiente volvió a hundirse en el agua.",
+          "porque": "Los vikingos grababan esta escena en piedra: hay una en Suecia donde se ve el pie de Thor saliendo por debajo del barco. Les gustaba porque muestra el mundo en equilibrio, el protector de un lado, el peligro del otro, y una soga en el medio. La serpiente se escapa porque la pelea no se termina ese día. En el norte, el orden no se gana una vez: se sostiene siempre.",
+          "fuente": "encrucijada:sostener",
+          "estado": "borrador"
+        }
+      },
+      {
+        "personaje": "heracles",
+        "exito": "Aguantó el peso que solo un titán podía aguantar.",
+        "capitulo": {
+          "id": "encrucijada_cielo",
+          "titulo": "El día que sostuvo el cielo",
+          "texto": "Para su trabajo de las manzanas de oro, Heracles llegó al borde del mundo, donde el titán Atlas cargaba el cielo sobre los hombros. Le habían dado un consejo: que no fuera él a buscar las manzanas, que se las pidiera a Atlas. El titán aceptó feliz. Solo alguien tenía que reemplazarlo un rato.\n\nHeracles se puso debajo y el cielo entero le cayó encima. Aguantó. Cuando Atlas volvió con tres manzanas, había descubierto lo lindo que era caminar sin peso, y le dijo que las llevaba él mismo, que Heracles se quedara ahí.\n\nCon la fuerza no podía salir de esa. Heracles le dijo que sí, claro, pero que le tuviera el cielo un momentito mientras se acomodaba un almohadón en los hombros. Atlas dejó las manzanas en el piso y agarró el cielo. Heracles levantó las manzanas, saludó y se fue.",
+          "porque": "Es el único momento en que alguien hace el trabajo de Atlas, y por eso los griegos lo tallaron en el templo de Zeus en Olimpia. La fuerza le sirvió para aguantar, pero lo que lo salvó fue un truco simpático y sin violencia. El mito le da al más fuerte una lección: cargar algo no quiere decir que tengas que cargarlo para siempre.",
+          "fuente": "encrucijada:sostener",
+          "estado": "borrador"
+        }
+      }
+    ],
+    "errores": {
+      "fuerza": "{nombre} lo levantó con un grito tremendo. Y con otro grito tremendo, lo soltó. Faltaba muy poquito: tiene que ser alguien todavía más fuerte.",
+      "astucia": "{nombre} calculó exactamente cuánto pesaba. El número era enorme y no ayudó en nada.",
+      "magia": "{nombre} lo hizo flotar. Fue impresionante, hasta que estornudó.",
+      "bondad": "{nombre} le dio ánimo con mucho cariño. Pero las cosas pesadas no escuchan."
+    }
+  },
+  {
+    "id": "muralla",
+    "titulo": "El constructor que pidió el sol",
+    "planteo": "Un constructor desconocido hizo una muralla perfecta para los dioses. Si la termina mañana, se lleva como pago el sol, la luna y a la diosa Freya. Le falta solo la puerta, y su caballo es capaz de arrastrar montañas. Hay que lograr que no llegue a tiempo, sin tocarlo.",
+    "pista": "Buscá a quien se mete en líos enormes y después encuentra la salida más rara. Fijate en el caballo.",
+    "estado": "borrador",
+    "noMostrar": [
+      "odiseo",
+      "hermes",
+      "freya",
+      "thor",
+      "odin",
+      "circe",
+      "medea",
+      "prometeo",
+      "dedalo",
+      "heimdall"
+    ],
+    "respuestas": [
+      {
+        "personaje": "loki",
+        "exito": "No tocó al constructor. Le cambió los planes al caballo.",
+        "capitulo": {
+          "id": "encrucijada_muralla",
+          "titulo": "La noche que faltó un caballo",
+          "texto": "Un constructor les ofreció a los dioses una muralla imposible de atravesar. Como pago quería a Freya, el sol y la luna. Los dioses aceptaron con trampa: tenía que terminarla en un solo invierno y sin ayuda de nadie. Él pidió permiso para usar su caballo, y Loki dijo que no había problema.\n\nEl problema era el caballo. Svadilfari arrastraba de noche piedras del tamaño de una casa. Tres días antes del verano faltaba solo la puerta, y todos los dioses se dieron vuelta para mirar a Loki.\n\nEsa noche salió del bosque una yegua que relinchó bajito. Svadilfari rompió las riendas y salió corriendo atrás de ella, y el constructor atrás de los dos, hasta que amaneció. La puerta quedó sin hacer. La yegua era Loki, transformado. Mucho tiempo después volvió a Asgard con un potrillo gris de ocho patas: Sleipnir, el caballo más rápido de todos, que desde entonces lleva a Odín.",
+          "porque": "Loki casi pierde el sol por un consejo apurado, y lo recupera con una idea que a nadie más se le hubiera ocurrido. Así funciona en casi todos sus mitos: el lío y la solución salen de la misma cabeza. Para los nórdicos la creatividad era valiosa y peligrosa a la vez, y por eso Loki nunca es del todo bueno ni del todo malo.",
+          "fuente": "encrucijada:muralla",
+          "estado": "borrador"
+        }
+      }
+    ],
+    "errores": {
+      "fuerza": "{nombre} propuso tirar la muralla abajo. Los dioses explicaron, con paciencia, que la muralla les gustaba.",
+      "astucia": "{nombre} revisó el contrato palabra por palabra. Estaba perfecto. Alguien tendría que haberlo revisado antes. Hay que pensar en el caballo.",
+      "magia": "{nombre} quiso atrasar el amanecer. El sol avisó que no trabaja con cambios de último momento.",
+      "bondad": "{nombre} le llevó un té al constructor para que descansara. El constructor agradeció, y terminó más rápido."
+    }
+  },
+  {
+    "id": "duelo_preguntas",
+    "titulo": "El duelo de preguntas",
+    "planteo": "El gigante más sabio del mundo desafía a cualquiera a un duelo: una pregunta cada uno, hasta que alguno no sepa. Conoce el origen de la tierra, de la noche y del invierno. Nadie salió de su casa habiendo ganado. ¿Quién podría hacerle una pregunta que él no pueda contestar?",
+    "pista": "Buscá a alguien capaz de entregar cualquier cosa por saber un poco más.",
+    "estado": "borrador",
+    "noMostrar": [
+      "edipo",
+      "esfinge",
+      "atenea",
+      "quiron",
+      "odiseo",
+      "loki",
+      "apolo",
+      "casandra",
+      "frigg",
+      "prometeo",
+      "hermes",
+      "heimdall",
+      "freya",
+      "tyr"
+    ],
+    "respuestas": [
+      {
+        "personaje": "odin",
+        "exito": "Preguntó lo único que solo él podía saber.",
+        "capitulo": {
+          "id": "encrucijada_duelo",
+          "titulo": "La pregunta que nadie podía contestar",
+          "texto": "Odín oyó hablar de Vafthrúdnir, el gigante más sabio, y quiso medirse con él. Frigg le pidió que no fuera. Fue igual, disfrazado de viajero y con un nombre falso, Gagnrád.\n\nEl gigante lo dejó en la puerta y le tomó examen: cómo se llama el caballo que trae el día, cuál es el río que separa a los gigantes de los dioses. Odín contestó todo, y lo invitaron a sentarse. Entonces preguntó él. De dónde vino la tierra. De dónde el viento, que nadie ve. Quiénes van a quedar cuando termine el mundo. El gigante no falló ni una sola vez.\n\nOdín hizo la última: «¿Qué le dijo Odín al oído a su hijo Balder?». Hubo un silencio largo. El gigante lo miró y por fin entendió con quién estaba hablando. «Eso no lo sabe nadie más que vos», respondió. «Me medí con Odín, y siempre vas a ser el más sabio.»",
+          "porque": "Este poema servía para dos cosas a la vez: era un cuento con suspenso y una manera de memorizar cómo creían que era el universo, pregunta por pregunta. Y el final deja una idea para pensar. Hay cosas que se aprenden estudiando y otras que solo sabe quien las vivió. Nunca nadie contó qué le dijo Odín a Balder. El secreto sigue guardado.",
+          "fuente": "encrucijada:duelo_preguntas",
+          "estado": "borrador"
+        }
+      }
+    ],
+    "errores": {
+      "fuerza": "{nombre} preguntó: «¿Quién gana, vos o yo?». El gigante contestó bien.",
+      "astucia": "{nombre} hizo una pregunta dificilísima. El gigante la contestó y además corrigió un detalle. No sirve preguntar algo difícil: hay que preguntar algo que sepa una sola persona.",
+      "magia": "{nombre} preguntó por el futuro. El gigante ya lo sabía, y contó el final.",
+      "bondad": "{nombre} preguntó: «¿Cómo estás?». El gigante se emocionó, porque nadie se lo preguntaba nunca. Pero también supo contestarla."
+    }
+  },
+  {
+    "id": "balanza",
+    "titulo": "El rey que quería hacer trampa",
+    "planteo": "Alguien muy poderoso mira una batalla desde lo alto. Va a perder un hombre bueno, al que quiere, y con un gesto podría salvarlo. Pero si cambia las reglas por uno, todos van a pedir lo mismo. ¿Quién tendría que tomar esta decisión, y pesarla en una balanza?",
+    "pista": "Buscá al que manda sobre los que mandan. Hasta para él hay reglas.",
+    "estado": "borrador",
+    "noMostrar": [
+      "hades",
+      "odin",
+      "hera",
+      "poseidon",
+      "agamenon",
+      "frigg",
+      "tyr",
+      "atenea",
+      "hector",
+      "aquiles",
+      "apolo"
+    ],
+    "respuestas": [
+      {
+        "personaje": "zeus",
+        "exito": "Podía hacer trampa, y no la hizo.",
+        "capitulo": {
+          "id": "encrucijada_balanza",
+          "titulo": "La balanza de oro",
+          "texto": "Héctor corría alrededor de las murallas de Troya y Aquiles lo perseguía. Desde el Olimpo, Zeus los miraba con el corazón apretado. Héctor nunca se había olvidado de él: le había hecho ofrendas toda la vida. Zeus les preguntó a los dioses si lo salvaban.\n\nAtenea le contestó con respeto y sin rodeos: hacelo, si querés, pero no esperes que estemos de acuerdo. Ese final estaba decidido desde hacía mucho. Zeus era el rey, nadie podía impedírselo. Y sin embargo no lo hizo.\n\nCuando los dos corredores pasaron por cuarta vez junto a los manantiales, sacó su balanza de oro. Puso en un plato el destino de Aquiles y en el otro el de Héctor, la agarró del medio y la levantó. Bajó el lado de Héctor. Zeus sintió pena, y respetó lo que marcaba.",
+          "porque": "Los griegos imaginaron un rey de los dioses que lo puede casi todo, y le pusieron un límite: ni siquiera él cambia las reglas para favorecer a quien quiere. Es una idea muy moderna. Hoy la justicia se dibuja con una balanza por lo mismo, porque una regla solo es justa si vale también para el que manda, incluso el día que le duele.",
+          "fuente": "encrucijada:balanza",
+          "estado": "borrador"
+        }
+      }
+    ],
+    "errores": {
+      "fuerza": "{nombre} apoyó la mano en la balanza para ayudarla un poquito. La balanza ahora marca «mano».",
+      "astucia": "{nombre} encontró una excepción en las reglas. Diez minutos después había una fila larguísima de gente pidiendo la suya. La decisión es de quien gobierna.",
+      "magia": "{nombre} intentó mover el destino con un hechizo. El destino ni se enteró.",
+      "bondad": "{nombre} quiso salvarlos a todos. Es lo más lindo que se dijo hoy, pero la balanza tiene solo dos platos."
+    }
+  },
+  {
+    "id": "salvar_rival",
+    "titulo": "Salvar a uno del otro lado",
+    "planteo": "En la batalla hay uno a punto de perder, y es del bando contrario. No hizo nada malo: lo empujaron a una pelea que no era suya. Para sacarlo de ahí hay que cubrir el campo de niebla y llevárselo por el aire. ¿Quién ayudaría a un rival?",
+    "pista": "Buscá a alguien con muy mal carácter y mucho poder: capaz de levantar una tormenta, y también de frenarla.",
+    "estado": "borrador",
+    "noMostrar": [
+      "afrodita",
+      "apolo",
+      "iris",
+      "hermes",
+      "aquiles",
+      "atenea",
+      "hera",
+      "zeus",
+      "eneas",
+      "valquirias",
+      "nausicaa",
+      "hector",
+      "balder"
+    ],
+    "respuestas": [
+      {
+        "personaje": "poseidon",
+        "exito": "Era del otro bando, y lo salvó igual.",
+        "capitulo": {
+          "id": "encrucijada_rival",
+          "titulo": "El enemigo que valía la pena",
+          "texto": "En la guerra de Troya, Poseidón estaba con los griegos y no quería saber nada con los troyanos. Pero un día vio a Eneas, un troyano, frente a Aquiles, y se dio cuenta de cómo iba a terminar. A Eneas lo había convencido Apolo de pelear, y ahora Apolo no aparecía por ningún lado.\n\nPoseidón se enojó. «¿Por qué tiene que sufrir él, que no hizo nada, por una pelea que es de otros?», les dijo a los dioses. Hera le contestó que ella jamás ayudaría a un troyano, que hiciera lo que quisiera.\n\nPoseidón bajó al campo. Echó niebla sobre los ojos de Aquiles, desclavó la lanza del escudo de Eneas y la dejó, prolija, a los pies de su dueño. Después levantó a Eneas y lo hizo volar por encima de los soldados y los caballos hasta la otra punta de la batalla. Cuando la niebla se fue, Aquiles encontró la lanza en el suelo y a nadie adelante.",
+          "porque": "Homero cuenta la guerra desde el lado griego, y aun así hace que un dios de ese lado salve a un troyano. Quería que se entendiera que del otro lado también hay gente que no eligió pelear. Y sin este rescate no habría Eneida: Eneas sobrevive, viaja, y los romanos lo van a contar como el comienzo de su propia historia.",
+          "fuente": "encrucijada:salvar_rival",
+          "estado": "borrador"
+        }
+      }
+    ],
+    "errores": {
+      "fuerza": "{nombre} entró corriendo a salvarlo. Ahora hay que salvar a dos.",
+      "astucia": "{nombre} hizo un plan para sacarlo con disimulo. Era a plena luz del día, en medio de dos ejércitos. Hacía falta mucha niebla.",
+      "magia": "{nombre} lo volvió invisible. El rival no lo vio más. Tampoco vio que se lo llevaba por delante. Hay que sacarlo de ahí de verdad.",
+      "bondad": "{nombre} corrió a ayudarlo sin dudar. El corazón estaba perfecto. Faltaba poder levantarlo por encima de un ejército."
+    }
+  },
+  {
+    "id": "intrusos",
+    "titulo": "Intrusos en la casa",
+    "planteo": "Se te metieron en tu casa. Son fuertes, están armados y se instalaron como si fuera de ellos. Echarlos por la fuerza saldría mal. Hay que frenarlos con calma, con buenos modales y con una idea.",
+    "pista": "Hay dos anfitriones posibles: uno gobierna el lugar más callado del mundo, y la otra gobierna sola una isla.",
+    "estado": "borrador",
+    "noMostrar": [
+      "circe",
+      "odiseo",
+      "dido",
+      "medea",
+      "hestia",
+      "persefone",
+      "heimdall",
+      "edipo",
+      "cerbero",
+      "calipso",
+      "dedalo",
+      "loki"
+    ],
+    "respuestas": [
+      {
+        "personaje": "hades",
+        "exito": "Les ofreció asiento. Nada más.",
+        "capitulo": {
+          "id": "encrucijada_silla",
+          "titulo": "La silla del olvido",
+          "texto": "Teseo y su amigo Pirítoo hicieron una vez la peor promesa de sus vidas: ayudarse a conseguir por esposa a una hija de Zeus. Pirítoo eligió a Perséfone, que ya estaba casada, y con Hades. Los dos bajaron al mundo subterráneo a llevársela.\n\nHades los recibió en su palacio. No gritó ni llamó a Cerbero. Escuchó todo con educación y les señaló dos asientos de piedra: que se sentaran, que ya les traían algo.\n\nSe sentaron. Era la silla del olvido. Quisieron levantarse y no pudieron: se habían quedado pegados a la piedra, y de a poco se les fue borrando a qué habían venido. Así pasaron muchísimo tiempo, hasta que Heracles bajó por otro motivo y vio a su amigo. Tiró con todas sus fuerzas y logró soltar a Teseo. Cuando quiso soltar a Pirítoo, la tierra tembló, y entendió que ahí no debía insistir.",
+          "porque": "Los griegos cuidaban mucho una regla: al que llega a tu casa se lo recibe bien, y el que llega respeta la casa. Hades cumple su parte, son los visitantes los que la rompen. Por eso no necesita pelear: su castigo tiene la forma de un gesto amable. El mito también frena a Teseo, el gran héroe, y le recuerda que ser valiente no te da permiso para todo.",
+          "fuente": "encrucijada:intrusos",
+          "estado": "borrador"
+        }
+      },
+      {
+        "personaje": "penelope",
+        "exito": "No echó a nadie. Les hizo pagar la visita.",
+        "capitulo": {
+          "id": "encrucijada_regalos",
+          "titulo": "Los regalos de los pretendientes",
+          "texto": "Más de cien pretendientes vivían en el palacio de Ítaca, comiéndose los animales y el vino de Odiseo. El truco del telar ya lo habían descubierto. Penélope no tenía ejército, pero los había observado durante años y sabía qué les importaba: quedar bien delante de los otros.\n\nUna tarde bajó al salón y habló con voz tranquila. Qué raro, les dijo. En su tierra, cuando alguien pretende a una mujer, le trae regalos y su propia comida. No se come la de ella.\n\nSe hizo un silencio incómodo. Ninguno quiso ser el tacaño del grupo. Mandaron a buscar a sus casas un vestido bordado con doce broches de oro, un collar de oro y ámbar que brillaba como el sol, aros con tres perlas, gargantillas. En un rincón, un mendigo sonreía sin que nadie lo notara. Era Odiseo, disfrazado, orgulloso de ver que su esposa pensaba igual que él.",
+          "porque": "Homero usa para Penélope las mismas palabras que para Odiseo: prudente, de mente rápida. Acá se ve por qué. Tenía poquísimo poder en un mundo donde mandaban los hombres, y encontró la herramienta que sí tenía a mano: conocer las reglas mejor que quienes las rompían. En una sola tarde recuperó parte de lo que le habían sacado en años.",
+          "fuente": "encrucijada:intrusos",
+          "estado": "borrador"
+        }
+      }
+    ],
+    "errores": {
+      "fuerza": "{nombre} los sacó a empujones. Los intrusos se fueron... y también la puerta, dos paredes y la mesa del comedor.",
+      "astucia": "{nombre} les propuso un juego de ingenio: el que pierde se va. Se quedaron a la revancha. Es una casa: conviene pensar en qué se le ofrece a una visita.",
+      "magia": "{nombre} los convirtió en ranas. Ahora hay ranas en la sopa.",
+      "bondad": "{nombre} les sirvió la cena, les armó las camas y les preguntó hasta cuándo se quedaban. Dijeron que para siempre."
+    }
+  },
+  {
+    "id": "dos_destinos",
+    "titulo": "Una vida larga o un nombre eterno",
+    "planteo": "A alguien le contaron su futuro, y son dos. Si vuelve a su casa, va a vivir muchos años, tranquilo, y nadie se va a acordar de su nombre. Si se queda a pelear, su vida va a ser corta y su nombre se va a contar para siempre. ¿De quién es esta decisión?",
+    "pista": "Buscá a alguien con un solo punto débil y una mamá que lo sabía todo.",
+    "estado": "borrador",
+    "noMostrar": [
+      "hector",
+      "sigurd",
+      "casandra",
+      "heracles",
+      "balder",
+      "pentesilea",
+      "perseo",
+      "agamenon",
+      "castor_polux",
+      "thor",
+      "odin",
+      "orfeo"
+    ],
+    "respuestas": [
+      {
+        "personaje": "aquiles",
+        "exito": "Lo pensó de verdad, y estuvo a punto de volver a su casa.",
+        "capitulo": {
+          "id": "encrucijada_destinos",
+          "titulo": "Los dos futuros de Aquiles",
+          "texto": "La mamá de Aquiles, la diosa Tetis, sabía el futuro de su hijo y se lo había contado. Tenía dos. Si se quedaba en Troya, no iba a volver, pero su nombre no se iba a olvidar nunca. Si volvía a su casa, nadie iba a cantar sobre él, pero iba a vivir muchos años.\n\nCuando se peleó con Agamenón, los griegos le mandaron a Odiseo con una montaña de regalos para que regresara a la batalla. Aquiles los sorprendió a todos. Dijo que los bueyes y los caballos se pueden conseguir de nuevo, pero que una vida, cuando se va, no se consigue en ningún lado. Dijo que pensaba irse a la mañana siguiente.\n\nNo se fue. Más tarde perdió a su mejor amigo, y entonces ya no pensó en la fama ni en los años que le quedaban. Se quedó por él.",
+          "porque": "La Ilíada es un poema de guerra, y su guerrero más grande se anima a decir que ninguna gloria vale lo que vale una vida. Homero podría haberlo sacado, y lo dejó. Muchos siglos después lo seguimos leyendo, así que el segundo futuro se cumplió: su nombre no se olvidó. Lo que el poema no contesta es si valió la pena. Eso te lo deja a vos.",
+          "fuente": "encrucijada:dos_destinos",
+          "estado": "borrador"
+        }
+      }
+    ],
+    "errores": {
+      "fuerza": "{nombre} contestó «¡me quedo!» antes de que terminaran la pregunta. Nadie le había contado su futuro: la decisión era de otro.",
+      "astucia": "{nombre} preguntó si se podía vivir muchos años y además ser famoso. A {nombre} le salió. Pero a quien buscamos le dieron solo dos opciones.",
+      "magia": "{nombre} tiene una vida larguísima por delante, así que la pregunta le causó gracia. Buscamos a alguien que se la tome en serio.",
+      "bondad": "{nombre} eligió volver a su casa sin pensarlo mucho, y se durmió en paz. Buscamos a alguien a quien le cueste elegir."
+    }
+  },
+  {
+    "id": "ejercito_brota",
+    "titulo": "El ejército que salió de la tierra",
+    "planteo": "En este campo se sembraron dientes de dragón, y de cada surco está brotando un guerrero armado. Son muchísimos, y del otro lado hay una sola persona. Pelear con todos es imposible. ¿Quién sabría cómo hacer que no peleen contra él?",
+    "pista": "Hay dos respuestas: alguien tuvo la idea y alguien se animó a hacerla.",
+    "estado": "borrador",
+    "noMostrar": [
+      "odiseo",
+      "atenea",
+      "hermes",
+      "loki",
+      "circe",
+      "teseo",
+      "sigurd",
+      "ares",
+      "atalanta",
+      "orfeo",
+      "hefesto"
+    ],
+    "respuestas": [
+      {
+        "personaje": "jason",
+        "exito": "Una sola piedra, tirada en el lugar justo.",
+        "capitulo": {
+          "id": "encrucijada_dientes",
+          "titulo": "Una piedra contra un ejército",
+          "texto": "El rey Eetes le puso a Jasón una última prueba: arar un campo con dos toros de fuego, sembrar dientes de dragón y vencer a lo que creciera. Lo que creció fueron guerreros. Primero asomaron las puntas de las lanzas, después los cascos, y al rato todo el campo brillaba como un cielo lleno de estrellas.\n\nJasón se acordó de lo que Medea le había explicado. Levantó una piedra redonda, tan grande que cuatro muchachos no la hubieran movido, y la tiró bien lejos, en el medio de todos. Después se agachó atrás del escudo y esperó.\n\nLos guerreros recién nacidos no sabían quién la había tirado. Cada uno le echó la culpa al de al lado, y empezaron a pelear entre ellos. El rey se quedó mudo. Un solo hombre estaba ganando una batalla con una piedra, y ni siquiera se la había tirado a nadie.",
+          "porque": "El mito compara a los guerreros con una cosecha: nacen de semillas, todos juntos y sin historia. Son muchos, pero no son un equipo, porque nadie confía en nadie. Los Argonautas eran pocos y se conocían. Los griegos, que vivían en ciudades chicas frente a imperios enormes, pensaban seguido en esa diferencia entre ser muchos y estar unidos.",
+          "fuente": "encrucijada:ejercito_brota",
+          "estado": "borrador"
+        }
+      },
+      {
+        "personaje": "medea",
+        "exito": "Ganó la batalla la noche anterior, hablando en voz baja.",
+        "capitulo": {
+          "id": "encrucijada_dientes",
+          "titulo": "El plan de la noche anterior",
+          "texto": "La noche antes de la prueba, Medea se encontró con Jasón a escondidas en el templo de Hécate, la diosa de las encrucijadas. Ella era la hija del rey que quería verlo fracasar, y sabía exactamente qué iba a pasar en ese campo.\n\nLe dio un ungüento para que el fuego de los toros no lo quemara. Y le explicó lo más importante, lo que nadie más en el mundo le podía explicar: de los dientes van a brotar guerreros, y van a venir todos contra vos. No los enfrentes. Tirá una piedra grande entre ellos sin que te vean, y van a pelearse por ella como perros por un hueso.\n\nCuando terminó de hablar, se quedó mirando el piso. Ayudar a Jasón era traicionar a su padre y tener que irse para siempre. Al día siguiente todos aplaudieron a Jasón. El plan entero había sido de ella.",
+          "porque": "Apolonio, el poeta que cuenta esta parte, le dedica muchos más versos a lo que Medea piensa esa noche que a la batalla. Le interesaba más la decisión que la pelea. El mito muestra algo que pasa seguido: detrás de una hazaña famosa suele haber alguien que tuvo la idea y no salió en la foto.",
+          "fuente": "encrucijada:ejercito_brota",
+          "estado": "borrador"
+        }
+      }
+    ],
+    "errores": {
+      "fuerza": "{nombre} venció a uno. Después a otro. Van dos, faltan cuatrocientos.",
+      "astucia": "{nombre} propuso esperar a que se cansaran. Son guerreros de tierra: no se cansan. Pero tampoco piensan mucho, y por ahí va la cosa.",
+      "magia": "{nombre} hizo crecer flores entre los surcos. Ahora hay un ejército, y además está decorado.",
+      "bondad": "{nombre} les dio la bienvenida al mundo. Acaban de nacer y ya están enojados: con palabras no alcanza."
+    }
+  }
+]

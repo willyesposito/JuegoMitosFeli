@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <meta name="theme-color" content="#241c4d">
+  <meta name="theme-color" content="#0b0720">
   <title>Colección — Mundo de Mitos</title>
   <meta name="description" content="Juego de cartas de héroes y dioses de la mitología griega, nórdica y romana. Coleccioná, respondé y descubrí sus historias.">
   <meta property="og:type" content="website">
@@ -18,107 +18,92 @@
   <meta name="twitter:title" content="Colección — Mundo de Mitos">
   <meta name="twitter:description" content="Juego de cartas de héroes y dioses de la mitología griega, nórdica y romana. Coleccioná, respondé y descubrí sus historias.">
   <meta name="twitter:image" content="https://willyesposito.github.io/JuegoMitosFeli/og-image.jpg">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+  <link rel="icon" href="icono.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="tema.css">
   <link rel="stylesheet" href="estilos.css">
   <link rel="stylesheet" href="modulos/carta3d/carta3d.css">
 </head>
 <body>
+  <img class="lamina" src="imagenes/pantallas/coleccion.webp" alt="" aria-hidden="true">
 
-  <header class="encabezado">
-    <a class="boton-volver-hub" href="index.html" aria-label="Volver al hub">‹</a>
-    <div class="encabezado-titulo">
-      <h1>Héroes y Dioses</h1>
-      <span class="ornamento-header" aria-hidden="true"><i></i><span>⚡</span><i></i></span>
-      <p class="subtitulo">Tu colección de mitología</p>
-    </div>
-    <p class="contador" id="contador" aria-live="polite"></p>
-  </header>
+  <div class="pantalla" id="pantalla">
+    <header class="barra">
+      <a class="moneda" href="index.html" aria-label="Volver al inicio"><i data-icono="volver"></i></a>
+      <h1 class="barra-titulo">Héroes y Dioses</h1>
+      <p class="barra-cuenta" id="contador" aria-live="polite"></p>
+    </header>
 
-  <nav class="controles" aria-label="Filtros de la colección">
-    <input type="search" id="buscador" class="buscador" placeholder="Buscar un héroe..."
-      aria-label="Buscar por nombre (solo encuentra cartas desbloqueadas)">
+    <main class="sala" id="sala">
+      <!-- Una ficha por mitología: muestra cuánto falta y además filtra -->
+      <div class="mitos" id="mitos" role="group" aria-label="Elegir una mitología"></div>
 
-    <div class="menu-control" data-menu="filtro">
-      <button class="chip-trigger" id="trigger-filtro" aria-haspopup="true" aria-expanded="false" aria-controls="panel-filtro">
-        <svg class="icono-ui icono-ui--inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h16M5 20V10M9 20V10M15 20V10M19 20V10M3 10l9-6 9 6"/></svg>
-        Filtro
-      </button>
-      <div class="panel-control oculto" id="panel-filtro" role="group" aria-label="Filtrar por mitología">
-        <button class="chip activo" data-filtro="todas">Todas</button>
+      <div class="herramientas">
+        <label class="campo"><i data-icono="buscar"></i><input type="search" id="buscador" placeholder="Buscar" autocomplete="off" aria-label="Buscar por nombre entre tus cartas"></label>
+        <button class="moneda oculto" id="boton-sets" aria-label="Sets que descubriste"><i data-icono="laurel"></i></button>
+        <button class="moneda" id="boton-orden" aria-label="Ordenar las cartas"><i data-icono="orden"></i></button>
       </div>
-    </div>
 
-    <div class="menu-control" data-menu="orden">
-      <button class="chip-trigger" id="trigger-orden" aria-haspopup="true" aria-expanded="false" aria-controls="panel-orden">↕ Orden</button>
-      <div class="panel-control oculto" id="panel-orden" role="group" aria-label="Ordenar la colección">
-        <button class="chip activo" data-orden="sugerido">Sugerido</button>
-        <button class="chip" data-orden="az">A-Z</button>
-        <button class="chip" data-orden="nuevas">Nuevas</button>
+      <div class="vacio oculto" id="mensaje-vacio">
+        <i data-icono="buscar"></i>
+        <h2>No está entre tus cartas</h2>
+        <p>Puede ser alguien que todavía no descubriste</p>
       </div>
-    </div>
+      <section class="galeria" id="galeria" aria-label="Tus cartas"></section>
+      <p class="sala-pie"><button class="boton boton--llano" id="boton-config"><i data-icono="opciones"></i>Opciones</button></p>
+    </main>
 
-    <div class="menu-control" data-menu="vista">
-      <button class="chip-trigger" id="trigger-vista" aria-haspopup="true" aria-expanded="false" aria-controls="panel-vista">▦</button>
-      <div class="panel-control oculto" id="panel-vista" role="group" aria-label="Vista de la colección">
-        <button class="vista-toggle-boton activo" data-vista="grilla" aria-label="Vista en grilla">▦ Grilla</button>
-        <button class="vista-toggle-boton" data-vista="lista" aria-label="Vista en lista">☰ Lista</button>
-      </div>
-    </div>
-
-    <!-- Sets temáticos latentes: antes vivían en un banner fijo arriba de los
-         filtros; ahora son un menú más, igual que Filtro/Orden/Vista (Handoff v11).
-         configurarMenusControles() ya los abre/cierra solo, por ser otro .menu-control. -->
-    <div class="menu-control oculto" data-menu="sets" id="menu-sets">
-      <button class="chip-trigger" id="trigger-sets" aria-haspopup="true" aria-expanded="false" aria-controls="vitrina-sets">🎖️ Sets</button>
-      <div class="panel-control vitrina-sets oculto" id="vitrina-sets" aria-label="Sets temáticos"></div>
-    </div>
-  </nav>
-
-  <main>
-    <p class="mensaje-vacio oculto" id="mensaje-vacio">No encontré ningún héroe con ese nombre... ¿será que todavía no lo desbloqueaste? 🔍</p>
-    <section class="galeria" id="galeria" aria-label="Galería de cartas"></section>
-  </main>
-
-  <footer class="pie">
-    <button class="fab-oraculo oculto" id="fab-oraculo" aria-label="Abrir una carta nueva">
-      <span class="fab-oraculo-icono" aria-hidden="true">🔮</span>
-      <span class="fab-oraculo-texto">Abrir carta</span>
-    </button>
-    <button class="boton-config" id="boton-config" aria-label="Opciones" title="Opciones">⚙️</button>
-  </footer>
-
-  <!-- Vista de detalle de carta: tres caras (frente · dorso · capítulos).
-       El marco, las esquinas y el botón de volver los arma cada cara en app.js. -->
-  <div class="detalle-fondo oculto" id="detalle" role="dialog" aria-modal="true" aria-labelledby="detalle-nombre">
-    <article class="detalle-carta" id="detalle-carta">
-      <i class="esquina esquina-tl" aria-hidden="true"></i>
-      <i class="esquina esquina-tr" aria-hidden="true"></i>
-      <i class="esquina esquina-bl" aria-hidden="true"></i>
-      <i class="esquina esquina-br" aria-hidden="true"></i>
-      <div class="detalle-contenido" id="detalle-contenido"></div>
-    </article>
+    <a class="boton boton--oro abrir-otra oculto" id="abrir-otra" href="oraculo.html">Abrir otra carta</a>
   </div>
 
-  <!-- Logro de set temático -->
-  <div class="detalle-fondo oculto" id="modal-logro-set" role="dialog" aria-modal="true">
-    <div class="pregunta-caja logro-set-caja" id="logro-set-contenido"></div>
+  <!-- La carta abierta: frente, dorso e historia. app.js arma cada cara -->
+  <div class="detalle oculto" id="detalle" role="dialog" aria-modal="true" aria-labelledby="detalle-nombre">
+    <canvas class="lienzo" id="vitrina-lienzo" aria-hidden="true"></canvas>
+    <div class="pantalla" id="detalle-contenido"></div>
   </div>
 
-  <!-- Menú de opciones (para Willy) -->
-  <div class="detalle-fondo oculto" id="modal-config" role="dialog" aria-modal="true">
-    <div class="pregunta-caja config-caja">
-      <h2>Opciones</h2>
-      <p class="config-nota">Zona para personas grandes 🧑‍🔧</p>
-      <button class="boton-secundario" id="boton-sonido">🔊 Sonido activado</button>
-      <button class="boton-secundario" id="boton-mazo-curado">Cargar mazo inicial curado</button>
-      <button class="boton-secundario" id="boton-reset">Reiniciar la colección</button>
-      <button class="boton-principal" id="boton-cerrar-config">Cerrar</button>
+  <!-- Ordenar y elegir el tamaño -->
+  <div class="velo oculto" id="modal-orden" role="dialog" aria-modal="true" aria-labelledby="titulo-orden">
+    <div class="ventana placa">
+      <h2 id="titulo-orden">Ordenar las cartas</h2><i class="greca" aria-hidden="true"></i>
+      <div class="renglones">
+        <button class="renglon" data-orden="sugerido"><i data-icono="orden"></i><span>Como vienen</span></button>
+        <button class="renglon" data-orden="az"><i data-icono="capitulo"></i><span>Por nombre</span></button>
+        <button class="renglon" data-orden="nuevas"><i data-icono="deseo"></i><span>Las últimas primero</span></button>
+      </div>
+      <p class="ventana-aparte">Tamaño</p>
+      <div class="dilema" role="group" aria-label="Tamaño de las cartas">
+        <button data-vista="grilla"><i data-icono="grilla"></i>Grandes</button>
+        <button data-vista="lista"><i data-icono="lista"></i>Chicas</button>
+      </div>
+      <div class="botones"><button class="boton boton--oro" data-cerrar>Listo</button></div>
+    </div>
+  </div>
+
+  <!-- Sets temáticos: la lista y, al tocar uno ganado, su Súper ¿Por qué? -->
+  <div class="velo oculto" id="modal-sets" role="dialog" aria-modal="true" aria-label="Sets">
+    <div class="ventana placa" id="sets-contenido"></div>
+  </div>
+
+  <!-- Opciones, para personas grandes -->
+  <div class="velo oculto" id="modal-config" role="dialog" aria-modal="true" aria-labelledby="titulo-config">
+    <div class="ventana placa">
+      <h2 id="titulo-config">Opciones</h2><i class="greca" aria-hidden="true"></i>
+      <div class="renglones">
+        <button class="renglon" id="boton-sonido"><i data-icono="sonido"></i><span>Sonido</span><i class="interruptor"></i></button>
+      </div>
+      <p class="ventana-aparte">Zona para personas grandes</p>
+      <div class="renglones">
+        <button class="renglon" id="boton-mazo-curado"><i data-icono="mazo"></i><span>Cargar mazo inicial curado</span></button>
+        <button class="renglon renglon--peligro" id="boton-reset"><i data-icono="borrar"></i><span>Reiniciar este perfil</span></button>
+      </div>
+      <div class="botones"><button class="boton boton--oro" data-cerrar>Cerrar</button></div>
     </div>
   </div>
 
   <script src="iconos.js"></script>
   <script src="nucleo.js"></script>
   <script src="iconos-ui.js"></script>
+  <script src="pantalla.js"></script>
   <script src="app.js"></script>
 </body>
 </html>
