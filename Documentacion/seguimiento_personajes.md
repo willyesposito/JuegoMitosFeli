@@ -99,7 +99,7 @@ Todas las imágenes de la columna «Imagen integrada» están integradas. La col
 | Helena (`helena`) | [imagenes/helena.jpg](../imagenes/helena.jpg) | — | Rehecha en diciembre de 2026; se aprueba al mergear el PR #75. En las murallas de Troya (Ilíada 3), con la flota griega; bordados de barcos: interpretación artística | — | [PR #75](https://github.com/willyesposito/JuegoMitosFeli/pull/75) |
 | Helios (`helios`) | [imagenes/helios.jpg](../imagenes/helios.jpg) | — | Rehecha en diciembre de 2026; se aprueba al mergear su PR. Carro con cuatro caballos y corona de rayos (Himno homérico 31) | — | Tanda 2, [episodios y fuentes](criterio_riqueza_narrativa_2026-11-04.md) |
 | Hera (`hera`) | [imagenes/hera.jpg](../imagenes/hera.jpg) | — | Integrada el 2026-12-21 con OK de Willy, que quiere volver a revisarla. Pavo real, en un jardín | — | Archivo `26_hera_TESEO_20261107T1720.png` de Drive |
-| Heracles (`heracles`) | [imagenes/heracles.jpg](../imagenes/heracles.jpg) | — | Sin constancia | — | [C] |
+| Heracles (`heracles`) | [imagenes/heracles.jpg](../imagenes/heracles.jpg) | — | Rehecha de cero en diciembre de 2026, aprobada por Willy. Contra la hidra de Lerna, con Yolao (*Teogonía* 313); las dos cabezas de luz son interpretación | — | Cuarta tanda, [episodios y fuentes](criterio_riqueza_narrativa_2026-11-04.md) |
 | Hermes (`hermes`) | [imagenes/hermes.jpg](../imagenes/hermes.jpg) | — | Sin constancia | — | [C] |
 | Hestia (`hestia`) | [imagenes/hestia.jpg](../imagenes/hestia.jpg) | — | Retocada en diciembre de 2026 sobre la anterior, con más magia; se aprueba al mergear su PR. | — | Tercera tanda |
 | Iris (`iris`) | [imagenes/iris.jpg](../imagenes/iris.jpg) | — | Mención histórica; sin acta individual | — | [H] |
