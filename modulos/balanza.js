@@ -12,6 +12,10 @@ let datosBalanza = null, caso = null, cola = [], piedras = 0, sala = null, ocupa
 const esDificil = () => dificultadActual() === "dificil";
 const pluma = () => iconoUI("pluma"), piedra = () => iconoUI("piedra");
 
+// cada caso se abre con su carta, como los mitos de Ordená
+const casosAbiertos = () => datosBalanza.casos.filter(c => aventuraAbierta("balanza", c.id));
+const pesado = c => progresoAventura("balanza").includes(c.id);
+
 function guia(texto) { $b("guia").textContent = texto; }
 
 function dibujarBalanza() {
@@ -26,11 +30,11 @@ function dibujarBalanza() {
 function placa(html) { $b("placa").innerHTML = html; return $b("placa"); }
 
 function verCatalogo() {
-  llenarCatalogo($b("catalogo"), datosBalanza.casos.map(c => fichaCatalogo({
+  llenarCatalogo($b("catalogo"), casosAbiertos().map(c => fichaCatalogo({
     nombre: c.nombre, dibujo: iconoUI("balanza"), activa: c === caso,
-    hecha: progresoAventura("balanza").includes(c.id), alElegir: () => { if (!ocupada) empezar(c); }
+    hecha: pesado(c), alElegir: () => { if (!ocupada) empezar(c); }
   })));
-  $b("cuenta").innerHTML = `${iconoUI("balanza")}${progresoAventura("balanza").length}/${datosBalanza.casos.length}`;
+  $b("cuenta").innerHTML = `${iconoUI("balanza")}${casosAbiertos().filter(pesado).length}/${casosAbiertos().length}`;
 }
 
 /* ---------- La vida, de a una hoja de papiro ---------- */
@@ -129,13 +133,15 @@ async function terminar() {
   guia("Mirá la balanza.");
   if (sala) sala.luz(true);
   sonar("fanfarria");
-  const primeraVez = !progresoAventura("balanza").includes(caso.id);
+  const primeraVez = !pesado(caso);
   const encendidos = completarAventura("balanza", caso.id);
   await pausaConToque(2600);
   ocupada = false;
   verCatalogo();
-  const falta = datosBalanza.casos.find(c => !progresoAventura("balanza").includes(c.id));
-  const otra = falta ? { texto: `Seguir con ${falta.nombre}`, alTocar: () => empezar(falta) } : null;
+  const falta = casosAbiertos().find(c => !pesado(c));
+  const otra = falta ? { texto: `Seguir con ${falta.nombre}`, alTocar: () => empezar(falta) }
+    : datosBalanza.casos.every(pesado) ? null
+      : { texto: "Buscar más cartas", alTocar: () => { location.href = "oraculo.html"; } };
   hojaCuento($b("hoja"), {
     previo: "Cómo sigue la historia", ...caso.final, encendidos,
     botones: otra ? [otra, { texto: "Volver a pesar este corazón", alTocar: () => empezar(caso) }]
@@ -157,9 +163,9 @@ async function iniciar() {
     placa(`<p class="balanza-luego">No pude abrir la sala. Probá de nuevo con conexión.</p>`);
     return;
   }
-  await prepararAventura();
+  if (!await prepararAventura("balanza")) return;
   montarEscena();
-  empezar(datosBalanza.casos.find(c => !progresoAventura("balanza").includes(c.id)) || datosBalanza.casos[0]);
+  empezar(casosAbiertos().find(c => !pesado(c)) || casosAbiertos()[0]);
 }
 
 async function montarEscena() {

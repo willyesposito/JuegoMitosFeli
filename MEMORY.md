@@ -111,6 +111,7 @@
 * [2026-12] **Una pregunta nunca nombra la respuesta que está tapada.** Casi todas las del guardián decían el nombre del personaje de la carta que protegían. Vale para cualquier pista, pregunta o etiqueta que se muestre antes de revelar una carta.
 * [2026-12] **Todo el juego comparte un solo lenguaje visual.** Pedido de Willy: rediseñar cada pantalla, cada opción y cada botón. Un módulo nuevo no inventa sus propios botones, ventanas ni encabezados: usa los de `tema.css` y `pantalla.js`, documentados en `Documentacion/lenguaje_visual.md`.
 * [2026-12] **Lo que todavía no está disponible se muestra en gris o en construcción, no se esconde.** Pedido de Willy al publicar todo junto. El criterio y cómo se enciende: `Documentacion/lenguaje_visual.md`, "Lo que todavía no está".
+* [2026-12] **Todo juego se abre con la carta de su personaje.** Corrección de Willy: los minijuegos nuevos se habían publicado abiertos para cualquiera. Un módulo nuevo nace pidiendo su carta, igual que Ordená, Cielo y Mapa, y no la regala al terminar.
 
 ## Corrección vigente — 2026-11-04
 

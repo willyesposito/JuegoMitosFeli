@@ -687,10 +687,9 @@ async function cargarAventuras() {
       ...(espejo || []).map(e => ({ modulo: "espejo", id: e.id, mundo: e.mundo, heroes: [e.griego, e.nordico] })),
       ...encrucijada.map(d => ({ modulo: "encrucijada", id: d.id, heroes: [], alguno: d.respuestas.map(r => r.personaje) })),
       ...reliquias.map(r => ({ modulo: "reliquias", id: r.id, heroes: [r.personaje], pide: r.condicion })),
-      // en estos tres no hacen falta cartas: se juegan desde el primer día
-      ...balanza.flatMap(b => b.casos.map(c => ({ modulo: "balanza", id: c.id, heroes: [] }))),
-      ...puente.map(() => ({ modulo: "puente", id: "final", heroes: [] })),
-      ...mictlan.map(() => ({ modulo: "mictlan", id: "final", heroes: [] }))
+      ...balanza.flatMap(b => b.casos.map(c => ({ modulo: "balanza", id: c.id, heroes: cartasDeAventura("balanza", c.id) }))),
+      ...puente.map(() => ({ modulo: "puente", id: "final", heroes: cartasDeAventura("puente") })),
+      ...mictlan.map(() => ({ modulo: "mictlan", id: "final", heroes: cartasDeAventura("mictlan") }))
     ];
   } catch (e) { aventuras = null; }
   return aventuras;
@@ -704,7 +703,7 @@ function aventuraHecha({ modulo, id }) {
 
 const CARTAS_PARA_ENCRUCIJADA = 8; // con menos puede no alcanzar para armar la mano
 
-function aventuraAbierta(a) {
+function aventuraDisponible(a) {
   if (!a.heroes.every(estaDesbloqueada)) return false;
   if (a.modulo === "espejo") return espejoAbierto(a.mundo);
   if (a.alguno) return estado.global.descubiertos.length >= CARTAS_PARA_ENCRUCIJADA && a.alguno.some(estaDesbloqueada);
@@ -712,9 +711,9 @@ function aventuraAbierta(a) {
   return true;
 }
 
-const aventurasNuevas = () => (aventuras || []).filter(a => aventuraAbierta(a) && !aventuraHecha(a));
+const aventurasNuevas = () => (aventuras || []).filter(a => aventuraDisponible(a) && !aventuraHecha(a));
 // los pares del Espejo quedan unidos y las reliquias, rescatadas: no se vuelven a jugar
-const aventurasParaRepetir = () => (aventuras || []).filter(a => aventuraAbierta(a) && aventuraHecha(a) && !["espejo", "reliquias"].includes(a.modulo));
+const aventurasParaRepetir = () => (aventuras || []).filter(a => aventuraDisponible(a) && aventuraHecha(a) && !["espejo", "reliquias"].includes(a.modulo));
 
 /* La llama cada módulo al terminar una aventura, ya guardada. `nueva`: si era la
    primera vez. Devuelve si hubo sobre. */
@@ -735,22 +734,24 @@ function regaloSiHaceFalta() {
 }
 
 /* ---------- Aventuras: los minijuegos de las mitologías nuevas ----------
-   `premios`: qué capítulo enciende cada tramo completo. Se cobran al terminar el
-   tramo, al descubrir al personaje y al abrir cualquier módulo. Ninguno regala la
-   carta: si el personaje todavía no se descubrió o no está publicado, lo jugado
-   queda guardado y el capítulo se enciende cuando llegue. */
+   `cartas`: qué carta hay que tener para jugar cada caso; con una sola se abre el
+   juego entero. `premios`: qué capítulo enciende cada tramo completo. Se cobran al
+   terminar el tramo y también al abrir cualquier módulo. Ningún juego regala la
+   carta: si falta, lo jugado queda guardado y el capítulo se enciende al tenerla. */
 const AVENTURAS = {
-  balanza: { nombre: "La Balanza de Maat", premios: { tehutinejt: ["maat", "cuarenta_y_dos"], setna: ["osiris", "juez_difuntos"] } },
-  puente: { nombre: "El Puente de Rama", premios: { final: ["rama", "puente"] } },
-  mictlan: { nombre: "El Viaje al Mictlán", premios: { final: ["mictlantecuhtli", "base"] } }
+  balanza: { nombre: "La Balanza de Maat", cartas: { tehutinejt: "maat", setna: "osiris", mentira: "maat" }, premios: { tehutinejt: ["maat", "cuarenta_y_dos"], setna: ["osiris", "juez_difuntos"] } },
+  puente: { nombre: "El Puente de Rama", cartas: "rama", premios: { final: ["rama", "puente"] } },
+  mictlan: { nombre: "El Viaje al Mictlán", cartas: "mictlantecuhtli", premios: { final: ["mictlantecuhtli", "guardian"] } }
 };
 
-// el capítulo que ya se ganó con ese tramo y espera a que se adivine a su personaje
-function capituloEnEspera(id, tramo) {
-  const [personajeId, capituloId] = AVENTURAS[id].premios[tramo] || [], personaje = porId(personajeId);
-  const capitulo = personaje && !estaDesbloqueada(personajeId) && capitulosDe(personaje).find(c => c.id === capituloId);
-  return capitulo && capitulo.estado === "publicado" ? { personaje, capitulo, espera: true } : null;
+/* Sin `caso`, dice si hay algo para jugar en ese juego. */
+function cartasDeAventura(id, caso) {
+  const { cartas } = AVENTURAS[id];
+  return typeof cartas === "string" ? [cartas] : caso ? [cartas[caso]] : Object.values(cartas);
 }
+const aventuraAbierta = (id, caso) => cartasDeAventura(id, caso).some(estaDesbloqueada);
+// ninguna de sus cartas está publicada: todavía no hay manera de abrirlo
+const aventuraEnConstruccion = id => !cartasDeAventura(id).some(porId);
 
 function cobrarAventuras() {
   const nuevos = [];

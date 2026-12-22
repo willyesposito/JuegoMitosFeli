@@ -90,7 +90,7 @@ En partida difícil, cada capítulo encendido cierra con "¿Lo leíste? Respond�
 - **Qué trae cada uno:** 2 cartas de bronce cerradas, 2 hilos de plata y 1 de oro. Si un metal se acabó, su lugar lo ocupa otro. No hay repetidas.
 - **Bronce:** la carta sale entera y se la adivina con el modo fácil o el difícil.
 - **Plateados y dorados:** se juntan de a hilos, 3 y 4. Cada hilo trae una pista, que queda colgada del tapiz, y una pregunta sobre su historia. El último es decir quién es. El tapiz crece de abajo hacia arriba y la cara no se ve hasta el final.
-- **Ningún juego regala cartas:** un capítulo ganado de alguien sin descubrir queda guardado y se enciende al adivinar su carta (La Balanza con Maat y Osiris).
+- **Ningún juego regala cartas:** cada aventura se abre cuando se tiene la carta de su personaje, y solo las abiertas dan sobre. Si no queda ninguna para jugar ni nada para adivinar, el Oráculo regala un sobre.
 - **Errar:** no se pierde nada. El hilo se enreda y se suelta al abrir el próximo sobre.
 - **El telar** tiene a la vez hasta 3 tapices de plata y 2 de oro. El deseo entra aunque esté lleno.
 - **El símbolo:** los hilos del destino son de los dos mundos (Ilíada, canto 24; Edda poética, primer canto de Helgi). El tapiz de cada héroe es una idea del juego, no un dato del mito.

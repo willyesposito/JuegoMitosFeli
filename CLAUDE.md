@@ -22,7 +22,7 @@ El producto no es una app de cartas: es un mundo modular donde cada juego compar
 1. **Descubrir cartas es el enganche inicial.** Barato y rápido. Es la puerta, no la casa. Si descubrir cuesta, el juego se agota.
 2. **Enriquecer historias es lo que retiene.** Cada carta se cuenta en capítulos que se encienden jugando otros módulos. El premio de jugar es más historia para leer.
 
-**Regla de oro derivada:** jugar cualquier módulo siempre suma historia, nunca bloquea. No existe "necesitás tal carta para jugar tal juego". El progreso es acumulativo y siempre hacia adelante.
+**Regla de oro derivada:** jugar cualquier módulo siempre suma historia y fallar nunca bloquea. Cada mito, viaje o minijuego se abre al conseguir la carta de su personaje (Willy, 2026-12-22), y ningún juego regala una carta. El progreso es acumulativo y siempre hacia adelante.
 
 **Criterio de terminado:** una ola está terminada cuando la jugadora la usó sola, entendió las reglas sin que se las expliquen dos veces, y volvió por decisión propia. No cuando compila.
 
@@ -91,7 +91,7 @@ Campos base: `id`, `nombre`, `mitologia`, `titulo`, `dones`, `historia`, `porque
 - `imagen`: ruta opcional a la ilustración del personaje (`imagenes/<id>.jpg`), en 3:4. Si está, el frente de la carta la muestra entera; si no está, el frente muestra el nombre con el tratamiento de su mitología. Ningún personaje la necesita para funcionar: es enriquecimiento visual, no un requisito.
 
 - `tier`: `"dorado"` | `"plateado"` | `"normal"`. Estático. Define el tratamiento visual máximo al completar todos los capítulos: dorado (marco dorado + holográfico), plateado (marco plateado), normal (solo sello). El sello **"Historia completa"** aparece en toda carta completada, sin importar el tier. En partida Difícil, una carta con la historia completa **y leída** pasa a arcoíris, en los tres tiers.
-- `capitulos`: array de `{ id, titulo, texto, porque, fuente, estado }`. El primero es siempre el base. `fuente` = `"descubrimiento"` o `<modulo>:<condicion>` (`cielo:`, `vinculo:`, `mapa:`, `ordena:`, `espejo:`, `reliquia:`, `encrucijada:`, `balanza:`, `puente:`).
+- `capitulos`: array de `{ id, titulo, texto, porque, fuente, estado }`. El primero es siempre el base. `fuente` = `"descubrimiento"` o `<modulo>:<condicion>` (`cielo:`, `vinculo:`, `mapa:`, `ordena:`, `espejo:`, `reliquia:`, `encrucijada:`, `balanza:`, `puente:`, `mictlan:`).
 - **Capítulos por tier:** dorado piso 3 sin techo; plateado 2-4; normal 1-3. Un personaje no está terminado hasta cubrir su piso. Los contadores publicados no se recalculan hacia abajo.
 - `tags_secretos`: clasificadores latentes para sets temáticos. Nunca se muestran como texto plano.
 - `pistas_historia`: 2 strings sobre su historia, de lo amplio a lo singular. Las usa el modo Fácil del Oráculo. Nunca nombran al personaje ni su mitología.
