@@ -14,7 +14,7 @@
 |---|---|---|
 | **1** | Hub · Perfiles (5 slots) · Colección · Oráculo (fácil + difícil) · El Cielo de los Mitos · Sets latentes · Vínculos | **Cerrada** |
 | **2** | Mapa del Héroe · Ordená el Mito · Espejo de los Mundos · Laboratorio de Mitos (modo lector) | **Cerrada en lo mecánico.** Laboratorio sin construir. Falta contenido incremental. |
-| **3** | Las Reliquias · La Encrucijada | **No empezada.** Bloqueada por producción de contenido. |
+| **3** | Las Reliquias · La Encrucijada | **Construida, en borrador (2026-12-22).** 13 encrucijadas, 14 reliquias y 31 capítulos sin publicar ni registrar en el hub. Se prueban con `encrucijada.html?borrador` y `reliquias.html?borrador`. |
 | **4** | Escritura propia de capítulos · Taller de creación de personajes | **No empezada.** Sin decisión de si entra. |
 
 ## 2. Módulos en vivo
@@ -48,8 +48,9 @@ Presupuesto vigente: 85 personajes (13 dorados, 37 plateados, 35 normales), 206 
 |---|---|---|
 | 1 | Oráculo y Colección: apertura con pistas, conversión a plata u oro, arcoíris | Integrado (SW v3.12.0). Willy lo probó en el celular: va fluido. |
 | 2 | Espejo de los Mundos y Ordená el Mito: cartas enfrentadas sobre el agua, e ilustración que toma color con cada escena | Integrado (SW v3.12.0). Falta que se use en el celular de verdad. |
-| 3 | Portada: una isla por módulo sobre un mar de nubes, que se enciende con el progreso | Armado. Falta que se use en el celular de verdad. |
-| 4 | El Cielo de los Mitos y El Mapa del Héroe | Sin empezar |
+| 3 | Portada: una isla por módulo sobre un mar de nubes, que se enciende con el progreso | Integrado (SW v3.13.0). |
+| 4 | El Cielo de los Mitos y El Mapa del Héroe | Armado (SW v3.14.0). Falta que se use en el celular de verdad. |
+| 5 | Todas las pantallas, botones, ventanas, menús y mensajes con un solo lenguaje (`Documentacion/lenguaje_visual.md`) | Armado (SW v3.14.0). Falta que se use en el celular de verdad. |
 
 Ya corregido: las preguntas del guardián no nombran al personaje, y el arcoíris sale recién con la historia completa y leída. Ordená el Mito ya no muestra íconos en emoji.
 
@@ -57,7 +58,7 @@ Ya corregido: las preguntas del guardián no nombran al personaje, y el arcoíri
 
 * **Vínculos:** 25 escritos contra el presupuesto de ~35. Faltan para dar segundo capítulo a los 25 personajes normales que hoy solo tienen el capítulo base (cumplen el piso igual; es enriquecimiento, no falta).
 * **Nota de contenido anotada, sin implementar a propósito:** reemplazar `ordena:forja_enana` de Freya por el robo del Brisingamen. Hoy juega con la versión publicada (la forja del collar).
-* **Ola 3:** antes de construir Reliquias o Encrucijada hay que producir su catálogo: ~14 reliquias, ~13 encrucijadas. Ningún personaje depende hoy de estas fuentes (no hay capítulos `reliquia:` ni `encrucijada:` en `personajes.json`), así que no bloquean nada existente.
+* **Ola 3:** falta que Willy la pruebe y la publique. Pasos al publicar: `python3 herramientas/volcar_ola3.py --publicar`, versión densa de los 31 capítulos para Difícil, sus preguntas de lectura, isla en la portada, pista y destino de `reliquia:` y `encrucijada:` en `nucleo.js`, y subir `VERSION`. Fuentes, suavizado y dudas: `Documentacion/contenido para mergear/reliquias_encrucijadas_2026-12.md`.
 
 * **Íconos propios de Ordená el Mito: ya no hacen falta.** Las escenas se muestran sin ícono y la ilustración del protagonista cuenta el avance. Los ~250 campos `icono` siguen en `mitos_ordena.json`, sin uso.
 
@@ -77,7 +78,7 @@ Nada de acá se construye sin instrucción explícita.
 
 **En evaluación:**
 
-* **Expansión del roster a nuevas mitologías.** Egipcia (10 personajes completos en borrador, sin publicar: Ra, Osiris, Isis, Horus, Set, Anubis, Bastet, Thot, Hathor, Maat; con textos de Difícil, Ordená, Cielo, Mapa y Espejo), japonesa (Amaterasu como ancla, Susanoo, Raijin/Fujin, Momotarō), azteca/mexica (Quetzalcóatl, Conejo de la Luna), celta/escocesa (Fionn mac Cumhaill, selkies, Cú Chulainn, kelpie). Sin decisión de cuándo ni de cuántas entran.
+* **Expansión del roster a nuevas mitologías.** Egipcia (10 personajes completos en borrador, sin publicar: Ra, Osiris, Isis, Horus, Set, Anubis, Bastet, Thot, Hathor, Maat; con textos de Difícil, Ordená, Cielo, Mapa y Espejo), hindú (10 personajes en borrador, sin imágenes ni minijuegos todavía: Vishnu, Shiva, Brahma, Lakshmi, Saraswati, Ganesha, Hanuman, Rama, Krishna, Durga), azteca (10 en borrador, ídem: Quetzalcóatl, Huitzilopochtli, Tezcatlipoca, Tláloc, Coyolxauhqui, Xochiquetzal, Xólotl, Mictlantecuhtli, Conejo de la Luna, Chalchiuhtlicue; falta segunda pasada de fuentes), japonesa (Amaterasu como ancla, Susanoo, Raijin/Fujin, Momotarō), celta/escocesa (Fionn mac Cumhaill, selkies, Cú Chulainn, kelpie). Sin decisión de cuándo ni de cuántas entran.
 * **Modular la exigencia del guardián de la consulta dorada por dificultad.** Hoy funciona igual en las tres. Anotado como fuera de alcance por ahora.
 * **Laboratorio de Mitos en modo lector.** Estaba en Ola 2 y quedó sin construir. Definir si sigue vivo o se descarta.
 * **Expansión de Espejo de los Mundos.** Un personaje que refleje en más de una categoría (Loki con Hermes y con Prometeo — requiere rediseñar el contrato de `espejos.json`); modo difícil del módulo por perfil de dificultad (Ordená, Mapa y Cielo ya lo tienen desde diciembre 2026; Espejo todavía no); tercera columna romana. Anotado como fuera de alcance en la sesión de subida de exigencia (agosto 2026), sin evaluar todavía.

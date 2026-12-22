@@ -28,13 +28,22 @@ El juego pasa de noche, entre templos con fuego adentro. Entonces la interfaz es
 | Ventana | `.velo` + `.ventana.placa`, o las funciones de `pantalla.js` | Preguntas y opciones. |
 | Renglón | `.renglon` | Una opción dentro de una lista: ícono, texto, estado. |
 | Hoja | `hojaCapitulo()` | El capítulo que se acaba de encender. Igual en todos los módulos. |
-| Catálogo | `.catalogo` + `fichaCatalogo()` | La fila de abajo para elegir qué jugar. |
+| Catálogo | `llenarCatalogo()` con `fichaCatalogo()` | La fila de abajo para elegir qué jugar. Deja a la vista el elegido. |
+| Elegir entre dos | `.dilema` con botones, y `.activo` en el elegido | Dos opciones que cambian lo que se ve en la misma pantalla. Por ejemplo, El norte o Egipto en Espejo. |
+| Pantalla sin nada todavía | `.vacio.placa` | Dice por qué está vacía y lleva con un botón a donde se resuelve. |
 | Texto de historia | `.relato` y `.porque` | Todo capítulo y todo "¿Por qué?". |
 | Progreso | `.progreso` con `<i>` | Tramos, no porcentajes. |
 | Aviso | `avisar(texto, icono)` | Algo que pasó y no pide respuesta. |
 | Guarda griega | `.greca` | Debajo del título de una ventana u hoja. En ningún otro lado. |
 
 `alert`, `confirm` y `prompt` no se usan: están `informar()`, `preguntar()` y `pedirNombre()`.
+
+## Las cartas
+
+- **La carta plana** es la ilustración detrás de un marco de metal con relieve. Los marcos están en `imagenes/pantallas/marco-<mitologia>-<bronce|plata|oro>.webp` y son fotos del marco en 3D, así la carta plana y la que gira se ven iguales. Una mitología nueva necesita su marco en 3D (`imagenes/carta3d/comun/`) y sus tres fotos. Griega, nórdica, romana y egipcia ya los tienen.
+- En la Colección, el metal dice cuánto se avanzó: bronce, plata, oro o arcoíris (`metalDe()` y `cartaPlana()` en `app.js`). En Espejo solo distingue los dos mundos: oro para Grecia, plata para el otro.
+- **Las miniaturas** (`imagenes/mini/<id>.jpg`) miden 396 × 528. Las de 180 × 240 se ven borrosas en la grilla.
+- Al abrir una carta en la Colección, `modulos/carta3d/vitrina.js` la muestra en 3D y se gira con el dedo. Sin 3D queda la carta plana, que se da vuelta igual.
 
 ## Letras
 
@@ -56,3 +65,12 @@ Salen todos de `iconos-ui.js`, con `iconoUI("clave")`. Dos tonos: línea y zona 
 - Un botón se hunde apenas al tocarlo. Las ventanas llegan desde abajo en un tercio de segundo. De una pantalla a otra se funde en la noche.
 - Todo respeta "reducir movimiento".
 - Lo espectacular se guarda para los momentos ganados: abrir una carta, convertirla, encender un capítulo.
+
+## Un mundo nuevo en el Espejo
+
+El tablero ya está preparado para más de un mundo. El selector ("El norte" / "Egipto") reemplaza al título de la fila de abajo y aparece solo cuando los dos tableros se pueden jugar.
+
+- Los mundos están en `MUNDOS`, en `modulos/espejo.js`. Un par sin `mundo` es del norte.
+- El cielo de Egipto y su luz están en `modulos/carta3d/mundos.js` (función `mundo`). Sin 3D se ve `imagenes/pantallas/espejo-egipto.webp`.
+- Al unir esta rama con la de Egipto (PR 74), en `espejo.html`, `modulos/espejo.js`, `modulos/espejo.css`, `app.js`, `estilos.css` e `iconos-ui.js` vale la versión de esta rama. De la otra se toman los datos, `nucleo.js`, `hub.js` y las imágenes. Las diez miniaturas egipcias hay que rehacerlas a 396 x 528, como las demás. Se probó así, en una copia aparte, con todo publicado.
+- `herramientas/capas_carta3d.py` suma las zonas de las dos ramas.

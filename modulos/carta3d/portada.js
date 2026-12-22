@@ -98,7 +98,7 @@ const LUGARES = {
 
 class Portada extends Base {
   constructor(M, orden) {
-    super(M); const { esc, s, tl } = this; Object.assign(s, { vin: .42, brillo: .62, croma: .0010, viaje: 0 }); this.orden = orden; this.zona = () => []; this.destino = -1; this.va = 1e9; this.k = 0;
+    super(M); const { esc, s, tl } = this; Object.assign(s, { vin: .42, brillo: .62, croma: .0010, viaje: 0 }); this.orden = orden; this.zona = () => []; this.destino = -1; this.va = 1e9; this.k = 0; this.quieta = true; // no se dibuja hasta que cada isla tenga su lugar
     this.hasta = 15; for (const x of ['pointerdown', 'focusin']) addEventListener(x, () => { this.hasta = this.tA + 15; });
     G.uLuz.value.setRGB(0, 0, 0); this.luzC = [0, 0, 0]; this.flashC = [.055, .035, .11];
     this.fondo = new Fondo(F_CIELO, { uLu: { value: orden.map(() => new T.Vector4(0, -99, 0, 0)) }, uLuC: { value: orden.map(() => new T.Vector3) }, uF: { value: 0 }, uLuna: { value: new T.Vector3(-.098, .092, -1).normalize() } }); Object.assign(this.fondo.material, { transparent: false, depthTest: true }); this.fondo.renderOrder = 1; esc.add(this.fondo); // al final y solo donde no hay isla: es lo más caro de dibujar
@@ -149,7 +149,7 @@ export async function abrirPortada(lienzo, orden) {
   return {
     alCortarse(f) { v.alCortarse(() => { const g = E.fin; E.fin = null; f(); g?.(); }); },
     // dónde va cada lugar: centro del piso (x, y) y ancho en píxeles, y qué tan lejos está
-    zona(f) { E.zona = f; E.alMedir(); },
+    zona(f) { E.zona = f; E.alMedir(); E.quieta = false; },
     // qué tan encendido está cada lugar, de 0 a 1
     luces(l) { l.forEach((k, i) => { E.islas[i].meta = k; }); },
     // un haz de luz marca la próxima aventura (-1: ninguno)

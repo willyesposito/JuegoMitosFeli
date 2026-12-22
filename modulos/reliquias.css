@@ -1,0 +1,48 @@
+/* Las Reliquias: solo lo propio del módulo. Lo demás está en tema.css.
+   La cámara del tesoro la dibuja modulos/carta3d/reliquias.js. */
+
+:root { --luz: #ffcf6e; --tinte: 26, 15, 52; }
+
+/* El hueco de la reliquia: recibe el dedo, así que acá no se desplaza la página */
+.reliquia-escena { position: relative; z-index: 2; flex: 1; min-height: 150px; display: grid; place-items: center; touch-action: none; cursor: grab; user-select: none; -webkit-user-select: none; }
+.reliquia-escena:active { cursor: grabbing; }
+.reliquia-escena[data-estado="velada"] { touch-action: auto; cursor: default; }
+.con-lienzo #reliquia-imagen { visibility: hidden; }
+
+/* Sin 3D: la misma reliquia, quieta */
+#reliquia-imagen { position: absolute; inset: 0; margin: auto; max-width: 92%; max-height: 96%; pointer-events: none; transition: filter .5s; filter: drop-shadow(0 14px 22px rgba(0, 0, 0, .6)) drop-shadow(0 0 26px rgba(255, 200, 100, .35)); }
+[data-estado="piedra"] > #reliquia-imagen { transition-duration: .12s; filter: grayscale(calc(1 - var(--limpio, 0))) brightness(calc(.55 + var(--limpio, 0) * .45)) contrast(.8) drop-shadow(0 14px 22px rgba(0, 0, 0, .6)); }
+[data-estado="velada"] > #reliquia-imagen { filter: brightness(.05) drop-shadow(0 0 12px rgba(190, 150, 255, .75)); }
+.salta > #reliquia-imagen { filter: brightness(2.2) drop-shadow(0 0 40px #ffe9b0); }
+
+.reliquia-placa { position: relative; z-index: 2; flex: none; margin: 0 14px 6px; padding: 14px 18px 16px; text-align: center; }
+.reliquia-placa h2 { font: 800 1.35rem/1.2 var(--inscripcion); color: var(--oro); text-wrap: balance; }
+.reliquia-placa > p { margin-top: 3px; font: 400 1.1875rem/1.36 var(--lectura); text-wrap: pretty; }
+.reliquia-placa .progreso { max-width: 320px; margin: 12px auto 0; }
+.reliquia-accion { display: grid; justify-items: center; margin-top: 12px; }
+.progreso:not(.oculto) + .reliquia-accion { margin: 4px 0 -8px; }
+
+/* Los nichos de abajo: cada reliquia en su medallón */
+.nicho { position: relative; flex: none; width: 64px; height: 64px; border-radius: 50%; border: 2px solid transparent; transition: scale .14s; background: radial-gradient(circle at 50% 30%, #3a2c6e, #120b2c 75%) padding-box, linear-gradient(145deg, #a88a52, #54401f 50%, #927338) border-box; box-shadow: 0 3px 10px rgba(0, 0, 0, .5), inset 0 3px 10px rgba(0, 0, 0, .55); }
+.nicho img { position: absolute; inset: -4px; width: 68px; height: 68px; object-fit: contain; }
+.nicho:active { scale: .93; }
+.nicho--velada img { filter: brightness(0) drop-shadow(0 0 3px rgba(190, 160, 255, .85)); opacity: .8; }
+.nicho--piedra img { filter: grayscale(1) brightness(1.05) contrast(.75); }
+.nicho--piedra { animation: nicho-llama 2.4s ease-in-out infinite; }
+@keyframes nicho-llama { 50% { box-shadow: 0 3px 10px rgba(0, 0, 0, .5), inset 0 3px 10px rgba(0, 0, 0, .55), 0 0 16px 2px rgba(255, 205, 110, .55); } }
+.nicho.activo { background: radial-gradient(circle at 50% 30%, #6a4f22, #241742 78%) padding-box, var(--metal) border-box; box-shadow: 0 0 0 1.5px var(--oro-claro), 0 0 20px rgba(255, 200, 90, .5); }
+
+.hoja .relato, .hoja .porque p { white-space: pre-line; }
+/* en el ensayo la carta todavía no tiene este capítulo para ir a verlo */
+.en-ensayo .hoja-pie .boton--oro { display: none; }
+
+/* Pantallas apaisadas: la reliquia de un lado y su placa del otro */
+@media (orientation: landscape) and (max-height: 620px) {
+  .pantalla { max-width: 1100px; display: grid; grid-template: "barra barra" auto "escena guia" auto "escena placa" 1fr "catalogo catalogo" auto / 1fr 1fr; }
+  .barra { grid-area: barra; }
+  .guia { grid-area: guia; }
+  .reliquia-escena { grid-area: escena; min-height: 0; }
+  .reliquia-placa { grid-area: placa; align-self: center; }
+  .deslizador { grid-area: catalogo; }
+  .reliquia-placa > p { font-size: 1.0625rem; }
+}
