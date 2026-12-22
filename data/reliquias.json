@@ -6,14 +6,14 @@
     "personaje": "thor",
     "condicion": "ordena:mjolnir",
     "enigma": "Siempre vuelve a la mano que lo lanza. Los herreros se disculparon por un solo defecto.",
-    "estado": "borrador",
+    "estado": "publicado",
     "capitulo": {
       "id": "reliquia_mjolnir",
       "titulo": "El martillo del mango corto",
       "texto": "El enano Sindri trabajaba en la fragua y su hermano Brokk movía el fuelle. «No pares ni un segundo», le había dicho, «o se arruina todo». Loki, que había apostado en contra de ellos, no pensaba perder: se dice que la mosca que entró al taller era él.\n\nLa mosca le picó la mano, y Brokk siguió. Le picó el cuello, y siguió. Entonces le picó el párpado, y Brokk soltó el fuelle un instante para espantarla. Un instante nada más.\n\nDe la fragua salió Mjölnir. No se rompe nunca, no falla, vuelve siempre a la mano y se achica hasta entrar adentro de la ropa. Pero el mango quedó corto. Los dioses lo miraron, lo pesaron, discutieron, y decidieron que era el mejor de todos los tesoros, con defecto y todo.",
       "porque": "A los nórdicos les gustaba que el objeto más poderoso de Asgard tuviera una falla con historia. Se encontraron cientos de martillitos de plata que la gente usaba colgados del cuello, y casi todos tienen el mango cortito. No lo escondían: era la prueba de que alguien siguió trabajando aunque le picaran los ojos.",
       "fuente": "reliquia:mjolnir",
-      "estado": "borrador"
+      "estado": "publicado"
     }
   },
   {
@@ -23,14 +23,14 @@
     "personaje": "odin",
     "condicion": "ordena:pozo_mimir",
     "enigma": "Nunca erra. En la punta lleva grabadas letras que su dueño aprendió con mucho esfuerzo.",
-    "estado": "borrador",
+    "estado": "publicado",
     "capitulo": {
       "id": "reliquia_gungnir",
       "titulo": "La lanza que no sabe errar",
       "texto": "Gungnir la hicieron unos enanos, los hijos de Ivaldi, los mismos que tejieron el pelo de oro de Sif. Loki se la llevó a Odín como regalo y le explicó cómo funcionaba con una sola frase: esta lanza no erra nunca.\n\nPara un rey que se pasó la vida buscando saberlo todo, era un regalo raro. Con Gungnir no hacía falta puntería, ni fuerza, ni práctica. Había que estar completamente seguro antes de lanzarla, porque después no había manera de equivocarse, ni de arrepentirse.\n\nEn la punta tenía runas grabadas, las letras secretas del norte. Un poema antiguo cuenta los lugares donde se tallaban runas poderosas: en el escudo del sol, en la oreja de un caballo, en la garra del lobo, en el pico del águila. Y ahí, en la lista, está la punta de Gungnir.",
       "porque": "Los pueblos del norte usaban runas para escribir nombres en lanzas y espadas de verdad, y algunas todavía se leen. Creían que una palabra grabada le daba fuerza al objeto. Por eso el arma del dios más sabio no es la más grande ni la más pesada: es la que lleva algo escrito.",
       "fuente": "reliquia:gungnir",
-      "estado": "borrador"
+      "estado": "publicado"
     }
   },
   {
@@ -40,14 +40,14 @@
     "personaje": "ariadna",
     "condicion": "ordena:laberinto",
     "enigma": "No corta, no pega y no brilla. Y es lo único que sirve cuando entrar es fácil y salir es imposible.",
-    "estado": "borrador",
+    "estado": "publicado",
     "capitulo": {
       "id": "reliquia_hilo",
       "titulo": "El ovillo en la mano",
       "texto": "Todos en Creta conocían el laberinto por afuera. Ariadna había crecido al lado, y se hizo una pregunta que nadie se hacía. Los demás pensaban cómo vencer al Minotauro. Ella pensó cómo se sale.\n\nFue a preguntarle a Dédalo, que lo había construido. La respuesta era tan simple que daba risa: un ovillo de hilo. Atás una punta en la puerta, caminás, y el hilo se va desenrollando solo. No te dice por dónde ir. Te dice por dónde viniste, y con eso alcanza.\n\nAriadna le puso el ovillo en la mano a Teseo. Pesaba menos que una manzana. No era un arma ni un mapa, y ningún guardia lo hubiera mirado dos veces. Con eso, el lugar más difícil del mundo se convirtió en un camino de ida y vuelta.",
       "porque": "En inglés antiguo, a un ovillo le decían «clew». De esa palabra viene «clue», que quiere decir pista: cada vez que un detective sigue una, está agarrando el hilo de Ariadna. En español también decimos «perder el hilo» cuando nos perdemos en lo que veníamos pensando. Los griegos encontraron la mejor imagen para una idea: los problemas grandes se resuelven dejando marcas del camino.",
       "fuente": "reliquia:hilo_ariadna",
-      "estado": "borrador"
+      "estado": "publicado"
     }
   },
   {
@@ -57,14 +57,14 @@
     "personaje": "poseidon",
     "condicion": "ordena:atenas_olivo",
     "enigma": "Tiene tres puntas y dejó una marca en una roca de Atenas. Cuando sopla el viento del sur, ahí adentro se escucha el mar.",
-    "estado": "borrador",
+    "estado": "publicado",
     "capitulo": {
       "id": "reliquia_tridente",
       "titulo": "La marca en la roca",
       "texto": "El tridente nació bajo tierra, lejos del agua. Lo hicieron los Cíclopes, los primeros herreros, cuando Zeus los sacó del pozo donde estaban encerrados. Agradecidos, les regalaron a los tres hermanos lo mejor que sabían hacer: a Zeus el rayo, a Hades el casco, a Poseidón el tridente.\n\nCon él abría la tierra, hacía brotar manantiales y calmaba tormentas. Cuando compitió con Atenea por una ciudad, lo clavó en lo alto de la Acrópolis, y de la piedra salió agua de mar.\n\nPerdió el concurso, pero la marca quedó, y alrededor construyeron un templo. Más de quinientos años después, un viajero llamado Pausanias lo fue a ver y anotó dos cosas en su libro. Que en la roca estaba el dibujo de un tridente. Y que adentro había un pozo de agua salada donde, cuando soplaba el viento del sur, se escuchaban olas.",
       "porque": "Los atenienses eligieron a Atenea, y sin embargo no taparon la marca de Poseidón: le construyeron un templo alrededor y dejaron un agujero en el techo justo encima. Vivían del mar y sabían que no convenía olvidarse del que perdió. El tridente era además una herramienta real, la que usaban los pescadores para sacar atunes.",
       "fuente": "reliquia:tridente",
-      "estado": "borrador"
+      "estado": "publicado"
     }
   },
   {
@@ -74,14 +74,14 @@
     "personaje": "zeus",
     "condicion": "ordena:titanomaquia",
     "enigma": "Estuvo escondido bajo la tierra hasta que alguien liberó a quienes sabían hacerlo. Lo oís después de verlo.",
-    "estado": "borrador",
+    "estado": "publicado",
     "capitulo": {
       "id": "reliquia_rayo",
       "titulo": "Un regalo de agradecimiento",
       "texto": "Antes de Zeus, el rayo existía, pero estaba escondido adentro de la tierra. Los que sabían sacarlo eran tres hermanos Cíclopes, y sus nombres ya cuentan qué hacían: Brontes, el trueno; Estéropes, el relámpago; Arges, el resplandor. Nadie los escuchaba. Cronos les tenía miedo y los mantenía encerrados en el lugar más profundo que hay.\n\nLa guerra contra los titanes llevaba diez años empatada. Gea, la Tierra, le dio a Zeus un consejo: buscá aliados entre los que están encerrados. Zeus bajó y los soltó. No les pidió nada.\n\nEllos se acordaron del favor. Le dieron el trueno, el relámpago y el rayo, las tres cosas juntas. Con eso terminó la guerra. El arma más poderosa del mundo no la conquistó ni la robó: se la regalaron por haber sido justo con quienes todos habían olvidado.",
       "porque": "Un griego que veía una tormenta sabía qué estaba mirando: primero Estéropes, después Brontes. Ponerles nombre a las partes de un rayo era una forma de observarlo con cuidado. Y Hesíodo agrega una idea política: Zeus llega a rey porque suma a los que Cronos había dejado afuera. Gobernar, para él, empieza por saber agradecer y saber incluir.",
       "fuente": "reliquia:rayo",
-      "estado": "borrador"
+      "estado": "publicado"
     }
   },
   {
@@ -91,14 +91,14 @@
     "personaje": "hermes",
     "condicion": "ordena:robo_ganado",
     "enigma": "El primer par fue de ramas y servía para borrar huellas. El segundo fue de oro y ya no dejaba ninguna.",
-    "estado": "borrador",
+    "estado": "publicado",
     "capitulo": {
       "id": "reliquia_sandalias",
       "titulo": "El primer par de sandalias",
       "texto": "Hermes nació a la mañana y a la noche ya estaba robando vacas. Eran de su hermano Apolo, cincuenta, y las huellas iban a delatarlo. Entonces, con un día de vida, inventó dos trucos. A las vacas las hizo caminar para atrás, así las marcas apuntaban al lado contrario. Y para él trenzó unas sandalias con ramas de mirto y de tamarisco, con hojas y todo.\n\nCuando Apolo vio el suelo, no entendió nada. Las vacas parecían haber salido de donde tendrían que haber entrado. Y al lado había unas marcas que no eran de hombre, ni de mujer, ni de lobo, ni de oso.\n\nCuando los hermanos hicieron las paces, Hermes pasó a ser el mensajero de los dioses, y cambió las ramas por oro. Las sandalias nuevas lo llevan sobre el mar y la tierra a la velocidad del viento. Ya no necesita borrar sus huellas: no pisa el suelo.",
       "porque": "Hermes es el dios de los viajeros, los comerciantes y también de los pícaros, y sus sandalias cuentan cómo un mismo talento puede usarse distinto. La cabeza que inventó un truco para esconderse es la misma que después lleva los mensajes de todos. A los griegos no les daba vergüenza que un dios hubiera empezado mal: les interesaba en qué se había convertido.",
       "fuente": "reliquia:sandalias",
-      "estado": "borrador"
+      "estado": "publicado"
     }
   },
   {
@@ -108,14 +108,14 @@
     "personaje": "atenea",
     "condicion": "ordena:areopago",
     "enigma": "Tiene cien flecos de oro y una cara que asusta. Viene de una prenda que usaban mujeres de otro continente.",
-    "estado": "borrador",
+    "estado": "publicado",
     "capitulo": {
       "id": "reliquia_egida",
       "titulo": "La prenda de los cien flecos",
       "texto": "Cuando Atenea se prepara para una batalla deja en el piso el vestido que ella misma bordó y se pone la égida sobre los hombros. Homero la describe como si la hubiera visto. Tiene cien flecos de oro trenzado, y cada uno vale lo que cien bueyes. En el centro lleva la cara de la Gorgona, para que cualquiera que quiera atacar lo piense dos veces.\n\nLo curioso es que no es un arma. No corta ni golpea. Atenea la sacude, y los que venían corriendo a pelear sienten de golpe que tienen algo que hacer en otro lado. Muchas batallas se terminaban así, antes de empezar.\n\nTambién la prestaba. Cuando quería proteger a alguien, le ponía la égida encima de los hombros, como quien abriga a un amigo.",
       "porque": "El historiador Heródoto viajó al norte de África y vio mujeres con capas de cuero de cabra, teñidas de rojo y llenas de flecos. Se dio cuenta de que eran iguales a la égida, y que hasta el nombre se parecía: «aix» quiere decir cabra. Pensó que los griegos la habían copiado. Todavía hoy decimos que algo está «bajo la égida» de alguien cuando está bajo su protección.",
       "fuente": "reliquia:egida",
-      "estado": "borrador"
+      "estado": "publicado"
     }
   },
   {
@@ -125,14 +125,14 @@
     "personaje": "odiseo",
     "condicion": "mapa:odisea",
     "enigma": "Esperó veinte años colgado de un clavo. Cuando por fin lo tensaron, cantó como una golondrina.",
-    "estado": "borrador",
+    "estado": "publicado",
     "capitulo": {
       "id": "reliquia_arco",
       "titulo": "El arco que cantó",
       "texto": "Era un regalo de un amigo. Odiseo lo quería tanto que no se lo llevó a Troya: lo dejó en Ítaca, guardado en su estuche, colgado de un clavo. Ahí esperó veinte años.\n\nPenélope lo bajó cuando ya no pudo demorar más a los pretendientes. Propuso una prueba: se casaría con quien tensara ese arco y pasara una flecha por el hueco de doce hachas en fila. Uno por uno lo intentaron. Lo calentaron al fuego, le pusieron grasa. No se dobló.\n\nUn mendigo pidió probar, y se rieron. Él lo dio vuelta despacio, mirando si las polillas lo habían comido. Después le puso la cuerda con la misma facilidad con que un músico cambia la cuerda de su lira. La probó con un dedo, y el arco cantó como una golondrina. La flecha pasó por las doce hachas. Odiseo había vuelto a casa.",
       "porque": "El arco funciona como una cerradura, y las manos de Odiseo son la llave. Podía cambiarse la ropa y la cara, pero no lo que sabía hacer. Homero compara al arquero con un músico a propósito: hay cosas que se aprenden con tanta paciencia que pasan a ser parte de uno, y nadie te las puede sacar ni copiar.",
       "fuente": "reliquia:arco_odiseo",
-      "estado": "borrador"
+      "estado": "publicado"
     }
   },
   {
@@ -142,14 +142,14 @@
     "personaje": "jason",
     "condicion": "mapa:argonautas",
     "enigma": "Colgaba de un roble y parecía una nube al amanecer. Hay lugares donde la gente lo fabricaba en el río.",
-    "estado": "borrador",
+    "estado": "publicado",
     "capitulo": {
       "id": "reliquia_vellocino",
       "titulo": "Una nube colgada de un árbol",
       "texto": "Después de los toros, los guerreros y el dragón que nunca dormía, Jasón por fin lo vio. Colgaba de un roble enorme, y en la oscuridad del bosque parecía una nube cuando el sol recién sale y la tiñe de rojo.\n\nMientras Medea mantenía dormido al dragón, lo descolgó. Era grande como el cuero de un buey y pesaba, cargado de lana de oro. A cada paso, la luz del vellocino iba iluminando el suelo delante de sus pies. El poeta dice que Jasón estaba contento como una chica que juega a atrapar la luz de la luna en su vestido. Se lo ponía en un hombro, lo doblaba, lo tocaba otra vez para estar seguro.\n\nAl amanecer llegó al Argo. Todos se quedaron mirando, y todos quisieron tocarlo. Jasón les dijo que no, lo tapó con una manta nueva y les pidió que remaran.",
       "porque": "El geógrafo Estrabón averiguó algo sobre la Cólquide, que hoy es Georgia. Los ríos de esas montañas arrastraban polvo de oro, y la gente ponía cueros de oveja en el agua para juntarlo: las pepitas se enganchaban en la lana. Él creía que de ahí salía el mito. Un cuero lleno de oro existió de verdad, y alguien que lo vio brillar empezó a contar.",
       "fuente": "reliquia:vellocino",
-      "estado": "borrador"
+      "estado": "publicado"
     }
   },
   {
@@ -159,14 +159,14 @@
     "personaje": "perseo",
     "condicion": "cielo:perseo",
     "enigma": "Con él se puede mirar lo que no se puede mirar.",
-    "estado": "borrador",
+    "estado": "publicado",
     "capitulo": {
       "id": "reliquia_escudo",
       "titulo": "Mirar de costado",
       "texto": "Las Gorgonas dormían. Perseo se acercó caminando para atrás, con los ojos clavados en su escudo. Era de bronce, tan pulido que mostraba el mundo entero dado vuelta: las rocas, el cielo, y ahí en el medio, chiquita, la cara que nadie podía ver.\n\nEn el metal, Medusa no era peligrosa. Era un reflejo. Perseo guió cada paso con esa imagen, mientras Atenea le sostenía la mano para que no temblara. En ningún momento giró la cabeza, y así cumplió la misión que parecía imposible.\n\nDespués hizo algo que pocos héroes hacen: devolvió todo. Las sandalias, la bolsa y el casco no eran suyos, y se los entregó a Hermes para que los llevara de vuelta a sus dueñas. Lo que se quedó fue lo que había aprendido: hay cosas que se enfrentan mejor de costado.",
       "porque": "Los espejos griegos eran así, de bronce pulido, y había que frotarlos seguido porque se opacaban. El mito usa ese objeto de todos los días para una idea muy fina: cuando algo te paraliza, a veces hace falta un reflejo para poder mirarlo. Los cuentos hacen exactamente eso. Nos dejan ver el miedo en un escudo, a una distancia segura.",
       "fuente": "reliquia:escudo_espejo",
-      "estado": "borrador"
+      "estado": "publicado"
     }
   },
   {
@@ -176,14 +176,14 @@
     "personaje": "orfeo",
     "condicion": "ordena:inframundo",
     "enigma": "Fue de un dios bebé, después de un dios músico y después de un hombre. Hoy se la ve en las noches despejadas.",
-    "estado": "borrador",
+    "estado": "publicado",
     "capitulo": {
       "id": "reliquia_lira",
       "titulo": "La lira que cambió de manos",
       "texto": "La primera lira la hizo Hermes con el caparazón de una tortuga. Se la dio a Apolo para que lo perdonara. Y Apolo, que era el mejor músico de los dioses, un día escuchó tocar a un hombre y se la regaló. Era Orfeo.\n\nCuentan que él le agregó cuerdas hasta llegar a nueve, una por cada musa, porque su mamá era una de ellas. Con esa lira caminaban los árboles, se quedaban quietos los ríos y lloró, por única vez, el rey del mundo subterráneo.\n\nCuando Orfeo ya no estuvo, nadie se animó a tocarla. Las musas le pidieron a Zeus que no se perdiera, y él la puso en el cielo. Es una constelación chiquita, y tiene una de las estrellas más brillantes de todas: Vega.",
       "porque": "Los griegos ponían en el cielo lo que no querían olvidar. Eligieron la lira, el instrumento, y no a Orfeo: el músico se va, la música queda. Vega está tan cerca y brilla tanto que fue una de las primeras estrellas a las que se les sacó una foto, en 1850. Desde Argentina se la busca en invierno, bien bajita, mirando hacia el norte.",
       "fuente": "reliquia:lira",
-      "estado": "borrador"
+      "estado": "publicado"
     }
   },
   {
@@ -193,14 +193,14 @@
     "personaje": "hades",
     "condicion": "ordena:orfeo",
     "enigma": "Es el objeto más prestado del Olimpo. Cuando alguien lo usa, no hay quien lo cuente.",
-    "estado": "borrador",
+    "estado": "publicado",
     "capitulo": {
       "id": "reliquia_casco",
       "titulo": "El casco más prestado",
       "texto": "Los Cíclopes le dieron a Zeus un arma que se ve desde todos lados. A Hades le dieron lo contrario: un casco que hace que no te vea nadie. Quien se lo pone queda envuelto en una oscuridad como la de la noche.\n\nHades casi no lo usaba. En su reino nadie lo molestaba. Pero lo prestaba, y ahí está lo interesante. Hermes lo llevó puesto en la batalla contra los gigantes. Atenea se lo puso para subirse a un carro en Troya, y así ni Ares, el dios de la guerra, supo de dónde venía el golpe. Perseo lo usó para escapar cuando las hermanas de Medusa salieron a perseguirlo.\n\nTodos volvieron contando sus hazañas. Casi ninguno mencionó de quién era el casco. A Hades no le importó: siempre se lo devolvieron.",
       "porque": "Los griegos escuchaban en el nombre de Hades la palabra «invisible», así que el casco es casi su nombre convertido en objeto. Y le queda bien: es el hermano que no se ve, el que no está en las fiestas del Olimpo ni en los grandes desfiles. El mito muestra que se puede ser importantísimo para una historia sin aparecer en la foto.",
       "fuente": "reliquia:casco",
-      "estado": "borrador"
+      "estado": "publicado"
     }
   },
   {
@@ -210,14 +210,14 @@
     "personaje": "fenrir",
     "condicion": "ordena:fenrir_paradoja",
     "enigma": "Es suave como una cinta de seda. Está hecha con seis cosas que no existen, y por eso ya no existen.",
-    "estado": "borrador",
+    "estado": "publicado",
     "capitulo": {
       "id": "reliquia_gleipnir",
       "titulo": "Seis cosas que no existen",
       "texto": "Dos veces los dioses trajeron cadenas de hierro, cada una más gruesa que la anterior, y dos veces Fenrir las hizo volar en pedazos. Entonces mandaron un mensajero a los enanos del mundo subterráneo. Los enanos no usaron hierro. Pidieron seis ingredientes.\n\nEl ruido de los pasos de un gato. La barba de una mujer. Las raíces de una montaña. Los tendones de un oso. El aliento de un pez. La saliva de un pájaro.\n\nEl resultado parecía un moño. Fenrir lo miró con desconfianza, y tenía razón: si algo tan finito hacía falta con él, era porque tenía trampa. Cuanto más tiraba, más dura se ponía. El que cuenta la historia agrega, muy serio, la prueba de que es verdad: fijate que los gatos no hacen ruido al caminar, y que las montañas no tienen raíces. Se gastaron todas en la cinta.",
       "porque": "Es una broma y es una idea profunda a la vez. Lo que una cadena no puede, lo puede algo que no se entiende. Los nórdicos sabían que las cosas más fuertes suelen no verse: una promesa, una regla, la confianza. Por eso la historia duele un poco. A Fenrir no lo venció el hierro, lo venció algo hecho con un engaño.",
       "fuente": "reliquia:gleipnir",
-      "estado": "borrador"
+      "estado": "publicado"
     }
   },
   {
@@ -227,14 +227,14 @@
     "personaje": "heracles",
     "condicion": "cielo:leo",
     "enigma": "Ningún cuchillo la corta. Solo una cosa en el mundo pudo hacerlo, y la tenía puesta su primer dueño.",
-    "estado": "borrador",
+    "estado": "publicado",
     "capitulo": {
       "id": "reliquia_piel",
       "titulo": "La única herramienta que servía",
       "texto": "Heracles ya había vencido al león de Nemea y tenía un problema que nadie había previsto. Quería llevarse la piel, y la piel no se podía cortar. Probó con el cuchillo de hierro. Probó con piedras afiladas. Nada le hacía ni un rasguño, y era lógico: por eso el león había sido invencible.\n\nSe sentó a pensar. Algún dios, cuenta él mismo, le puso la idea en la cabeza. ¿Qué cosa en el mundo era tan dura como esa piel? Miró las patas del león. Las garras.\n\nCon ellas cortó lo que ningún metal había podido cortar, y se la puso encima, con la cabeza del león como casco. Cuando volvió con eso puesto, el rey Euristeo se asustó tanto que mandó hacer una vasija enorme de bronce para esconderse adentro, y desde ese día le mandó los trabajos por mensajero.",
       "porque": "Todos recuerdan a Heracles por la fuerza, y el primer trabajo termina con una idea. La solución estaba adentro del problema. Los artistas griegos lo dibujaban siempre con esa piel, y por eso lo reconocemos en miles de vasijas: contaba quién era sin escribir su nombre. Es quizá el primer héroe con un traje propio.",
       "fuente": "reliquia:piel_leon",
-      "estado": "borrador"
+      "estado": "publicado"
     }
   }
 ]

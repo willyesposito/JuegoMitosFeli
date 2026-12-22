@@ -116,6 +116,7 @@ button.carta:active { scale: .965; }
 .capitulo summary .icono-ui { width: 27px; height: 27px; color: var(--oro); }
 .capitulo summary .icono-ui:last-child { width: 22px; height: 22px; transition: rotate .25s; }
 .capitulo[open] summary .icono-ui:last-child { rotate: 180deg; }
+.capitulo .relato { white-space: pre-line; }
 .capitulo .relato, .capitulo .porque, .capitulo .lectura, .capitulo > .lectura-hecha, .capitulo > .lectura-releer { margin-inline: 18px; }
 .capitulo > :last-child:not(summary) { margin-bottom: 20px; }
 .capitulo-velado { text-decoration: none; background: rgba(var(--tinte), .82); align-items: center; }
