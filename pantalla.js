@@ -9,6 +9,12 @@
    llenarCatalogo(fila, fichas)    pone los botones y deja a la vista el elegido
    Reemplazan a alert, confirm y prompt, que muestran la ventana del navegador. */
 
+/* Un equipo que ya se vio lento arranca sin los adornos que cuestan (ver Ritmo, en modulos/carta3d/motor.js). */
+try {
+  const e = JSON.parse(localStorage.getItem("mitos-equipo"));
+  if (e?.liviano || e?.plano) document.documentElement.classList.add("equipo-lento");
+} catch { /* sin memoria: arranca completo */ }
+
 /* En el HTML un ícono se escribe <i data-icono="volver"></i> y acá se dibuja. */
 document.querySelectorAll("[data-icono]").forEach(i => { i.outerHTML = iconoUI(i.dataset.icono, i.className); });
 

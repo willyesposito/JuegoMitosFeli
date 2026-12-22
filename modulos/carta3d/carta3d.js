@@ -5,8 +5,8 @@
    con el 3D o falta un archivo, rechaza la promesa antes de mostrar nada y el
    módulo que llamó usa su versión anterior.
    Reglas y límites: Documentacion/direccion_visual_juego.md. */
-import { Motor } from './motor.js';
-import { cargarComun, puede } from './base.js';
+import { Motor, Ritmo, EQUIPO } from './motor.js';
+import { cargarComun, puede, aliviaHumo } from './base.js';
 import { Carta, suelta } from './carta.js';
 import Apertura from './apertura.js';
 import Convierte from './convierte.js';
@@ -15,7 +15,8 @@ const FASES = ['p1', 'p2', 'no', 'sil'];
 const TIPO_METAL = { dorado: 'oro', plateado: 'plata' };
 const mezclar = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [a[i], a[j]] = [a[j], a[i]]; } return a; };
 
-let M, raiz, lienzo, $, ap, cv = {}, actual = null, carta = null, t = 0, antes = 0, corre = 0, cuadros = [], baja = null, juego = null;
+const ritmo = new Ritmo;
+let M, raiz, lienzo, $, ap, cv = {}, actual = null, carta = null, t = 0, corre = 0, baja = null, juego = null;
 
 /* ---------- Preparación ----------
    Los botones y las letras son los de tema.css; los íconos, de iconos-ui.js. */
@@ -50,7 +51,7 @@ async function entra(p, metal, elige) {
   armar(); const [c] = await Promise.all([Carta.crea(p, metal), cargarComun()]);
   const vieja = carta; carta = c; const nueva = elige(c); actual = nueva.escena; if (vieja && vieja.idp !== c.idp) suelta(vieja);
   raiz.hidden = false; raiz.setAttribute('aria-label', nueva.titulo); document.body.classList.add('c3d-abierto'); $('fin').classList.remove('c3d-ve'); $('panel').classList.add('c3d-fuera'); $('volver').hidden = true;
-  M.reducido = matchMedia('(prefers-reduced-motion: reduce)').matches; t = 0; antes = 0; cuadros = [];
+  M.reducido = matchMedia('(prefers-reduced-motion: reduce)').matches; t = 0; ritmo.reinicia();
   return new Promise((ok, falla) => {
     juego = { p, ok, falla, listo: false, estallo: false, dichas: 0, vistas: new Set, foco: document.activeElement, ...nueva };
     try { nueva.arma?.(); medir(); M.r.setRenderTarget(M.rt); actual.avanza(0); M.r.compile(actual.esc, M.cam); } catch (e) { reinicia(); falla(e); return; }
@@ -96,7 +97,7 @@ function zonas() {
   actual.zonaF = ancho ? caja(.33, arriba, H - 28, W * .42) : caja(.5, arriba + 10, H - Math.max(146, $('fin').offsetHeight + 24), W * .74);
   if (juego.nombres) actual.zonaM = ancho ? caja(.27, arriba, H - 24, W * .40) : caja(.5, arriba + 6, Math.max(240, H - $('panel').offsetHeight - 14), W * .70); else if (actual === ap) ap.zonaM = actual.zonaF;
 }
-function medir() { M.medida(innerWidth, innerHeight, devicePixelRatio || 1); zonas(); }
+function medir() { M.medida(innerWidth, innerHeight, devicePixelRatio || 1); if (M.liviano) aliviaHumo(actual.esc); zonas(); }
 
 function dice(f) {
   const L = $('pistas'), pon = x => { const li = document.createElement('li'); li.className = 'c3d-nueva'; li.textContent = x; L.append(li); };
@@ -131,11 +132,9 @@ function cuadro(dt) {
   M.mueve(dt, t); actual.avanza(t); M.dibuja(actual.esc);
 }
 function bucle(ms) {
-  if (!juego) return; corre = requestAnimationFrame(bucle); if (document.hidden) { antes = 0; return; }
-  const dt = antes ? Math.min((ms - antes) / 1000, .05) : 0; if (antes) mide(ms - antes); antes = ms; cuadro(dt);
+  if (!juego) return; corre = requestAnimationFrame(bucle); if (document.hidden) { ritmo.reinicia(); return; }
+  const d = ritmo.toca(ms); if (d < 0) return; if (M.cambios !== EQUIPO.cambios) medir(); cuadro(Math.min(d / 1000, .05));
 }
-// si no llega a la fluidez mínima, baja la resolución antes que los cuadros
-function mide(d) { if (d > 250) return; cuadros.push(d); if (cuadros.length < 50) return; const m = cuadros.sort((a, b) => a - b)[25]; cuadros = []; if (m > 19 && M.calidad > .5) { M.calidad *= .82; medir(); } }
 
 // para mirar un instante exacto en las pruebas de herramientas/
 export const prueba = { cuadro(x, dt = 0) { cancelAnimationFrame(corre); if (actual === ap) ap.salta = true; t = x; cuadro(dt); actual.avanza(x); M.dibuja(actual.esc); return lienzo.toDataURL('image/jpeg', .9); }, ev: () => ap.ev, motor: () => M };

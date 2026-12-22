@@ -3,6 +3,57 @@ import * as T from '../../lib/three.module.min.js';
 T.ColorManagement.enabled = false;
 export { T };
 
+/* Lo que rinde este equipo. Todos arrancan con la calidad completa y solo el que
+   no llega baja, de a poco: primero la resolución, después el modo liviano
+   (30 cuadros, fondo aparte y más chico, menos humo) y, si ni así alcanza, las
+   imágenes fijas. Se recuerda en el dispositivo, fuera de la partida, y cada día
+   prueba un escalón más arriba, para que una lentitud pasajera no deje marca. */
+const CLAVE = 'mitos-equipo', PISO = .45;
+export const EQUIPO = { calidad: 1, liviano: false, plano: false, cambios: 0 };
+let tope = 0; try { tope = +sessionStorage.getItem(CLAVE) || 0; } catch { /* sin memoria */ }
+const hoy = () => new Date().toLocaleDateString('sv');
+try {
+  const g = JSON.parse(localStorage.getItem(CLAVE)) ?? {};
+  if (g.fijo) Object.assign(EQUIPO, g); // para las pruebas: no se ajusta solo
+  else if (g.liviano || g.calidad < 1) {
+    const mismo = g.dia === hoy(); EQUIPO.calidad = Math.min(1, Math.max(PISO, mismo ? g.calidad : g.calidad / .82)); EQUIPO.liviano = !!g.liviano && (mismo || g.calidad < .7); EQUIPO.plano = !!g.plano && mismo;
+  }
+} catch { /* sin memoria: arranca completo */ }
+const marca = () => document.documentElement.classList.toggle('equipo-lento', EQUIPO.liviano || EQUIPO.plano); marca();
+function recuerda() { EQUIPO.cambios++; marca(); try { localStorage.setItem(CLAVE, JSON.stringify({ calidad: EQUIPO.calidad, liviano: EQUIPO.liviano, plano: EQUIPO.plano, dia: hoy() })); } catch { /* sigue sin recordar */ } }
+
+/* Decide en qué cuadros se dibuja y mide si el equipo llega. Lo usan los dos
+   bucles: el de las escenas vivas y el de la apertura de cartas. */
+export class Ritmo {
+  constructor() { this.n = 0; this.reinicia(); }
+  reinicia() { this.antes = 0; this.d = []; this.suma = 0; this.salta = 4; }
+  // milisegundos desde el dibujo anterior, o -1 si este cuadro no se dibuja
+  toca(ms, activa = true) {
+    const L = EQUIPO.liviano, ideal = L ? (activa ? 33.4 : 50) : activa ? 16.7 : 33.4; if (ideal !== this.ideal) { this.ideal = ideal; this.reinicia(); }
+    const d = this.antes ? ms - this.antes : 0; if (L ? d && d < ideal - 6 : !activa && this.n++ % 2) return -1;
+    this.antes = ms; if (d) this.mide(d); return d;
+  }
+  mide(d) {
+    if (d > 3000) return; if (this.salta > 0) { this.salta--; return; } // los primeros cuadros cargan cosas
+    this.d.push(d); this.suma += d; if (this.d.length < 50 && (this.suma < 1500 || this.d.length < 5)) return;
+    const m = this.d.sort((a, b) => a - b)[this.d.length >> 1], falta = m / this.ideal; this.d = []; this.suma = 0; this.salta = 4; this.decide(falta);
+  }
+  decide(falta) {
+    const E = EQUIPO, p = this.prueba; this.prueba = null; if (E.fijo || falta <= Math.max(1.14, tope)) return;
+    // hay teléfonos que con poca batería se clavan en 30 cuadros: si bajar dos veces no cambia nada, se devuelve la calidad
+    if (!E.liviano && p && falta > p.falta * .92) {
+      if (p.n < 2) { E.calidad *= .75; E.cambios++; this.prueba = { ...p, n: 2 }; } else { E.calidad = p.calidad; E.cambios++; tope = p.falta * 1.1; try { sessionStorage.setItem(CLAVE, tope); } catch { /* vale por esta pantalla */ } }
+      return;
+    }
+    const k = Math.min(.88, Math.max(.5, 1 / Math.sqrt(falta))), antes = E.calidad;
+    if (!E.liviano) {
+      if (falta > 2.4 || antes * k < .55) { E.liviano = true; E.calidad = Math.min(antes, .7); recuerda(); }
+      else { E.calidad *= k; E.cambios++; this.prueba = { falta, calidad: antes, n: 1 }; }
+    } else if (antes > PISO) { E.calidad = Math.max(PISO, antes * k); recuerda(); }
+    else if (falta > 1.6) { E.plano = true; recuerda(); }
+  }
+}
+
 export const G = { uT: { value: 0 }, uN: { value: null }, uLuz: { value: new T.Color(1, .8, .5) }, uLuzDir: { value: new T.Vector3(0, -.6, .8).normalize() }, uLuzK: { value: 0 } };
 
 export const RUIDO = /* glsl */`
@@ -13,7 +64,7 @@ float hash(vec2 p){p=fract(p*vec2(123.34,456.21));p+=dot(p,p+45.32);return fract
 `;
 
 const cargador = new T.TextureLoader(), RAIZ = new URL('../../', import.meta.url).href;
-export function textura(ruta, { rep = false, mips = true, aniso = 4 } = {}) {
+export function textura(ruta, { rep = false, mips = true, aniso = EQUIPO.liviano ? 1 : 4 } = {}) {
   return cargador.loadAsync(RAIZ + ruta).then(t => {
     t.colorSpace = T.NoColorSpace;
     if (rep) t.wrapS = t.wrapT = T.RepeatWrapping;
@@ -39,7 +90,6 @@ export class Motor {
     this.r.outputColorSpace = T.LinearSRGBColorSpace;
     this.r.autoClear = true;
     this.cam = new T.PerspectiveCamera(32, 1, .1, 60);
-    this.calidad = 1;
     this.puntero = { x: 0, y: 0, activo: false };
     this.incl = { x: 0, y: 0, vx: 0, vy: 0 };
     this.quad = new T.Mesh(new T.PlaneGeometry(2, 2), null);
@@ -49,6 +99,7 @@ export class Motor {
     this._materiales();
     this.reducido = matchMedia('(prefers-reduced-motion: reduce)').matches;
   }
+  get liviano() { return EQUIPO.liviano; }
   _materiales() {
     const m = (frag, u) => new T.ShaderMaterial({ vertexShader: VERT_PLENO, fragmentShader: frag, uniforms: u, depthTest: false, depthWrite: false });
     this.mBaja = m(`varying vec2 vUv;uniform sampler2D t;uniform vec2 px;uniform float umbral;
@@ -62,33 +113,41 @@ export class Motor {
       void main(){vec3 a=s(vec2(0.))*4.;a+=(s(vec2(-1.,0.))+s(vec2(1.,0.))+s(vec2(0.,-1.))+s(vec2(0.,1.)))*2.;
       a+=s(vec2(-1.,-1.))+s(vec2(1.,-1.))+s(vec2(-1.,1.))+s(vec2(1.,1.));gl_FragColor=vec4(texture2D(t2,vUv).rgb+a/16.*k,1.);}`,
       { t: { value: null }, t2: { value: null }, px: { value: new T.Vector2 }, k: { value: 1 } });
-    this.mFin = m(RUIDO + `varying vec2 vUv;uniform sampler2D t,tb;uniform float asp,brillo,croma,zoom,expo,vin,calor;uniform vec4 onda;uniform vec4 flash;uniform vec2 foco;
+    const fin = `varying vec2 vUv;uniform sampler2D t,tb;uniform float asp,brillo,croma,zoom,expo,vin,calor;uniform vec4 onda;uniform vec4 flash;uniform vec2 foco;
       vec3 lee(vec2 u){return texture2D(t,u).rgb;}
       void main(){vec2 u=vUv;vec2 q=(u-onda.xy)*vec2(asp,1.);float l=length(q);
       if(onda.w>0.){float b=(l-onda.z)*9.;u-=normalize(q+1e-5)/vec2(asp,1.)*exp(-b*b)*onda.w*b;}
       if(calor>0.){vec2 n=vec2(fb(u*vec2(1.6,1.)+vec2(0.,-uT*.25)),fb(u*vec2(1.6,1.)+vec2(.5,-uT*.22)))-.5;u+=n*calor*smoothstep(1.,.1,u.y);}
       vec2 d=u-.5;vec3 c;float ca=croma*dot(d,d)*4.+croma*.25;
+      #ifdef LIVIANO
+      c=lee(u);
+      #else
       c=vec3(lee(u+d*ca).r,lee(u).g,lee(u-d*ca).b);
+      #endif
       if(zoom>0.){vec3 s=vec3(0.);float j=hash(gl_FragCoord.xy*.013);for(int i=0;i<10;i++){float k=(float(i)+j)/10.;s+=min(lee(mix(u,foco,k*zoom)),vec3(4.));}c=mix(c,s/10.,.75);}
       c+=texture2D(tb,u).rgb*brillo*.22;c*=expo;c=mix(c,flash.rgb,flash.a);
       float vv=1.-vin*smoothstep(.25,.95,length(d*vec2(min(asp*1.25,1.),1.)*1.25));c*=vv;
       vec3 x=max(c-.78,0.);c=min(c,.78)+.22*(1.-exp(-x/.22*.55));
       float m=max(x.r,max(x.g,x.b));c=mix(c,vec3(1.),smoothstep(1.2,7.,m)*.85);
-      c+=(hash(gl_FragCoord.xy*.0071+fract(uT*7.))-.5)*.022;gl_FragColor=vec4(c,1.);}`,
-      { t: { value: null }, tb: { value: null }, asp: { value: 1 }, brillo: { value: .55 }, croma: { value: .004 }, zoom: { value: 0 }, expo: { value: 1 }, vin: { value: .55 }, calor: { value: 0 }, onda: { value: new T.Vector4(.5, .5, 0, 0) }, flash: { value: new T.Vector4(1, 1, 1, 0) }, foco: { value: new T.Vector2(.5, .55) }, uN: G.uN, uT: G.uT });
+      c+=(hash(gl_FragCoord.xy*.0071+fract(uT*7.))-.5)*.022;gl_FragColor=vec4(c,1.);}`;
+    this.mFin = m(RUIDO + fin, { t: { value: null }, tb: { value: null }, asp: { value: 1 }, brillo: { value: .55 }, croma: { value: .004 }, zoom: { value: 0 }, expo: { value: 1 }, vin: { value: .55 }, calor: { value: 0 }, onda: { value: new T.Vector4(.5, .5, 0, 0) }, flash: { value: new T.Vector4(1, 1, 1, 0) }, foco: { value: new T.Vector2(.5, .55) }, uN: G.uN, uT: G.uT });
+    this.mFinL = m('#define LIVIANO\n' + RUIDO + fin, this.mFin.uniforms);
+    // el fondo del modo liviano: se dibuja aparte y acá se estira
+    this.mCopia = new T.ShaderMaterial({ vertexShader: `varying vec2 vUv;void main(){vUv=position.xy*.5+.5;gl_Position=vec4(position.xy,1.,1.);}`, fragmentShader: `varying vec2 vUv;uniform sampler2D t;void main(){gl_FragColor=vec4(texture2D(t,vUv).rgb,1.);}`, uniforms: { t: { value: null } }, blending: T.NoBlending, depthWrite: false });
   }
   medida(w, h, dpr) {
     this.w = w; this.h = h;
-    const p = Math.min(dpr, 2) * this.calidad;
+    const L = this.liviano, p = Math.min(dpr, 2) * EQUIPO.calidad; this.cambios = EQUIPO.cambios;
     this.r.setPixelRatio(p); this.r.setSize(w, h, false);
     const W = Math.round(w * p), H = Math.round(h * p);
     this.W = W; this.H = H;
-    this.rt?.dispose(); this.niveles?.forEach(n => { n.a.dispose(); n.b.dispose(); });
+    this.rt?.dispose(); this.rtF?.dispose(); this.rtF = null; this.niveles?.forEach(n => { n.a.dispose(); n.b.dispose(); });
     const op = { type: T.HalfFloatType, format: T.RGBAFormat, depthBuffer: false, minFilter: T.LinearFilter, magFilter: T.LinearFilter };
-    this.rt = new T.WebGLRenderTarget(W, H, { ...op, depthBuffer: true, samples: p >= 1.9 ? 2 : 4 });
+    this.rt = new T.WebGLRenderTarget(W, H, { ...op, depthBuffer: true, samples: L ? 0 : p >= 1.9 ? 2 : 4 });
+    if (L) this.rtF = new T.WebGLRenderTarget(2, 2, { ...op, depthBuffer: true });
     this.niveles = [];
-    let a = W, b = H;
-    for (let i = 0; i < 6; i++) { a = Math.max(2, a >> 1); b = Math.max(2, b >> 1); this.niveles.push({ a: new T.WebGLRenderTarget(a, b, op), b: new T.WebGLRenderTarget(a, b, op) }); }
+    let a = L ? W >> 1 : W, b = L ? H >> 1 : H;
+    for (let i = 0; i < (L ? 5 : 6); i++) { a = Math.max(2, a >> 1); b = Math.max(2, b >> 1); this.niveles.push({ a: new T.WebGLRenderTarget(a, b, op), b: new T.WebGLRenderTarget(a, b, op) }); }
     this.cam.aspect = w / h;
     this.vertical = w / h < .9;
     // la carta (2,1 × 2,8) ocupa el 68% del ancho en vertical y el 58% del alto en apaisado
@@ -101,7 +160,7 @@ export class Motor {
   _pasa(mat, destino) { this.quad.material = mat; this.r.setRenderTarget(destino); this.r.render(this.escQuad, this.camQuad); }
   dibuja(escena) {
     const r = this.r;
-    r.setRenderTarget(this.rt); r.render(escena, this.cam);
+    if (this.rtF) this._conFondoAparte(escena); else { r.setRenderTarget(this.rt); r.render(escena, this.cam); }
     const B = this.mBaja.uniforms, S = this.mSube.uniforms, N = this.niveles;
     let t = this.rt.texture, w = this.W, h = this.H;
     N.forEach((n, i) => { B.t.value = t; B.px.value.set(1 / w, 1 / h); B.umbral.value = i ? 0 : .96; this._pasa(this.mBaja, n.a); t = n.a.texture; w = n.a.width; h = n.a.height; });
@@ -110,7 +169,16 @@ export class Motor {
       S.t.value = de.texture; S.t2.value = N[i].a.texture; S.px.value.set(1 / de.width, 1 / de.height); S.k.value = .95; this._pasa(this.mSube, N[i].b);
     }
     this.mFin.uniforms.t.value = this.rt.texture; this.mFin.uniforms.tb.value = N[0].b.texture;
-    this._pasa(this.mFin, null);
+    this._pasa(this.liviano ? this.mFinL : this.mFin, null);
+  }
+  // los fondos cubren toda la pantalla y son lo más pesado, pero son humo, agua y cielo: chicos se ven casi igual (userData.fondo dice cuánto se achican)
+  _conFondoAparte(escena) {
+    const { r, cam } = this, F = []; escena.traverseVisible(o => { if (o.userData.fondo) F.push([o, o.material]); });
+    if (F.length === 1) {
+      const [f, m] = F[0], k = f.userData.fondo === true ? .45 : f.userData.fondo, w = Math.max(2, Math.round(this.W * k)), h = Math.max(2, Math.round(this.H * k)); if (this.rtF.width !== w || this.rtF.height !== h) this.rtF.setSize(w, h);
+      f.layers.enable(1); cam.layers.set(1); r.setRenderTarget(this.rtF); r.render(escena, cam); cam.layers.set(0);
+      this.mCopia.uniforms.t.value = this.rtF.texture; this.mCopia.transparent = m.transparent; this.mCopia.depthTest = m.depthTest; f.material = this.mCopia; r.setRenderTarget(this.rt); r.render(escena, cam); f.material = m;
+    } else { r.setRenderTarget(this.rt); r.render(escena, cam); }
   }
   // resorte del dedo + vaivén suave cuando nadie toca
   mueve(dt, t) {
