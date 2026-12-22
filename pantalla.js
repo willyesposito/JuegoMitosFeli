@@ -9,6 +9,12 @@
    llenarCatalogo(fila, fichas)    pone los botones y deja a la vista el elegido
    Reemplazan a alert, confirm y prompt, que muestran la ventana del navegador. */
 
+/* Un equipo que ya se vio lento arranca sin los adornos que cuestan (ver Ritmo, en modulos/carta3d/motor.js). */
+try {
+  const e = JSON.parse(localStorage.getItem("mitos-equipo"));
+  if (e?.liviano || e?.plano) document.documentElement.classList.add("equipo-lento");
+} catch { /* sin memoria: arranca completo */ }
+
 /* En el HTML un ícono se escribe <i data-icono="volver"></i> y acá se dibuja. */
 document.querySelectorAll("[data-icono]").forEach(i => { i.outerHTML = iconoUI(i.dataset.icono, i.className); });
 
@@ -46,6 +52,20 @@ function preguntar({ titulo, texto = "", si = "Sí", no = "No", peligro = false 
       <button class="boton ${peligro ? "boton--peligro" : "boton--oro"}" value="si">${si}</button>
       ${no ? `<button class="boton" value="" autofocus>${no}</button>` : ""}
     </form>`, valor => listo(valor === "si")));
+}
+
+/* Una ventana para elegir entre varias cosas. Devuelve el `valor` de la elegida,
+   o null si se cancela. */
+function elegirOpcion({ titulo, texto = "", opciones, no = "Cancelar" }) {
+  return new Promise(listo => abrirVentana(`
+    <h2>${titulo}</h2><i class="greca" aria-hidden="true"></i>
+    ${texto ? `<p>${texto}</p>` : ""}
+    <form method="dialog">
+      <div class="renglones">
+        ${opciones.map(o => `<button class="renglon" value="${o.valor}">${iconoUI(o.icono)}<span>${o.nombre}<small>${o.detalle}</small></span></button>`).join("")}
+      </div>
+      <div class="botones"><button class="boton" value="" autofocus>${no}</button></div>
+    </form>`, valor => listo(valor || null)));
 }
 
 const informar = (titulo, texto) => preguntar({ titulo, texto, si: "Entendido", no: "" });

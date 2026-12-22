@@ -245,3 +245,9 @@ dialog.ventana::backdrop { background: rgba(8, 5, 24, .74); backdrop-filter: blu
   .hoja { width: min(100%, 52rem); margin-inline: auto; }
   .hoja-pie { width: 100%; max-width: 34rem; margin-inline: auto; background: none; }
 }
+
+/* ---------- Equipos lentos ----------
+   Lo pone solo modulos/carta3d/motor.js cuando mide que el equipo no llega. Los
+   desenfoques y las sombras difusas se recalculan en cada cuadro de la escena. */
+.equipo-lento .velo, .equipo-lento dialog.ventana::backdrop { backdrop-filter: none; background: rgba(8, 5, 24, .86); }
+.equipo-lento .hub-niebla { display: none; }

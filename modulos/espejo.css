@@ -92,3 +92,5 @@ body:not(.con-lienzo) .espejo-categoria { top: 60px; display: flex; flex-directi
   .espejo-mundo, .espejo-mundo:has(.espejo-mundos:not(.oculto)) { --alto: clamp(100px, min((100dvh - 19rem) / 2, 18vw), 300px); }
   .espejo .hoja { width: 46%; margin: 0; }
 }
+
+.equipo-lento .espejo-carta:not(.hecha, .seleccionada, .error) .espejo-carta-imagen { filter: none; }

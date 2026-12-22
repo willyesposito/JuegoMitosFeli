@@ -387,13 +387,15 @@ function guardarEstado() {
 }
 
 /* ---------- Copia de la partida ----------
-   Un archivo con todos los perfiles, que se guarda y se lee en el dispositivo.
-   No se manda a ningún lado. */
+   Un archivo con un perfil, que se guarda y se lee en el dispositivo (no se
+   manda a ningún lado). Al recuperarlo se suma a los que haya. Las copias
+   viejas, con todos los perfiles, se leen igual: se suman de a uno. */
 
 function guardarCopia() {
+  const nombre = estado.nombre.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, "-").replace(/^-|-$/g, "") || "perfil";
   const enlace = document.createElement("a");
-  enlace.href = URL.createObjectURL(new Blob([JSON.stringify(datos)], { type: "application/json" }));
-  enlace.download = `mundo-de-mitos-partida-${new Date().toLocaleDateString("sv")}.json`;
+  enlace.href = URL.createObjectURL(new Blob([JSON.stringify({ perfilActivo: 0, perfiles: [estado] })], { type: "application/json" }));
+  enlace.download = `mundo-de-mitos-${nombre}-${new Date().toLocaleDateString("sv")}.json`;
   enlace.click();
   setTimeout(() => URL.revokeObjectURL(enlace.href), 1000);
 }
@@ -408,8 +410,29 @@ function leerCopia(texto) {
   } catch (e) { return null; }
 }
 
-function recuperarCopia(copia) {
-  localStorage.setItem(CLAVE_GUARDADO, JSON.stringify(copia));
+// los perfiles de este dispositivo que se llaman igual que el de la copia
+function perfilesIguales(nombre) {
+  const igual = n => n.trim().toLocaleLowerCase("es");
+  return datos.perfiles.map((p, i) => i).filter(i => igual(datos.perfiles[i].nombre) === igual(nombre));
+}
+
+// el perfil que el juego crea solo la primera vez, todavía sin usar
+function perfilSinUsar(p) {
+  return p.nombre === "Jugadora" && !p.global.descubiertos.length && p.sobres.tengo === SOBRES_DE_REGALO && !p.sobres.mesa.length;
+}
+
+/* Pone el perfil de una copia en el lugar `indice`, o al final si es -1, y lo
+   deja como el que se está jugando. */
+function ponerPerfil(copiado, indice = -1) {
+  const p = normalizarPerfil(copiado);
+  if (indice < 0) {
+    // dos perfiles con el mismo nombre no se distinguirían: el nuevo lleva número
+    const nombre = p.nombre;
+    for (let n = 2; perfilesIguales(p.nombre).length; n++) p.nombre = `${nombre.slice(0, 21)} ${n}`;
+    indice = datos.perfiles.length;
+  }
+  datos.perfiles[indice] = p;
+  cambiarPerfil(indice);
 }
 
 /* ---------- Personajes ----------

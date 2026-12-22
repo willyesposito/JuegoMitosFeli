@@ -39,7 +39,7 @@ class Cuadro extends Base {
   constructor(M) {
     super(M); const { esc, tl, s } = this; s.vin = .35; s.brillo = .45; s.croma = .0008; this.flashC = [1, .96, .88];
     const vacia = new T.DataTexture(new Uint8Array([0, 0, 0, 255]), 1, 1); vacia.needsUpdate = true;
-    this.fondo = new Fondo(F_CUADRO, { tArte: { value: vacia }, tFondo: { value: vacia }, tCapas: { value: vacia }, uRec: { value: new T.Vector4(.5, .5, 1, 1) }, uMira: { value: new T.Vector2 }, uLuz2: { value: new T.Vector3(...ORO) }, uCol: { value: 0 }, uFilo: { value: 0 }, uSale: { value: 0 }, uRayos: { value: 0 }, uK: { value: 0 }, uBrillo: { value: 0 } });
+    this.fondo = new Fondo(F_CUADRO, { tArte: { value: vacia }, tFondo: { value: vacia }, tCapas: { value: vacia }, uRec: { value: new T.Vector4(.5, .5, 1, 1) }, uMira: { value: new T.Vector2 }, uLuz2: { value: new T.Vector3(...ORO) }, uCol: { value: 0 }, uFilo: { value: 0 }, uSale: { value: 0 }, uRayos: { value: 0 }, uK: { value: 0 }, uBrillo: { value: 0 } }); this.fondo.userData.fondo = false; /* es la ilustración: no se achica */
     const chispa = o => new Particulas({ reloj: true, tipo: 'chispa', orden: 21, estira: .018, c0: por(ORO, 1.7), c1: ORO, prof: false, ...o });
     // una escena en su lugar suelta un puñado de chispas que sube a la ilustración
     this.soplos = [0, 1, 2, 3].map(i => chispa({ n: 130, semilla: 3 + i, arr: 1.1, grav: [0, .5, 0], turb: .9, gen: r => ({ p: [(r() - .5) * 2, (r() - .5) * .12, 0], v: [(r() - .5) * 1.1, .4 + r() * 2.9, 0], t0: r() * .22, vida: .5 + r() * 1.1, tam: .007 + r() * .012 }) })); this.is = 0; this.t0 = [-99, -99, -99, -99];

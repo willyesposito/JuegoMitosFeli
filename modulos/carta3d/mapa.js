@@ -82,8 +82,9 @@ float olas(vec2 p,vec2 v){float l=log2(uE*9.),f=fract(l),s=exp2(floor(l));return
 void main(){
   vec2 p=vW;float s=costa(p),px=fwidth(p.x)+fwidth(p.y);vec3 V=normalize(cameraPosition-vP),L=normalize(vec3(-.62,.50,.52));vec3 c;
   float tierra=smoothstep(-px*.35,px*.35,s);
+  float t=uT;
   // mar
-  float t=uT;vec2 e=vec2(.035/uE,0.);
+  if(tierra<1.){vec2 e=vec2(.035/uE,0.);
   #define OLA(q) (olas(q,vec2(t*.006,t*.004))+olas((q)*1.9+7.,vec2(-t*.008,t*.005))*.55)
   float o=OLA(p);vec3 n=normalize(vec3((o-OLA(p+e.xy))*1.1,(o-OLA(p+e.yx))*1.1,1.));
   float ho=max(0.,-s)*pow(uGr,.55);vec3 mar=mix(vec3(.10,.44,.46),vec3(.030,.17,.30),smoothstep(0.,.9,ho));mar=mix(mar,vec3(.012,.062,.165),smoothstep(.5,5.,ho));mar*=.62+.75*o;
@@ -91,7 +92,7 @@ void main(){
   float sol=max(dot(R,normalize(vec3(-.42,.62,.66))),0.);mar+=vec3(1.7,1.02,.52)*(pow(sol,150.)*.9+pow(sol,10.)*.16)*(.35+.65*smoothstep(-1.,1.,vS.y-vS.x));
   // la espuma llega a la costa en tandas
   float es=fb(p*uGr*.35+vec2(t*.01,0.));float on=ho*7.-es*1.1;mar+=vec3(.75,.85,.90)*(exp(-ho*30.)*.55+smoothstep(.75,1.,sin(on*5.+t*.9))*exp(-ho*5.5)*.30*es*1.6);
-  c=mar;
+  c=mar;}
   if(tierra>0.){
     float a=alto(p,s,uGr);vec2 d=vec2(max(px*1.4,.016/uE),0.);vec3 N=normalize(vec3(-(alto(p+d.xy,costa(p+d.xy),uGr)-a),-(alto(p+d.yx,costa(p+d.yx),uGr)-a),d.x*uE/uAlt*1.0));
     float r=lejos(p).g,m=fb(p*.09+.2),f=fb(p*uGr*.16+.6);
@@ -99,7 +100,10 @@ void main(){
     vec3 v=mix(vec3(.115,.185,.075),vec3(.30,.27,.115),smoothstep(.30,.68,m*.6+f*.4));v=mix(v,vec3(.58,.43,.27)*(.72+.45*f),seco);
     v=mix(v,vec3(.30,.225,.20)*(.6+.8*f),smoothstep(.34,.62,a+(f-.5)*.2));float ni=smoothstep(.70,.86,a+(f-.5)*.25)*smoothstep(58.,64.,p.y);v=mix(v,vec3(.92,.93,1.04),ni);
     v=mix(v,vec3(.78,.62,.40),exp(-s*pow(uGr,.55)*15.)*.75);
-    float lu=max(dot(N,L),0.);vec2 ps=p+L.xy*.11/uE;float so=smoothstep(.02,.16,(alto(ps,costa(ps),uGr)-a)*uAlt/.11-.18);lu*=1.-.6*so;
+    float lu=max(dot(N,L),0.);
+    #ifndef LIVIANO
+    vec2 ps=p+L.xy*.11/uE;float so=smoothstep(.02,.16,(alto(ps,costa(ps),uGr)-a)*uAlt/.11-.18);lu*=1.-.6*so;
+    #endif
     vec3 q=v*(vec3(.24,.25,.50)*(.55+.45*N.z)+vec3(2.25,1.48,.86)*lu);q+=vec3(.9,.5,.3)*pow(1.-max(dot(N,V),0.),4.)*.12;c=mix(c,q,tierra);
   }
   // una línea de luz recorre la costa, como el filo de un mapa grabado
@@ -142,7 +146,7 @@ class Mapa extends Base {
     const x0 = -17, y0 = 28, an = 136, al = 88, W = 1024, H = 663, sd = campoDe(anillos, x0, y0, an, al, W, H), si = new Float32Array(W * H);
     for (const [h, ancho, ...pts] of SIERRAS) { const q = []; for (let i = 0; i < pts.length; i += 2) q.push(enMundo(pts[i], pts[i + 1])); const r = ancho * 1.64, R = r * 2.4; for (let i = 1; i < q.length; i++) { const [a, b] = [q[i - 1], q[i]], X0 = Math.max(0, Math.floor((Math.min(a[0], b[0]) - R - x0) / an * W)), X1 = Math.min(W - 1, Math.ceil((Math.max(a[0], b[0]) + R - x0) / an * W)), Y0 = Math.max(0, Math.floor((Math.min(a[1], b[1]) - R - y0) / al * H)), Y1 = Math.min(H - 1, Math.ceil((Math.max(a[1], b[1]) + R - y0) / al * H)), dx = b[0] - a[0], dy = b[1] - a[1], l2 = dx * dx + dy * dy || 1; for (let y = Y0; y <= Y1; y++) for (let x = X0; x <= X1; x++) { const px = x0 + (x + .5) / W * an - a[0], py = y0 + (y + .5) / H * al - a[1], t = Math.min(1, Math.max(0, (px * dx + py * dy) / l2)), d = Math.hypot(px - dx * t, py - dy * t) / r, k = y * W + x; si[k] = Math.max(si[k], h * Math.exp(-d * d * 1.2)); } } }
     const tG = enTextura([sd, si], W, H); this.u = { uT: G.uT, uN: G.uN, tG: { value: tG }, tL: { value: tG }, uG: { value: new T.Vector4(x0, y0, an, al) }, uL: { value: new T.Vector4(0, 0, 1, 1) }, uC: { value: new T.Vector2(50, 60) }, uE: { value: .03 }, uGr: { value: 1 }, uAlt: { value: .3 }, uLk: { value: 0 }, uInv: { value: new T.Matrix4 }, uZona: { value: new T.Vector4(.5, .5, .5, .5) }, uK: { value: 0 }, uLuz2: { value: 0 } };
-    this.tierra = malla(new T.PlaneGeometry(2.3, 2.3, 110, 190), new T.ShaderMaterial({ vertexShader: V_TIERRA, fragmentShader: F_TIERRA, uniforms: this.u, depthTest: false, depthWrite: false })); this.tierra.renderOrder = -10;
+    this.tierra = malla(new T.PlaneGeometry(2.3, 2.3, 110, 190), new T.ShaderMaterial({ vertexShader: V_TIERRA, fragmentShader: F_TIERRA, uniforms: this.u, depthTest: false, depthWrite: false })); this.tierra.renderOrder = -10; this.tierra.userData.fondo = .7;
     this.ruta = new Ruta(this.u); esc.add(this.tierra, this.ruta);
     const luz = (c, p) => ({ uLp: { value: new T.Vector3(...p) }, uLc: { value: new T.Vector3(...c) }, uK: { value: 0 }, uEsc: { value: 1 }, uFx: { value: 1 } });
     // los pebeteros: una columna baja con su cuenco de bronce
@@ -156,6 +160,8 @@ class Mapa extends Base {
     tl.fromTo(s, { pulso: -.4 }, { pulso: MAX + 1, duration: 1.7, ease: 'power1.inOut' }, .1).to(s, { luz2: 1, duration: .5 }, .1).to(s, { luz2: 0, duration: 1.2 }, .6).fromTo(s, { a: 0 }, { a: 1, duration: 1.3, ease: 'none' }, .1); this.golpe(.12, { flash: .10, temblor: 0, onda: .03, zoom: 0, expo: 1.08 }); this.final = 2.2;
     this.va = 1e9; this.k = 0; this.viaje = this.meta = 0; this.barcoK = 0; this.conBarco = true; this.P = []; this.cam3 = { x: 50, y: 60, k: 1 }; this.zona = () => [M.w / 2, M.h / 2, M.w, M.h]; this.hasta = 15; for (const x of ['pointerdown', 'focusin']) addEventListener(x, () => { this.hasta = (this.tA ?? 0) + 15; });
   }
+  // en los equipos lentos, las montañas quedan sin sombra propia
+  alLiviano() { const m = this.tierra.material; m.defines = { LIVIANO: 1 }; m.needsUpdate = true; }
   get activa() { return !!this.fin || Math.abs(this.meta - this.viaje) > .01 || (this.tA ?? 0) < this.hasta; }
   reloj(t) { return t - this.va; }
   alMedir() { const { M } = this, z = this.Z = this.zona(); M.cam.setViewOffset(M.w, M.h, M.w / 2 - z[0], M.h / 2 - z[1], M.w, M.h); this.coloca(); }

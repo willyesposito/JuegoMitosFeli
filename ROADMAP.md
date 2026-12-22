@@ -56,6 +56,7 @@ Presupuesto vigente: 85 personajes (13 dorados, 37 plateados, 35 normales), 206 
 | 4 | El Cielo de los Mitos y El Mapa del Héroe | Armado (SW v3.14.0). Falta que se use en el celular de verdad. |
 | 5 | Todas las pantallas, botones, ventanas, menús y mensajes con un solo lenguaje (`Documentacion/lenguaje_visual.md`) | Armado (SW v3.14.0). Falta que se use en el celular de verdad. |
 | 6 | Ícono propio para instalar el juego, Espejo en rondas de hasta 6 pares y pantallas que aprovechan la tablet | Integrado (SW v3.20.4). Falta que se use en una tablet y un iPhone de verdad. |
+| 7 | Que ande fluido en equipos lentos sin bajar la calidad de los demás: el juego mide y se adapta solo | Integrado (SW v3.21.6). Falta que Willy lo pruebe en su tablet. |
 
 **Sobres e hilos del destino (diciembre 2026).** Nueva forma de conseguir las cartas en el Oráculo (`spec_funcional.md` §3). Armado (SW v3.21.0), falta que se use en el celular de verdad. Con las 95 cartas publicadas son unos 47 sobres y 230 desafíos.
 

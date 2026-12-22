@@ -62,7 +62,7 @@ export class Humo extends T.Mesh {
         float f=1./(1.+pow(distance(vPos,uFoco)/uRadio,2.)*4.);vec3 c=mix(uC0,uC1,h.r)+uFocoC*f*(.35+.65*h.r)+uCN*h.g*h.g*(1.-vL)*(1.-vL);c=mix(c,tine(c,vPos.x*.18+vPos.y*.12+uT*.05),.6);gl_FragColor=vec4(c*a,a*uSoft);}`,
       uniforms: { ...uRec(o), tH: G.tHumo, uRota: { value: o.rota ?? 6.28 }, uC0: { value: col(o.c0) }, uC1: { value: col(o.c1) }, uCN: { value: col(o.cn ?? [0, 0, 0]) }, uFoco: { value: vec(o.foco ?? [0, 0, 0]) }, uFocoC: { value: col(o.focoC ?? [0, 0, 0]) }, uRadio: { value: o.radio ?? 2 }, uK: { value: o.k ?? 1 }, uSoft: { value: o.opaco ?? 1 }, uVel: { value: o.nace === false ? 0 : 1 } },
       ...MEZCLA, depthTest: o.prof ?? false }));
-    this.frustumCulled = false; this.renderOrder = o.orden ?? 5; this.u = this.material.uniforms;
+    this.frustumCulled = false; this.renderOrder = o.orden ?? 5; this.u = this.material.uniforms; this.userData.humo = true;
   }
 }
 G.tHumo = { value: null };
@@ -116,7 +116,7 @@ export class Fondo extends T.Mesh {
       vec4 refl(vec3 o,vec3 d,float des){vec3 a=(uCI*vec4(o,1.)).xyz,b=(uCI*vec4(d,0.)).xyz;float t=-a.z/b.z;if(t<0.||uRefK<=0.)return vec4(0.);vec2 p=(a+b*t).xy/vec2(${AN},${AL});vec2 q=abs(p);float m=smoothstep(.5+des,.5-des,q.x)*smoothstep(.5+des*.75,.5-des*.75,q.y);if(m<=0.)return vec4(0.);
         vec3 c=a.z>0.?texture2D(tRf,p+.5,des*30.).rgb:texture2D(tRd,vec2(.5-p.x,p.y+.5),des*30.).rgb;return vec4(c,m*uRefK);}
       ${frag}`, uniforms: { uT: G.uT, uN: G.uN, uInv: { value: new T.Matrix4 }, uCI: { value: new T.Matrix4 }, tRf: { value: null }, tRd: { value: null }, uRefK: { value: 0 }, uAsp: { value: 1 }, ...u } }));
-    this.frustumCulled = false; this.renderOrder = -10; this.u = this.material.uniforms;
+    this.frustumCulled = false; this.renderOrder = -10; this.u = this.material.uniforms; this.userData.fondo = .45;
   }
   prepara(motor, carta) {
     const c = motor.cam; this.u.uInv.value.multiplyMatrices(c.matrixWorld, c.projectionMatrixInverse); this.u.uAsp.value = c.aspect;
