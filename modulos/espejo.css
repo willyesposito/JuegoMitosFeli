@@ -392,3 +392,10 @@ body:not([data-fase="apareando"]) .espejo-mundo { opacity: 0; pointer-events: no
 @media (max-width: 370px) { .espejo-titulo { font-size: 15px; } }
 
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+
+/* ---------- Elegir mundo (el norte o Egipto) ---------- */
+.espejo-mundos { display: flex; justify-content: center; gap: 8px; padding: 2px 12px 0; position: relative; z-index: 1; }
+.espejo-mundos.oculto { display: none; }
+.espejo-mundos-boton { min-height: 36px; padding: 4px 16px; border-radius: 999px; border: 1px solid #ffffff40; background: #0e1622cc; color: #e6eefb; font: 700 14px "Cinzel", serif; cursor: pointer; }
+.espejo-mundos-boton.activo { border-color: #fff; background: #ffffff26; }
+body:not([data-fase="apareando"]) .espejo-mundos { display: none; }

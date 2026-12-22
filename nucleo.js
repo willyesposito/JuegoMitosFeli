@@ -354,6 +354,9 @@ async function cargarPersonajes() {
   const respuesta = await fetch("data/personajes.json");
   const todos = await respuesta.json();
   personajes = todos.filter(p => (p.capitulos || []).some(c => c.estado === "publicado"));
+  // Un capítulo en borrador no existe para el juego: si quedara, la carta mostraría
+  // un casillero velado que no se puede abrir y nunca llegaría a "Historia completa".
+  personajes.forEach(p => { p.capitulos = p.capitulos.filter(c => c.estado === "publicado"); });
   cargarSuperPorques();
   await cargarTextosDificil();
   return personajes;
@@ -622,7 +625,10 @@ function pistaCapituloVelado(capitulo, encendido, nombresConstelaciones, persona
     // No nombra al compañero: decirlo de antemano resuelve media tarea del
     // módulo (handoff "subir la exigencia" §Cambio 5). Solo dice de qué
     // lado buscar, con el pronombre del personaje de esta carta.
-    const zona = personaje && personaje.mitologia === "griega" ? "del norte" : "de Grecia";
+    const esGriego = personaje && personaje.mitologia === "griega";
+    const reflejo = porId(condicion);
+    const mundo = (esGriego ? reflejo : personaje)?.mitologia === "egipcia" ? "egipcia" : "nordica";
+    const zona = !esGriego ? "de Grecia" : mundo === "egipcia" ? "de Egipto" : "del norte";
     const femenino = personaje && esFemenino(personaje);
     const pronombre = femenino ? "ella" : "él";
     const busca = femenino ? "Buscala" : "Buscalo";
@@ -634,7 +640,7 @@ function pistaCapituloVelado(capitulo, encendido, nombresConstelaciones, persona
       return `Alguien ${zona} cuenta la misma idea que ${pronombre}, pero todavía no lo descubriste. Consultá al Oráculo.`;
     }
     // El reflejo ya está descubierto, pero el Espejo sigue empañado.
-    if (!espejoAbierto()) {
+    if (!espejoAbierto(mundo)) {
       return `Alguien ${zona} cuenta la misma idea que ${pronombre}. El Espejo de los Mundos se abre cuando descubras más héroes de los dos mundos. Consultá al Oráculo.`;
     }
     return `Alguien ${zona} cuenta la misma idea que ${pronombre}. ${busca} en Espejo de los Mundos.`;
@@ -657,17 +663,28 @@ async function cargarParesEspejo() {
   if (paresEspejoPublicados) return paresEspejoPublicados;
   try {
     const arr = await (await fetch("data/espejos.json")).json();
-    paresEspejoPublicados = arr.filter(par => par.estado === "publicado");
+    paresEspejoPublicados = arr.filter(par => par.estado === "publicado").map(normalizarPar);
   } catch (e) { paresEspejoPublicados = null; }
   return paresEspejoPublicados;
 }
 
 /* Sin la lista cargada no bloqueamos (mismo criterio que los catálogos de
-   destino: ante la duda se conserva el comportamiento previo). */
-function espejoAbierto() {
+   destino: ante la duda se conserva el comportamiento previo). Cada mundo tiene
+   su tablero, así que el mínimo se cuenta por mundo; sin `mundo`, alcanza con
+   que haya alguno abierto. */
+function espejoAbierto(mundo) {
   if (!paresEspejoPublicados) return true;
-  const jugables = paresEspejoPublicados.filter(par => estaDesbloqueada(par.griego) && estaDesbloqueada(par.nordico));
-  return jugables.length >= ESPEJO_MIN_PARES;
+  return (mundo ? [mundo] : ["nordica", "egipcia"]).some(m => paresEspejoPublicados
+    .filter(par => par.mundo === m && estaDesbloqueada(par.griego) && estaDesbloqueada(par.nordico))
+    .length >= ESPEJO_MIN_PARES);
+}
+
+/* Cada par une a un griego con otro mundo. Los de Egipto guardan su lado en
+   "egipcio": acá pasan a los mismos campos que usa el tablero ("nordico" es,
+   para el código, el lado de abajo). */
+function normalizarPar(par) {
+  if (!par.egipcio) return { ...par, mundo: "nordica" };
+  return { ...par, nordico: par.egipcio, capituloNordico: par.capituloEgipcio, mundo: "egipcia" };
 }
 
 /* Catálogos de destino: ids publicados de cada módulo de trazado/secuencia,

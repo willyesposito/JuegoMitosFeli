@@ -1874,6 +1874,14 @@
         "porque": "Comparar a Deméter con Sif muestra que el alimento era demasiado importante para no ser sagrado. El trigo dorado aparece en las dos historias como símbolo de la vida que da la tierra.",
         "fuente": "espejo:sif",
         "estado": "publicado"
+      },
+      {
+        "id": "espejo_isis",
+        "titulo": "Dos que no dejan de buscar",
+        "texto": "Cuando Heródoto escribe sobre Egipto, dice que Isis, en griego, es Deméter. Las dos salen a buscar a alguien que les fue quitado: Deméter a su hija Perséfone, Isis a su esposo Osiris. Y en el camino las dos cuidan al hijo de una casa de reyes e intentan volverlo inmortal con el fuego.",
+        "porque": "Son historias sobre no rendirse. Que las dos diosas se detengan a cuidar a un chico en plena búsqueda muestra que la tristeza no les quitó las ganas de dar.",
+        "fuente": "espejo:isis",
+        "estado": "borrador"
       }
     ],
     "preguntas": [
@@ -2115,6 +2123,14 @@
         "porque": "Comparar a Apolo con Balder muestra que las dos culturas quisieron un dios de la luz amable, no la del rayo sino la que da alegría. La belleza y la bondad merecían su propia estrella.",
         "fuente": "espejo:balder",
         "estado": "publicado"
+      },
+      {
+        "id": "espejo_horus",
+        "titulo": "Los ojos que ven adelante",
+        "texto": "Heródoto cuenta que a Horus, en griego, se lo llama Apolo. Tienen en común algo más que el nombre: a Apolo la gente iba a preguntarle por el futuro en su templo de Delfos, y un relato egipcio dice que quien mira los ojos azules de Horus ve reflejado en ellos lo que va a pasar. Por eso lo buscaban los dioses y las personas.",
+        "porque": "Saber lo que viene da tranquilidad, y los dos pueblos pusieron ese don en un dios joven y brillante.",
+        "fuente": "espejo:horus",
+        "estado": "borrador"
       }
     ],
     "preguntas": [
@@ -2205,6 +2221,14 @@
         "porque": "Comparar a Artemisa con Skadi muestra que la idea de la mujer libre y cazadora existía en los dos mundos. La montaña y el bosque pedían una diosa que no dependiera de nadie.",
         "fuente": "espejo:skadi",
         "estado": "publicado"
+      },
+      {
+        "id": "espejo_bastet",
+        "titulo": "La hermana egipcia",
+        "texto": "Heródoto escribió que la diosa de la ciudad de Bubastis, a quien conocemos como Bastet, es en griego Artemisa. Contó además algo curioso: según los egipcios, Apolo y Artemisa eran hijos de Dioniso y de Isis, o sea de Osiris e Isis, y Leto no era su madre sino quien los crió y protegió.",
+        "porque": "El mismo par de hermanos, con otra familia. Los mitos viajan, y cada pueblo acomoda los parentescos a su manera.",
+        "fuente": "espejo:bastet",
+        "estado": "borrador"
       }
     ],
     "preguntas": [
@@ -2383,6 +2407,14 @@
         "porque": "Comparar a Afrodita con Freya muestra que el amor no era un tema menor para ninguno de los dos pueblos. Y que la belleza podía convivir con la fuerza, no era lo contrario.",
         "fuente": "espejo:freya",
         "estado": "publicado"
+      },
+      {
+        "id": "espejo_hathor",
+        "titulo": "La del amor en Egipto",
+        "texto": "En un relato egipcio, Hathor aparece presentada como la diosa del amor, «a la que los griegos llaman Afrodita». Afrodita despierta el amor con solo proponérselo y hace más bello todo lo que la rodea. A Hathor se la celebraba con música y con una cerveza especial.",
+        "porque": "El amor, la belleza y la fiesta van juntos en los dos pueblos: son cosas que hacen que la gente quiera reunirse.",
+        "fuente": "espejo:hathor",
+        "estado": "borrador"
       }
     ],
     "preguntas": [
@@ -2561,6 +2593,14 @@
         "porque": "Comparar a Hermes con Loki muestra que los dos pueblos entendían que el mundo también necesita al ingenioso, al que no se queda quieto. La astucia era un poder tan real como la fuerza.",
         "fuente": "espejo:loki",
         "estado": "publicado"
+      },
+      {
+        "id": "espejo_thot",
+        "titulo": "El ingenioso de Egipto",
+        "texto": "Cuando Plutarco cuenta los mitos de Egipto, llama Hermes al dios Thot. Los dos resuelven con ingenio lo que no se puede resolver a la fuerza: Hermes inventó la lira con el caparazón de una tortuga e hizo las paces con Apolo, y Thot ganó cinco días nuevos jugando a los dados con la luna.",
+        "porque": "Para griegos y egipcios, ser listo también servía para arreglar problemas de otros, no solo para salirse con la suya.",
+        "fuente": "espejo:thot",
+        "estado": "borrador"
       }
     ],
     "preguntas": [
@@ -2640,6 +2680,14 @@
         "porque": "Un regalo que parece perfecto puede convertirse en un problema si no se piensan todas sus consecuencias. Y un buen diseño también incluye la manera de deshacerlo.",
         "fuente": "ordena:midas",
         "estado": "publicado"
+      },
+      {
+        "id": "espejo_osiris",
+        "titulo": "El viajero de la música",
+        "texto": "Plutarco cuenta que Osiris, un dios de Egipto, recorrió el mundo casi sin armas, convenciendo a la gente con la palabra, la poesía y la música. Por eso, dice, los griegos lo tenían por el mismo dios que Dioniso. Heródoto lo había escrito siglos antes: Osiris, en griego, es Dioniso.",
+        "porque": "Al encontrar en Egipto un dios que reunía a la gente con música, los griegos reconocieron a uno de los suyos. Así entendían lo desconocido: buscando a quién se parecía.",
+        "fuente": "espejo:osiris",
+        "estado": "borrador"
       }
     ],
     "preguntas": [
@@ -2855,6 +2903,14 @@
         "porque": "Los griegos explicaban el amanecer y el atardecer como el viaje diario de Helios cruzando el cielo con su carro de fuego.",
         "fuente": "descubrimiento",
         "estado": "publicado"
+      },
+      {
+        "id": "espejo_ra",
+        "titulo": "La ciudad del sol",
+        "texto": "Helios cruza el cielo en un carro. En Egipto, Ra lo cruza en una barca. Cuando el griego Heródoto viajó por Egipto, contó que en la ciudad de Heliópolis, que en griego quiere decir «ciudad del Sol», se hacía una gran fiesta. Él llamaba al sol Helios; los egipcios de esa ciudad lo conocían como Ra. Los dos hacen cada día el mismo camino: salen por el este y se esconden por el oeste.",
+        "porque": "Cada pueblo imaginó el viaje del sol con lo que mejor conocía: los griegos, con caballos y un carro; los egipcios, que vivían junto a un gran río, con una barca.",
+        "fuente": "espejo:ra",
+        "estado": "borrador"
       }
     ],
     "preguntas": [
@@ -7081,6 +7137,14 @@
         "porque": "Para los egipcios, saber el nombre verdadero de alguien era tener poder sobre su esencia. Isis, la sanadora, no gana el nombre por la fuerza sino por saber esperar y por ofrecer ayuda a cambio. Y de paso el mito explica por qué los ojos de Ra, el sol y la luna, son los ojos de Horus.",
         "fuente": "vinculo:isis",
         "estado": "borrador"
+      },
+      {
+        "id": "espejo_helios",
+        "titulo": "El otro que guía el sol",
+        "texto": "En Grecia el sol también tiene quien lo lleve: Helios, que conduce un carro que nadie más puede manejar sin quemarse. Ra, en cambio, navega en su barca. Y cuando se esconde por el oeste su viaje no termina: baja al Duat, el mundo de la noche, donde tiene que vencer a Apofis, el monstruo que quiere tragarse el disco del sol, para poder salir otra vez.",
+        "porque": "Los dos pueblos se preguntaron qué hace falta para que el sol salga de nuevo. Los egipcios contestaron con una pelea que se gana cada noche, y por eso el amanecer era para ellos un triunfo.",
+        "fuente": "espejo:helios",
+        "estado": "borrador"
       }
     ],
     "pistas_deduccion": [
@@ -7173,6 +7237,14 @@
         "texto": "Los egipcios veían en las estrellas de Orión a una figura que llamaban Sah. En el Libro de los Muertos, quien habla dice que es Osiris, y también que es Sah, que recorre sus dominios delante de las estrellas del cielo. Otro texto, que se presenta como escrito por Isis para su hermano, pide que el cuerpo de él brille en las estrellas de Orión, en el pecho de Nut, la diosa del cielo.",
         "porque": "Si Osiris volvió de la muerte, ponerlo en el cielo era decir que sigue presente: cada noche que Orión aparece, ahí está. Y los egipcios querían lo mismo para los suyos: brillar junto a él.",
         "fuente": "cielo:sah",
+        "estado": "borrador"
+      },
+      {
+        "id": "espejo_dioniso",
+        "titulo": "El que los griegos llamaban Dioniso",
+        "texto": "En Grecia, Dioniso es el dios del teatro y de las fiestas: le gusta reunir a la gente para celebrar y contar historias. Osiris también reunía: enseñó a usar el grano, dio leyes y recorrió el mundo convenciendo con música. Pero su historia toma después otro camino, porque vuelve de la muerte y se queda como rey de los muertos.",
+        "porque": "Que dos dioses se parezcan en algo no los hace iguales. Los griegos veían en Osiris a su Dioniso; los egipcios veían además al juez que recibe a cada persona al final.",
+        "fuente": "espejo:dioniso",
         "estado": "borrador"
       }
     ],
@@ -7267,6 +7339,14 @@
         "porque": "Para un pueblo que vivía de la crecida, la estrella de Isis anunciaba que el agua volvía. El mito une lo que pasa arriba con lo que pasa abajo: la diosa que en las historias busca y repara es también la que avisa que la tierra va a revivir.",
         "fuente": "cielo:sotis",
         "estado": "borrador"
+      },
+      {
+        "id": "espejo_demeter",
+        "titulo": "La otra que busca",
+        "texto": "En Grecia hay otra diosa que busca sin parar: Deméter. Cuando su hija Perséfone no está con ella, se entristece y los campos descansan; cuando vuelve, la tierra florece. Isis busca a Osiris por el río y los pantanos. Las dos historias están unidas a la tierra que da de comer: la de Deméter explica las estaciones, y la de Isis se contaba junto a la crecida del Nilo.",
+        "porque": "Los dos pueblos ataron una gran pérdida al ritmo de los campos: lo que se va, vuelve. Contarlo así ayudaba a esperar.",
+        "fuente": "espejo:demeter",
+        "estado": "borrador"
       }
     ],
     "pistas_deduccion": [
@@ -7359,6 +7439,14 @@
         "texto": "Según lo que Plutarco escuchó de los sacerdotes, los dioses tienen el cuerpo en la tierra y el alma en las estrellas, y la de Horus brilla en Orión. Otros textos egipcios ponen en esas mismas estrellas a Osiris, con el nombre de Sah. El mismo dibujo del cielo servía para hablar del padre y del hijo.",
         "porque": "En Egipto no había un solo mapa del cielo: distintos textos, de distintas épocas, ponían a distintos dioses en las mismas estrellas. Que padre e hijo compartan Orión tiene sentido en una historia donde Horus hereda el lugar de Osiris.",
         "fuente": "cielo:sah",
+        "estado": "borrador"
+      },
+      {
+        "id": "espejo_apolo",
+        "titulo": "El halcón y el oráculo",
+        "texto": "En Grecia, Apolo es el dios del sol, la música y la poesía, y en Delfos respondía preguntas sobre el futuro. Los griegos lo reconocieron en Horus. Un relato egipcio cuenta que el mismo Ra se asomó a los ojos de Horus para saber lo que venía, y que justo entonces Set, disfrazado de cerdo negro, aprovechó la distracción para lastimarle un ojo.",
+        "porque": "Hasta quien ve lejos puede descuidarse de lo que tiene al lado. El relato explicaba además por qué en Egipto el cerdo no era un animal bien visto.",
+        "fuente": "espejo:apolo",
         "estado": "borrador"
       }
     ],
@@ -7607,6 +7695,14 @@
         "porque": "Heródoto muestra que los egipcios trataban a ciertos animales con ritos de duelo y de entierro, como si fueran de la familia. El texto abierto no dice por qué, y tampoco vincula a los gatos con una diosa de la protección del hogar: esa idea queda para verificar.",
         "fuente": "vinculo:ra",
         "estado": "borrador"
+      },
+      {
+        "id": "espejo_artemisa",
+        "titulo": "La que los griegos llamaban Artemisa",
+        "texto": "En Grecia, Artemisa es la diosa de la caza y de la luna, protege a los animales salvajes y es hermana melliza de Apolo. Cuando Heródoto vio el templo de Bubastis, llamó Artemisa a su diosa. En esa ciudad se enterraba con cuidado a los gatos que morían en todo Egipto.",
+        "porque": "Las dos diosas quedan unidas a animales que merecen respeto: una los protege en el bosque, y en la ciudad de la otra descansan los gatos.",
+        "fuente": "espejo:artemisa",
+        "estado": "borrador"
       }
     ],
     "pistas_deduccion": [
@@ -7692,6 +7788,14 @@
         "porque": "El cuento advierte que el saber poderoso es un regalo peligroso: Nefer-ka-ptah lo consigue, pero paga por haberlo tomado, y el libro vuelve a su dueño. Es una historia sobre la curiosidad que no mide las consecuencias. Para los egipcios, un conocimiento tan grande tenía un dueño: Thot, y no se podía llevar por la fuerza.",
         "fuente": "ordena:libro_thot",
         "estado": "borrador"
+      },
+      {
+        "id": "espejo_hermes",
+        "titulo": "El que los griegos llamaban Hermes",
+        "texto": "En Grecia, Hermes es el mensajero de los dioses, rápido con sus sandalias aladas, y se las arregla con ingenio desde que era un bebé. Thot es el escriba: anota, calcula y sabe los nombres mágicos. Los griegos los juntaron, tanto que a la ciudad de Thot la llamaron Hermópolis, la ciudad de Hermes.",
+        "porque": "Llevar mensajes y escribirlos son dos formas de unir a quienes están lejos. No extraña que los griegos vieran a su mensajero en el dios de la escritura.",
+        "fuente": "espejo:hermes",
+        "estado": "borrador"
       }
     ],
     "pistas_deduccion": [
@@ -7765,9 +7869,17 @@
       {
         "id": "siete_hathors",
         "titulo": "Las Hathors y el príncipe del destino",
-        "texto": "Había un rey que no tenía hijos, y rezó a los dioses para que le dieran uno. Los dioses se lo concedieron. Cuando el niño nació, llegaron las siete Hathors para fijar su destino y dijeron que correría tres peligros: un cocodrilo, una serpiente y un perro. El rey, asustado, mandó construir una casa en el desierto para que el niño no saliera nunca. Un día, ya grande, el príncipe vio desde el techo a un perro que seguía a un hombre, y pidió uno igual. Su padre le dio un cachorro. Entonces el príncipe pidió salir a vivir lo que le tocara, y se fue con su perro. Conoció a la hija de un jefe de Naharaina, que vivía en una torre con setenta ventanas, y llegó hasta su ventana. Después su esposa lo salvó de la serpiente. El texto se corta cuando el cocodrilo le dice: «Yo soy tu destino». El papiro está dañado y no se sabe cómo termina.",
-        "porque": "Aquí las siete Hathors aparecen cuando nace un niño y fijan su destino. El cuento muestra que anunciar los peligros no basta para esquivarlos: el príncipe prefiere salir al mundo antes que vivir encerrado, y en el camino lo ayudan su perro, su esposa y su ingenio. Como el final se perdió, nadie sabe si el destino se cumplió.",
+        "texto": "Había un rey que no tenía hijos, y rezó a los dioses para que le dieran uno. Los dioses se lo concedieron. Cuando el niño nació, llegaron las Hathors para fijar su destino y dijeron que correría tres peligros: un cocodrilo, una serpiente y un perro. El rey, asustado, mandó construir una casa en el desierto para que el niño no saliera nunca. Un día, ya grande, el príncipe vio desde el techo a un perro que seguía a un hombre, y pidió uno igual. Su padre le dio un cachorro. Entonces el príncipe pidió salir a vivir lo que le tocara, y se fue con su perro. Conoció a la hija de un jefe de Naharaina, que vivía en una torre con setenta ventanas, y llegó hasta su ventana. Después su esposa lo salvó de la serpiente. El texto se corta cuando el cocodrilo le dice: «Yo soy tu destino». El papiro está dañado y no se sabe cómo termina.",
+        "porque": "Aquí las Hathors aparecen cuando nace un niño y fijan su destino. El cuento muestra que anunciar los peligros no basta para esquivarlos: el príncipe prefiere salir al mundo antes que vivir encerrado, y en el camino lo ayudan su perro, su esposa y su ingenio. Como el final se perdió, nadie sabe si el destino se cumplió.",
         "fuente": "ordena:principe_destino",
+        "estado": "borrador"
+      },
+      {
+        "id": "espejo_afrodita",
+        "titulo": "La que los griegos llamaban Afrodita",
+        "texto": "En Grecia, Afrodita es la diosa del amor y la belleza, y se contaba que nació de la espuma del mar. Hathor tenía dos caras para los egipcios: la dama dulce de la música y la leona furiosa que ni Ra podía frenar. La que se parece a Afrodita es la primera.",
+        "porque": "Comparar dos diosas muestra también lo que no coincide: Hathor podía ser temible, y esa parte es solo suya.",
+        "fuente": "espejo:afrodita",
         "estado": "borrador"
       }
     ],

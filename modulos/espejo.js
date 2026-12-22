@@ -23,7 +23,15 @@
    sobre el agua; al nombrar la idea, los dos mundos se unen. Sin 3D, el
    mismo juego anda con las miniaturas y una ceremonia simple. */
 
-const LADO_MITOLOGIA = { griego: "griega", nordico: "nordica" };
+/* Un tablero por mundo: Grecia siempre arriba, y abajo el norte o Egipto. En el
+   código el lado de abajo se sigue llamando "nordico" (nucleo.js, normalizarPar). */
+const MUNDOS = {
+  nordica: { nombre: "El norte", en: "en el norte", subtitulo: "Encontrá el reflejo entre Grecia y el norte", heroes: "Héroes del norte" },
+  egipcia: { nombre: "Egipto", en: "en Egipto", subtitulo: "Encontrá el reflejo entre Grecia y Egipto", heroes: "Héroes de Egipto" },
+};
+let mundo = "nordica";
+let jugables = [];         // pares publicados y con ambos personajes descubiertos, de todos los mundos
+let abiertos = [];         // mundos con suficientes pares para armar tablero
 
 let publicadosTodos = []; // todos los pares publicados de espejos.json, sin filtrar por descubrimiento
 let catalogo = [];        // pares publicados y con ambos personajes descubiertos: los jugables
@@ -165,7 +173,7 @@ function evaluar() {
     const enfrentadas = enfrentar(par);
     // Con menos de 3 pares publicados no hay dos distractores honestos:
     // el paso de categoría se saltea y se sella directo (handoff §Cambio 4).
-    if (publicadosTodos.length >= 3) {
+    if (publicadosTodos.filter(p => p.mundo === par.mundo).length >= 3) {
       fase = "categoria";
       prepararCategoria(par);
       render();
@@ -193,7 +201,7 @@ function evaluar() {
    intentos: se sigue eligiendo hasta acertar. */
 
 function prepararCategoria(par) {
-  const otras = mezclar(publicadosTodos.filter(p => p.id !== par.id).map(p => p.nombre)).slice(0, 2);
+  const otras = mezclar(publicadosTodos.filter(p => p.mundo === par.mundo && p.id !== par.id).map(p => p.nombre)).slice(0, 2);
   opcionesCategoria = mezclar([par.nombre, ...otras]);
 }
 
@@ -290,7 +298,7 @@ function textoInstruccion() {
   if (fase === "capitulo") return "";
   const restan = catalogo.filter(par => !hecho(par)).length;
   if (restan === 0) return "Encontraste todos los reflejos ✓";
-  if (selG && !selN) return `¿Quién refleja a ${nombre(selG)} en el norte?`;
+  if (selG && !selN) return `¿Quién refleja a ${nombre(selG)} ${MUNDOS[mundo].en}?`;
   if (selN && !selG) return `¿Quién refleja a ${nombre(selN)} en Grecia?`;
   return "Tocá uno de cada mundo con la misma idea";
 }
@@ -382,6 +390,36 @@ function renderHoja() {
   document.getElementById("espejo-boton-seguir").addEventListener("click", cerrarHoja);
 }
 
+/* ---------- Elegir mundo ---------- */
+
+/* Los botones solo aparecen cuando los dos tableros se pueden jugar. */
+function renderMundos() {
+  const cont = document.getElementById("espejo-mundos");
+  cont.classList.toggle("oculto", abiertos.length < 2 || fase !== "apareando");
+  cont.replaceChildren(...abiertos.map(id => {
+    const b = document.createElement("button");
+    b.type = "button";
+    b.className = "espejo-mundos-boton" + (id === mundo ? " activo" : "");
+    b.textContent = MUNDOS[id].nombre;
+    b.setAttribute("aria-pressed", String(id === mundo));
+    b.addEventListener("click", () => { if (id !== mundo && !parError) elegirMundo(id); });
+    return b;
+  }));
+}
+
+function elegirMundo(id) {
+  mundo = id;
+  catalogo = jugables.filter(par => par.mundo === id);
+  selG = null; selN = null; parEnCurso = null;
+  const m = MUNDOS[id];
+  document.querySelector(".espejo-subtitulo").textContent = m.subtitulo;
+  document.querySelector(".espejo-lado--nordico").textContent = m.nombre;
+  document.getElementById("espejo-col-nordico").setAttribute("aria-label", m.heroes);
+  if (mundos) { mundos.suelta(0); mundos.suelta(1); }
+  armarTablero();
+  render();
+}
+
 /* ---------- Render general ---------- */
 
 function render() {
@@ -389,6 +427,7 @@ function render() {
   document.getElementById("espejo-contador").textContent =
     `${catalogo.length - restan} de ${catalogo.length}`;
   document.getElementById("espejo-instruccion").textContent = textoInstruccion();
+  renderMundos();
   renderColumnas();
   renderCategoria();
   renderHoja();
@@ -401,9 +440,8 @@ function render() {
 async function iniciar() {
   try {
     await cargarPersonajes();
-    const respuesta = await fetch("data/espejos.json");
-    const todos = await respuesta.json();
-    publicadosTodos = todos.filter(par => par.estado === "publicado");
+    publicadosTodos = await cargarParesEspejo();
+    if (!publicadosTodos) throw new Error("sin pares");
   } catch (e) {
     document.getElementById("espejo-vacio").textContent =
       "No pude cargar los espejos. Si abriste el archivo directo, probá servirlo con un servidor local (ver README).";
@@ -415,20 +453,24 @@ async function iniciar() {
 
   // Regla de disponibilidad (doc §4.2): solo pares donde AMBOS ya están
   // descubiertos. El módulo enciende capítulos, no descubre — nunca spoilea.
-  catalogo = publicadosTodos.filter(par => estaDesbloqueada(par.griego) && estaDesbloqueada(par.nordico));
+  jugables = publicadosTodos.filter(par => estaDesbloqueada(par.griego) && estaDesbloqueada(par.nordico));
 
   // Con menos de ESPEJO_MIN_PARES pares disponibles el espejo "todavía está
   // empañado" (nucleo.js): el módulo no se abre hasta tener un tablero con
   // suficientes cartas como para que aparear sea pensar y no descartar.
-  if (catalogo.length < ESPEJO_MIN_PARES) {
+  abiertos = Object.keys(MUNDOS).filter(id => jugables.filter(par => par.mundo === id).length >= ESPEJO_MIN_PARES);
+  if (publicadosTodos.some(par => par.mundo === "egipcia")) {
+    document.getElementById("espejo-vacio-mundos").textContent = "Grecia, el norte y Egipto";
+  }
+  if (abiertos.length === 0) {
     document.getElementById("espejo-vacio").classList.remove("oculto");
     document.getElementById("espejo-contador").classList.add("oculto");
     return;
   }
 
   document.getElementById("espejo-area").classList.remove("oculto");
-  armarTablero();
-  render();
+  // arranca en el primer mundo que todavía tenga reflejos por encontrar
+  elegirMundo(abiertos.find(id => jugables.some(par => par.mundo === id && !hecho(par))) || abiertos[0]);
 
   if ("serviceWorker" in navigator && location.protocol.startsWith("http")) {
     navigator.serviceWorker.register("sw.js").catch(() => {});

@@ -73,7 +73,7 @@ async function progresoEspejo() {
     const todos = await cargarParesEspejo();
     if (!todos) return fraccion(0, 0, "por abrir");
     if (!espejoAbierto()) return fraccion(0, 0, "empañado");
-    const disponibles = todos.filter(par => estaDesbloqueada(par.griego) && estaDesbloqueada(par.nordico));
+    const disponibles = todos.filter(par => espejoAbierto(par.mundo) && estaDesbloqueada(par.griego) && estaDesbloqueada(par.nordico));
     const completados = (estado.espejo?.completados || []).filter(id => disponibles.some(par => par.id === id)).length;
     return fraccion(completados, disponibles.length, "por abrir");
   } catch (e) { return fraccion(0, 0, "por abrir"); }

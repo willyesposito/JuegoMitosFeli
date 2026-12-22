@@ -90,9 +90,10 @@ def validar() -> tuple[list[str], list[str]]:
     }
     pares_espejo: set[tuple[str, str]] = set()
     for e in (datos_json.get("espejos.json") or []):
-        if isinstance(e, dict) and "griego" in e and "nordico" in e:
-            pares_espejo.add((e["griego"], e["nordico"]))
-            pares_espejo.add((e["nordico"], e["griego"]))
+        otro = isinstance(e, dict) and (e.get("nordico") or e.get("egipcio"))
+        if otro and "griego" in e:
+            pares_espejo.add((e["griego"], otro))
+            pares_espejo.add((otro, e["griego"]))
 
     iconos_disponibles = extraer_claves_iconos(RAIZ / "iconos.js")
     if not iconos_disponibles:

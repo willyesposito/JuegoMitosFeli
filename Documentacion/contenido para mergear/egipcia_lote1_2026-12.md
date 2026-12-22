@@ -242,7 +242,7 @@ Los anclajes `vinculo:` de los capítulos no base, el ícono y el color de cada 
 
 **Verificación:** Redactado a partir de traducciones al inglés abiertas el 2026-12-20 en Project Gutenberg (los enlaces de cada capítulo llevan a la ficha del libro). No se abrieron los papiros ni los textos egipcios originales, ni World History Encyclopedia: el sitio rechazó el acceso, así que el borrador anterior no se pudo contrastar con ese artículo.
 
-**Vacíos:** No se encontraron en las fuentes abiertas ni la risa de Ra ni la señora del sicomoro del borrador anterior. Esos capítulos se retiraron hasta poder verificarlos. Tampoco hay paralelos con Afrodita en un texto abierto.
+**Vacíos:** No se encontraron en las fuentes abiertas ni la risa de Ra ni la señora del sicomoro del borrador anterior. Esos capítulos se retiraron hasta poder verificarlos. La equivalencia con Afrodita apareció después, en Murray (ver el final de este documento). El cuento del príncipe dice «las Hathors», sin número: el «siete» es del cuento de Bata y se quitó del texto.
 
 ## Maat
 
@@ -265,3 +265,44 @@ Los anclajes `vinculo:` de los capítulos no base, el ícono y el color de cada 
 **Verificación:** Redactado a partir de traducciones al inglés abiertas el 2026-12-20 en Project Gutenberg (los enlaces de cada capítulo llevan a la ficha del libro). No se abrieron los papiros ni los textos egipcios originales, ni World History Encyclopedia: el sitio rechazó el acceso, así que el borrador anterior no se pudo contrastar con ese artículo.
 
 **Vacíos:** No se encontró en las fuentes abiertas el capítulo de la «edad de oro» del borrador anterior, y se reemplazó por las declaraciones del capítulo 125. No hay paralelos con otras mitologías documentados en este lote.
+
+---
+
+# Egipto en modo Difícil y en los juegos (22/12/2026)
+
+Todo sigue en `borrador`: textos, mitos, constelaciones, viajes, pares y preguntas.
+
+## Qué se sumó
+
+| Juego | Contenido | Capítulo que enciende |
+|---|---|---|
+| Difícil | Texto denso para cada capítulo egipcio y para los nuevos | los mismos |
+| Ordená el Mito | `cerveza_roja`, `escorpiones_isis`, `cofre_set`, `dados_thot`, `libro_thot`, `principe_destino` | `ra\|ojo_cerveza`, `isis\|siete_escorpiones`, `set\|trampa_banquete`, `thot\|cinco_dias`, `thot\|libro_de_thot`, `hathor\|siete_hathors` |
+| El Cielo | `sotis` (Can Mayor), `sah` (Orión), `osa_set` (Osa Mayor) | `isis\|estrella_sotis`, `osiris\|estrellas_sah` y `horus\|alma_en_orion`, `set\|alma_en_la_osa` (nuevos) |
+| El Mapa | `busqueda_isis`, `batallas_horus` | `osiris\|catorce_lugares`, `horus\|disco_alado` |
+| Espejo | Ra y Helios, Osiris y Dioniso, Isis y Deméter, Horus y Apolo, Bastet y Artemisa, Thot y Hermes, Hathor y Afrodita | un capítulo nuevo en cada carta |
+
+Los capítulos que pasaron a encenderse en un juego dejaron su anclaje `vinculo:` anterior.
+
+## Fuentes
+
+- Difícil: las mismas de cada capítulo, con más detalle tomado de ellas. Ante los cuarenta y dos jueces y la puerta de Anubis: Egyptian Literature (Gutenberg 28282).
+- Cielo: Plutarco, caps. 21 y 38 (almas en las estrellas, Sotis y la crecida); Libro de los Muertos (28282), «Soy Sah»; Libro de las Respiraciones (28282). La posición de las estrellas del Can Mayor es la astronómica real; Orión y la Osa repiten el dibujo que ya estaba.
+- Mapa: Plutarco, caps. 13 a 20; Murray, «The Battles of Horus». Las coordenadas son aproximadas.
+- Espejo: Heródoto, libro II (Deméter/Isis, Dioniso/Osiris, Apolo/Horus, Artemisa/Bastet, fiesta de Heliópolis); Plutarco (Hermes/Thot, Osiris/Dioniso); Murray («Hathor, a quien los griegos llaman Afrodita» y los ojos de Horus); Himno homérico a Deméter (Gutenberg 348) para Demofonte.
+
+## Notas de suavizado
+
+- Ordená y Difícil del libro de Thot: las tres muertes en el río se cuentan como «desgracia» o «el río le quitó a su familia».
+- Difícil del cofre: sin clavos ni plomo. Del hipopótamo: sin el detalle del arpón en la cabeza. De las batallas y de la cerveza: sin sangre ni matanza.
+- Plutarco sobre el reparto de Osiris: se omite la parte que Isis no encontró.
+- Demofonte y el niño de Biblos: el fuego se cuenta como forma de volverlos inmortales, sin peligro gráfico.
+
+## Dudas
+
+- Que Orión sea Osiris (Libro de los Muertos) o Horus (Plutarco) no está unificado en las fuentes: el juego cuenta las dos cosas.
+- Las equivalencias con dioses griegos son de autores griegos, no de textos egipcios.
+- El relato de Deméter y el de Isis en Biblos se parecen tanto que uno puede haber influido en el otro.
+- Shaïs no tiene ubicación conocida: la parada del mapa está puesta en la frontera sur y lo dice.
+- El cuento del príncipe (Las Hathors) está incompleto y habla de «las Hathors», sin decir cuántas en la versión abierta.
+
