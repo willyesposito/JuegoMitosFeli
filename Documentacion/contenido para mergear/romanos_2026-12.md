@@ -17,3 +17,11 @@ Cargados en `data/` en estado `borrador`. Fuentes abiertas y leídas en Project 
 - Que enero y febrero sean los meses agregados por Numa sale de la nota del traductor de Livio, no del texto de Livio.
 - Anclajes `vinculo:`, ícono, color, tier y atributos son propuestas de carga.
 - Numa va en `normal` (bronce) con 2 capítulos.
+
+## Episodios elegidos para las ilustraciones (momentos de tensión)
+
+| Personaje | Escena | Fuente | Interpretación artística |
+|---|---|---|---|
+| Sibila de Cumas | Frente a Cerbero con la rama de oro y la torta | Eneida 6 | hojas luminosas, ropa |
+| Camila | A punto de arrojar la lanza contra la caballería enemiga, sobre el trigo | Eneida 7 y 11 | composición, cintas de viento |
+| Numa Pompilio | Cierra las puertas del templo de Jano | Tito Livio 1.19 | que las empuje él, la resistencia desde afuera y la luz de Egeria |
