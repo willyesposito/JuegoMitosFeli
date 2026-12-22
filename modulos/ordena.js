@@ -227,7 +227,14 @@ addEventListener("pointerdown", () => { if (fase === "ceremonia" && cuadro) cuad
 function mostrarNombre(mito) {
   const capitulo = capituloDeMito(mito);
   const el = document.getElementById("ordena-nombre");
-  el.textContent = capitulo && capituloListoParaMostrar(capitulo, true) ? capitulo.titulo : nombrePersonaje(mito);
+  const conTitulo = capitulo && capituloListoParaMostrar(capitulo, true);
+  el.textContent = conTitulo ? capitulo.titulo : nombrePersonaje(mito);
+  // la ilustración es la carta del protagonista, no la escena de este mito: se dice
+  if (conTitulo) {
+    const deQuien = document.createElement("small");
+    deQuien.textContent = `La carta de ${nombrePersonaje(mito)}`;
+    el.append(deQuien);
+  }
   el.classList.remove("oculto");
 }
 

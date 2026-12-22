@@ -265,6 +265,7 @@ async function terminarDia() {
 }
 
 async function cruzar() {
+  const encendidos = completarAventura("puente", "final"); // antes del final animado, para no perderlo
   $p("placa").classList.add("oculto");
   guia("El ejército cruza saltando y gritando de alegría.");
   sonar("fanfarria");
@@ -274,7 +275,6 @@ async function cruzar() {
     await mar.cruza();
     removeEventListener("pointerdown", saltar);
   }
-  const encendidos = completarAventura("puente", "final");
   hojaCuento($p("hoja"), {
     previo: "Cien yojanas en cinco días", ...datosPuente.final, encendidos,
     botones: [{ texto: "Construir otro puente", alTocar: () => { estado.puente.completos = ["final"]; guardarEstado(); empezarDia(0); } }]

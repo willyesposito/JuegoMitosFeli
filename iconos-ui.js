@@ -66,6 +66,8 @@ const ICONOS_UI = {
   girar: `<path class="m" d="M8 3.5h8v17H8Z"/><path d="M8 3.5h8v17H8ZM5 7c-2 1.3-3 3-3 5s1.2 3.8 3 5M5 17l.3-3M5 17l-3 .2M19 17c2-1.3 3-3 3-5s-1.2-3.8-3-5M19 7l-.3 3M19 7l3-.2"/>`,
   sonido: `<path class="m" d="M4 9.5h3.5L12 5.5v13l-4.5-4H4Z"/><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4ZM15.5 9a4.3 4.3 0 0 1 0 6M18 6a8.5 8.5 0 0 1 0 12"/>`,
   perfiles: `<path class="m" d="M4 20.5c0-4 2.5-6.5 6-6.5s6 2.5 6 6.5Z"/><circle cx="10" cy="8" r="4"/><path d="M4 20.5c0-4 2.5-6.5 6-6.5s6 2.5 6 6.5ZM16 4.5a4 4 0 0 1 0 7M18.5 14.5c2 1 3 3 3 6"/>`,
+  bajar: `<path d="M12 3.5v11M7 10l5 5 5-5M4.5 20.5h15" stroke-width="2.2"/>`,
+  subir: `<path d="M12 15.5v-11M7 9l5-5 5 5M4.5 20.5h15" stroke-width="2.2"/>`,
   sumar: `<path d="M12 5v14M5 12h14" stroke-width="2.4"/>`,
   mazo: `<path class="m" d="m9 5 9.5 1.7-2 13L7 18Z"/><path d="m9 5 9.5 1.7-2 13L7 18ZM6.5 7 4 7.8l3 10.2M12.5 9.5l1.8 3-2.6 2.3-1.4-2.9Z"/>`,
   borrar: `<path class="m" d="M7 8h10l-1 12.5H8Z"/><path d="M4.5 6h15M9.5 6V3.5h5V6M7 8h10l-1 12.5H8ZM10.5 11.5v5.5M13.5 11.5v5.5"/>`,
