@@ -46,9 +46,9 @@ Presupuesto vigente: 85 personajes (13 dorados, 37 plateados, 35 normales), 206 
 
 | Paso | Alcance | Estado |
 |---|---|---|
-| 1 | Oráculo y Colección: apertura con pistas, conversión a plata u oro, arcoíris | Integrado (SW v3.11.0). Falta que se use en el celular de verdad. |
-| 2 | Espejo de los Mundos y Ordená el Mito: cartas enfrentadas sobre el agua, e ilustración que toma color con cada escena | Armado. Falta que se use en el celular de verdad. |
-| 3 | Portada | Sin empezar |
+| 1 | Oráculo y Colección: apertura con pistas, conversión a plata u oro, arcoíris | Integrado (SW v3.12.0). Willy lo probó en el celular: va fluido. |
+| 2 | Espejo de los Mundos y Ordená el Mito: cartas enfrentadas sobre el agua, e ilustración que toma color con cada escena | Integrado (SW v3.12.0). Falta que se use en el celular de verdad. |
+| 3 | Portada: una isla por módulo sobre un mar de nubes, que se enciende con el progreso | Armado. Falta que se use en el celular de verdad. |
 | 4 | El Cielo de los Mitos y El Mapa del Héroe | Sin empezar |
 
 Ya corregido: las preguntas del guardián no nombran al personaje, y el arcoíris sale recién con la historia completa y leída. Ordená el Mito ya no muestra íconos en emoji.

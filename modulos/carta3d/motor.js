@@ -115,7 +115,7 @@ export class Motor {
   // resorte del dedo + vaivén suave cuando nadie toca
   mueve(dt, t) {
     const i = this.incl, p = this.puntero;
-    const ox = p.activo ? p.x * .62 : Math.sin(t * .55) * .24, oy = p.activo ? p.y * .5 : Math.sin(t * .83 + 1) * .13;
+    const g = this.giro, ox = p.activo ? p.x * .62 : Math.sin(t * .55) * .24 + (g ? g.x * .9 : 0), oy = p.activo ? p.y * .5 : Math.sin(t * .83 + 1) * .13 + (g ? g.y * .7 : 0);
     const k = p.activo ? 60 : 9, f = p.activo ? 11 : 5; dt = Math.min(dt, .033);
     i.vx += ((ox - i.x) * k - i.vx * f) * dt; i.vy += ((oy - i.y) * k - i.vy * f) * dt;
     i.x += i.vx * dt; i.y += i.vy * dt;

@@ -118,7 +118,7 @@ Cuando diseñes o documentes un módulo nuevo, usá esta estructura en `ROADMAP.
 
 **En la raíz:** los HTML de entrada (`index.html`, `coleccion.html`, `oraculo.html`, `cielo.html`, `mapa.html`, `ordena.html`, `espejo.html`), `nucleo.js` (estado y persistencia compartidos, key `feli-mitos-v2`, 5 perfiles), `app.js` y `estilos.css` (Colección), `hub.js` y `hub.css` (portada), `iconos.js`, `iconos-ui.js`, `sw.js` y `fonts/`. Las librerías (Three.js y GSAP) viven en `lib/`.
 
-**En `modulos/`:** `cielo.*`, `mapa.*`, `mapa-geo.js`, `ordena.*`, `espejo.*`, `oraculo.*`, `carrusel.js` y `motor-trazado.js` (motor SVG desacoplado, lo usan Cielo y Mapa). En `modulos/carta3d/`, todo lo que va en 3D: la apertura y la conversión de cartas (Oráculo y Colección), el agua de Espejo (`mundos.js`) y la ilustración de Ordená (`cuadro.js`); las capas por personaje están en `imagenes/carta3d/`.
+**En `modulos/`:** `cielo.*`, `mapa.*`, `mapa-geo.js`, `ordena.*`, `espejo.*`, `oraculo.*`, `carrusel.js` y `motor-trazado.js` (motor SVG desacoplado, lo usan Cielo y Mapa). En `modulos/carta3d/`, todo lo que va en 3D: la apertura y la conversión de cartas (Oráculo y Colección), el agua de Espejo (`mundos.js`), la ilustración de Ordená (`cuadro.js`) y las islas de la portada (`portada.js` y `formas.js`); las capas por personaje están en `imagenes/carta3d/`.
 
 **En `data/`:** `personajes.json`, `capitulos_dificil.json` (textos densos, solo partida Difícil), `preguntas_lectura.json`, `galeria_obras.json`, `constelaciones.json`, `espejos.json`, `viajes.json`, `mitos_ordena.json`, `datos_ola1.json`.
 
