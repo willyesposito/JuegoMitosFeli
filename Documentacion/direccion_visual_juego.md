@@ -21,21 +21,30 @@ La primera implementación aprobada es la carta en 3D, probada en dos páginas: 
 
 **Orden de los marcos.** Bronce al descubrirla, plata u oro al completar la historia según su tier, arcoíris al completarla y leerla. Un personaje normal completo lleva su sello y pasa de bronce a arcoíris.
 
-**Color de la luz por mitología** al abrir: dorada para griega, hielo para nórdica, cobre para romana. Al estallar toma el color propio de la carta. Una mitología nueva define su luz y su marco antes de entrar.
+**Color de la luz por mitología**, en el modo Difícil y la consulta dorada: dorada para griega, hielo para nórdica, cobre para romana. Al estallar toma el color propio de la carta. Una mitología nueva define su luz y su marco antes de entrar.
 
 ## 3. Las pistas son el desafío
 
-En el modo Fácil del Oráculo la carta suelta, en este orden: la luz de su mitología, dos pistas, la silueta y la tercera pista. Los nombres para elegir están desde el principio y se puede contestar en cualquier momento.
+En el modo Fácil del Oráculo la carta empieza con **una sola pista**. Cada fallo suelta la siguiente, en este orden (corrección de Willy después de probarlo en el celular, 2026-12-21):
 
-- Las pistas caen solas cada pocos segundos, pero **no hay cuenta regresiva ni apuro**: después de la última, la carta espera.
-- Tocar la carta o "Otra pista" adelanta la siguiente.
-- Errar apaga ese nombre y suelta otra pista. Nunca bloquea ni saca la carta.
-- Los nombres de relleno salen de personajes sin descubrir y se eligen para que cada pista descarte alguno.
+1. Algo de su historia, amplio. Está desde el principio.
+2. Algo de su historia que casi lo dice.
+3. Una mitología de la que **no** es.
+4. La silueta.
+
+- Los cinco nombres están desde el principio y se puede contestar en cualquier momento. Las pistas no caen por tiempo ni hay botón para pedirlas.
+- Las dos primeras están en `pistas_historia` de `personajes.json`. No nombran al personaje ni su mitología. La tercera la arma el juego, y elige una que descarte alguno de los nombres que quedan.
+- Hasta que se adivina, la luz de la carta es violeta para todas: el color de la mitología la delataría.
+- No hay cuenta regresiva ni apuro: la carta espera.
+- Errar apaga ese nombre. Nunca bloquea ni saca la carta.
+- Los nombres de relleno salen de personajes sin descubrir. Dos son de otra mitología, para que la tercera pista sirva.
 - La jugadora sigue eligiendo qué carta perseguir en el abanico.
 
 El modo Difícil del Oráculo conserva su desafío de comparación de cualidades y la consulta dorada conserva su guardián. Los dos terminan con la misma apertura.
 
 **Preguntas del guardián:** ni la pregunta ni sus opciones nombran al personaje de la carta. Se habla de "este héroe", "esta diosa" o "su martillo".
+
+**Textos que se lean.** En la placa de la carta va solo el nombre, claro sobre fondo oscuro y lo más grande que entre. El título del personaje y las pistas van como texto común de la pantalla, nunca dibujados dentro de la carta. Mínimo 16 px.
 
 ## 4. Con qué se hace
 

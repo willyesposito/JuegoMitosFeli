@@ -10,8 +10,7 @@ import { Carta, suelta } from './carta.js';
 import Apertura from './apertura.js';
 import Convierte from './convierte.js';
 
-const FASES = ['luz', 'p1', 'p2', 'sil', 'p3'];
-const LUZ = { griega: 'Luz dorada: viene de los mitos griegos', nordica: 'Luz de hielo: viene de los mitos nórdicos', romana: 'Luz de cobre: viene de los mitos romanos' };
+const FASES = ['p1', 'p2', 'no', 'sil'];
 const TIPO_METAL = { dorado: 'oro', plateado: 'plata' };
 const mezclar = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [a[i], a[j]] = [a[j], a[i]]; } return a; };
 
@@ -29,7 +28,7 @@ function armar() {
   raiz = document.createElement('div'); raiz.className = 'c3d'; raiz.hidden = true; raiz.tabIndex = -1; raiz.setAttribute('role', 'dialog'); raiz.setAttribute('aria-modal', 'true');
   raiz.innerHTML = `<canvas class="c3d-lienzo" aria-hidden="true"></canvas>
     <button class="c3d-volver" type="button">← Volver</button>
-    <div class="c3d-panel c3d-fuera"><ul class="c3d-pistas" aria-live="polite"></ul><div class="c3d-nombres" role="group" aria-label="¿Quién es?"></div><button class="c3d-otra" type="button">Otra pista</button></div>
+    <div class="c3d-panel c3d-fuera"><ul class="c3d-pistas" aria-live="polite"></ul><div class="c3d-nombres" role="group" aria-label="¿Quién es?"></div><p class="c3d-ayuda">Si fallás, te da otra pista</p></div>
     <div class="c3d-fin"><p class="c3d-sello" role="status"></p><p class="c3d-texto"></p><div class="c3d-acciones"></div></div>`;
   $ = c => raiz.querySelector('.c3d-' + c); lienzo = $('lienzo');
   M = new Motor(lienzo); document.body.appendChild(raiz);
@@ -38,7 +37,7 @@ function armar() {
   for (const n of ['pointerup', 'pointercancel']) lienzo.addEventListener(n, e => { if (baja && n === 'pointerup' && Math.hypot(e.clientX - baja[0], e.clientY - baja[1]) < 10 && performance.now() - baja[2] < 350) toca(); baja = null; if (e.pointerType !== 'mouse') M.puntero.activo = false; });
   lienzo.addEventListener('pointerleave', () => { M.puntero.activo = false; });
   lienzo.addEventListener('webglcontextlost', e => { e.preventDefault(); const j = juego; reinicia(); j?.falla(new Error('El dispositivo cortó el 3D')); });
-  $('otra').addEventListener('click', otraPista); $('volver').addEventListener('click', () => cierra('volver'));
+  $('volver').addEventListener('click', () => cierra('volver'));
   raiz.addEventListener('keydown', e => { if (e.key === 'Escape' && !$('volver').hidden) cierra('volver'); });
   addEventListener('resize', () => { if (juego) medir(); });
 }
@@ -75,11 +74,12 @@ export function puede() {
 // deja listas las texturas comunes para que la primera carta abra enseguida
 export const calentar = () => cargarComun().catch(() => { });
 
-/* alAcertar guarda el descubrimiento apenas se adivina; alPista, alErrar y alEstallar son para el sonido. */
+/* `pistas` son dos, de la historia; `descarta` recibe los ids que siguen en juego y
+   devuelve el texto de la tercera. alAcertar guarda el descubrimiento apenas se adivina; alPista, alErrar y alEstallar son para el sonido. */
 export const abrirConPistas = o => entra(o.personaje, 'bronce', c => ({
   ...o, tipo: 'abrir', titulo: 'Adiviná quién es', escena: (ap ??= new Apertura(M)).pon(c, o.personaje.mitologia),
   arma() {
-    $('pistas').innerHTML = '<li class="c3d-nueva">¿Quién es? Contestá cuando quieras</li>'; $('otra').hidden = false; $('volver').hidden = false;
+    $('pistas').innerHTML = '<li class="c3d-nueva">¿Quién es? Contestá cuando quieras</li>'; $('ayuda').hidden = false; $('volver').hidden = false;
     $('nombres').replaceChildren(...o.nombres.map(x => { const b = document.createElement('button'); b.type = 'button'; b.textContent = x.nombre; b.dataset.id = x.id; b.addEventListener('click', () => contesta(x.id, b)); return b; }));
     $('panel').classList.remove('c3d-fuera');
   },
@@ -87,15 +87,13 @@ export const abrirConPistas = o => entra(o.personaje, 'bronce', c => ({
 export const revelar = o => entra(o.personaje, 'bronce', c => ({ ...o, tipo: 'abrir', titulo: 'Se abre la carta', escena: (ap ??= new Apertura(M)).pon(c, o.personaje.mitologia).directa(), arma() { if (M.reducido) ap.ev.abre = -ap.final; } }));
 export const convertir = o => entra(o.personaje, TIPO_METAL[o.personaje.tier] ?? 'bronce', c => ({ ...o, titulo: 'La carta se convierte', escena: (cv[o.tipo] ??= new Convierte(M, o.tipo)).pon(c), arma() { if (M.reducido) t = actual.final; } }));
 
-/* Nombres para elegir: el correcto y hasta cuatro de `pozo`, buscados para que
-   cada pista descarte alguno. Uno de otra mitología cae con la luz, uno de
-   cualidades lejanas cae con la segunda pista y dos parecidos quedan hasta el
-   final. No entra nadie nombrado en las propias pistas. */
+/* Nombres para elegir: el correcto y hasta cuatro de `pozo`. Dos son de otra
+   mitología, para que la pista de «no es de...» sirva. No entra nadie nombrado
+   en las propias pistas. */
 export function elegirNombres(p, pozo) {
-  const v = x => Object.values(x.atributos ?? {}), yo = v(p), lejos = x => v(x).reduce((s, n, i) => s + Math.abs(n - yo[i]), 0), dicho = (p.pistas_deduccion ?? []).join(' ');
-  const resto = mezclar(pozo.filter(x => x.id !== p.id && !dicho.includes(x.nombre))), misma = resto.filter(x => x.mitologia === p.mitologia).sort((a, b) => lejos(a) - lejos(b)), otra = resto.filter(x => x.mitologia !== p.mitologia), s = [], pon = x => x && s.length < 4 && !s.includes(x) && s.push(x);
-  pon(otra[0]); if (misma.length < 6) pon(otra[1]); pon(mezclar(misma.slice(misma.length >> 1))[0]); mezclar(misma.slice(0, Math.max(4, misma.length >> 2))).slice(0, 2).forEach(pon); [...misma, ...otra].forEach(pon);
-  return mezclar([p, ...s]);
+  const dicho = p.pistas_historia.join(' '), resto = mezclar(pozo.filter(x => x.id !== p.id && !dicho.includes(x.nombre)));
+  const otra = resto.filter(x => x.mitologia !== p.mitologia).slice(0, 2), misma = resto.filter(x => x.mitologia === p.mitologia).slice(0, 2);
+  return mezclar([p, ...new Set([...otra, ...misma, ...resto])].slice(0, 5));
 }
 
 /* ---------- Durante la escena ---------- */
@@ -108,20 +106,23 @@ function zonas() {
 function medir() { M.medida(innerWidth, innerHeight, devicePixelRatio || 1); zonas(); }
 
 function dice(f) {
-  const li = document.createElement('li'), L = $('pistas'), p = juego.p; if (!juego.dichas++) L.replaceChildren(); [...L.children].forEach(x => x.classList.remove('c3d-nueva')); li.className = 'c3d-nueva';
-  if (f === 'luz') { li.textContent = LUZ[p.mitologia] ?? juego.origen; li.classList.add('c3d-luz'); } else if (f === 'sil') { li.textContent = 'Esta es su silueta'; li.classList.add('c3d-silueta'); } else { L.querySelector('.c3d-silueta')?.remove(); li.textContent = juego.pistas[f[1] - 1]; }
-  L.append(li); $('otra').hidden = f === 'p3'; zonas(); juego.alPista?.(f);
+  const L = $('pistas'), pon = x => { const li = document.createElement('li'); li.className = 'c3d-nueva'; li.textContent = x; L.append(li); };
+  if (!juego.dichas++) L.replaceChildren(); [...L.children].forEach(x => x.classList.remove('c3d-nueva'));
+  if (f === 'no') pon(juego.descarta([...$('nombres').querySelectorAll('button:not(:disabled)')].map(b => b.dataset.id)));
+  else pon(f === 'sil' ? 'Esta es su silueta' : juego.pistas[f === 'p1' ? 0 : 1]);
+  $('ayuda').hidden = f === 'sil'; zonas(); juego.alPista?.(f);
 }
 const adivinando = () => juego?.nombres && ap.ev.abre > 1e8;
-function otraPista() { if (!adivinando()) return; const e = ap.ev, i = FASES.findIndex(f => e[f] > t); if (i < 0) return; const d = e[FASES[i]] - t; for (let k = i; k < 5; k++) e[FASES[k]] -= d; }
+// la primera pista llega sola; las demás, una por cada fallo
+function otraPista() { if (!adivinando()) return; const e = ap.ev, f = FASES.find(f => e[f] > t); if (f) e[f] = t; }
 function contesta(id, b) {
   if (!adivinando()) return;
   if (id !== juego.p.id) { b.disabled = true; ap.ev.mal = t; juego.alErrar?.(); const j = juego; setTimeout(() => { if (juego === j) otraPista(); }, M.reducido ? 0 : 450); return; }
   ap.ev.abre = M.reducido ? t - ap.final : t; $('panel').classList.add('c3d-fuera'); $('volver').hidden = true; juego.alAcertar?.();
 }
 const fin = () => actual === ap ? ap.ev.abre + ap.final : actual.final;
-// un toque adelanta: la pista siguiente, o el final de la animación
-function toca() { if (adivinando()) otraPista(); else if (t < fin()) t = fin(); }
+// un toque adelanta la primera pista o el final de la animación
+function toca() { if (adivinando()) { if (ap.ev.p1 > t) otraPista(); } else if (t < fin()) t = fin(); }
 
 function termina() {
   juego.listo = true; const S = $('sello'), A = $('acciones'), r = juego.alFinal();

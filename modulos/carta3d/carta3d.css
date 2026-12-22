@@ -11,18 +11,17 @@ body.c3d-abierto { overflow: hidden; }
 .c3d-panel > * { width: 100%; max-width: 560px; }
 .c3d-panel.c3d-fuera { opacity: 0; transform: translateY(24px); visibility: hidden; transition: opacity .3s, transform .4s, visibility 0s .4s; }
 .c3d-pistas { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 5px; text-align: center; text-wrap: balance; text-shadow: 0 1px 6px #000, 0 0 2px #000; }
-.c3d-pistas li { font-size: .95rem; line-height: 1.32; color: #d9d0e6; animation: c3d-cae .6s cubic-bezier(.2, .9, .3, 1.2) both; }
-.c3d-pistas .c3d-nueva { font-size: 1.12rem; color: #fff; }
-.c3d-pistas .c3d-luz { font: 700 .95rem/1.3 "Cinzel", serif; }
+.c3d-pistas li { font-size: 1.12rem; line-height: 1.34; color: #fff; animation: c3d-cae .6s cubic-bezier(.2, .9, .3, 1.2) both; }
 @keyframes c3d-cae { from { opacity: 0; transform: translateY(-26px) scale(1.06); filter: blur(5px); } }
 .c3d-nombres { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; pointer-events: auto; }
 .c3d-nombres button { min-height: 48px; padding: 0 18px; border-radius: 24px; font: 700 1rem "Cinzel", serif; background: #1c1232d9; border: 1px solid #f3cf7a80; transition: opacity .4s, transform .15s; }
 .c3d-nombres button:active { transform: scale(.95); }
 .c3d-nombres button:disabled { opacity: .32; text-decoration: line-through; border-color: #fff3; cursor: default; }
-.c3d-otra { pointer-events: auto; min-height: 44px; width: auto !important; padding: 0 18px; border-radius: 22px; border: 1px solid #fbf6ea40; background: #0b071699; }
+.c3d-ayuda { margin: 0; text-align: center; font-size: 1rem; color: #e6def0; text-shadow: 0 1px 6px #000; }
 .c3d-fin { position: absolute; left: 0; right: 0; bottom: 0; padding: 0 14px max(18px, env(safe-area-inset-bottom)); display: flex; flex-direction: column; align-items: center; gap: 10px; opacity: 0; visibility: hidden; transition: opacity .5s; }
 .c3d-fin.c3d-ve { opacity: 1; visibility: visible; }
 .c3d-fin p { margin: 0; text-align: center; text-wrap: balance; text-shadow: 0 1px 10px #000, 0 0 2px #000; }
+.c3d-texto { font-size: 1.12rem; line-height: 1.4; white-space: pre-line; }
 .c3d-texto:empty { display: none; }
 .c3d-sello { font: 800 1.35rem/1.2 "Cinzel", serif; }
 .c3d-ve .c3d-sello { animation: c3d-sello .55s cubic-bezier(.2, 1.5, .4, 1) both; }
@@ -36,11 +35,16 @@ body.c3d-abierto { overflow: hidden; }
 .c3d-acciones .c3d-principal { background: #f3cf7a; color: #23160a; border-color: #f3cf7a; }
 /* los avisos del juego se leen por encima de la escena; el botón de volver queda libre */
 body.c3d-abierto .toast-aparicion { z-index: 999; }
-@media (max-height: 720px) { .c3d-pistas .c3d-luz:not(.c3d-nueva) { display: none; } }
+@media (max-height: 720px) { .c3d-pistas li { font-size: 1rem; } }
 @media (min-aspect-ratio: 11/10) {
   .c3d-panel { left: 52%; top: 64px; justify-content: center; padding-right: 28px; }
-  .c3d-pistas { text-align: left; } .c3d-pistas li { font-size: 1.05rem; } .c3d-pistas .c3d-nueva { font-size: 1.3rem; }
-  .c3d-nombres { justify-content: flex-start; } .c3d-otra { align-self: flex-start; }
+  .c3d-pistas { text-align: left; } .c3d-pistas li { font-size: 1.2rem; }
+  .c3d-nombres { justify-content: flex-start; } .c3d-ayuda { text-align: left; }
   .c3d-fin { left: 56%; top: 64px; justify-content: center; }
+}
+/* celular acostado */
+@media (min-aspect-ratio: 11/10) and (max-height: 480px) {
+  .c3d-panel { left: 47%; top: 8px; gap: 8px; padding-bottom: max(8px, env(safe-area-inset-bottom)); }
+  .c3d-pistas li { font-size: 1rem; } .c3d-nombres { gap: 6px; } .c3d-nombres button { min-height: 44px; padding: 0 14px; }
 }
 @media (prefers-reduced-motion: reduce) { .c3d, .c3d * { animation: none !important; transition: none !important; } }
