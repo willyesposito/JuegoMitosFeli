@@ -130,5 +130,7 @@ Decisiones individuales en `Documentacion/criterio_riqueza_narrativa_2026-11-04.
 
 * [2026-12] **Toda ilustración suma magia, sin llegar a dar miedo, y representa fielmente el mito.** Un tono apenas siniestro vale si el personaje lo pide (Hel). La magia sale del episodio: en mortales como Paris o Helena viene de los dioses o del entorno, nunca de un poder propio. Revisar que el efecto no contradiga la historia: en Frigg, el muérdago es lo único que no lleva hilo de luz, porque no juró.
 
+* [2026-12] **Las ilustraciones tienen que ser más desafiantes y maduras, sin llegar a dar miedo.** Willy: «Sigurd podría estar por pelear con el dragón». Elegir el momento de tensión del episodio, justo antes del choque, con el rival a la vista. Sin sangre, heridas ni calaveras. Nada de retratos quietos ni caras aniñadas en personajes adultos. Detalle en `Documentacion/estilo_visual_aprobado.md` §7.
+
 * [2026-12] **Las cartas salen de sobres al azar y todo se adivina.** Willy cambió la elección entre tres cartas por sobres: bronce entero, plata y oro de a hilos del destino. Cada carta y cada hilo se ganan adivinando, no solo el héroe completo. Prefiere que el recorrido sea largo. Reemplaza la regla del abanico de 3 cartas. Reglas en `Documentacion/spec_funcional.md` §3.
 * [2026-12] **En los minijuegos, cada parte se juega distinto, dura dos o tres minutos y el tablero cambia al repetir.** Willy: el Puente era muy difícil y largo y «se repite siempre lo mismo». Aprobó la propuesta para los tres. Vale para cualquier minijuego nuevo.
