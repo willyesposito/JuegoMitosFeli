@@ -1,6 +1,6 @@
 # Minijuegos nuevos: fuentes, interpretación y suavizado
 
-Diciembre 2026. Todo en borrador. Páginas de prueba: `balanza.html`, `puente.html` y `mictlan.html`.
+Diciembre 2026. Publicado el 22/12/2026. Páginas: `balanza.html`, `puente.html` y `mictlan.html`.
 
 ## La Balanza de Maat
 
@@ -16,7 +16,7 @@ Diciembre 2026. Todo en borrador. Páginas de prueba: `balanza.html`, `puente.ht
 
 **Nota de suavizado:** no se nombra a la devoradora de corazones. Setna: se omite el episodio de Tabubua y queda como un gran susto. Verdad y Mentira: donde el papiro dice que lo dejan ciego, se cuenta que perdió la luz de los ojos. Los dos entierros: se omite el castigo del hombre rico.
 
-**Dudas:** el buey gigante de Verdad y Mentira se escribió de memoria, sobre la traducción de Lichtheim. Hay que verificarlo antes de publicar.
+**Verificado el 22/12/2026:** el buey con un cuerno en cada montaña, la respuesta de los dioses y el cuchillo hecho con una montaña de cobre están en la [traducción publicada por Tour Egypt](https://www.touregypt.net/blindingoftruth.htm).
 
 ## El Puente de Rama
 
@@ -46,4 +46,4 @@ Esto respalda en Sahagún varios puntos que `hindu_azteca_2026-12.md` (PR 84) de
 
 **Nota de suavizado:** no se cuenta que al perro lo mataban para acompañar a su dueño ni cómo se trataba el cuerpo. El viento «corta» como obsidiana, pero no lastima: hace volver un paso. Mictlantecuhtli aparece solemne y tranquilo, sin sangre ni huesos sueltos.
 
-**Dudas:** la lista de «nueve niveles» con una prueba en cada uno mezcla a Sahagún con el Códice Vaticano A. El juego no la usa: sigue el orden de Sahagún y menciona solo el noveno lugar. El hilo de algodón al cuello del perro se dibujó de memoria, sobre el mismo capítulo: falta confirmarlo.
+**Dudas:** la lista de «nueve niveles» con una prueba en cada uno mezcla a Sahagún con el Códice Vaticano A. El juego no la usa: sigue el orden de Sahagún y menciona solo el noveno lugar. El hilo flojo de algodón al cuello del perro bermejo está confirmado: Sahagún, citado en [Estudios de Cultura Náhuatl, UNAM](https://nahuatl.historicas.unam.mx/index.php/ecn/article/download/78658/69599).

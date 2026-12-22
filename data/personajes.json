@@ -7476,7 +7476,7 @@
         "titulo": "El señor que juzga a los difuntos",
         "texto": "Al fondo de la Sala de la Doble Verdad, Osiris está sentado en un trono dentro de un santuario con forma de cofre, y detrás de él están Isis y Neftis. Los difuntos llegaban hasta él después de pasar por una balanza donde se pesaba su corazón, mientras Thot, el escriba de los dioses, anotaba el resultado. Si el corazón no pesaba más que la pluma de la verdad, Thot decía ante los dioses: «No se encontró maldad en él». Los dioses repetían que su nombre no olía mal y que le correspondía una casa para siempre en el Campo de las Ofrendas. A ese difunto se lo llamaba «Osiris», con su propio nombre detrás, porque en su pureza se parecía al dios que había vuelto de la muerte. Por eso en los papiros funerarios el difunto aparece siempre como «el Osiris Ani».",
         "porque": "El Libro de los Muertos presenta a Osiris como un modelo y no solo como un juez: quien vive con verdad se vuelve igual a él. Esa idea hacía de la justicia una promesa para cada persona y no un privilegio del faraón. Es una forma de decirle a quien leía el papiro: tu vida sirve de prueba.",
-        "fuente": "vinculo:thot",
+        "fuente": "balanza:setna",
         "estado": "borrador"
       },
       {
@@ -8204,7 +8204,7 @@
         "titulo": "Ante los cuarenta y dos jueces",
         "texto": "Hay una parte del Libro de los Muertos que se recita al entrar en la Sala de la Doble Verdad. El difunto saluda a Osiris, que gobierna el oeste, y dice: «He venido hasta ti, te conozco, conozco tu nombre y conozco los nombres de los cuarenta y dos dioses que viven contigo en esta sala. Te he traído la verdad y he destruido por ti la maldad». Entonces recita, una por una, lo que no hizo: no maltrató a su familia, no puso el mal en lugar de la verdad, no obligó a hacer un trabajo excesivo, no maltrató a los sirvientes, no despreció a los dioses, no quitó los bienes a quien estaba oprimido, no hizo sufrir a nadie. El difunto dice conocer los nombres de esos cuarenta y dos dioses.",
         "porque": "Los egipcios no pedían ser perfectos: pedían haber traído a Maat, es decir, haber vivido sin dañar a la familia, a los que trabajaban para uno ni a los más débiles. La lista habla de cómo tratar a los demás.",
-        "fuente": "vinculo:osiris",
+        "fuente": "balanza:tehutinejt",
         "estado": "borrador"
       }
     ],
@@ -8560,7 +8560,7 @@
         "titulo": "El puente sobre el mar",
         "texto": "Rama ya sabía dónde estaba Sita: en la isla de Lanka, al otro lado del mar. Lo ayudaba un ejército de monos y osos, pero ninguno de ellos podía marchar sobre las olas. Rama hizo ofrendas al dios del océano y, como no había respuesta, tomó su arco y el agua se agitó. Entonces el rey del océano salió entre las olas, lo saludó con respeto y le explicó que el mar no puede dejar de ser hondo, pero que había alguien capaz de cruzarlo: Nala, un mono hijo del artesano de los dioses. Nala dirigió la obra, los demás lo ayudaron y en cinco días quedó tendido un camino de islas de roca hasta Lanka. El ejército avanzó cantando victoria.",
         "porque": "El mito une un paisaje real, una cadena de bancos entre la India y Sri Lanka, con una obra colectiva. Ni el héroe más poderoso cruza solo: hace falta quien sepa construir y muchos que carguen piedras.",
-        "fuente": "vinculo:vishnu",
+        "fuente": "puente:final",
         "estado": "borrador"
       }
     ],

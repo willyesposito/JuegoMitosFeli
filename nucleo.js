@@ -523,9 +523,36 @@ function reconciliarVinculos() {
       }
     }
   }
+  encendidos.push(...cobrarAventuras().map(a => ({ personajeId: a.personaje.id, capituloId: a.capitulo.id })));
   const setsNuevos = revisarSets();
   if (encendidos.length || setsNuevos.length) guardarEstado();
   return { vinculos: encendidos, setsNuevos };
+}
+
+/* ---------- Aventuras: los minijuegos de las mitologías nuevas ----------
+   `premios`: qué capítulo enciende cada tramo completo. Se cobran al terminar el
+   tramo y también al abrir cualquier módulo: si el personaje todavía no está
+   publicado, lo jugado queda guardado y el capítulo se enciende cuando llegue. */
+const AVENTURAS = {
+  balanza: { nombre: "La Balanza de Maat", premios: { tehutinejt: ["maat", "cuarenta_y_dos"], setna: ["osiris", "juez_difuntos"] } },
+  puente: { nombre: "El Puente de Rama", premios: { final: ["rama", "puente"] } },
+  mictlan: { nombre: "El Viaje al Mictlán", premios: { final: ["mictlantecuhtli", "base"] } }
+};
+
+function cobrarAventuras() {
+  const nuevos = [];
+  for (const [id, { premios }] of Object.entries(AVENTURAS)) {
+    for (const [tramo, [personajeId, capituloId]] of Object.entries(premios)) {
+      if (!estado[id]?.completos?.includes(tramo)) continue;
+      const personaje = porId(personajeId);
+      const capitulo = personaje && capitulosDe(personaje).find(c => c.id === capituloId);
+      if (!capitulo || capitulo.estado !== "publicado" || capitulosEncendidosDe(personajeId).includes(capituloId)) continue;
+      desbloquear(personajeId);
+      encenderCapitulo(personajeId, capituloId);
+      nuevos.push({ personaje, capitulo });
+    }
+  }
+  return nuevos;
 }
 
 /* ---------- Sets temáticos ---------- */
@@ -638,6 +665,7 @@ function pistaCapituloVelado(capitulo, encendido, nombresConstelaciones, persona
       ? `Trazá ${nombre} en El Cielo de los Mitos para encender este capítulo.`
       : "Se enciende trazando una constelación en El Cielo de los Mitos.";
   }
+  if (AVENTURAS[modulo]) return `Jugá ${AVENTURAS[modulo].nombre} para encender este capítulo.`;
   if (modulo === "oraculo") {
     return "Resolvé el desafío del Oráculo en modo difícil, sin fallar ni una vez.";
   }
@@ -777,6 +805,7 @@ function destinoCapituloVelado(capitulo) {
     if (ancla && !estaDesbloqueada(ancla)) return "oraculo.html";
     return `cielo.html?const=${encodeURIComponent(condicion || "")}`;
   }
+  if (AVENTURAS[modulo]) return `${modulo}.html`;
   if (modulo === "oraculo") return "oraculo.html?modo=dificil";
   if (modulo === "ordena") return existe("ordena") ? `ordena.html?mito=${encodeURIComponent(condicion || "")}` : null;
   if (modulo === "mapa") return existe("mapa") ? `mapa.html?viaje=${encodeURIComponent(condicion || "")}` : null;
