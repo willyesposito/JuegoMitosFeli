@@ -2,7 +2,7 @@
    nuevas (La Balanza de Maat, El Puente de Rama y El Viaje al Mictlán).
    Va después de nucleo.js, iconos-ui.js y pantalla.js.
 
-   prepararAventura()       carga personajes y perfil, y enciende lo que faltaba
+   prepararAventura(id)     carga personajes y perfil, y enciende y paga lo que faltaba
    progresoAventura(id)     lo ganado en ese juego, guardado en el perfil activo
    completarAventura(...)   guarda un tramo y devuelve los capítulos que encendió
    hojaCuento(hoja, {...})  la hoja con el final de un tramo: relato, ¿Por qué? y premios
@@ -10,15 +10,18 @@
    Sus textos viven en data/<juego>.json. Qué capítulo enciende cada tramo está en
    AVENTURAS, en nucleo.js. */
 
-async function prepararAventura() {
+async function prepararAventura(id) {
   try { await cargarPersonajes(); } catch (e) { /* las cartas ganadas están en el perfil: alcanza para jugar */ }
   cargarEstado();
   reconciliarVinculos();
   cargarAventuras();
+  progresoAventura(id);
+  const debidos = pagarPartes(id);
+  if (debidos) avisar(debidos === 1 ? "Ganaste un sobre por la parte que ya habías hecho" : `Ganaste ${debidos} sobres por las partes que ya habías hecho`, "sobre");
 }
 
 function progresoAventura(id) {
-  if (!estado[id] || !Array.isArray(estado[id].completos)) estado[id] = { completos: [] };
+  if (!estado[id] || !Array.isArray(estado[id].completos)) estado[id] = { completos: [], pagados: [] };
   return estado[id].completos;
 }
 function completarAventura(id, tramo) {
@@ -27,10 +30,13 @@ function completarAventura(id, tramo) {
   if (nueva) hechos.push(tramo);
   const encendidos = cobrarAventuras();
   guardarEstado();
-  // el puente y el viaje dan su sobre al llegar al final, no en cada etapa
-  if (id === "balanza" || tramo === "final") ganarSobre(nueva);
+  // repetir da sobre solo si ya no queda ninguna aventura nueva, y por el recorrido entero, no por parte
+  sobreRecienGanado = pagarPartes(id) > 0;
+  if (!nueva && (id === "balanza" || tramo === "final")) ganarSobre(false);
   return encendidos;
 }
+
+const avisoDeSobre = () => sobreRecienGanado ? `<p class="hoja-tambien">Ganaste un sobre. <a href="oraculo.html">Abrirlo en el Oráculo</a></p>` : "";
 
 /* `botones`: [{ texto, alTocar }]. El primero es el principal.
    `encendidos`: lo que devolvió completarAventura, para contarlo y poder ir a leerlo.
@@ -46,7 +52,7 @@ function hojaCuento(hoja, { previo, titulo, texto, porque, encendidos = [], jueg
       ${texto.map(p => `<p class="relato">${p}</p>`).join("")}
       <div class="porque"><h3>${iconoUI("porque")}¿Por qué?</h3><p>${porque}</p></div>
       ${encendidos.map(({ personaje, capitulo }) => `<p class="hoja-tambien">Se encendió un capítulo de ${personaje.nombre}: «${capitulo.titulo}». <a href="coleccion.html?ver=${encodeURIComponent(personaje.id)}">Ver la carta</a></p>`).join("")}
-      ${sobreRecienGanado ? `<p class="hoja-tambien">Ganaste un sobre. <a href="oraculo.html">Abrirlo en el Oráculo</a></p>` : ""}
+      ${avisoDeSobre()}
       ${regalo === "listo" ? `<p class="hoja-tambien">¡Terminaste el juego! Ganaste un ${AVENTURAS[juego].dorado}. <a href="oraculo.html">Descubrir quién es</a></p>`
         : regalo ? `<p class="hoja-tambien">¡Terminaste el juego! Ganaste un ${AVENTURAS[juego].dorado}. Todavía está en camino: el Oráculo te lo guarda.</p>` : ""}
     </div>

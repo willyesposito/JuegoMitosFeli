@@ -144,7 +144,7 @@ async function llegar() {
   if (quedan) { tablero++; armarTablero(); jugar(); return; }
   completarAventura("mictlan", laEtapa().id);
   const ultima = etapa === datosMictlan.etapas.length - 1;
-  placaMictlan(`<p class="mictlan-papel">Etapa ${etapa + 1} cumplida</p><p class="relato">${laEtapa().logro}</p><button class="boton boton--oro" type="button">${ultima ? "Llegar al final" : "Usar el próximo papel"}</button>`, ultima ? terminar : () => empezarEtapa(etapa + 1));
+  placaMictlan(`<p class="mictlan-papel">Etapa ${etapa + 1} cumplida</p><p class="relato">${laEtapa().logro}</p>${avisoDeSobre()}<button class="boton boton--oro" type="button">${ultima ? "Llegar al final" : "Usar el próximo papel"}</button>`, ultima ? terminar : () => empezarEtapa(etapa + 1));
 }
 
 async function terminar() {
@@ -186,7 +186,7 @@ async function iniciar() {
     guia("No pude cargar el camino. Probá de nuevo con conexión.");
     return;
   }
-  await prepararAventura();
+  await prepararAventura("mictlan");
   $m("camino").addEventListener("pointerdown", bajaDedo);
   addEventListener("pointerup", subeDedo);
   addEventListener("pointercancel", () => { tactoCamino = null; });

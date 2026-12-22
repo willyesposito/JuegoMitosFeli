@@ -244,7 +244,12 @@ function normalizarPerfil(p) {
   if (p.reliquias && Array.isArray(p.reliquias.completados)) base.reliquias = p.reliquias;
   if (p.encrucijada && Array.isArray(p.encrucijada.completados)) base.encrucijada = p.encrucijada;
   // Minijuegos de las mitologías nuevas (modulos/aventura.js, progresoAventura()).
-  for (const id of ["balanza", "puente", "mictlan"]) if (p[id] && Array.isArray(p[id].completos)) base[id] = p[id];
+  // `pagados`: las partes que ya dieron su sobre. Volver a jugar borra `completos`, no esto.
+  for (const id of ["balanza", "puente", "mictlan"]) if (p[id] && Array.isArray(p[id].completos)) {
+    const { completos, pagados } = p[id];
+    // antes, el puente y el viaje daban un solo sobre, al final: cuenta como el de la primera parte
+    base[id] = { ...p[id], pagados: Array.isArray(pagados) ? pagados : id === "balanza" ? [...completos] : completos.includes("final") ? [AVENTURAS[id].partes[0]] : [] };
+  }
   // Preguntas de lectura de la partida difícil (app.js, estadoLectura()).
   if (p.lectura && Array.isArray(p.lectura.leidos)) base.lectura = p.lectura;
   for (const id of base.global.descubiertos) {
@@ -713,16 +718,14 @@ async function cargarAventuras() {
       ...(espejo || []).map(e => ({ modulo: "espejo", id: e.id, mundo: e.mundo, heroes: [e.griego, e.nordico] })),
       ...encrucijada.map(d => ({ modulo: "encrucijada", id: d.id, heroes: [], alguno: d.respuestas.map(r => r.personaje) })),
       ...reliquias.map(r => ({ modulo: "reliquias", id: r.id, heroes: [r.personaje], pide: r.condicion })),
-      ...balanza.flatMap(b => b.casos.map(c => ({ modulo: "balanza", id: c.id, heroes: [] }))),
-      ...puente.map(() => ({ modulo: "puente", id: "final", heroes: [] })),
-      ...mictlan.map(() => ({ modulo: "mictlan", id: "final", heroes: [] }))
+      ...Object.entries({ balanza, puente, mictlan }).flatMap(([modulo, publicado]) => publicado.length ? AVENTURAS[modulo].partes.map(id => ({ modulo, id, heroes: [] })) : [])
     ];
   } catch (e) { aventuras = null; }
   return aventuras;
 }
 
 function aventuraHecha({ modulo, id }) {
-  const hechas = estado[modulo]?.completadas || estado[modulo]?.completados || estado[modulo]?.completos || [];
+  const hechas = estado[modulo]?.pagados || estado[modulo]?.completadas || estado[modulo]?.completados || estado[modulo]?.completos || [];
   // en La Encrucijada se guarda también a quién se mandó
   return modulo === "encrucijada" ? hechas.some(h => h.startsWith(`${id}:`)) : hechas.includes(id);
 }
@@ -749,17 +752,29 @@ function ganarSobre(nueva) {
   return sobreRecienGanado;
 }
 
+/* Los minijuegos dan un sobre por parte, la primera vez que se la completa. Paga
+   también las que se hayan completado antes de esta regla. Devuelve cuántos dio. */
+function pagarPartes(id) {
+  const e = estado[id], deben = AVENTURAS[id].partes.filter(t => e.completos.includes(t) && !e.pagados.includes(t));
+  if (!deben.length || !quedaAlgoPorSalir()) return 0;
+  e.pagados.push(...deben);
+  estado.sobres.tengo += deben.length;
+  guardarEstado();
+  return deben.length;
+}
+
 /* ---------- Aventuras: los minijuegos de las mitologías nuevas ----------
    Se juegan desde el principio, sin tener ninguna carta. Por eso siempre hay una
    aventura para ganar un sobre.
+   `partes`: cada una da un sobre la primera vez.
    `tramos`: lo que hay que completar para terminar el juego. `premios`: qué
    capítulo enciende cada tramo; si falta la carta, queda guardado y se enciende al
    conseguirla. Al terminar el juego entero, regala un héroe dorado al azar de su
    `mitologia`, que se descubre en el Oráculo. */
 const AVENTURAS = {
-  balanza: { nombre: "La Balanza de Maat", mitologia: "egipcia", dorado: "héroe dorado egipcio", tramos: ["tehutinejt", "setna", "mentira"], premios: { tehutinejt: ["maat", "cuarenta_y_dos"], setna: ["osiris", "juez_difuntos"] } },
-  puente: { nombre: "El Puente de Rama", mitologia: "hindu", dorado: "héroe dorado hindú", tramos: ["final"], premios: { final: ["rama", "puente"] } },
-  mictlan: { nombre: "El Viaje al Mictlán", mitologia: "azteca", dorado: "héroe dorado azteca", tramos: ["final"], premios: { final: ["mictlantecuhtli", "guardian"] } }
+  balanza: { nombre: "La Balanza de Maat", mitologia: "egipcia", dorado: "héroe dorado egipcio", partes: ["tehutinejt", "setna", "mentira"], tramos: ["tehutinejt", "setna", "mentira"], premios: { tehutinejt: ["maat", "cuarenta_y_dos"], setna: ["osiris", "juez_difuntos"] } },
+  puente: { nombre: "El Puente de Rama", mitologia: "hindu", dorado: "héroe dorado hindú", partes: ["dia1", "dia2", "dia3", "dia4", "dia5"], tramos: ["final"], premios: { final: ["rama", "puente"] } },
+  mictlan: { nombre: "El Viaje al Mictlán", mitologia: "azteca", dorado: "héroe dorado azteca", partes: ["montanas", "serpiente", "lagartija", "viento", "rio"], tramos: ["final"], premios: { final: ["mictlantecuhtli", "guardian"] } }
 };
 
 const doradosDe = id => personajes.filter(p => p.tier === "dorado" && p.mitologia === AVENTURAS[id].mitologia);
