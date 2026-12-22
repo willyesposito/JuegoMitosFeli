@@ -54,6 +54,11 @@ ZONAS = {
     "thot": (0.54, 0.90, 0.48, 0.72, 0.55),
     "maat": (0.03, 0.97, 0.04, 0.62, 0.45),
     "sibila_cumas": (0.18, 0.50, 0.09, 0.32, 0.30),
+    "loki": [(0.68, 0.87, 0.44, 0.72, 0.60), (0.02, 0.36, 0.58, 0.97, 0.55)],
+    "freya": [(0.55, 0.76, 0.20, 0.34, 0.30), (0.02, 0.35, 0.35, 0.62, 0.40), (0, 0.84, 0.64, 0.84, 0.55)],
+    "dioniso": [(0.45, 0.62, 0.20, 0.295, 0.40), (0.60, 0.71, 0.185, 0.275, 0.40), (0.68, 0.81, 0.16, 0.245, 0.42)],
+    "atlas": [(0.13, 0.28, 0.23, 0.45, 0.40), (0.74, 0.88, 0.26, 0.47, 0.40)],
+    "aracne": [(0.40, 0.62, 0.12, 0.24, 0.15), (0.62, 0.725, 0.10, 0.155, 0.20), (0.42, 0.63, 0.335, 0.39, 0.25)],
 }
 
 # Al revés: cosas lejanas que el recorte mete en la figura y tienen que quedar en el fondo.
@@ -68,6 +73,9 @@ FUERA = {
     "hestia": (0.84, 0.98, 0.54, 0.67, 1.1),
     "jason": (0.45, 1, 0.05, 0.62, 0.35),
     "nausicaa": (0, 0.19, 0.67, 0.93, 1.1),
+    # El telar queda entero en el fondo: recortado a medias se veía transparente.
+    "aracne": [(0.47, 1, 0.40, 1, 1.1), (0.73, 1, 0, 0.42, 1.1), (0.48, 0.74, 0.24, 0.33, 1.1),
+               (0.50, 0.74, 0, 0.098, 1.1), (0.655, 0.75, 0.15, 0.26, 1.1), (0.625, 0.75, 0.32, 0.42, 1.1)],
 }
 
 
@@ -142,7 +150,9 @@ def main():
             for zona in zonas:
                 m = sumar_zona(m, d, zona)
         if pid in FUERA:
-            m = quitar_zona(m, d, FUERA[pid])
+            fuera = FUERA[pid] if isinstance(FUERA[pid], list) else [FUERA[pid]]
+            for zona in fuera:
+                m = quitar_zona(m, d, zona)
         fondo = cv2.resize(fondo_sin_personaje(im, m), (576, 768), interpolation=cv2.INTER_AREA)
         capas = cv2.cvtColor((np.vstack([m, d]) * 255).astype(np.uint8), cv2.COLOR_GRAY2BGR)
         cv2.imwrite(str(SALIDA / f"{pid}-fondo.webp"), fondo, [cv2.IMWRITE_WEBP_QUALITY, 74])
