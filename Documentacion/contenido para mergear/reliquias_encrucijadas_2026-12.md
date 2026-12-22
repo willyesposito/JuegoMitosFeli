@@ -6,18 +6,34 @@ Acá está de dónde sale cada uno, qué se suavizó y qué dudas quedan.
 
 ## Versión densa para Difícil
 
-Misma fuente que la versión corta, con más detalle del episodio. Lo que se sumó sale de la misma obra citada en cada entrada, de memoria: en esa pasada no se volvieron a abrir los textos.
-Agregados que vienen de otra obra, para revisar primero si algo no cierra:
+Misma fuente que la versión corta, con más detalle del episodio. La primera redacción sumó detalles de memoria. El 22/12/2026 se contrastaron los 31 textos, densos y cortos, con las obras (traducciones de Gutenberg y Perseus). Lo que no se confirmó se sacó o se corrigió.
+
+**Errores corregidos:**
+
+- Odín: el gigante sí le ofrece asiento; es Odín quien prefiere contestar de pie.
+- Aquiles: no dice que dejó de pensar en la fama (en Ilíada 18 todavía la busca). Queda su razón: no estuvo al lado de Patroclo.
+- Medea: el encuentro es antes de la prueba, no la noche anterior. El capítulo pasa a llamarse «El plan escondido».
+- Hades: el motivo de Teseo es el pacto con Pirítoo. Se sacó que olvidaran a qué habían venido.
+- Penélope: invoca la costumbre de llevar regalos. La vergüenza de los pretendientes no está en Homero.
+- Égida: da coraje, no saca el cansancio. Se presta una sola vez, a Aquiles. Heródoto cuenta la costumbre; no se afirma que la vio.
+- Vellocino: Jasón lo toca por miedo a que se lo saquen.
+- Casco: se sacó que Hades lo prestaba y que se lo devolvían.
+- Piel del león: Euristeo se asusta cuando Heracles vuelve con el león, no por verlo con la piel puesta.
+
+**Detalles sacados por no tener respaldo:** los dioses que «pesan» los tesoros y la cantidad de amuletos encontrados (Mjölnir); la trampa y las condiciones «imposibles» de la muralla; la acusación entre guerreros vecinos (Jasón); el riesgo de Dédalo (hilo); los atunes, la flota y el agujero del techo (tridente); el almohadón en la metopa de Olimpia; las quejas contra Orfeo en el Argo; la forma de rombo de la Lira; la desconfianza posterior de Fenrir.
+
+**Consultados por fuentes secundarias, no por la obra original:** Eratóstenes (nueve cuerdas), Estrabón, la metopa de Olimpia, la piedra de Altuna, la foto de Vega y los amuletos del martillo. Los porqués siguen siendo comentario, no fuente.
+
+Agregados que vienen de otra obra:
 
 - Teseo: los bandidos con nombre (Perifetes, Sinis, Escirón, Procrustes) son de Plutarco. Se omite cómo mata cada uno.
 - Poseidón: la muralla que Troya no pagó está en Ilíada 21, no en el rescate de Eneas.
-- Hades: que Heracles bajaba por Cerbero es de Apolodoro 2.5.12. Que Teseo sabía que era una locura es interpretación.
+- Hades: que Heracles bajaba por Cerbero es de Apolodoro 2.5.12.
 - Aquiles: la visita de Tetis tras la muerte de Patroclo es Ilíada 18. Es el capítulo más pesado.
 - Medea: la flor nacida de la sangre de Prometeo y el pedido de que recuerde su nombre son de Argonáuticas 3.
 - Mjölnir: se cuenta el origen de la apuesta (el pelo de Sif). Se omite que Loki apostó la cabeza.
 - Arco: Ífito murió a manos de Heracles; se dice solo que murió poco después.
 - Hilo: la promesa de llevarla a Atenas es de Apolodoro, Epítome 1.8.
-- Casco: a diferencia de la versión corta, la densa no dice que Hades lo prestaba, porque las fuentes no lo cuentan.
 
 ## Decisiones que quedaron tomadas al publicar
 
@@ -33,7 +49,7 @@ Agregados que vienen de otra obra, para revisar primero si algo no cierra:
 - Fuente: Plutarco, Vida de Teseo 6-11
 - Enlace: https://www.gutenberg.org/ebooks/674
 - Nota de suavizado: Los bandidos mueren en Plutarco, con detalle del método. Acá solo se dice que los venció «con la misma trampa que usaban».
-- Dudas: La edad de dieciséis viene de Pausanias 1.27.8, no de Plutarco. No se volvió a abrir esa fuente en esta sesión.
+- Dudas: La edad de dieciséis viene de Pausanias 1.27.8, no de Plutarco.
 
 ### Los dos caminos (`dos_caminos`)
 
@@ -83,7 +99,7 @@ Agregados que vienen de otra obra, para revisar primero si algo no cierra:
 - Fuente: Snorri, Edda prosaica, Gylfaginning 48; piedra rúnica de Altuna (Suecia, U 1161)
 - Enlace: https://www.gutenberg.org/ebooks/18947
 - Nota de suavizado: Se omite el veneno y el golpe final a Hymir.
-- Dudas: Snorri menciona otra versión en la que Thor sí vence a la serpiente ahí, y dice que no la cree. La piedra de Altuna es dato conocido, no se consultó en esta sesión.
+- Dudas: Snorri menciona otra versión en la que Thor sí vence a la serpiente ahí, y dice que no la cree.
 
 **Heracles, «El día que sostuvo el cielo»**
 
@@ -135,7 +151,6 @@ Agregados que vienen de otra obra, para revisar primero si algo no cierra:
 - Fuente: Apolodoro, Epítome 1.23-24 y Biblioteca 2.5.12
 - Enlace: https://fgh.perseids.org/read/greekLit/tlg0548/tlg002/perseus-eng2/1.21-1.24
 - Nota de suavizado: Se omiten las serpientes que los sujetan y el rapto previo de Helena.
-- Dudas: Que olvidaran a qué habían venido es una lectura del nombre de la silla.
 
 **Penélope, «Los regalos de los pretendientes»**
 
@@ -161,7 +176,7 @@ Agregados que vienen de otra obra, para revisar primero si algo no cierra:
 - Enlace: https://www.gutenberg.org/ebooks/830
 - Nota de suavizado: Se omite la pelea cuerpo a cuerpo de Jasón al final.
 
-**Medea, «El plan de la noche anterior»**
+**Medea, «El plan escondido»**
 
 - Fuente: Apolonio de Rodas, Argonáuticas 3.1026-1062
 - Enlace: https://www.gutenberg.org/ebooks/830
@@ -200,7 +215,7 @@ Agregados que vienen de otra obra, para revisar primero si algo no cierra:
 - Fuente: Apolodoro, Biblioteca 1.2.1; Pausanias, Descripción de Grecia 1.26.5
 - Enlace: https://cts.perseids.org/read/greekLit/tlg0525/tlg001/perseus-eng2/1.26.5-1.27.7
 - Nota de suavizado: Ninguno.
-- Dudas: «Más de quinientos años» es la distancia entre el Erecteion (fines del siglo V a. C.) y Pausanias (siglo II d. C.). El agujero del techo es dato arqueológico del pórtico norte, no se consultó en esta sesión.
+- Dudas: «Más de quinientos años» es la distancia entre el Erecteion (fines del siglo V a. C.) y Pausanias (siglo II d. C.).
 
 ### El rayo, de Zeus (`rayo`)
 
@@ -255,7 +270,7 @@ Agregados que vienen de otra obra, para revisar primero si algo no cierra:
 - Fuente: Eratóstenes, Catasterismos 24; Higino, Astronomía 2.7
 - Enlace: https://ogcma.byu.edu/OrpheusEurydiceANCIENT_Hyginus.htm
 - Nota de suavizado: La muerte de Orfeo se dice como «ya no estuvo».
-- Dudas: El número de nueve cuerdas viene de Eratóstenes, que no se abrió en esta sesión (sí Higino). Que las musas se lo piden a Zeus: Higino dice que lo hacen ellas, por voluntad de Apolo y Júpiter. La foto de 1850 (Harvard) es dato conocido.
+- Dudas: El número de nueve cuerdas viene de Eratóstenes. Que las musas se lo piden a Zeus: Higino dice que lo hacen ellas, por voluntad de Apolo y Júpiter. La foto de 1850 (Harvard) es dato conocido.
 
 ### El casco de Hades, de Hades (`casco`)
 
