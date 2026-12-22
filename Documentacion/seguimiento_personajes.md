@@ -151,6 +151,22 @@ Todas las imágenes de la columna «Imagen integrada» están integradas. La col
 | Frigg | 2026-11-04; conservada el 2026-11-05 | Aprobar la variante de tejido grueso y porte regio. La copia `referencia.png` es el mismo blob que `reconstrucciones_2026-11-04/frigg/propuesta.png`; no es otra generación. |
 | Selene | 2026-11-05 | Aprobar acabado, vestido y carro; perspectiva del eje y recorte de estola siguen observados. |
 | Vishnu (`vishnu`) | [imagenes/vishnu.jpg](../imagenes/vishnu.jpg) | Aprobada 2026-12-22, hilo del proyecto |
+| Shiva (`shiva`) | [imagenes/shiva.jpg](../imagenes/shiva.jpg) | Aprobada 2026-12-22, hilo del proyecto |
+| Brahma (`brahma`) | [imagenes/brahma.jpg](../imagenes/brahma.jpg) | Aprobada 2026-12-22, hilo del proyecto |
+| Lakshmi (`lakshmi`) | [imagenes/lakshmi.jpg](../imagenes/lakshmi.jpg) | Aprobada 2026-12-22, hilo del proyecto |
+| Ganesha (`ganesha`) | [imagenes/ganesha.jpg](../imagenes/ganesha.jpg) | Aprobada 2026-12-22, hilo del proyecto |
+| Hanuman (`hanuman`) | [imagenes/hanuman.jpg](../imagenes/hanuman.jpg) | Aprobada 2026-12-22, hilo del proyecto |
+| Rama (`rama`) | [imagenes/rama.jpg](../imagenes/rama.jpg) | Aprobada 2026-12-22, hilo del proyecto |
+| Krishna (`krishna`) | [imagenes/krishna.jpg](../imagenes/krishna.jpg) | Aprobada 2026-12-22, hilo del proyecto |
+| Durga (`durga`) | [imagenes/durga.jpg](../imagenes/durga.jpg) | Aprobada 2026-12-22, hilo del proyecto |
+| Quetzalcóatl (`quetzalcoatl`) | [imagenes/quetzalcoatl.jpg](../imagenes/quetzalcoatl.jpg) | Aprobada 2026-12-22, hilo del proyecto |
+| Huitzilopochtli (`huitzilopochtli`) | [imagenes/huitzilopochtli.jpg](../imagenes/huitzilopochtli.jpg) | Aprobada 2026-12-22, hilo del proyecto |
+| Tezcatlipoca (`tezcatlipoca`) | [imagenes/tezcatlipoca.jpg](../imagenes/tezcatlipoca.jpg) | Aprobada 2026-12-22, hilo del proyecto |
+| Chalchiuhtlicue (`chalchiuhtlicue`) | [imagenes/chalchiuhtlicue.jpg](../imagenes/chalchiuhtlicue.jpg) | Aprobada 2026-12-22, hilo del proyecto |
+| Xólotl (`xolotl`) | [imagenes/xolotl.jpg](../imagenes/xolotl.jpg) | Aprobada 2026-12-22, hilo del proyecto |
+| Mictlantecuhtli (`mictlantecuhtli`) | [imagenes/mictlantecuhtli.jpg](../imagenes/mictlantecuhtli.jpg) | Aprobada 2026-12-22, hilo del proyecto |
+| Xochiquetzal (`xochiquetzal`) | [imagenes/xochiquetzal.jpg](../imagenes/xochiquetzal.jpg) | Aprobada 2026-12-22, hilo del proyecto |
+| El Conejo de la Luna (`conejo_luna`) | [imagenes/conejo_luna.jpg](../imagenes/conejo_luna.jpg) | Aprobada 2026-12-22, hilo del proyecto |
 
 Las revisiones individuales y hashes están en [el registro de coherencia][R] y su [manifest](../Produccion/revision_coherencia_2026-11-05/manifest.json). Las propuestas del 4/11 de Andrómeda y Casiopea se conservan como antecedentes en [reconstrucciones](../Produccion/reconstrucciones_2026-11-04/); las últimas localizadas son las del 5/11 de la tabla. No se localizaron propuestas adicionales de Selene o Eneas del 4/11.
 

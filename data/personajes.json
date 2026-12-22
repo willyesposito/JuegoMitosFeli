@@ -8420,7 +8420,7 @@
         "texto": "Ganga, el gran río, corría solo por el cielo. En la tierra, un rey muy querido necesitaba que bajara para que sus antepasados pudieran descansar en paz. Después de grandes esfuerzos, consiguió que Brahma diera permiso. Pero había un problema: el agua caía desde tan alto y con tanta fuerza que podía destrozar el suelo. Entonces Shiva, el dios que vive en el monte Kailasa, se paró debajo. Dejó que el río entero cayera sobre su cabeza y corriera entre su pelo enmarañado, que frenó el golpe. De allí salió mansa, repartida en siete corrientes, y siguió su camino. Cuando el agua llegó donde estaban las cenizas de los príncipes, sus espíritus subieron al cielo. Desde entonces se dice que el Ganges limpia y da vida.",
         "porque": "Explica por qué un río real es sagrado: es agua del cielo que llegó sin destruir porque un dios amortiguó el golpe. La fuerza de Shiva no solo destruye; también contiene lo que sería demasiado para el mundo.",
         "fuente": "descubrimiento",
-        "estado": "borrador"
+        "estado": "publicado"
       },
       {
         "id": "garganta_azul",
@@ -8428,7 +8428,7 @@
         "texto": "Los dioses y los demonios batían juntos el océano para sacar el néctar de la inmortalidad. Usaban una montaña como palo y una serpiente enorme como cuerda. Del mar salían tesoros: la luna, un caballo blanco, una joya, la diosa de la fortuna. Pero de golpe apareció algo que nadie esperaba: un veneno azul que ardía como fuego y empezaba a derramarse sobre la tierra. Nadie quería ese premio y nadie sabía qué hacer. Shiva no lo pensó dos veces: lo tomó y lo sostuvo en su garganta, sin dejar que bajara. El mundo se salvó, y a él le quedó una marca para siempre. Desde ese día lo llaman Nilakantha, que significa el de la garganta azul.",
         "porque": "Todo esfuerzo grande puede sacar también algo dañino, y alguien tiene que hacerse cargo. El mito pone esa tarea en el dios que vive apartado, sin adornos de rey, y la marca en el cuello recuerda que salvar el mundo deja huella.",
         "fuente": "vinculo:vishnu",
-        "estado": "borrador"
+        "estado": "publicado"
       },
       {
         "id": "cazador",
@@ -8436,7 +8436,7 @@
         "texto": "Arjuna era un gran guerrero y quería la ayuda de Shiva. Para llamarlo se sometió a pruebas tan duras, concentrándose sin descanso, que de la tierra empezaba a salir humo. Shiva acudió, pero no con sus señales de siempre: apareció como un hombre enorme y fuerte, y lo desafió a luchar. Arjuna peleó con todo lo que tenía, hasta quedar golpeado y sin sentido. Cuando abrió los ojos, comprendió con quién se había medido. Entonces saludó al dios, le dijo que había peleado por no saber quién era y le pidió perdón. Shiva no se enojó. Lo abrazó y le dijo que ya estaba perdonado.",
         "porque": "En este relato el dios pone a prueba antes de ayudar, y lo decisivo no es ganar sino saber con quién se está tratando y admitirlo. Enseña que el valor incluye la humildad.",
         "fuente": "vinculo:hanuman",
-        "estado": "borrador"
+        "estado": "publicado"
       }
     ],
     "pistas_deduccion": [
@@ -8476,7 +8476,8 @@
         ],
         "correcta": 0
       }
-    ]
+    ],
+    "imagen": "imagenes/shiva.jpg"
   },
   {
     "id": "krishna",
@@ -8508,7 +8509,7 @@
         "texto": "Krishna creció entre pastores. Un día les propuso cambiar una costumbre: en vez de hacer la fiesta para Indra, el dios de la lluvia, agradecer al monte Govardhana, donde pastaban sus vacas. Todos aceptaron. Indra se ofendió y mandó una tormenta terrible: llovió sin parar, el campo se oscureció y los terneros temblaban junto a sus madres. Entonces Krishna levantó el monte entero con una sola mano, como si fuera un juego, y lo sostuvo en alto como un enorme paraguas. Debajo se refugiaron los pastores con sus vacas y sus carros. Así pasaron siete días y siete noches. Al final Indra hizo cesar las nubes, y Krishna volvió a poner la montaña en su sitio.",
         "porque": "El relato pone en el centro a la tierra cercana: el cerro que da pasto merece gratitud tanto como el dios lejano de la lluvia. Y muestra un héroe que protege a toda la comunidad, animales incluidos, sin pelear contra nadie.",
         "fuente": "descubrimiento",
-        "estado": "borrador"
+        "estado": "publicado"
       },
       {
         "id": "noche_nacimiento",
@@ -8516,7 +8517,7 @@
         "texto": "El rey Kansa había recibido un anuncio: un hijo de Devaki terminaría con su poder. Por eso tenía vigilados a ella y a su esposo, Vasudeva. Krishna nació a medianoche. El cielo se llenó de música y de una lluvia de flores. Vasudeva tomó al bebé y salió en la oscuridad. Los guardias quedaron bajo un sueño mágico y nadie lo detuvo. Llovía muchísimo, y la serpiente Shesha abrió sus muchas cabezas sobre los dos como un techo. Al llegar al río Yamuna, hondo y lleno de remolinos, el agua se calmó y no le pasó de las rodillas. Del otro lado, en una aldea de pastores, dejó al niño al cuidado de Yashoda.",
         "porque": "El nacimiento escondido es una forma de decir que lo que viene a poner orden empieza frágil y necesita que otros lo cuiden. Krishna tiene dos familias: la que le dio la vida y la que lo crió entre vacas.",
         "fuente": "vinculo:vishnu",
-        "estado": "borrador"
+        "estado": "publicado"
       },
       {
         "id": "kaliya",
@@ -8524,7 +8525,7 @@
         "texto": "En el río Yamuna había un remanso que nadie podía usar. Allí vivía Kaliya, una serpiente enorme cuyo veneno secaba los árboles de la orilla y dejaba sin agua buena a las vacas y a los pastores. Krishna trepó a un árbol y saltó al medio. Kaliya salió y lo envolvió. En la orilla todos lloraban, hasta que su hermano Balarama le recordó quién era. Entonces Krishna se soltó, apoyó el pie sobre la cabeza de la serpiente y se puso a bailar. Cada vez que Kaliya intentaba levantarse, el baile la bajaba. Las esposas de la serpiente pidieron piedad. Krishna la perdonó y la mandó a vivir al mar, con toda su familia. El río volvió a ser limpio.",
         "porque": "El final no es la muerte del monstruo sino su mudanza: cada ser tiene un lugar, y el problema era que Kaliya estaba donde dañaba a otros. La misericordia, pedida por las esposas, forma parte de la victoria.",
         "fuente": "vinculo:shiva",
-        "estado": "borrador"
+        "estado": "publicado"
       },
       {
         "id": "carreta_arboles",
@@ -8532,7 +8533,7 @@
         "texto": "De bebé, Krishna dormía debajo de una carreta cargada de ollas. Tuvo hambre, pataleó, y la carreta se dio vuelta con todo encima. Los grandes no entendían qué había pasado, hasta que otros chicos contaron lo que vieron. Cuando empezó a gatear, se metía entre los terneros y les tiraba de la cola. Cansada, Yashoda lo ató con una soga a un mortero pesado de madera y se fue a sus cosas, segura de que así se quedaría quieto. Krishna salió caminando y arrastró el mortero entre dos árboles que crecían juntos. El mortero se trabó, él tiró, y los dos árboles cayeron de raíz. Cuando llegó la aldea, lo encontraron en el medio, riéndose.",
         "porque": "Para quienes adoran a Krishna, estas escenas muestran a un dios que juega y que se deja atar por una madre. Lo divino aparece en una casa común, entre ollas, terneros y retos.",
         "fuente": "vinculo:hanuman",
-        "estado": "borrador"
+        "estado": "publicado"
       }
     ],
     "pistas_deduccion": [
@@ -8572,7 +8573,8 @@
         ],
         "correcta": 0
       }
-    ]
+    ],
+    "imagen": "imagenes/krishna.jpg"
   },
   {
     "id": "rama",
@@ -8604,7 +8606,7 @@
         "texto": "El rey Janaka guardaba un arco del cielo tan pesado que venía dentro de un cofre de hierro con ocho ruedas, arrastrado por una multitud de jóvenes fuertes. Había hecho una promesa: su hija Sita se casaría con quien lograra tensarlo. Reyes, héroes y hasta seres del cielo habían fracasado. Un día llegó el joven príncipe Rama, acompañado por su hermano Lakshmana y un sabio. El sabio le dijo que mirara el arco. Rama abrió el cofre, lo tomó por el medio como si fuera un juego y tiró de la cuerda con tanta firmeza que el arco se partió en dos. El estruendo fue como el de una tormenta y la tierra tembló. Janaka cumplió: Sita sería su esposa.",
         "porque": "La prueba del arco muestra que Sita no se entrega al más rico sino al que puede con lo que nadie pudo. Abre el Ramayana presentando a un héroe cuya fuerza va siempre acompañada de obediencia a sus maestros.",
         "fuente": "descubrimiento",
-        "estado": "borrador"
+        "estado": "publicado"
       },
       {
         "id": "ciervo_dorado",
@@ -8612,7 +8614,7 @@
         "texto": "Para que su padre cumpliera una palabra dada, Rama se fue a vivir al bosque, y con él fueron Sita y Lakshmana. El rey demonio Ravana quiso llevarse a Sita y preparó una trampa. Un aliado suyo se convirtió en un ciervo dorado con manchas plateadas. Sita lo vio y le pidió a Rama que lo atrapara. Él salió tras el animal y dejó a su hermano de guardia. Lejos, el falso ciervo gritó con la voz de Rama pidiendo auxilio. Sita se angustió y empujó a Lakshmana a ir. Cuando quedó sola, Ravana se acercó disfrazado de ermitaño, y después mostró quién era. Ella lo rechazó con valentía, pero él se la llevó por el aire. Sita dejó caer sus joyas para marcar el camino.",
         "porque": "El exilio y el engaño ponen a prueba dos cosas que el Ramayana considera centrales: cumplir la palabra aunque cueste un reino, y no perder la firmeza cuando se está en desventaja. Sita, prisionera, nunca cede.",
         "fuente": "vinculo:hanuman",
-        "estado": "borrador"
+        "estado": "publicado"
       },
       {
         "id": "puente",
@@ -8620,7 +8622,7 @@
         "texto": "Rama ya sabía dónde estaba Sita: en la isla de Lanka, al otro lado del mar. Lo ayudaba un ejército de monos y osos, pero ninguno de ellos podía marchar sobre las olas. Rama hizo ofrendas al dios del océano y, como no había respuesta, tomó su arco y el agua se agitó. Entonces el rey del océano salió entre las olas, lo saludó con respeto y le explicó que el mar no puede dejar de ser hondo, pero que había alguien capaz de cruzarlo: Nala, un mono hijo del artesano de los dioses. Nala dirigió la obra, los demás lo ayudaron y en cinco días quedó tendido un camino de islas de roca hasta Lanka. El ejército avanzó cantando victoria.",
         "porque": "El mito une un paisaje real, una cadena de bancos entre la India y Sri Lanka, con una obra colectiva. Ni el héroe más poderoso cruza solo: hace falta quien sepa construir y muchos que carguen piedras.",
         "fuente": "puente:final",
-        "estado": "borrador"
+        "estado": "publicado"
       }
     ],
     "pistas_deduccion": [
@@ -8660,7 +8662,8 @@
         ],
         "correcta": 0
       }
-    ]
+    ],
+    "imagen": "imagenes/rama.jpg"
   },
   {
     "id": "hanuman",
@@ -8692,7 +8695,7 @@
         "texto": "Hanuman era un vanara, del pueblo de los monos, e hijo del dios del viento. Cuando hubo que averiguar dónde tenían prisionera a Sita, se paró en lo alto de una montaña, se volvió gigante y saltó sobre el mar. En el camino, Surasa, la madre de las serpientes, abrió la boca y le dijo que para pasar tenía que entrar en ella. Hanuman creció, y ella abrió la boca todavía más. Entonces él se hizo chiquito como un pulgar, entró, salió volando y siguió. Había cumplido la condición sin pelear. Llegó de noche a Lanka, buscó en el palacio y encontró a Sita en un jardín. Le mostró el anillo de Rama para que supiera que venía de su parte.",
         "porque": "Hanuman es el modelo del servicio fiel: la fuerza más grande puesta al cuidado de otro. Y su primer triunfo en el viaje es de astucia, porque saber hacerse pequeño también es poder.",
         "fuente": "descubrimiento",
-        "estado": "borrador"
+        "estado": "publicado"
       },
       {
         "id": "salto_al_sol",
@@ -8700,7 +8703,7 @@
         "texto": "Cuando el ejército llegó frente al mar, Hanuman estaba callado y apartado: no se acordaba de todo lo que podía hacer. El viejo Jambavan le contó su propia historia. De muy chico vio salir el sol, redondo y brillante, y lo confundió con una fruta. Dio un salto prodigioso para agarrarlo, y los rayos ardientes no lo asustaron. Entonces el dios Indra lanzó su rayo, y el chico cayó sobre una roca y se lastimó la mandíbula. El viento, su padre, se enojó tanto que dejó de soplar y nadie podía respirar. Para calmarlo, los dioses le dieron al niño regalos que lo protegían. Al escuchar esto, Hanuman se puso de pie y empezó a crecer.",
         "porque": "El episodio dice que a veces alguien tiene que recordarnos de qué somos capaces. La fuerza estaba: faltaba la memoria de tenerla.",
         "fuente": "vinculo:rama",
-        "estado": "borrador"
+        "estado": "publicado"
       },
       {
         "id": "montana",
@@ -8708,7 +8711,7 @@
         "texto": "En la gran batalla de Lanka, muchos monos quedaron heridos, y también Rama y Lakshmana. El médico del ejército, Sushena, sabía que había unas hierbas capaces de curarlos, pero crecían muy lejos, en una montaña del Himalaya. Hanuman se volvió enorme, saltó por el aire y llegó hasta allá en la oscuridad. Buscó las plantas y no logró reconocerlas. No había tiempo para volver a preguntar. Entonces hizo algo que a nadie se le hubiera ocurrido: arrancó la montaña completa y la llevó en la mano. El médico encontró enseguida las hierbas, los heridos se pusieron de pie y Hanuman fue a dejar la montaña en su lugar.",
         "porque": "Es la imagen más querida de Hanuman: ante la duda, trae de más antes que de menos. Por eso muchos lo invocan para pedir fuerza y salud.",
         "fuente": "vinculo:lakshmi",
-        "estado": "borrador"
+        "estado": "publicado"
       }
     ],
     "pistas_deduccion": [
@@ -8748,7 +8751,8 @@
         ],
         "correcta": 0
       }
-    ]
+    ],
+    "imagen": "imagenes/hanuman.jpg"
   },
   {
     "id": "ganesha",
@@ -8780,7 +8784,7 @@
         "texto": "Parvati quería alguien que fuera de verdad suyo, que cuidara su puerta y le hiciera caso a ella. Entonces formó un chico con su propio cuerpo, lo vistió, lo bendijo y le encargó que no dejara pasar a nadie sin su permiso. Mientras ella se bañaba, llegó Shiva, su esposo. El chico no lo conocía y no lo dejó entrar. Hubo discusión, después pelea, y Shiva terminó cortándole la cabeza. Parvati se puso furiosa y el mundo entero tembló. Para calmarla, Shiva mandó traer la cabeza del primer ser que encontraran yendo al norte: fue un elefante de un solo colmillo. Con ella el chico volvió a la vida. Shiva lo reconoció como hijo y lo puso al frente de su gente.",
         "porque": "La historia explica su aspecto y su oficio: quien fue guardián de una puerta es hoy a quien se saluda antes de empezar algo, porque abre o cierra caminos. También muestra una pelea de familia que se repara reconociendo al otro.",
         "fuente": "descubrimiento",
-        "estado": "borrador"
+        "estado": "publicado"
       },
       {
         "id": "primero",
@@ -8788,7 +8792,7 @@
         "texto": "Cuando el chico volvió a la vida, hubo fiesta en el cielo. Parvati lo abrazó, le regaló ropa y adornos y le concedió que pudiera quitar los obstáculos del camino. Shiva le apoyó la mano sobre la cabeza y dijo: este es mi hijo. Los tres grandes dioses, Shiva, Vishnu y Brahma, anunciaron entonces algo enorme: Ganesha tenía que ser honrado antes que todos. Si alguien rezaba a otro dios sin saludarlo primero, el esfuerzo no daba fruto. También lo nombraron jefe de los servidores de Shiva y señalaron un día del año para celebrarlo. Sonaron tambores, bailaron los seres celestes y cayeron flores del cielo.",
         "porque": "Es la explicación de una costumbre viva: antes de escribir un libro, mudarse o viajar, se saluda a Ganesha. El mito convierte al que fue rechazado en la puerta en el que abre todas las demás.",
         "fuente": "vinculo:shiva",
-        "estado": "borrador"
+        "estado": "publicado"
       },
       {
         "id": "vuelta_al_mundo",
@@ -8796,7 +8800,7 @@
         "texto": "Ganesha y su hermano Karttikeya querían casarse, y los dos querían ser primeros. Sus padres pusieron una condición: el que diera antes la vuelta a la tierra entera ganaba. Karttikeya salió disparado. Ganesha se quedó pensando. Dar la vuelta al mundo le iba a costar muchísimo, y además no le parecía que sirviera para gran cosa. Entonces se bañó, volvió a casa, pidió a sus padres que se sentaran, los saludó con cariño y caminó siete veces alrededor de ellos. Después explicó su jugada: según los libros sagrados, dar la vuelta a los padres vale tanto como recorrer la tierra. Shiva y Parvati alabaron su inteligencia y le dieron la razón.",
         "porque": "Premia pensar el problema antes de correr. Y dice algo sobre lo que ese pueblo ponía en el centro: el respeto a los padres como si fueran el mundo entero.",
         "fuente": "vinculo:lakshmi",
-        "estado": "borrador"
+        "estado": "publicado"
       },
       {
         "id": "escriba",
@@ -8804,7 +8808,7 @@
         "texto": "El sabio Vyasa tenía en la cabeza un poema inmenso, el Mahabharata, y necesitaba a alguien que lo escribiera mientras él lo recitaba. Pensó en Ganesha, y Ganesha apareció. Aceptó con una condición: su pluma no podía detenerse ni un momento. Vyasa puso la suya: que no escribiera nada sin entenderlo. Trato hecho. Ganesha empezó a escribir y Vyasa a dictar. Cada tanto, el sabio armaba un verso muy enredado, con sentidos escondidos. El escriba, que todo lo sabía, tenía que parar un momento a pensarlo, y mientras tanto Vyasa componía muchos versos más. Así, entre nudos y respuestas, se terminó uno de los poemas más largos del mundo.",
         "porque": "Es un duelo amistoso entre dos inteligencias, y dice que escribir no es copiar: hay que entender. Ganesha queda unido para siempre a los libros y a quienes los empiezan.",
         "fuente": "vinculo:saraswati",
-        "estado": "borrador"
+        "estado": "publicado"
       }
     ],
     "pistas_deduccion": [
@@ -8844,7 +8848,8 @@
         ],
         "correcta": 0
       }
-    ]
+    ],
+    "imagen": "imagenes/ganesha.jpg"
   },
   {
     "id": "lakshmi",
@@ -8876,7 +8881,7 @@
         "texto": "Todo empezó con una guirnalda. Un sabio de muy mal genio le regaló al rey de los dioses, Indra, un collar de flores que era la casa de la buena fortuna. Indra lo puso sin ganas sobre la cabeza de su elefante, que lo tiró al suelo. El sabio se enfureció y dijo que la prosperidad se iría de los tres mundos. Y se fue: las plantas se debilitaron y los dioses perdieron la fuerza. Para recuperarla hubo que batir el océano de leche. Del agua salió al fin Lakshmi, sentada sobre un loto abierto y con otro en la mano. Los ríos fueron a bañarla, un elefante le echó agua de cántaros de oro y ella eligió quedarse junto a Vishnu.",
         "porque": "La fortuna, en este relato, no es algo que se posee: se queda donde la reciben con respeto y se va donde la desprecian. Por eso se la honra en las casas y en las fiestas de comienzo de año.",
         "fuente": "descubrimiento",
-        "estado": "borrador"
+        "estado": "publicado"
       },
       {
         "id": "siempre_a_su_lado",
@@ -8884,7 +8889,7 @@
         "texto": "Cada vez que Vishnu baja al mundo con una forma nueva, Lakshmi baja también. No se queda esperando en el cielo: toma la forma que haga falta para acompañarlo. Cuando él fue el pequeño Vamana, ella apareció como un loto. Cuando fue Rama, ella fue Sita, la princesa que se casó con él después de la prueba del arco y que resistió el cautiverio en Lanka. Cuando fue Krishna, ella fue Rukmini. Si él toma cuerpo de dios, ella también; si toma cuerpo de persona, ella se vuelve persona. El texto antiguo dice que son como el padre y la madre de todo lo que existe, y que juntos llenan el universo entero.",
         "porque": "Une en una sola figura a las heroínas más queridas de los relatos hindúes. Enseña que la compañera no es un adorno del dios: el mundo se sostiene de a dos.",
         "fuente": "vinculo:vishnu",
-        "estado": "borrador"
+        "estado": "publicado"
       }
     ],
     "pistas_deduccion": [
@@ -8924,7 +8929,8 @@
         ],
         "correcta": 0
       }
-    ]
+    ],
+    "imagen": "imagenes/lakshmi.jpg"
   },
   {
     "id": "saraswati",
@@ -9028,7 +9034,7 @@
         "texto": "Brahma es el creador, y de él se dice que surgió de un loto que flotaba sobre las aguas del comienzo. Una historia lo muestra en una forma inesperada. Manu, un hombre sabio, estaba junto a un arroyo cuando un pez chico le pidió que lo protegiera de los peces grandes. Lo puso en una vasija. Creció. Lo pasó a un estanque, después al río Ganges y al final al mar. Entonces el pez le avisó que venía un diluvio: tenía que construir un barco, subir con siete sabios y llevar todas las semillas. Cuando llegó el agua, el pez, ahora con un cuerno, remolcó la nave hasta una cumbre. Allí dijo quién era: Brahma. Y le encargó a Manu volver a crear los seres.",
         "porque": "Cuidar algo pequeño sin esperar mucho termina salvando al mundo. El mito piensa el tiempo como ciclos: después de cada final hay semillas guardadas y un nuevo comienzo.",
         "fuente": "descubrimiento",
-        "estado": "borrador"
+        "estado": "publicado"
       },
       {
         "id": "permiso_del_rio",
@@ -9036,7 +9042,7 @@
         "texto": "Hay dones que solo Brahma puede conceder. El rey Sagara había perdido a sus hijos, y le dijeron que sus espíritus subirían al cielo si el río Ganga bajaba hasta la tierra. Pero Ganga corría por las alturas y nadie tenía forma de traerlo. Pasó el tiempo. El nieto del rey decidió intentarlo y se sometió a pruebas durísimas, con una paciencia que no se rompió. Al final Brahma aceptó su pedido: el río bajaría desde el Himalaya. No fue un trámite sencillo, porque el agua podía destrozar la tierra, y Shiva tuvo que frenarla con su pelo. Pero la puerta la abrió Brahma, al premiar a quien insistió sin rendirse.",
         "porque": "Muestra una regla del mundo de estos mitos: la perseverancia obliga incluso a los dioses a responder. Y que una gran meta puede llevar más de una vida.",
         "fuente": "vinculo:shiva",
-        "estado": "borrador"
+        "estado": "publicado"
       }
     ],
     "pistas_deduccion": [
@@ -9076,7 +9082,8 @@
         ],
         "correcta": 0
       }
-    ]
+    ],
+    "imagen": "imagenes/brahma.jpg"
   },
   {
     "id": "durga",
@@ -9108,7 +9115,7 @@
         "texto": "Un demonio con forma de búfalo, Mahisha, venció a los dioses y los echó del cielo. Ninguno podía con él. Cuando lo contaron ante Shiva y Vishnu, de todos ellos empezó a salir un resplandor. Las luces se juntaron y tomaron forma de mujer. Cada dios había puesto una parte, y después cada uno le hizo un regalo: Shiva un tridente, Vishnu un disco, Vayu un arco con flechas, Indra un rayo, el océano flores de loto que no se apagaban. Himavat, la montaña, le dio un león para montar. Armada con la fuerza de todos, la diosa lanzó una carcajada que sacudió el mundo. Los dioses gritaron: ¡vencé!",
         "porque": "Cuando ningún poder alcanza por separado, el mito los reúne en una sola figura, y esa figura es una diosa. Es una forma de decir que la fuerza que protege al mundo está hecha de muchas.",
         "fuente": "descubrimiento",
-        "estado": "borrador"
+        "estado": "publicado"
       },
       {
         "id": "bufalo",
@@ -9116,7 +9123,7 @@
         "texto": "Mahisha peleaba cambiando de cuerpo. Primero era un búfalo que arrancaba montañas. La diosa lo atrapó con su lazo, y se volvió león. Cuando ella iba a vencerlo, se transformó en un hombre con espada y escudo. Las flechas lo alcanzaron, y apareció un elefante enorme que quiso arrastrar al león con la trompa. Después volvió a ser búfalo, y sacudía los tres mundos. La diosa no se apuró ni se confundió: esperó, se rió de sus alardes, saltó sobre él y lo sujetó con el pie. Cuando el demonio intentaba salir de ese cuerpo en una forma nueva, ella terminó el combate. Los dioses cantaron y las ninfas del cielo bailaron.",
         "porque": "El enemigo que cambia de forma es un problema que se disfraza. El mito dice que para resolverlo hay que no dejarse engañar por cada apariencia y mantener la atención hasta el final.",
         "fuente": "vinculo:vishnu",
-        "estado": "borrador"
+        "estado": "publicado"
       },
       {
         "id": "promesa",
@@ -9124,7 +9131,7 @@
         "texto": "Con Mahisha vencido, Indra y los demás dioses cantaron en honor de la diosa. Le llevaron flores del jardín del cielo, perfumes e incienso. Ella, contenta, les dijo que pidieran lo que quisieran. No pidieron oro ni tronos. Pidieron algo más útil: que cuando estuvieran en peligro y pensaran en ella, viniera a sacarlos de sus peores problemas, y que también cuidara a las personas que la recordaran con sus himnos. La diosa aceptó y desapareció. Cumplió su palabra: más adelante, cuando otros demonios volvieron a oprimir al mundo, regresó con nuevas formas para enfrentarlos.",
         "porque": "La historia no termina en la victoria sino en un compromiso: la protección queda disponible. Por eso su fiesta se celebra todos los años.",
         "fuente": "vinculo:lakshmi",
-        "estado": "borrador"
+        "estado": "publicado"
       }
     ],
     "pistas_deduccion": [
@@ -9164,7 +9171,8 @@
         ],
         "correcta": 0
       }
-    ]
+    ],
+    "imagen": "imagenes/durga.jpg"
   },
   {
     "id": "quetzalcoatl",
@@ -9196,7 +9204,7 @@
         "texto": "El maíz existía, pero nadie podía comerlo: estaba escondido dentro de un cerro, el Tonacatépetl. Muchos dioses lo buscaron. Quetzalcóatl, la serpiente emplumada, hizo algo distinto: se convirtió en una hormiga negra y se dejó guiar por una hormiga roja, que conocía el camino. Así llegó hasta el grano. Pero sacarlo era otra historia, porque él no podía levantar la montaña. Hizo falta la magia de otro dios, que la abrió en dos, y el maíz quedó a la vista. Quetzalcóatl se hizo cargo del tesoro, aunque después Tláloc, el señor de la lluvia, se lo llevó. Para los pueblos de México el maíz era la base de todo, y este relato cuenta quién salió a buscarlo.",
         "porque": "Para un pueblo que vivía del maíz, explicar de dónde salió era explicar de dónde salía la vida. El héroe no gana peleando: observa a un animal pequeño, pide ayuda y comparte la tarea.",
         "fuente": "descubrimiento",
-        "estado": "borrador"
+        "estado": "publicado"
       },
       {
         "id": "cielo",
@@ -9204,7 +9212,7 @@
         "texto": "Cuentan que hubo un tiempo de lluvias tan grandes que el cielo se cayó sobre la tierra. Alguien tenía que volver a levantarlo. Los dioses abrieron cuatro caminos hasta el centro del mundo y crearon cuatro hombres para ayudar. Quetzalcóatl y Tezcatlipoca, que tantas veces se enfrentaban, esta vez trabajaron juntos. Cada uno se convirtió en un apoyo: levantaron dos árboles enormes, el de Tezcatlipoca, llamado el árbol del espejo, y el de Quetzalcóatl. Con los árboles y con los cuatro ayudantes empujaron el cielo y las estrellas hasta su lugar. Y allá arriba, como recuerdo de su paso, quedó trazado un camino.",
         "porque": "Muestra un equilibrio que hay que sostener entre fuerzas opuestas: los dos rivales, juntos, mantienen el cielo arriba. Sin cooperación, se cae.",
         "fuente": "vinculo:tezcatlipoca",
-        "estado": "borrador"
+        "estado": "publicado"
       },
       {
         "id": "partida",
@@ -9212,7 +9220,7 @@
         "texto": "Quetzalcóatl gobernaba Tollan en una época de abundancia: el maíz crecía grande, el algodón brotaba ya de colores y los pájaros llenaban el aire. Hasta que sus enemigos tramaron contra él y la ciudad empezó a venirse abajo. Entonces decidió irse. Guardó sus tesoros, se llevó los pájaros más bellos y caminó hacia el este, acompañado por músicos que tocaban flautas. En una piedra donde descansó dejó marcadas las manos. Al llegar al mar armó una balsa de serpientes, se subió y se alejó hacia Tlapallan, la tierra de donde había venido. Dijo que lo llamaba su padre, el Sol.",
         "porque": "El mito explica por qué una edad de oro termina y deja abierta una espera: el dios sabio se va, pero sigue en el cielo del amanecer. Los pueblos de México ataban su memoria a los saberes de los artesanos.",
         "fuente": "vinculo:xolotl",
-        "estado": "borrador"
+        "estado": "publicado"
       }
     ],
     "pistas_deduccion": [
@@ -9252,7 +9260,8 @@
         ],
         "correcta": 0
       }
-    ]
+    ],
+    "imagen": "imagenes/quetzalcoatl.jpg"
   },
   {
     "id": "huitzilopochtli",
@@ -9284,7 +9293,7 @@
         "texto": "En el cerro de Coatépec vivía Coatlicue, una mujer muy devota que barría los lugares sagrados. Un día vio bajar del cielo una bolita de plumas de colores y la guardó en el pecho. Así quedó esperando un hijo. Sus otros hijos y su hija Coyolxauhqui se enojaron y decidieron ir contra ella. Coatlicue tenía miedo, pero el bebé, desde adentro, le habló para darle ánimo. Cuando los atacantes llegaron a la montaña, Huitzilopochtli nació ya vestido de guerrero, con su escudo y sus plumas. Encendió una serpiente de fuego, la xiuhcóatl, y con ella los venció y protegió a su madre.",
         "porque": "Muchos ven en el mito el amanecer: el sol nace de la tierra y ahuyenta a la luna y a las estrellas. Para los mexicas, además, era la historia del dios que los protegía.",
         "fuente": "descubrimiento",
-        "estado": "borrador"
+        "estado": "publicado"
       },
       {
         "id": "aguila",
@@ -9292,7 +9301,7 @@
         "texto": "Huitzilopochtli fue también el guía de los mexicas, que caminaron mucho tiempo buscando dónde vivir. La señal que hizo famosa a esa búsqueda es un águila enorme posada sobre un nopal, con una serpiente en las garras, abriendo las alas hacia el sol que nacía. Los sabios del pueblo entendieron que ahí tenían que quedarse. El lugar era una isla entre pantanos, en un lago. No parecía un buen sitio para construir, pero clavaron estacas en el suelo blando y empezaron. De ese comienzo humilde creció México-Tenochtitlan, una de las ciudades más grandes de su tiempo. Todavía hoy el águila está en la bandera de México.",
         "porque": "Es un mito de fundación: un pueblo transforma un lugar difícil en su casa porque reconoce una señal. Y muestra que la ciudad necesitaba a la vez al dios guía y al dios del agua.",
         "fuente": "vinculo:tlaloc",
-        "estado": "borrador"
+        "estado": "publicado"
       },
       {
         "id": "nombre",
@@ -9300,7 +9309,7 @@
         "texto": "El nombre Huitzilopochtli suena largo, pero se puede desarmar. Huitzilin quiere decir colibrí, y la segunda parte, para muchos, significa mano izquierda. Algo así como el colibrí zurdo, o el de la izquierda con plumas brillantes. Se lo representaba con plumas resplandecientes en el brazo izquierdo. No todos estaban de acuerdo: algunos pensaban que la segunda parte hablaba de un mago que escupe fuego. También se discutía quién había sido: unos decían que era un espíritu, otros que nació de una mujer. Lo que todos le reconocían era haber sacado a los mexicas de su tierra y haberlos llevado hasta Anáhuac.",
         "porque": "Muestra cómo un pueblo piensa a su guía: a la vez chico como un colibrí y capaz de mover a una nación entera. También que las historias sagradas se discutían.",
         "fuente": "vinculo:coyolxauhqui",
-        "estado": "borrador"
+        "estado": "publicado"
       }
     ],
     "pistas_deduccion": [
@@ -9340,7 +9349,8 @@
         ],
         "correcta": 0
       }
-    ]
+    ],
+    "imagen": "imagenes/huitzilopochtli.jpg"
   },
   {
     "id": "tezcatlipoca",
@@ -9372,7 +9382,7 @@
         "texto": "Antes de este mundo hubo otros, cada uno con su propio sol. En una de esas primeras edades, el que llevaba el sol era Tezcatlipoca, el señor del espejo que humea. La tierra estaba habitada por gigantes enormes y fuertes, que comían y no les faltaba nada. Pasó muchísimo tiempo, hasta que Quetzalcóatl lo derribó al agua con un gran bastón y tomó su lugar como sol. Allí, en el agua, Tezcatlipoca se convirtió en un jaguar y salió a perseguir a los gigantes. Después apareció en el cielo: dicen que la Osa Mayor, que a veces parece hundirse en el mar, es él.",
         "porque": "Para quienes lo contaban, el tiempo es una sucesión de mundos que empiezan y terminan. Y el cielo conserva la memoria: una constelación recuerda un combate entre dioses.",
         "fuente": "descubrimiento",
-        "estado": "borrador"
+        "estado": "publicado"
       },
       {
         "id": "musica",
@@ -9380,7 +9390,7 @@
         "texto": "Cuando el sol y la luna empezaron a moverse, los dioses de antes ya no estaban, y la gente guardaba sus mantos como recuerdo. Un servidor de Tezcatlipoca llevaba el de su señor y llegó hasta la orilla del mar. Allí lo vio en una visión: le pedía que fuera a la casa del Sol y trajera cantores y músicos para hacer una fiesta. Pero ¿cómo cruzar el océano? La ballena, la sirena y la tortuga formaron un puente. El servidor lo atravesó cantando tan dulce que el Sol advirtió a los suyos que no le contestaran. Algunos no pudieron resistirse, lo siguieron y trajeron los instrumentos. Así llegó la música.",
         "porque": "La música aparece como algo tan valioso que hubo que ir a buscarla al Sol. Es un don que une al cielo con la fiesta de la gente.",
         "fuente": "vinculo:conejo_luna",
-        "estado": "borrador"
+        "estado": "publicado"
       },
       {
         "id": "anciano",
@@ -9388,7 +9398,7 @@
         "texto": "En Tollan reinaba Quetzalcóatl, y la ciudad era próspera. Tezcatlipoca quería cambiar las cosas. Se disfrazó de anciano de pelo blanco y pidió ver al rey, que estaba enfermo. Con voz amable le ofreció un remedio. Quetzalcóatl lo probó y se sintió mejor, así que aceptó otra copa, y otra. Pero no era un remedio: era una bebida que le nubló la cabeza, y el rey dejó de actuar como él mismo. Desde ese momento las desgracias fueron cayendo sobre la ciudad. Tezcatlipoca no necesitó un ejército: le bastó con un disfraz y con saber qué quería oír el otro.",
         "porque": "El mito advierte sobre los engaños que llegan con cara amable. Tezcatlipoca es un dios incómodo: pone a prueba a los grandes, y por eso se lo temía y se lo respetaba a la vez.",
         "fuente": "vinculo:quetzalcoatl",
-        "estado": "borrador"
+        "estado": "publicado"
       }
     ],
     "pistas_deduccion": [
@@ -9428,7 +9438,8 @@
         ],
         "correcta": 0
       }
-    ]
+    ],
+    "imagen": "imagenes/tezcatlipoca.jpg"
   },
   {
     "id": "tlaloc",
@@ -9540,7 +9551,7 @@
         "texto": "Chalchiuhtlicue es la diosa del agua que corre: ríos, lagos y manantiales. Su nombre quiere decir la de la falda de jade, porque el agua limpia tiene ese verde. Cuando nacía un bebé, la partera lo lavaba y le hablaba con ternura. Le decía algo muy lindo: que Chalchiuhtlicue, la diosa del agua, era su madre. Con ese baño, al mismo tiempo, se le daba nombre. El agua no solo sacaba la suciedad: limpiaba de todo lo que pudiera pesar sobre la criatura al empezar su vida. Por eso la diosa estaba presente desde el primer día.",
         "porque": "El agua acompaña el principio y el final de la vida, y por eso tiene figura de madre. El mito vuelve ceremonia algo que todos necesitan.",
         "fuente": "descubrimiento",
-        "estado": "borrador"
+        "estado": "publicado"
       },
       {
         "id": "sol_de_agua",
@@ -9548,7 +9559,7 @@
         "texto": "Entre las edades del mundo hubo una alumbrada por Chalchiuhtlicue: ella fue el sol durante muchos años. En su último año llovió tanto que las personas se convirtieron en peces y el cielo terminó cayendo sobre la tierra. Parecía el final de todo, pero no lo fue. Después de esa gran lluvia, los dioses abrieron caminos, crearon ayudantes y levantaron otra vez el cielo con dos árboles inmensos. Así comenzó un tiempo nuevo, el nuestro. El agua que había cubierto todo dejó el lugar listo para volver a empezar.",
         "porque": "Para los pueblos de México el agua podía dar vida o arrasarla, y el mito junta las dos caras. Un final no es un cierre: es el paso a la próxima edad.",
         "fuente": "vinculo:tlaloc",
-        "estado": "borrador"
+        "estado": "publicado"
       }
     ],
     "pistas_deduccion": [
@@ -9588,7 +9599,8 @@
         ],
         "correcta": 0
       }
-    ]
+    ],
+    "imagen": "imagenes/chalchiuhtlicue.jpg"
   },
   {
     "id": "xolotl",
@@ -9620,7 +9632,7 @@
         "texto": "Los dioses de la tierra querían crear personas. Para eso necesitaban algo de las generaciones antiguas, que guardaba Mictlantecuhtli, el señor de los muertos. Eligieron como mensajero a Xólotl. Él bajó, habló con el temible señor y consiguió un hueso enorme. Temiendo una trampa, salió corriendo. En la huida tropezó y el hueso se rompió en pedazos. Los juntó a las apuradas y logró escapar. Los dioses pusieron los trozos en una vasija con gotas de su propia vida, y a los cuatro días salió un niño; después, una niña. A Xólotl le tocó cuidarlos y los alimentó con el jugo del maguey.",
         "porque": "El mito dice que la humanidad nueva se hace con la memoria de la anterior, y que hasta un accidente, el hueso roto, explica por qué no somos todos iguales.",
         "fuente": "descubrimiento",
-        "estado": "borrador"
+        "estado": "publicado"
       },
       {
         "id": "escondites",
@@ -9628,7 +9640,7 @@
         "texto": "Cuando nació el sol, se quedó quieto en el cielo, y los dioses tenían que entregarse para que pudiera moverse. Xólotl no quería. Lloró tanto que se le hincharon los ojos, y cuando fueron a buscarlo se escapó. Primero se metió en un maizal y se volvió una planta de maíz con dos raíces. Lo descubrieron. Corrió entre los magueyes y se transformó en un maguey doble. Lo descubrieron otra vez. Entonces se tiró al agua y se hizo un pez muy raro, el ajolote. Allí lo alcanzaron. Todavía hoy esas plantas y ese animal llevan su nombre en la lengua náhuatl.",
         "porque": "Explica el nombre de plantas y animales cercanos y deja una imagen de ingenio: cambiar de forma para resistir. El ajolote, con su aspecto raro, quedó como símbolo de México.",
         "fuente": "vinculo:conejo_luna",
-        "estado": "borrador"
+        "estado": "publicado"
       }
     ],
     "pistas_deduccion": [
@@ -9668,7 +9680,8 @@
         ],
         "correcta": 0
       }
-    ]
+    ],
+    "imagen": "imagenes/xolotl.jpg"
   },
   {
     "id": "mictlantecuhtli",
@@ -9700,7 +9713,7 @@
         "texto": "Mictlantecuhtli gobernaba el Mictlán, el lugar de quienes habían partido, junto a su esposa Mictecacíhuatl. Su casa quedaba en el noveno y último nivel, donde no había luz ni ventanas. Llegar llevaba mucho tiempo. Había que pasar entre dos montañas que chocaban, esquivar una serpiente enorme, cruzar desiertos y colinas y aguantar un viento filoso. Al final esperaba un río muy ancho. Allí ayudaba un perro de color rojizo que nadaba con la persona sobre el lomo. Al llegar, se le ofrecían regalos al señor: algodón, perfumes y un manto. No era un lugar de castigo, sino adonde todos iban a descansar.",
         "porque": "Para quienes contaban esto, partir no era desaparecer sino emprender un viaje que necesitaba preparación y compañía. El perro fiel ayuda hasta del otro lado.",
         "fuente": "descubrimiento",
-        "estado": "borrador"
+        "estado": "publicado"
       },
       {
         "id": "guardian",
@@ -9708,7 +9721,7 @@
         "texto": "En las reservas de Mictlantecuhtli había algo que los otros dioses necesitaban: los restos de las generaciones anteriores. Cuando quisieron crear personas, mandaron a Xólotl a pedirlos. El señor del mundo de abajo lo recibió y conversaron, y el mensajero salió con un hueso enorme. Pero Xólotl no se quedó tranquilo: sospechó que podía haber una trampa y echó a correr. El señor de los muertos lo siguió. En la carrera el hueso se cayó y se partió. Aun así los pedazos llegaron arriba, y de ellos nacieron las primeras personas de esta edad.",
         "porque": "El mito muestra un mundo circular: lo que termina abajo sirve para que algo empiece arriba. El señor de los muertos cuida la materia de la vida siguiente.",
         "fuente": "mictlan:final",
-        "estado": "borrador"
+        "estado": "publicado"
       }
     ],
     "pistas_deduccion": [
@@ -9748,7 +9761,8 @@
         ],
         "correcta": 0
       }
-    ]
+    ],
+    "imagen": "imagenes/mictlantecuhtli.jpg"
   },
   {
     "id": "coyolxauhqui",
@@ -9852,7 +9866,7 @@
         "texto": "Xochiquetzal, flor de plumas, era la diosa de las flores, de la belleza y de los oficios finos. La honraban pintores, tejedoras, bordadoras, plateros y todos los que trabajaban con colores. Un himno antiguo la hace hablar: dice que viene de Tamoanchan, la tierra de la lluvia y la niebla, un paraíso fértil donde estaba el origen del maíz. El dios Piltzintecutli la busca llorando. Ella anuncia que va a ir hasta el mundo de abajo. Su fiesta se celebraba con danzas junto al agua y con baños que limpiaban. Cuando las flores vuelven, es como si ella regresara.",
         "porque": "Une el arte con la fertilidad: tejer, pintar y florecer son formas de crear. Y su ida y vuelta explica por qué las flores desaparecen y regresan.",
         "fuente": "descubrimiento",
-        "estado": "borrador"
+        "estado": "publicado"
       }
     ],
     "pistas_deduccion": [
@@ -9892,7 +9906,8 @@
         ],
         "correcta": 0
       }
-    ]
+    ],
+    "imagen": "imagenes/xochiquetzal.jpg"
   },
   {
     "id": "conejo_luna",
@@ -9924,7 +9939,7 @@
         "texto": "Todo estaba a oscuras y los dioses se reunieron en Teotihuacan para crear el sol. Alguien tenía que saltar a una gran hoguera y volver transformado en luz. Se ofreció Tecciztécatl, orgulloso y cargado de regalos caros. Pero frente al fuego se frenó una y otra vez. Nanáhuatl, humilde y enfermo, saltó sin dudar. Tecciztécatl, avergonzado, fue detrás. Primero salió el sol, rojo y brillante; después la luna, que brillaba igual. A los dioses les pareció mal que hubiera dos luces iguales, y uno le arrojó un conejo a la cara. Ahí quedó marcado, y por eso la luna brilla menos.",
         "porque": "Explica dos cosas que se ven todos los días y noches: por qué la luna brilla menos que el sol y qué dibujan sus manchas. Y premia al que no tenía nada para mostrar.",
         "fuente": "descubrimiento",
-        "estado": "borrador"
+        "estado": "publicado"
       }
     ],
     "pistas_deduccion": [
@@ -9964,6 +9979,7 @@
         ],
         "correcta": 0
       }
-    ]
+    ],
+    "imagen": "imagenes/conejo_luna.jpg"
   }
 ]
