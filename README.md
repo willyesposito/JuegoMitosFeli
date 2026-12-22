@@ -1,6 +1,6 @@
 # Mundo de Mitos — Hub de Mitología
 
-Hub web offline de mini-juegos de mitología griega, nórdica y romana, pensado para una lectora fuerte que disfruta el desafío intelectual y entender el porqué de cada mito.
+Hub web offline de mini-juegos de mitología griega, romana, nórdica, egipcia, hindú y azteca, pensado para una lectora fuerte que disfruta el desafío intelectual y entender el porqué de cada mito.
 
 Sin backend, sin build y sin dependencias de red en tiempo de ejecución: HTML, CSS y JavaScript. Si un módulo usa una librería, va guardada dentro del repo.
 
