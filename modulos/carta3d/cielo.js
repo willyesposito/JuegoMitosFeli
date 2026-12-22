@@ -11,7 +11,7 @@ const ORO = [2.4, 1.5, .5], HIELO = [.80, 1.05, 1.75], ESTRELLAS = 32, HILOS = 1
 
 const F_NOCHE = /* glsl */`
 uniform vec2 uMira;uniform vec3 uCentro;uniform float uK,uLuz,uPiso;
-float estrellas(vec2 p,float corte){vec2 i=floor(p),q=fract(p)-.5;float h=hash(i+3.1);q-=vec2(hash(i+7.7),hash(i+1.3))*.6-.3;return step(corte,h)*smoothstep(.17,.0,length(q))*(.4+.6*sin(uT*(.5+h*2.4)+h*400.))*(.4+h*h);}
+float estrellas(vec2 p,float corte){vec2 i=floor(p),q=fract(p)-.5;float h=hash(i+3.1);q-=vec2(hash(i+7.7),hash(i+1.3))*.6-.3;return step(corte,h)*smoothstep(.17,.0,length(q))*max(0.,.4+.6*sin(uT*(.5+h*2.4)+h*400.))*(.4+h*h);}
 float monte(float x,float s,float k){return fb(vec2(x*.11*k+s,s*1.7))*.62+fb(vec2(x*.33*k+s*2.,.3))*.26+fb(vec2(x*1.3*k,s))*.05;}
 // el templito de la loma, con su luz adentro
 vec2 templo(vec2 q){float b=step(abs(q.x),1.)*step(0.,q.y)*step(q.y,.10),t=step(abs(q.x),.92)*step(.62,q.y)*step(q.y,.76),f=step(.76,q.y)*step(q.y,1.14-abs(q.x)*.40)*step(abs(q.x),1.),c=step(abs(q.x),.86)*step(.1,q.y)*step(q.y,.62);float col=c*smoothstep(.30,.24,abs(fract(q.x*2.9+.5)-.5));return vec2(clamp(b+t+f+col,0.,1.),c*(1.-col));}

@@ -97,7 +97,7 @@ void main(){
   float lu=max(0.,dot(N,normalize(vec3(-.52,.62,.42))));float cielo=N.y*.5+.5;
   vec3 c=al*(mix(vec3(.045,.030,.095),vec3(.17,.17,.34),cielo)+vec3(.62,.70,1.05)*lu*.95*uLuna+uLc*pt*2.3);
   c+=vec3(.36,.40,.85)*pow(1.-max(dot(N,V),0.),3.5)*.34*(.4+.6*cielo);
-  if(me>.5)c=metalico(N,V,vC,.85)*.62+al*uLc*pt*2.6+vC*pow(max(0.,dot(reflect(-V,N),normalize(mat3(1.)*l))),12.)*uLc*uK*.8;
+  if(me>.5){c=metalico(N,V,vC,.85)*.62+al*uLc*pt*2.6+vC*pow(max(0.,dot(reflect(-V,N),normalize(mat3(1.)*l))),12.)*uLc*uK*.8;c=mix(c,.85+.75*(1.-exp(-(c-.85)*.9)),step(vec3(.85),c));} // el metal brilla sin quemarse
   if(ag>.5){vec3 R=reflect(-V,N);float f=pow(1.-max(dot(N,V),0.),3.);c=mix(vec3(.012,.085,.16),vec3(.20,.27,.55),f)*(.8+.6*h)+vC*pt*2.+uLc*uK*pow(max(0.,dot(R,normalize(uLp-vL))),40.)*1.1+vec3(.8,.9,1.2)*pow(max(0.,dot(R,normalize(vec3(-.4,.7,.5)))),50.);}
   c+=vC*vX.y*(.22+uK*1.5);
   // la bruma de abajo se come la raíz de la isla

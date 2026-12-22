@@ -68,7 +68,7 @@ export function aliviaHumo(esc) {
 export async function vivir(lienzo, crea, { inclina = false } = {}) {
   if (!puede()) throw new Error('sin 3D');
   await cargarComun();
-  const M = new Motor(lienzo), E = crea(M), v = { M, E, t: 0, vivo: true, cuadro, medir }, ritmo = new Ritmo;
+  const M = new Motor(lienzo), E = crea(M), v = { M, E, t: 0, vivo: true, cuadro, medir }, ritmo = new Ritmo(() => !E.fin);
   function medir() { M.medida(innerWidth, innerHeight, devicePixelRatio || 1); E.alMedir?.(); if (M.liviano && !v.liviana) { v.liviana = true; aliviaHumo(E.esc); E.alLiviano?.(); } }
   function cuadro(dt, ver = true) { v.t += dt; M.mueve(dt, v.t); E.avanza(v.t); if (ver) { E.antes?.(); M.dibuja(E.esc); } E.despues?.(v.t); }
   const bucle = ms => {

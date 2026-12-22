@@ -151,7 +151,7 @@ class Portada extends Base {
       if (!x.g) return; x.g.visible = Math.abs(x.grupo - p) < .9 || i === this.destino; if (!x.g.visible) return;
       x.gris += ((x.obra ? 1 : 0) - x.gris) * (q ? 1 - Math.exp(-dt * 3) : 1); x.u.uGris.value = x.gris; x.andamio.visible = x.obra; x.vivos.forEach(m => { m.visible = !x.obra; });
       x.k += (x.meta - x.k) * (1 - Math.exp(-dt * 1.6)); x.faroK += (x.faroM - x.faroK) * (1 - Math.exp(-dt * 2)); x.toca *= Math.exp(-dt * 3); const k = Math.min(1.4, x.k + x.toca * .6 + (i === this.destino ? w : 0));
-      x.g.position.set(x.pos.x, x.pos.y + Math.sin(t * .55 + x.fase) * .035 * x.e * q, x.pos.z); x.g.rotation.set(.20, Math.sin(t * .13 + x.fase) * .10 * q - x.lx * .045, 0); const l = (.22 + 1.0 * k) * (1 - .8 * x.gris); x.u.uK.value = l; x.u.uFx.value = this.k; x.faro.material.uniforms.uK.value = x.faroK * (.34 + .06 * Math.sin(t * 1.7)) * this.k;
+      x.g.position.set(x.pos.x, x.pos.y + Math.sin(t * .55 + x.fase) * .035 * x.e * q, x.pos.z); x.g.rotation.set(.20, Math.sin(t * .13 + x.fase) * .10 * q - x.lx * .045, 0); const l = (.22 + 1.0 * k) * (1 - .8 * x.gris); x.u.uK.value = l; x.u.uFx.value = this.k; x.faro.visible = x.faroK > .004; x.faro.material.uniforms.uK.value = x.faroK * (.34 + .06 * Math.sin(t * 1.7)) * this.k;
       x.d.mueve(t * (q || .0001), k, x.partes, x.barco); x.g.updateMatrixWorld(); if (x.grupo !== cerca) return; u.uLu.value[x.lugar].set(x.pos.x, x.pos.y - x.e * .2, x.pos.z, l * .20 * x.e); u.uLuC.value[x.lugar].copy(x.u.uLc.value);
     });
     u.uF.value = this.k; this.fondo.prepara(M);
