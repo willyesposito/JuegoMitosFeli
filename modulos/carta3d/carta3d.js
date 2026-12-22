@@ -10,8 +10,7 @@ import { Carta, suelta } from './carta.js';
 import Apertura from './apertura.js';
 import Convierte from './convierte.js';
 
-const FASES = ['luz', 'p1', 'sil', 'p3'];
-const LUZ = { griega: 'Luz dorada: viene de los mitos griegos', nordica: 'Luz de hielo: viene de los mitos nórdicos', romana: 'Luz de cobre: viene de los mitos romanos' };
+const FASES = ['p1', 'p2', 'no', 'sil'];
 const TIPO_METAL = { dorado: 'oro', plateado: 'plata' };
 const mezclar = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [a[i], a[j]] = [a[j], a[i]]; } return a; };
 
@@ -75,7 +74,8 @@ export function puede() {
 // deja listas las texturas comunes para que la primera carta abra enseguida
 export const calentar = () => cargarComun().catch(() => { });
 
-/* alAcertar guarda el descubrimiento apenas se adivina; alPista, alErrar y alEstallar son para el sonido. */
+/* `pistas` son dos, de la historia; `descarta` recibe los ids que siguen en juego y
+   devuelve el texto de la tercera. alAcertar guarda el descubrimiento apenas se adivina; alPista, alErrar y alEstallar son para el sonido. */
 export const abrirConPistas = o => entra(o.personaje, 'bronce', c => ({
   ...o, tipo: 'abrir', titulo: 'Adiviná quién es', escena: (ap ??= new Apertura(M)).pon(c, o.personaje.mitologia),
   arma() {
@@ -87,15 +87,13 @@ export const abrirConPistas = o => entra(o.personaje, 'bronce', c => ({
 export const revelar = o => entra(o.personaje, 'bronce', c => ({ ...o, tipo: 'abrir', titulo: 'Se abre la carta', escena: (ap ??= new Apertura(M)).pon(c, o.personaje.mitologia).directa(), arma() { if (M.reducido) ap.ev.abre = -ap.final; } }));
 export const convertir = o => entra(o.personaje, TIPO_METAL[o.personaje.tier] ?? 'bronce', c => ({ ...o, titulo: 'La carta se convierte', escena: (cv[o.tipo] ??= new Convierte(M, o.tipo)).pon(c), arma() { if (M.reducido) t = actual.final; } }));
 
-/* Nombres para elegir: el correcto y hasta cuatro de `pozo`, buscados para que
-   cada pista descarte alguno. Uno de otra mitología cae con la luz, uno de
-   cualidades lejanas cae con las dos primeras pistas y dos parecidos quedan
-   hasta el final. No entra nadie nombrado en las propias pistas. */
+/* Nombres para elegir: el correcto y hasta cuatro de `pozo`. Dos son de otra
+   mitología, para que la pista de «no es de...» sirva. No entra nadie nombrado
+   en las propias pistas. */
 export function elegirNombres(p, pozo) {
-  const v = x => Object.values(x.atributos ?? {}), yo = v(p), lejos = x => v(x).reduce((s, n, i) => s + Math.abs(n - yo[i]), 0), dicho = (p.pistas_deduccion ?? []).join(' ');
-  const resto = mezclar(pozo.filter(x => x.id !== p.id && !dicho.includes(x.nombre))), misma = resto.filter(x => x.mitologia === p.mitologia).sort((a, b) => lejos(a) - lejos(b)), otra = resto.filter(x => x.mitologia !== p.mitologia), s = [], pon = x => x && s.length < 4 && !s.includes(x) && s.push(x);
-  pon(otra[0]); if (misma.length < 6) pon(otra[1]); pon(mezclar(misma.slice(misma.length >> 1))[0]); mezclar(misma.slice(0, Math.max(4, misma.length >> 2))).slice(0, 2).forEach(pon); [...misma, ...otra].forEach(pon);
-  return mezclar([p, ...s]);
+  const dicho = p.pistas_historia.join(' '), resto = mezclar(pozo.filter(x => x.id !== p.id && !dicho.includes(x.nombre)));
+  const otra = resto.filter(x => x.mitologia !== p.mitologia).slice(0, 2), misma = resto.filter(x => x.mitologia === p.mitologia).slice(0, 2);
+  return mezclar([p, ...new Set([...otra, ...misma, ...resto])].slice(0, 5));
 }
 
 /* ---------- Durante la escena ---------- */
@@ -108,24 +106,22 @@ function zonas() {
 function medir() { M.medida(innerWidth, innerHeight, devicePixelRatio || 1); zonas(); }
 
 function dice(f) {
-  const L = $('pistas'), pon = (x, clase = '') => { const li = document.createElement('li'); li.className = 'c3d-nueva ' + clase; li.textContent = x; L.append(li); };
+  const L = $('pistas'), pon = x => { const li = document.createElement('li'); li.className = 'c3d-nueva'; li.textContent = x; L.append(li); };
   if (!juego.dichas++) L.replaceChildren(); [...L.children].forEach(x => x.classList.remove('c3d-nueva'));
-  if (f === 'luz') pon(LUZ[juego.p.mitologia] ?? juego.origen, 'c3d-luz');
-  else if (f === 'p1') juego.pistas.slice(0, 2).forEach(x => pon(x));
-  else if (f === 'sil') pon('Esta es su silueta', 'c3d-silueta');
-  else { L.querySelector('.c3d-silueta')?.remove(); pon(juego.pistas[2]); }
-  $('ayuda').hidden = f === 'p3'; zonas(); juego.alPista?.(f);
+  if (f === 'no') pon(juego.descarta([...$('nombres').querySelectorAll('button:not(:disabled)')].map(b => b.dataset.id)));
+  else pon(f === 'sil' ? 'Esta es su silueta' : juego.pistas[f === 'p1' ? 0 : 1]);
+  $('ayuda').hidden = f === 'sil'; zonas(); juego.alPista?.(f);
 }
 const adivinando = () => juego?.nombres && ap.ev.abre > 1e8;
-// la luz y las dos primeras pistas llegan solas; la silueta y la tercera, una por cada fallo
-function otraPista() { if (!adivinando()) return; const e = ap.ev, f = FASES.find(f => e[f] > t); if (f) e[f] = t; if (f === 'luz') e.p1 = t; }
+// la primera pista llega sola; las demás, una por cada fallo
+function otraPista() { if (!adivinando()) return; const e = ap.ev, f = FASES.find(f => e[f] > t); if (f) e[f] = t; }
 function contesta(id, b) {
   if (!adivinando()) return;
   if (id !== juego.p.id) { b.disabled = true; ap.ev.mal = t; juego.alErrar?.(); const j = juego; setTimeout(() => { if (juego === j) otraPista(); }, M.reducido ? 0 : 450); return; }
   ap.ev.abre = M.reducido ? t - ap.final : t; $('panel').classList.add('c3d-fuera'); $('volver').hidden = true; juego.alAcertar?.();
 }
 const fin = () => actual === ap ? ap.ev.abre + ap.final : actual.final;
-// un toque adelanta las primeras pistas o el final de la animación
+// un toque adelanta la primera pista o el final de la animación
 function toca() { if (adivinando()) { if (ap.ev.p1 > t) otraPista(); } else if (t < fin()) t = fin(); }
 
 function termina() {

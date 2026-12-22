@@ -86,7 +86,7 @@ En partida difícil, cada capítulo encendido cierra con "¿Lo leíste? Respond�
 
 Dos modos, elegibles con un toggle claro al entrar.
 
-**Modo fácil (por defecto):** la carta elegida en el abanico muestra la luz de su mitología y dos pistas juntas, y se la adivina entre cinco nombres, en cualquier momento y sin cuenta regresiva. Cada fallo apaga ese nombre y suelta otra pista: primero la silueta, después la tercera. Detalle en `Documentacion/direccion_visual_juego.md` §3. Si el dispositivo no puede con el 3D, sale la versión simple: una sola pista y la grilla de nombres. Objetivo: mazo grande rápido. Al acertar, el personaje entra a `descubiertos` con su capítulo `base` encendido, y se muestra su ficha.
+**Modo fácil (por defecto):** la carta elegida en el abanico muestra una pista de su historia, y se la adivina entre cinco nombres, en cualquier momento y sin cuenta regresiva. Cada fallo apaga ese nombre y suelta otra pista: algo más de su historia, después una mitología de la que no es y por último la silueta. Detalle en `Documentacion/direccion_visual_juego.md` §3. Si el dispositivo no puede con el 3D, sale la versión simple: una sola pista y la grilla de nombres. Objetivo: mazo grande rápido. Al acertar, el personaje entra a `descubiertos` con su capítulo `base` encendido, y se muestra su ficha.
 
 **Modo difícil (opcional):** el rompecabezas completo de 3 pistas secuenciales (amplio → numérico → singular) con feedback paramétrico tipo Mastermind entre intentos. Acertar sin fallar da la **versión especial** del capítulo base: texto extendido, y la carta nace ya con un capítulo de bonificación encendido. Fallar cierra "las nieblas de Delfos hasta mañana", sin tono punitivo.
 

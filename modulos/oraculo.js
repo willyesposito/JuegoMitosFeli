@@ -199,7 +199,6 @@ async function revelar(id, sinFallar) {
     if (!m) throw new Error("sin 3D");
     const que = await m.revelar({
       personaje: p,
-      origen: `Viene de la mitología ${gentilicioMitologia(p.mitologia)}`,
       alEstallar: SONIDO_ESTALLIDO,
       alFinal: () => finalDeApertura(p, sinFallar, () => resultado)
     });
@@ -438,13 +437,21 @@ function elegirDelAbanico(id) {
 /* ---------- Modo fácil ---------- */
 
 function pistaFacilDe(p) {
-  if (Array.isArray(p.pistas_deduccion) && p.pistas_deduccion[2]) return p.pistas_deduccion[2];
+  if (Array.isArray(p.pistas_historia)) return p.pistas_historia[1];
   return `Un héroe o dios de mitología ${gentilicioMitologia(p.mitologia)}, con dones como «${(p.dones || [])[0] || "algo especial"}».`;
 }
 
 /* Entrada del modo fácil: abre el abanico. El desafío corre recién cuando
    La jugadora elige una carta velada (elegirDelAbanico → desafioFacil). */
 function iniciarFacil() { iniciarConsulta(); }
+
+/* Nombra una mitología de la que NO es. Prefiere una que descarte a alguno de
+   los nombres que siguen en juego. */
+function pistaDeOtraMitologia(p, quedan) {
+  const ajenas = lista => mezclar([...new Set(lista)].filter(m => m !== p.mitologia))[0];
+  const cual = ajenas(quedan.map(id => porId(id).mitologia)) || ajenas(personajes.map(x => x.mitologia));
+  return `No es de la mitología ${gentilicioMitologia(cual)}`;
+}
 
 /* La carta elegida suelta pistas hasta que se la adivina. El descubrimiento se
    guarda apenas acierta: si se cierra el juego en plena animación, la carta ya
@@ -460,8 +467,8 @@ async function desafioFacil(id) {
     let dichas = 0;
     const que = await m.abrirConPistas({
       personaje: p,
-      pistas: pistasDe(p),
-      origen: `Viene de la mitología ${gentilicioMitologia(p.mitologia)}`,
+      pistas: p.pistas_historia,
+      descarta: quedan => pistaDeOtraMitologia(p, quedan),
       nombres: m.elegirNombres(p, candidatosSinDescubrir()),
       alPista: () => sonar("estrella", dichas++),
       alErrar: () => { sonar("error"); vibrar(60); },

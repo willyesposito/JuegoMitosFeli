@@ -92,7 +92,8 @@ Campos base: `id`, `nombre`, `mitologia`, `titulo`, `dones`, `historia`, `porque
 - `capitulos`: array de `{ id, titulo, texto, porque, fuente, estado }`. El primero es siempre el base. `fuente` = `"descubrimiento"` o `<modulo>:<condicion>` (`cielo:`, `vinculo:`, `mapa:`, `ordena:`, `espejo:`, `reliquia:`, `encrucijada:`).
 - **Capítulos por tier:** dorado piso 3 sin techo; plateado 2-4; normal 1-3. Un personaje no está terminado hasta cubrir su piso. Los contadores publicados no se recalculan hacia abajo.
 - `tags_secretos`: clasificadores latentes para sets temáticos. Nunca se muestran como texto plano.
-- `pistas_deduccion`: 3 strings, de lo amplio a lo singular. Las usan los dos modos del Oráculo. Nunca nombran al personaje.
+- `pistas_historia`: 2 strings sobre su historia, de lo amplio a lo singular. Las usa el modo Fácil del Oráculo. Nunca nombran al personaje ni su mitología.
+- `pistas_deduccion`: 3 strings, de lo amplio a lo singular. Las usa el modo Difícil del Oráculo. Nunca nombran al personaje.
 - `preguntas`: pregunta guardián de la consulta dorada. La correcta se guarda en `correcta`; el Oráculo mezcla las opciones al mostrarlas. Ni la pregunta ni las opciones nombran al personaje de la carta.
 - Preguntas de lectura (otro archivo, `data/preguntas_lectura.json`): una por capítulo, `{ personaje, capitulo, texto, opciones, correcta, estado }`. Solo partida difícil, en la cara de capítulos de la Colección. Tienen que poder contestarse con el texto del propio capítulo, sin saber nada de afuera.
 - `constelacion`, `espejo`: ids opcionales de vínculo con módulos.
