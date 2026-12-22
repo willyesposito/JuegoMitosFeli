@@ -1,0 +1,168 @@
+# Guía del juego
+
+Cómo funciona Mundo de Mitos hoy: qué desbloquea qué, cuándo hay premio, qué pasa al fallar y qué cambia con la dificultad.
+
+Al día con la versión **3.22.8** (22/12/2026). Describe lo que está publicado. Lo que está en borrador figura aparte, al final.
+
+## 1. El juego en un minuto
+
+1. Las **cartas** salen de **sobres**. Todo lo que sale de un sobre hay que adivinarlo.
+2. Cada carta tiene una historia en **capítulos**. Al conseguir la carta se ve el primero; los demás se encienden jugando.
+3. Los sobres se ganan **terminando aventuras** (cualquiera de los juegos).
+4. Fallar nunca quita nada de lo ganado.
+
+El círculo es: adivinar una carta → se abren juegos de ese personaje → terminarlos enciende capítulos y da sobres → con los sobres salen más cartas.
+
+## 2. Partidas y dificultad
+
+Puede haber hasta 5 partidas (perfiles) en cada aparato, cada una con su progreso. La dificultad (Fácil, Normal o Difícil) se elige al crearla y **no se puede cambiar**. Reiniciar la borra pero conserva la dificultad.
+
+Cambia cuánto exige cada juego, no a qué se puede acceder.
+
+| Dónde | Fácil | Normal | Difícil |
+|---|---|---|---|
+| Oráculo (adivinar) | Siempre el modo fácil | Se elige en cada carta | Siempre el modo difícil |
+| Textos de los capítulos | Comunes | Comunes | Más largos y densos |
+| Preguntas de lectura, arcoíris y galería | No | No | Sí |
+| El Cielo de los Mitos | Pista a los 3 errores seguidos | Igual que Fácil | 5 estrellas falsas más; pista a los 5 |
+| Ordená el Mito | Marca las escenas bien puestas | Igual que Fácil | No marca: se confirma el orden y dice cuántas están bien |
+| El Mapa del Héroe | Resalta la próxima parada | Igual que Fácil | Da nombre y ubicación; marca recién a los 3 errores |
+| La Encrucijada | 5 cartas; pista al primer error | 6 cartas; pista al segundo | 9 cartas, sin mostrar sus dones; pista al segundo |
+| La Balanza de Maat | En el caso de las pruebas muestra solo la parte del cuento donde está | Muestra todo el cuento | No se puede releer hasta equivocarse |
+| El Puente y el Mictlán | Ver sección 5 | Ver sección 5 | Ver sección 5 |
+| Espejo de los Mundos y Las Reliquias | Igual | Igual | Igual (salvo el texto de los capítulos) |
+
+## 3. Sobres y cartas
+
+### De dónde salen los sobres
+
+- **3 de regalo** al empezar cada partida.
+- **1 por cada aventura terminada por primera vez:**
+  - cada constelación, mito ordenado, viaje o par del Espejo;
+  - cada encrucijada (la primera respuesta) y cada reliquia rescatada;
+  - cada caso de la Balanza, cada día del Puente y cada etapa del Mictlán.
+- **Repetir** da sobre solo cuando no queda ninguna aventura nueva disponible. Los pares del Espejo y las reliquias no se repiten. En el Puente y el Mictlán, repitiendo, solo cuenta el recorrido entero.
+- Cuando ya no queda nada por salir, no se dan más.
+
+### Qué trae un sobre
+
+2 cartas de bronce, 2 hilos de plata y 1 hilo de oro. No hay repetidas. Si un metal se acabó, su lugar lo ocupa otro.
+
+Todo queda en **la mesa** hasta que se lo adivina: nada se pierde al salir del juego.
+
+### Bronce, plata y oro
+
+| | Bronce | Plata | Oro |
+|---|---|---|---|
+| Cartas publicadas | 62 | 29 | 24 |
+| Cómo se consigue | Sale entera y se adivina | 3 hilos | 4 hilos |
+
+- Cada **hilo**, salvo el último, trae una pista y una pregunta sobre la historia del personaje. Acertar teje una parte del tapiz.
+- El **último hilo** es decir quién es. Espera a que estén los anteriores.
+- El **telar** tiene a la vez hasta 3 tapices de plata y 2 de oro, así se van completando.
+- **Deseo:** se puede pedir un personaje. Sale más seguido (60% de las veces cuando puede salir) y, si es de plata u oro, entra al telar aunque esté lleno. Igual hay que adivinarlo.
+
+### Adivinar
+
+**Modo fácil:** cinco nombres y una pista. Cada error apaga ese nombre y suma ayuda, en este orden: otra pista de su historia, una mitología de la que no es, y la silueta. En equipos sin 3D hay una sola pista y cada error solo apaga el nombre.
+
+**Modo difícil:** se busca el nombre en la lista completa de los que faltan. Hay 3 pistas que aparecen de a una con cada error (en plata y oro arranca con 2). Cada intento fallido muestra si es de la misma mitología y si el personaje secreto tiene más o menos de cada cualidad. No hay límite de intentos. Acertar sin errores muestra "Sin fallar ni una vez" (ver "Cosas para revisar").
+
+## 4. Capítulos, historia completa y arcoíris
+
+Cada capítulo se enciende de una manera fija, y la carta dice cuál:
+
+| Cómo se enciende | Capítulos |
+|---|---|
+| Conseguir la carta (el primero) | 115 |
+| Tener también la carta de otro personaje relacionado (se enciende solo) | 57 |
+| Ordená el Mito | 55 |
+| Espejo de los Mundos | 38 |
+| La Encrucijada | 17 |
+| El Cielo de los Mitos | 15 |
+| El Mapa del Héroe | 14 |
+| Las Reliquias | 14 |
+| Balanza, Puente y Mictlán | 4 |
+
+Los premios que se ven en la carta:
+
+1. **Historia completa:** con todos sus capítulos encendidos, la carta lleva el sello. Las de plata y oro además **cambian de marco**, con una animación en la Colección. Hasta entonces se ven con marco de bronce.
+2. **Leída** (solo Difícil): cada capítulo tiene una pregunta sobre su texto. Con todos los encendidos contestados bien, la carta lleva un libro y abre "Cómo lo imaginaron otros" si tiene obras cargadas (hoy, 14 personajes).
+3. **Arcoíris** (solo Difícil): historia completa **y** leída.
+
+Errar una pregunta de lectura no muestra la respuesta: vuelve la próxima vez que se abre la historia.
+
+**Sets:** al tener todas las cartas de un grupo aparece una explicación de lo que comparten.
+
+| Set | Cartas |
+|---|---|
+| Mentes Maestras | Odiseo, Loki, Dédalo, Prometeo, Hermes |
+| Señores del Clima | Zeus, Thor, Poseidón, Njörd |
+| Tejedoras del Destino | Penélope, Aracne, Ariadna, Frigg |
+| Guardianes | Heimdall, Cerbero, Atlas, Esfinge |
+| Mensajeros | Hermes, Iris, Ratatosk |
+
+## 5. Los juegos, uno por uno
+
+### Los que se abren con cartas
+
+| Juego | Cuándo se abre | Qué da | Si se falla |
+|---|---|---|---|
+| El Cielo de los Mitos (13 constelaciones) | Con la carta del personaje de la constelación | Capítulo y sobre | Se vuelve a tocar; a los errores seguidos aparece una pista |
+| Ordená el Mito (55 mitos) | Con la carta del protagonista | Capítulo y sobre | La escena queda donde se puso; se puede seguir cambiando sin límite |
+| El Mapa del Héroe (14 viajes) | Con la carta del héroe | Capítulo y sobre | No avanza; en Difícil marca la parada a los 3 errores |
+| Espejo de los Mundos (19 pares) | Con 6 pares completos (las dos cartas) de un mismo mundo: nórdico o egipcio | Capítulo en las dos cartas y sobre | Las cartas vuelven, o se elige de nuevo qué idea comparten |
+| La Encrucijada (13 desafíos) | Cada desafío aparece con una carta que lo resuelva y al menos otras 3 para ofrecer | Capítulo de la carta elegida y sobre | La carta vuelve con una explicación y después una pista |
+| Las Reliquias (14) | La reliquia se gana jugando otro juego, y hace falta la carta de su dueño | Capítulo y sobre | No se puede fallar: se frota la piedra o se limpia sola |
+
+En La Encrucijada, 4 desafíos tienen dos respuestas: la segunda enciende otro capítulo.
+
+### Los que están abiertos desde el principio
+
+No piden ninguna carta, así que siempre hay algo para jugar.
+
+| Juego | Partes | Qué da | Al terminarlo entero |
+|---|---|---|---|
+| La Balanza de Maat | 3 casos | Un sobre por caso; capítulos de Maat y Osiris | Un héroe de oro egipcio |
+| El Puente de Rama | 5 días | Un sobre por día; capítulo de Rama | Un héroe de oro hindú |
+| El Viaje al Mictlán | 5 etapas | Un sobre por etapa; capítulo de Mictlantecuhtli | Un héroe de oro azteca |
+
+El héroe de regalo se abre en el Oráculo **sin adivinar**, es al azar entre los que faltan y se da una sola vez por juego. Si el capítulo es de una carta que todavía no se tiene, queda guardado y se enciende al conseguirla.
+
+**Si se falla:**
+
+- **Balanza:** no se pierde nada; la frase vuelve más tarde y el juego dice qué releer.
+- **Puente:** días 1 y 5, se mueven las piedras sin límite, y Hanuman corrige una mal puesta una vez por día. Días 2 a 4, se vuelve a tirar, cambiar varas o desandar el camino.
+- **Mictlán:** en montañas, serpiente y lagartija se vuelve un paso atrás; en viento y río, al último lugar seguro. "Olfatear" muestra el próximo paso una vez por tablero.
+
+**Dificultad en el Puente:**
+
+| | Fácil | Normal | Difícil |
+|---|---|---|---|
+| Día 1: piedras ya puestas | 1 | 0 | 0, y sobra una piedra |
+| Día 2: huecos para tirar rocas | 4, se ve todo el arco | 6, se ve la mitad | 7, se ve menos y hay viento |
+| Día 3: varas | 5 para elegir, cualquier cantidad | 7, hay que usar 4 | 8, usar 4, sin decir cuánto falta |
+| Día 4: huecos del recorrido de la ardilla | 11 | 16 | 22 |
+| Día 5: piedras ya puestas | 3 | 2 | 1, y sobra una piedra |
+
+En Fácil, además, las piedras de los días 1 y 5 ya vienen giradas como van.
+
+**Dificultad en el Mictlán:** en Difícil no se marca dónde va a haber peligro y la serpiente queda siempre a oscuras (en Fácil hay un destello cada 2 pasos y en Normal cada 4). El viento da menos tiempo y el río empuja más rápido cuanto más alta la dificultad.
+
+## 6. Opciones para quien administra
+
+En la portada, en el botón de opciones: sonido, perfiles, **guardar y recuperar una copia** de la partida (un archivo, no se manda a ningún lado), **cargar el mazo inicial** (suma cartas sin pasar por el Oráculo) y **reiniciar** el perfil (se pierde todo).
+
+El progreso vive en cada aparato: el celular y la tablet no comparten partida salvo que se pase la copia.
+
+## 7. Cargado pero todavía no publicado
+
+- 12 reliquias nuevas, de Egipto, India y México.
+- 3 personajes romanos: la Sibila de Cumas, Camila y Numa.
+
+## 8. Cosas para revisar
+
+Aparecieron al escribir la guía, leyendo el código. No están cambiadas.
+
+1. **Seis constelaciones regalan una carta sin adivinar.** Al trazarlas también se enciende un capítulo de un segundo personaje y, si no se tenía, se lo entrega: Atenea (Andrómeda), Perseo (Casiopea), Poseidón (Pegaso) y Horus (Sah), los cuatro de oro; Artemisa (Osa Mayor), de plata; y Ariadna (Corona Boreal), de bronce.
+2. **"Sin fallar ni una vez" no da nada extra.** El juego está preparado para encender un capítulo especial al acertar en modo difícil sin errores, pero hoy ningún personaje tiene ese capítulo escrito.
