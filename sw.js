@@ -66,7 +66,8 @@ const ARCHIVOS = [
   "modulos/carta3d/formas.js",
   "modulos/carta3d/portada.js",
   "modulos/carta3d/cielo.js",
-  "modulos/carta3d/mapa.js"
+  "modulos/carta3d/mapa.js",
+  "modulos/carta3d/oraculo.js"
 ];
 
 // Ilustraciones de personaje. Van una por una y no por carpeta: el service
@@ -264,6 +265,8 @@ const IMAGENES = [
   "imagenes/mini/valquirias.jpg",
   "imagenes/mini/zeus.jpg",
   "imagenes/carta3d/comun/dorso.webp",
+  "imagenes/pantallas/dorso.webp",
+  "imagenes/pantallas/oraculo.webp",
   "imagenes/carta3d/comun/humo.jpg",
   "imagenes/carta3d/comun/marco-griega.webp",
   "imagenes/carta3d/comun/marco-nordica.webp",

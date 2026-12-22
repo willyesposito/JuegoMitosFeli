@@ -82,7 +82,7 @@ export function nave() {
 /* ---------- El material: piedra, pasto, metal, agua y luz propia en uno solo ---------- */
 const V_PIEDRA = `attribute vec3 aC;attribute vec2 aX;varying vec3 vL,vN,vW,vNw,vC;varying vec2 vX;void main(){vL=position;vN=normal;vC=aC;vX=aX;vec4 w=modelMatrix*vec4(position,1.);vW=w.xyz;vNw=mat3(modelMatrix)*normal;gl_Position=projectionMatrix*viewMatrix*w;}`;
 const F_PIEDRA = RUIDO + AMBIENTE + /* glsl */`
-varying vec3 vL,vN,vW,vNw,vC;varying vec2 vX;uniform vec3 uLp,uLc;uniform float uK,uEsc,uFx;
+varying vec3 vL,vN,vW,vNw,vC;varying vec2 vX;uniform vec3 uLp,uLc;uniform float uK,uEsc,uFx,uLuna;
 float tri(vec3 p,vec3 w){return fb(p.zy)*w.x+fb(p.xz)*w.y+fb(p.xy)*w.z;}
 void main(){
   vec3 N=normalize(vNw),V=normalize(cameraPosition-vW),w=abs(normalize(vN));w=w*w;w/=w.x+w.y+w.z;
@@ -95,7 +95,7 @@ void main(){
   float cl=smoothstep(.45,.70,vC.g);vec3 al=vC*mix(.42+1.05*h,.82+.32*h,cl);
   vec3 l=uLp-vL;float r=dot(l,l);l/=sqrt(r+1e-4);vec3 nl=normalize(vN+(N-normalize(vNw))*.8);float pt=max(0.,dot(nl,l)*.75+.25)/(1.+r*2.6)*uK;
   float lu=max(0.,dot(N,normalize(vec3(-.52,.62,.42))));float cielo=N.y*.5+.5;
-  vec3 c=al*(mix(vec3(.045,.030,.095),vec3(.17,.17,.34),cielo)+vec3(.62,.70,1.05)*lu*.95+uLc*pt*2.3);
+  vec3 c=al*(mix(vec3(.045,.030,.095),vec3(.17,.17,.34),cielo)+vec3(.62,.70,1.05)*lu*.95*uLuna+uLc*pt*2.3);
   c+=vec3(.36,.40,.85)*pow(1.-max(dot(N,V),0.),3.5)*.34*(.4+.6*cielo);
   if(me>.5)c=metalico(N,V,vC,.85)*.62+al*uLc*pt*2.6+vC*pow(max(0.,dot(reflect(-V,N),normalize(mat3(1.)*l))),12.)*uLc*uK*.8;
   if(ag>.5){vec3 R=reflect(-V,N);float f=pow(1.-max(dot(N,V),0.),3.);c=mix(vec3(.012,.085,.16),vec3(.20,.27,.55),f)*(.8+.6*h)+vC*pt*2.+uLc*uK*pow(max(0.,dot(R,normalize(uLp-vL))),40.)*1.1+vec3(.8,.9,1.2)*pow(max(0.,dot(R,normalize(vec3(-.4,.7,.5)))),50.);}
@@ -106,8 +106,8 @@ void main(){
 `;
 const V_PLANO = `varying vec2 vP;void main(){vP=position.xy;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}`;
 const V_CARTEL = `varying vec2 vP;uniform vec2 uTa;void main(){vP=position.xy;vec4 c=modelViewMatrix*vec4(0.,0.,0.,1.);float e=length(modelMatrix[1].xyz);c.xy+=vec2(position.x,position.y)*uTa*e;gl_Position=projectionMatrix*c;}`;
-// `uniforms` propios: uLp y uLc (dónde está la luz del lugar y de qué color), uK (cuánta), uEsc (tamaño) y uFx (fundido)
-export const materialPiedra = u => new T.ShaderMaterial({ vertexShader: V_PIEDRA, fragmentShader: F_PIEDRA, uniforms: { uT: G.uT, uN: G.uN, uLuz: G.uLuz, uLuzDir: G.uLuzDir, uLuzK: G.uLuzK, ...u } });
+// `uniforms` propios: uLp y uLc (dónde está la luz del lugar y de qué color), uK (cuánta), uEsc (tamaño), uFx (fundido) y uLuna (la luz de afuera)
+export const materialPiedra = u => new T.ShaderMaterial({ vertexShader: V_PIEDRA, fragmentShader: F_PIEDRA, uniforms: { uT: G.uT, uN: G.uN, uLuz: G.uLuz, uLuzDir: G.uLuzDir, uLuzK: G.uLuzK, uLuna: { value: 1 }, ...u } });
 export const malla = (g, m) => { const q = new T.Mesh(g, m); q.frustumCulled = false; return q; };
 
 /* ---------- Luces: siempre de frente a la cámara, paradas sobre su base ---------- */
