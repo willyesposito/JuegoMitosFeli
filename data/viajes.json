@@ -9,7 +9,7 @@
         "nombre": "Las Puertas de Troya",
         "x": 68,
         "y": 30,
-        "contexto": "Acá empezó todo: después de la guerra, Odiseo zarpó para volver a su casa.",
+        "contexto": "Acá empezó todo: después de la guerra, Ulises zarpó para volver a su casa.",
         "ubicacionReferencia": "Troya, en la región de la Tróade, en el noroeste de la actual Turquía, frente al mar Egeo.",
         "lat": 39.957,
         "lon": 26.239
@@ -27,7 +27,7 @@
         "nombre": "La Isla del Cíclope",
         "x": 28,
         "y": 58,
-        "contexto": "Acá Odiseo se enfrentó con astucia al cíclope Polifemo.",
+        "contexto": "Acá Ulises se enfrentó con astucia al cíclope Polifemo.",
         "ubicacionReferencia": "Tradicionalmente ubicada en Sicilia, junto al volcán Etna, en el sur de la actual Italia.",
         "lat": 37.75,
         "lon": 15
@@ -36,7 +36,7 @@
         "nombre": "Las Islas del Viento",
         "x": 27,
         "y": 50,
-        "contexto": "Acá el rey de los vientos le regaló a Odiseo una bolsa con todos los vientos guardados.",
+        "contexto": "Acá el rey de los vientos le regaló a Ulises una bolsa con todos los vientos guardados.",
         "ubicacionReferencia": "Las islas Eolias (o Lípari), al norte de Sicilia, que todavía llevan el nombre de Eolo.",
         "lat": 38.47,
         "lon": 14.95
@@ -45,7 +45,7 @@
         "nombre": "El Estrecho de los Monstruos",
         "x": 30,
         "y": 54,
-        "contexto": "Acá Odiseo cruzó un pasaje angosto y peligroso entre dos costas, donde el mar se traga los barcos.",
+        "contexto": "Acá Ulises cruzó un pasaje angosto y peligroso entre dos costas, donde el mar se traga los barcos.",
         "ubicacionReferencia": "El estrecho de Mesina, entre Sicilia y la punta de Italia; Caribdis era un remolino real de esas aguas.",
         "lat": 38.25,
         "lon": 15.57
@@ -54,13 +54,13 @@
         "nombre": "Ítaca, por fin",
         "x": 44,
         "y": 55,
-        "contexto": "Acá terminó el viaje: la isla de Odiseo, después de diez años de mar.",
+        "contexto": "Acá terminó el viaje: la isla de Ulises, después de diez años de mar.",
         "ubicacionReferencia": "La isla de Ítaca, en el mar Jónico, al oeste de Grecia continental.",
         "lat": 38.42,
         "lon": 20.71
       }
     ],
-    "porque": "El viaje de Odiseo dibuja el mapa del mundo que los griegos conocían por mar: cada isla y cada costa era una historia para explicar un lugar lejano al que se llegaba navegando.",
+    "porque": "El viaje de Ulises dibuja el mapa del mundo que los griegos conocían por mar: cada isla y cada costa era una historia para explicar un lugar lejano al que se llegaba navegando.",
     "estado": "publicado"
   },
   {
@@ -146,7 +146,7 @@
         "nombre": "La Isla del Toro",
         "x": 58,
         "y": 68,
-        "contexto": "Acá, en la gran isla del sur, Heracles atrapó a un toro furioso y se lo llevó.",
+        "contexto": "Acá, en la gran isla del sur, Hércules atrapó a un toro furioso y se lo llevó.",
         "ubicacionReferencia": "La isla de Creta, en el sur del mar Egeo.",
         "lat": 35.3,
         "lon": 25.16
@@ -188,7 +188,7 @@
         "lon": -9.4
       }
     ],
-    "porque": "Los doce trabajos de Heracles, puestos en un mapa, marcan los cuatro bordes del mundo que Grecia conocía: el toro en el sur, las Amazonas en el este, las yeguas en el norte, y las columnas en el oeste.",
+    "porque": "Los doce trabajos de Hércules, puestos en un mapa, marcan los cuatro bordes del mundo que Grecia conocía: el toro en el sur, las Amazonas en el este, las yeguas en el norte, y las columnas en el oeste.",
     "estado": "publicado"
   },
   {
@@ -531,7 +531,7 @@
         "nombre": "La Montaña del Fin del Este",
         "x": 90,
         "y": 20,
-        "contexto": "Acá Prometeo quedó encadenado como castigo, hasta que Heracles, de paso, lo liberó.",
+        "contexto": "Acá Prometeo quedó encadenado como castigo, hasta que Hércules, de paso, lo liberó.",
         "ubicacionReferencia": "Las montañas del Cáucaso, entre el mar Negro y el mar Caspio, en el borde este del mundo conocido.",
         "lat": 42.7,
         "lon": 44.52
