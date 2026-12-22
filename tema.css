@@ -217,7 +217,9 @@ dialog.ventana::backdrop { background: rgba(8, 5, 24, .74); backdrop-filter: blu
 
 @media (max-height: 480px) and (orientation: landscape) {
   .barra { padding-top: 8px; padding-bottom: 2px; }
-  .hoja { max-height: 94%; }
+  /* poco alto: se desliza la hoja entera, botones incluidos */
+  .hoja { max-height: 94%; overflow-y: auto; }
+  .hoja-cuerpo { flex: none; overflow: visible; }
 }
 
 @media (prefers-reduced-motion: reduce) {

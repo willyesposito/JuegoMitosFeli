@@ -37,7 +37,7 @@ import("./carta3d/cuadro.js")
     cuadro = c;
     c.zona(zonaDelCuadro);
     c.alCortarse(sinCuadro);
-    document.body.classList.add("con-cuadro");
+    document.body.classList.add("con-lienzo");
     if (catalogo.length) { ponerIlustracion(); pintar(); }
   })
   .catch(() => {});
@@ -45,7 +45,7 @@ import("./carta3d/cuadro.js")
 function sinCuadro() {
   if (cuadro) cuadro.apaga();
   cuadro = null;
-  document.body.classList.remove("con-cuadro");
+  document.body.classList.remove("con-lienzo");
 }
 
 /* Dónde va la ilustración: centro (0 a 1) y alto en píxeles. */
@@ -61,10 +61,6 @@ function zonaDelCuadro() {
 }
 
 function ponerIlustracion() {
-  requestAnimationFrame(() => {
-    const chip = document.querySelector(".ordena-chip.activo");
-    if (chip) chip.parentElement.scrollLeft = chip.offsetLeft - (chip.parentElement.clientWidth - chip.offsetWidth) / 2;
-  });
   const p = porId(actual().personaje);
   const lamina = document.getElementById("ordena-lamina");
   if (p.imagen && lamina.getAttribute("src") !== p.imagen) lamina.src = p.imagen;
@@ -282,7 +278,7 @@ function textoInstruccion() {
   const m = actual();
   if (fase === "cadena") return "¡Así pasó!";
   if (fase === "ceremonia" || fase === "capitulo") return "";
-  if (fase === "completada") return "Mito ordenado ✓ Elegí otro";
+  if (fase === "completada") return "Mito ordenado. Elegí otro";
   if (seleccionada !== -1) return "Ahora tocá la escena que va en su lugar";
   if (esDificil()) {
     if (ultimoResultado === null) return "Armá el orden completo y tocá Confirmar";
@@ -296,20 +292,11 @@ function textoInstruccion() {
 /* ---------- Catálogo ---------- */
 
 function renderCatalogo() {
-  const cont = document.getElementById("ordena-catalogo");
   const hechos = estadoOrdena().completados;
-  cont.innerHTML = "";
-  catalogo.forEach(m => {
-    const boton = document.createElement("button");
-    const activo = m.id === actual().id;
-    const hecho = hechos.includes(m.id);
-    boton.className = "ordena-chip" + (activo ? " activo" : "") + (hecho ? " hecho" : "");
-    const p = porId(m.personaje);
-    boton.innerHTML = `${p.imagen ? `<img src="imagenes/mini/${p.id}.jpg" alt="" loading="lazy" onerror="this.remove()">` : ""}<span>${p.nombre}${hecho ? " ✓" : ""}</span>`;
-    boton.setAttribute("aria-pressed", String(activo));
-    boton.addEventListener("click", () => elegir(m.id));
-    cont.appendChild(boton);
-  });
+  llenarCatalogo(document.getElementById("ordena-catalogo"), catalogo.map(m => fichaCatalogo({
+    nombre: nombrePersonaje(m), personaje: porId(m.personaje),
+    activa: m.id === actual().id, hecha: hechos.includes(m.id), alElegir: () => elegir(m.id)
+  })));
 }
 
 /* ---------- Tarjetas de escenas ---------- */
@@ -365,49 +352,22 @@ function tarjetaDe(escena) {
    siempre: solo llegan a jugarse mitos ya publicados. */
 
 function renderHoja() {
-  const hoja = document.getElementById("ordena-hoja");
-  if (fase !== "capitulo") { hoja.classList.add("oculto"); hoja.innerHTML = ""; return; }
-
-  const m = actual();
-  const personaje = porId(m.personaje);
-  if (!personaje) { hoja.classList.add("oculto"); return; }
+  const hoja = document.getElementById("ordena-hoja"), m = actual(), personaje = porId(m.personaje);
+  hoja.classList.add("oculto");
+  if (fase !== "capitulo" || !personaje) { hoja.innerHTML = ""; return; }
   const capitulo = capituloDeMito(m);
-  const listo = capitulo && capituloListoParaMostrar(capitulo, true);
-
-  hoja.innerHTML = `
-    <div class="ordena-hoja-agarre"></div>
-    <div class="ordena-hoja-encabezado">
-      <span class="ordena-hoja-badge">${listo ? capitulo.titulo : `¡Encendiste algo de ${personaje.nombre}!`}</span>
-      <span class="ordena-hoja-modulo">Nuevo capítulo de ${personaje.nombre}</span>
-    </div>
-    <div class="ordena-hoja-cuerpo">
-      ${listo ? `
-        <p class="ordena-hoja-texto">${capitulo.texto}</p>
-        <div class="ordena-hoja-porque">
-          <strong>¿Por qué?</strong>
-          <p>${capitulo.porque}</p>
-        </div>
-      ` : `
-        <p class="ordena-hoja-texto">Esta historia todavía se está terminando de escribir. En cuanto esté lista, la vas a poder leer completa en tu colección.</p>
-      `}
-    </div>
-    <div class="ordena-hoja-clave">
-      <strong>Lo que enseña este orden</strong>
-      <p>${m.porque}</p>
-    </div>
-    <div class="ordena-hoja-botones">
-      <a class="ordena-boton-primario" href="coleccion.html?ver=${encodeURIComponent(personaje.id)}">Ver la carta de ${personaje.nombre}</a>
-      <button class="ordena-boton-secundario" id="ordena-boton-seguir">Seguir ordenando mitos</button>
-    </div>`;
-
-  hoja.classList.remove("oculto");
-  document.getElementById("ordena-boton-seguir").addEventListener("click", cerrarHoja);
+  hojaCapitulo(hoja, {
+    personaje,
+    capitulo: capitulo && capituloListoParaMostrar(capitulo, true) ? capitulo : null,
+    clave: { icono: "ordena", titulo: "Lo que enseña este orden", texto: m.porque },
+    seguir: "Ordenar otro mito", alSeguir: cerrarHoja
+  });
 }
 
 /* ---------- Render general ---------- */
 
 function render() {
-  document.getElementById("ordena-contador").textContent = `${estadoOrdena().completados.length} de ${catalogo.length}`;
+  document.getElementById("ordena-contador").innerHTML = `${iconoUI("ordena")}${catalogo.filter(m => estadoOrdena().completados.includes(m.id)).length} de ${catalogo.length}`;
   document.getElementById("ordena-instruccion").textContent = textoInstruccion();
 
   renderCatalogo();
@@ -429,8 +389,7 @@ async function iniciar() {
     const todos = await respuesta.json();
     publicados = todos.filter(m => m.estado === "publicado");
   } catch (e) {
-    document.getElementById("ordena-vacio").textContent =
-      "No pude cargar los mitos. Si abriste el archivo directo, probá servirlo con un servidor local (ver README).";
+    document.getElementById("ordena-vacio-texto").textContent = "No se pudieron cargar los mitos. Fijate si hay conexión y volvé a entrar.";
     document.getElementById("ordena-vacio").classList.remove("oculto");
     return;
   }
