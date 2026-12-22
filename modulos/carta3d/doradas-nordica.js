@@ -54,7 +54,7 @@ class Thor extends Dorada {
   vive(t) {
     const s = this.s, c = this.carta, R = this.rayos, A = this.arcos, f = this.fondo.u; c.u.uCorte.value = t < T2 + .8 ? SU : -99; this.halo.u.uCorte.value = c.u.uCorte.value; this.foco = t < T2 ? [0, SU, 0] : [0, 0, 0];
     R.limpia(); let luz = 0, lx = 0, ly = 0;
-    this.golpes.forEach(([t0, d, a, b, an, L], i) => { const k = (t - t0) / d; if (k < 0 || k > 1) return; const q = Math.floor((t - t0) / .05), r = azar(i * 91 + (q >> 1) * 7 + 3), br = Math.pow(1 - k, .8) * (q % 2 ? .55 : 1); R.traza(a, b, r, { amp: .17, an, br, ramas: 5 }); if (L * br > luz) { luz = L * br; lx = a[0] / 7; ly = .42; } });
+    this.golpes.forEach(([t0, d, a, b, an, L], i) => { const k = (t - t0) / d; if (k < 0 || k > 1) return; const q = Math.floor((t - t0) / .05), r = azar(i * 91 + (q >> 1) * 7 + 3), ba = Math.pow(1 - k, .8), br = ba * (q % 2 ? .75 : 1); R.traza(a, b, r, { amp: .17, an, br, ramas: 5 }); if (L * ba * .8 > luz) { luz = L * ba * .8; lx = a[0] / 7; ly = .42; } });
     R.sube(); f.uRayo.value.set(lx, ly, luz); f.uGri.value = s.gri;
     const g = Math.floor(t / 2.3), rr = azar(g + 5), h = t - g * 2.3 - rr() * 1.4; f.uL2.value.set((rr() - .5) * .7, .3 + rr() * .25); f.uLe.value = h > 0 && h < .5 ? (1 - h * 2) * (Math.sin(h * 60) > -.2 ? 1 : .3) * .9 : 0;
     // arcos que corren por el marco

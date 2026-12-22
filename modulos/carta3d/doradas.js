@@ -13,7 +13,7 @@ export { T, G, azar, mezcla, paso, SU };
 export const TAU = Math.PI * 2, por = (a, k) => a.map(x => x * k), mz = (a, b, k) => a.map((x, i) => x + (b[i] - x) * k);
 export const suave = x => { x = Math.min(1, Math.max(0, x)); return x * x * (3 - 2 * x); };
 
-const DE = { griega: () => import('./doradas-griega.js'), nordica: () => import('./doradas-nordica.js'), egipcia: () => import('./doradas-egipcia.js'), hindu: () => import('./doradas-hindu.js'), azteca: () => import('./doradas-azteca.js') };
+const DE = { griega: () => import('./doradas-griega.js'), nordica: () => import('./doradas-nordica.js'), egipcia: () => import('./doradas-egipcia.js'), hindu: () => import('./doradas-hindu.js'), azteca: () => import('./doradas-azteca.js'), romana: () => import('./doradas-romana.js') };
 // devuelve la escena lista para usar, o null si ese personaje no tiene entrada propia
 export async function entradaDe(p, M, carta) {
   const m = await DE[p.mitologia]?.(), C = m?.default[p.id]; if (!C) return null;

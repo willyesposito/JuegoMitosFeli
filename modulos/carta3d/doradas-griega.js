@@ -17,7 +17,7 @@ class Zeus extends Dorada {
     this.remate({ golpe: { flash: .16, temblor: 1.1 } });
   }
   vive(t) {
-    const R = this.rayos; R.limpia(); let luz = 0; this.golpes.forEach(([t0, d, a, b, an, L], i) => { const k = (t - t0) / d; if (k < 0 || k > 1) return; const q = Math.floor((t - t0) / .05), r = azar(i * 91 + (q >> 1) * 7 + 3), br = (1 - k) ** .8 * (q % 2 ? .55 : 1); R.traza(a, b, r, { amp: .16, an, br, ramas: 5 }); luz = Math.max(luz, L * br); }); R.sube(); this.fondo.u.uR.value = luz;
+    const R = this.rayos; R.limpia(); let luz = 0; this.golpes.forEach(([t0, d, a, b, an, L], i) => { const k = (t - t0) / d; if (k < 0 || k > 1) return; const q = Math.floor((t - t0) / .05), r = azar(i * 91 + (q >> 1) * 7 + 3), ba = (1 - k) ** .8, br = ba * (q % 2 ? .75 : 1); R.traza(a, b, r, { amp: .16, an, br, ramas: 5 }); luz = Math.max(luz, L * ba * .8); /* el cielo no titila: solo la línea del rayo */ }); R.sube(); this.fondo.u.uR.value = luz;
     const A = this.agu, W = this.an; A.visible = t > .2 && t < 3.1; if (A.visible) A.sigue(x => { const k = (x - .2) / 2.7; return [mezcla(-W * .75 - 1, W * .7 + 1.2, k), .75 + Math.sin(k * 3.1) * .55, mezcla(-2.6, 1.0, k * k)]; }, t, { bate: 6 + 3 * Math.sin(t * 2) });
   }
 }

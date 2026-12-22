@@ -55,7 +55,7 @@ class Krishna extends Dorada {
   }
   vive(t) {
     const s = this.s, m = this.monte; m.position.set(0, mezcla(SU - .12, 1.46, Math.min(1, s.mo)) + Math.max(0, s.mo - 1) * 3.2 + (s.mo > .9 && s.mo < 1.01 ? Math.sin(t * 17) * .006 : 0), -.35); m.scale.set(this.R, 1.02, 1.25); m.rotation.y = .5 + t * .03; m.visible = s.mo < 2.05; this.lluvia.u.uK.value = s.ll; this.lluvia.visible = s.ll > .01; let l = 0;
-    const R = this.ra; R.limpia(); [[.35, [-1.6, 4.6, -4.5], [-2.0, -.4, -4.5]], [1.55, [1.9, 4.6, -4.5], [1.4, -.4, -4.5]], [2.45, [-1.1, 4.6, -4.5], [-1.8, -.4, -4.5]]].forEach(([t0, a, b], i) => { const k = (t - t0) / .3; if (k < 0 || k > 1) return; const q = Math.floor((t - t0) / .05), br = (1 - k) ** .8 * (q % 2 ? .5 : 1); R.traza(a, b, azar(i * 91 + (q >> 1) * 7 + 3), { amp: .16, an: .032, br, ramas: 3 }); l = br; }); R.sube(); this.fondo.u.uR.value = l;
+    const R = this.ra; R.limpia(); [[.35, [-1.6, 4.6, -4.5], [-2.0, -.4, -4.5]], [1.55, [1.9, 4.6, -4.5], [1.4, -.4, -4.5]], [2.45, [-1.1, 4.6, -4.5], [-1.8, -.4, -4.5]]].forEach(([t0, a, b], i) => { const k = (t - t0) / .3; if (k < 0 || k > 1) return; const q = Math.floor((t - t0) / .05), ba = (1 - k) ** .8, br = ba * (q % 2 ? .75 : 1); R.traza(a, b, azar(i * 91 + (q >> 1) * 7 + 3), { amp: .16, an: .032, br, ramas: 3 }); l = ba * .8; }); R.sube(); this.fondo.u.uR.value = l;
   }
 }
 
