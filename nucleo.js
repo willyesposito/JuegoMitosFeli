@@ -519,6 +519,7 @@ function desbloquear(id) {
   sacarDeLosSobres(id);
   encenderCapitulo(id, "base");
   const vinculos = encenderVinculosDe(id);
+  vinculos.push(...cobrarAventuras().map(a => ({ personajeId: a.personaje.id, capituloId: a.capitulo.id })));
   const setsNuevos = revisarSets();
   guardarEstado();
   return { vinculos, setsNuevos };
@@ -735,13 +736,21 @@ function regaloSiHaceFalta() {
 
 /* ---------- Aventuras: los minijuegos de las mitologías nuevas ----------
    `premios`: qué capítulo enciende cada tramo completo. Se cobran al terminar el
-   tramo y también al abrir cualquier módulo: si el personaje todavía no está
-   publicado, lo jugado queda guardado y el capítulo se enciende cuando llegue. */
+   tramo, al descubrir al personaje y al abrir cualquier módulo. Ninguno regala la
+   carta: si el personaje todavía no se descubrió o no está publicado, lo jugado
+   queda guardado y el capítulo se enciende cuando llegue. */
 const AVENTURAS = {
   balanza: { nombre: "La Balanza de Maat", premios: { tehutinejt: ["maat", "cuarenta_y_dos"], setna: ["osiris", "juez_difuntos"] } },
   puente: { nombre: "El Puente de Rama", premios: { final: ["rama", "puente"] } },
   mictlan: { nombre: "El Viaje al Mictlán", premios: { final: ["mictlantecuhtli", "base"] } }
 };
+
+// el capítulo que ya se ganó con ese tramo y espera a que se adivine a su personaje
+function capituloEnEspera(id, tramo) {
+  const [personajeId, capituloId] = AVENTURAS[id].premios[tramo] || [], personaje = porId(personajeId);
+  const capitulo = personaje && !estaDesbloqueada(personajeId) && capitulosDe(personaje).find(c => c.id === capituloId);
+  return capitulo && capitulo.estado === "publicado" ? { personaje, capitulo, espera: true } : null;
+}
 
 function cobrarAventuras() {
   const nuevos = [];
@@ -749,9 +758,9 @@ function cobrarAventuras() {
     for (const [tramo, [personajeId, capituloId]] of Object.entries(premios)) {
       if (!estado[id]?.completos?.includes(tramo)) continue;
       const personaje = porId(personajeId);
-      const capitulo = personaje && capitulosDe(personaje).find(c => c.id === capituloId);
+      if (!personaje || !estaDesbloqueada(personajeId)) continue;
+      const capitulo = capitulosDe(personaje).find(c => c.id === capituloId);
       if (!capitulo || capitulo.estado !== "publicado" || capitulosEncendidosDe(personajeId).includes(capituloId)) continue;
-      desbloquear(personajeId);
       encenderCapitulo(personajeId, capituloId);
       nuevos.push({ personaje, capitulo });
     }

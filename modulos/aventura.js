@@ -4,7 +4,8 @@
 
    prepararAventura()       carga personajes y perfil, y enciende lo que faltaba
    progresoAventura(id)     lo ganado en ese juego, guardado en el perfil activo
-   completarAventura(...)   guarda un tramo y devuelve los capítulos que encendió
+   completarAventura(...)   guarda un tramo y devuelve los capítulos que encendió, y con
+                            `espera` el que se enciende al descubrir a su personaje
    hojaCuento(hoja, {...})  la hoja con el final de un tramo: relato y ¿Por qué?
    abrirEscena(...)         carga la escena 3D, o avisa que hay que seguir sin ella
    Sus textos viven en data/<juego>.json. Qué capítulo enciende cada tramo está en
@@ -30,7 +31,8 @@ function completarAventura(id, tramo) {
   guardarEstado();
   // el puente y el viaje dan su sobre al llegar al final, no en cada etapa
   if (id === "balanza" || tramo === "final") ganarSobre(nueva);
-  return encendidos;
+  const espera = capituloEnEspera(id, tramo);
+  return espera ? [...encendidos, espera] : encendidos;
 }
 
 /* `botones`: [{ texto, alTocar }]. El primero es el principal.
@@ -44,7 +46,9 @@ function hojaCuento(hoja, { previo, titulo, texto, porque, encendidos = [], boto
     <div class="hoja-cuerpo" tabindex="0">
       ${texto.map(p => `<p class="relato">${p}</p>`).join("")}
       <div class="porque"><h3>${iconoUI("porque")}¿Por qué?</h3><p>${porque}</p></div>
-      ${encendidos.map(({ personaje, capitulo }) => `<p class="hoja-tambien">Se encendió un capítulo de ${personaje.nombre}: «${capitulo.titulo}». <a href="coleccion.html?ver=${encodeURIComponent(personaje.id)}">Ver la carta</a></p>`).join("")}
+      ${encendidos.map(({ personaje, capitulo, espera }) => espera
+        ? `<p class="hoja-tambien">Ganaste un capítulo de ${personaje.nombre}: «${capitulo.titulo}». Se enciende cuando adivines su carta en el Oráculo.</p>`
+        : `<p class="hoja-tambien">Se encendió un capítulo de ${personaje.nombre}: «${capitulo.titulo}». <a href="coleccion.html?ver=${encodeURIComponent(personaje.id)}">Ver la carta</a></p>`).join("")}
       ${sobreRecienGanado ? `<p class="hoja-tambien">Ganaste un sobre. <a href="oraculo.html">Abrirlo en el Oráculo</a></p>` : ""}
     </div>
     <div class="hoja-pie botones">${botones.map((b, i) => `<button class="boton${i ? "" : " boton--oro"}" type="button">${b.texto}</button>`).join("")}</div>`;
