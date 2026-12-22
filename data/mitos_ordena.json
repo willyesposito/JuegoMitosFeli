@@ -4,19 +4,19 @@
     "personaje": "odiseo",
     "escenas": [
       {
-        "texto": "Odiseo deja al cíclope sin su único ojo, y Polifemo pide ayuda a los gritos.",
+        "texto": "Ulises deja al cíclope sin su único ojo, y Polifemo pide ayuda a los gritos.",
         "icono": "👁️"
       },
       {
-        "texto": "Odiseo y sus compañeros quedan atrapados en la cueva del cíclope Polifemo.",
+        "texto": "Ulises y sus compañeros quedan atrapados en la cueva del cíclope Polifemo.",
         "icono": "🕳️"
       },
       {
-        "texto": "Para escapar, Odiseo le dice al cíclope que su nombre es Nadie.",
+        "texto": "Para escapar, Ulises le dice al cíclope que su nombre es Nadie.",
         "icono": "🎭"
       },
       {
-        "texto": "Escondidos bajo las ovejas, Odiseo y los suyos salen de la cueva.",
+        "texto": "Escondidos bajo las ovejas, Ulises y los suyos salen de la cueva.",
         "icono": "🐑"
       },
       {
@@ -114,7 +114,7 @@
     "personaje": "heracles",
     "escenas": [
       {
-        "texto": "Heracles abre un camino nuevo y desvía un río entero hacia los establos.",
+        "texto": "Hércules abre un camino nuevo y desvía un río entero hacia los establos.",
         "icono": "⛏️"
       },
       {
@@ -130,7 +130,7 @@
         "icono": "🌊"
       },
       {
-        "texto": "A Heracles le piden que los limpie en un solo día.",
+        "texto": "A Hércules le piden que los limpie en un solo día.",
         "icono": "⏳"
       },
       {
@@ -146,7 +146,7 @@
       3,
       5
     ],
-    "porque": "Heracles no gana con fuerza bruta sino con una idea: si el trabajo es demasiado, cambiá la manera de hacerlo. Ordenar esta cadena enseña que a veces la mejor herramienta no son las manos, sino pensar distinto.",
+    "porque": "Hércules no gana con fuerza bruta sino con una idea: si el trabajo es demasiado, cambiá la manera de hacerlo. Ordenar esta cadena enseña que a veces la mejor herramienta no son las manos, sino pensar distinto.",
     "estado": "publicado"
   },
   {
@@ -753,7 +753,7 @@
         "icono": "🏹"
       },
       {
-        "texto": "Para reparar un gran error, Heracles acepta cumplir doce trabajos imposibles, uno tras otro.",
+        "texto": "Para reparar un gran error, Hércules acepta cumplir doce trabajos imposibles, uno tras otro.",
         "icono": "📜"
       },
       {
@@ -784,7 +784,7 @@
     "personaje": "odiseo",
     "escenas": [
       {
-        "texto": "Odiseo propone un plan: construir un caballo de madera gigante y esconder guerreros adentro.",
+        "texto": "Ulises propone un plan: construir un caballo de madera gigante y esconder guerreros adentro.",
         "icono": "🐴"
       },
       {
@@ -963,11 +963,11 @@
         "icono": "🚫"
       },
       {
-        "texto": "Heracles sujeta al perro solo con la fuerza de sus brazos, hasta que se calma, sin lastimarlo.",
+        "texto": "Hércules sujeta al perro solo con la fuerza de sus brazos, hasta que se calma, sin lastimarlo.",
         "icono": "💪"
       },
       {
-        "texto": "Para su último trabajo, Heracles debe subir a Cerbero, el perro de tres cabezas que cuida el mundo de Hades.",
+        "texto": "Para su último trabajo, Hércules debe subir a Cerbero, el perro de tres cabezas que cuida el mundo de Hades.",
         "icono": "🐕"
       },
       {
@@ -1636,7 +1636,7 @@
         "icono": "🔥"
       },
       {
-        "texto": "Con el tiempo pasa Heracles, rompe las cadenas y lo libera: el progreso ya no tenía vuelta atrás.",
+        "texto": "Con el tiempo pasa Hércules, rompe las cadenas y lo libera: el progreso ya no tenía vuelta atrás.",
         "icono": "💪"
       },
       {

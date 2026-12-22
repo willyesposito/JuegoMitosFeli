@@ -127,7 +127,7 @@
   },
   {
     "id": "arco_odiseo",
-    "nombre": "El arco de Odiseo",
+    "nombre": "El arco de Ulises",
     "que": "El arco que nadie podía tensar",
     "personaje": "odiseo",
     "condicion": "mapa:odisea",
@@ -137,8 +137,8 @@
     "capitulo": {
       "id": "reliquia_arco",
       "titulo": "El arco que cantó",
-      "texto": "Era un regalo de un amigo. Odiseo lo quería tanto que no se lo llevó a Troya: lo dejó en Ítaca, guardado en su estuche, colgado de un clavo. Ahí esperó veinte años.\n\nPenélope lo bajó cuando ya no pudo demorar más a los pretendientes. Propuso una prueba: se casaría con quien tensara ese arco y pasara una flecha por el hueco de doce hachas en fila. Uno por uno lo intentaron. Lo calentaron al fuego, le pusieron grasa. No se dobló.\n\nUn mendigo pidió probar, y se rieron. Él lo dio vuelta despacio, mirando si las polillas lo habían comido. Después le puso la cuerda con la misma facilidad con que un músico cambia la cuerda de su lira. La probó con un dedo, y el arco cantó como una golondrina. La flecha pasó por las doce hachas. Odiseo había vuelto a casa.",
-      "porque": "El arco funciona como una cerradura, y las manos de Odiseo son la llave. Podía cambiarse la ropa y la cara, pero no lo que sabía hacer. Homero compara al arquero con un músico a propósito: hay cosas que se aprenden con tanta paciencia que pasan a ser parte de uno, y nadie te las puede sacar ni copiar.",
+      "texto": "Era un regalo de un amigo. Ulises lo quería tanto que no se lo llevó a Troya: lo dejó en Ítaca, guardado en su estuche, colgado de un clavo. Ahí esperó veinte años.\n\nPenélope lo bajó cuando ya no pudo demorar más a los pretendientes. Propuso una prueba: se casaría con quien tensara ese arco y pasara una flecha por el hueco de doce hachas en fila. Uno por uno lo intentaron. Lo calentaron al fuego, le pusieron grasa. No se dobló.\n\nUn mendigo pidió probar, y se rieron. Él lo dio vuelta despacio, mirando si las polillas lo habían comido. Después le puso la cuerda con la misma facilidad con que un músico cambia la cuerda de su lira. La probó con un dedo, y el arco cantó como una golondrina. La flecha pasó por las doce hachas. Ulises había vuelto a casa.",
+      "porque": "El arco funciona como una cerradura, y las manos de Ulises son la llave. Podía cambiarse la ropa y la cara, pero no lo que sabía hacer. Homero compara al arquero con un músico a propósito: hay cosas que se aprenden con tanta paciencia que pasan a ser parte de uno, y nadie te las puede sacar ni copiar.",
       "fuente": "reliquia:arco_odiseo",
       "estado": "publicado"
     }
@@ -236,7 +236,7 @@
   {
     "id": "piel_leon",
     "nombre": "La piel del león",
-    "que": "La armadura de Heracles",
+    "que": "La armadura de Hércules",
     "personaje": "heracles",
     "condicion": "cielo:leo",
     "gesto": "juntas:opuestas",
@@ -245,8 +245,8 @@
     "capitulo": {
       "id": "reliquia_piel",
       "titulo": "La única herramienta que servía",
-      "texto": "Heracles ya había vencido al león de Nemea y tenía un problema que nadie había previsto. Quería llevarse la piel, y la piel no se podía cortar. Probó con el cuchillo de hierro. Probó con piedras afiladas. Nada le hacía ni un rasguño, y era lógico: por eso el león había sido invencible.\n\nEntonces algún dios, cuenta él mismo, le puso la idea en la cabeza. ¿Qué cosa en el mundo era tan dura como esa piel? Miró las patas del león. Las garras.\n\nCon ellas cortó lo que ningún metal había podido cortar, y se la puso encima, con la cabeza del león como casco. Cuando volvió con el león vencido, el rey Euristeo se asustó tanto que mandó hacer una vasija enorme de bronce para esconderse adentro, y desde ese día le mandó los trabajos por mensajero.",
-      "porque": "Todos recuerdan a Heracles por la fuerza, y el primer trabajo termina con una idea. La solución estaba adentro del problema. Los artistas griegos lo dibujaban siempre con esa piel, y por eso lo reconocemos en miles de vasijas: contaba quién era sin escribir su nombre. Es quizá el primer héroe con un traje propio.",
+      "texto": "Hércules ya había vencido al león de Nemea y tenía un problema que nadie había previsto. Quería llevarse la piel, y la piel no se podía cortar. Probó con el cuchillo de hierro. Probó con piedras afiladas. Nada le hacía ni un rasguño, y era lógico: por eso el león había sido invencible.\n\nEntonces algún dios, cuenta él mismo, le puso la idea en la cabeza. ¿Qué cosa en el mundo era tan dura como esa piel? Miró las patas del león. Las garras.\n\nCon ellas cortó lo que ningún metal había podido cortar, y se la puso encima, con la cabeza del león como casco. Cuando volvió con el león vencido, el rey Euristeo se asustó tanto que mandó hacer una vasija enorme de bronce para esconderse adentro, y desde ese día le mandó los trabajos por mensajero.",
+      "porque": "Todos recuerdan a Hércules por la fuerza, y el primer trabajo termina con una idea. La solución estaba adentro del problema. Los artistas griegos lo dibujaban siempre con esa piel, y por eso lo reconocemos en miles de vasijas: contaba quién era sin escribir su nombre. Es quizá el primer héroe con un traje propio.",
       "fuente": "reliquia:piel_leon",
       "estado": "publicado"
     }

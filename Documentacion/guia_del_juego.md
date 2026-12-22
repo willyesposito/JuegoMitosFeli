@@ -2,7 +2,7 @@
 
 Cómo funciona Mundo de Mitos hoy: qué desbloquea qué, cuándo hay premio, qué pasa al fallar y qué cambia con la dificultad.
 
-Al día con la versión **3.31.1** (22/12/2026). Describe lo que está publicado. Lo que está en borrador figura aparte, al final.
+Al día con la versión **3.31.2** (22/12/2026). Describe lo que está publicado. Lo que está en borrador figura aparte, al final.
 
 ## 1. El juego en un minuto
 
@@ -108,7 +108,7 @@ Errar una pregunta de lectura no muestra la respuesta: vuelve la próxima vez qu
 
 | Set | Cartas |
 |---|---|
-| Mentes Maestras | Odiseo, Loki, Dédalo, Prometeo, Hermes |
+| Mentes Maestras | Ulises, Loki, Dédalo, Prometeo, Hermes |
 | Señores del Clima | Zeus, Thor, Poseidón, Njörd |
 | Tejedoras del Destino | Penélope, Aracne, Ariadna, Frigg |
 | Guardianes | Heimdall, Cerbero, Atlas, Esfinge |
@@ -133,7 +133,7 @@ Algunas constelaciones encienden además un capítulo de una segunda carta. Si t
 
 - **Seguir:** un dedo va con una luz que pasea (el hilo de Ariadna, el rayo).
 - **Juntas:** dos luces a la vez, un dedo en cada una (el tridente, las sandalias).
-- **Ancla:** un dedo se queda quieto y el otro viaja; a la mitad se cambian (el arco de Odiseo, Gungnir).
+- **Ancla:** un dedo se queda quieto y el otro viaja; a la mitad se cambian (el arco de Ulises, Gungnir).
 - **Acorde:** tocar dos luces al mismo tiempo, cada vez en otro lugar (la lira, la flauta, el martillo).
 
 No hay reloj. Con mouse se juega con una luz por vez. Una reliquia rescatada no se vuelve a jugar.

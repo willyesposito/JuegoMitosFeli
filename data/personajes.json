@@ -66,7 +66,7 @@
       {
         "id": "encrucijada_camino",
         "titulo": "El camino que nadie quería",
-        "texto": "A los dieciséis años, Teseo levantó la roca donde su padre había escondido una espada y unas sandalias. Era la señal: ya podía ir a buscarlo a Atenas. Su mamá y su abuelo le rogaron que fuera en barco. Por tierra había un bandido en cada tramo, y su abuelo se los nombró uno por uno.\n\nTeseo pensó en Heracles, su héroe preferido, que limpiaba los caminos de gente así. Le dio vergüenza la idea de esquivar por mar lo que Heracles hubiera ido a buscar. Eligió la tierra. Se prometió no atacar a nadie que no lo atacara primero, y enfrentó a los bandidos de a uno. A cada uno lo venció con la misma trampa que ese bandido usaba contra los viajeros.\n\nCuando llegó a Atenas todavía no conocía a su padre. Pero la ciudad ya conocía su nombre, porque por primera vez en años la gente podía viajar tranquila.",
+        "texto": "A los dieciséis años, Teseo levantó la roca donde su padre había escondido una espada y unas sandalias. Era la señal: ya podía ir a buscarlo a Atenas. Su mamá y su abuelo le rogaron que fuera en barco. Por tierra había un bandido en cada tramo, y su abuelo se los nombró uno por uno.\n\nTeseo pensó en Hércules, su héroe preferido, que limpiaba los caminos de gente así. Le dio vergüenza la idea de esquivar por mar lo que Hércules hubiera ido a buscar. Eligió la tierra. Se prometió no atacar a nadie que no lo atacara primero, y enfrentó a los bandidos de a uno. A cada uno lo venció con la misma trampa que ese bandido usaba contra los viajeros.\n\nCuando llegó a Atenas todavía no conocía a su padre. Pero la ciudad ya conocía su nombre, porque por primera vez en años la gente podía viajar tranquila.",
         "porque": "Los atenienses contaban esta historia para explicar cómo se hace un héroe: no alcanza con ser hijo de un rey, hay que elegir algo difícil que les sirva a otros. También hablaban de su propia época. Un camino seguro cambia un país entero, porque permite comerciar, visitar y aprender. Para ellos, abrir una ruta era una hazaña tan grande como vencer a un monstruo.",
         "fuente": "encrucijada:camino_bandidos",
         "estado": "publicado"
@@ -113,15 +113,15 @@
   },
   {
     "id": "heracles",
-    "nombre": "Heracles",
+    "nombre": "Hércules",
     "mitologia": "griega",
     "titulo": "El héroe de los doce trabajos",
     "dones": [
       "Fuerza sobrehumana",
       "Resistencia infinita"
     ],
-    "historia": "Heracles fue el héroe más fuerte de toda Grecia, y le encargaron doce trabajos que parecían imposibles. Venció a la Hidra, una serpiente de muchas cabezas que se volvía más difícil con cada intento. Capturó al enorme león de Nemea, cuya piel nada podía atravesar. Y limpió en un solo día los establos de Augías desviando un río entero para que el agua hiciera el trabajo. Uno por uno, completó los doce desafíos que nadie creía posibles.",
-    "porque": "Cada trabajo era «imposible» y Heracles siempre encontró la manera: a veces con fuerza, a veces con ingenio. El mito enseña a perseverar cuando la tarea parece más grande que uno.",
+    "historia": "Hércules fue el héroe más fuerte de toda Grecia, y le encargaron doce trabajos que parecían imposibles. Venció a la Hidra, una serpiente de muchas cabezas que se volvía más difícil con cada intento. Capturó al enorme león de Nemea, cuya piel nada podía atravesar. Y limpió en un solo día los establos de Augías desviando un río entero para que el agua hiciera el trabajo. Uno por uno, completó los doce desafíos que nadie creía posibles.",
+    "porque": "Cada trabajo era «imposible» y Hércules siempre encontró la manera: a veces con fuerza, a veces con ingenio. El mito enseña a perseverar cuando la tarea parece más grande que uno.",
     "atributos": {
       "fuerza": 10,
       "astucia": 6,
@@ -138,15 +138,15 @@
       {
         "id": "base",
         "titulo": "El héroe de los doce trabajos",
-        "texto": "Heracles fue el héroe más fuerte de toda Grecia, y le encargaron doce trabajos que parecían imposibles. Venció a la Hidra, una serpiente de muchas cabezas que se volvía más difícil con cada intento. Capturó al enorme león de Nemea, cuya piel nada podía atravesar. Y limpió en un solo día los establos de Augías desviando un río entero para que el agua hiciera el trabajo. Uno por uno, completó los doce desafíos que nadie creía posibles.",
-        "porque": "Cada trabajo era «imposible» y Heracles siempre encontró la manera: a veces con fuerza, a veces con ingenio. El mito enseña a perseverar cuando la tarea parece más grande que uno.",
+        "texto": "Hércules fue el héroe más fuerte de toda Grecia, y le encargaron doce trabajos que parecían imposibles. Venció a la Hidra, una serpiente de muchas cabezas que se volvía más difícil con cada intento. Capturó al enorme león de Nemea, cuya piel nada podía atravesar. Y limpió en un solo día los establos de Augías desviando un río entero para que el agua hiciera el trabajo. Uno por uno, completó los doce desafíos que nadie creía posibles.",
+        "porque": "Cada trabajo era «imposible» y Hércules siempre encontró la manera: a veces con fuerza, a veces con ingenio. El mito enseña a perseverar cuando la tarea parece más grande que uno.",
         "fuente": "descubrimiento",
         "estado": "publicado"
       },
       {
         "id": "leon_nemea",
         "titulo": "El león de Nemea",
-        "texto": "El primer trabajo de Heracles fue vencer al león de Nemea, una fiera cuya piel no podía atravesar ninguna arma. Heracles lo venció con su fuerza y su ingenio, y desde entonces llevó esa piel como armadura.",
+        "texto": "El primer trabajo de Hércules fue vencer al león de Nemea, una fiera cuya piel no podía atravesar ninguna arma. Hércules lo venció con su fuerza y su ingenio, y desde entonces llevó esa piel como armadura.",
         "porque": "Los griegos pusieron al león en el cielo: la constelación de Leo recuerda el primero de los doce trabajos.",
         "fuente": "cielo:leo",
         "estado": "publicado"
@@ -154,7 +154,7 @@
       {
         "id": "establos_augias",
         "titulo": "Los establos de Augías",
-        "texto": "El rey Augías tenía tres mil animales, y sus establos no se habían limpiado en treinta años. A Heracles le dieron un solo día para dejarlos impecables: era una trampa, porque nadie podía lograrlo ni con mil palas. Heracles no agarró ninguna. Caminó el terreno, miró cómo bajaba el agua desde las montañas y se puso a cavar dos zanjas enormes. Después rompió una pared de los establos de cada lado y desvió el río Alfeo entero: el agua entró rugiendo por una punta, arrasó treinta años de mugre y se la llevó por la otra. Cuentan que también sumó las aguas del río Peneo, por si una corriente no alcanzaba. Antes del atardecer, el trabajo imposible estaba terminado — y Heracles casi no se ensució las manos.",
+        "texto": "El rey Augías tenía tres mil animales, y sus establos no se habían limpiado en treinta años. A Hércules le dieron un solo día para dejarlos impecables: era una trampa, porque nadie podía lograrlo ni con mil palas. Hércules no agarró ninguna. Caminó el terreno, miró cómo bajaba el agua desde las montañas y se puso a cavar dos zanjas enormes. Después rompió una pared de los establos de cada lado y desvió el río Alfeo entero: el agua entró rugiendo por una punta, arrasó treinta años de mugre y se la llevó por la otra. Cuentan que también sumó las aguas del río Peneo, por si una corriente no alcanzaba. Antes del atardecer, el trabajo imposible estaba terminado — y Hércules casi no se ensució las manos.",
         "porque": "Los griegos, que construían canales y desviaban agua para regar sus campos, admiraban a quien ponía a la naturaleza a trabajar a su favor. Por eso su héroe más fuerte gana este trabajo sin usar la fuerza contra nadie: la usa para cavar, que es fuerza al servicio de una idea. El mito guarda una lección de ingeniería: antes de empujar más fuerte, conviene preguntarse si el agua puede empujar por vos.",
         "fuente": "ordena:establos_augias",
         "estado": "publicado"
@@ -162,7 +162,7 @@
       {
         "id": "doce_trabajos",
         "titulo": "Los doce trabajos",
-        "texto": "Para reparar un gran error, Heracles aceptó cumplir doce trabajos imposibles, uno detrás del otro, sin saltarse ninguno: vencer al león de Nemea, limpiar los establos de Augías, capturar animales que nadie podía atrapar, cruzar fronteras que nadie cruzaba. Cada trabajo parecía el más difícil de todos, hasta que llegaba el siguiente. No se rindió en ninguno, aunque algunos le tomaron años enteros. Cuando por fin completó el último, no lo esperaba una fiesta ni una medalla: lo esperaba la libertad de empezar de nuevo, sin la deuda que había estado cargando.",
+        "texto": "Para reparar un gran error, Hércules aceptó cumplir doce trabajos imposibles, uno detrás del otro, sin saltarse ninguno: vencer al león de Nemea, limpiar los establos de Augías, capturar animales que nadie podía atrapar, cruzar fronteras que nadie cruzaba. Cada trabajo parecía el más difícil de todos, hasta que llegaba el siguiente. No se rindió en ninguno, aunque algunos le tomaron años enteros. Cuando por fin completó el último, no lo esperaba una fiesta ni una medalla: lo esperaba la libertad de empezar de nuevo, sin la deuda que había estado cargando.",
         "porque": "Los griegos no creían que un error grande se reparara con una sola disculpa: se repara con trabajo sostenido en el tiempo. Doce trabajos, uno por uno, sin atajos, es la manera antigua de decir que la constancia pesa más que la fuerza — y que a veces la prueba más dura no es un monstruo, es no abandonar en el trabajo número once.",
         "fuente": "ordena:heracles",
         "estado": "publicado"
@@ -170,23 +170,23 @@
       {
         "id": "mapa_heracles",
         "titulo": "Los trabajos que dibujaron el mundo",
-        "texto": "Si unís con una línea los lugares adonde fue Heracles, te queda el mapa entero del mundo griego. Empezó en su casa, en el Peloponeso, con el león de Nemea. Bajó al sur, a Creta, por el toro. Fue al este, hasta el mar Negro, por el cinturón de las Amazonas. Subió al norte, a Tracia, por las yeguas feroces de Diomedes. Y llegó al oeste del todo, hasta el estrecho de Gibraltar, donde dejó dos columnas para marcar el final del mar, y más allá buscó las manzanas de oro. Heracles no cumplió tareas sueltas: recorrió los cuatro rincones del mundo conocido.",
-        "porque": "Cada trabajo llevaba a Heracles a un límite distinto: el sur, el este, el norte, el oeste. Los griegos usaron sus doce hazañas para dibujar los bordes de su mundo, y todavía hoy el estrecho de Gibraltar guarda el nombre de sus columnas. Heracles era el héroe que había estado en todas partes.",
+        "texto": "Si unís con una línea los lugares adonde fue Hércules, te queda el mapa entero del mundo griego. Empezó en su casa, en el Peloponeso, con el león de Nemea. Bajó al sur, a Creta, por el toro. Fue al este, hasta el mar Negro, por el cinturón de las Amazonas. Subió al norte, a Tracia, por las yeguas feroces de Diomedes. Y llegó al oeste del todo, hasta el estrecho de Gibraltar, donde dejó dos columnas para marcar el final del mar, y más allá buscó las manzanas de oro. Hércules no cumplió tareas sueltas: recorrió los cuatro rincones del mundo conocido.",
+        "porque": "Cada trabajo llevaba a Hércules a un límite distinto: el sur, el este, el norte, el oeste. Los griegos usaron sus doce hazañas para dibujar los bordes de su mundo, y todavía hoy el estrecho de Gibraltar guarda el nombre de sus columnas. Hércules era el héroe que había estado en todas partes.",
         "fuente": "mapa:heracles_doce_trabajos",
         "estado": "publicado"
       },
       {
         "id": "espejo_thor",
         "titulo": "El espejo de la fuerza",
-        "texto": "En el norte, el campeón de la fuerza es Thor: con su martillo enfrenta a los gigantes para proteger a dioses y humanos, igual que Heracles enfrentaba monstruos en sus trabajos. Los dos son puro coraje y músculo puesto al servicio de los demás. Dos héroes gigantes, la misma tarea de plantarse frente a lo temible.",
-        "porque": "Comparar a Heracles con Thor muestra que las dos culturas quisieron un héroe de fuerza enorme que usara ese poder para proteger, no para abusar. La fuerza, en las dos historias, sirve para cuidar a los que no pueden defenderse solos.",
+        "texto": "En el norte, el campeón de la fuerza es Thor: con su martillo enfrenta a los gigantes para proteger a dioses y humanos, igual que Hércules enfrentaba monstruos en sus trabajos. Los dos son puro coraje y músculo puesto al servicio de los demás. Dos héroes gigantes, la misma tarea de plantarse frente a lo temible.",
+        "porque": "Comparar a Hércules con Thor muestra que las dos culturas quisieron un héroe de fuerza enorme que usara ese poder para proteger, no para abusar. La fuerza, en las dos historias, sirve para cuidar a los que no pueden defenderse solos.",
         "fuente": "espejo:thor",
         "estado": "publicado"
       },
       {
         "id": "encrucijada_caminos",
-        "titulo": "Heracles en la encrucijada",
-        "texto": "Antes de ser famoso, cuando recién dejaba de ser un chico, Heracles se fue a un lugar tranquilo a pensar qué iba a hacer con su vida. Se le acercaron dos mujeres. La primera llegó corriendo para hablar antes: le prometió comida rica, siestas largas y que otros trabajarían por él. Heracles le preguntó cómo se llamaba. «Mis amigos me dicen Felicidad», contestó, «y los que no me quieren me llaman Pereza».\n\nLa segunda no lo apuró. Le dijo que no lo iba a engañar: nada que valga la pena llega sin esfuerzo. Si quería amigos, tenía que ayudar a sus amigos. Si quería cosechar, tenía que cuidar la tierra. Y si quería un cuerpo fuerte, tenía que entrenarlo con la cabeza al mando. Se llamaba Virtud.\n\nHeracles tomó el segundo camino. Los doce trabajos vinieron después.",
+        "titulo": "Hércules en la encrucijada",
+        "texto": "Antes de ser famoso, cuando recién dejaba de ser un chico, Hércules se fue a un lugar tranquilo a pensar qué iba a hacer con su vida. Se le acercaron dos mujeres. La primera llegó corriendo para hablar antes: le prometió comida rica, siestas largas y que otros trabajarían por él. Hércules le preguntó cómo se llamaba. «Mis amigos me dicen Felicidad», contestó, «y los que no me quieren me llaman Pereza».\n\nLa segunda no lo apuró. Le dijo que no lo iba a engañar: nada que valga la pena llega sin esfuerzo. Si quería amigos, tenía que ayudar a sus amigos. Si quería cosechar, tenía que cuidar la tierra. Y si quería un cuerpo fuerte, tenía que entrenarlo con la cabeza al mando. Se llamaba Virtud.\n\nHércules tomó el segundo camino. Los doce trabajos vinieron después.",
         "porque": "Esta historia no la inventó un poeta sino un maestro, Pródico, para sus alumnos. Usó al héroe más fuerte de todos para mostrar una decisión donde la fuerza no servía de nada. De acá viene la idea de «estar en una encrucijada» cuando hay que elegir algo importante. Los griegos creían que el carácter no viene de nacimiento: se arma eligiendo.",
         "fuente": "encrucijada:dos_caminos",
         "estado": "publicado"
@@ -194,7 +194,7 @@
       {
         "id": "encrucijada_cielo",
         "titulo": "El día que sostuvo el cielo",
-        "texto": "Para su trabajo de las manzanas de oro, Heracles llegó al borde del mundo, donde el titán Atlas cargaba el cielo sobre los hombros. Le habían dado un consejo: que no fuera él a buscar las manzanas, que se las pidiera a Atlas. El titán aceptó feliz. Solo alguien tenía que reemplazarlo un rato.\n\nHeracles se puso debajo y el cielo entero le cayó encima. Aguantó. Cuando Atlas volvió con tres manzanas, había descubierto lo lindo que era caminar sin peso, y le dijo que las llevaba él mismo, que Heracles se quedara ahí.\n\nCon la fuerza no podía salir de esa. Heracles le dijo que sí, claro, pero que le tuviera el cielo un momentito mientras se acomodaba un almohadón en los hombros. Atlas dejó las manzanas en el piso y agarró el cielo. Heracles levantó las manzanas, saludó y se fue.",
+        "texto": "Para su trabajo de las manzanas de oro, Hércules llegó al borde del mundo, donde el titán Atlas cargaba el cielo sobre los hombros. Le habían dado un consejo: que no fuera él a buscar las manzanas, que se las pidiera a Atlas. El titán aceptó feliz. Solo alguien tenía que reemplazarlo un rato.\n\nHércules se puso debajo y el cielo entero le cayó encima. Aguantó. Cuando Atlas volvió con tres manzanas, había descubierto lo lindo que era caminar sin peso, y le dijo que las llevaba él mismo, que Hércules se quedara ahí.\n\nCon la fuerza no podía salir de esa. Hércules le dijo que sí, claro, pero que le tuviera el cielo un momentito mientras se acomodaba un almohadón en los hombros. Atlas dejó las manzanas en el piso y agarró el cielo. Hércules levantó las manzanas, saludó y se fue.",
         "porque": "A los griegos les gustaba tanto este momento que lo tallaron en el templo de Zeus en Olimpia. La fuerza le sirvió para aguantar, pero lo que lo salvó fue un truco simpático y sin violencia. El mito le da al más fuerte una lección: cargar algo no quiere decir que tengas que cargarlo para siempre.",
         "fuente": "encrucijada:sostener",
         "estado": "publicado"
@@ -202,8 +202,8 @@
       {
         "id": "reliquia_piel",
         "titulo": "La única herramienta que servía",
-        "texto": "Heracles ya había vencido al león de Nemea y tenía un problema que nadie había previsto. Quería llevarse la piel, y la piel no se podía cortar. Probó con el cuchillo de hierro. Probó con piedras afiladas. Nada le hacía ni un rasguño, y era lógico: por eso el león había sido invencible.\n\nEntonces algún dios, cuenta él mismo, le puso la idea en la cabeza. ¿Qué cosa en el mundo era tan dura como esa piel? Miró las patas del león. Las garras.\n\nCon ellas cortó lo que ningún metal había podido cortar, y se la puso encima, con la cabeza del león como casco. Cuando volvió con el león vencido, el rey Euristeo se asustó tanto que mandó hacer una vasija enorme de bronce para esconderse adentro, y desde ese día le mandó los trabajos por mensajero.",
-        "porque": "Todos recuerdan a Heracles por la fuerza, y el primer trabajo termina con una idea. La solución estaba adentro del problema. Los artistas griegos lo dibujaban siempre con esa piel, y por eso lo reconocemos en miles de vasijas: contaba quién era sin escribir su nombre. Es quizá el primer héroe con un traje propio.",
+        "texto": "Hércules ya había vencido al león de Nemea y tenía un problema que nadie había previsto. Quería llevarse la piel, y la piel no se podía cortar. Probó con el cuchillo de hierro. Probó con piedras afiladas. Nada le hacía ni un rasguño, y era lógico: por eso el león había sido invencible.\n\nEntonces algún dios, cuenta él mismo, le puso la idea en la cabeza. ¿Qué cosa en el mundo era tan dura como esa piel? Miró las patas del león. Las garras.\n\nCon ellas cortó lo que ningún metal había podido cortar, y se la puso encima, con la cabeza del león como casco. Cuando volvió con el león vencido, el rey Euristeo se asustó tanto que mandó hacer una vasija enorme de bronce para esconderse adentro, y desde ese día le mandó los trabajos por mensajero.",
+        "porque": "Todos recuerdan a Hércules por la fuerza, y el primer trabajo termina con una idea. La solución estaba adentro del problema. Los artistas griegos lo dibujaban siempre con esa piel, y por eso lo reconocemos en miles de vasijas: contaba quién era sin escribir su nombre. Es quizá el primer héroe con un traje propio.",
         "fuente": "reliquia:piel_leon",
         "estado": "publicado"
       }
@@ -258,7 +258,7 @@
       "Paciencia estratégica",
       "Astucia del telar"
     ],
-    "historia": "Mientras su esposo Odiseo tardaba años en volver de Troya, Penélope gobernaba en Ítaca rodeada de pretendientes que querían quedarse con el trono. Ella prometió que elegiría a uno cuando terminara de tejer un gran manto. Pero cada noche, en secreto, destejía lo que había tejido durante el día. Así ganó tiempo durante años, sin espadas y sin gritos, hasta que Odiseo por fin volvió a casa.",
+    "historia": "Mientras su esposo Ulises tardaba años en volver de Troya, Penélope gobernaba en Ítaca rodeada de pretendientes que querían quedarse con el trono. Ella prometió que elegiría a uno cuando terminara de tejer un gran manto. Pero cada noche, en secreto, destejía lo que había tejido durante el día. Así ganó tiempo durante años, sin espadas y sin gritos, hasta que Ulises por fin volvió a casa.",
     "porque": "Penélope es la heroína que gana sin pelear: sus poderes son la constancia y la inteligencia. El mito muestra que la paciencia bien usada puede ser más fuerte que cualquier ejército.",
     "atributos": {
       "fuerza": 2,
@@ -275,24 +275,24 @@
       {
         "id": "base",
         "titulo": "La reina del telar",
-        "texto": "Mientras su esposo Odiseo tardaba años en volver de Troya, Penélope gobernaba en Ítaca rodeada de pretendientes que querían quedarse con el trono. Ella prometió que elegiría a uno cuando terminara de tejer un gran manto. Pero cada noche, en secreto, destejía lo que había tejido durante el día. Así ganó tiempo durante años, sin espadas y sin gritos, hasta que Odiseo por fin volvió a casa.",
+        "texto": "Mientras su esposo Ulises tardaba años en volver de Troya, Penélope gobernaba en Ítaca rodeada de pretendientes que querían quedarse con el trono. Ella prometió que elegiría a uno cuando terminara de tejer un gran manto. Pero cada noche, en secreto, destejía lo que había tejido durante el día. Así ganó tiempo durante años, sin espadas y sin gritos, hasta que Ulises por fin volvió a casa.",
         "porque": "Penélope es la heroína que gana sin pelear: sus poderes son la constancia y la inteligencia. El mito muestra que la paciencia bien usada puede ser más fuerte que cualquier ejército.",
         "fuente": "descubrimiento",
         "estado": "publicado"
       },
       {
         "id": "regreso_odiseo",
-        "titulo": "El regreso de Odiseo",
-        "texto": "Después de veinte años, un mendigo llegó al palacio de Ítaca contando historias de un rey perdido. Penélope, que había esperado sin rendirse ni un solo día, no se dejó engañar por lo fácil: antes de creer que era Odiseo, le pidió a una sirvienta que moviera la cama de su cuarto fuera de la habitación. Solo Odiseo sabía que esa cama era imposible de mover: él mismo la había tallado, siglos atrás, en el tronco vivo de un olivo que todavía tenía raíces en la tierra. Cuando el mendigo respondió furioso que nadie podía mover esa cama sin destruirla, Penélope supo, por fin, que había vuelto.",
-        "porque": "Los griegos admiraban a Penélope tanto como a Odiseo, y este es el motivo exacto: ella no lo reconoció por amor ciego, lo reconoció con la misma inteligencia con la que él resolvía sus propios desafíos. Veinte años de espera terminan con una prueba, no con un abrazo automático — porque la astucia de los dos era, desde siempre, pareja.",
+        "titulo": "El regreso de Ulises",
+        "texto": "Después de veinte años, un mendigo llegó al palacio de Ítaca contando historias de un rey perdido. Penélope, que había esperado sin rendirse ni un solo día, no se dejó engañar por lo fácil: antes de creer que era Ulises, le pidió a una sirvienta que moviera la cama de su cuarto fuera de la habitación. Solo Ulises sabía que esa cama era imposible de mover: él mismo la había tallado, siglos atrás, en el tronco vivo de un olivo que todavía tenía raíces en la tierra. Cuando el mendigo respondió furioso que nadie podía mover esa cama sin destruirla, Penélope supo, por fin, que había vuelto.",
+        "porque": "Los griegos admiraban a Penélope tanto como a Ulises, y este es el motivo exacto: ella no lo reconoció por amor ciego, lo reconoció con la misma inteligencia con la que él resolvía sus propios desafíos. Veinte años de espera terminan con una prueba, no con un abrazo automático — porque la astucia de los dos era, desde siempre, pareja.",
         "fuente": "vinculo:odiseo",
         "estado": "publicado"
       },
       {
         "id": "encrucijada_regalos",
         "titulo": "Los regalos de los pretendientes",
-        "texto": "Más de cien pretendientes vivían en el palacio de Ítaca, comiéndose los animales y el vino de Odiseo. El truco del telar ya lo habían descubierto. Penélope no tenía ejército, pero conocía las costumbres mejor que ellos.\n\nUna tarde bajó al salón y habló con voz tranquila. Qué raro, les dijo. En su tierra, cuando alguien pretende a una mujer, le trae regalos y su propia comida. No se come la de ella.\n\nLos pretendientes no se fueron, pero cada uno mandó a buscar un regalo: un vestido bordado con doce broches de oro, un collar de oro y ámbar que brillaba como el sol, aros con tres piedras brillantes, gargantillas. En un rincón, un mendigo sonreía sin que nadie lo notara. Era Odiseo, disfrazado, orgulloso de ver que su esposa pensaba igual que él.",
-        "porque": "Homero usa para Penélope las mismas palabras que para Odiseo: prudente, de mente rápida. Acá se ve por qué. Tenía poquísimo poder en un mundo donde mandaban los hombres, y encontró la herramienta que sí tenía a mano: conocer las reglas mejor que quienes las rompían. En una sola tarde recuperó parte de lo que le habían sacado en años.",
+        "texto": "Más de cien pretendientes vivían en el palacio de Ítaca, comiéndose los animales y el vino de Ulises. El truco del telar ya lo habían descubierto. Penélope no tenía ejército, pero conocía las costumbres mejor que ellos.\n\nUna tarde bajó al salón y habló con voz tranquila. Qué raro, les dijo. En su tierra, cuando alguien pretende a una mujer, le trae regalos y su propia comida. No se come la de ella.\n\nLos pretendientes no se fueron, pero cada uno mandó a buscar un regalo: un vestido bordado con doce broches de oro, un collar de oro y ámbar que brillaba como el sol, aros con tres piedras brillantes, gargantillas. En un rincón, un mendigo sonreía sin que nadie lo notara. Era Ulises, disfrazado, orgulloso de ver que su esposa pensaba igual que él.",
+        "porque": "Homero usa para Penélope las mismas palabras que para Ulises: prudente, de mente rápida. Acá se ve por qué. Tenía poquísimo poder en un mundo donde mandaban los hombres, y encontró la herramienta que sí tenía a mano: conocer las reglas mejor que quienes las rompían. En una sola tarde recuperó parte de lo que le habían sacado en años.",
         "fuente": "encrucijada:intrusos",
         "estado": "publicado"
       }
@@ -371,8 +371,8 @@
       {
         "id": "boveda_celeste",
         "titulo": "La bóveda celeste",
-        "texto": "Heracles necesitaba unas manzanas de oro que crecían en un jardín que solo Atlas sabía encontrar. Como condena, Atlas sostenía el peso entero del cielo sobre sus hombros, sin descanso, desde hacía siglos. Heracles le propuso un trato: él sostendría el cielo un rato mientras Atlas iba a buscar las manzanas. Atlas aceptó, feliz de estirar los brazos después de tanto tiempo, y volvió con la fruta. Pero cuando quiso devolverle la carga a Heracles, este le pidió «un momentito» para acomodarse bien los hombros... y en ese momentito, agarró las manzanas y se fue, dejando a Atlas de nuevo bajo el peso del cielo.",
-        "porque": "Los griegos contaban este mito para reírse de algo serio: hasta la fuerza más enorme del mundo puede caer en un truco simple si baja la guardia. Atlas sostiene literalmente el peso del universo, y aun así el ingenio de Heracles, no su músculo, fue lo que resolvió el problema.",
+        "texto": "Hércules necesitaba unas manzanas de oro que crecían en un jardín que solo Atlas sabía encontrar. Como condena, Atlas sostenía el peso entero del cielo sobre sus hombros, sin descanso, desde hacía siglos. Hércules le propuso un trato: él sostendría el cielo un rato mientras Atlas iba a buscar las manzanas. Atlas aceptó, feliz de estirar los brazos después de tanto tiempo, y volvió con la fruta. Pero cuando quiso devolverle la carga a Hércules, este le pidió «un momentito» para acomodarse bien los hombros... y en ese momentito, agarró las manzanas y se fue, dejando a Atlas de nuevo bajo el peso del cielo.",
+        "porque": "Los griegos contaban este mito para reírse de algo serio: hasta la fuerza más enorme del mundo puede caer en un truco simple si baja la guardia. Atlas sostiene literalmente el peso del universo, y aun así el ingenio de Hércules, no su músculo, fue lo que resolvió el problema.",
         "fuente": "vinculo:heracles",
         "estado": "publicado"
       },
@@ -427,15 +427,15 @@
   {
     "id": "odiseo",
     "imagen": "imagenes/odiseo.jpg",
-    "nombre": "Odiseo",
+    "nombre": "Ulises",
     "mitologia": "griega",
     "titulo": "El más astuto de los griegos",
     "dones": [
       "Maestro de los planes",
       "Un truco nuevo para cada problema"
     ],
-    "historia": "Odiseo fue el más astuto de todos los griegos: a él se le ocurrió el famoso caballo de madera con el que entraron a Troya. Después de la guerra tardó diez años en volver a su casa en Ítaca, sorteando cíclopes, sirenas y tormentas. Cuando el cíclope Polifemo los encerró en su cueva, Odiseo lo engañó con un truco ingenioso y escaparon escondidos entre las ovejas. Siempre pensaba primero y actuaba después, y así llegó a casa donde otros no lo habían logrado.",
-    "porque": "Odiseo es el héroe que gana con la cabeza donde otros pierden con la espada. Los griegos admiraban tanto la astucia que le dedicaron un héroe entero y un viaje de diez años.",
+    "historia": "Ulises fue el más astuto de todos los griegos: a él se le ocurrió el famoso caballo de madera con el que entraron a Troya. Después de la guerra tardó diez años en volver a su casa en Ítaca, sorteando cíclopes, sirenas y tormentas. Cuando el cíclope Polifemo los encerró en su cueva, Ulises lo engañó con un truco ingenioso y escaparon escondidos entre las ovejas. Siempre pensaba primero y actuaba después, y así llegó a casa donde otros no lo habían logrado.",
+    "porque": "Ulises es el héroe que gana con la cabeza donde otros pierden con la espada. Los griegos admiraban tanto la astucia que le dedicaron un héroe entero y un viaje de diez años.",
     "atributos": {
       "fuerza": 5,
       "astucia": 10,
@@ -451,15 +451,15 @@
       {
         "id": "base",
         "titulo": "El más astuto de los griegos",
-        "texto": "Odiseo fue el más astuto de todos los griegos: a él se le ocurrió el famoso caballo de madera con el que entraron a Troya. Después de la guerra tardó diez años en volver a su casa en Ítaca, sorteando cíclopes, sirenas y tormentas. Cuando el cíclope Polifemo los encerró en su cueva, Odiseo lo engañó con un truco ingenioso y escaparon escondidos entre las ovejas. Siempre pensaba primero y actuaba después, y así llegó a casa donde otros no lo habían logrado.",
-        "porque": "Odiseo es el héroe que gana con la cabeza donde otros pierden con la espada. Los griegos admiraban tanto la astucia que le dedicaron un héroe entero y un viaje de diez años.",
+        "texto": "Ulises fue el más astuto de todos los griegos: a él se le ocurrió el famoso caballo de madera con el que entraron a Troya. Después de la guerra tardó diez años en volver a su casa en Ítaca, sorteando cíclopes, sirenas y tormentas. Cuando el cíclope Polifemo los encerró en su cueva, Ulises lo engañó con un truco ingenioso y escaparon escondidos entre las ovejas. Siempre pensaba primero y actuaba después, y así llegó a casa donde otros no lo habían logrado.",
+        "porque": "Ulises es el héroe que gana con la cabeza donde otros pierden con la espada. Los griegos admiraban tanto la astucia que le dedicaron un héroe entero y un viaje de diez años.",
         "fuente": "descubrimiento",
         "estado": "publicado"
       },
       {
         "id": "ciclope",
         "titulo": "Nadie y el cíclope",
-        "texto": "El cíclope Polifemo encerró a Odiseo y a sus hombres en una cueva, tapando la entrada con una roca que ni veinte hombres podían mover. Odiseo no atacó: pensó. Primero le dijo al gigante que su nombre era «Nadie». Después, mientras Polifemo dormía, se las ingeniaron para que ya no pudiera verlos. El cíclope gritó pidiendo ayuda, pero cuando los otros cíclopes preguntaron quién lo estaba atacando, respondió: «¡Nadie!»... y se fueron sin ayudarlo. A la mañana, Polifemo corrió la roca para que salieran sus ovejas, tocando el lomo de cada una. Odiseo y sus hombres pasaron delante de sus manos sin que las notara: iban colgados debajo, agarrados de la lana.",
+        "texto": "El cíclope Polifemo encerró a Ulises y a sus hombres en una cueva, tapando la entrada con una roca que ni veinte hombres podían mover. Ulises no atacó: pensó. Primero le dijo al gigante que su nombre era «Nadie». Después, mientras Polifemo dormía, se las ingeniaron para que ya no pudiera verlos. El cíclope gritó pidiendo ayuda, pero cuando los otros cíclopes preguntaron quién lo estaba atacando, respondió: «¡Nadie!»... y se fueron sin ayudarlo. A la mañana, Polifemo corrió la roca para que salieran sus ovejas, tocando el lomo de cada una. Ulises y sus hombres pasaron delante de sus manos sin que las notara: iban colgados debajo, agarrados de la lana.",
         "porque": "Los griegos contaban este mito para decir algo que les encantaba: las palabras también son herramientas, y a veces la más filosa de todas. Un nombre falso, dicho en el momento justo, venció a un gigante capaz de aplastar barcos. Frente a la fuerza bruta, la inteligencia no empuja: busca la rendija, y casi siempre la encuentra.",
         "fuente": "ordena:ciclope",
         "estado": "publicado"
@@ -467,7 +467,7 @@
       {
         "id": "caballo_troya",
         "titulo": "El caballo de Troya",
-        "texto": "La guerra de Troya llevaba diez años, y las murallas de la ciudad seguían firmes: ningún ejército había podido cruzarlas. Entonces Odiseo propuso el plan más famoso de la historia. Los griegos construyeron un caballo de madera gigante, escondieron adentro a sus mejores guerreros y fingieron irse en sus barcos. Los troyanos creyeron que el caballo era una ofrenda para los dioses y lo entraron ellos mismos a la ciudad, festejando. Esa noche, mientras Troya dormía, los guerreros salieron del caballo y abrieron las puertas desde adentro. La guerra que la fuerza no había podido terminar en diez años, la terminó una idea en una sola noche.",
+        "texto": "La guerra de Troya llevaba diez años, y las murallas de la ciudad seguían firmes: ningún ejército había podido cruzarlas. Entonces Ulises propuso el plan más famoso de la historia. Los griegos construyeron un caballo de madera gigante, escondieron adentro a sus mejores guerreros y fingieron irse en sus barcos. Los troyanos creyeron que el caballo era una ofrenda para los dioses y lo entraron ellos mismos a la ciudad, festejando. Esa noche, mientras Troya dormía, los guerreros salieron del caballo y abrieron las puertas desde adentro. La guerra que la fuerza no había podido terminar en diez años, la terminó una idea en una sola noche.",
         "porque": "Los griegos contaban esta historia porque les fascinaba una idea: que el pensamiento puede lograr lo que la fuerza no. Diez años de espadas no abrieron Troya; la abrió un plan. Por eso «caballo de Troya» se sigue usando hoy, miles de años después, para nombrar cualquier cosa que entra disfrazada de regalo. Un mito sobrevive tanto tiempo cuando guarda una advertencia útil: mirá bien lo que dejás entrar.",
         "fuente": "ordena:troya",
         "estado": "publicado"
@@ -475,7 +475,7 @@
       {
         "id": "vuelta_itaca",
         "titulo": "La vuelta a Ítaca",
-        "texto": "Después de veinte años, Odiseo volvió a Ítaca disfrazado de mendigo, sin anunciarse: quería ver su reino con sus propios ojos. Cuando la verdad salió a la luz, los pretendientes que ocupaban el palacio ya no tuvieron lugar: el rey había vuelto. Pero Penélope, que había esperado tanto, no iba a abrazar a cualquiera que dijera ser su esposo. Le tendió una prueba: ordenó mover la cama del cuarto a otra parte. Odiseo protestó: esa cama no podía moverse, porque él mismo la había tallado sobre un olivo vivo, con raíces en la tierra. Solo ellos dos conocían ese secreto. Recién entonces Penélope corrió a abrazarlo: el más astuto de los griegos fue reconocido con una astucia igual a la suya.",
+        "texto": "Después de veinte años, Ulises volvió a Ítaca disfrazado de mendigo, sin anunciarse: quería ver su reino con sus propios ojos. Cuando la verdad salió a la luz, los pretendientes que ocupaban el palacio ya no tuvieron lugar: el rey había vuelto. Pero Penélope, que había esperado tanto, no iba a abrazar a cualquiera que dijera ser su esposo. Le tendió una prueba: ordenó mover la cama del cuarto a otra parte. Ulises protestó: esa cama no podía moverse, porque él mismo la había tallado sobre un olivo vivo, con raíces en la tierra. Solo ellos dos conocían ese secreto. Recién entonces Penélope corrió a abrazarlo: el más astuto de los griegos fue reconocido con una astucia igual a la suya.",
         "porque": "Los griegos cerraron el viaje más largo de su mitología no con una batalla sino con una prueba de memoria compartida. Después de veinte años, ¿cómo sabés que alguien sigue siendo quien era? El mito responde: por los secretos que solo dos personas construyeron juntas. La cama con raíces en la tierra es el símbolo de un vínculo que el tiempo no pudo mover.",
         "fuente": "vinculo:penelope",
         "estado": "publicado"
@@ -483,24 +483,24 @@
       {
         "id": "mapa_odisea",
         "titulo": "El mapa de los diez años",
-        "texto": "Odiseo tardó diez años en volver de Troya a Ítaca, y en ese camino tocó lugares que existen de verdad. Bajó hasta las costas de África, donde probó la flor que hacía olvidar. Pasó por Sicilia, con su volcán humeante, y por las islas del viento que todavía llevan el nombre de Eolo. Cruzó un estrecho angosto y temible entre dos tierras, donde el mar giraba como un remolino. Cada parada era un pedazo del Mediterráneo que un marinero griego podía señalar con el dedo. Odiseo no viajó por un mundo inventado: viajó por el mar que rodeaba su casa.",
-        "porque": "Para los griegos, el Mediterráneo era su patio y su misterio a la vez. Con la Odisea le pusieron nombre y relato a cada rincón: así una isla lejana dejaba de dar miedo cuando tenía una historia. El viaje de Odiseo era su manera de ordenar el mapa.",
+        "texto": "Ulises tardó diez años en volver de Troya a Ítaca, y en ese camino tocó lugares que existen de verdad. Bajó hasta las costas de África, donde probó la flor que hacía olvidar. Pasó por Sicilia, con su volcán humeante, y por las islas del viento que todavía llevan el nombre de Eolo. Cruzó un estrecho angosto y temible entre dos tierras, donde el mar giraba como un remolino. Cada parada era un pedazo del Mediterráneo que un marinero griego podía señalar con el dedo. Ulises no viajó por un mundo inventado: viajó por el mar que rodeaba su casa.",
+        "porque": "Para los griegos, el Mediterráneo era su patio y su misterio a la vez. Con la Odisea le pusieron nombre y relato a cada rincón: así una isla lejana dejaba de dar miedo cuando tenía una historia. El viaje de Ulises era su manera de ordenar el mapa.",
         "fuente": "mapa:odisea",
         "estado": "publicado"
       },
       {
         "id": "encrucijada_sirenas",
         "titulo": "Atado al mástil",
-        "texto": "Circe le había avisado a Odiseo: nadie que escuche a las sirenas vuelve a su casa. Él podía taparse los oídos como todos y pasar de largo. Pero quería escuchar. Entonces pensó un plan para dos personas distintas: el Odiseo de ahora, que podía decidir, y el Odiseo de después, que iba a perder la cabeza.\n\nAblandó cera al sol y les tapó los oídos a sus compañeros. Después les pidió que lo ataran al mástil con nudos bien firmes y les dio una orden rara: «Si les ruego que me suelten, atenme más fuerte».\n\nLas sirenas cantaron que sabían todo lo que pasaba en la tierra, y Odiseo suplicó con señas que lo soltaran. Dos compañeros se levantaron y le agregaron vueltas a la soga. Recién cuando el canto se perdió en el mar lo desataron. Fue el único que lo escuchó y pudo contarlo.",
-        "porque": "Lo más astuto de Odiseo acá no es vencer a las sirenas, es conocerse. Sabía que en un rato iba a querer algo malo para él, y dejó la decisión tomada antes. Todavía hoy se usa «atarse al mástil» para hablar de eso: poner tus propias reglas mientras pensás con claridad, para cuando no puedas.",
+        "texto": "Circe le había avisado a Ulises: nadie que escuche a las sirenas vuelve a su casa. Él podía taparse los oídos como todos y pasar de largo. Pero quería escuchar. Entonces pensó un plan para dos personas distintas: el Ulises de ahora, que podía decidir, y el Ulises de después, que iba a perder la cabeza.\n\nAblandó cera al sol y les tapó los oídos a sus compañeros. Después les pidió que lo ataran al mástil con nudos bien firmes y les dio una orden rara: «Si les ruego que me suelten, atenme más fuerte».\n\nLas sirenas cantaron que sabían todo lo que pasaba en la tierra, y Ulises suplicó con señas que lo soltaran. Dos compañeros se levantaron y le agregaron vueltas a la soga. Recién cuando el canto se perdió en el mar lo desataron. Fue el único que lo escuchó y pudo contarlo.",
+        "porque": "Lo más astuto de Ulises acá no es vencer a las sirenas, es conocerse. Sabía que en un rato iba a querer algo malo para él, y dejó la decisión tomada antes. Todavía hoy se usa «atarse al mástil» para hablar de eso: poner tus propias reglas mientras pensás con claridad, para cuando no puedas.",
         "fuente": "encrucijada:sirenas",
         "estado": "publicado"
       },
       {
         "id": "reliquia_arco",
         "titulo": "El arco que cantó",
-        "texto": "Era un regalo de un amigo. Odiseo lo quería tanto que no se lo llevó a Troya: lo dejó en Ítaca, guardado en su estuche, colgado de un clavo. Ahí esperó veinte años.\n\nPenélope lo bajó cuando ya no pudo demorar más a los pretendientes. Propuso una prueba: se casaría con quien tensara ese arco y pasara una flecha por el hueco de doce hachas en fila. Uno por uno lo intentaron. Lo calentaron al fuego, le pusieron grasa. No se dobló.\n\nUn mendigo pidió probar, y se rieron. Él lo dio vuelta despacio, mirando si las polillas lo habían comido. Después le puso la cuerda con la misma facilidad con que un músico cambia la cuerda de su lira. La probó con un dedo, y el arco cantó como una golondrina. La flecha pasó por las doce hachas. Odiseo había vuelto a casa.",
-        "porque": "El arco funciona como una cerradura, y las manos de Odiseo son la llave. Podía cambiarse la ropa y la cara, pero no lo que sabía hacer. Homero compara al arquero con un músico a propósito: hay cosas que se aprenden con tanta paciencia que pasan a ser parte de uno, y nadie te las puede sacar ni copiar.",
+        "texto": "Era un regalo de un amigo. Ulises lo quería tanto que no se lo llevó a Troya: lo dejó en Ítaca, guardado en su estuche, colgado de un clavo. Ahí esperó veinte años.\n\nPenélope lo bajó cuando ya no pudo demorar más a los pretendientes. Propuso una prueba: se casaría con quien tensara ese arco y pasara una flecha por el hueco de doce hachas en fila. Uno por uno lo intentaron. Lo calentaron al fuego, le pusieron grasa. No se dobló.\n\nUn mendigo pidió probar, y se rieron. Él lo dio vuelta despacio, mirando si las polillas lo habían comido. Después le puso la cuerda con la misma facilidad con que un músico cambia la cuerda de su lira. La probó con un dedo, y el arco cantó como una golondrina. La flecha pasó por las doce hachas. Ulises había vuelto a casa.",
+        "porque": "El arco funciona como una cerradura, y las manos de Ulises son la llave. Podía cambiarse la ropa y la cara, pero no lo que sabía hacer. Homero compara al arquero con un músico a propósito: hay cosas que se aprenden con tanta paciencia que pasan a ser parte de uno, y nadie te las puede sacar ni copiar.",
         "fuente": "reliquia:arco_odiseo",
         "estado": "publicado"
       }
@@ -554,7 +554,7 @@
       "Sabiduría y estrategia",
       "Protectora de héroes"
     ],
-    "historia": "Atenea nació de una manera única: salió de la cabeza de Zeus, ya con su armadura puesta. Es la diosa de la sabiduría y la estrategia, y protegió a héroes como Odiseo y Perseo en sus aventuras. Una vez compitió con Poseidón por una ciudad griega: él ofreció una fuente de agua y ella ofreció el olivo, un árbol que daba comida, aceite y sombra. La ciudad la eligió a ella, y por eso hoy se llama Atenas.",
+    "historia": "Atenea nació de una manera única: salió de la cabeza de Zeus, ya con su armadura puesta. Es la diosa de la sabiduría y la estrategia, y protegió a héroes como Ulises y Perseo en sus aventuras. Una vez compitió con Poseidón por una ciudad griega: él ofreció una fuente de agua y ella ofreció el olivo, un árbol que daba comida, aceite y sombra. La ciudad la eligió a ella, y por eso hoy se llama Atenas.",
     "porque": "Para los griegos, la sabiduría era el poder más alto del Olimpo: más que la fuerza y más que el rayo. Su ciudad más famosa eligió llamarse como la diosa que pensaba antes de actuar.",
     "atributos": {
       "fuerza": 7,
@@ -571,7 +571,7 @@
       {
         "id": "base",
         "titulo": "La diosa de la sabiduría",
-        "texto": "Atenea nació de una manera única: salió de la cabeza de Zeus, ya con su armadura puesta. Es la diosa de la sabiduría y la estrategia, y protegió a héroes como Odiseo y Perseo en sus aventuras. Una vez compitió con Poseidón por una ciudad griega: él ofreció una fuente de agua y ella ofreció el olivo, un árbol que daba comida, aceite y sombra. La ciudad la eligió a ella, y por eso hoy se llama Atenas.",
+        "texto": "Atenea nació de una manera única: salió de la cabeza de Zeus, ya con su armadura puesta. Es la diosa de la sabiduría y la estrategia, y protegió a héroes como Ulises y Perseo en sus aventuras. Una vez compitió con Poseidón por una ciudad griega: él ofreció una fuente de agua y ella ofreció el olivo, un árbol que daba comida, aceite y sombra. La ciudad la eligió a ella, y por eso hoy se llama Atenas.",
         "porque": "Para los griegos, la sabiduría era el poder más alto del Olimpo: más que la fuerza y más que el rayo. Su ciudad más famosa eligió llamarse como la diosa que pensaba antes de actuar.",
         "fuente": "descubrimiento",
         "estado": "publicado"
@@ -924,8 +924,8 @@
       {
         "id": "espejo_heracles",
         "titulo": "El espejo de la fuerza",
-        "texto": "Lejos del norte, los griegos tenían a Heracles: el héroe más fuerte de todos, que enfrentó leones, hidras y bestias imposibles en sus famosos trabajos. Thor comparte con él la fuerza descomunal y el trabajo de defender a la gente, aunque en vez de trabajos tenga gigantes y un martillo. Dos campeones que cargan el mundo al hombro.",
-        "porque": "Ver a Thor junto a Heracles enseña que el héroe fortísimo que enfrenta monstruos existía en los dos mundos. Que los dos usen su fuerza para proteger, y no para dominar, cuenta qué esperaban esos pueblos de un verdadero héroe.",
+        "texto": "Lejos del norte, los griegos tenían a Hércules: el héroe más fuerte de todos, que enfrentó leones, hidras y bestias imposibles en sus famosos trabajos. Thor comparte con él la fuerza descomunal y el trabajo de defender a la gente, aunque en vez de trabajos tenga gigantes y un martillo. Dos campeones que cargan el mundo al hombro.",
+        "porque": "Ver a Thor junto a Hércules enseña que el héroe fortísimo que enfrenta monstruos existía en los dos mundos. Que los dos usen su fuerza para proteger, y no para dominar, cuenta qué esperaban esos pueblos de un verdadero héroe.",
         "fuente": "espejo:heracles",
         "estado": "publicado"
       },
@@ -1925,7 +1925,7 @@
       {
         "id": "resolucion_parametrica",
         "titulo": "Resolución Paramétrica",
-        "texto": "Permite a Heracles llevarse temporalmente al guardián Cerbero bajo una condición estricta: dominarlo sin recurrir a las armas de acero.",
+        "texto": "Permite a Hércules llevarse temporalmente al guardián Cerbero bajo una condición estricta: dominarlo sin recurrir a las armas de acero.",
         "porque": "Negociación diplomática. Un líder altamente competente no necesita la guerra para probar a sus oponentes; impone reglas que exigen habilidad e inteligencia en lugar de destrucción.",
         "fuente": "ordena:cerbero",
         "estado": "publicado"
@@ -1941,7 +1941,7 @@
       {
         "id": "encrucijada_silla",
         "titulo": "La silla del olvido",
-        "texto": "Teseo y su amigo Pirítoo hicieron una vez la peor promesa de sus vidas: ayudarse a conseguir por esposa a una hija de Zeus. Pirítoo eligió a Perséfone, que ya estaba casada, y con Hades. Los dos bajaron al mundo subterráneo a llevársela.\n\nHades los recibió en su palacio. No gritó ni llamó a Cerbero. Escuchó todo con educación y les señaló dos asientos de piedra: que se sentaran, que ya les traían algo.\n\nSe sentaron. Era la silla del olvido. Quisieron levantarse y no pudieron: se habían quedado pegados al asiento. Así pasaron muchísimo tiempo, hasta que Heracles bajó por otro motivo y vio a su amigo. Tiró con todas sus fuerzas y logró soltar a Teseo. Cuando quiso soltar a Pirítoo, la tierra tembló, y entendió que ahí no debía insistir.",
+        "texto": "Teseo y su amigo Pirítoo hicieron una vez la peor promesa de sus vidas: ayudarse a conseguir por esposa a una hija de Zeus. Pirítoo eligió a Perséfone, que ya estaba casada, y con Hades. Los dos bajaron al mundo subterráneo a llevársela.\n\nHades los recibió en su palacio. No gritó ni llamó a Cerbero. Escuchó todo con educación y les señaló dos asientos de piedra: que se sentaran, que ya les traían algo.\n\nSe sentaron. Era la silla del olvido. Quisieron levantarse y no pudieron: se habían quedado pegados al asiento. Así pasaron muchísimo tiempo, hasta que Hércules bajó por otro motivo y vio a su amigo. Tiró con todas sus fuerzas y logró soltar a Teseo. Cuando quiso soltar a Pirítoo, la tierra tembló, y entendió que ahí no debía insistir.",
         "porque": "Los griegos cuidaban mucho una regla: al que llega a tu casa se lo recibe bien, y el que llega respeta la casa. Hades cumple su parte, son los visitantes los que la rompen. Por eso no necesita pelear: su castigo tiene la forma de un gesto amable. El mito también frena a Teseo, el gran héroe, y le recuerda que ser valiente no te da permiso para todo.",
         "fuente": "encrucijada:intrusos",
         "estado": "publicado"
@@ -3329,7 +3329,7 @@
       "Titán del ingenio",
       "Le regaló el fuego a los humanos"
     ],
-    "historia": "Prometeo es un titán conocido por su ingenio y, sobre todo, por un regalo enorme: le llevó el fuego a los humanos, que hasta entonces vivían a oscuras y con frío. Lo robó del Olimpo escondido dentro de una caña hueca y se lo entregó a las personas sin pedir nada a cambio. Zeus se enojó muchísimo por esa decisión y lo castigó con dureza, hasta que mucho tiempo después Heracles lo liberó.",
+    "historia": "Prometeo es un titán conocido por su ingenio y, sobre todo, por un regalo enorme: le llevó el fuego a los humanos, que hasta entonces vivían a oscuras y con frío. Lo robó del Olimpo escondido dentro de una caña hueca y se lo entregó a las personas sin pedir nada a cambio. Zeus se enojó muchísimo por esa decisión y lo castigó con dureza, hasta que mucho tiempo después Hércules lo liberó.",
     "porque": "Prometeo representa a quien se sacrifica para que otros progresen. Con el fuego llegaron la cocina, la luz para las noches y las herramientas: un regalo que cambió la vida de la humanidad entera.",
     "atributos": {
       "fuerza": 7,
@@ -3346,7 +3346,7 @@
       {
         "id": "base",
         "titulo": "El titán que regaló el fuego",
-        "texto": "Prometeo es un titán conocido por su ingenio y, sobre todo, por un regalo enorme: le llevó el fuego a los humanos, que hasta entonces vivían a oscuras y con frío. Lo robó del Olimpo escondido dentro de una caña hueca y se lo entregó a las personas sin pedir nada a cambio. Zeus se enojó muchísimo por esa decisión y lo castigó con dureza, hasta que mucho tiempo después Heracles lo liberó.",
+        "texto": "Prometeo es un titán conocido por su ingenio y, sobre todo, por un regalo enorme: le llevó el fuego a los humanos, que hasta entonces vivían a oscuras y con frío. Lo robó del Olimpo escondido dentro de una caña hueca y se lo entregó a las personas sin pedir nada a cambio. Zeus se enojó muchísimo por esa decisión y lo castigó con dureza, hasta que mucho tiempo después Hércules lo liberó.",
         "porque": "Prometeo representa a quien se sacrifica para que otros progresen. Con el fuego llegaron la cocina, la luz para las noches y las herramientas: un regalo que cambió la vida de la humanidad entera.",
         "fuente": "descubrimiento",
         "estado": "publicado"
@@ -3370,7 +3370,7 @@
       {
         "id": "mapa_prometeo",
         "titulo": "El castigo en el borde del mundo",
-        "texto": "Prometeo hizo algo enorme: le regaló el fuego a los seres humanos, para que pudieran cocinar, calentarse y fabricar cosas. Pero lo hizo sin permiso de los dioses, y por eso lo castigaron. Lo encadenaron en las montañas del Cáucaso, tan lejos hacia el este que para los griegos era casi el fin del mundo. Ahí quedó, hasta que un día Heracles, que andaba de viaje hacia el oeste lejano, pasó por ahí y lo liberó. El fuego, ese regalo, se quedó para siempre con nosotros.",
+        "texto": "Prometeo hizo algo enorme: le regaló el fuego a los seres humanos, para que pudieran cocinar, calentarse y fabricar cosas. Pero lo hizo sin permiso de los dioses, y por eso lo castigaron. Lo encadenaron en las montañas del Cáucaso, tan lejos hacia el este que para los griegos era casi el fin del mundo. Ahí quedó, hasta que un día Hércules, que andaba de viaje hacia el oeste lejano, pasó por ahí y lo liberó. El fuego, ese regalo, se quedó para siempre con nosotros.",
         "porque": "Para ubicar el castigo más terrible, los griegos eligieron el lugar más lejano que conocían: el Cáucaso, en el borde este de su mundo. Poner a Prometeo ahí era decir que estaba lo más lejos posible de casa. La geografía servía para medir hasta el tamaño de un castigo.",
         "fuente": "mapa:prometeo",
         "estado": "publicado"
@@ -3380,7 +3380,7 @@
       {
         "texto": "¿Quién liberó a este titán de su castigo?",
         "opciones": [
-          "Heracles",
+          "Hércules",
           "Zeus",
           "Perseo"
         ],
@@ -3482,7 +3482,7 @@
       {
         "id": "encrucijada_destinos",
         "titulo": "Los dos futuros de Aquiles",
-        "texto": "La mamá de Aquiles, la diosa Tetis, sabía el futuro de su hijo y se lo había contado. Tenía dos. Si se quedaba en Troya, no iba a volver, pero su nombre no se iba a olvidar nunca. Si volvía a su casa, nadie iba a cantar sobre él, pero iba a vivir muchos años.\n\nCuando se peleó con Agamenón, los griegos le mandaron a Odiseo con una montaña de regalos para que regresara a la batalla. Aquiles los sorprendió a todos. Dijo que los bueyes y los caballos se pueden conseguir de nuevo, pero que una vida, cuando se va, no se consigue en ningún lado. Dijo que pensaba irse a la mañana siguiente.\n\nNo se fue. Más tarde perdió a su mejor amigo, y lo que más le dolió fue no haber estado ahí para ayudarlo. Se quedó por él.",
+        "texto": "La mamá de Aquiles, la diosa Tetis, sabía el futuro de su hijo y se lo había contado. Tenía dos. Si se quedaba en Troya, no iba a volver, pero su nombre no se iba a olvidar nunca. Si volvía a su casa, nadie iba a cantar sobre él, pero iba a vivir muchos años.\n\nCuando se peleó con Agamenón, los griegos le mandaron a Ulises con una montaña de regalos para que regresara a la batalla. Aquiles los sorprendió a todos. Dijo que los bueyes y los caballos se pueden conseguir de nuevo, pero que una vida, cuando se va, no se consigue en ningún lado. Dijo que pensaba irse a la mañana siguiente.\n\nNo se fue. Más tarde perdió a su mejor amigo, y lo que más le dolió fue no haber estado ahí para ayudarlo. Se quedó por él.",
         "porque": "La Ilíada es un poema de guerra, y su guerrero más grande se anima a decir que ninguna gloria vale lo que vale una vida. Homero podría haberlo sacado, y lo dejó. Muchos siglos después lo seguimos leyendo, así que el segundo futuro se cumplió: su nombre no se olvidó. Lo que el poema no contesta es si valió la pena. Eso te lo deja a vos.",
         "fuente": "encrucijada:dos_destinos",
         "estado": "publicado"
@@ -3592,7 +3592,7 @@
         "texto": "¿Quién es considerado el rival y el espejo de este guerrero?",
         "opciones": [
           "Aquiles",
-          "Odiseo",
+          "Ulises",
           "Agamenón"
         ],
         "correcta": 0
@@ -3770,8 +3770,8 @@
       {
         "id": "encrucijada_sirenas",
         "titulo": "La canción que ganó",
-        "texto": "Mucho antes que Odiseo, el Argo pasó junto a la isla de las sirenas. Los mejores héroes de Grecia iban a bordo y ninguno de sus talentos servía: ni la fuerza, ni la velocidad, ni la puntería. El canto llegó por el agua, suave como un lirio, y los Argonautas ya estaban preparando las sogas para bajar a tierra.\n\nOrfeo no gritó ni tapó oídos. Agarró la lira y tocó una melodía rápida, alegre, llena de vueltas, para que las orejas de todos se llenaran de ese ritmo. Las dos músicas chocaron en el aire, y la lira ganó. El viento empujó el barco y las sirenas quedaron atrás, cantando para nadie.\n\nSolo uno saltó al agua, Butes, que ya se había enamorado del canto. Afrodita se apiadó de él y lo salvó antes de que llegara a la isla.",
-        "porque": "Hay dos historias con el mismo peligro y dos respuestas distintas. Odiseo resiste con sogas; Orfeo le gana a una cosa hermosa con otra más hermosa. Los griegos creían que la música podía ordenar lo que uno siente por dentro, y por eso la enseñaban a los chicos junto con las letras y la gimnasia.",
+        "texto": "Mucho antes que Ulises, el Argo pasó junto a la isla de las sirenas. Los mejores héroes de Grecia iban a bordo y ninguno de sus talentos servía: ni la fuerza, ni la velocidad, ni la puntería. El canto llegó por el agua, suave como un lirio, y los Argonautas ya estaban preparando las sogas para bajar a tierra.\n\nOrfeo no gritó ni tapó oídos. Agarró la lira y tocó una melodía rápida, alegre, llena de vueltas, para que las orejas de todos se llenaran de ese ritmo. Las dos músicas chocaron en el aire, y la lira ganó. El viento empujó el barco y las sirenas quedaron atrás, cantando para nadie.\n\nSolo uno saltó al agua, Butes, que ya se había enamorado del canto. Afrodita se apiadó de él y lo salvó antes de que llegara a la isla.",
+        "porque": "Hay dos historias con el mismo peligro y dos respuestas distintas. Ulises resiste con sogas; Orfeo le gana a una cosa hermosa con otra más hermosa. Los griegos creían que la música podía ordenar lo que uno siente por dentro, y por eso la enseñaban a los chicos junto con las letras y la gimnasia.",
         "fuente": "encrucijada:sirenas",
         "estado": "publicado"
       },
@@ -4442,7 +4442,7 @@
         "texto": "¿A qué héroes entrenó Quirón?",
         "opciones": [
           "A Aquiles y a Jasón, entre otros",
-          "Solo a Heracles",
+          "Solo a Hércules",
           "A ningún héroe, solo a dioses"
         ],
         "correcta": 0
@@ -4565,7 +4565,7 @@
       "Perro guardián de tres cabezas",
       "Nadie pasa sin permiso"
     ],
-    "historia": "Cerbero es el perro guardián de tres cabezas que cuida la entrada al reino de Hades: nadie puede pasar sin su permiso. A pesar de lo imponente que resulta, tiene un punto flojo: la música lo calma. Orfeo logró que se durmiera tocando su lira, y Heracles lo llevó consigo, sin lastimarlo, como parte de uno de sus doce trabajos.",
+    "historia": "Cerbero es el perro guardián de tres cabezas que cuida la entrada al reino de Hades: nadie puede pasar sin su permiso. A pesar de lo imponente que resulta, tiene un punto flojo: la música lo calma. Orfeo logró que se durmiera tocando su lira, y Hércules lo llevó consigo, sin lastimarlo, como parte de uno de sus doce trabajos.",
     "porque": "Hasta el guardián más temible tiene su punto débil: en este caso, una buena canción. El mito enseña que la fuerza no siempre es la única manera de resolver un desafío.",
     "atributos": {
       "fuerza": 9,
@@ -4582,7 +4582,7 @@
       {
         "id": "base",
         "titulo": "El guardián de tres cabezas",
-        "texto": "Cerbero es el perro guardián de tres cabezas que cuida la entrada al reino de Hades: nadie puede pasar sin su permiso. A pesar de lo imponente que resulta, tiene un punto flojo: la música lo calma. Orfeo logró que se durmiera tocando su lira, y Heracles lo llevó consigo, sin lastimarlo, como parte de uno de sus doce trabajos.",
+        "texto": "Cerbero es el perro guardián de tres cabezas que cuida la entrada al reino de Hades: nadie puede pasar sin su permiso. A pesar de lo imponente que resulta, tiene un punto flojo: la música lo calma. Orfeo logró que se durmiera tocando su lira, y Hércules lo llevó consigo, sin lastimarlo, como parte de uno de sus doce trabajos.",
         "porque": "Hasta el guardián más temible tiene su punto débil: en este caso, una buena canción. El mito enseña que la fuerza no siempre es la única manera de resolver un desafío.",
         "fuente": "descubrimiento",
         "estado": "publicado"
@@ -4616,7 +4616,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Cómo trató Heracles a Cerbero cuando lo llevó consigo?",
+        "texto": "¿Cómo trató Hércules a Cerbero cuando lo llevó consigo?",
         "opciones": [
           "Sin lastimarlo",
           "Encadenándolo con fuerza",
@@ -4628,7 +4628,7 @@
     "pistas_deduccion": [
       "Nunca hizo guardia en Asgard: vigila las puertas del inframundo griego.",
       "Su fuerza es casi máxima, pero su liderazgo es el más bajo de sus dones.",
-      "Orfeo logró dormirlo tocando la lira, y luego Heracles lo llevó consigo sin lastimarlo."
+      "Orfeo logró dormirlo tocando la lira, y luego Hércules lo llevó consigo sin lastimarlo."
     ],
     "pistas_historia": [
       "Cuida una puerta por la que nadie puede pasar sin permiso.",
@@ -4761,7 +4761,7 @@
         "opciones": [
           "Edipo",
           "Teseo",
-          "Heracles"
+          "Hércules"
         ],
         "correcta": 0
       },
@@ -5721,7 +5721,7 @@
         "opciones": [
           "Sin la mente táctica de esta hechicera",
           "Sin el barco Argo",
-          "Sin las armas de Heracles"
+          "Sin las armas de Hércules"
         ],
         "correcta": 0
       }
@@ -6163,7 +6163,7 @@
       "Maga poderosa",
       "Puede transformar a quien quiera con sus hechizos"
     ],
-    "historia": "Circe vive sola en una isla remota, donde domina la magia como pocas figuras de la mitología griega. Cuando Odiseo y su tripulación llegaron a su isla en medio de su largo regreso a casa, ella usó sus hechizos para transformarlos, hasta que Odiseo, con ayuda e ingenio, logró que los devolviera a su forma original. Después de ese comienzo tenso, Circe terminó ayudando a Odiseo a seguir su camino, compartiendo con él consejos que le sirvieron para el resto del viaje.",
+    "historia": "Circe vive sola en una isla remota, donde domina la magia como pocas figuras de la mitología griega. Cuando Ulises y su tripulación llegaron a su isla en medio de su largo regreso a casa, ella usó sus hechizos para transformarlos, hasta que Ulises, con ayuda e ingenio, logró que los devolviera a su forma original. Después de ese comienzo tenso, Circe terminó ayudando a Ulises a seguir su camino, compartiendo con él consejos que le sirvieron para el resto del viaje.",
     "porque": "Circe muestra que en los mitos griegos la magia no es solo un peligro: también puede ser sabiduría, si se sabe cómo acercarse a ella con respeto e inteligencia.",
     "atributos": {
       "fuerza": 3,
@@ -6180,7 +6180,7 @@
       {
         "id": "base",
         "titulo": "La maga de la isla",
-        "texto": "Circe vive sola en una isla remota, donde domina la magia como pocas figuras de la mitología griega. Cuando Odiseo y su tripulación llegaron a su isla en medio de su largo regreso a casa, ella usó sus hechizos para transformarlos, hasta que Odiseo, con ayuda e ingenio, logró que los devolviera a su forma original. Después de ese comienzo tenso, Circe terminó ayudando a Odiseo a seguir su camino, compartiendo con él consejos que le sirvieron para el resto del viaje.",
+        "texto": "Circe vive sola en una isla remota, donde domina la magia como pocas figuras de la mitología griega. Cuando Ulises y su tripulación llegaron a su isla en medio de su largo regreso a casa, ella usó sus hechizos para transformarlos, hasta que Ulises, con ayuda e ingenio, logró que los devolviera a su forma original. Después de ese comienzo tenso, Circe terminó ayudando a Ulises a seguir su camino, compartiendo con él consejos que le sirvieron para el resto del viaje.",
         "porque": "Circe muestra que en los mitos griegos la magia no es solo un peligro: también puede ser sabiduría, si se sabe cómo acercarse a ella con respeto e inteligencia.",
         "fuente": "descubrimiento",
         "estado": "publicado"
@@ -6188,7 +6188,7 @@
       {
         "id": "maga_isla",
         "titulo": "La maga de la isla",
-        "texto": "En su isla, Circe recibía a los marineros perdidos con un banquete espléndido... y una copa con hierbas mágicas que los transformaba en cerdos. Cuando Odiseo llegó con su tripulación, varios de sus hombres cayeron en la misma trampa. Pero Hermes le había dado a Odiseo una hierba protectora antes de bajar a tierra, y cuando Circe intentó su magia con él, no funcionó. Sorprendida —nadie había resistido su poder antes—, Circe reconoció a un igual: alguien tan astuto como ella. Negociaron como iguales, y ella devolvió a los marineros su forma humana, dejando que Odiseo y su gente se quedaran en la isla un tiempo, como huéspedes y no como prisioneros.",
+        "texto": "En su isla, Circe recibía a los marineros perdidos con un banquete espléndido... y una copa con hierbas mágicas que los transformaba en cerdos. Cuando Ulises llegó con su tripulación, varios de sus hombres cayeron en la misma trampa. Pero Hermes le había dado a Ulises una hierba protectora antes de bajar a tierra, y cuando Circe intentó su magia con él, no funcionó. Sorprendida —nadie había resistido su poder antes—, Circe reconoció a un igual: alguien tan astuto como ella. Negociaron como iguales, y ella devolvió a los marineros su forma humana, dejando que Ulises y su gente se quedaran en la isla un tiempo, como huéspedes y no como prisioneros.",
         "porque": "Circe no es una villana en este mito: es una maga que pone a prueba a quien llega a su isla, y respeta a quien logra superar esa prueba. Los griegos contaban esto para decir que el poder de verdad no está en dominar siempre, sino en reconocer cuándo alguien merece un trato de igual a igual.",
         "fuente": "vinculo:odiseo",
         "estado": "publicado"
@@ -6216,7 +6216,7 @@
       {
         "texto": "¿Qué hizo esta hechicera después de devolver a los marineros a su forma original?",
         "opciones": [
-          "Ayudó a Odiseo a seguir su camino",
+          "Ayudó a Ulises a seguir su camino",
           "Los encerró para siempre",
           "Los envió de regreso a Troya"
         ],
@@ -6377,7 +6377,7 @@
         "opciones": [
           "Con Aquiles",
           "Con Héctor",
-          "Con Odiseo"
+          "Con Ulises"
         ],
         "correcta": 0
       },
@@ -6544,7 +6544,7 @@
         "texto": "¿Quién descansó en el reino de Dido antes de seguir su viaje?",
         "opciones": [
           "Eneas",
-          "Odiseo",
+          "Ulises",
           "Jasón"
         ],
         "correcta": 0
@@ -6608,7 +6608,7 @@
         "opciones": [
           "Perseo",
           "Teseo",
-          "Heracles"
+          "Hércules"
         ],
         "correcta": 0
       },
@@ -6651,7 +6651,7 @@
       "Generosidad y hospitalidad",
       "Princesa de los feacios"
     ],
-    "historia": "Nausícaa era una princesa que, mientras lavaba ropa junto al mar con sus sirvientas, encontró a un náufrago agotado y sin nada: era Odiseo, que llevaba años intentando volver a su hogar. En lugar de tenerle miedo, le dio ropa, comida y lo guió hasta el palacio de su padre, donde lo recibieron con hospitalidad y lo ayudaron a continuar su viaje.",
+    "historia": "Nausícaa era una princesa que, mientras lavaba ropa junto al mar con sus sirvientas, encontró a un náufrago agotado y sin nada: era Ulises, que llevaba años intentando volver a su hogar. En lugar de tenerle miedo, le dio ropa, comida y lo guió hasta el palacio de su padre, donde lo recibieron con hospitalidad y lo ayudaron a continuar su viaje.",
     "porque": "Nausícaa representa un valor que los griegos consideraban sagrado: la hospitalidad hacia el extranjero necesitado. Un gesto simple de ayuda pudo cambiar el rumbo del regreso de un héroe.",
     "atributos": {
       "fuerza": 3,
@@ -6668,7 +6668,7 @@
       {
         "id": "base",
         "titulo": "La princesa que ayudó a un náufrago",
-        "texto": "Nausícaa era una princesa que, mientras lavaba ropa junto al mar con sus sirvientas, encontró a un náufrago agotado y sin nada: era Odiseo, que llevaba años intentando volver a su hogar. En lugar de tenerle miedo, le dio ropa, comida y lo guió hasta el palacio de su padre, donde lo recibieron con hospitalidad y lo ayudaron a continuar su viaje.",
+        "texto": "Nausícaa era una princesa que, mientras lavaba ropa junto al mar con sus sirvientas, encontró a un náufrago agotado y sin nada: era Ulises, que llevaba años intentando volver a su hogar. En lugar de tenerle miedo, le dio ropa, comida y lo guió hasta el palacio de su padre, donde lo recibieron con hospitalidad y lo ayudaron a continuar su viaje.",
         "porque": "Nausícaa representa un valor que los griegos consideraban sagrado: la hospitalidad hacia el extranjero necesitado. Un gesto simple de ayuda pudo cambiar el rumbo del regreso de un héroe.",
         "fuente": "descubrimiento",
         "estado": "publicado"
@@ -6676,7 +6676,7 @@
       {
         "id": "sueno",
         "titulo": "El sueño que la mandó a lavar",
-        "texto": "La noche antes de encontrar a Odiseo, Nausícaa tuvo un sueño. Atenea tomó la forma de una amiga suya y le dijo que tenía toda la ropa tirada, y que pronto se iba a casar, así que convenía ir a lavarla apenas amaneciera. Nausícaa le pidió a su padre un carro con mulas y partió con sus compañeras hacia las piletas, lejos de la ciudad. No sabía que la diosa la estaba llevando justo adonde dormía un náufrago que necesitaba ayuda.",
+        "texto": "La noche antes de encontrar a Ulises, Nausícaa tuvo un sueño. Atenea tomó la forma de una amiga suya y le dijo que tenía toda la ropa tirada, y que pronto se iba a casar, así que convenía ir a lavarla apenas amaneciera. Nausícaa le pidió a su padre un carro con mulas y partió con sus compañeras hacia las piletas, lejos de la ciudad. No sabía que la diosa la estaba llevando justo adonde dormía un náufrago que necesitaba ayuda.",
         "porque": "En los poemas de Homero los dioses muchas veces no hacen las cosas: dan una idea, y la persona decide. Lo bueno que hizo después Nausícaa fue cosa suya.",
         "fuente": "vinculo:atenea",
         "estado": "publicado"
@@ -6686,14 +6686,14 @@
       {
         "texto": "¿A quién encontró Nausícaa junto al mar?",
         "opciones": [
-          "A Odiseo, náufrago",
+          "A Ulises, náufrago",
           "A Jasón, perdido",
           "A Teseo, herido"
         ],
         "correcta": 0
       },
       {
-        "texto": "¿Qué estaba haciendo Nausícaa cuando encontró a Odiseo?",
+        "texto": "¿Qué estaba haciendo Nausícaa cuando encontró a Ulises?",
         "opciones": [
           "Lavando ropa junto al mar",
           "Cazando en el bosque",
@@ -6702,7 +6702,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Adónde llevó Nausícaa a Odiseo?",
+        "texto": "¿Adónde llevó Nausícaa a Ulises?",
         "opciones": [
           "Al palacio de su padre",
           "A una cueva escondida",
@@ -6731,8 +6731,8 @@
       "Ninfa inmortal",
       "Vive en una isla escondida en medio del mar"
     ],
-    "historia": "Calipso es una ninfa que vive en una isla remota y hermosa, escondida en medio del mar. Cuando Odiseo naufragó cerca de su costa, ella lo recibió y lo cuidó durante un largo tiempo en su viaje de regreso a casa. Con el paso de los años, y con ayuda de los propios dioses, Odiseo finalmente pudo retomar su camino hacia Ítaca.",
-    "porque": "Calipso forma parte del ciclo de aventuras de Odiseo: cada isla de su viaje representa una prueba distinta, y la de ella es la de quedarse cómodo demasiado tiempo lejos del objetivo final.",
+    "historia": "Calipso es una ninfa que vive en una isla remota y hermosa, escondida en medio del mar. Cuando Ulises naufragó cerca de su costa, ella lo recibió y lo cuidó durante un largo tiempo en su viaje de regreso a casa. Con el paso de los años, y con ayuda de los propios dioses, Ulises finalmente pudo retomar su camino hacia Ítaca.",
+    "porque": "Calipso forma parte del ciclo de aventuras de Ulises: cada isla de su viaje representa una prueba distinta, y la de ella es la de quedarse cómodo demasiado tiempo lejos del objetivo final.",
     "atributos": {
       "fuerza": 2,
       "astucia": 6,
@@ -6748,15 +6748,15 @@
       {
         "id": "base",
         "titulo": "La ninfa de la isla lejana",
-        "texto": "Calipso es una ninfa que vive en una isla remota y hermosa, escondida en medio del mar. Cuando Odiseo naufragó cerca de su costa, ella lo recibió y lo cuidó durante un largo tiempo en su viaje de regreso a casa. Con el paso de los años, y con ayuda de los propios dioses, Odiseo finalmente pudo retomar su camino hacia Ítaca.",
-        "porque": "Calipso forma parte del ciclo de aventuras de Odiseo: cada isla de su viaje representa una prueba distinta, y la de ella es la de quedarse cómodo demasiado tiempo lejos del objetivo final.",
+        "texto": "Calipso es una ninfa que vive en una isla remota y hermosa, escondida en medio del mar. Cuando Ulises naufragó cerca de su costa, ella lo recibió y lo cuidó durante un largo tiempo en su viaje de regreso a casa. Con el paso de los años, y con ayuda de los propios dioses, Ulises finalmente pudo retomar su camino hacia Ítaca.",
+        "porque": "Calipso forma parte del ciclo de aventuras de Ulises: cada isla de su viaje representa una prueba distinta, y la de ella es la de quedarse cómodo demasiado tiempo lejos del objetivo final.",
         "fuente": "descubrimiento",
         "estado": "publicado"
       },
       {
         "id": "la_balsa",
         "titulo": "El mensajero y la balsa",
-        "texto": "Un día Hermes llegó a la isla de Calipso y la encontró tejiendo con una lanzadera de oro, cantando, junto a un fuego que perfumaba toda la cueva. Traía una orden de Zeus: Odiseo tenía que volver a su casa. A Calipso le dolió mucho, pero cumplió. Le dio a Odiseo un hacha de dos filos, le mostró dónde crecían los mejores árboles y lo dejó construir una balsa. También le juró que no le estaba tendiendo ninguna trampa.",
+        "texto": "Un día Hermes llegó a la isla de Calipso y la encontró tejiendo con una lanzadera de oro, cantando, junto a un fuego que perfumaba toda la cueva. Traía una orden de Zeus: Ulises tenía que volver a su casa. A Calipso le dolió mucho, pero cumplió. Le dio a Ulises un hacha de dos filos, le mostró dónde crecían los mejores árboles y lo dejó construir una balsa. También le juró que no le estaba tendiendo ninguna trampa.",
         "porque": "Querer a alguien no alcanza para retenerlo. Calipso termina ayudando a irse a quien quería que se quedara, y eso la vuelve más grande.",
         "fuente": "vinculo:hermes",
         "estado": "publicado"
@@ -6766,7 +6766,7 @@
       {
         "texto": "¿Qué héroe llegó náufrago a la isla de Calipso?",
         "opciones": [
-          "Odiseo",
+          "Ulises",
           "Jasón",
           "Perseo"
         ],
@@ -6782,7 +6782,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Quiénes ayudaron a que Odiseo retomara su camino desde la isla de Calipso?",
+        "texto": "¿Quiénes ayudaron a que Ulises retomara su camino desde la isla de Calipso?",
         "opciones": [
           "Los propios dioses",
           "Los Argonautas",
@@ -10386,7 +10386,7 @@
         "opciones": [
           "A Eneas",
           "A Orfeo",
-          "A Odiseo"
+          "A Ulises"
         ],
         "correcta": 0
       },
