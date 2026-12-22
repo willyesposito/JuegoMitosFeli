@@ -17,7 +17,9 @@ function seMuestra(cosa) {
 /* El capítulo publicado sale de la carta, que ya trae el texto de la dificultad
    de la partida. En borrador, del archivo del módulo. */
 function capituloParaLeer(personaje, capitulo) {
-  return personaje.capitulos.find(c => c.id === capitulo.id) || (seMuestra(capitulo) ? capitulo : null);
+  const publicado = personaje.capitulos.find(c => c.id === capitulo.id);
+  if (publicado || !seMuestra(capitulo)) return publicado || null;
+  return estado.dificultad === "dificil" && capitulo.dificil ? { ...capitulo, ...capitulo.dificil } : capitulo;
 }
 
 /* Reemplaza la partida por una de práctica que vive solo en memoria.

@@ -12,7 +12,7 @@
 /* Un equipo que ya se vio lento arranca sin los adornos que cuestan (ver Ritmo, en modulos/carta3d/motor.js). */
 try {
   const e = JSON.parse(localStorage.getItem("mitos-equipo"));
-  if (e?.liviano || e?.plano) document.documentElement.classList.add("equipo-lento");
+  if (e?.liviano) document.documentElement.classList.add("equipo-lento");
 } catch { /* sin memoria: arranca completo */ }
 
 /* En el HTML un ícono se escribe <i data-icono="volver"></i> y acá se dibuja. */

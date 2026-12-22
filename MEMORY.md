@@ -57,6 +57,11 @@
 
 ---
 
+* **Una constelación no regala cartas** (2026-12-22): el capítulo de una segunda carta que no se tiene queda guardado y se enciende al conseguirla.
+* **Modo Difícil bloqueado al crear perfil** (2026-12-22), hasta que Willy diga que está desarrollado. Los perfiles difíciles existentes no se tocan.
+
+---
+
 ## 4. Registro de nuevas normas
 
 > Formato: `* [AAAA-MM] Norma aprendida — contexto en el que surgió.`

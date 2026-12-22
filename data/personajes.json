@@ -358,7 +358,7 @@
     },
     "colorCarta": "#3E5C76",
     "icono": "atlas",
-    "tier": "plateado",
+    "tier": "normal",
     "capitulos": [
       {
         "id": "base",
@@ -1315,7 +1315,7 @@
     },
     "colorCarta": "#3D8FA8",
     "icono": "arcoiris",
-    "tier": "plateado",
+    "tier": "normal",
     "capitulos": [
       {
         "id": "base",
@@ -1394,7 +1394,7 @@
     },
     "colorCarta": "#C9A227",
     "icono": "trigo",
-    "tier": "plateado",
+    "tier": "normal",
     "capitulos": [
       {
         "id": "base",
@@ -3510,7 +3510,7 @@
     },
     "colorCarta": "#6B4A2E",
     "icono": "lanza",
-    "tier": "plateado",
+    "tier": "normal",
     "capitulos": [
       {
         "id": "base",
@@ -3963,7 +3963,7 @@
     },
     "colorCarta": "#5C8CA6",
     "icono": "brida",
-    "tier": "plateado",
+    "tier": "normal",
     "capitulos": [
       {
         "id": "base",
@@ -4995,7 +4995,7 @@
     },
     "colorCarta": "#2E6B7A",
     "icono": "ola",
-    "tier": "plateado",
+    "tier": "normal",
     "capitulos": [
       {
         "id": "base",
@@ -5084,7 +5084,7 @@
     },
     "colorCarta": "#7A8C9E",
     "icono": "esquis",
-    "tier": "plateado",
+    "tier": "normal",
     "capitulos": [
       {
         "id": "base",
@@ -5173,7 +5173,7 @@
     },
     "colorCarta": "#5C6B3D",
     "icono": "dragon",
-    "tier": "plateado",
+    "tier": "normal",
     "capitulos": [
       {
         "id": "base",
@@ -5574,7 +5574,7 @@
     },
     "colorCarta": "#3D5C4A",
     "icono": "pocion",
-    "tier": "plateado",
+    "tier": "normal",
     "capitulos": [
       {
         "id": "base",
@@ -5839,7 +5839,7 @@
     },
     "colorCarta": "#6B5C3D",
     "icono": "llave_acertijo",
-    "tier": "plateado",
+    "tier": "normal",
     "capitulos": [
       {
         "id": "base",
@@ -5919,7 +5919,7 @@
     },
     "colorCarta": "#B25E7E",
     "icono": "espejo",
-    "tier": "plateado",
+    "tier": "normal",
     "capitulos": [
       {
         "id": "base",
@@ -5998,7 +5998,7 @@
     },
     "colorCarta": "#5C3D5C",
     "icono": "vision",
-    "tier": "plateado",
+    "tier": "normal",
     "capitulos": [
       {
         "id": "base",
@@ -6079,7 +6079,7 @@
     },
     "colorCarta": "#4A6B5C",
     "icono": "vara_magica",
-    "tier": "plateado",
+    "tier": "normal",
     "capitulos": [
       {
         "id": "base",
@@ -6247,7 +6247,7 @@
     "colorCarta": "#6B4A4A",
     "icono": "cetro",
     "imagen": "imagenes/agamenon.jpg",
-    "tier": "plateado",
+    "tier": "normal",
     "capitulos": [
       {
         "id": "base",
@@ -7243,7 +7243,7 @@
     },
     "colorCarta": "#3C5A8A",
     "icono": "cazador",
-    "tier": "plateado",
+    "tier": "normal",
     "capitulos": [
       {
         "id": "base",
@@ -7887,7 +7887,7 @@
     "colorCarta": "#4A3B2A",
     "icono": "llave_acertijo",
     "imagen": "imagenes/anubis.jpg",
-    "tier": "plateado",
+    "tier": "normal",
     "capitulos": [
       {
         "id": "base",
@@ -8154,7 +8154,7 @@
     "colorCarta": "#A84850",
     "icono": "espejo",
     "imagen": "imagenes/hathor.jpg",
-    "tier": "plateado",
+    "tier": "normal",
     "capitulos": [
       {
         "id": "base",
@@ -8687,7 +8687,7 @@
     },
     "colorCarta": "#C0571F",
     "icono": "padre_hombros",
-    "tier": "plateado",
+    "tier": "normal",
     "capitulos": [
       {
         "id": "base",
@@ -8873,7 +8873,7 @@
     },
     "colorCarta": "#B8445F",
     "icono": "flor_narciso",
-    "tier": "plateado",
+    "tier": "normal",
     "capitulos": [
       {
         "id": "base",
@@ -8962,7 +8962,7 @@
         "texto": "Saraswati fue primero un río, y su nombre quiere decir aguas. Después se la conoció como la diosa de la palabra, la poesía y el saber. Un sabio llamado Yajnavalkya quería aprender unos himnos sagrados que nadie le había enseñado. Se los pidió al Sol, y el Sol le dijo que abriera la boca: la diosa de la palabra iba a entrar en él. Así fue, y el sabio sintió que ardía por dentro. Se metió en un arroyo, enojado, hasta que el calor pasó. Más tarde, ya en su casa, pensó en ella, y Saraswati apareció frente a él, adornada con todas las letras. Entonces las enseñanzas empezaron a aparecer solas en su mente, y él las pasó a cien alumnos.",
         "porque": "Para quienes contaban esto, saber no es solo memorizar: es que algo se enciende y ordena las ideas, y al principio puede costar. Por eso estudiantes y músicos la invocan antes de empezar.",
         "fuente": "descubrimiento",
-        "estado": "borrador"
+        "estado": "publicado"
       }
     ],
     "pistas_deduccion": [
@@ -9002,7 +9002,8 @@
         ],
         "correcta": 0
       }
-    ]
+    ],
+    "imagen": "imagenes/saraswati.jpg"
   },
   {
     "id": "brahma",
@@ -9471,7 +9472,7 @@
         "texto": "Tláloc era el dios de la lluvia, el trueno y el rayo. En su casa había un gran patio con cuatro recipientes, cada uno lleno de un agua distinta. Una de ellas era muy buena y hacía crecer los sembrados. Para repartirla, Tláloc tenía muchos ayudantes pequeños, con forma de enanos, que llevaban en una mano un cántaro y en la otra un palo. Cuando él los mandaba a regar, sacaban agua de los recipientes y la esparcían. Cuando tronaba, decían que estaban rompiendo los cántaros a golpes, y cuando caía un rayo, era que saltaba un pedazo de vasija.",
         "porque": "Para un pueblo que dependía de las lluvias, el clima no es azar: tiene dueño, reglas y distintos tipos de agua. La imagen explica hasta el ruido del trueno.",
         "fuente": "descubrimiento",
-        "estado": "borrador"
+        "estado": "publicado"
       },
       {
         "id": "tlalocan",
@@ -9479,7 +9480,7 @@
         "texto": "Tláloc tenía un reino propio, Tlalocan. No estaba perdido en las nubes: se lo imaginaban en unas alturas sombreadas y verdes, cerca de cumbres nevadas, donde la tierra seguía húmeda aunque abajo todo se secara. Allí abundaban el maíz tierno, los zapallos, las verduras y las frutas. No faltaba nada y siempre era verano. Sus ayudantes, los tlaloque, vivían allí y usaban el pelo largo como los sacerdotes. También iban a ese lugar las personas cuya muerte tenía que ver con el agua o con el rayo. Para quien había partido así, no había oscuridad sino un jardín que no se marchitaba.",
         "porque": "Muestra que el destino después de la vida no dependía solo de la conducta, sino de cómo se había partido. El agua que da la comida también recibe a los suyos.",
         "fuente": "vinculo:mictlantecuhtli",
-        "estado": "borrador"
+        "estado": "publicado"
       }
     ],
     "pistas_deduccion": [
@@ -9519,7 +9520,8 @@
         ],
         "correcta": 0
       }
-    ]
+    ],
+    "imagen": "imagenes/tlaloc.jpg"
   },
   {
     "id": "chalchiuhtlicue",
@@ -9543,7 +9545,7 @@
     },
     "colorCarta": "#2A9C9A",
     "icono": "vasija_agua",
-    "tier": "plateado",
+    "tier": "normal",
     "capitulos": [
       {
         "id": "base",
@@ -9624,7 +9626,7 @@
     },
     "colorCarta": "#7A5130",
     "icono": "lobo",
-    "tier": "plateado",
+    "tier": "normal",
     "capitulos": [
       {
         "id": "base",
@@ -9794,7 +9796,7 @@
         "texto": "Coyolxauhqui, cuyo nombre quiere decir la pintada con cascabeles, era hija de Coatlicue y tenía muchísimos hermanos. Cuando su madre quedó esperando otro hijo de manera misteriosa, ella lo sintió como una ofensa para la familia y convenció a sus hermanos de ir contra Coatlicue. Se armaron, se peinaron como guerreros y marcharon hacia la montaña con ella al frente. Pero en el momento en que llegaron nació Huitzilopochtli, ya preparado para defender a su madre, y la derrotó. La cabeza de Coyolxauhqui quedó sobre el cerro. Muchos la relacionan con la luna, que cada amanecer se apaga cuando sale el sol.",
         "porque": "El mito da a la luna una historia: brilla mientras el sol no está y se retira cuando él nace. Cada amanecer repite el combate del cerro.",
         "fuente": "descubrimiento",
-        "estado": "borrador"
+        "estado": "publicado"
       }
     ],
     "pistas_deduccion": [
@@ -9834,7 +9836,8 @@
         ],
         "correcta": 0
       }
-    ]
+    ],
+    "imagen": "imagenes/coyolxauhqui.jpg"
   },
   {
     "id": "xochiquetzal",
@@ -9981,5 +9984,261 @@
       }
     ],
     "imagen": "imagenes/conejo_luna.jpg"
+  },
+  {
+    "id": "sibila_cumas",
+    "nombre": "La Sibila de Cumas",
+    "mitologia": "romana",
+    "titulo": "La profetisa de la cueva",
+    "dones": [
+      "Profecías escritas en hojas",
+      "Rama de oro",
+      "Guía del mundo de abajo"
+    ],
+    "historia": "Cerca de Cumas, en la costa de Italia, había una cueva enorme abierta en la roca. Ahí vivía la Sibila, una mujer que podía decir lo que iba a pasar. Escribía sus versos en hojas de árbol, las ordenaba y las dejaba guardadas adentro. Mientras nadie entraba, el mensaje se quedaba quieto y se podía leer. Pero si alguien abría la puerta, entraba una brisa, las hojas volaban por toda la cueva y la Sibila no se molestaba en juntarlas. Muchos se iban sin respuesta. Por eso a Eneas le dieron un consejo antes de llegar: pedirle que no escribiera su futuro, que lo dijera con su propia voz.",
+    "porque": "Las hojas que se desordenan dicen que saber el futuro no alcanza: hay que saber preguntar y prestar atención. Una respuesta mal cuidada se convierte en un montón de palabras sueltas.",
+    "atributos": {
+      "fuerza": 2,
+      "astucia": 9,
+      "valentia": 8,
+      "magia": 10,
+      "liderazgo": 6,
+      "bondad": 7
+    },
+    "colorCarta": "#7C4A72",
+    "icono": "vision",
+    "tier": "dorado",
+    "capitulos": [
+      {
+        "id": "base",
+        "titulo": "La voz de la cueva",
+        "texto": "Cerca de Cumas, en la costa de Italia, había una cueva enorme abierta en la roca. Ahí vivía la Sibila, una mujer que podía decir lo que iba a pasar. Escribía sus versos en hojas de árbol, las ordenaba y las dejaba guardadas adentro. Mientras nadie entraba, el mensaje se quedaba quieto y se podía leer. Pero si alguien abría la puerta, entraba una brisa, las hojas volaban por toda la cueva y la Sibila no se molestaba en juntarlas. Muchos se iban sin respuesta. Por eso a Eneas le dieron un consejo antes de llegar: pedirle que no escribiera su futuro, que lo dijera con su propia voz.",
+        "porque": "Las hojas que se desordenan dicen que saber el futuro no alcanza: hay que saber preguntar y prestar atención. Una respuesta mal cuidada se convierte en un montón de palabras sueltas.",
+        "fuente": "descubrimiento",
+        "estado": "borrador"
+      },
+      {
+        "id": "rama_dorada",
+        "titulo": "La rama de oro",
+        "texto": "Eneas quería volver a ver a su padre, que ya había muerto. La Sibila le advirtió que bajar al mundo de abajo era fácil; lo difícil era volver. Para entrar y salir necesitaba una rama de oro escondida en un árbol, en lo más cerrado del bosque: era el regalo que pedía Proserpina, la reina de ese lugar. Si el destino lo llamaba, la rama se dejaría cortar; si no, ninguna fuerza podría arrancarla. Eneas la encontró y la Sibila lo guió por la oscuridad. Cuando Cerbero, el perro de tres cabezas, les cortó el paso, ella le tiró una torta que lo hizo dormir. Así llegaron hasta su padre.",
+        "porque": "La Sibila no pelea ni reemplaza a Eneas: sabe el camino, las condiciones y los peligros. El mito muestra que un buen guía no camina por vos, camina con vos.",
+        "fuente": "vinculo:eneas",
+        "estado": "borrador"
+      },
+      {
+        "id": "granos_de_polvo",
+        "titulo": "Tantos años como granos",
+        "texto": "Cuando la Sibila era joven, el dios Apolo se enamoró de ella y le ofreció cualquier cosa que quisiera. Ella señaló un montoncito de polvo y pidió vivir tantos años como granos tenía. Se olvidó de un detalle: pedir también ser joven todo ese tiempo. Apolo podía darle eso, pero solo si ella aceptaba su amor, y ella dijo que no. Los años empezaron a pasar. Cuando conoció a Eneas llevaba siete siglos de vida y todavía le faltaban trescientos. Contaba que de a poco se iba a hacer cada vez más pequeña, hasta que nadie la reconociera al verla. Pero le iba a quedar algo: la voz.",
+        "porque": "Es un cuento sobre pedir deseos con cuidado: la cantidad no es lo mismo que la calidad. Y también sobre lo que queda de alguien que sabe mucho: aun cuando no se lo ve, se lo escucha.",
+        "fuente": "vinculo:apolo",
+        "estado": "borrador"
+      }
+    ],
+    "pistas_deduccion": [
+      "Su historia se escucha en una cueva junto al mar, donde las palabras pueden salir volando.",
+      "Tiene 10 en magia, 9 en astucia, 8 en valentía, 7 en bondad, 6 en liderazgo y 2 en fuerza.",
+      "Pidió vivir tantos años como granos de polvo y guió a un héroe hasta su padre."
+    ],
+    "pistas_historia": [
+      "Escribe el futuro en hojas que el viento puede desordenar.",
+      "Conoce el camino de ida y de vuelta al mundo de los muertos."
+    ],
+    "preguntas": [
+      {
+        "texto": "¿Dónde escribía sus profecías?",
+        "opciones": [
+          "En hojas de árbol",
+          "En tablas de piedra",
+          "En velas de barco"
+        ],
+        "correcta": 0
+      },
+      {
+        "texto": "¿A quién guió por el mundo de abajo?",
+        "opciones": [
+          "A Eneas",
+          "A Orfeo",
+          "A Odiseo"
+        ],
+        "correcta": 0
+      },
+      {
+        "texto": "¿Qué le pidió al dios que la quería?",
+        "opciones": [
+          "Muchísimos años de vida",
+          "Una corona de reina",
+          "Alas para volar"
+        ],
+        "correcta": 0
+      }
+    ]
+  },
+  {
+    "id": "camila",
+    "nombre": "Camila",
+    "mitologia": "romana",
+    "titulo": "La guerrera que corre sobre el trigo",
+    "dones": [
+      "Lanza de mirto",
+      "Arco y carcaj",
+      "Velocidad del viento"
+    ],
+    "historia": "Metabo era un rey al que su pueblo echó por gobernar con dureza. Escapó llevando en brazos a su hija, todavía bebé, con los enemigos pisándole los talones. De pronto se topó con un río crecido por las lluvias. Podía cruzarlo nadando, pero no con la nena encima. Entonces la envolvió en corteza suave, la ató a su lanza y le pidió a la diosa Diana que la cuidara: si la salvaba, sería suya. Arrojó la lanza con toda su fuerza y la bebé pasó volando sobre el agua. Él se tiró al río, llegó a la otra orilla y encontró la lanza clavada en el pasto, con su hija sana. La llamó Camila.",
+    "porque": "Camila empieza su vida cruzando un río por el aire, sostenida por un arma y por una promesa. El mito anuncia desde el principio cómo va a ser: veloz, valiente y dedicada a Diana.",
+    "atributos": {
+      "fuerza": 7,
+      "astucia": 7,
+      "valentia": 10,
+      "magia": 4,
+      "liderazgo": 9,
+      "bondad": 7
+    },
+    "colorCarta": "#8A3B5C",
+    "icono": "lanza",
+    "tier": "plateado",
+    "capitulos": [
+      {
+        "id": "base",
+        "titulo": "La nena de la lanza",
+        "texto": "Metabo era un rey al que su pueblo echó por gobernar con dureza. Escapó llevando en brazos a su hija, todavía bebé, con los enemigos pisándole los talones. De pronto se topó con un río crecido por las lluvias. Podía cruzarlo nadando, pero no con la nena encima. Entonces la envolvió en corteza suave, la ató a su lanza y le pidió a la diosa Diana que la cuidara: si la salvaba, sería suya. Arrojó la lanza con toda su fuerza y la bebé pasó volando sobre el agua. Él se tiró al río, llegó a la otra orilla y encontró la lanza clavada en el pasto, con su hija sana. La llamó Camila.",
+        "porque": "Camila empieza su vida cruzando un río por el aire, sostenida por un arma y por una promesa. El mito anuncia desde el principio cómo va a ser: veloz, valiente y dedicada a Diana.",
+        "fuente": "descubrimiento",
+        "estado": "borrador"
+      },
+      {
+        "id": "hija_del_bosque",
+        "titulo": "La cazadora de Diana",
+        "texto": "Camila creció en los montes, lejos de las ciudades. Su padre le enseñó a usar la jabalina, el arco y la honda, y de chica ya cazaba aves. No aprendió a hilar lana como se esperaba de las muchachas: aprendió a correr. Era tan veloz que, dicen, podía pasar por encima de un campo de trigo sin doblar las espigas, o cruzar el mar sin mojarse los pies. Muchas familias la querían como esposa para sus hijos, pero ella eligió quedarse libre y fiel a Diana, la diosa de la caza, que la quería más que a nadie de su grupo y la llamaba su preferida.",
+        "porque": "La velocidad imposible de Camila es la forma poética de decir que nadie podía encasillarla. Elige su propia vida, y el mito la admira por eso.",
+        "fuente": "vinculo:artemisa",
+        "estado": "borrador"
+      },
+      {
+        "id": "la_guerra",
+        "titulo": "La capitana de los volscos",
+        "texto": "Cuando Eneas llegó a Italia, no todos lo recibieron bien, y hubo guerra. Camila se presentó al frente de su propia caballería, con sus compañeras Larina, Tula y Tarpeya a su lado. La gente salía de las casas para verla pasar, con su manto púrpura. En la batalla fue la más valiente de su bando. Un guerrero llamado Arruns no se animó a enfrentarla de frente: la siguió a escondidas, esperó a que estuviera distraída y la hirió desde lejos. Antes de caer, Camila pensó en los suyos y mandó un último mensaje para que alguien defendiera la ciudad. Diana hizo que la recordaran con honor.",
+        "porque": "Camila pelea contra el bando de Eneas, y aun así el poema la admira y la llora. Los romanos podían reconocer grandeza en quien estaba del otro lado.",
+        "fuente": "vinculo:eneas",
+        "estado": "borrador"
+      }
+    ],
+    "pistas_deduccion": [
+      "Su historia empieza con un padre que huye y un río que no se puede cruzar.",
+      "Tiene 10 en valentía, 9 en liderazgo, 7 en fuerza, astucia y bondad, y 4 en magia.",
+      "Cruzó un río atada a una lanza y después comandó una caballería."
+    ],
+    "pistas_historia": [
+      "De bebé voló por encima de un río crecido.",
+      "Corre tan liviano que podría pasar sobre el trigo sin doblarlo."
+    ],
+    "preguntas": [
+      {
+        "texto": "¿Qué usó su padre para pasarla sobre el río?",
+        "opciones": [
+          "Su lanza",
+          "Su escudo",
+          "Su capa"
+        ],
+        "correcta": 0
+      },
+      {
+        "texto": "¿A qué diosa la consagró?",
+        "opciones": [
+          "A Diana",
+          "A Juno",
+          "A Venus"
+        ],
+        "correcta": 0
+      },
+      {
+        "texto": "¿Qué la distingue entre todos?",
+        "opciones": [
+          "Su velocidad",
+          "Su canto",
+          "Su paciencia"
+        ],
+        "correcta": 0
+      }
+    ]
+  },
+  {
+    "id": "numa",
+    "nombre": "Numa Pompilio",
+    "mitologia": "romana",
+    "titulo": "El rey que prefirió la paz",
+    "dones": [
+      "Bastón del augur",
+      "Calendario de doce meses",
+      "Consejo de la ninfa Egeria"
+    ],
+    "historia": "Después de Rómulo, Roma necesitaba un rey. Eligieron a Numa Pompilio, un hombre de otra ciudad famoso por ser justo y sabio. Antes de aceptar, Numa pidió que les preguntaran a los dioses: un sacerdote le apoyó la mano en la cabeza, miró el cielo y esperó las señales, hasta que llegaron. Numa encontró una ciudad acostumbrada a la guerra y quiso enseñarle a vivir de otra manera. Iba solo a un bosque donde brotaba una fuente, y contaba que ahí conversaba de noche con la ninfa Egeria, que le aconsejaba qué fiestas y reglas establecer. Mientras reinó, Roma estuvo en paz.",
+    "porque": "Los romanos tenían un fundador guerrero y le pusieron al lado, como sucesor, un rey pacífico. Así contaban que una ciudad no se hace solo con fuerza: también con leyes, calma y costumbres compartidas.",
+    "atributos": {
+      "fuerza": 3,
+      "astucia": 9,
+      "valentia": 6,
+      "magia": 6,
+      "liderazgo": 9,
+      "bondad": 9
+    },
+    "colorCarta": "#5E6B45",
+    "icono": "reloj_arena",
+    "tier": "normal",
+    "capitulos": [
+      {
+        "id": "base",
+        "titulo": "Un rey que no quería pelear",
+        "texto": "Después de Rómulo, Roma necesitaba un rey. Eligieron a Numa Pompilio, un hombre de otra ciudad famoso por ser justo y sabio. Antes de aceptar, Numa pidió que les preguntaran a los dioses: un sacerdote le apoyó la mano en la cabeza, miró el cielo y esperó las señales, hasta que llegaron. Numa encontró una ciudad acostumbrada a la guerra y quiso enseñarle a vivir de otra manera. Iba solo a un bosque donde brotaba una fuente, y contaba que ahí conversaba de noche con la ninfa Egeria, que le aconsejaba qué fiestas y reglas establecer. Mientras reinó, Roma estuvo en paz.",
+        "porque": "Los romanos tenían un fundador guerrero y le pusieron al lado, como sucesor, un rey pacífico. Así contaban que una ciudad no se hace solo con fuerza: también con leyes, calma y costumbres compartidas.",
+        "fuente": "descubrimiento",
+        "estado": "borrador"
+      },
+      {
+        "id": "puertas_cerradas",
+        "titulo": "Las puertas de la guerra",
+        "texto": "Rómulo le había dado a Roma murallas y soldados. Numa quiso darle tiempo para otras cosas. Levantó un templo para Jano, el dios de dos caras, con una regla muy clara: si las puertas estaban abiertas, la ciudad estaba en guerra; si estaban cerradas, había paz. Numa hizo acuerdos con los pueblos vecinos y las cerró. También ordenó el año. Lo dividió en doce meses siguiendo a la luna, agregó días cada tanto para que no se desacomodara con el sol, y marcó qué días eran para trabajar y cuáles para celebrar. Después de él, esas puertas casi nunca volvieron a estar cerradas.",
+        "porque": "Unas puertas que se abren o se cierran hacen visible algo que no se puede tocar: la paz. Y ordenar el calendario es ordenar la vida de todos, para que la ciudad tenga un ritmo común.",
+        "fuente": "vinculo:romulo_remo",
+        "estado": "borrador"
+      }
+    ],
+    "pistas_deduccion": [
+      "Su historia empieza cuando una ciudad nueva se queda sin quien la gobierne.",
+      "Tiene 9 en astucia, liderazgo y bondad, 6 en valentía y magia, y 3 en fuerza.",
+      "Ordenó el año en doce meses y cerró las puertas que anunciaban la guerra."
+    ],
+    "pistas_historia": [
+      "Gobernó sin hacer ninguna guerra.",
+      "Una ninfa le daba consejos junto a una fuente."
+    ],
+    "preguntas": [
+      {
+        "texto": "¿De quién recibía consejos?",
+        "opciones": [
+          "De la ninfa Egeria",
+          "De la Sibila de Cumas",
+          "De la diosa Diana"
+        ],
+        "correcta": 0
+      },
+      {
+        "texto": "¿Qué consiguió durante su reinado?",
+        "opciones": [
+          "Que hubiera paz",
+          "Que creciera el ejército",
+          "Que se construyera una flota"
+        ],
+        "correcta": 0
+      },
+      {
+        "texto": "¿En cuántos meses dividió el año?",
+        "opciones": [
+          "En doce",
+          "En diez",
+          "En quince"
+        ],
+        "correcta": 0
+      }
+    ]
   }
 ]

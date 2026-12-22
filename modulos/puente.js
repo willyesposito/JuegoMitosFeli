@@ -294,6 +294,7 @@ function empezarDia(d) {
   cerrarHoja($p("hoja"));
   piedras = []; escollos = []; base = [];
   juego = JUEGOS_DEL_PUENTE[hoy().tipo] || null;
+  $p("mar").classList.toggle("costa", !!juego?.costa);
   if (juego) juego.armar(); else armarEncastre();
   $p("ayuda").disabled = false;
   $p("ayuda").classList.toggle("oculto", !!juego);

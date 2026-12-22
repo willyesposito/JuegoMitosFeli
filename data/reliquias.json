@@ -236,5 +236,353 @@
       "fuente": "reliquia:piel_leon",
       "estado": "publicado"
     }
+  },
+  {
+    "id": "ojo_horus",
+    "nombre": "El Ojo de Horus",
+    "que": "El ojo que volvió a estar entero",
+    "personaje": "horus",
+    "condicion": "mapa:batallas_horus",
+    "enigma": "Se rompió y se curó, y por eso protege. Su nombre quiere decir «el que está sano otra vez».",
+    "estado": "borrador",
+    "capitulo": {
+      "id": "reliquia_ojo",
+      "titulo": "El ojo que se curó",
+      "texto": "Los ojos de Horus eran azules como el mar en verano, y en ellos se podía ver el futuro. Un día Ra le pidió que lo dejara mirar. Mientras miraba, pasó por ahí un cerdo negro, enorme. «¡Fijate qué animal!», dijo Ra, y Horus se distrajo un instante.\n\nEl cerdo era Set disfrazado. Le lanzó un golpe de fuego a los ojos y desapareció.\n\nHorus gritó de dolor y de furia. Pero el ojo no se perdió: Thot, el dios sabio, lo curó y lo dejó entero. Desde entonces los egipcios lo llamaron udyat, que quiere decir «el que está sano otra vez», y lo llevaban colgado para que los cuidara.",
+      "porque": "Podrían haber elegido como amuleto un ojo que nunca se hubiera lastimado. Eligieron este, porque sabía curarse. Los egipcios creían que esa fuerza para volver a estar bien se le pasaba a quien lo llevaba puesto.",
+      "fuente": "reliquia:ojo_horus",
+      "estado": "borrador",
+      "dificil": {
+        "texto": "Decían que mirar los ojos azules de Horus era como mirar el mar en verano, y que en el fondo se veía lo que iba a pasar. Dioses y personas lo buscaban para saber. Un día fue el mismo Ra el que le pidió: «Dejame mirar en tus ojos lo que viene».\n\nSet se había enterado de esa cita. Tomó la forma de un cerdo negro, del color de una nube de tormenta, con los colmillos largos, y pasó caminando cerca. Ra no lo reconoció. «Mirá ese cerdo», le dijo a Horus, «nunca vi uno tan grande ni tan feroz». Horus miró. Tampoco lo reconoció: pensó que era un jabalí salvaje de los pantanos del norte. Estaba desprevenido, y Set le lanzó un golpe de fuego a los ojos. Cuando Horus gritó quién era, el cerdo ya no estaba.\n\nEl ojo lastimado no quedó así. Thot, el dios de la escritura y la medicina, lo curó y lo devolvió entero. Cuando Horus volvió a ver, dice el relato, se puso tan contento que la tierra floreció y se borraron las nubes. Al ojo sano lo llamaron udyat, «el que está sano otra vez».",
+        "porque": "Hay amuletos con esta forma en museos de todo el mundo, chiquitos, de cerámica azul, de oro, de piedra. Lo que protege no es un ojo perfecto, es uno que se rompió y se arregló. Los egipcios pensaban que esa fuerza pasaba a quien lo llevaba. Y el cuento deja otra pista: Set no ganó por ser más fuerte, ganó un instante porque los otros dos estaban mirando para otro lado."
+      },
+      "pregunta": {
+        "texto": "¿De qué se disfrazó Set para acercarse a Horus?",
+        "opciones": [
+          "De cerdo negro",
+          "De nube de tormenta",
+          "De pájaro de los pantanos"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sistro",
+    "nombre": "El sistro",
+    "que": "El sonajero de Bastet",
+    "personaje": "bastet",
+    "condicion": "balanza:mentira",
+    "enigma": "Es un instrumento, pero nadie toca una canción con él. Se sacude para que nada se quede dormido.",
+    "estado": "borrador",
+    "capitulo": {
+      "id": "reliquia_sistro",
+      "titulo": "El sonajero que espanta tormentas",
+      "texto": "En las fiestas de Egipto sonaba un instrumento que no se soplaba ni tenía cuerdas: el sistro. Era un arco de metal con varillas atravesadas. Al sacudirlo, las varillas chocaban y hacían un sonido como de lluvia fina.\n\nEl griego Plutarco averiguó para qué servía. Le contaron que el ruido espantaba a Set, el dios de las tormentas. Y le explicaron otra cosa: todo en el mundo tiene que moverse. Cuando algo empieza a quedarse dormido, hay que sacudirlo para que despierte.\n\nArriba del arco, mirando a todos, había una gata con cara de persona.",
+      "porque": "Plutarco dice que la gata representaba a la luna, porque sus pupilas se agrandan y se achican, como la luna cuando crece y mengua. Y Bastet, la diosa gata, tenía en su ciudad una de las fiestas más ruidosas de Egipto. En los barcos que iban para allá las mujeres hacían sonar sus sonajas todo el viaje.",
+      "fuente": "reliquia:sistro",
+      "estado": "borrador",
+      "dificil": {
+        "texto": "No se sopla, no tiene cuerdas y no sirve para tocar una canción. El sistro es un arco de metal con un mango y cuatro varillas flojas. Se sacude, y las varillas chocan contra el arco con un sonido finito, como de lluvia sobre metal.\n\nEl griego Plutarco quiso saber por qué los egipcios lo usaban en los templos, y anotó lo que le explicaron. Primero, que el ruido espantaba a Set, el dios de las tormentas y del desorden. Después, algo más profundo: que todas las cosas necesitan que las sacudan. Nada tiene que quedarse quieto para siempre, y cuando el mundo empieza a adormecerse hay que despertarlo. Las cuatro varillas eran los cuatro elementos, fuego, tierra, agua y aire, que se mueven sin parar debajo de la luna.\n\nTambién describió los adornos. Abajo de las varillas había dos caras, la de Isis de un lado y la de Neftis del otro: una por lo que nace y otra por lo que termina. Y arriba de todo, en la parte más alta, una gata con cara de persona.",
+        "porque": "¿Por qué una gata? Plutarco dice que era por la luna: sus pupilas se ensanchan y se achican, igual que la luna crece y mengua, y además anda de noche. Agrega que se decía que una gata tenía primero un gatito, después dos, después tres, hasta siete, veintiocho en total, como los días de la luna. Enseguida aclara que eso le suena a cuento. Es un buen modelo de cómo escuchar una historia: anotarla entera, disfrutarla y decir qué parte no te creés."
+      },
+      "pregunta": {
+        "texto": "¿Qué opinó Plutarco de la gata que tenía veintiocho gatitos?",
+        "opciones": [
+          "Que le sonaba a cuento",
+          "Que era la prueba de que la luna vivía en Egipto",
+          "Que por eso el sistro tenía cuatro varillas"
+        ]
+      }
+    }
+  },
+  {
+    "id": "barca_ra",
+    "nombre": "La barca de Ra",
+    "que": "La barca de los Millones de Años",
+    "personaje": "ra",
+    "condicion": "ordena:escorpiones_isis",
+    "enigma": "Cruza el cielo todos los días y nunca se atrasa. Una sola vez se detuvo, y fue por un chico.",
+    "estado": "borrador",
+    "capitulo": {
+      "id": "reliquia_barca",
+      "titulo": "El día que se detuvo el sol",
+      "texto": "Ra cruzaba el cielo en una barca con remeros. La llamaban la Barca de los Millones de Años, porque nunca paraba.\n\nUn día, en los pantanos, un escorpión picó al pequeño Horus. Su mamá, Isis, lo encontró sin respirar. Sabía muchísima magia, pero esa vez no le alcanzaba, y gritó hacia el cielo con todas sus fuerzas. Los remeros la oyeron y soltaron los remos. El sol se quedó quieto.\n\nDe la barca bajó Thot, con las palabras más poderosas que existían. «No tengas miedo», le dijo a Isis. «Vine del cielo a curar a tu hijo.» Habló, el veneno salió y Horus volvió a respirar. Recién entonces los remeros agarraron los remos, y el día siguió.",
+      "porque": "Los egipcios contaban el tiempo mirando el sol, así que detener la barca era detener todo. El cuento dice que la vida de un solo chico valía eso. Cerca de la gran pirámide de Keops se encontró una barca de verdad, de cedro, enterrada hace más de cuatro mil años.",
+      "fuente": "reliquia:barca_ra",
+      "estado": "borrador",
+      "dificil": {
+        "texto": "La Barca de los Millones de Años tenía remeros que eran dioses, y llevaba el disco del sol de una punta a la otra del cielo. Tenía que llegar siempre, porque de eso dependía que hubiera un día después de otro.\n\nUna vez se detuvo. En los pantanos donde Isis escondía a su hijo Horus, un escorpión mandado por Set lo picó. Cuando ella volvió, el chico no respiraba. Entonces su hermana Neftis y la diosa escorpión, Serket, le dieron una idea: pedile al cielo que los marineros de Ra dejen de remar, porque la barca no puede seguir mientras Horus esté así.\n\nIsis gritó. Su voz llegó hasta la barca, y el disco del sol se quedó quieto. Bajó Thot, cargado de palabras de poder, a decirle que todo iba a salir bien. Ella le contestó, enojada, que de qué servían tantas palabras si llegaban tarde. Thot no se ofendió. «Vine del cielo a curar al chico para su mamá», dijo, y pronunció el conjuro. El veneno salió, Horus respiró, y Thot volvió a subir. Los dioses retomaron los remos y el día siguió su camino.",
+        "porque": "Este relato está grabado en una piedra mágica, la estela de Metternich. Tiene lógica: servía para curar picaduras, y qué mejor que contar la vez que funcionó con un dios. También existieron barcas de verdad. En 1954, al lado de la gran pirámide, se encontró la del rey Keops, desarmada en más de mil doscientas piezas. Mide más de cuarenta metros. Muchos piensan que era para viajar con el sol, pero nadie lo sabe con seguridad."
+      },
+      "pregunta": {
+        "texto": "¿Por qué se quedó quieto el sol?",
+        "opciones": [
+          "Porque los remeros escucharon el grito de Isis",
+          "Porque la barca chocó contra un escorpión gigante",
+          "Porque Set le había robado los remos a Ra"
+        ]
+      }
+    }
+  },
+  {
+    "id": "nudo_isis",
+    "nombre": "El nudo de Isis",
+    "que": "El lazo rojo que protege",
+    "personaje": "isis",
+    "condicion": "mapa:busqueda_isis",
+    "enigma": "Se parece a la cruz de la vida, pero con los brazos bajos. No está atado para sujetar: está atado para cuidar.",
+    "estado": "borrador",
+    "capitulo": {
+      "id": "reliquia_nudo",
+      "titulo": "Un nudo para cuidar",
+      "texto": "El nudo de Isis se llama tyet. Es una tira de tela atada con una vuelta arriba y las puntas colgando a los costados. Se parece mucho al anj, el signo de la vida, solo que con los brazos hacia abajo, como quien descansa.\n\nLos egipcios lo tallaban en piedra roja, del tamaño de un dedo, y lo ponían en el cuello de quien empezaba el viaje al otro mundo. Había un conjuro para eso en el Libro de los Muertos. Decía que el poder de Isis iba a cuidar ese cuerpo, y que iba a alejar a cualquiera que quisiera hacerle daño.\n\nEra lo que Isis había hecho con Osiris: buscarlo, juntarlo y no dejarlo solo.",
+      "porque": "Un nudo une dos cosas que estaban sueltas, y eso es lo que hace Isis en casi todos sus mitos: junta, ata, repara. No necesita una espada. Su símbolo es algo que cualquiera sabe hacer con una tira de tela.",
+      "fuente": "reliquia:nudo_isis",
+      "estado": "borrador",
+      "dificil": {
+        "texto": "Hay reliquias de oro, reliquias que hacen temblar el suelo, y está esta, que es un nudo. Se llama tyet. Imaginate una tira de tela atada con una vuelta arriba, una faja en el medio y las puntas colgando. Se parece al anj, el signo egipcio de la vida, pero con los brazos caídos a los costados. Hasta el significado se parecía: vida, bienestar.\n\nSe tallaba en piedra roja, casi siempre jaspe o cornalina, y a veces en vidrio rojo. También había nudos verdes, porque el verde era el color de lo que vuelve a brotar. El Libro de los Muertos le dedica un conjuro entero, el 156. Manda poner un nudo de jaspe rojo en el cuello de la momia, y promete dos cosas: que el poder de Isis va a proteger ese cuerpo, y que va a echar a quien quiera lastimarlo.\n\nEl que emprendía el viaje no iba solo. Llevaba atado al cuello lo que Isis había hecho por Osiris cuando recorrió todo Egipto para encontrarlo: buscar, juntar, cuidar.",
+        "porque": "No se sabe con certeza qué mostraba el nudo al principio. Los estudiosos creen que era una tela atada, y ahí se terminan las seguridades. Pero es fácil ver por qué quedó unido a Isis. Un nudo no agrega nada nuevo: une lo que ya estaba. Eso es lo que hace ella, que gana sus batallas buscando, juntando y sin soltar. Los egipcios podían elegir cualquier cosa para llevar al viaje más largo, y muchos eligieron que alguien los cuidara."
+      },
+      "pregunta": {
+        "texto": "¿Dónde mandaba poner el nudo el Libro de los Muertos?",
+        "opciones": [
+          "En el cuello de la momia",
+          "En la puerta del palacio de Osiris",
+          "En la proa de la barca que cruzaba el Nilo"
+        ]
+      }
+    }
+  },
+  {
+    "id": "anillo_rama",
+    "nombre": "El anillo de Rama",
+    "que": "El anillo que cruzó el mar",
+    "personaje": "rama",
+    "condicion": "puente:dia5",
+    "enigma": "Es chiquito y tiene un nombre grabado. Cruzó un océano para decir una sola cosa: podés confiar.",
+    "estado": "borrador",
+    "capitulo": {
+      "id": "reliquia_anillo",
+      "titulo": "La prueba de que era amigo",
+      "texto": "Antes de que los exploradores salieran a buscar a Sita, Rama llamó aparte a Hanuman. Se sacó el anillo de oro que tenía su nombre grabado y se lo dio. «Cuando ella lo vea», le dijo, «no te va a tener miedo».\n\nHanuman cruzó el mar de un salto y encontró a Sita en un jardín de Lanka, prisionera. Pero ella ya había caído en una trampa por confiar en un disfraz. ¿Cómo iba a creerle a un mono desconocido?\n\nÉl le mostró el anillo. Sita lo sostuvo y lloró de alegría: era como tocar la mano de quien se lo mandaba. A cambio, le dio a Hanuman una joya que Rama iba a reconocer.",
+      "porque": "El anillo no tiene ningún poder mágico. Lo que hace es más difícil: lograr que alguien asustado vuelva a confiar. Cuando no existían los teléfonos ni las fotos, un objeto que los dos conocían era la forma de probar que un mensaje era verdadero.",
+      "fuente": "reliquia:anillo_rama",
+      "estado": "borrador",
+      "dificil": {
+        "texto": "El rey de los monos mandó exploradores a los cuatro rumbos para encontrar a Sita. A todos les dio instrucciones, pero Rama apostó por uno solo. Llamó a Hanuman y le entregó su anillo de oro, con su nombre grabado. «Mi esposa lo va a ver», le dijo, «y no va a tener miedo de un mensajero mío».\n\nHanuman saltó el mar, entró de noche a Lanka y la encontró en un jardín, rodeada de guardianas. Hablarle era peligroso, y no solo por las guardias. A Sita se la había llevado alguien disfrazado de ermitaño, así que desconfiaba: podía ser Ravana, con otra cara. Hanuman le contó la historia de Rama con todos los detalles, y al final le tendió el anillo.\n\nSita lo agarró y se le llenaron los ojos de lágrimas, pero de alegría. Le pareció que tocaba la mano de quien se lo mandaba. Lo llamó valiente, sabio y fiel. Y antes de que se fuera hizo lo mismo que Rama: le dio una joya para llevar de vuelta y le contó un recuerdo que solo ellos dos conocían. «Yo voy a mirar el anillo», dijo, «y me va a doler menos».",
+        "porque": "El anillo es una contraseña. Rama y Sita están separados por un océano, y necesitan estar seguros de que el mensaje es verdadero. Por eso se mandan algo que nadie más podría tener, y ella agrega algo que nadie más podría saber. Fijate además a quién eligió Rama: no al más grande del ejército, sino al que podía lograr que alguien asustado le creyera."
+      },
+      "pregunta": {
+        "texto": "¿Por qué a Sita le costaba confiar en un desconocido?",
+        "opciones": [
+          "Porque ya la habían engañado con un disfraz",
+          "Porque los monos eran enemigos de su familia",
+          "Porque Rama le había pedido que no hablara con nadie"
+        ]
+      }
+    }
+  },
+  {
+    "id": "disco_vishnu",
+    "nombre": "El Sudarshana",
+    "que": "El disco de Vishnu",
+    "personaje": "vishnu",
+    "condicion": "puente:dia1",
+    "enigma": "Gira, brilla y aparece apenas su dueño piensa en él. Por su culpa, cada tanto alguien intenta comerse el sol.",
+    "estado": "borrador",
+    "capitulo": {
+      "id": "reliquia_disco",
+      "titulo": "El que quiso colarse en la fila",
+      "texto": "El néctar de la inmortalidad ya había salido del océano, y los dioses lo estaban tomando de a uno. Entre ellos se coló Rahu, un demonio disfrazado de dios. Agarró la copa y empezó a tomar.\n\nEl sol y la luna, que ven todo desde arriba, lo reconocieron y avisaron. Vishnu no discutió: lanzó su disco, el Sudarshana, que gira y brilla como el fuego. Cortó a Rahu en dos, justo cuando el néctar le llegaba a la garganta.\n\nPor eso la cabeza se volvió inmortal y el resto no. La cabeza subió al cielo, furiosa con los dos que la habían delatado. Desde ese día persigue al sol y a la luna, y cada tanto alcanza a uno y se lo traga.",
+      "porque": "Así explicaban los eclipses en la India. El sol se oscurece porque Rahu se lo tragó, y vuelve a aparecer enseguida, porque es una cabeza sin cuerpo y no tiene dónde guardarlo. El mito acierta en algo: los eclipses siempre se terminan.",
+      "fuente": "reliquia:disco_vishnu",
+      "estado": "borrador",
+      "dificil": {
+        "texto": "El Sudarshana es un disco de fuego con el borde afilado. No hace falta ir a buscarlo: el Mahabharata cuenta que en plena batalla Vishnu se acordó de él y el disco bajó del cielo, tan rápido como el pensamiento.\n\nPero su golpe más famoso no fue en una guerra, fue en una fiesta. El océano de leche había dado por fin el néctar de la inmortalidad, y los dioses lo bebían con apuro. Entre ellos había uno que no era: Rahu, un demonio que se había disfrazado de dios y se había metido entre los demás. Tomó. El sol y la luna lo reconocieron y dieron la voz de alarma. El néctar apenas le había llegado a la garganta cuando el disco de Vishnu lo cortó en dos.\n\nLo que había tocado el néctar no podía morir. Así que la cabeza de Rahu, enorme como la cima de una montaña, subió al cielo a los gritos, y el cuerpo cayó y sacudió la tierra. Desde entonces hay una pelea muy vieja entre esa cabeza y los dos que la delataron. Cada vez que alcanza al sol o a la luna, se los traga.",
+        "porque": "Es una explicación de los eclipses, y está muy bien pensada. ¿Por qué se oscurecen justo el sol y la luna? Porque fueron ellos los que avisaron. ¿Por qué vuelven a aparecer? Porque a una cabeza sin cuerpo lo que traga se le escapa. Los astrónomos de la India llegaron a calcular los eclipses con números, y siguieron usando el nombre de Rahu para el punto del cielo donde ocurren. El cuento y la cuenta convivieron."
+      },
+      "pregunta": {
+        "texto": "¿Por qué la cabeza de Rahu siguió viva y el cuerpo no?",
+        "opciones": [
+          "Porque el néctar solo había llegado hasta la garganta",
+          "Porque el sol y la luna le tuvieron lástima",
+          "Porque Vishnu frenó el disco antes de tiempo"
+        ]
+      }
+    }
+  },
+  {
+    "id": "tridente_shiva",
+    "nombre": "El tridente de Shiva",
+    "que": "El tridente hecho de sol",
+    "personaje": "shiva",
+    "condicion": "puente:dia2",
+    "enigma": "Lo hicieron con lo que le sobraba al sol. Sus hermanos son un disco y una lanza.",
+    "estado": "borrador",
+    "capitulo": {
+      "id": "reliquia_tridente_shiva",
+      "titulo": "Las virutas del sol",
+      "texto": "El sol brillaba tanto que ni su esposa, Sanjna, aguantaba estar cerca. Un día se fue al bosque a descansar y dejó en su lugar a una sombra igual a ella. El sol tardó en darse cuenta. Cuando la encontró y volvieron juntos, había que resolver el problema.\n\nViswakarman, el artesano de los dioses, tuvo una idea: puso al sol en su torno, como quien pule una pieza de madera, y le fue sacando una parte del brillo.\n\nLas virutas cayeron a la tierra, encendidas. No las tiró. Con ellas hizo el disco de Vishnu, la lanza de Karttikeya y el tridente de Shiva.",
+      "porque": "El mito explica dos cosas a la vez: por qué podemos vivir cerca del sol sin quemarnos, y por qué las armas de los dioses brillan. Y muestra a un buen artesano, de los que no desperdician nada. Lo que era demasiado para uno alcanzó para todos.",
+      "fuente": "reliquia:tridente_shiva",
+      "estado": "borrador",
+      "dificil": {
+        "texto": "Sanjna estaba casada con el sol, y no era fácil. Lo quería, pero él ardía tanto que no podía estar a su lado. Entonces hizo a escondidas una copia de sí misma, Chaya, que quiere decir sombra, la dejó en la casa y se fue al bosque a vivir tranquila. Pasó mucho tiempo hasta que la sombra se enojó, habló de más y el sol entendió que esa no era su esposa. La buscó con la mente, la vio muy lejos y fue a traerla de vuelta.\n\nVolvieron juntos, pero el problema seguía ahí. Lo resolvió Viswakarman, el artesano de los dioses. Subió al sol a su torno, la máquina de hacer girar y pulir, y le fue limando el brillo. Una parte no se la pudo sacar. El resto cayó a la tierra en virutas encendidas.\n\nCon esas virutas de sol Viswakarman fabricó las armas de los dioses: el disco de Vishnu, la lanza de Karttikeya, el arma del dios de las riquezas y el tridente de Shiva.",
+        "porque": "En un tridente hay lugar para muchas ideas, y en la India le dieron varias explicaciones a sus tres puntas. Esta historia no habla de las puntas, habla del material. Las armas más poderosas no salieron de una mina sino de un exceso: lo que lastimaba de cerca, repartido y con otra forma, sirvió para proteger. Y todo empezó porque alguien se animó a decir, aunque fuera yéndose, que tanto brillo le hacía mal."
+      },
+      "pregunta": {
+        "texto": "¿Con qué fabricó el artesano el tridente?",
+        "opciones": [
+          "Con las virutas del brillo del sol",
+          "Con un colmillo del elefante de Indra",
+          "Con una rama del bosque donde vivía Sanjna"
+        ]
+      }
+    }
+  },
+  {
+    "id": "flauta_krishna",
+    "nombre": "La flauta de Krishna",
+    "que": "La flauta que frenaba los ríos",
+    "personaje": "krishna",
+    "condicion": "puente:dia4",
+    "enigma": "Es una caña con agujeros. Cuando suena, los que corren se quedan quietos y los que están quietos se mueven.",
+    "estado": "borrador",
+    "capitulo": {
+      "id": "reliquia_flauta",
+      "titulo": "Todo se da vuelta",
+      "texto": "Krishna cuidaba vacas en el bosque, y llevaba siempre una flauta de caña. Apoyaba la mejilla sobre el brazo, tapaba los agujeros con los dedos y tocaba.\n\nEntonces todo se daba vuelta. Las vacas paraban las orejas y se quedaban quietas, como en un cuadro. Los terneros se olvidaban de tragar la leche. Los pájaros cerraban los ojos en las ramas para escuchar mejor. El río frenaba. Y los que nunca se mueven se movían: los árboles inclinaban las ramas, y una nube se corría para hacerle sombra.\n\nLos pavos reales, mientras tanto, bailaban.",
+      "porque": "Krishna tiene poder para levantar una montaña con una mano, y sin embargo lo que más se recuerda de él es una flauta. Por eso casi siempre lo dibujan tocándola. Con la fuerza se puede obligar a alguien a quedarse quieto. Con la música, se queda porque quiere.",
+      "fuente": "reliquia:flauta_krishna",
+      "estado": "borrador",
+      "dificil": {
+        "texto": "De todas las cosas que tuvo Krishna, la más famosa costaba menos que ninguna: un pedazo de caña con agujeros. La llevaba cuando salía a cuidar las vacas con los otros chicos de la aldea. Para tocar apoyaba la mejilla izquierda sobre el brazo, levantaba las cejas y tapaba los agujeros con la punta de los dedos.\n\nEl Bhagavata Purana cuenta lo que pasaba después, y es como si el mundo cambiara de reglas. Las vacas, los toros y los ciervos dejaban de masticar y paraban las orejas, quietos como dibujos. Los terneros se quedaban con la leche en la boca. Las garzas y los cisnes se acercaban, cerraban los ojos y no hacían ni un ruido. Hasta el río se detenía.\n\nEn cambio, los que nunca se mueven se movían. Los árboles bajaban las ramas, cargadas de flores y de frutas, como si saludaran. Una nube se ponía encima de Krishna como una sombrilla y tronaba despacito, para acompañar. Y los pavos reales bailaban.",
+        "porque": "El poema lo dice con una idea que parece un juego: lo que se mueve se queda quieto, y lo que está quieto se mueve. Es una manera muy precisa de explicar qué hace la música, que puede frenarte en seco en la mitad de algo o hacerte mover un pie sin que te des cuenta. En Grecia contaban casi lo mismo de Orfeo y su lira. Dos pueblos lejanos eligieron la misma prueba para el mejor músico: que lo escuchen hasta los ríos."
+      },
+      "pregunta": {
+        "texto": "¿Qué hacían los árboles cuando sonaba la flauta?",
+        "opciones": [
+          "Inclinaban las ramas",
+          "Perdían todas las hojas",
+          "Se quedaban quietos como en un cuadro"
+        ]
+      }
+    }
+  },
+  {
+    "id": "espejo_humeante",
+    "nombre": "El espejo que humea",
+    "que": "El espejo de Tezcatlipoca",
+    "personaje": "tezcatlipoca",
+    "condicion": "mictlan:serpiente",
+    "enigma": "Es negro y sin embargo refleja. Su dueño ve ahí todo lo que hacemos, y una vez lo usó para asustar a un rey.",
+    "estado": "borrador",
+    "capitulo": {
+      "id": "reliquia_espejo",
+      "titulo": "El rey que se vio la cara",
+      "texto": "El nombre de Tezcatlipoca quiere decir «espejo que humea». Llevaba un espejo negro y brillante, y miraba ahí todo lo que hacían las personas.\n\nUna vez lo usó de otra manera. Quetzalcóatl, el rey de Tollan, vivía encerrado en su casa. Tezcatlipoca envolvió el espejo y fue a verlo. Los guardias no lo dejaban pasar, pero insistió: «Vengo a mostrarle al rey su propio cuerpo».\n\nCuando por fin entró, le puso el espejo delante. Quetzalcóatl nunca se había mirado así. Se vio viejo, con los ojos hundidos y la cara llena de marcas, y se asustó muchísimo. «Si mi pueblo me ve», dijo, «va a salir corriendo». Y no quiso que nadie lo viera más.",
+      "porque": "El espejo no mintió, pero tampoco dijo toda la verdad: mostró una cara, no a un buen rey. Tezcatlipoca lo sabía. A veces la trampa no está en lo que te muestran, sino en hacerte creer que eso es todo lo que sos.",
+      "fuente": "reliquia:espejo_humeante",
+      "estado": "borrador",
+      "dificil": {
+        "texto": "En el México antiguo no había espejos de vidrio. Este era de obsidiana, una piedra negra que nace en los volcanes, pulida hasta que devolvía la imagen. Se veía como en un pozo de noche. Tezcatlipoca, cuyo nombre quiere decir «espejo que humea», tenía uno en el que miraba todo lo que pasaba en el mundo. En algunos dibujos lo lleva en la cabeza, y en otros en el lugar de un pie.\n\nLos Anales de Cuauhtitlán cuentan que una vez lo usó contra Quetzalcóatl. El rey de Tollan vivía apartado y su gente no lo veía. Tezcatlipoca tomó un espejo de dos caras, chico, lo envolvió y se presentó en el palacio. Los guardias le pidieron que lo mostrara y se negó: solo se lo iba a enseñar al rey. Al final lo dejaron pasar.\n\n«Señor», le dijo, «vengo a que conozcas tu cuerpo. Mirate, porque vas a aparecer ahí». Quetzalcóatl se miró. Vio unos párpados hinchados, unos ojos hundidos, una cara llena de marcas. Le dio miedo de sí mismo. «Si mi pueblo me viera, saldría corriendo», dijo. Y decidió que no lo vieran nunca.",
+        "porque": "En el Museo Británico hay un espejo de obsidiana que perteneció a John Dee, consejero de una reina de Inglaterra, que lo usaba para tratar de hablar con espíritus. En 2021 se analizó la piedra y se comprobó que venía de Pachuca, en México. Lo había hecho gente que conocía a Tezcatlipoca. El mito avisa algo que Dee no tuvo en cuenta: un espejo solo devuelve lo que tiene enfrente. El humo, lo que uno imagina cuando se mira, lo pone cada uno."
+      },
+      "pregunta": {
+        "texto": "¿Qué sintió Quetzalcóatl al mirarse en el espejo?",
+        "opciones": [
+          "Miedo de su propia cara",
+          "Orgullo de ser el rey de Tollan",
+          "Curiosidad por saber de qué estaba hecho"
+        ]
+      }
+    }
+  },
+  {
+    "id": "caracola",
+    "nombre": "La caracola de Quetzalcóatl",
+    "que": "La caracola sin agujeros",
+    "personaje": "quetzalcoatl",
+    "condicion": "mictlan:lagartija",
+    "enigma": "Le pidieron que la hiciera sonar, y era imposible. La ayudaron los más chiquitos.",
+    "estado": "borrador",
+    "capitulo": {
+      "id": "reliquia_caracola",
+      "titulo": "La prueba imposible",
+      "texto": "Quetzalcóatl bajó al Mictlán a pedir los huesos preciosos, porque con ellos se podía crear a las personas. Mictlantecuhtli, el señor de ese lugar, le dijo que sí, pero con una condición: tenía que tocar su caracola mientras daba cuatro vueltas alrededor del trono.\n\nParecía fácil. Pero la caracola no tenía agujeros. Era una trampa.\n\nQuetzalcóatl llamó a los gusanos, y ellos le hicieron los agujeros. Después entraron las abejas y zumbaron adentro. La caracola sonó tan fuerte que la escuchó el señor de los muertos. «Está bien», tuvo que decir. «Llevate los huesos.»",
+      "porque": "Un dios enorme, que puede ser serpiente y viento, sale del apuro gracias a los gusanos y las abejas. Los pueblos nahuas contaban así que las personas existimos por una ayuda muy chiquita. Las caracolas marinas eran trompetas de verdad, y se tocaban en las fiestas.",
+      "fuente": "reliquia:caracola",
+      "estado": "borrador",
+      "dificil": {
+        "texto": "No había personas en el mundo, y los dioses querían hacerlas. Para eso hacían falta los huesos preciosos, los de las edades anteriores, que guardaba Mictlantecuhtli en lo más hondo. Bajó a pedirlos Quetzalcóatl.\n\n«¿Para qué los querés?», le preguntó el señor de los muertos. «Para que alguien viva en la tierra.» Mictlantecuhtli dijo que sí, y puso una condición que sonaba amable: «Tocá mi caracola y dale cuatro vueltas a mi asiento de piedras preciosas». Pero la caracola no tenía ningún agujero. Quetzalcóatl llamó a los gusanos, que la perforaron, y después a las abejas grandes y a las del monte, que se metieron adentro y la hicieron sonar.\n\nMictlantecuhtli la oyó y tuvo que cumplir. Se arrepintió enseguida: mandó a cavar un pozo en el camino. Unas codornices asustaron a Quetzalcóatl, que cayó adentro, y los huesos se desparramaron y las codornices los picotearon. Cuando se repuso, lloró. Después juntó lo que había quedado y se lo llevó igual.",
+        "porque": "Es otra versión del viaje que en la carta de Xólotl hace Xólotl: en México, como en Grecia, el mismo mito se contaba de varias maneras. En esta importa quién ayuda. La trampa era para un dios, y nadie pensó en los gusanos. Y tampoco sale perfecto, porque los huesos llegan rotos. Los nahuas no contaban que nos hicieron con un material impecable. Contaban que alguien bajó a buscarnos, se cayó, lloró y siguió."
+      },
+      "pregunta": {
+        "texto": "¿Cómo logró Quetzalcóatl que sonara la caracola?",
+        "opciones": [
+          "Los gusanos la agujerearon y las abejas zumbaron adentro",
+          "Las codornices la picotearon hasta abrirla",
+          "Sopló con la fuerza del viento hasta romperla"
+        ]
+      }
+    }
+  },
+  {
+    "id": "xiuhcoatl",
+    "nombre": "La xiuhcóatl",
+    "que": "La serpiente de fuego",
+    "personaje": "huitzilopochtli",
+    "condicion": "mictlan:viento",
+    "enigma": "Es una serpiente y es una antorcha. Una vez al año bajaba encendida por la escalera de un templo.",
+    "estado": "borrador",
+    "capitulo": {
+      "id": "reliquia_xiuhcoatl",
+      "titulo": "La serpiente que bajaba encendida",
+      "texto": "Cuando Huitzilopochtli nació, ya vestido de guerrero, tenía al lado un arma única: la xiuhcóatl, la serpiente de fuego. Estaba hecha de teas, que son ramas de pino que arden como antorchas. Se la encendió uno de los suyos, Tochancalqui, y con esa luz defendió a su mamá.\n\nLos mexicas no se olvidaron. Todos los años, en la fiesta de Huitzilopochtli, un sacerdote bajaba del templo con una tea larguísima en forma de serpiente en llamas. La llamaban igual, xiuhcóatl. Al llegar abajo encendía con ella una ofrenda de papeles blancos, y el fuego se la llevaba.",
+      "porque": "La fiesta caía cerca del solsticio de invierno del norte, cuando los días son más cortos y el sol parece más débil. Justo entonces los mexicas encendían la serpiente. Muchos estudiosos creen que el mito habla de eso: del sol que nace y, con su primer rayo, hace que se vayan la luna y las estrellas.",
+      "fuente": "reliquia:xiuhcoatl",
+      "estado": "borrador",
+      "dificil": {
+        "texto": "La xiuhcóatl aparece en el momento más famoso de los mexicas: el nacimiento de Huitzilopochtli en el cerro de Coatépec. Sus hermanos venían a atacar a la madre, y él nació en ese instante, armado y con el escudo puesto. La crónica de Sahagún describe el arma con precisión: era una culebra hecha de teas, astillas de pino llenas de resina que arden como antorchas. Huitzilopochtli mandó a uno de los suyos, Tochancalqui, que la encendiera. Con ella venció a Coyolxauhqui, la hermana que venía al frente.\n\nEsa serpiente se volvía a encender cada año. En la fiesta llamada Panquetzaliztli, la de levantar las banderas, un sacerdote bajaba del templo con un montón de papeles blancos. Los mostraba hacia los cuatro rumbos del mundo y los dejaba en un gran recipiente de piedra. Atrás de él bajaba otro, con una tea larguísima que tenía forma de llama y de serpiente. La echaba encendida sobre los papeles, y todo ardía junto. Era el mito, contado otra vez con fuego en lugar de palabras.",
+        "porque": "Muchos estudiosos leen esta historia mirando el cielo. Huitzilopochtli sería el sol que sale; Coyolxauhqui, la luna; los hermanos, las estrellas, y la serpiente de fuego, el primer rayo del amanecer, que borra a los demás. Es una interpretación, no algo que diga la crónica. Pero ayuda a entender por qué la fiesta caía cerca del día más corto del año. Cuando el sol parecía más débil, le recordaban cómo había nacido. En esas fiestas también había sacrificios, y eso es parte de la historia de los mexicas."
+      },
+      "pregunta": {
+        "texto": "¿De qué estaba hecha la serpiente de fuego?",
+        "opciones": [
+          "De ramas de pino que arden como antorchas",
+          "De oro fundido en el cerro de Coatépec",
+          "De plumas rojas y piedras de volcán"
+        ]
+      }
+    }
+  },
+  {
+    "id": "piedra_verde",
+    "nombre": "La piedra verde",
+    "que": "El corazón de jade",
+    "personaje": "mictlantecuhtli",
+    "condicion": "mictlan:rio",
+    "enigma": "Es verde, entra en una mano y no late. Igual le decían corazón.",
+    "estado": "borrador",
+    "capitulo": {
+      "id": "reliquia_piedra",
+      "titulo": "Un corazón para el camino",
+      "texto": "El viaje hasta la casa de Mictlantecuhtli era largo, y nadie salía con las manos vacías. A cada persona que partía le ponían en la boca una piedra verde. Decían que esa piedra iba a ser su corazón.\n\nLa de los reyes y los nobles era de jade, la piedra más valiosa que había. La de los demás era una piedra verde más sencilla, o de obsidiana, la piedra negra de los volcanes. Pero todos llevaban una.\n\nNi siquiera los dioses se quedaban sin la suya. Se contaba que, cuando los dioses antiguos se fueron, sus servidores envolvieron sus mantos en un palo y pusieron adentro una piedrita verde, para que tuviera corazón.",
+      "porque": "Para los pueblos de México el verde era el color del agua, del maíz que brota y de las plumas más lindas: el color de lo que está vivo. Por eso el jade era tan valioso. Una piedra no se gasta ni se enferma, así que era un buen corazón para un viaje tan largo.",
+      "fuente": "reliquia:piedra_verde",
+      "estado": "borrador",
+      "dificil": {
+        "texto": "Cuando alguien partía hacia el Mictlán, la familia le preparaba el viaje con cuidado: papeles para cada paso difícil, agua, un perro que lo acompañara. Y una cosa más, muy chiquita. Le ponían una piedra en la boca. Decían que con eso le daban un corazón.\n\nNo todas las piedras eran iguales. A los reyes y a los nobles les tocaba un jade, porque solo ellos podían usarlo. A la gente común, una piedra verde de menos valor, o un pedazo de obsidiana. En eso la costumbre era injusta, como la ciudad donde vivían. En lo otro no: nadie salía sin corazón, y al final del camino Mictlantecuhtli los recibía a todos.\n\nLa misma idea aparece en una historia de dioses. Cuando los dioses antiguos se entregaron para que el sol pudiera moverse, dejaron sus mantos a quienes los servían. Cada uno envolvió el de su señor alrededor de un palo y le puso adentro una piedra verde, que hacía de corazón. A ese bulto le daban el nombre del dios. Un fraile español contó que llegó a ver uno, muy viejo, en un pueblo llamado Tlalmanalco.",
+        "porque": "¿Qué hace que algo tenga corazón? Para los nahuas no hacía falta que latiera. Alcanzaba con que alguien, con cariño, le pusiera adentro algo que durara. El jade es durísimo, y es del color del agua y de las plantas nuevas: vida que no se rompe. Es un gesto de cuidado muy concreto: mandar a alguien a un viaje largo con lo más chiquito y más duradero que hubiera en casa."
+      },
+      "pregunta": {
+        "texto": "¿Para qué servía la piedra que se llevaba en el viaje?",
+        "opciones": [
+          "Para que fuera su corazón",
+          "Para pagarle al perro que cruzaba el río",
+          "Para alumbrar el camino en la oscuridad"
+        ]
+      }
+    }
   }
 ]

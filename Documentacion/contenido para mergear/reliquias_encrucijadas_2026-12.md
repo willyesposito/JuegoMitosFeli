@@ -294,3 +294,105 @@ Agregados que vienen de otra obra:
 - Fuente: Teócrito, Idilio 25.256-281; Apolodoro, Biblioteca 2.5.1
 - Enlace: https://www.gutenberg.org/ebooks/4775
 - Nota de suavizado: Se dice «vencido» y se omite la escena de la lucha.
+
+## Reliquias de Egipto, India y México (en borrador)
+
+12 objetos de los personajes sumados en diciembre de 2026, pedidos por Willy el 22/12/2026. **Están en borrador:** se ven solo con `reliquias.html?borrador`. El texto corto, el denso (`dificil`) y la pregunta de lectura viven en `data/reliquias.json`; al publicar, `herramientas/volcar_ola3.py --publicar` los reparte en sus archivos.
+
+Quedaron afuera el pilar djed de Osiris (no se encontró una fuente sólida para contarlo) y el arco de Rama, los cántaros de Tláloc y la pluma de Maat (ya están contados en sus cartas).
+
+### El Ojo de Horus, de Horus (`ojo_horus`)
+
+- Se gana con: `mapa:batallas_horus`
+- Fuente: Murray, Ancient Egyptian Legends, «The Black Pig» (el cerdo y el golpe de fuego); ficha del Met sobre el amuleto udyat (Thot lo cura, significado del nombre).
+- Enlace: https://www.gutenberg.org/ebooks/74354 · https://www.metmuseum.org/art/collection/search/551474
+- Nota de suavizado: El ojo se lastima y se cura; se omite el desprecio a los porqueros.
+- Dudas: Se juntan dos relatos: en el del cerdo no se dice quién curó el ojo; que fue Thot sale de la ficha del Met.
+
+### El sistro, de Bastet (`sistro`)
+
+- Se gana con: `balanza:mentira`
+- Fuente: Plutarco, Isis y Osiris 63; Heródoto 2.60 para las sonajas de los barcos a Bubastis.
+- Enlace: https://www.gutenberg.org/ebooks/79588 · https://www.gutenberg.org/ebooks/2707
+- Nota de suavizado: Ninguno.
+- Dudas: Plutarco no nombra a Bastet: que la gata del sistro lleve a ella es lectura nuestra. En esta reliquia el objeto es de la fiesta, no un atributo que él le dé.
+
+### La barca de Ra, de Ra (`barca_ra`)
+
+- Se gana con: `ordena:escorpiones_isis`
+- Fuente: Estela de Metternich, en Budge, Legends of the Gods. Barca de Keops: Wikipedia, «Khufu ship».
+- Enlace: https://www.gutenberg.org/ebooks/9411 · https://en.wikipedia.org/wiki/Khufu_ship
+- Nota de suavizado: «Sin respirar» en lugar de muerto. Se cura.
+- Dudas: La función de la barca de Keops no se sabe con seguridad, y el texto lo dice.
+
+### El nudo de Isis, de Isis (`nudo_isis`)
+
+- Se gana con: `mapa:busqueda_isis`
+- Fuente: Libro de los Muertos, conjuro 156, a través de la ficha del Met y de Wikipedia, «Tyet».
+- Enlace: https://www.metmuseum.org/toah/works-of-art/00.4.39 · https://en.wikipedia.org/wiki/Tyet
+- Nota de suavizado: Se omite que la piedra roja se asociaba a la sangre de Isis.
+- Dudas: El conjuro no se leyó en una traducción completa, solo por estas fuentes secundarias.
+
+### El anillo de Rama, de Rama (`anillo_rama`)
+
+- Se gana con: `puente:dia5`
+- Fuente: Ramayana, trad. Griffith, libro 4 canto 44 y libro 5 cantos 36 y 38.
+- Enlace: https://www.gutenberg.org/ebooks/24869
+- Nota de suavizado: El recuerdo que Sita cuenta (el cuervo) solo se menciona.
+- Dudas: El nombre en el sello del dibujo está en escritura devanagari actual: es decisión artística. El capítulo va en la carta de Rama porque Hanuman pasó a bronce y ya tiene tres.
+
+### El Sudarshana, de Vishnu (`disco_vishnu`)
+
+- Se gana con: `puente:dia1`
+- Fuente: Mahabharata, Adi Parva, trad. Ganguli. Rahu como punto de los eclipses: Wikipedia, «Rahu».
+- Enlace: https://www.gutenberg.org/ebooks/15474 · https://en.wikipedia.org/wiki/Rahu
+- Nota de suavizado: El corte se dice en una frase, sin detalle.
+- Dudas: Ninguna.
+
+### El tridente de Shiva, de Shiva (`tridente_shiva`)
+
+- Se gana con: `puente:dia2`
+- Fuente: Vishnu Purana, libro 3 sección 2, trad. Dutt.
+- Enlace: https://www.gutenberg.org/ebooks/66208
+- Nota de suavizado: Se omite el episodio de la yegua y el caballo, y la maldición a Yama.
+- Dudas: Otros textos dan otro origen al tridente. Que las armas brillen por esto es lectura nuestra.
+
+### La flauta de Krishna, de Krishna (`flauta_krishna`)
+
+- Se gana con: `puente:dia4`
+- Fuente: Bhagavata Purana 10.21 y 10.35.
+- Enlace: https://vedabase.net/sb/10/21/summary.htm · https://vedabase.io/en/library/sb/10/35/advanced-view
+- Nota de suavizado: Se omite el enamoramiento de las pastoras.
+- Dudas: La pluma de pavo real atada es decisión artística.
+
+### El espejo que humea, de Tezcatlipoca (`espejo_humeante`)
+
+- Se gana con: `mictlan:serpiente`
+- Fuente: Anales de Cuauhtitlán (el espejo y Quetzalcóatl); Spence, The Gods of Mexico, que cita a Acosta (el espejo donde ve todo). Espejo de John Dee: LiveScience, 2021.
+- Enlace: https://pages.ucsd.edu/~dkjordan/nahuatl/ReadingQuetzalcoatl.html · https://www.gutenberg.org/ebooks/71503
+- Nota de suavizado: Se omite la parte de la bebida y la hermana, que viene después.
+- Dudas: El color negro es el de los espejos de obsidiana conocidos; los Anales no dicen de qué era ese.
+
+### La caracola de Quetzalcóatl, de Quetzalcóatl (`caracola`)
+
+- Se gana con: `mictlan:lagartija`
+- Fuente: Leyenda de los Soles (UNAM).
+- Enlace: https://historicas.unam.mx/publicaciones/publicadigital/libros/000/000_04_03_LeyendaSoles.pdf
+- Nota de suavizado: Quetzalcóatl «se cae» y «se repone»; en el original muere y revive.
+- Dudas: Es otra versión de la historia que la carta de Xólotl cuenta por Mendieta. El texto lo aclara. Las abejas del dibujo salen del relato.
+
+### La xiuhcóatl, de Huitzilopochtli (`xiuhcoatl`)
+
+- Se gana con: `mictlan:viento`
+- Fuente: Sahagún, Historia general, libro 3 (la culebra de teas y Tochancalqui); Spence, The Gods of Mexico (la fiesta Panquetzaliztli).
+- Enlace: https://www.gutenberg.org/ebooks/71503 (Sahagún: Historia general, edición en PDF de la UNAM)
+- Nota de suavizado: La pelea se resume. En Difícil se dice que en esas fiestas había sacrificios, sin describirlos.
+- Dudas: La lectura sol, luna y estrellas es interpretación moderna, y el texto lo aclara.
+
+### La piedra verde, de Mictlantecuhtli (`piedra_verde`)
+
+- Se gana con: `mictlan:rio`
+- Fuente: Códice Florentino, apéndice del libro 3; Spence, The Gods of Mexico (los bultos de los dioses y el de Tlalmanalco); Pitt Rivers Museum.
+- Enlace: https://pages.ucsd.edu/~dkjordan/nahuatl/ReadingMictlan.html · https://www.gutenberg.org/ebooks/71503
+- Nota de suavizado: «Partir» en lugar de morir. El sacrificio de los dioses se dice como «se entregaron».
+- Dudas: El dibujo usa el signo de la piedra preciosa de los códices: es decisión artística. No se confirmó en qué tramo del viaje se dejaba la piedra, y no se dice.

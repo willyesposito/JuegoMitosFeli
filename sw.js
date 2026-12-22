@@ -1,7 +1,7 @@
 /* Service worker: deja el juego disponible offline una vez cargado.
    Al cambiar cualquier archivo, subir la versión para que se actualice la caché. */
 
-const VERSION = "feli-mitos-v3.22.1";
+const VERSION = "feli-mitos-v3.22.9";
 const ARCHIVOS = [
   "./",
   "index.html",
@@ -110,6 +110,12 @@ const ARCHIVOS = [
 // igual queda disponible sin conexión y esa carta se reintenta en la próxima
 // apertura con internet.
 const IMAGENES = [
+  "imagenes/mini/coyolxauhqui.jpg",
+  "imagenes/coyolxauhqui.jpg",
+  "imagenes/mini/saraswati.jpg",
+  "imagenes/saraswati.jpg",
+  "imagenes/mini/tlaloc.jpg",
+  "imagenes/tlaloc.jpg",
   "imagenes/mini/shiva.jpg",
   "imagenes/shiva.jpg",
   "imagenes/mini/krishna.jpg",
@@ -167,6 +173,18 @@ const IMAGENES = [
   "imagenes/reliquias/casco.webp",
   "imagenes/reliquias/gleipnir.webp",
   "imagenes/reliquias/piel_leon.webp",
+  "imagenes/reliquias/ojo_horus.webp",
+  "imagenes/reliquias/sistro.webp",
+  "imagenes/reliquias/barca_ra.webp",
+  "imagenes/reliquias/nudo_isis.webp",
+  "imagenes/reliquias/anillo_rama.webp",
+  "imagenes/reliquias/disco_vishnu.webp",
+  "imagenes/reliquias/tridente_shiva.webp",
+  "imagenes/reliquias/flauta_krishna.webp",
+  "imagenes/reliquias/espejo_humeante.webp",
+  "imagenes/reliquias/caracola.webp",
+  "imagenes/reliquias/xiuhcoatl.webp",
+  "imagenes/reliquias/piedra_verde.webp",
   "imagenes/galeria/medusa-1.jpg",
   "imagenes/galeria/medusa-2.jpg",
   "imagenes/galeria/odin-1.jpg",
@@ -612,6 +630,12 @@ const IMAGENES = [
   "imagenes/carta3d/krishna-fondo.webp",
   "imagenes/carta3d/shiva-capas.webp",
   "imagenes/carta3d/shiva-fondo.webp",
+  "imagenes/carta3d/tlaloc-capas.webp",
+  "imagenes/carta3d/tlaloc-fondo.webp",
+  "imagenes/carta3d/saraswati-capas.webp",
+  "imagenes/carta3d/saraswati-fondo.webp",
+  "imagenes/carta3d/coyolxauhqui-capas.webp",
+  "imagenes/carta3d/coyolxauhqui-fondo.webp",
   "imagenes/carta3d/ra-capas.webp",
   "imagenes/carta3d/ra-fondo.webp",
   "imagenes/carta3d/osiris-capas.webp",

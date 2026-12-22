@@ -629,6 +629,13 @@ function sacarDeLosSobres(id) {
 function ordenarSobres() {
   const s = estado.sobres;
   for (const id of new Set([...Object.keys(s.telar), ...s.mesa.map(c => c.id)])) if (!porId(id) || estaDesbloqueada(id)) sacarDeLosSobres(id);
+  // una carta que pasó a bronce ya no se teje: si tenía hilos, queda cerrada en la mesa
+  for (const id of new Set([...Object.keys(s.telar), ...s.mesa.filter(esHilo).map(c => c.id)])) {
+    if (hilosDe(porId(id))) continue;
+    const empezada = hilosGanados(id) || enLaMesa(id);
+    sacarDeLosSobres(id);
+    if (empezada) s.mesa.push({ id });
+  }
   guardarEstado();
 }
 
@@ -755,11 +762,21 @@ function aventuraHecha({ modulo, id }) {
 
 const CARTAS_PARA_ENCRUCIJADA = 8; // con menos puede no alcanzar para armar la mano
 
+/* "modulo:id": lo que hay que haber jugado para ganar una reliquia. En los
+   minijuegos cuenta la parte jugada aunque después se haya vuelto a empezar, y
+   "final" quiere decir que se jugaron todas. */
+function condicionCumplida(condicion) {
+  const [modulo, id] = condicion.split(":");
+  if (!AVENTURAS[modulo]) return aventuraHecha({ modulo, id });
+  const jugadas = [...(estado[modulo]?.pagados || []), ...(estado[modulo]?.completos || [])];
+  return jugadas.includes(id) || jugadas.includes("final");
+}
+
 function aventuraDisponible(a) {
   if (!a.heroes.every(estaDesbloqueada)) return false;
   if (a.modulo === "espejo") return espejoAbierto(a.mundo);
   if (a.alguno) return estado.global.descubiertos.length >= CARTAS_PARA_ENCRUCIJADA && a.alguno.some(estaDesbloqueada);
-  if (a.pide) { const [modulo, id] = a.pide.split(":"); return aventuraHecha({ modulo, id }); }
+  if (a.pide) return condicionCumplida(a.pide);
   return true;
 }
 
@@ -820,6 +837,17 @@ function tomarRegalo(id) {
 
 function cobrarAventuras() {
   const nuevos = [];
+  // Una constelación trazada no regala cartas: el capítulo de una carta que
+  // todavía no se tiene queda guardado y se enciende al conseguirla.
+  const trazadas = estado.cielo?.completadas || [];
+  for (const personaje of personajes.filter(p => estaDesbloqueada(p.id))) {
+    for (const capitulo of capitulosDe(personaje)) {
+      const [modulo, id] = (capitulo.fuente || "").split(":");
+      if (modulo !== "cielo" || !trazadas.includes(id) || capitulosEncendidosDe(personaje.id).includes(capitulo.id)) continue;
+      encenderCapitulo(personaje.id, capitulo.id);
+      nuevos.push({ personaje, capitulo });
+    }
+  }
   for (const [id, { premios }] of Object.entries(AVENTURAS)) {
     for (const [tramo, [personajeId, capituloId]] of Object.entries(premios)) {
       if (!estado[id]?.completos?.includes(tramo)) continue;

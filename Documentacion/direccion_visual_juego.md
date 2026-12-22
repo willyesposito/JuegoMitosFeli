@@ -69,10 +69,10 @@ El modo Difícil del Oráculo conserva su desafío de comparación de cualidades
 
 1. **60 cuadros por segundo como piso** en un celular común, con la calidad completa. El juego mide cada equipo (`Ritmo`, en `motor.js`) y solo el que no llega baja, en este orden:
    - la resolución de la escena;
-   - el **modo liviano**: 30 cuadros parejos, el fondo dibujado aparte y más chico, la mitad del humo y sin suavizado de bordes;
+   - el **modo liviano**: 30 cuadros parejos, el fondo dibujado aparte y más chico y la mitad del humo. Los bordes siguen alisados y, si la escena se dibuja más chica que la pantalla, el último paso la afila al agrandarla. La resolución se busca sola en cada pantalla: sube mientras al equipo le sobra y, si un escalón no entra, vuelve al anterior;
    - las imágenes fijas, si ni así llega.
 
-   Se recuerda en el dispositivo (`mitos-equipo`, fuera de la partida) y cada día prueba un escalón más arriba. En una escena nueva: `M.liviano` dice si el equipo es lento, `alLiviano()` se llama cuando pasa a serlo, `userData.fondo` marca la malla que cubre toda la pantalla y dice cuánto se achica, y la clase `equipo-lento` en `<html>` saca adornos de CSS. Para probar un modo: `localStorage.setItem("mitos-equipo", '{"fijo":true,"calidad":0.7,"liviano":true}')`.
+   Se recuerda en el dispositivo (`mitos-equipo`, fuera de la partida) por pantalla, y cada día vuelve a probar desde ahí para arriba. En una escena nueva: `M.liviano` dice si el equipo es lento, `alLiviano()` se llama cuando pasa a serlo, `userData.fondo` marca la malla que cubre toda la pantalla y dice cuánto se achica, y la clase `equipo-lento` en `<html>` saca adornos de CSS. Para probar un modo: `localStorage.setItem("mitos-equipo", '{"fijo":true,"calidad":0.7,"liviano":true}')`.
 2. **Sin conexión funciona igual.**
 3. **Si el dispositivo no puede con el 3D**, sale la ceremonia anterior en CSS. Nadie se queda sin su carta por un efecto.
 4. **Con "reducir movimiento" activado** se muestra el resultado sin giros, temblores ni destellos.

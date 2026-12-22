@@ -34,7 +34,7 @@ Pantalla principal: título del mundo, contador global ("34 de 85 héroes descub
 ```
 
 - Selector de perfil al abrir el hub solo si hay más de un perfil; con uno solo, entra directo.
-- Crear perfil: nombre + dificultad (fácil / normal / difícil) + confirmar. La dificultad es **de la partida**: se elige al crearla y no se puede cambiar después — para otra dificultad se crea otro perfil (ver CLAUDE.md "Dificultad por partida"). Borrar perfil: solo desde el menú de utilidades de Willy, con doble confirmación.
+- Crear perfil: nombre + dificultad (fácil / normal / difícil) + confirmar. La dificultad es **de la partida**: se elige al crearla y no se puede cambiar después — para otra dificultad se crea otro perfil (ver CLAUDE.md "Dificultad por partida"). Borrar perfil: solo desde el menú de utilidades de Willy, con doble confirmación. Desde el 2026-12-22 la opción Difícil está bloqueada al crear un perfil (Willy: todavía no está del todo desarrollada); los perfiles difíciles que ya existen siguen igual.
 - Todos los módulos leen y escriben únicamente sobre `perfiles[perfilActivo]`.
 - `global.completas` reemplaza al viejo `global.doradas`: guarda los personajes con historia completa, sin importar el tier. El tratamiento visual lo decide el `tier` del JSON en render, no el estado guardado.
 

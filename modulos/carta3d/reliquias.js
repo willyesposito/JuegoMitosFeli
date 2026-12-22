@@ -26,7 +26,10 @@ void main(){
   float me=step(.5,vX.x);vec3 L1=normalize(vec3(-.45,.75,.62)),L2=normalize(vec3(.8,.1,.45));
   vec3 Nm=bulto(N0,w,me>.5?.9:1.9,me>.5?(uEspejo>.5?.006:.022):.055);float cav=.72+.34*smoothstep(.25,.70,n1);
   vec3 c;if(me>.5){c=metalico(Nm,V,vC,cav);c+=vC*uCo*.10*pow(max(0.,dot(Nm,normalize(vec3(0.,-.8,.4)))),1.5);
-    if(uEspejo>.5&&length(vL.xy)<.60){vec3 r=reflect(-V,Nm);float b=fb(r.xy*.35+vec2(uT*.01,.2));vec3 e=mix(vec3(.10,.10,.22),vec3(.72,.78,.95),smoothstep(-.35,.55,r.y+(b-.5)*.8));float se=0.;vec2 q=r.xy*2.1;for(int i=0;i<3;i++){float f=float(i)-1.;se+=smoothstep(.055,.0,abs(q.x-f*.45-.09*sin(q.y*7.+f*2.+uT*.7)))*smoothstep(.75,.1,abs(q.y-.05));}c=mix(e,vec3(.18,.42,.28),se*.55*smoothstep(.0,.4,uVer.x))+vec3(1.)*pow(max(0.,dot(r,L1)),30.)*1.3;}}
+    // obsidiana: casi negra, con el humo que se mueve adentro
+    if(uEspejo>1.5&&length(vL.xy)<.60){vec3 r=reflect(-V,Nm);vec2 q=vL.xy*.55;q+=.16*vec2(fb(q*1.3+uT*.03),fb(q*1.3+4.-uT*.02));float h=smoothstep(.42,.80,fb(q*vec2(1.2,.7)-vec2(0.,uT*.045)));c=vec3(.012,.010,.022)+vec3(.30,.27,.44)*h*.60*smoothstep(.62,.15,length(vL.xy))+vec3(.55,.60,.85)*smoothstep(.25,.95,r.y)*.22+vec3(1.)*pow(max(0.,dot(r,L1)),40.)*1.1;}
+    else if(vX.x>1.5){vec3 r=reflect(-V,Nm);float d=max(0.,dot(Nm,L1)*.7+.3),f=pow(1.-max(dot(Nm,V),0.),3.);c=vC*(.70+.55*n2)*(vec3(.26,.24,.36)+vec3(1.,.95,.88)*d*1.30+uCo*.10*max(0.,dot(Nm,L2)));c+=vec3(1.,.97,.92)*(pow(max(0.,dot(r,L1)),70.)*1.0+pow(max(0.,dot(r,L1)),9.)*.13)+(vC+.10)*vec3(.5,.55,.8)*f*.8;}
+    else if(uEspejo>.5&&uEspejo<1.5&&length(vL.xy)<.60){vec3 r=reflect(-V,Nm);float b=fb(r.xy*.35+vec2(uT*.01,.2));vec3 e=mix(vec3(.10,.10,.22),vec3(.72,.78,.95),smoothstep(-.35,.55,r.y+(b-.5)*.8));float se=0.;vec2 q=r.xy*2.1;for(int i=0;i<3;i++){float f=float(i)-1.;se+=smoothstep(.055,.0,abs(q.x-f*.45-.09*sin(q.y*7.+f*2.+uT*.7)))*smoothstep(.75,.1,abs(q.y-.05));}c=mix(e,vec3(.18,.42,.28),se*.55*smoothstep(.0,.4,uVer.x))+vec3(1.)*pow(max(0.,dot(r,L1)),30.)*1.3;}}
   else{float d=max(0.,dot(Nm,L1)*.8+.2),d2=max(0.,dot(Nm,L2));c=vC*(.62+.65*n2)*(vec3(.20,.17,.30)+vec3(1.,.93,.82)*d*1.15+uCo*.16*d2);c+=vec3(1.,.95,.9)*pow(max(0.,dot(reflect(-V,Nm),L1)),18.)*.16;}
   c+=uCo*pow(1.-max(dot(N0,V),0.),3.)*.22;c+=vC*vX.y*(.55+.12*sin(uT*2.+vL.y*3.));
   // la piedra que la cubre
@@ -101,7 +104,7 @@ class Tesoro extends Base {
       // qué partes del mapa tienen reliquia debajo: sobre eso se cuenta cuánto falta
       const P = this.rel.geometry.attributes.position, C = this.cubre = new Uint8Array(N * N); this.total = 0; for (let i = 0; i < P.count; i += 3) { const x = (P.getX(i) + P.getX(i + 1) + P.getX(i + 2)) / 3, y = (P.getY(i) + P.getY(i + 1) + P.getY(i + 2)) / 3, q = Math.floor((x / RADIO / 2 + .5) * N) + N * Math.floor((y / RADIO / 2 + .5) * N); if (q >= 0 && q < N * N && !C[q]) { C[q] = 1; this.total++; } }
     }
-    this.datos.fill(0); this.li.needsUpdate = true; this.uR.uEspejo.value = r.espejo ? 1 : 0;
+    this.datos.fill(0); this.li.needsUpdate = true; this.uR.uEspejo.value = r.espejo || 0;
   }
   // de un punto de la pantalla al plano de la reliquia
   local(px, py) {

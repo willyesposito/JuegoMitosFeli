@@ -73,6 +73,12 @@ Subir `VERSION` en `sw.js` en cada deploy real.
 
 ---
 
+### 2.8 Guía del juego
+
+`Documentacion/guia_del_juego.md` es la guía que lee Willy para entender el juego: qué desbloquea qué, premios, errores y dificultades. **Todo cambio de reglas, premios, desbloqueos, dificultad o contenido publicado la actualiza en el mismo PR**, junto con la versión y la fecha del encabezado. Se escribe en castellano llano, sin términos técnicos ni datos personales, y describe lo que hace el código publicado.
+
+---
+
 ## 3. Protocolo de Carga de Contexto y Memoria
 
 1. **Al iniciar cada sesión, leer obligatoriamente `MEMORY.md`** para recuperar preferencias de formato, reglas aprendidas y correcciones previas.
@@ -129,6 +135,7 @@ Cuando diseñes o documentes un módulo nuevo, usá esta estructura en `ROADMAP.
 | Archivo | Qué gobierna |
 |---|---|
 | `MEMORY.md` | Preferencias, reglas aprendidas y correcciones. **Leer primero, siempre.** |
+| `Documentacion/guia_del_juego.md` | **Guía del juego para Willy.** Se actualiza con cada cambio de reglas (§2.8). |
 | `ROADMAP.md` | Ideas abiertas, estado por ola, checklist de publicación. |
 | `Documentacion/olas_y_fuentes_de_capitulos.md` | Detalle mecánico de cada ola y presupuesto de capítulos. Gana sobre cualquier resumen. |
 | `Documentacion/roster_personajes_v3.md` | Master del roster: composición, tiers, estado de producción por capítulo. |

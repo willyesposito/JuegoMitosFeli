@@ -14,7 +14,7 @@
 |---|---|---|
 | **1** | Hub · Perfiles (5 slots) · Colección · Oráculo (fácil + difícil) · El Cielo de los Mitos · Sets latentes · Vínculos | **Cerrada** |
 | **2** | Mapa del Héroe · Ordená el Mito · Espejo de los Mundos · Laboratorio de Mitos (modo lector) | **Cerrada en lo mecánico.** Laboratorio sin construir. Falta contenido incremental. |
-| **3** | Las Reliquias · La Encrucijada | **Publicada (2026-12-22, SW v3.19.0).** 13 encrucijadas, 14 reliquias y 31 capítulos, con versión densa y pregunta de lectura. Falta que la jugadora la use. |
+| **3** | Las Reliquias · La Encrucijada | **Publicada (2026-12-22, SW v3.19.0).** 13 encrucijadas, 14 reliquias y 31 capítulos, con versión densa y pregunta de lectura. Falta que la jugadora la use. En borrador: 12 reliquias más, de Egipto, India y México. |
 | **4** | Escritura propia de capítulos · Taller de creación de personajes | **No empezada.** Sin decisión de si entra. |
 
 ## 2. Módulos en vivo
@@ -30,7 +30,7 @@
 | Ordená el Mito | `ordena:` | 49 de 49 mitos | sí |
 | Espejo de los Mundos | `espejo:` | 12 pares / 24 capítulos | sí |
 | La Encrucijada | `encrucijada:` | 13 decisiones, 17 capítulos | sí |
-| Las Reliquias | `reliquia:` | 14 objetos, 14 capítulos | sí |
+| Las Reliquias | `reliquia:` | 14 objetos, 14 capítulos (y 12 más en borrador) | sí |
 
 Espejo de los Mundos subió su exigencia (agosto 2026, handoff "subir la exigencia"): mezcla las columnas en cada apertura y pide nombrar la idea compartida antes de sellar el par — la pista del capítulo velado ya no nombra al compañero. Cambio de mecánica, no de contenido: sigue con 12 pares / 24 capítulos.
 
@@ -56,7 +56,7 @@ Presupuesto vigente: 85 personajes (13 dorados, 37 plateados, 35 normales), 206 
 | 4 | El Cielo de los Mitos y El Mapa del Héroe | Armado (SW v3.14.0). Falta que se use en el celular de verdad. |
 | 5 | Todas las pantallas, botones, ventanas, menús y mensajes con un solo lenguaje (`Documentacion/lenguaje_visual.md`) | Armado (SW v3.14.0). Falta que se use en el celular de verdad. |
 | 6 | Ícono propio para instalar el juego, Espejo en rondas de hasta 6 pares y pantallas que aprovechan la tablet | Integrado (SW v3.20.4). Falta que se use en una tablet y un iPhone de verdad. |
-| 7 | Que ande fluido en equipos lentos sin bajar la calidad de los demás: el juego mide y se adapta solo | Integrado (SW v3.21.6). Falta que Willy lo pruebe en su tablet. |
+| 7 | Que ande fluido en equipos lentos sin bajar la calidad de los demás: el juego mide y se adapta solo | Integrado (SW v3.21.6). Probado por Willy en su tablet: responde bien, pero la imagen bajaba demasiado. En la v3.22.6 los bordes van alisados y cada pantalla sube sola hasta lo que el equipo aguanta. Falta que lo vuelva a probar. |
 
 **Sobres e hilos del destino (diciembre 2026).** Nueva forma de conseguir las cartas en el Oráculo (`spec_funcional.md` §3). Armado (SW v3.21.0), falta que se use en el celular de verdad. Con las 95 cartas publicadas son unos 47 sobres y 230 desafíos.
 
@@ -86,7 +86,7 @@ Nada de acá se construye sin instrucción explícita.
 
 **En evaluación:**
 
-* **Expansión del roster a nuevas mitologías.** Egipcia (10 personajes publicados el 22/12/2026: Ra, Osiris, Isis, Horus, Set, Anubis, Bastet, Thot, Hathor, Maat; con textos de Difícil, Ordená, Cielo, Mapa y Espejo), hindú (10 personajes; publicados 9 el 22/12/2026: Vishnu, Shiva, Brahma, Lakshmi, Ganesha, Hanuman, Rama, Krishna, Durga; Saraswati sigue en borrador esperando corrección de su imagen), azteca (10 personajes; publicados 8 el 22/12/2026: Quetzalcóatl, Huitzilopochtli, Tezcatlipoca, Xochiquetzal, Xólotl, Mictlantecuhtli, Conejo de la Luna, Chalchiuhtlicue; Tláloc y Coyolxauhqui siguen en borrador esperando corrección de imagen), japonesa (Amaterasu como ancla, Susanoo, Raijin/Fujin, Momotarō), celta/escocesa (Fionn mac Cumhaill, selkies, Cú Chulainn, kelpie). Sin decisión de cuándo ni de cuántas entran.
+* **Expansión del roster a nuevas mitologías.** Egipcia (10 personajes publicados el 22/12/2026: Ra, Osiris, Isis, Horus, Set, Anubis, Bastet, Thot, Hathor, Maat; con textos de Difícil, Ordená, Cielo, Mapa y Espejo), hindú (10 personajes publicados el 22/12/2026: Vishnu, Shiva, Brahma, Lakshmi, Saraswati, Ganesha, Hanuman, Rama, Krishna, Durga), azteca (10 personajes publicados el 22/12/2026: Quetzalcóatl, Huitzilopochtli, Tezcatlipoca, Tláloc, Coyolxauhqui, Xochiquetzal, Xólotl, Mictlantecuhtli, Conejo de la Luna, Chalchiuhtlicue), japonesa (Amaterasu como ancla, Susanoo, Raijin/Fujin, Momotarō), celta/escocesa (Fionn mac Cumhaill, selkies, Cú Chulainn, kelpie). Sin decisión de cuándo ni de cuántas entran.
 * **Modular las preguntas de los hilos por dificultad.** Hoy son iguales en las tres. Anotado como fuera de alcance por ahora.
 * **Laboratorio de Mitos en modo lector.** Estaba en Ola 2 y quedó sin construir. Definir si sigue vivo o se descarta.
 * **Expansión de Espejo de los Mundos.** Un personaje que refleje en más de una categoría (Loki con Hermes y con Prometeo — requiere rediseñar el contrato de `espejos.json`); modo difícil del módulo por perfil de dificultad (Ordená, Mapa y Cielo ya lo tienen desde diciembre 2026; Espejo todavía no); tercera columna romana. Anotado como fuera de alcance en la sesión de subida de exigencia (agosto 2026), sin evaluar todavía.
@@ -155,3 +155,19 @@ Publicados el 22/12/2026 por pedido de Willy. Decisión final de Willy, del mism
 5. Sección 1, 2 y 3 de este archivo actualizadas.
 6. Sección 4 repasada: marcar lo que este cambio resolvió o invalidó.
 7. Toda corrección de Willy de esta sesión, registrada en `MEMORY.md`.
+
+## Romanos: propuesta guardada para más adelante
+
+Willy la consideró válida (2026-12-22) y eligió sumar de a poco: primero Sibila de Cumas, Camila y Numa Pompilio (en borrador). Quedan anotados, con fuentes citadas de memoria y sin verificar:
+
+| Personaje | Tier propuesto | Fuente a verificar |
+|---|---|---|
+| Jano | dorado | Ovidio, Fastos 1 |
+| Horacio Cocles | plateado | Tito Livio 2.10 |
+| Clelia | bronce | Tito Livio 2.13 |
+| Mucio Escévola (suavizar) | bronce | Tito Livio 2.12 |
+| Los gansos del Capitolio | bronce | Tito Livio 5.47 |
+| Cincinato | bronce | Tito Livio 3.26 |
+| Pomona y Vertumno | bronce | Ovidio, Metamorfosis 14 |
+
+Júpiter, Marte, Minerva, Vesta y Saturno quedan afuera porque se sentirían repetidos con Zeus, Ares, Atenea, Hestia y Cronos.
