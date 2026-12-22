@@ -66,7 +66,7 @@
     ],
     "preguntas": [
       {
-        "texto": "¿Quién le dio el hilo a Teseo para salir del laberinto?",
+        "texto": "¿Quién le dio el hilo a este héroe para que pudiera salir del laberinto?",
         "opciones": [
           "Ariadna",
           "Atenea",
@@ -75,7 +75,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿De qué ciudad era príncipe Teseo?",
+        "texto": "¿De qué ciudad era príncipe este héroe?",
         "opciones": [
           "Atenas",
           "Esparta",
@@ -84,7 +84,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Adónde viajó Teseo para enfrentar al Minotauro?",
+        "texto": "¿Adónde viajó para enfrentar a la bestia que nadie había podido vencer?",
         "opciones": [
           "A Creta",
           "A Troya",
@@ -174,7 +174,7 @@
     ],
     "preguntas": [
       {
-        "texto": "¿Cómo limpió Heracles los establos de Augías en un solo día?",
+        "texto": "¿Cómo limpió este héroe los establos de Augías en un solo día?",
         "opciones": [
           "Desviando un río entero",
           "Con una escoba gigante",
@@ -435,7 +435,7 @@
     ],
     "preguntas": [
       {
-        "texto": "¿Qué inventó Odiseo para entrar a Troya?",
+        "texto": "¿Qué se le ocurrió a este héroe para entrar a Troya?",
         "opciones": [
           "El caballo de madera",
           "Una catapulta gigante",
@@ -444,7 +444,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Cuánto tardó Odiseo en volver a Ítaca después de la guerra?",
+        "texto": "¿Cuánto tardó en volver a Ítaca después de la guerra?",
         "opciones": [
           "Diez años",
           "Un año",
@@ -453,7 +453,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Cómo escaparon Odiseo y sus hombres de la cueva de Polifemo?",
+        "texto": "¿Cómo escaparon él y sus hombres de la cueva de Polifemo?",
         "opciones": [
           "Escondidos entre las ovejas",
           "Volando por una ventana",
@@ -519,7 +519,7 @@
     ],
     "preguntas": [
       {
-        "texto": "¿De dónde nació Atenea?",
+        "texto": "¿De dónde nació esta diosa?",
         "opciones": [
           "De la cabeza de Zeus",
           "De la espuma del mar",
@@ -528,7 +528,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Qué ofreció Atenea en su competencia con Poseidón?",
+        "texto": "¿Qué ofreció cuando compitió con Poseidón por una ciudad?",
         "opciones": [
           "Un olivo",
           "Un caballo",
@@ -537,7 +537,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Con qué nació puesta Atenea?",
+        "texto": "¿Con qué nació puesta esta diosa?",
         "opciones": [
           "Con su armadura",
           "Con una corona",
@@ -620,7 +620,7 @@
     ],
     "preguntas": [
       {
-        "texto": "¿Cómo hizo Perseo para mirar a Medusa sin convertirse en piedra?",
+        "texto": "¿Cómo hizo este héroe para mirar a Medusa sin convertirse en piedra?",
         "opciones": [
           "La miró por el reflejo de su escudo",
           "Cerró los ojos todo el tiempo",
@@ -629,7 +629,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Qué le permitía hacer el casco que le dieron los dioses a Perseo?",
+        "texto": "¿Qué le permitía hacer el casco que le dieron los dioses?",
         "opciones": [
           "Volverse invisible",
           "Respirar bajo el agua",
@@ -638,7 +638,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Qué le permitían hacer las sandalias que le dieron los dioses a Perseo?",
+        "texto": "¿Qué le permitían hacer las sandalias que le dieron los dioses?",
         "opciones": [
           "Volar",
           "Correr bajo el agua",
@@ -812,7 +812,7 @@
     ],
     "preguntas": [
       {
-        "texto": "¿Qué hace Mjölnir, el martillo de Thor, después de ser lanzado?",
+        "texto": "¿Qué hace el martillo de este dios después de que lo lanza?",
         "opciones": [
           "Vuelve solo a su mano",
           "Se convierte en rayo",
@@ -821,7 +821,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Qué tira del carro de Thor por el cielo?",
+        "texto": "¿Qué tira de su carro por el cielo?",
         "opciones": [
           "Dos cabras",
           "Dos lobos",
@@ -830,7 +830,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Qué controla Thor con su martillo?",
+        "texto": "¿Qué controla este dios con su martillo?",
         "opciones": [
           "Los truenos y los rayos",
           "Las mareas",
@@ -905,7 +905,7 @@
     ],
     "preguntas": [
       {
-        "texto": "¿Cuál es el gran talento de Loki?",
+        "texto": "¿Cuál es el gran talento de quien se esconde en esta carta?",
         "opciones": [
           "Cambiar de forma",
           "Volar más rápido que todos",
@@ -914,7 +914,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿En qué animales puede transformarse Loki, según su historia?",
+        "texto": "¿En qué animales puede transformarse, según su historia?",
         "opciones": [
           "En halcón o en mosca, entre otras formas",
           "Solo en lobo",
@@ -923,7 +923,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Qué suele pasar con los problemas que causa Loki?",
+        "texto": "¿Qué suele pasar con los problemas que causa?",
         "opciones": [
           "Él mismo termina encontrando la solución",
           "Nunca se resuelven",
@@ -998,7 +998,7 @@
     ],
     "preguntas": [
       {
-        "texto": "¿Qué hacen Hugin y Munin, los cuervos de Odín?",
+        "texto": "¿Qué hacen los dos cuervos de este dios?",
         "opciones": [
           "Le cuentan todo lo que pasa en el mundo",
           "Le traen comida del bosque",
@@ -1007,7 +1007,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Cómo se llaman los cuervos de Odín?",
+        "texto": "¿Cómo se llaman los dos cuervos que le cuentan todo a este dios?",
         "opciones": [
           "Hugin y Munin",
           "Geri y Freki",
@@ -1016,7 +1016,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Qué le pidió el guardián del pozo de Mimir a Odín a cambio del conocimiento?",
+        "texto": "¿Qué le pidió el guardián del pozo de Mimir a cambio del conocimiento?",
         "opciones": [
           "Uno de sus ojos",
           "Su martillo",
@@ -1429,7 +1429,7 @@
     ],
     "preguntas": [
       {
-        "texto": "¿Con qué arma gobierna el cielo Zeus?",
+        "texto": "¿Con qué arma gobierna este dios?",
         "opciones": [
           "El rayo",
           "El tridente",
@@ -1438,7 +1438,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Contra quiénes ganó la guerra Zeus junto a sus hermanos?",
+        "texto": "¿Contra quiénes ganó la guerra junto a sus hermanos?",
         "opciones": [
           "Contra los titanes",
           "Contra los gigantes de hielo",
@@ -1447,7 +1447,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Qué le tocó gobernar a Zeus al repartir el mundo con sus hermanos?",
+        "texto": "¿Qué le tocó gobernar cuando repartió el mundo con sus hermanos?",
         "opciones": [
           "El cielo",
           "El mar",
@@ -1608,7 +1608,7 @@
     ],
     "preguntas": [
       {
-        "texto": "¿Qué animal creó Poseidón, según los mitos griegos?",
+        "texto": "¿Qué animal creó este dios, según los mitos griegos?",
         "opciones": [
           "El caballo",
           "El delfín",
@@ -1617,7 +1617,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Qué pasa cuando Poseidón golpea el suelo con su tridente?",
+        "texto": "¿Qué pasa cuando golpea el suelo con su arma?",
         "opciones": [
           "Tiembla la tierra",
           "Llueve fuego",
@@ -1626,11 +1626,11 @@
         "correcta": 0
       },
       {
-        "texto": "¿A qué hermanos les tocó repartir el mundo junto a Poseidón?",
+        "texto": "¿Con qué hermanos repartió el mundo este dios?",
         "opciones": [
-          "A Zeus y a Hades",
-          "A Ares y a Apolo",
-          "A Hermes y a Hefesto"
+          "Con Zeus y con Hades",
+          "Con Ares y con Apolo",
+          "Con Hermes y con Hefesto"
         ],
         "correcta": 0
       }
@@ -1709,7 +1709,7 @@
     ],
     "preguntas": [
       {
-        "texto": "¿Qué le permite hacer el casco de Hades?",
+        "texto": "¿Qué le permite hacer su casco a este dios?",
         "opciones": [
           "Volverse invisible",
           "Volar",
@@ -1718,7 +1718,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿De qué es dueño Hades bajo la tierra?",
+        "texto": "¿De qué es dueño este dios bajo la tierra?",
         "opciones": [
           "De todas las riquezas, desde el oro hasta las piedras preciosas",
           "Solo de las almas",
@@ -1727,7 +1727,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Qué reparto le tocó a Hades junto a sus hermanos?",
+        "texto": "¿Qué parte del mundo le tocó cuando lo repartió con sus hermanos?",
         "opciones": [
           "El reino de abajo",
           "El cielo",
@@ -3062,7 +3062,7 @@
     ],
     "preguntas": [
       {
-        "texto": "¿Qué parte del cuerpo de Aquiles quedó sin protección?",
+        "texto": "¿Qué parte del cuerpo de este guerrero quedó sin protección?",
         "opciones": [
           "El talón",
           "La mano",
@@ -3071,7 +3071,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Para qué sumergió la madre de Aquiles a su hijo en las aguas mágicas?",
+        "texto": "¿Para qué lo sumergió su madre en las aguas mágicas cuando era bebé?",
         "opciones": [
           "Para volverlo invulnerable",
           "Para curarlo de una enfermedad",
@@ -3080,7 +3080,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿En qué guerra peleó Aquiles?",
+        "texto": "¿En qué guerra peleó este guerrero?",
         "opciones": [
           "En la guerra de Troya",
           "En la guerra de los titanes",
@@ -3239,7 +3239,7 @@
     ],
     "preguntas": [
       {
-        "texto": "¿Qué buscaban Jasón y los Argonautas en su viaje?",
+        "texto": "¿Qué fueron a buscar este héroe y su tripulación hasta el fin del mundo conocido?",
         "opciones": [
           "El vellocino de oro",
           "La lanza dorada",
@@ -3248,7 +3248,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Cómo se llamaba el barco de Jasón y los Argonautas?",
+        "texto": "¿Cómo se llamaba el barco de este héroe?",
         "opciones": [
           "El Argo",
           "El Titán",
@@ -3257,7 +3257,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Qué aportaba cada Argonauta al grupo?",
+        "texto": "¿Qué aportaba al grupo cada integrante de su tripulación?",
         "opciones": [
           "Un talento distinto",
           "La misma fuerza que todos",

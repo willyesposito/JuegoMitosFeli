@@ -159,7 +159,8 @@ class CompilacionTest(unittest.TestCase):
             (raiz / 'Documentacion/adn_visual_personajes_v1.md').write_text(
                 '\n### Thor\n- **Acción y pose:**\n- **Dirección corporal:** lateral\n', encoding='utf-8')
             (raiz / 'Documentacion/matriz_adn_visual_numerica_v1.md').write_text('', encoding='utf-8')
-            (raiz / 'personajes.json').write_text('[]', encoding='utf-8')
+            (raiz / 'data').mkdir()
+            (raiz / 'data/personajes.json').write_text('[]', encoding='utf-8')
             with patch.object(g, 'RAIZ', carpeta):
                 adn, _, _ = g.cargar()
             self.assertEqual(adn['Thor']['accion'], '')

@@ -1,0 +1,106 @@
+"""Prepara la ilustración de un personaje para la carta en 3D.
+
+Uso:
+    python3 herramientas/capas_carta3d.py <carpeta-de-modelos> <id> [<id> ...]
+
+Por cada id lee imagenes/<id>.jpg y escribe en imagenes/carta3d/:
+    <id>-fondo.webp   la escena sin el personaje, con el hueco rellenado
+    <id>-capas.webp   en gris: arriba el recorte del personaje, abajo la profundidad
+
+Hay que volver a correrlo cada vez que cambia una ilustración.
+
+Necesita opencv-python, numpy y onnxruntime, más dos modelos que no van en el
+repo porque pesan 270 MB. Se bajan a la carpeta de modelos con estos nombres:
+    isnet.onnx  https://github.com/danielgatis/rembg/releases/download/v0.0.0/isnet-general-use.onnx
+    depth.onnx  https://github.com/fabio-sim/Depth-Anything-ONNX/releases/download/v2.0.0/depth_anything_v2_vits.onnx
+"""
+
+import sys
+from pathlib import Path
+
+import cv2
+import numpy as np
+import onnxruntime as ort
+
+RAIZ = Path(__file__).resolve().parent.parent
+SALIDA = RAIZ / "imagenes" / "carta3d"
+ANCHO, ALTO = 768, 1024
+
+# Partes que el recorte automático deja afuera y se recuperan por profundidad:
+# (x0, x1, y0, y1, profundidad mínima), en fracciones de la imagen.
+ZONAS = {
+    "thor": (0, 0.19, 0.50, 0.67, 0.30),
+    "poseidon": (0.68, 1, 0.30, 0.76, 0.22),
+    "cronos": (0.30, 0.70, 0.42, 0.88, 0.30),
+}
+
+
+def abrir_modelo(ruta):
+    opciones = ort.SessionOptions()
+    opciones.intra_op_num_threads = 2
+    return ort.InferenceSession(str(ruta), opciones)
+
+
+def correr(modelo, entrada):
+    nombre = modelo.get_inputs()[0].name
+    lote = entrada.astype(np.float32).transpose(2, 0, 1)[None]
+    salida = np.squeeze(modelo.run(None, {nombre: lote})[0])
+    return (salida - salida.min()) / (salida.max() - salida.min())
+
+
+def recorte(modelo, rgb):
+    m = correr(modelo, cv2.resize(rgb, (1024, 1024)) - 0.5)
+    return np.clip((cv2.resize(m, (ANCHO, ALTO)) - 0.08) / 0.84, 0, 1)
+
+
+def profundidad(modelo, rgb):
+    normal = (cv2.resize(rgb, (518, 518)) - [0.485, 0.456, 0.406]) / [0.229, 0.224, 0.225]
+    d = correr(modelo, normal)
+    return np.clip(cv2.resize(d, (ANCHO, ALTO), interpolation=cv2.INTER_CUBIC), 0, 1)
+
+
+def sumar_zona(m, d, zona):
+    x0, x1, y0, y1, minimo = zona
+    z = np.zeros((ALTO, ANCHO), np.float32)
+    z[int(y0 * ALTO):int(y1 * ALTO), int(x0 * ANCHO):int(x1 * ANCHO)] = 1
+    z = cv2.GaussianBlur(z, (0, 0), 4)
+    return np.maximum(m, z * np.clip((d - minimo) / 0.06, 0, 1)).astype(np.float32)
+
+
+def fondo_sin_personaje(im, m):
+    silueta = (m > 0.03).astype(np.uint8) * 255
+    grande = cv2.dilate(silueta, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (23, 23)))
+    chico = (ANCHO // 4, ALTO // 4)
+    hueco = (cv2.resize(grande, chico) > 0).astype(np.uint8) * 255
+    relleno = cv2.inpaint(cv2.resize(im, chico, interpolation=cv2.INTER_AREA), hueco, 6, cv2.INPAINT_TELEA)
+    relleno = cv2.resize(cv2.GaussianBlur(relleno, (0, 0), 3), (ANCHO, ALTO), interpolation=cv2.INTER_CUBIC)
+    a = cv2.GaussianBlur(grande, (0, 0), 5).astype(np.float32)[..., None] / 255
+    return (im * (1 - a) + relleno * a).astype(np.uint8)
+
+
+def main():
+    if len(sys.argv) < 3:
+        sys.exit(__doc__)
+    modelos = Path(sys.argv[1])
+    recortador = abrir_modelo(modelos / "isnet.onnx")
+    medidor = abrir_modelo(modelos / "depth.onnx")
+    SALIDA.mkdir(parents=True, exist_ok=True)
+
+    for pid in sys.argv[2:]:
+        im = cv2.imread(str(RAIZ / "imagenes" / f"{pid}.jpg"))
+        if im is None:
+            sys.exit(f"No existe imagenes/{pid}.jpg")
+        im = cv2.resize(im, (ANCHO, ALTO), interpolation=cv2.INTER_AREA)
+        rgb = cv2.cvtColor(im, cv2.COLOR_BGR2RGB).astype(np.float32) / 255
+        m, d = recorte(recortador, rgb), profundidad(medidor, rgb)
+        if pid in ZONAS:
+            m = sumar_zona(m, d, ZONAS[pid])
+        fondo = cv2.resize(fondo_sin_personaje(im, m), (576, 768), interpolation=cv2.INTER_AREA)
+        capas = cv2.cvtColor((np.vstack([m, d]) * 255).astype(np.uint8), cv2.COLOR_GRAY2BGR)
+        cv2.imwrite(str(SALIDA / f"{pid}-fondo.webp"), fondo, [cv2.IMWRITE_WEBP_QUALITY, 74])
+        cv2.imwrite(str(SALIDA / f"{pid}-capas.webp"), capas, [cv2.IMWRITE_WEBP_QUALITY, 82])
+        print(pid)
+
+
+if __name__ == "__main__":
+    main()

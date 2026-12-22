@@ -47,3 +47,18 @@ declarada en `nucleo.js`, que no haya anclas de capítulos rotas, que
 que los HTML no apunten a `/MundodeMitos/` y que `sw.js` incluya todos los
 archivos de runtime en raíz e `imagenes/`.
 
+## `capas_carta3d.py`
+
+Separa la ilustración de un personaje en las dos capas que usa la carta en
+3D: el fondo sin el personaje, y el recorte con su profundidad.
+
+**Cuándo correrlo:** cada vez que entra o cambia una ilustración. Si no, la
+carta en 3D muestra el recorte de la ilustración anterior.
+
+```
+python3 herramientas/capas_carta3d.py <carpeta-de-modelos> teseo ares
+```
+
+Los dos modelos que necesita no están en el repo por su peso. El encabezado
+del script dice de dónde bajarlos. Después de correrlo hay que mirar la carta:
+el recorte es automático y puede dejar afuera un objeto fino.

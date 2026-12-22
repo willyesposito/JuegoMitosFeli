@@ -2,6 +2,8 @@
 
 **Teseo es la referencia obligatoria de acabado.** Decisión de Willy del 7 de noviembre de 2026, registrada el 27 de noviembre. Animación fantástica cinematográfica semirrealista. La referencia gobierna la representación en todas las órdenes de producción. Cada personaje conserva su identidad, edad, contextura, pose, inventario y ambiente.
 
+Este archivo gobierna las **ilustraciones de los personajes**. Animaciones, efectos y pantallas del juego: `Documentacion/direccion_visual_juego.md`.
+
 ## 1. Referencia exacta
 
 Abrir [Teseo en la versión fijada](https://github.com/willyesposito/JuegoMitosFeli/blob/020e843b2991bc277aa0eacfe90f54c66689c516/imagenes/teseo.jpg), la última versión del personaje y la [lámina comentada](atlas_visual/README.md). Comparar rostro, cuerpo, materiales y luz. El registro conserva el alcance de cada aprobación.
@@ -20,11 +22,11 @@ El realismo humano convive con fantasía visible. Mantener el episodio, atributo
 
 Los efectos nacen del don o del contexto autorizado; deben reaccionar sobre tela, agua, suelo o luz de forma coherente. No inventar poderes para personas que no los tienen: en Andrómeda la maravilla puede estar en cielo y reflejos; en Eneas en el viaje y el paisaje, sin emisiones sobrenaturales propias. Conservar la regla de riqueza narrativa del 2026-11-04 en todo lo que no contradiga esta calibración de acabado.
 
-Nada de texto inventado, pseudoescritura, halo de santo, efectos que tapen rostro o identificador, violencia explícita, heridas, sexualización o amenaza dirigida. Mantener tono accesible y maravilloso para Feli.
+Nada de texto inventado, pseudoescritura, halo de santo, efectos que tapen rostro o identificador, violencia explícita, heridas, sexualización o amenaza dirigida. Mantener tono accesible y maravilloso.
 
 ## 5. Casiopea: control obligatorio de W
 
-**Exactamente cinco estrellas principales formando una W inequívoca**, reconocible de inmediato por una nena de 7 u 8 años. Cinco centros en orden izquierda a derecha: alto, bajo, alto, bajo, alto. Cuatro segmentos rectos finos pueden conectarlos para reforzar lectura; nunca arcos que produzcan otra figura.
+**Exactamente cinco estrellas principales formando una W inequívoca**, reconocible de inmediato. Cinco centros en orden izquierda a derecha: alto, bajo, alto, bajo, alto. Cuatro segmentos rectos finos pueden conectarlos para reforzar lectura; nunca arcos que produzcan otra figura.
 
 Reservar espacio oscuro limpio, separado de cabeza, peinado, corona, trono y adornos. No agregar estrellas secundarias, chispas, joyas o puntos luminosos en esa zona. Los brillos del mobiliario no deben crear una sexta estrella ni otra constelación.
 

@@ -145,7 +145,7 @@ async function main() {
     await mobile.goto(base + "index.html");
 
     const personajes = await mobile.evaluate(async () => {
-      const r = await fetch("personajes.json");
+      const r = await fetch("data/personajes.json");
       const j = await r.json();
       return Array.isArray(j) ? j : (j.personajes || []);
     });

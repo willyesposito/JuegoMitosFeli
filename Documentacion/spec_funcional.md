@@ -1,5 +1,7 @@
 # Spec funcional — Formato de carta + Ola 1 y 2 (v3: tiers + perfiles)
 
+> **Animaciones, efectos y aspecto de las pantallas:** manda `Documentacion/direccion_visual_juego.md` (2026-12-21). Este archivo define qué hace cada módulo.
+
 ## 0. Hub shell
 
 Pantalla principal: título del mundo, contador global ("Descubriste 34 de 80 héroes · 6 con historia completa") y una tarjeta grande por módulo con ícono, nombre y progreso propio. Navegación de una sola profundidad: hub → módulo → volver. Botón volver siempre visible y grande.
@@ -13,7 +15,7 @@ Pantalla principal: título del mundo, contador global ("Descubriste 34 de 80 h�
   "perfilActivo": 0,
   "perfiles": [
     {
-      "nombre": "Feli",
+      "nombre": "Jugadora",
       "dificultad": "normal",
       "creado": "2026-07-06",
       "global": {
@@ -59,9 +61,12 @@ La carta abierta tiene **tres caras**, y se muestra una por vez. El botón "← 
 1. **Evaluación:** un personaje está completo cuando la cantidad de capítulos encendidos en `global.capitulos[id]` iguala al total de capítulos **publicados** en su ficha del JSON.
 2. **Render condicional según `tier`:**
    - `"dorado"` → clase `.card-gold`: marco metálico dorado + gradiente holográfico CSS animado, sin peso de imagen.
-   - `"plateado"` → clase `.card-silver`: marco metálico plateado, efecto propio de menor intensidad (definir en Claude Design).
+   - `"plateado"` → clase `.card-silver`: marco metálico plateado, de menor intensidad que el dorado.
    - `"normal"` → sin clase de material.
 3. **Sello "Historia completa":** aparece en toda carta completa, en los tres tiers. Es el reconocimiento universal; el material es la jerarquía.
+4. **Arcoíris (solo partida Difícil):** aparece cuando la historia está completa **y** todos sus capítulos están leídos, en los tres tiers.
+
+La conversión a plata, oro o arcoíris es una sola animación; ver `Documentacion/direccion_visual_juego.md` §2.
 
 Regla de contenido: cada capítulo con contenido que lo pida lleva su "¿Por qué?". Los capítulos de bonificación se marcan visualmente distinto en la pista.
 
@@ -69,30 +74,30 @@ Regla de contenido: cada capítulo con contenido que lo pida lleva su "¿Por qu�
 
 El álbum. Muestra, filtra (Todas / Griega / Nórdica / Romana — confirmado, 3 cartas) y busca. Ya no desbloquea (eso es del Oráculo y el Cielo). Suma:
 - Indicador por carta de progreso de historia (ej. "3/4") y marco de material según tier si está completa.
-- **Cuatro estados visuales en grilla:** velada (apagada, misteriosa) · descubierta (color del personaje) · completa plateada (marco plateado) · completa dorada (marco dorado con brillo). Las normales completas muestran solo el sello. Pendiente en Claude Design: el tratamiento plateado (hoy existen velada/descubierta/dorada).
+- **Cuatro estados visuales en grilla:** velada (apagada, misteriosa) · descubierta (color del personaje) · completa plateada (marco plateado) · completa dorada (marco dorado con brillo). Las normales completas muestran solo el sello.
 - Vitrina de sets revelados (ver punto 6).
 - Contador de historias completas junto al de descubiertas.
 
 ### Preguntas de lectura (partida difícil)
 
-En partida difícil, cada capítulo encendido cierra con "¿Lo leíste? Respondé una pregunta": una pregunta de opción múltiple que se contesta con el texto de ese capítulo (`preguntas_lectura.json`). Acertar marca el capítulo como leído; el encabezado de la historia cuenta los leídos y la carta con todos sus capítulos ganados leídos lleva 📖 en la grilla. Errar no revela la correcta ni castiga: la pregunta se cierra con una invitación a releer y vuelve la próxima vez que se abre la historia. Las opciones se mezclan en cada intento. Fácil y Normal no muestran preguntas.
+En partida difícil, cada capítulo encendido cierra con "¿Lo leíste? Respondé una pregunta": una pregunta de opción múltiple que se contesta con el texto de ese capítulo (`preguntas_lectura.json`). Acertar marca el capítulo como leído; el encabezado de la historia cuenta los leídos y la carta con todos sus capítulos ganados leídos lleva 📖 en la grilla. El arcoíris pide además la historia completa. Errar no revela la correcta ni castiga: la pregunta se cierra con una invitación a releer y vuelve la próxima vez que se abre la historia. Las opciones se mezclan en cada intento. Fácil y Normal no muestran preguntas.
 
 ## 3. Módulo Oráculo de Delfos (descubrimiento)
 
 Dos modos, elegibles con un toggle claro al entrar.
 
-**Modo fácil (por defecto):** la carta del día se descubre con una sola pista y un tap correcto sobre una grilla chica de candidatos. Casi regalado. Objetivo: mazo grande rápido. Al acertar, el personaje entra a `descubiertos` con su capítulo `base` encendido, y se muestra su ficha.
+**Modo fácil (por defecto):** la carta elegida en el abanico va soltando pistas (la luz de su mitología, dos pistas, la silueta y la tercera pista) y se la adivina entre cinco nombres, en cualquier momento. Sin cuenta regresiva: después de la última pista, espera. Errar apaga ese nombre y suelta otra pista. Detalle en `Documentacion/direccion_visual_juego.md` §3. Si el dispositivo no puede con el 3D, sale la versión simple: una sola pista y la grilla de nombres. Objetivo: mazo grande rápido. Al acertar, el personaje entra a `descubiertos` con su capítulo `base` encendido, y se muestra su ficha.
 
 **Modo difícil (opcional):** el rompecabezas completo de 3 pistas secuenciales (amplio → numérico → singular) con feedback paramétrico tipo Mastermind entre intentos. Acertar sin fallar da la **versión especial** del capítulo base: texto extendido, y la carta nace ya con un capítulo de bonificación encendido. Fallar cierra "las nieblas de Delfos hasta mañana", sin tono punitivo.
 
-Un personaje nuevo por día en cualquiera de los dos modos. Regla de redacción de pistas: no nombrar al personaje ni su objeto en las pistas 1 y 2; la 3 puede ser inequívoca. Formato en JSON: `pistas_deduccion` = array de exactamente 3 strings. Ejemplos que fijan el estándar:
+Sin límite diario en ninguno de los dos modos (decisión de julio 2026). **Consulta dorada:** los dorados se descubren con una pregunta del guardián que no nombra al personaje, ni en el texto ni en las opciones. Regla de redacción de pistas: no nombrar al personaje ni su objeto en las pistas 1 y 2; la 3 puede ser inequívoca. Formato en JSON: `pistas_deduccion` = array de exactamente 3 strings. Ejemplos que fijan el estándar:
 
 - Penélope: ["La figura oculta jamás cruzó el puente Bifröst.", "Su astucia es cinco veces su fuerza.", "Su mayor victoria fue tejida de día y destejida de noche."]
 - Thor: ["El Olimpo nunca fue su hogar.", "Su fuerza es máxima, pero su astucia es de las más bajas.", "Su arma favorita siempre vuelve a su mano."]
 
 ## 4. Módulo El Cielo de los Mitos (constelaciones — descubre y enciende capítulos)
 
-Cielo nocturno SVG. Feli conecta estrellas siguiendo el patrón real simplificado de una constelación; al completarla se ilumina, se dibuja la figura, y se revela un capítulo de historia con su "¿Por qué?" (por qué esa historia quedó en el cielo).
+Cielo nocturno SVG. La jugadora conecta estrellas siguiendo el patrón real simplificado de una constelación; al completarla se ilumina, se dibuja la figura, y se revela un capítulo de historia con su "¿Por qué?" (por qué esa historia quedó en el cielo).
 
 - Datos en `constelaciones.json`: id, nombre, coordenadas de estrellas (0-100), orden de trazo, personajeAsociado, capituloQueEnciende, mito suavizado, porque, estado (borrador/publicado).
 - Catálogo inicial (10): Perseo, Andrómeda, Casiopea, Pegaso, Osa Mayor (Calisto), Orión, Escorpio, Leo (→ Heracles), Corona Boreal (→ Ariadna y Teseo), Géminis. Nota v3: 4 de las 10 tocan el ciclo de Perseo — por eso Perseo es tier dorado.
@@ -102,7 +107,7 @@ Cielo nocturno SVG. Feli conecta estrellas siguiendo el patrón real simplificad
 
 ## 5. Módulo Ordená el Mito (Ola 2 — enciende capítulos)
 
-Las escenas de un mito aparecen desordenadas como mini-tarjetas ilustradas. Feli las secuencia en orden **causal** (qué causa qué, no cronología plana). Al ordenar bien, se enciende un capítulo del personaje protagonista de ese mito.
+Las escenas de un mito aparecen desordenadas como mini-tarjetas ilustradas. La jugadora las secuencia en orden **causal** (qué causa qué, no cronología plana). Al ordenar bien, se enciende un capítulo del personaje protagonista de ese mito.
 
 - Datos: cada mito secuenciable define personaje, escenas (con texto corto e ícono), orden correcto, capituloQueEnciende, estado (borrador/publicado), y el "¿Por qué?" que se revela al completar.
 - Es el tutorial encubierto de la estructura narrativa: entrena secuencia causa-efecto, base de todo lo demás.
@@ -129,7 +134,7 @@ Los Más Valientes sigue sin resolver — no es parte de la publicación de hoy.
 
 ## Reglas de UI transversales
 
-Botones grandes, tipografía redondeada sin infantilizar, animaciones suaves, cero inglés visible, todo operable con una mano en celular. Ningún módulo castiga: los fallos redirigen con humor o misterio, nunca con "perdiste".
+Botones grandes, tipografía redondeada sin infantilizar, movimiento suave en lo cotidiano (botones, paneles) y espectacular al abrir o convertir cartas (`Documentacion/direccion_visual_juego.md`), cero inglés visible, todo operable con una mano en celular. Ningún módulo castiga: los fallos redirigen con humor o misterio, nunca con "perdiste".
 
 ## Definición de listo
 

@@ -690,7 +690,7 @@ async function cargarCatalogosDestino() {
     } catch (e) { return null; }
   };
   const [cielo, ordena, mapa] = await Promise.all([
-    leerCielo(), leer("mitos_ordena.json"), leer("viajes.json"), cargarParesEspejo()
+    leerCielo(), leer("data/mitos_ordena.json"), leer("data/viajes.json"), cargarParesEspejo()
   ]);
   catalogosDestino = { cielo, ordena, mapa };
   return catalogosDestino;
