@@ -110,6 +110,8 @@ export class Dorada extends Base {
   dora(t) {
     this.luzPropia ??= this.luzC; const { s, L } = this, u = this.carta.u, k = t < this.Tr ? s.conv * .55 : .8, luz = mz(L, ORO, k);
     u.uTinte.value.set(...BRONCE); u.uTinte2.value.set(...METAL.oro); u.uConv.value = s.conv; u.uGris.value = s.gris; u.uOro.value = .5 + .5 * s.vida; this.halo.u.uC?.value.set(...luz); this.haces.u.uC?.value.set(...por(luz, .55)); this.anT.u.uC?.value.set(...por(ORO, 1.3)); this.luzC = mz(this.luzPropia, por(ORO, .6), k);
+    // donde la luz viene de atrás el marco quedaba apagado: al dorarse, la luz pasa al frente
+    this.dirPropia ??= this.luzD; this.luzD = mz(this.dirPropia, [0, .2, .7], Math.min(1, s.conv * 1.2));
   }
   alLiviano() { this.leves.forEach(x => { x.visible = false; }); }
   // al cerrar: la carta queda como nueva y se libera todo lo demás
