@@ -83,9 +83,9 @@ void main(){
   float banda=exp(-pow((vU.x+vU.y*.55-.78+px.x*1.5-px.y*.9)*3.2,2.));c+=c*banda*.30*uOro+vec3(1.,.86,.55)*banda*.05*uOro;
   // placa con el nombre
   float pl=placa(vU);
-  if(pl<0.){vec3 e=uCol*(.32+.5*smoothstep(-60.,0.,-abs(pl+30.)))*(.7+.6*vU.x);vec3 r=reflect(-vV,normalize(R*vec3(0.,0.,1.)));e+=ambiente(r)*.10;
-    vec2 un=vec2((vU.x-.5)*768./536.+.5,(vU.y*1024.-104.)/92.+.5);float t=texture2D(tNombre,un).r;float t2=texture2D(tNombre,un+vec2(-.0025,.018)).r;
-    e*=1.-.6*t2*(1.-t);c=mix(mix(e,vec3(.03,.03,.05)+e*.0,uVelo),tinte(vU)*(.75+.75*un.y+ambiente(r)*.35),t*(1.-uVelo));}
+  if(pl<0.){vec3 e=uCol*.5*(.32+.5*smoothstep(-60.,0.,-abs(pl+30.)))*(.7+.6*vU.x);vec3 r=reflect(-vV,normalize(R*vec3(0.,0.,1.)));e+=ambiente(r)*.10;
+    vec2 un=vec2((vU.x-.5)*768./536.+.5,(vU.y*1024.-104.)/92.+.5);float t=texture2D(tNombre,un,-.8).r;float t2=texture2D(tNombre,un+vec2(-.0025,.018)).r;
+    e*=1.-.6*t2*(1.-t);c=mix(mix(e,vec3(.03,.03,.05)+e*.0,uVelo),mix(tinte(vU),vec3(1.,.96,.87),.8)*.95,t*(1.-uVelo));}
   else if(uVelo>.001){vec2 g=(vU-vec2(.5,.56))*vec2(.75,1.);float n=fb(vU*.5+vec2(uT*.01,-uT*.025));vec3 ve=uVeloC*(.05+1.15*exp(-dot(g,g)*9.)*(.45+n))+uVeloC*.35*pow(n,3.);c=mix(c,ve*mix(.35,1.,smoothstep(-.02,.17,v)),uVelo);}
   float ia=hayArco(vU);vec3 ir=irisa(vU,px);if(ia>0.){float bb=.5+.5*sin((vU.x+vU.y*.6+px.x*1.4-px.y)*9.);c+=ir*ia*(.03+.13*bb*bb)*(.35+dot(c,vec3(.33)));}
   c=apaga(c,vU)+filo(vU)*.22;
@@ -155,11 +155,11 @@ function formaRedonda(an, al, r) {
   s.lineTo(-x + r, y); s.absarc(-x + r, y - r, r, Math.PI / 2, Math.PI); s.lineTo(-x, -y + r); s.absarc(-x + r, -y + r, r, Math.PI, Math.PI * 1.5); return s;
 }
 
+// solo el nombre, lo más grande que entre: el título va en texto común al pie de la escena
 function rotulo(f) {
   const c = document.createElement('canvas'); c.width = 1072; c.height = 184; const x = c.getContext('2d');
   x.fillStyle = '#000'; x.fillRect(0, 0, 1072, 184); x.fillStyle = '#fff'; x.textAlign = 'center'; x.textBaseline = 'alphabetic';
-  x.letterSpacing = '6px'; x.font = '800 88px Cinzel, serif'; x.fillText(f.nombre.toUpperCase(), 539, 98);
-  x.letterSpacing = '1px'; let t = 38; do { x.font = `700 ${t--}px Cinzel, serif`; } while (x.measureText(f.titulo).width > 900); x.fillText(f.titulo, 536, 148);
+  x.letterSpacing = '4px'; let t = 138; const n = f.nombre.toUpperCase(); do { x.font = `800 ${t -= 2}px Cinzel, serif`; } while (x.measureText(n).width > 980); x.fillText(n, 538, 92 + t * .35);
   const t2 = new T.CanvasTexture(c); t2.colorSpace = T.NoColorSpace; t2.anisotropy = 4; return t2;
 }
 

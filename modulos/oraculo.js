@@ -58,7 +58,7 @@ function finalDeApertura(p, sinFallar, resultado) {
   setTimeout(() => contarLoQueEncendio(resultado()), 900);
   return {
     sello: `¡Apareció ${p.nombre}!`,
-    texto: sinFallar ? "Sin fallar ni una vez 🌟" : "",
+    texto: p.titulo + (sinFallar ? "\nSin fallar ni una vez 🌟" : ""),
     acciones: [["ver", "Ver su carta"], ["otra", "Abrir otra"]]
   };
 }

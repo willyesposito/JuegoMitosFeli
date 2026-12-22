@@ -25,17 +25,19 @@ La primera implementación aprobada es la carta en 3D, probada en dos páginas: 
 
 ## 3. Las pistas son el desafío
 
-En el modo Fácil del Oráculo la carta suelta, en este orden: la luz de su mitología, dos pistas, la silueta y la tercera pista. Los nombres para elegir están desde el principio y se puede contestar en cualquier momento.
+En el modo Fácil del Oráculo la carta muestra al empezar la luz de su mitología y **las dos primeras pistas juntas**. Los nombres para elegir están desde el principio y se puede contestar en cualquier momento.
 
-- Las pistas caen solas cada pocos segundos, pero **no hay cuenta regresiva ni apuro**: después de la última, la carta espera.
-- Tocar la carta o "Otra pista" adelanta la siguiente.
-- Errar apaga ese nombre y suelta otra pista. Nunca bloquea ni saca la carta.
+- **Las demás pistas salen solo después de un fallo:** con el primero, la silueta; con el segundo, la tercera pista. No caen por tiempo ni hay botón para pedirlas (corrección de Willy después de probarlo en el celular, 2026-12-21).
+- No hay cuenta regresiva ni apuro: la carta espera.
+- Errar apaga ese nombre. Nunca bloquea ni saca la carta.
 - Los nombres de relleno salen de personajes sin descubrir y se eligen para que cada pista descarte alguno.
 - La jugadora sigue eligiendo qué carta perseguir en el abanico.
 
 El modo Difícil del Oráculo conserva su desafío de comparación de cualidades y la consulta dorada conserva su guardián. Los dos terminan con la misma apertura.
 
 **Preguntas del guardián:** ni la pregunta ni sus opciones nombran al personaje de la carta. Se habla de "este héroe", "esta diosa" o "su martillo".
+
+**Textos que se lean.** En la placa de la carta va solo el nombre, claro sobre fondo oscuro y lo más grande que entre. El título del personaje y las pistas van como texto común de la pantalla, nunca dibujados dentro de la carta. Mínimo 16 px.
 
 ## 4. Con qué se hace
 

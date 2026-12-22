@@ -30,14 +30,14 @@ export default class Apertura extends Base {
     this.zonaM = [.5, .4, 300]; this.zonaF = [.5, .5, 420]; this.vista = null;
   }
   pon(carta, mito) {
-    this.carta?.remove(this.halo); if (this.carta) this.esc.remove(this.carta); this.carta = carta; carta.add(this.halo); this.esc.add(carta); this.mito = LUZ_MITO[mito] ?? carta.ficha.luz; this.ev = { luz: 2, p1: 4.6, p2: 10, sil: 15.6, p3: 18.8, abre: 1e9, mal: -9 }; this.vista = null; return this;
+    this.carta?.remove(this.halo); if (this.carta) this.esc.remove(this.carta); this.carta = carta; carta.add(this.halo); this.esc.add(carta); this.mito = LUZ_MITO[mito] ?? carta.ficha.luz; this.ev = { luz: 1.6, p1: 3.2, sil: 1e9, p3: 1e9, abre: 1e9, mal: -9 }; this.vista = null; return this;
   }
   // la carta ya está adivinada (modo difícil, consulta dorada): toma la luz de su mitología y se abre
-  directa() { this.ev = { luz: .9, p1: 1e9, p2: 1e9, sil: 1e9, p3: 1e9, abre: 1.7, mal: -9 }; return this; }
+  directa() { this.ev = { luz: .9, p1: 1e9, sil: 1e9, p3: 1e9, abre: 1.7, mal: -9 }; return this; }
   reloj(t) { return t - this.ev.abre; }
   cada(t) {
     const s = this.s, c = this.carta, u = c.u, e = this.ev, q = this.quieto ? 0 : 1, tr = t - e.abre, tm = Math.min(t, e.abre), M = this.M;
-    const orden = [e.luz, e.p1, e.p2, e.sil, e.p3], ult = orden.filter(x => x <= tm).pop() ?? -9, sig = orden.find(x => x > tm), d = t - ult, L = late(d) * (tr < 0 ? 1 : Math.exp(-tr * 5)) * q, pre = sig && tr < 0 ? paso(sig - .7, sig, tm) * q : 0;
+    const orden = [e.luz, e.p1, e.sil, e.p3], ult = orden.filter(x => x <= tm).pop() ?? -9, sig = orden.find(x => x > tm), d = t - ult, L = late(d) * (tr < 0 ? 1 : Math.exp(-tr * 5)) * q, pre = sig && tr < 0 ? paso(sig - .7, sig, tm) * q : 0;
     const mi = mz(VIOLETA, this.mito, paso(e.luz, e.luz + .5, tm)), co = mz(mi, c.ficha.luz, s.abre), cl = por(co, 1.6);
     // giro: de espaldas, media vuelta con la silueta, y vuelta completa al abrirse
     const vai = Math.sin(tm * .8) * .20 * q, A = Math.PI + Math.PI * suave((tm - e.sil) / (q ? .95 : .01)) + vai, meta = Math.ceil((A + Math.PI * .9) / (2 * Math.PI)) * 2 * Math.PI, m = t - e.mal;
