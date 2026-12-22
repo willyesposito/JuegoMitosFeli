@@ -70,8 +70,9 @@ body { background: linear-gradient(180deg, #171038, #3a1d42 60%, #120a26) fixed;
 .mayor { color: var(--oro) !important; }
 .menor { color: var(--arcilla) !important; }
 
-.oraculo-lista { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px; margin: 12px 0 4px; }
-.oraculo-lista .renglon { grid-template-columns: 1fr; min-height: 48px; padding: 6px 14px; background: rgba(var(--tinte), .82); font: 800 1.0625rem/1.15 var(--voz); }
+.oraculo-lista { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px; margin: 12px 0 4px; border-radius: 12px; background: rgba(var(--tinte), .9); box-shadow: 0 0 0 9px rgba(var(--tinte), .9); }
+.oraculo-lista .renglon:disabled { opacity: .5; text-decoration: line-through; }
+.oraculo-lista .renglon { grid-template-columns: 1fr; min-height: 48px; padding: 6px 14px; background: linear-gradient(170deg, rgba(74, 56, 148, .62), rgba(40, 28, 92, .5) 70%); border-color: rgba(255, 216, 103, .36); font: 800 1.0625rem/1.15 var(--voz); }
 .oraculo-lista p { grid-column: 1 / -1; padding: 18px 0; text-align: center; color: var(--marfil-suave); }
 .oraculo-main > .boton { flex: none; }
 

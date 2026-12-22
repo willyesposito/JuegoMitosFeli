@@ -271,6 +271,7 @@ const IMAGENES = [
   "imagenes/pantallas/cielo.webp",
   "imagenes/pantallas/coleccion.webp",
   "imagenes/pantallas/espejo.webp",
+  "imagenes/pantallas/espejo-egipto.webp",
   "imagenes/pantallas/marco-griega-bronce.webp",
   "imagenes/pantallas/marco-griega-plata.webp",
   "imagenes/pantallas/marco-griega-oro.webp",

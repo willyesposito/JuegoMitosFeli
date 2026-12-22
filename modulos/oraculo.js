@@ -437,17 +437,17 @@ function renderDificil(alEmpezar = false) {
     <label class="campo">${iconoUI("buscar")}<input type="search" id="oraculo-buscador" placeholder="¿Quién es? Buscá su nombre" autocomplete="off" aria-label="Buscar un nombre"></label>
     <div class="oraculo-lista" id="oraculo-lista"></div>
     <button class="boton boton--llano" id="oraculo-dejar">Elegir otra carta</button>`, { calma: true, nuevas: alEmpezar });
-  listaConBuscador(busquedaDificil, texto => { busquedaDificil = texto; }, onGuessDificil);
+  listaConBuscador(busquedaDificil, texto => { busquedaDificil = texto; }, onGuessDificil, intentosDificil.map(p => p.id));
   document.getElementById("oraculo-dejar").addEventListener("click", iniciarConsulta);
   if (alEmpezar) main.scrollTop = 0;
 }
 
 /* La lista de nombres sin descubrir, con su buscador (difícil y deseo). */
-function listaConBuscador(busqueda, alBuscar, alElegir) {
+function listaConBuscador(busqueda, alBuscar, alElegir, probados = []) {
   const campo = document.getElementById("oraculo-buscador"), lista = document.getElementById("oraculo-lista");
   const llenar = () => {
     const hay = candidatosSinDescubrir().filter(p => normalizar(p.nombre).includes(normalizar(campo.value)));
-    lista.innerHTML = hay.map(p => `<button class="renglon" data-id="${p.id}">${p.nombre}</button>`).join("") || "<p>Nadie coincide con esa búsqueda</p>";
+    lista.innerHTML = hay.map(p => `<button class="renglon" data-id="${p.id}"${probados.includes(p.id) ? " disabled" : ""}>${p.nombre}</button>`).join("") || "<p>Nadie coincide con esa búsqueda</p>";
     if (sala) sala.mide();
   };
   campo.value = busqueda;

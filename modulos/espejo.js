@@ -28,8 +28,8 @@
    mismo juego anda con las miniaturas y una ceremonia simple. */
 
 const MUNDOS = {
-  nordica: { nombre: "El norte", en: "en el norte", heroes: "Héroes del norte" },
-  egipcia: { nombre: "Egipto", en: "en Egipto", heroes: "Héroes de Egipto" },
+  nordica: { lamina: "espejo", nombre: "El norte", en: "en el norte", heroes: "Héroes del norte" },
+  egipcia: { lamina: "espejo-egipto", nombre: "Egipto", en: "en Egipto", heroes: "Héroes de Egipto" },
 };
 let mundo = "nordica";
 let jugables = [];        // pares publicados y con ambos personajes descubiertos, de todos los mundos
@@ -414,6 +414,7 @@ function elegirMundo(id) {
   document.body.dataset.mundo = id;
   catalogo = delMundo(jugables, id);
   selG = null; selN = null; parEnCurso = null; idx = 0;
+  document.getElementById("espejo-lamina").src = `imagenes/pantallas/${MUNDOS[id].lamina}.webp`;
   document.getElementById("espejo-lado-abajo").textContent = MUNDOS[id].nombre;
   document.getElementById("espejo-col-nordico").setAttribute("aria-label", MUNDOS[id].heroes);
   if (mundos) { mundos.suelta(0); mundos.suelta(1); mundos.mundo(id); }

@@ -6,6 +6,7 @@
 
 /* ---------- Tablero ---------- */
 .espejo-mundo { --alto: clamp(84px, calc((100dvh - 340px) / 4), 150px); position: relative; flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: center; transition: opacity .35s; }
+.espejo-mundo:has(.espejo-mundos:not(.oculto)) { --alto: clamp(76px, calc((100dvh - 365px) / 4), 150px); }
 body:not([data-fase="apareando"]) .espejo-mundo { opacity: 0; pointer-events: none; }
 
 .espejo-lado { font: 800 1.125rem/1 var(--inscripcion); letter-spacing: 1px; text-align: center; text-shadow: 0 1px 2px var(--noche-0), 0 0 12px var(--noche-0); margin-bottom: 7px; }
@@ -72,7 +73,8 @@ body:not(.con-lienzo) .espejo-categoria { top: 60px; display: flex; flex-directi
 @media (min-aspect-ratio: 1/1) {
   .espejo { max-width: none; }
   .espejo-mundo { --alto: clamp(70px, calc((100dvh - 220px) / 2.3), 170px); }
-  .espejo-fila { grid-template-rows: auto; }
+  .espejo-mundo:has(.espejo-mundos:not(.oculto)) { --alto: clamp(62px, calc((100dvh - 250px) / 2.3), 170px); }
+  .espejo-fila { grid-template-rows: auto; column-gap: 24px; }
   .con-lienzo .espejo-idea { left: 54%; bottom: 40%; }
   .con-lienzo .espejo-categoria { left: 54%; top: 0; display: flex; flex-direction: column; justify-content: center; background: linear-gradient(90deg, transparent, rgba(8, 7, 30, .9) 24%); }
   body:not([data-fase="apareando"]) .espejo :is(.barra-titulo, .barra-cuenta) { visibility: hidden; }
