@@ -26,11 +26,12 @@ RAIZ = Path(__file__).resolve().parent.parent
 SALIDA = RAIZ / "imagenes" / "carta3d"
 ANCHO, ALTO = 768, 1024
 
-# Objetos que el recorte automático deja afuera y se recuperan por profundidad:
+# Partes que el recorte automático deja afuera y se recuperan por profundidad:
 # (x0, x1, y0, y1, profundidad mínima), en fracciones de la imagen.
 ZONAS = {
     "thor": (0, 0.19, 0.50, 0.67, 0.30),
     "poseidon": (0.68, 1, 0.30, 0.76, 0.22),
+    "cronos": (0.30, 0.70, 0.42, 0.88, 0.30),
 }
 
 

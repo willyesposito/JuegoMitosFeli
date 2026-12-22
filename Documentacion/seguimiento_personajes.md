@@ -42,22 +42,22 @@ Todas las imágenes de la columna «Imagen integrada» están integradas. La col
 | Apolo (`apolo`) | [imagenes/apolo.png](../imagenes/apolo.png) | — | Aprobada documentada; mismo blob | 2026-10-02 23:23:45 (UTC−03) | [A] |
 | Aquiles (`aquiles`) | [imagenes/aquiles.png](../imagenes/aquiles.png) | — | Sin constancia | — | [C] |
 | Aracne (`aracne`) | [imagenes/aracne.png](../imagenes/aracne.png) | — | Sin constancia | — | [C] |
-| Ares (`ares`) | [imagenes/ares.png](../imagenes/ares.png) | — | Sin constancia | — | [C] |
+| Ares (`ares`) | [imagenes/ares.jpg](../imagenes/ares.jpg) | — | Rehecha en diciembre de 2026; se aprueba al mergear el PR #75. Fobos y Deimos, sus hijos, lo acompañan (Ilíada 13); forma de humo y brasas: interpretación artística | — | [PR #75](https://github.com/willyesposito/JuegoMitosFeli/pull/75) |
 | Ariadna (`ariadna`) | [imagenes/ariadna.png](../imagenes/ariadna.png) | — | Sin constancia | — | [C] |
 | Artemisa (`artemisa`) | [imagenes/artemisa.jpg](../imagenes/artemisa.jpg) | — | Sin constancia | — | [C] |
 | Atalanta (`atalanta`) | [imagenes/atalanta.png](../imagenes/atalanta.png) | — | Sin constancia | — | [C] |
 | Atenea (`atenea`) | [imagenes/atenea.jpg](../imagenes/atenea.jpg) | — | Mención histórica; sin acta individual | — | [H] |
 | Atlas (`atlas`) | [imagenes/atlas.jpg](../imagenes/atlas.jpg) | — | Sin constancia | — | [C] |
-| Balder (`balder`) | [imagenes/balder.png](../imagenes/balder.png) | — | Sin constancia | — | [C] |
+| Balder (`balder`) | [imagenes/balder.jpg](../imagenes/balder.jpg) | — | Rehecha en diciembre de 2026; se aprueba al mergear el PR #75. Salón Breidablik y cosas que juraron no dañarlo (Gylfaginning 22 y 49); objetos flotando: interpretación artística | — | [PR #75](https://github.com/willyesposito/JuegoMitosFeli/pull/75) |
 | Belerofonte (`belerofonte`) | [imagenes/belerofonte.png](../imagenes/belerofonte.png) | — | Sin constancia | — | [C] |
 | Calipso (`calipso`) | [imagenes/calipso.jpg](../imagenes/calipso.jpg) | — | Sin constancia | — | [C] |
 | Calisto (`calisto`) | [imagenes/calisto.png](../imagenes/calisto.png) | — | Sin constancia | — | [C] |
 | Casandra (`casandra`) | [imagenes/casandra.png](../imagenes/casandra.png) | — | Sin constancia | — | [C] |
 | Casiopea (`casiopea`) | [imagenes/casiopea.png](../imagenes/casiopea.png) | [Produccion/revision_coherencia_2026-11-05/casiopea/propuesta.png](../Produccion/revision_coherencia_2026-11-05/casiopea/propuesta.png) | Propuesta pendiente de aprobación | — | [R] |
-| Cástor y Pólux (`castor_polux`) | [imagenes/castor_polux.png](../imagenes/castor_polux.png) | — | Sin constancia | — | [C] |
+| Cástor y Pólux (`castor_polux`) | [imagenes/castor_polux.jpg](../imagenes/castor_polux.jpg) | — | Rehecha en diciembre de 2026; se aprueba al mergear el PR #75. Cástor domador de caballos y Pólux boxeador (Ilíada 3); luz compartida por la inmortalidad: interpretación artística | — | [PR #75](https://github.com/willyesposito/JuegoMitosFeli/pull/75) |
 | Cerbero (`cerbero`) | [imagenes/cerbero.png](../imagenes/cerbero.png) | — | Sin constancia | — | [C] |
 | Circe (`circe`) | [imagenes/circe.png](../imagenes/circe.png) | — | Sin constancia | — | [C] |
-| Cronos (`cronos`) | [imagenes/cronos.png](../imagenes/cronos.png) | — | Sin constancia | — | [C] |
+| Cronos (`cronos`) | [imagenes/cronos.jpg](../imagenes/cronos.jpg) | — | Rehecha en diciembre de 2026; se aprueba al mergear el PR #75. Hoz y piedra envuelta en pañales en lugar de Zeus (Teogonía); rayo de luz y titanes en las nubes: interpretación artística | — | [PR #75](https://github.com/willyesposito/JuegoMitosFeli/pull/75) |
 | Dafne (`dafne`) | [imagenes/dafne.png](../imagenes/dafne.png) | — | Sin constancia | — | [C] |
 | Dédalo (`dedalo`) | [imagenes/dedalo.png](../imagenes/dedalo.png) | — | Sin constancia | — | [C] |
 | Deméter (`demeter`) | [imagenes/demeter.jpg](../imagenes/demeter.jpg) | — | Sin constancia | — | [C] |
@@ -71,13 +71,13 @@ Todas las imágenes de la columna «Imagen integrada» están integradas. La col
 | Fénix (`fenix`) | [imagenes/fenix.png](../imagenes/fenix.png) | — | Sin constancia | — | [C] |
 | Fenrir (`fenrir`) | [imagenes/fenrir.png](../imagenes/fenrir.png) | — | Sin constancia | — | [C] |
 | Freya (`freya`) | [imagenes/freya.jpg](../imagenes/freya.jpg) | — | Sin constancia | — | [C] |
-| Frigg (`frigg`) | [imagenes/frigg.png](../imagenes/frigg.png) | [Produccion/revision_coherencia_2026-11-05/frigg/referencia.png](../Produccion/revision_coherencia_2026-11-05/frigg/referencia.png) | Propuesta pendiente; referencia de acabado | — | [R] |
+| Frigg (`frigg`) | [imagenes/frigg.jpg](../imagenes/frigg.jpg) | — | Rehecha en diciembre de 2026; se aprueba al mergear el PR #75. Juramento de todas las cosas, menos el muérdago (Gylfaginning 49); hilos de luz: interpretación artística | — | [PR #75](https://github.com/willyesposito/JuegoMitosFeli/pull/75) |
 | Hades (`hades`) | [imagenes/hades.jpg](../imagenes/hades.jpg) | — | Sin constancia | — | [C] |
 | Héctor (`hector`) | [imagenes/hector.png](../imagenes/hector.png) | — | Sin constancia | — | [C] |
 | Hefesto (`hefesto`) | [imagenes/hefesto.png](../imagenes/hefesto.png) | — | Sin constancia | — | [C] |
 | Heimdall (`heimdall`) | [imagenes/heimdall.jpg](../imagenes/heimdall.jpg) | — | Sin constancia | — | [C] |
-| Hel (`hel`) | [imagenes/hel.png](../imagenes/hel.png) | — | Sin constancia | — | [C] |
-| Helena (`helena`) | [imagenes/helena.jpg](../imagenes/helena.jpg) | — | Sin constancia | — | [C] |
+| Hel (`hel`) | [imagenes/hel.jpg](../imagenes/hel.jpg) | — | Rehecha en diciembre de 2026; se aprueba al mergear el PR #75. Mitad color piel y mitad azul oscuro (Gylfaginning 34); almas al fondo y brillo: interpretación artística | — | [PR #75](https://github.com/willyesposito/JuegoMitosFeli/pull/75) |
+| Helena (`helena`) | [imagenes/helena.jpg](../imagenes/helena.jpg) | — | Rehecha en diciembre de 2026; se aprueba al mergear el PR #75. En las murallas de Troya (Ilíada 3), con la flota griega; bordados de barcos: interpretación artística | — | [PR #75](https://github.com/willyesposito/JuegoMitosFeli/pull/75) |
 | Helios (`helios`) | [imagenes/helios.png](../imagenes/helios.png) | — | Sin constancia | — | [C] |
 | Hera (`hera`) | [imagenes/hera.jpg](../imagenes/hera.jpg) | — | Sin constancia | — | [C] |
 | Heracles (`heracles`) | [imagenes/heracles.jpg](../imagenes/heracles.jpg) | — | Sin constancia | — | [C] |
@@ -101,7 +101,7 @@ Todas las imágenes de la columna «Imagen integrada» están integradas. La col
 | Orión (`orion`) | [imagenes/orion.png](../imagenes/orion.png) | — | Sin constancia | — | [C] |
 | Pan (`pan`) | [imagenes/pan.png](../imagenes/pan.png) | — | Sin constancia | — | [C] |
 | Pandora (`pandora`) | [imagenes/pandora.jpg](../imagenes/pandora.jpg) | — | Sin constancia | — | [C] |
-| Paris (`paris`) | [imagenes/paris.png](../imagenes/paris.png) | — | Sin constancia | — | [C] |
+| Paris (`paris`) | [imagenes/paris.jpg](../imagenes/paris.jpg) | — | Rehecha en diciembre de 2026; se aprueba al mergear el PR #75. Juicio de las tres diosas, con sus aves; siluetas de luz: interpretación artística | — | [PR #75](https://github.com/willyesposito/JuegoMitosFeli/pull/75) |
 | Pegaso (`pegaso`) | [imagenes/pegaso.png](../imagenes/pegaso.png) | — | Sin constancia | — | [C] |
 | Penélope (`penelope`) | [imagenes/penelope.jpg](../imagenes/penelope.jpg) | — | Sin constancia | — | [C] |
 | Pentesilea (`pentesilea`) | [imagenes/pentesilea.png](../imagenes/pentesilea.png) | — | Sin constancia | — | [C] |
