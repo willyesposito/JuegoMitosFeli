@@ -59,7 +59,7 @@ vec3 agua(vec2 u,inout vec3 n,out float gota){vec2 q=u*vec2(1.5,.75);float a=fb(
 const V_CARTA = `varying vec3 vP,vW;varying vec2 vU;void main(){vP=position;vU=position.xy/vec2(${AN},${AL})+.5;vec4 w=modelMatrix*vec4(position,1.);vW=w.xyz;gl_Position=projectionMatrix*viewMatrix*w;}`;
 
 const F_FRENTE = COMUN + /* glsl */`
-uniform sampler2D tFondo,tCapas,tMarco,tNombre;uniform float uSombra;
+uniform sampler2D tFondo,tCapas,tMarco,tNombre;uniform float uSombra,uTapa,uSil,uLat;uniform vec3 uTapaC;
 void main(){
   if(vW.y<uCorte)discard;
   vec3 V=normalize(uCamL-vP);vec2 px=V.xy/max(V.z,.3);px=clamp(px,-1.2,1.2);
@@ -87,6 +87,10 @@ void main(){
     vec2 un=vec2((vU.x-.5)*768./536.+.5,(vU.y*1024.-104.)/92.+.5);float t=texture2D(tNombre,un,-.8).r;float t2=texture2D(tNombre,un+vec2(-.0025,.018)).r;
     e*=1.-.6*t2*(1.-t);c=mix(mix(e,vec3(.03,.03,.05)+e*.0,uVelo),mix(tinte(vU),vec3(1.,.96,.87),.8)*.95,t*(1.-uVelo));}
   else if(uVelo>.001){vec2 g=(vU-vec2(.5,.56))*vec2(.75,1.);float n=fb(vU*.5+vec2(uT*.01,-uT*.025));vec3 ve=uVeloC*(.05+1.15*exp(-dot(g,g)*9.)*(.45+n))+uVeloC*.35*pow(n,3.);c=mix(c,ve*mix(.35,1.,smoothstep(-.02,.17,v)),uVelo);}
+  // tapada: una bruma de luz esconde al personaje y el nombre. uLat: cada latido · uSil: cuánto se adivina la silueta. Se rompe del centro hacia afuera
+  if(uTapa>.001){vec2 q=(vU-vec2(.5,.55))*vec2(.75,1.);float d=length(q),an=atan(q.y,q.x)/6.28318;float bo2=d+(fb(vU*vec2(.7,.9)+.1)-.5)*.42-((1.-uTapa)*1.25-.25);float ta=smoothstep(0.,.02,bo2);
+    float re=fb(vec2(an*3.+d*1.6-uT*.05,d*.6-uT*.16))*.6+fb(vec2(an*5.-d*1.2+uT*.06,d*1.3-uT*.24))*.4;vec3 cu=uTapaC*(.030+pow(re,2.2)*(.55+uLat*.9)*exp(-d*2.2)+(.26+uLat*.80)*exp(-d*d*16.));cu+=mix(uTapaC,vec3(2.),.4)*pow(max(0.,re-.52),2.)*(1.6+uLat*5.);
+    float si=texture2D(tCapas,vU-px*.02).r;cu*=1.-.94*si*uSil;cu*=mix(.30,1.,smoothstep(-.02,.17,v));if(pl<0.)cu=vec3(.020,.016,.022)+uTapaC*.05*(.4+uLat);c=mix(c,cu,ta)+(uTapaC*1.6+.8)*(exp(-abs(bo2)*30.)*1.5+exp(-abs(bo2)*9.)*.35)*step(uTapa,.999)*step(.002,uTapa);}
   float ia=hayArco(vU);vec3 ir=irisa(vU,px);if(ia>0.){float bb=.5+.5*sin((vU.x+vU.y*.6+px.x*1.4-px.y)*9.);c+=ir*ia*(.03+.13*bb*bb)*(.35+dot(c,vec3(.33)));}
   c=apaga(c,vU)+filo(vU)*.22;
   if(uMojado>.001){vec3 rA=reflect(-vV,normalize(R*nA));c=mix(c,c*.86+pow(ambiente(rA),vec3(1.6))*.12,uMojado);}
@@ -181,7 +185,7 @@ export class Carta extends T.Group {
     const u = this.u = {
       uN: G.uN, uT: G.uT, uLuz: G.uLuz, uLuzDir: G.uLuzDir, uLuzK: G.uLuzK,
       uCamL: { value: new T.Vector3(0, 0, 8) }, uTinte: { value: new T.Vector3(...METAL[f.metal]) }, uCol: { value: new T.Color(f.color) }, uFuego: { value: new T.Color(1.6, .55, .14) },
-      uQuema: { value: 1 }, uTraza: { value: 1.1 }, uFundido: { value: 0 }, uTinte2: { value: new T.Vector3(...METAL[f.metal]) }, uConv: { value: 0 }, uGris: { value: 0 }, uVelo: { value: 0 }, uVeloC: { value: new T.Vector3(1, .7, .3) }, uArco: { value: 0 }, uBrillo: { value: 0 }, uLuzG: { value: 1 }, uCorte: { value: -99 }, uMojado: { value: 0 }, uOro: { value: f.metal === 'oro' ? 1 : .55 },
+      uQuema: { value: 1 }, uTraza: { value: 1.1 }, uFundido: { value: 0 }, uTinte2: { value: new T.Vector3(...METAL[f.metal]) }, uConv: { value: 0 }, uGris: { value: 0 }, uVelo: { value: 0 }, uVeloC: { value: new T.Vector3(1, .7, .3) }, uTapa: { value: 0 }, uTapaC: { value: new T.Vector3(1, .7, .3) }, uSil: { value: 0 }, uLat: { value: 0 }, uArco: { value: 0 }, uBrillo: { value: 0 }, uLuzG: { value: 1 }, uCorte: { value: -99 }, uMojado: { value: 0 }, uOro: { value: f.metal === 'oro' ? 1 : .55 },
       uSombra: { value: 1 }, uVida: { value: 1 }, uSale: { value: new T.Vector3(...f.sale) },
       tFondo: { value: t.fondo }, tCapas: { value: t.capas }, tMarco: { value: t.marco }, tNombre: { value: rotulo(f) }, tArte: { value: t.arte },
     };
@@ -199,7 +203,7 @@ export class Carta extends T.Group {
   prepara(cam) {
     this.updateWorldMatrix(true, true);
     this.u.uCamL.value.copy(this.worldToLocal(this._v.copy(cam.position)));
-    this.pers.position.z = .024 + this.saliente; this.pers.visible = this.u.uCamL.value.z > .05;
+    this.pers.position.z = .024 + this.saliente; this.pers.visible = this.u.uCamL.value.z > .05 && this.u.uTapa.value < .35;
     this.inversa ??= new T.Matrix4; this.inversa.copy(this.matrixWorld).invert();
   }
 }
