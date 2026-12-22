@@ -1226,7 +1226,7 @@
     },
     "colorCarta": "#B25E7E",
     "icono": "gato",
-    "tier": "plateado",
+    "tier": "dorado",
     "capitulos": [
       {
         "id": "base",
@@ -1693,7 +1693,7 @@
     },
     "colorCarta": "#5C4A7A",
     "icono": "pavorreal",
-    "tier": "plateado",
+    "tier": "dorado",
     "capitulos": [
       {
         "id": "base",
@@ -2274,7 +2274,7 @@
     },
     "colorCarta": "#D4A017",
     "icono": "sol",
-    "tier": "plateado",
+    "tier": "dorado",
     "capitulos": [
       {
         "id": "base",
@@ -3590,7 +3590,7 @@
     },
     "colorCarta": "#B58A2A",
     "icono": "vellocino",
-    "tier": "dorado",
+    "tier": "plateado",
     "capitulos": [
       {
         "id": "base",
@@ -5173,7 +5173,7 @@
     },
     "colorCarta": "#5C6B3D",
     "icono": "dragon",
-    "tier": "normal",
+    "tier": "dorado",
     "capitulos": [
       {
         "id": "base",
@@ -5751,7 +5751,7 @@
     },
     "colorCarta": "#8C4A3D",
     "icono": "padre_hombros",
-    "tier": "plateado",
+    "tier": "dorado",
     "capitulos": [
       {
         "id": "base",
@@ -6159,7 +6159,7 @@
     },
     "colorCarta": "#A64B2E",
     "icono": "loba_capitolina",
-    "tier": "plateado",
+    "tier": "dorado",
     "capitulos": [
       {
         "id": "base",
@@ -8840,7 +8840,7 @@
     },
     "colorCarta": "#D0662B",
     "icono": "llave_acertijo",
-    "tier": "plateado",
+    "tier": "dorado",
     "capitulos": [
       {
         "id": "base",
@@ -9172,7 +9172,7 @@
     },
     "colorCarta": "#A8342C",
     "icono": "leon",
-    "tier": "plateado",
+    "tier": "dorado",
     "capitulos": [
       {
         "id": "base",
@@ -9552,7 +9552,7 @@
     },
     "colorCarta": "#1E7FA0",
     "icono": "rayo",
-    "tier": "plateado",
+    "tier": "dorado",
     "capitulos": [
       {
         "id": "base",
@@ -10103,7 +10103,7 @@
     },
     "colorCarta": "#7C4A72",
     "icono": "vision",
-    "tier": "dorado",
+    "tier": "plateado",
     "capitulos": [
       {
         "id": "base",
