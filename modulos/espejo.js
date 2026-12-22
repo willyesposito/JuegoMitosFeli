@@ -18,13 +18,25 @@
    convertía el tablero en prueba y error (corrección de Willy, septiembre
    2026).
 
-   Lo que se ve: Grecia arriba y el norte abajo, con el agua en el medio
+   Un tablero por mundo: Grecia siempre arriba y abajo el norte o Egipto. En el
+   código el lado de abajo se llama "nordico" en los dos casos. El selector
+   aparece solo cuando hay dos tableros que se pueden jugar.
+
+   Lo que se ve: Grecia arriba y el otro mundo abajo, con el agua en el medio
    (modulos/carta3d/mundos.js). El par encontrado baja en 3D y se enfrenta
    sobre el agua; al nombrar la idea, los dos mundos se unen. Sin 3D, el
    mismo juego anda con las miniaturas y una ceremonia simple. */
 
+const MUNDOS = {
+  nordica: { lamina: "espejo", nombre: "El norte", en: "en el norte", heroes: "Héroes del norte" },
+  egipcia: { lamina: "espejo-egipto", nombre: "Egipto", en: "en Egipto", heroes: "Héroes de Egipto" },
+};
+let mundo = "nordica";
+let jugables = [];        // pares publicados y con ambos personajes descubiertos, de todos los mundos
+let abiertos = [];        // mundos con suficientes pares para armar tablero
+
 let publicadosTodos = []; // todos los pares publicados de espejos.json, sin filtrar por descubrimiento
-let catalogo = [];        // pares publicados y con ambos personajes descubiertos: los jugables
+let catalogo = [];        // los jugables del mundo elegido
 let ordenG = [];           // orden fijo de la columna griega para esta apertura
 let ordenN = [];           // ídem columna nórdica
 let idx = 0;               // par en ceremonia / hoja
@@ -43,6 +55,7 @@ const mundosListos = import("./carta3d/mundos.js")
   .then(m => {
     mundos = m;
     m.zona(zonaDeLasCartas);
+    m.mundo(mundo);
     m.alCortarse(() => { mundos = null; enEscena = false; document.body.classList.remove("con-lienzo"); render(); });
     document.body.classList.add("con-lienzo");
   })
@@ -72,6 +85,14 @@ function nombre(id) {
 
 function actual() {
   return catalogo[idx];
+}
+
+function mundoDe(par) {
+  return par.mundo || "nordica";
+}
+
+function delMundo(pares, id) {
+  return pares.filter(par => mundoDe(par) === id);
 }
 
 function hecho(par) {
@@ -163,7 +184,7 @@ function evaluar() {
     const enfrentadas = enfrentar(par);
     // Con menos de 3 pares publicados no hay dos distractores honestos:
     // el paso de categoría se saltea y se sella directo (handoff §Cambio 4).
-    if (publicadosTodos.length >= 3) {
+    if (delMundo(publicadosTodos, mundo).length >= 3) {
       fase = "categoria";
       prepararCategoria(par);
       render();
@@ -191,7 +212,7 @@ function evaluar() {
    intentos: se sigue eligiendo hasta acertar. */
 
 function prepararCategoria(par) {
-  const otras = mezclar(publicadosTodos.filter(p => p.id !== par.id).map(p => p.nombre)).slice(0, 2);
+  const otras = mezclar(delMundo(publicadosTodos, mundo).filter(p => p.id !== par.id).map(p => p.nombre)).slice(0, 2);
   opcionesCategoria = mezclar([par.nombre, ...otras]);
 }
 
@@ -288,7 +309,7 @@ function textoInstruccion() {
   if (fase === "capitulo") return "";
   const restan = catalogo.filter(par => !hecho(par)).length;
   if (restan === 0) return "Encontraste todos los reflejos";
-  if (selG && !selN) return `¿Quién refleja a ${nombre(selG)} en el norte?`;
+  if (selG && !selN) return `¿Quién refleja a ${nombre(selG)} ${MUNDOS[mundo].en}?`;
   if (selN && !selG) return `¿Quién refleja a ${nombre(selN)} en Grecia?`;
   return "Tocá uno de cada mundo con la misma idea";
 }
@@ -370,6 +391,37 @@ function renderHoja() {
   hoja.querySelector("button").addEventListener("click", cerrarHoja);
 }
 
+/* ---------- Elegir mundo ---------- */
+
+function renderMundos() {
+  const cont = document.getElementById("espejo-mundos"), varios = abiertos.length > 1;
+  cont.classList.toggle("oculto", !varios);
+  document.getElementById("espejo-lado-abajo").classList.toggle("oculto", varios);
+  if (!varios) return;
+  cont.replaceChildren(...abiertos.map(id => {
+    const b = document.createElement("button");
+    b.type = "button";
+    b.className = id === mundo ? "activo" : "";
+    b.innerHTML = `${iconoUI(id)}${MUNDOS[id].nombre}`;
+    b.setAttribute("aria-pressed", String(id === mundo));
+    b.addEventListener("click", () => { if (id !== mundo && !parError && fase === "apareando") { sonar("estrella", 0); elegirMundo(id); } });
+    return b;
+  }));
+}
+
+function elegirMundo(id) {
+  mundo = id;
+  document.body.dataset.mundo = id;
+  catalogo = delMundo(jugables, id);
+  selG = null; selN = null; parEnCurso = null; idx = 0;
+  document.getElementById("espejo-lamina").src = `imagenes/pantallas/${MUNDOS[id].lamina}.webp`;
+  document.getElementById("espejo-lado-abajo").textContent = MUNDOS[id].nombre;
+  document.getElementById("espejo-col-nordico").setAttribute("aria-label", MUNDOS[id].heroes);
+  if (mundos) { mundos.suelta(0); mundos.suelta(1); mundos.mundo(id); }
+  armarTablero();
+  render();
+}
+
 /* ---------- Render general ---------- */
 
 function render() {
@@ -377,6 +429,7 @@ function render() {
   document.getElementById("espejo-contador").innerHTML =
     `${iconoUI("espejo")}${catalogo.length - restan} de ${catalogo.length}`;
   document.getElementById("espejo-instruccion").textContent = textoInstruccion();
+  renderMundos();
   renderColumnas();
   renderCategoria();
   renderHoja();
@@ -389,9 +442,8 @@ function render() {
 async function iniciar() {
   try {
     await cargarPersonajes();
-    const respuesta = await fetch("data/espejos.json");
-    const todos = await respuesta.json();
-    publicadosTodos = todos.filter(par => par.estado === "publicado");
+    publicadosTodos = await cargarParesEspejo();
+    if (!publicadosTodos) throw new Error("sin pares");
   } catch (e) {
     document.getElementById("espejo-vacio-texto").textContent = "No se pudieron cargar los reflejos. Fijate si hay conexión y volvé a entrar.";
     document.getElementById("espejo-vacio").classList.remove("oculto");
@@ -402,20 +454,21 @@ async function iniciar() {
 
   // Regla de disponibilidad (doc §4.2): solo pares donde AMBOS ya están
   // descubiertos. El módulo enciende capítulos, no descubre — nunca spoilea.
-  catalogo = publicadosTodos.filter(par => estaDesbloqueada(par.griego) && estaDesbloqueada(par.nordico));
+  jugables = publicadosTodos.filter(par => estaDesbloqueada(par.griego) && estaDesbloqueada(par.nordico));
 
   // Con menos de ESPEJO_MIN_PARES pares disponibles el espejo "todavía está
   // empañado" (nucleo.js): el módulo no se abre hasta tener un tablero con
   // suficientes cartas como para que aparear sea pensar y no descartar.
-  if (catalogo.length < ESPEJO_MIN_PARES) {
+  abiertos = Object.keys(MUNDOS).filter(id => delMundo(jugables, id).length >= ESPEJO_MIN_PARES);
+  if (!abiertos.length) {
     document.getElementById("espejo-vacio").classList.remove("oculto");
     document.getElementById("espejo-contador").classList.add("oculto");
     return;
   }
 
   document.getElementById("espejo-area").classList.remove("oculto");
-  armarTablero();
-  render();
+  // arranca en el primer mundo que todavía tenga reflejos por encontrar
+  elegirMundo(abiertos.find(id => delMundo(jugables, id).some(par => !hecho(par))) || abiertos[0]);
 
   if ("serviceWorker" in navigator && location.protocol.startsWith("http")) {
     navigator.serviceWorker.register("sw.js").catch(() => {});

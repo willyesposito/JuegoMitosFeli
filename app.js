@@ -656,6 +656,11 @@ function cerrarDetalle() {
    Vitrina de chips en la Colección; el logro se muestra con el Súper ¿Por
    qué? apenas se completa un set (revisarSets / desbloquear ya lo detectan). */
 
+/* Las caras de quienes lo forman: solo en un set ya descubierto. */
+function carasDelSet(s) {
+  return `<span class="set-caras" aria-hidden="true">${s.integrantes.map(porId).filter(p => p?.imagen).map(p => `<img src="imagenes/mini/${p.id}.jpg" alt="" loading="lazy">`).join("")}</span>`;
+}
+
 function renderVitrinaSets() {
   const sets = setsPublicados();
   document.getElementById("boton-sets").classList.toggle("oculto", !sets.length);
@@ -664,7 +669,7 @@ function renderVitrinaSets() {
     <p>Cartas que comparten algo. Cuando reunís a todas, descubrís qué</p>
     <div class="renglones">${sets.map(s => {
       const revelado = estado.sets.revelados.includes(s.id);
-      return `<button class="renglon${revelado ? " activo" : ""}" data-set="${s.id}"${revelado ? "" : " disabled"}>${iconoUI(revelado ? s.id : "candado")}<span>${s.nombre}</span>${revelado ? iconoUI("seguir") : ""}</button>`;
+      return `<button class="renglon${revelado ? " activo" : ""}" data-set="${s.id}"${revelado ? "" : " disabled"}>${iconoUI(revelado ? s.id : "candado")}<span>${s.nombre}${revelado ? carasDelSet(s) : ""}</span>${revelado ? iconoUI("seguir") : ""}</button>`;
     }).join("")}</div>
     <div class="botones"><button class="boton boton--oro" data-cerrar>Cerrar</button></div>`;
 }
@@ -675,6 +680,7 @@ function mostrarLogroSet(setId) {
   document.getElementById("sets-contenido").innerHTML = `
     <span class="set-dibujo">${iconoUI(s.id)}</span>
     <h2>${s.nombre}</h2><i class="greca" aria-hidden="true"></i>
+    ${carasDelSet(s)}
     <p class="set-quienes">${s.integrantes.map(id => porId(id)?.nombre).filter(Boolean).join(", ")}</p>
     <div class="porque">
       <h4>${iconoUI("porque")}El Súper ¿Por qué?</h4>

@@ -542,10 +542,11 @@ function render() {
 async function encender3d() {
   try {
     const { abrirMapa } = await import("./carta3d/mapa.js");
-    const escena = await abrirMapa(document.getElementById("mapa-lienzo"), GEO_COSTAS, (lon, lat) => {
+    const enMundo = (lon, lat) => {
       const escala = 100 / ((VISTA.lon1 - VISTA.lon0) * GRADOS);
       return [(lon - VISTA.lon0) * GRADOS * escala, mercatorY(lat) * escala];
-    });
+    };
+    const escena = await abrirMapa(document.getElementById("mapa-lienzo"), GEO_COSTAS, enMundo);
     escena.zona(() => {
       const r = document.getElementById("mapa-svg").getBoundingClientRect();
       return r.width ? [r.left + r.width / 2, r.top + r.height / 2, r.width, r.height] : [innerWidth / 2, innerHeight / 2, innerWidth, innerHeight];
@@ -553,7 +554,12 @@ async function encender3d() {
     const sin3d = () => { mapa3d = null; document.body.classList.remove("con-lienzo"); if (catalogo.length) { encuadrar(false); render(); } };
     escena.alCortarse(sin3d);
     document.body.classList.add("con-lienzo");
-    if (!catalogo.length) return;
+    if (!catalogo.length) {
+      // todavía no hay viajes: el mar Egeo, quieto, detrás del cartel
+      const [x, y] = enMundo(23.5, 33.6);
+      escena.camara({ x, y, k: 5 }, { x, y, k: 5 });
+      return;
+    }
     mapa3d = escena;
     encuadrar(false);
     render();

@@ -23,6 +23,7 @@
   <link rel="stylesheet" href="modulos/espejo.css">
 </head>
 <body>
+  <img class="lamina" id="espejo-lamina" src="imagenes/pantallas/espejo.webp" alt="" aria-hidden="true">
   <canvas class="lienzo" id="espejo-lienzo" aria-hidden="true"></canvas>
 
   <div class="pantalla espejo">
@@ -38,7 +39,8 @@
       <h2 class="espejo-lado espejo-lado--griego">Grecia</h2>
       <div class="espejo-fila" id="espejo-col-griego" role="group" aria-label="Héroes de Grecia"></div>
       <div class="espejo-agua" id="espejo-agua" aria-hidden="true"></div>
-      <h2 class="espejo-lado espejo-lado--nordico">El norte</h2>
+      <h2 class="espejo-lado espejo-lado--nordico" id="espejo-lado-abajo">El norte</h2>
+      <div class="dilema espejo-mundos oculto" id="espejo-mundos" role="group" aria-label="Elegí el mundo"></div>
       <div class="espejo-fila" id="espejo-col-nordico" role="group" aria-label="Héroes del norte"></div>
     </div>
 

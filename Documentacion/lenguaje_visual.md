@@ -65,3 +65,12 @@ Salen todos de `iconos-ui.js`, con `iconoUI("clave")`. Dos tonos: línea y zona 
 - Un botón se hunde apenas al tocarlo. Las ventanas llegan desde abajo en un tercio de segundo. De una pantalla a otra se funde en la noche.
 - Todo respeta "reducir movimiento".
 - Lo espectacular se guarda para los momentos ganados: abrir una carta, convertirla, encender un capítulo.
+
+## Un mundo nuevo en el Espejo
+
+El tablero ya está preparado para más de un mundo. El selector ("El norte" / "Egipto") reemplaza al título de la fila de abajo y aparece solo cuando los dos tableros se pueden jugar.
+
+- Los mundos están en `MUNDOS`, en `modulos/espejo.js`. Un par sin `mundo` es del norte.
+- El cielo de Egipto y su luz están en `modulos/carta3d/mundos.js` (función `mundo`). Sin 3D se ve `imagenes/pantallas/espejo-egipto.webp`.
+- Al unir esta rama con la de Egipto (PR 74), en `espejo.html`, `modulos/espejo.js`, `modulos/espejo.css`, `app.js`, `estilos.css` e `iconos-ui.js` vale la versión de esta rama. De la otra se toman los datos, `nucleo.js`, `hub.js` y las imágenes. Las diez miniaturas egipcias hay que rehacerlas a 396 x 528, como las demás. Se probó así, en una copia aparte, con todo publicado.
+- `herramientas/capas_carta3d.py` suma las zonas de las dos ramas.

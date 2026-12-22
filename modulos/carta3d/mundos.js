@@ -1,4 +1,4 @@
-/* Espejo de los Mundos: el agua que separa Grecia del norte.
+/* Espejo de los Mundos: el agua que separa Grecia del otro mundo, el norte o Egipto.
    El fondo está siempre vivo detrás del tablero. Al encontrar un par, sus dos
    cartas bajan y quedan enfrentadas sobre el agua; al nombrar la idea que
    comparten se cierran como un libro, estallan y se abren unidas.
@@ -9,12 +9,21 @@ import { Base, vivir, mezcla, encuadra } from './base.js';
 import { Carta, suelta } from './carta.js';
 import { Particulas, Halo, Anillo, Haces, Fondo } from './efectos.js';
 
-const ORO = [2.2, 1.35, .42], HIELO = [.55, 1.25, 2.3], AGUA = -1.62, CIERRA = .95, ONDAS = 5;
+const ORO = [2.2, 1.35, .42], HIELO = [.55, 1.25, 2.3], TURQUESA = [.42, 1.75, 1.55], AGUA = -1.62, CIERRA = .95, ONDAS = 5;
 const por = (a, k) => a.map(x => x * k);
 
 const F_MUNDOS = /* glsl */`
-uniform sampler2D tRef;uniform vec4 uOn[${ONDAS}];uniform float uF,uUne,uLadoG,uLadoN;
-// a la izquierda el atardecer de Grecia, a la derecha la noche del norte
+uniform sampler2D tRef;uniform vec4 uOn[${ONDAS}];uniform float uF,uUne,uLadoG,uLadoN,uEg;
+// la noche de Egipto: turquesa sobre el desierto y las pirámides en el horizonte
+float piramide(float x,float h,float c,float w,float a){return smoothstep(.006,-.006,h-a*(1.-abs(x-c)/w));}
+vec3 egipto(float x,float h){
+  vec3 f=mix(vec3(.62,.42,.20),vec3(.05,.34,.36),smoothstep(0.,.17,h));f=mix(f,vec3(.018,.10,.17),smoothstep(.12,.55,h));f=mix(f,vec3(.012,.022,.075),smoothstep(.42,1.05,h));
+  float n=fb(vec2(x*.8+uT*.004,h*.9+.4)),vl=(h-.62+x*.22)*3.4+(n-.5)*1.5;f+=mix(vec3(.05,.34,.36),vec3(.42,.36,.30),n)*exp(-vl*vl)*(.25+.9*n*n)*(.8+.6*uLadoN);
+  f+=vec3(1.1,.66,.22)*exp(-h*13.)*exp(-pow((x-.62)*1.5,2.))*(.55+.4*uLadoN);
+  vec3 p=mix(vec3(.030,.040,.060),vec3(.16,.10,.050),smoothstep(-.01,.01,.60-x));f=mix(f,mix(p,f,.10),piramide(x,h,.60,.27,.185));
+  p=mix(vec3(.034,.046,.066),vec3(.19,.12,.060),smoothstep(-.01,.01,.88-x));f=mix(f,mix(p,f,.16),piramide(x,h,.88,.17,.115)*(1.-piramide(x,h,.60,.27,.185)));
+  return f;}
+// a la izquierda el atardecer de Grecia, a la derecha el otro mundo
 vec3 cielo(float x,float h){
   float n=fb(vec2(x*.22+uT*.004,h*.5));float k=smoothstep(-.42,.42,x+(n-.5)*.7);
   vec3 g=mix(vec3(.62,.27,.10),vec3(.13,.06,.17),smoothstep(0.,.42,h));g=mix(g,vec3(.045,.03,.10),smoothstep(.3,1.05,h));
@@ -23,6 +32,7 @@ vec3 cielo(float x,float h){
   vec3 f=mix(vec3(.08,.22,.36),vec3(.025,.05,.14),smoothstep(0.,.5,h));f=mix(f,vec3(.014,.02,.065),smoothstep(.4,1.05,h));
   float c=fb(vec2(x*.55+uT*.010,.2+h*.06)),c2=fb(vec2(x*1.5-uT*.014,.7+h*.10));float cor=smoothstep(.40,.72,c)*(.45+.9*c2);
   f+=mix(vec3(.10,.95,.62),vec3(.30,.42,1.05),smoothstep(.15,.75,h+c2*.2))*cor*smoothstep(.05,.24,h)*exp(-h*1.9)*(.62+.6*uLadoN);
+  if(uEg>0.)f=mix(f,egipto(x,h),uEg);
   vec3 r=mix(g,f,k);vec2 e=vec2(x,h)*vec2(95.,95.);float s=step(.988,hash(floor(e)));vec2 q=fract(e)-.5;
   r+=vec3(.85,.9,1.)*s*smoothstep(.32,.0,length(q))*smoothstep(.25,.8,h)*(.5+.5*sin(uT*1.7+hash(floor(e))*400.));
   r+=mix(vec3(1.,.66,.36),vec3(.55,.85,1.15),k)*exp(-h*26.)*.42;
@@ -53,7 +63,7 @@ class Escena extends Base {
     super(M); const { esc, tl, s } = this; s.vin = .5; s.brillo = .5; this.flashC = [1, .98, .95]; this.luzC = [1.3, 1.2, 1.3]; this.luzD = [0, .3, .7];
     this.foto = new T.WebGLRenderTarget(4, 4, { type: T.HalfFloatType, depthBuffer: true });
     this.ondas = Array.from({ length: ONDAS }, () => new T.Vector4(0, 0, -99, 0)); this.io = 0;
-    this.fondo = new Fondo(F_MUNDOS, { tRef: { value: this.foto.texture }, uOn: { value: this.ondas }, uF: { value: 1 }, uUne: { value: 0 }, uLadoG: { value: 0 }, uLadoN: { value: 0 } });
+    this.fondo = new Fondo(F_MUNDOS, { tRef: { value: this.foto.texture }, uOn: { value: this.ondas }, uF: { value: 1 }, uUne: { value: 0 }, uLadoG: { value: 0 }, uLadoN: { value: 0 }, uEg: { value: 0 } }); this.egM = 0;
     this.grupo = new T.Group; this.haces = new Haces([1.5, 1.35, 1.5], 9); this.an = new Anillo([1.7, 1.55, 1.7], { tam: 4.6 }); this.piso = new Anillo([1.5, 1.4, 1.6], { piso: true, tam: 5 }); this.piso.position.y = AGUA + .02;
     this.halos = [new Halo(ORO), new Halo(HIELO)];
     const chispa = (o, c0, c1) => new Particulas({ reloj: true, tipo: 'chispa', orden: 21, estira: .020, c0, c1, ...o });
@@ -71,6 +81,8 @@ class Escena extends Base {
   }
   cero() { this.llega = this.va = 1e9; this.caidas = 0; this.zona = [.5, .5, 300]; this.vista = null; this.lado = [0, 0]; this.pide = [0, 0]; }
   reloj(t) { return t - this.va; }
+  // la luz del mundo de la derecha: el halo de su carta y sus chispas
+  tinte(c) { this.halos[1].u.uC.value.set(...c); for (const p of [this.van[1], this.estalla[1]]) { p.u.uC0.value.set(...por(c, 1.8)); p.u.uC1.value.set(...c); } }
   onda(x, z, k = 1, t = G.uT.value) { this.ondas[this.io++ % ONDAS].set(x, z, t, k); }
   pon(cartas) { this.quita(); this.cartas = cartas; cartas.forEach((c, i) => { c.add(this.halos[i]); this.grupo.add(c); }); }
   quita() { this.cartas?.forEach((c, i) => { c.remove(this.halos[i]); this.grupo.remove(c); suelta(c); }); this.cartas = null; }
@@ -79,7 +91,7 @@ class Escena extends Base {
     const v = this.vista ??= [...this.zona], k = q ? 1 - Math.exp(-dt * 4.5) : 1; for (let i = 0; i < 3; i++) v[i] += (this.zona[i] - v[i]) * k;
     encuadra(M, s, ...v); M.cam.position.z = M.dist * s.camZ; M.cam.updateMatrixWorld();
     for (const i of [0, 1]) this.lado[i] += (this.pide[i] - this.lado[i]) * (1 - Math.exp(-dt * 5));
-    const u = this.fondo.u; u.uLadoG.value = this.lado[0]; u.uLadoN.value = this.lado[1]; u.uUne.value = s.une; this.haces.u.uK.value = s.haces; this.an.pone(q * s.a); this.piso.pone(q * s.a);
+    const u = this.fondo.u; u.uLadoG.value = this.lado[0]; u.uLadoN.value = this.lado[1]; u.uUne.value = s.une; u.uEg.value += (this.egM - u.uEg.value) * (q ? 1 - Math.exp(-dt * 2.5) : 1); if (Math.abs(this.egM - u.uEg.value) < .004) u.uEg.value = this.egM; this.haces.u.uK.value = s.haces; this.an.pone(q * s.a); this.piso.pone(q * s.a);
     const tr = t - this.va; for (const p of this.van) p.u.uT.value = q ? tr : -9; for (const p of this.estalla) p.u.uT.value = q ? tr - CIERRA : -9;
     this.cartas?.forEach((c, i) => {
       const lado = i ? 1 : -1, d = t - this.llega - i * .16, cae = q ? 1 - Math.pow(1 - Math.min(1, Math.max(0, d / .8)), 3) : 1;
@@ -113,6 +125,8 @@ export async function abrirMundos(lienzo) {
   return {
     alCortarse(f) { v.alCortarse(() => { const c = E.choque, g = E.fin; E.choque = E.fin = null; f(); c?.(); g?.(); }); },
     zona(f) { E.dondeVan = f; E.zona = f(); },
+    // qué mundo se refleja con Grecia: "nordica" o "egipcia"
+    mundo(id) { E.egM = id === 'egipcia' ? 1 : 0; E.tinte(E.egM ? TURQUESA : HIELO); },
     toca(x, lado) { E.onda(enMundo(x), 1.2, 1); if (lado != null) E.pide[lado] = 1; },
     suelta(lado) { E.pide[lado] = 0; },
     choca() { E.onda(-1.1, 1, 1.5); E.onda(1.1, 1, 1.5); E.pide = [0, 0]; },
