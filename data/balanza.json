@@ -1,0 +1,90 @@
+{
+  "estado": "borrador",
+  "casos": [
+    {
+      "id": "tehutinejt",
+      "nombre": "El dueño del sendero",
+      "quien": "Tehutinejt",
+      "vida": [
+        "Un campesino bajaba del oasis con sus burros cargados de sal, plantas y pieles. Iba a cambiarlas por comida para sus hijos. Tehutinejt vio la carga y la quiso para él.",
+        "El sendero era público y muy angosto: de un lado estaba el río; del otro, el campo sembrado de Tehutinejt. Él mandó a buscar una tela y la extendió de borde a borde. «¿Vas a pisar mi ropa?», le dijo.",
+        "El campesino se arrimó al campo y uno de los burros mordió un bocado de cebada. Con esa excusa, Tehutinejt le pegó y se quedó con los burros y con la carga. Cuando el hombre lloró, le ordenó que no hiciera ruido. El campesino le rogó diez días seguidos. Tehutinejt nunca le contestó."
+      ],
+      "frases": [
+        { "dice": "Un burro comió de mi campo.", "verdad": true, "luego": "Pasó de verdad: fue un bocado. Que una frase sea cierta no la vuelve una buena razón, pero no pesa." },
+        { "dice": "No quité lo que era de otro.", "verdad": false, "luego": "Se quedó con los burros y con toda la carga.", "pista": "Fijate con qué se quedó Tehutinejt al final." },
+        { "dice": "El camino estaba libre. El campesino pasó por mi campo porque quiso.", "verdad": false, "luego": "Su propia tela tapaba el paso. Armó la trampa y después le echó la culpa al que cayó.", "pista": "Fijate qué había en el suelo, de borde a borde." },
+        { "dice": "El campo y la tela eran míos.", "verdad": true, "luego": "Eran suyos. Lo que no era suyo era el sendero, que era de todos." },
+        { "dice": "No hice llorar a nadie.", "verdad": false, "luego": "Hizo llorar al campesino, y encima quiso quitarle hasta la queja.", "pista": "Fijate qué le ordenó al campesino, y por qué." },
+        { "dice": "Si me hubiera pedido sus cosas, lo habría escuchado.", "verdad": false, "luego": "Se las pidió durante diez días.", "pista": "Contá cuántos días habló el campesino." }
+      ],
+      "final": {
+        "titulo": "Nueve discursos por un burro",
+        "texto": [
+          "El campesino fue a la ciudad a buscar a Rensi, el administrador de esas tierras, y le habló de la justicia. Habló tan bien que Rensi corrió a contárselo al rey. Y el rey pidió algo raro: que no le contestaran, para que siguiera hablando, y que anotaran cada palabra. Mientras tanto, en secreto, mandó comida para él y para su familia.",
+          "El campesino volvió nueve veces, cada vez más enojado, sin saber que lo estaban escribiendo. Al final le leyeron sus propios discursos, y Tehutinejt tuvo que devolverle todo lo que le había robado."
+        ],
+        "porque": "En Egipto, Maat era la verdad y también la justicia: una sola palabra para las dos cosas. Por eso este cuento se copió durante siglos. Dice que un hombre sin poder puede tener razón frente a uno poderoso, y que saber decirlo bien también es una fuerza."
+      }
+    },
+    {
+      "id": "setna",
+      "nombre": "El príncipe y el libro",
+      "quien": "Setna",
+      "vida": [
+        "Setna era hijo del rey y sabía leer todos los escritos antiguos. Se enteró de que el libro mágico de Thot estaba en una tumba, la abrió y entró. Adentro lo esperaban los espíritus de Nefer-ka-ptah y de Ahura, con el libro entre los dos.",
+        "«No te lo lleves», le pidió Ahura, y le contó todas las desgracias que ese libro les había traído. Setna se lo llevó igual. Cuando salió, una luz iba delante de él y la tumba quedó a oscuras.",
+        "El rey le aconsejó que lo devolviera. Setna no le hizo caso: desenrolló el libro y se lo leyó a todo el mundo. Recién después de un gran susto volvió a la tumba y lo dejó en su lugar. Entonces la tumba se llenó de sol. Y como Ahura y su hijo estaban enterrados lejos, en Koptos, navegó hasta ahí y los trajo para que descansaran junto a Nefer-ka-ptah."
+      ],
+      "frases": [
+        { "dice": "Nadie me avisó que ese libro traía desgracias.", "verdad": false, "luego": "Se lo avisó Ahura, que las había vivido.", "pista": "Fijate qué le pidió Ahura." },
+        { "dice": "Cuando me llevé el libro, ya sabía de quién era.", "verdad": true, "luego": "Lo sabía, y lo dice. Una verdad que da vergüenza no pesa. Lo que pesa es esconderla." },
+        { "dice": "Lo devolví apenas me lo dijo el rey.", "verdad": false, "luego": "Primero se lo leyó a todo el mundo. Le hizo caso recién después del susto.", "pista": "Fijate qué hizo Setna después de hablar con el rey." },
+        { "dice": "Guardé el secreto de lo que decía el libro.", "verdad": false, "luego": "Al revés: no hacía otra cosa que leerlo en voz alta.", "pista": "Fijate qué hizo cuando desenrolló el libro." },
+        { "dice": "Al final, lo dejé donde estaba.", "verdad": true, "repara": true, "luego": "Volvió y lo devolvió. Mirá la balanza: una de las piedras se deshizo." },
+        { "dice": "Traje a Ahura y a su hijo desde Koptos.", "verdad": true, "repara": true, "luego": "Hizo un viaje entero para reparar algo que ni siquiera había roto él. Otra piedra menos." }
+      ],
+      "final": {
+        "titulo": "Una luz adelante y la oscuridad detrás",
+        "texto": [
+          "Cuando Setna se llevó el libro, la luz se fue con él y los que quedaban en la tumba lloraron a oscuras. Cuando lo devolvió, dice el papiro, «el sol estaba en toda la tumba».",
+          "Le habían anunciado que volvería con un palo en la mano y un brasero encendido sobre la cabeza, como quien va a pedir disculpas. Y así volvió. Nefer-ka-ptah se rió al verlo entrar: «Esto es lo que te había dicho»."
+        ],
+        "porque": "El cuento no castiga la curiosidad de Setna. Lo que le reclama es haber tomado algo ajeno sabiendo que lo era. También muestra que un error se puede desandar: no alcanza con arrepentirse, hay que devolver lo que se tomó y arreglar lo que se pueda."
+      }
+    },
+    {
+      "id": "mentira",
+      "nombre": "Verdad y Mentira",
+      "quien": "Mentira",
+      "vida": [
+        "En un papiro egipcio, Verdad y Mentira son dos hermanos. El principio está roto. Lo que se alcanza a leer es que Mentira acusó a Verdad por un cuchillo perdido. Dijo ante los nueve dioses que en la hoja entraba todo el cobre de una montaña, y que el mango tenía toda la madera de los bosques de Koptos. Los dioses le creyeron: Verdad perdió la luz de los ojos y tuvo que cuidar la puerta de su hermano.",
+        "A Mentira le molestaba ver a alguien tan bueno todos los días, así que mandó que lo abandonaran cerca de los leones. Los sirvientes no se animaron y lo dejaron escapar.",
+        "Años después, el hijo de Verdad dejó un buey muy hermoso con el pastor de Mentira, para que se lo cuidara. Mentira lo vio y se lo quedó. El muchacho lo llevó ante los dioses y contó que su buey era tan grande que apoyaba un cuerno en la montaña del oeste y el otro en la del este. «¡Nunca vimos un buey así!», dijeron los dioses."
+      ],
+      "frases": [
+        { "dice": "En la hoja de mi cuchillo entraba todo el cobre de una montaña.", "verdad": false, "luego": "Un cuchillo así no lo podría levantar nadie. La mentira era tan grande que nadie se animó a dudar.", "pista": "Imaginate ese cuchillo. ¿Quién podría usarlo?" },
+        { "dice": "Los nueve dioses me creyeron.", "verdad": true, "luego": "Le creyeron. Pero que te crean no vuelve cierto lo que dijiste." },
+        { "dice": "Mientras mi hermano cuidó mi puerta, no le deseé ningún mal.", "verdad": false, "luego": "Mandó que lo dejaran cerca de los leones.", "pista": "Fijate qué orden les dio a los sirvientes." },
+        { "dice": "El buey que me quedé no era mío.", "verdad": true, "luego": "No lo era, y esta vez lo dijo. Es la primera verdad que le cuesta algo." },
+        { "dice": "Un buey con un cuerno en cada montaña no existe.", "verdad": true, "luego": "Claro que no. Y tampoco existe un cuchillo hecho con una montaña de cobre. Con esta frase se descubrió solo." }
+      ],
+      "final": {
+        "titulo": "Un buey del tamaño de un país",
+        "texto": [
+          "El muchacho estaba esperando justo esa respuesta. «¿Nunca vieron un buey así? ¿Y un cuchillo como el que contó Mentira, sí?», les preguntó a los dioses. «Entonces juzguen de nuevo, porque yo soy el hijo de Verdad».",
+          "Mentira juró que su hermano ya no vivía y que, si aparecía vivo, él mismo aceptaba perder la luz de los ojos y cuidar una puerta. El muchacho fue a buscar a su padre y volvió con él de la mano."
+        ],
+        "porque": "El hijo de Verdad no gritó ni dijo «eso es mentira». Contó algo igual de imposible y dejó que los jueces se escucharan a sí mismos. Es un modo muy inteligente de discutir: tomar la idea del otro y llevarla hasta donde se ve que no se sostiene."
+      }
+    }
+  ],
+  "cierre": {
+    "titulo": "Los dos entierros",
+    "texto": [
+      "Un día, Setna vio pasar dos entierros. El de un hombre rico iba entre llantos y regalos. Al de un hombre pobre no lo seguía nadie. «¡Qué suerte la del rico!», dijo Setna. Su hijo Si-Osire, que era chico pero sabía mucho, le contestó: «Que a vos te toque lo que le va a tocar al pobre». Y como su padre se puso triste, lo llevó a ver el otro mundo.",
+      "Cruzaron una sala tras otra hasta llegar a la séptima, donde estaban Osiris, Anubis, Thot y la balanza. Al lado de Osiris había un señor con ropa de lino digna de un rey. «Ese es el hombre pobre», dijo Si-Osire. «Lo que hizo bien pesó más que lo que hizo mal, y le dieron lo que el rico había llevado a su tumba»."
+    ],
+    "porque": "Las tumbas egipcias que más conocemos son las de los reyes, llenas de oro. Este cuento discute esa idea desde adentro: en la balanza no se pone lo que uno tuvo, sino lo que uno hizo."
+  }
+}
