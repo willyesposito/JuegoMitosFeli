@@ -198,6 +198,8 @@ function normalizarPerfil(p) {
   if (p.mapa && Array.isArray(p.mapa.completados)) base.mapa = p.mapa;
   if (p.ordena && Array.isArray(p.ordena.completados)) base.ordena = p.ordena;
   if (p.espejo && Array.isArray(p.espejo.completados)) base.espejo = p.espejo;
+  if (p.reliquias && Array.isArray(p.reliquias.completados)) base.reliquias = p.reliquias;
+  if (p.encrucijada && Array.isArray(p.encrucijada.completados)) base.encrucijada = p.encrucijada;
   // Preguntas de lectura de la partida difícil (app.js, estadoLectura()).
   if (p.lectura && Array.isArray(p.lectura.leidos)) base.lectura = p.lectura;
   for (const id of base.global.descubiertos) {

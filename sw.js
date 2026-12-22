@@ -1,7 +1,7 @@
 /* Service worker: deja el juego disponible offline una vez cargado.
    Al cambiar cualquier archivo, subir la versión para que se actualice la caché. */
 
-const VERSION = "feli-mitos-v3.14.0";
+const VERSION = "feli-mitos-v3.15.0";
 const ARCHIVOS = [
   "./",
   "index.html",
@@ -43,6 +43,18 @@ const ARCHIVOS = [
   "modulos/espejo.css",
   "modulos/espejo.js",
   "data/espejos.json",
+  "encrucijada.html",
+  "modulos/encrucijada.css",
+  "modulos/encrucijada.js",
+  "modulos/ensayo.js",
+  "data/encrucijadas.json",
+  "reliquias.html",
+  "modulos/reliquias.css",
+  "modulos/reliquias.js",
+  "data/reliquias.json",
+  "modulos/carta3d/encrucijada.js",
+  "modulos/carta3d/reliquias.js",
+  "modulos/carta3d/reliquias-formas.js",
   "fonts/alegreya-400.woff2",
   "fonts/alegreya-400-italic.woff2",
   "fonts/alegreya-700.woff2",
@@ -77,6 +89,22 @@ const ARCHIVOS = [
 // igual queda disponible sin conexión y esa carta se reintenta en la próxima
 // apertura con internet.
 const IMAGENES = [
+  "imagenes/pantallas/encrucijada.webp",
+  "imagenes/pantallas/reliquias.webp",
+  "imagenes/reliquias/mjolnir.webp",
+  "imagenes/reliquias/gungnir.webp",
+  "imagenes/reliquias/hilo_ariadna.webp",
+  "imagenes/reliquias/tridente.webp",
+  "imagenes/reliquias/rayo.webp",
+  "imagenes/reliquias/sandalias.webp",
+  "imagenes/reliquias/egida.webp",
+  "imagenes/reliquias/arco_odiseo.webp",
+  "imagenes/reliquias/vellocino.webp",
+  "imagenes/reliquias/escudo_espejo.webp",
+  "imagenes/reliquias/lira.webp",
+  "imagenes/reliquias/casco.webp",
+  "imagenes/reliquias/gleipnir.webp",
+  "imagenes/reliquias/piel_leon.webp",
   "imagenes/galeria/medusa-1.jpg",
   "imagenes/galeria/medusa-2.jpg",
   "imagenes/galeria/odin-1.jpg",
