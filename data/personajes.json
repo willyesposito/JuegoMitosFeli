@@ -4606,7 +4606,7 @@
     ],
     "preguntas": [
       {
-        "texto": "¿Cómo venció Perseo a Medusa sin mirarla directo?",
+        "texto": "¿Cómo logró Perseo vencer a esta criatura sin mirarla directo?",
         "opciones": [
           "Usando el reflejo de su escudo",
           "Con los ojos cerrados",
@@ -4615,7 +4615,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Dónde vivía Medusa?",
+        "texto": "¿Dónde vivía esta criatura?",
         "opciones": [
           "En una isla lejana",
           "En un laberinto",
@@ -4624,7 +4624,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Qué pasaba con quien miraba a Medusa de frente?",
+        "texto": "¿Qué le pasaba a quien la miraba de frente?",
         "opciones": [
           "Se convertía en piedra",
           "Se quedaba ciego",
@@ -5435,7 +5435,7 @@
     ],
     "preguntas": [
       {
-        "texto": "¿Quién se animó a acercarse a Fenrir para poder atarlo?",
+        "texto": "¿Qué dios se animó a acercarse a esta bestia para poder atarla?",
         "opciones": [
           "Tyr",
           "Thor",
@@ -5444,7 +5444,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿De qué estaba hecha la cinta mágica que ataba a Fenrir?",
+        "texto": "¿De qué estaba hecha la cinta mágica que ató a esta bestia?",
         "opciones": [
           "De cosas imposibles, como el sonido de los pasos de un gato",
           "De hierro forjado por enanos",
@@ -5453,7 +5453,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Por qué ninguna cadena común podía sujetar a Fenrir?",
+        "texto": "¿Por qué ninguna cadena común podía sujetar a esta bestia?",
         "opciones": [
           "Porque era demasiado fuerte",
           "Porque era invisible",
