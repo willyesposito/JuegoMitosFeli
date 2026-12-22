@@ -2,7 +2,7 @@
 
 Cómo funciona Mundo de Mitos hoy: qué desbloquea qué, cuándo hay premio, qué pasa al fallar y qué cambia con la dificultad.
 
-Al día con la versión **3.27.0** (22/12/2026). Describe lo que está publicado. Lo que está en borrador figura aparte, al final.
+Al día con la versión **3.28.0** (22/12/2026). Describe lo que está publicado. Lo que está en borrador figura aparte, al final.
 
 ## 1. El juego en un minuto
 
@@ -64,7 +64,7 @@ Son **de oro** los dioses que gobiernan cada mitología y sus héroes o fundador
 
 - Cada **hilo**, salvo el último, trae una pista y una pregunta sobre la historia del personaje. Acertar teje una parte del tapiz.
 - El **último hilo** es decir quién es. Espera a que estén los anteriores.
-- Al conseguir una **dorada**, por el último hilo o de regalo en un minijuego, aparece con una animación propia sacada de su mito: Thor con su tormenta, Teseo con el laberinto. Un toque la saltea.
+- Al conseguir una **dorada**, por el último hilo o de regalo en un minijuego, aparece con una animación propia sacada de su mito: Thor con su tormenta, Teseo con el laberinto. Las 32 doradas tienen la suya. La carta llega tapada, late, deja ver la silueta y se descubre recién al final. Un toque la saltea.
 - El **telar** tiene a la vez hasta 3 tapices de plata y 2 de oro, así se van completando.
 - **Deseo:** se puede pedir un personaje. Sale más seguido (60% de las veces cuando puede salir) y, si es de plata u oro, entra al telar aunque esté lleno. Igual hay que adivinarlo.
 
