@@ -1,13 +1,15 @@
-/* La portada: seis islas flotando de noche sobre un mar de nubes, una por juego.
-   Cada una tiene su luz, que crece con el progreso real. Al tocar una, la cámara
-   vuela hacia ella. Si el dispositivo no puede con el 3D, abrirPortada rechaza y
+/* La portada: islas flotando de noche sobre un mar de nubes, una por juego, en
+   dos grupos separados por un viaje de la cámara. Cada una tiene su luz, que crece
+   con el progreso real; la que todavía no se puede jugar está en gris y con
+   andamios. Al tocar una, la cámara vuela hacia ella. Si el dispositivo no puede con el 3D, abrirPortada rechaza y
    queda la constelación de íconos. */
 import { T, G } from './motor.js';
 import { Base, vivir } from './base.js';
 import { Particulas, Humo, Fondo } from './efectos.js';
 import { caja, cil, toro, bola, pieza, mueve, junta, isla, columna, cipres, escalones, nave, materialPiedra, malla, plano, resplandor, rayo, fuego } from './formas.js';
+import { ISLAS_LEJANAS, andamio } from './islas-lejanas.js';
 
-const TAU = Math.PI * 2, NUBES = -7.5, CABECEO = -.10, N = 6, ORO = [1, .70, .30], BRONCE = [.80, .50, .28], MARMOL = [.74, .70, .68], por = (a, k) => a.map(x => x * k), rueda = (n, f) => Array.from({ length: n }, (_, i) => f(i / n * TAU, i)).flat();
+const TAU = Math.PI * 2, NUBES = -7.5, CABECEO = -.10, N = 6 /* islas por grupo, como mucho */, VIAJE = 20 /* lo que separa un grupo del otro */, ORO = [1, .70, .30], BRONCE = [.80, .50, .28], MARMOL = [.74, .70, .68], por = (a, k) => a.map(x => x * k), rueda = (n, f) => Array.from({ length: n }, (_, i) => f(i / n * TAU, i)).flat();
 
 const F_CIELO = /* glsl */`
 uniform vec4 uLu[${N}];uniform vec3 uLuC[${N}];uniform float uF;uniform vec3 uLuna;
@@ -34,7 +36,7 @@ void main(){
   gl_FragColor=vec4(c*uF,1.);}
 `;
 
-/* ---------- Los seis lugares. Cada uno: piezas fijas, luz (dónde y de qué color) y lo que se mueve. ---------- */
+/* ---------- Los lugares. Cada uno: piezas fijas, luz (dónde y de qué color) y lo que se mueve. ---------- */
 
 const LUGARES = {
   // Delfos: el templo redondo con el brasero en el medio
@@ -94,68 +96,85 @@ const LUGARES = {
     const s = resplandor([1.9, 1.15, .5], 1.5); s.position.y = .5; L.push(...cipres(.50, -.80, -.22, 0, 8), pieza(bola(.09, 1), { c: [.36, .33, .38], p: [.72, .02, .32], s: [1, .7, 1] }), pieza(bola(.06, 1), { c: [.36, .33, .38], p: [.60, .02, .48] }));
     return { L, luz: [0, .55, .22], color: [1.75, 1.05, .5], vivo: [s], tab, mueve(t, k, m) { s.material.uniforms.uK.value = .10 + .35 * k; m.forEach((x, i) => { const a = -2.35 + i * .94; x.position.set(Math.sin(a) * .60, .34 + i * .115 + Math.sin(t * .8 + i * 1.1) * .022, Math.cos(a) * .60 * .72 + .04); x.rotation.set(Math.sin(t * .6 + i) * .03, a * .42, Math.sin(t * .5 + i * 2.) * .03); x.children[0].material.uniforms.uK.value = k * 6 > i ? 1 : .0; }); } };
   },
+  ...ISLAS_LEJANAS,
 };
 
 class Portada extends Base {
   constructor(M, orden) {
-    super(M); const { esc, s, tl } = this; Object.assign(s, { vin: .42, brillo: .62, croma: .0010, viaje: 0 }); this.orden = orden; this.zona = () => []; this.destino = -1; this.va = 1e9; this.k = 0; this.quieta = true; // no se dibuja hasta que cada isla tenga su lugar
+    super(M); const { esc, s, tl } = this; Object.assign(s, { vin: .42, brillo: .62, croma: .0010, viaje: 0 }); this.grupo = 0; this.p = this.p0 = 0; this.salio = -9; this.zona = () => []; this.destino = -1; this.va = 1e9; this.k = 0; this.quieta = true; // no se dibuja hasta que cada isla tenga su lugar
     this.hasta = 15; for (const x of ['pointerdown', 'focusin']) addEventListener(x, () => { this.hasta = this.tA + 15; });
     G.uLuz.value.setRGB(0, 0, 0); this.luzC = [0, 0, 0]; this.flashC = [.055, .035, .11];
-    this.fondo = new Fondo(F_CIELO, { uLu: { value: orden.map(() => new T.Vector4(0, -99, 0, 0)) }, uLuC: { value: orden.map(() => new T.Vector3) }, uF: { value: 0 }, uLuna: { value: new T.Vector3(-.098, .092, -1).normalize() } }); Object.assign(this.fondo.material, { transparent: false, depthTest: true }); this.fondo.renderOrder = 1; esc.add(this.fondo); // al final y solo donde no hay isla: es lo más caro de dibujar
-    this.islas = orden.map((id, i) => {
-      const d = LUGARES[id](), g = new T.Group, u = { uLp: { value: new T.Vector3(...d.luz) }, uLc: { value: new T.Vector3(...d.color) }, uK: { value: 0 }, uEsc: { value: 1 }, uFx: { value: 0 } };
-      const mat = (extra = {}) => materialPiedra({ ...u, ...extra }), base = mat();
-      g.add(malla(junta(d.L), base)); let partes = [], barco = null;
-      if (d.aros) { const c = new T.Group; c.position.y = d.y; partes = d.aros.map(a => malla(a.g, base)); c.add(...partes); g.add(c); }
-      if (d.barco) { const m = mat(); m.side = T.DoubleSide; barco = malla(d.barco, m); g.add(barco); }
-      if (d.tab) { partes = d.tab.map(x => { const q = malla(x.g, base); q.add(malla(x.m, mat({ uK: { value: 0 } }))); return q; }); g.add(...partes); }
-      if (d.vivo) g.add(...d.vivo);
-      if (d.brasas) { const b = d.brasas; g.add(new Particulas({ tipo: 'brasa', n: 46, semilla: 3 + i, orden: 20, gen: r => ({ p: [b.p[0] + (r() - .5) * .22, b.p[1], b.p[2] + (r() - .5) * .22], v: [(r() - .5) * .16, .28 + r() * .42, (r() - .5) * .16], t0: -r() * 5, vida: 2.4 + r() * 2.4, tam: .012 + r() * .016 }), arr: .1, bucle: 5, turb: .35, c0: b.c0, c1: b.c1 })); }
-      // el agua que se cae por el borde de la isla del barco
-      if (d.cae) g.add(new Particulas({ tipo: 'polvo', n: 150, semilla: 31, orden: 20, gen: r => { const a = .55 + (r() - .5) * .5 + (r() < .4 ? 2.2 : 0), q = .93; return { p: [Math.sin(a) * q, -.04, Math.cos(a) * q], v: [Math.sin(a) * .10, -.02, Math.cos(a) * .10], t0: -r() * 2, vida: 1.5 + r() * .4, tam: .018 + r() * .030 }; }, arr: .2, grav: [0, -1.05, 0], bucle: 2, c0: [.30, .45, .75], c1: [.55, .70, 1.0] }));
-      const faro = rayo([2.2, 1.6, .75], .9, 2.1); faro.material.uniforms.uK.value = 0; g.add(faro); esc.add(g);
-      return { d, g, u, partes, barco, faro, k: 0, meta: 0, faroK: 0, faroM: 0, toca: 0, pos: new T.Vector3, fase: i * 1.9 };
-    });
+    this.fondo = new Fondo(F_CIELO, { uLu: { value: Array.from({ length: N }, () => new T.Vector4(0, -99, 0, 0)) }, uLuC: { value: Array.from({ length: N }, () => new T.Vector3) }, uF: { value: 0 }, uLuna: { value: new T.Vector3(-.098, .092, -1).normalize() } }); Object.assign(this.fondo.material, { transparent: false, depthTest: true }); this.fondo.renderOrder = 1; esc.add(this.fondo); // al final y solo donde no hay isla: es lo más caro de dibujar
+    const cuenta = [0, 0]; this.islas = orden.map(({ id, grupo }, i) => ({ id, grupo, lugar: cuenta[grupo]++, k: 0, meta: 0, gris: 0, obra: false, faroK: 0, faroM: 0, toca: 0, pos: new T.Vector3, lx: 0, e: 1, fase: i * 1.9 }));
+    this.islas.forEach(x => { if (!x.grupo) this.arma(x); });
     this.humo = new Humo({ n: 40, semilla: 5, orden: 13, prof: true, nace: false, gen: (r, q, i) => ({ p: [0, 0, 0], v: [(r() - .5) * .10, .01, 0], t0: -r() * 24, vida: 24, tam: 1 }), arr: .01, bucle: 24, c0: [.045, .032, .10], c1: [.40, .37, .64], k: .22 }); esc.add(this.humo);
     this.motas = new Particulas({ tipo: 'polvo', n: 80, semilla: 12, orden: 22, prof: false, gen: r => ({ p: [(r() - .5) * 9, (r() - .5) * 11 - 1, -7 - r() * 9], v: [(r() - .5) * .2, .05 + r() * .12, 0], t0: -r() * 12, vida: 12, tam: .010 + r() * .020 }), arr: .01, bucle: 12, turb: .8, c0: [.8, .62, .95], c1: [1.1, .85, .5] }); esc.add(this.motas);
     tl.to(s, { viaje: 1, duration: .85, ease: 'power2.in' }, 0).to(s, { zoom: .30, duration: .5, ease: 'power2.in' }, .35).to(s, { flash: 1, duration: .30, ease: 'power1.in' }, .55); this.final = .88;
+  }
+  // Construye una isla. Las del segundo grupo se arman después de mostrar la portada, de a una
+  arma(x) {
+    if (x.g) return; const i = this.islas.indexOf(x), d = LUGARES[x.id](), g = new T.Group, vivos = [], u = { uLp: { value: new T.Vector3(...d.luz) }, uLc: { value: new T.Vector3(...d.color) }, uK: { value: 0 }, uEsc: { value: x.e }, uFx: { value: 0 }, uGris: { value: 0 } };
+    const mat = (extra = {}) => materialPiedra({ ...u, ...extra }), base = mat();
+    g.add(malla(junta(d.L), base)); let partes = [], barco = null;
+    if (d.aros) { const c = new T.Group; c.position.y = d.y; partes = d.aros.map(a => malla(a.g, base)); c.add(...partes); g.add(c); }
+    if (d.barco) { const m = mat(); m.side = T.DoubleSide; barco = malla(d.barco, m); g.add(barco); }
+    if (d.tab) { partes = d.tab.map(x => { const q = malla(x.g, base); q.add(malla(x.m, mat({ uK: { value: 0 } }))); return q; }); g.add(...partes); }
+    if (d.vivo) vivos.push(...d.vivo);
+    if (d.brasas) { const b = d.brasas; vivos.push(new Particulas({ tipo: 'brasa', n: 46, semilla: 3 + i, orden: 20, gen: r => ({ p: [b.p[0] + (r() - .5) * .22, b.p[1], b.p[2] + (r() - .5) * .22], v: [(r() - .5) * .16, .28 + r() * .42, (r() - .5) * .16], t0: -r() * 5, vida: 2.4 + r() * 2.4, tam: .012 + r() * .016 }), arr: .1, bucle: 5, turb: .35, c0: b.c0, c1: b.c1 })); }
+    // el agua que se cae por el borde de la isla del barco
+    if (d.cae) g.add(new Particulas({ tipo: 'polvo', n: 150, semilla: 31, orden: 20, gen: r => { const a = .55 + (r() - .5) * .5 + (r() < .4 ? 2.2 : 0), q = .93; return { p: [Math.sin(a) * q, -.04, Math.cos(a) * q], v: [Math.sin(a) * .10, -.02, Math.cos(a) * .10], t0: -r() * 2, vida: 1.5 + r() * .4, tam: .018 + r() * .030 }; }, arr: .2, grav: [0, -1.05, 0], bucle: 2, c0: [.30, .45, .75], c1: [.55, .70, 1.0] }));
+    const faro = rayo([2.2, 1.6, .75], .9, 2.1); faro.material.uniforms.uK.value = 0; const obra = malla(junta(andamio()), base); obra.visible = false; g.add(faro, obra, ...vivos); g.scale.setScalar(x.e); this.esc.add(g);
+    Object.assign(x, { d, g, u, partes, barco, faro, andamio: obra, vivos });
   }
   // a pleno mientras la usan; a media marcha si nadie la toca por un rato
   get activa() { return !!this.fin || (this.tA ?? 0) < this.hasta; }
   reloj(t) { return t - this.va; }
   // ubica cada isla para que en la pantalla quede donde está su nombre
   alMedir() {
-    const { M } = this, c = M.cam; c.position.set(0, 0, 0); c.rotation.set(CABECEO, 0, 0); c.updateMatrixWorld(); const Z = this.zona(), v = new T.Vector3, an = 2 * Math.tan(c.fov * Math.PI / 360), hu = this.humo.geometry, aP = hu.attributes.aP, aD = hu.attributes.aD;
-    this.islas.forEach((x, i) => { const z = Z[i]; if (!z) return; v.set(z.x / M.w * 2 - 1, 1 - z.y / M.h * 2, .5).unproject(c).normalize(); const d = z.lejos; x.pos.copy(v).multiplyScalar(d / Math.abs(v.clone().applyQuaternion(c.quaternion.clone().invert()).z)); x.e = z.tam / M.h * an * d / 2; x.u.uEsc.value = x.e; x.g.scale.setScalar(x.e); });
-    for (let i = 0; i < aP.count; i++) { const x = this.islas[i % N], q = Math.floor(i / N), a = q * 2.4 + i; aP.setXYZ(i, x.pos.x + Math.cos(a) * x.e * (.5 + q * .10), x.pos.y - x.e * (1.05 + (q % 3) * .16), x.pos.z + Math.sin(a) * x.e * .8 + x.e * .4); aD.setZ(i, x.e * (.75 + (q % 4) * .16)); } aP.needsUpdate = aD.needsUpdate = true;
+    const { M } = this, c = M.cam; c.position.set(0, 0, 0); c.rotation.set(CABECEO, 0, 0); c.updateMatrixWorld(); const Z = this.zona(), v = new T.Vector3, an = 2 * Math.tan(c.fov * Math.PI / 360);
+    this.islas.forEach((x, i) => { const z = Z[i]; if (!z) return; v.set(z.x / M.w * 2 - 1, 1 - z.y / M.h * 2, .5).unproject(c).normalize(); const d = z.lejos; x.pos.copy(v).multiplyScalar(d / Math.abs(v.clone().applyQuaternion(c.quaternion.clone().invert()).z)); x.lx = x.pos.x; x.pos.x += x.grupo * VIAJE; x.e = z.tam / M.h * an * d / 2; if (x.g) { x.u.uEsc.value = x.e; x.g.scale.setScalar(x.e); } });
+    this.ponHumo();
   }
+  // el humo de abajo de las islas va con el grupo que se está viendo
+  ponHumo() {
+    const g = this.humoDe = Math.round(this.p), I = this.islas.filter(x => x.grupo === g), { aP, aD } = this.humo.geometry.attributes;
+    for (let i = 0; i < aP.count; i++) { const x = I[i % I.length], q = Math.floor(i / I.length), a = q * 2.4 + i; aP.setXYZ(i, x.pos.x + Math.cos(a) * x.e * (.5 + q * .10), x.pos.y - x.e * (1.05 + (q % 3) * .16), x.pos.z + Math.sin(a) * x.e * .8 + x.e * .4); aD.setZ(i, x.e * (.75 + (q % 4) * .16)); } aP.needsUpdate = aD.needsUpdate = true;
+  }
+  // viaja hacia el otro grupo de islas
+  lleva(g, ya) { if (g) this.islas.forEach(x => this.arma(x)); this.grupo = g; this.p0 = ya ? g : this.p; this.salio = ya ? -9 : (this.tA ?? 0); }
   cada(t) {
     const { M, s, fondo: { u } } = this, c = M.cam, q = M.reducido ? 0 : 1, dt = Math.min(.05, Math.max(0, t - (this.tA ?? t))), v = this.v ??= new T.Vector3, o = this.o ??= new T.Vector3; this.tA = t; this.k += (1 - this.k) * (q ? 1 - Math.exp(-dt * 2.4) : 1);
-    const D = this.islas[this.destino], w = D ? s.viaje : 0; o.set(M.incl.x * .85 * q, M.incl.y * .45 * q + (1 - this.k) * 1.1, 0); if (D) o.lerp(v.set(D.pos.x, D.pos.y * .80 + D.e * .55, D.pos.z + D.e * 2.1), w);
+    const a = q ? Math.min(1, (t - this.salio) / 1.25) : 1; this.p = this.p0 + (this.grupo - this.p0) * (a < .5 ? 4 * a ** 3 : 1 - (2 - 2 * a) ** 3 / 2); const p = this.p, cerca = Math.round(p); if (cerca !== this.humoDe) this.ponHumo(); this.motas.position.x = p * VIAJE;
+    const D = this.islas[this.destino], w = D ? s.viaje : 0; o.set(p * VIAJE + M.incl.x * .85 * q, M.incl.y * .45 * q + (1 - this.k) * 1.1 + Math.sin(Math.abs(p - cerca) * Math.PI) * .5, 0); if (D) o.lerp(v.set(D.pos.x, D.pos.y * .80 + D.e * .55, D.pos.z + D.e * 2.1), w);
     c.position.copy(o); c.rotation.set(CABECEO * (1 - w) - (D ? w * .10 : 0) - o.y * .018 * (1 - w), M.incl.x * .035 * q * (1 - w), 0); c.updateMatrixWorld();
     this.islas.forEach((x, i) => {
+      if (!x.g) return; x.g.visible = Math.abs(x.grupo - p) < .9 || i === this.destino; if (!x.g.visible) return;
+      x.gris += ((x.obra ? 1 : 0) - x.gris) * (q ? 1 - Math.exp(-dt * 3) : 1); x.u.uGris.value = x.gris; x.andamio.visible = x.obra; x.vivos.forEach(m => { m.visible = !x.obra; });
       x.k += (x.meta - x.k) * (1 - Math.exp(-dt * 1.6)); x.faroK += (x.faroM - x.faroK) * (1 - Math.exp(-dt * 2)); x.toca *= Math.exp(-dt * 3); const k = Math.min(1.4, x.k + x.toca * .6 + (i === this.destino ? w : 0));
-      x.g.position.set(x.pos.x, x.pos.y + Math.sin(t * .55 + x.fase) * .035 * x.e * q, x.pos.z); x.g.rotation.set(.20, Math.sin(t * .13 + x.fase) * .10 * q - x.pos.x * .045, 0); const l = .22 + 1.0 * k; x.u.uK.value = l; x.u.uFx.value = this.k; x.faro.material.uniforms.uK.value = x.faroK * (.34 + .06 * Math.sin(t * 1.7)) * this.k;
-      x.d.mueve(t * (q || .0001), k, x.partes, x.barco); x.g.updateMatrixWorld(); u.uLu.value[i].set(x.pos.x, x.pos.y - x.e * .2, x.pos.z, l * .20 * x.e); u.uLuC.value[i].copy(x.u.uLc.value);
+      x.g.position.set(x.pos.x, x.pos.y + Math.sin(t * .55 + x.fase) * .035 * x.e * q, x.pos.z); x.g.rotation.set(.20, Math.sin(t * .13 + x.fase) * .10 * q - x.lx * .045, 0); const l = (.22 + 1.0 * k) * (1 - .8 * x.gris); x.u.uK.value = l; x.u.uFx.value = this.k; x.faro.material.uniforms.uK.value = x.faroK * (.34 + .06 * Math.sin(t * 1.7)) * this.k;
+      x.d.mueve(t * (q || .0001), k, x.partes, x.barco); x.g.updateMatrixWorld(); if (x.grupo !== cerca) return; u.uLu.value[x.lugar].set(x.pos.x, x.pos.y - x.e * .2, x.pos.z, l * .20 * x.e); u.uLuC.value[x.lugar].copy(x.u.uLc.value);
     });
     u.uF.value = this.k; this.fondo.prepara(M);
   }
   despues(t) { if (this.fin && t > this.va + this.final) { const f = this.fin; this.fin = null; f(); } }
 }
 
-/* Arranca la portada en `lienzo`. `orden` son los ids de los lugares, en el orden de `zona`. */
+/* Arranca la portada en `lienzo`. `orden` son los lugares, { id, grupo }, en el orden de `zona`. */
 export async function abrirPortada(lienzo, orden) {
   const v = await vivir(lienzo, M => new Portada(M, orden), { inclina: true }), { M, E } = v;
+  const arma = () => { const x = E.islas.find(x => !x.g); if (!x) return; if (!E.quieta && v.t > 1.5) E.arma(x); setTimeout(arma, 260); }; setTimeout(arma, 900);
   return {
     alCortarse(f) { v.alCortarse(() => { const g = E.fin; E.fin = null; f(); g?.(); }); },
     // dónde va cada lugar: centro del piso (x, y) y ancho en píxeles, y qué tan lejos está
     zona(f) { E.zona = f; E.alMedir(); E.quieta = false; },
-    // qué tan encendido está cada lugar, de 0 a 1
-    luces(l) { l.forEach((k, i) => { E.islas[i].meta = k; }); },
+    // qué tan encendido está cada lugar, de 0 a 1; null si todavía está en construcción
+    luces(l) { l.forEach((k, i) => { E.islas[i].meta = k ?? 0; E.islas[i].obra = k === null; }); },
+    // muestra un grupo de islas; `ya` es sin viaje
+    grupo(g, ya) { E.lleva(g, ya); },
     // un haz de luz marca la próxima aventura (-1: ninguno)
     marca(i) { E.islas.forEach((x, j) => { x.faroM = i === j ? 1 : 0; }); },
     // vuela hacia un lugar; se cumple al llegar
-    entra(i) { if (M.reducido) return Promise.resolve(); E.islas[i].toca = 1; E.destino = i; E.va = v.t; return new Promise(ok => { E.fin = ok; }); },
+    entra(i) { if (M.reducido) return Promise.resolve(); E.arma(E.islas[i]); E.islas[i].toca = 1; E.destino = i; E.va = v.t; return new Promise(ok => { E.fin = ok; }); },
     salta() { if (E.fin) E.va = Math.min(E.va, v.t - E.final); },
     prueba: v,
   };

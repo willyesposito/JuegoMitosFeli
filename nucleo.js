@@ -71,10 +71,10 @@ const MITOLOGIAS = [
     nombre: "Hindú",
     corto: "HINDÚ",
     gentilicio: "hindú",
-    acento: "#ff9a4d",
+    acento: "#ff8fc0",
     suave: "rgba(255, 154, 77, .92)",
     linea: "rgba(255, 154, 77, .45)",
-    estallido: { acc: "#ff9a4d", acc2: "#ff5fa2" },
+    estallido: { acc: "#ff8fc0", acc2: "#ffb060" },
     ornamento: "laurel"
   },
   {
@@ -376,10 +376,16 @@ function guardarEstado() {
    "publicado" (ver regla de despliegue de CLAUDE.md). Mientras tanto puede
    vivir tranquilo en personajes.json, listo para cuando Willy lo publique. */
 
+/* Los que todavía no salieron: la Colección muestra su lugar en gris. No entran
+   al Oráculo ni a ninguna cuenta, y no se guarda quiénes son. */
+let personajesEnCamino = [];
+
 async function cargarPersonajes() {
   const respuesta = await fetch("data/personajes.json");
   const todos = await respuesta.json();
-  personajes = todos.filter(p => (p.capitulos || []).some(c => c.estado === "publicado"));
+  const publicado = p => (p.capitulos || []).some(c => c.estado === "publicado");
+  personajes = todos.filter(publicado);
+  personajesEnCamino = todos.filter(p => !publicado(p)).map(p => ({ mitologia: p.mitologia, tier: p.tier }));
   // Un capítulo en borrador no existe para el juego: si quedara, la carta mostraría
   // un casillero velado que no se puede abrir y nunca llegaría a "Historia completa".
   personajes.forEach(p => { p.capitulos = p.capitulos.filter(c => c.estado === "publicado"); });

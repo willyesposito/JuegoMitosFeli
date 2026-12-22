@@ -2,11 +2,13 @@
    noche con una isla por módulo (modulos/carta3d/portada.js), y cada isla se
    enciende con el progreso real de nucleo.js. Sin 3D, cada módulo es un ícono
    en el mismo lugar. Agregar un módulo nuevo = sumar una entrada a MODULOS y
-   su isla en portada.js (CLAUDE.md: "arquitectura de hub modular"). */
+   su isla en portada.js o islas-lejanas.js (CLAUDE.md: "arquitectura de hub
+   modular"). Mientras su archivo de datos no tenga nada publicado, la isla se
+   ve en gris, con andamios, y al tocarla cuenta qué va a ser (`espera`). */
 
 /* `alto` y `ancho`: dónde va cada isla con la pantalla parada o acostada.
    [x desde el centro, y desde arriba, tamaño, distancia]; x, y y tamaño son
-   fracciones del espacio disponible. */
+   fracciones del espacio disponible. `grupo`: 0 las islas cercanas, 1 las lejanas. */
 const MODULOS = [
   { id: "oraculo",   nombre: "El Oráculo",      icono: "oraculo",   href: "oraculo.html",   alto: [-.11, .335, .54, 15], ancho: [-.02, .60, .60, 13] },
   { id: "coleccion", nombre: "Héroes y Dioses", icono: "coleccion", href: "coleccion.html", alto: [-.25, .625, .42, 14], ancho: [-.23, .52, .44, 14] },
@@ -14,10 +16,21 @@ const MODULOS = [
   { id: "ordena",    nombre: "Ordená el Mito",  icono: "ordena",    href: "ordena.html",    alto: [.25, .845, .38, 13],  ancho: [.395, .52, .40, 13] },
   { id: "mapa",      nombre: "El Mapa",         icono: "mapa",      href: "mapa.html",      alto: [-.22, .870, .42, 12.5], ancho: [-.40, .66, .42, 12.5] },
   { id: "espejo",    nombre: "El Espejo",       icono: "espejo",    href: "espejo.html",    alto: [.27, .555, .37, 15],  ancho: [.285, .68, .40, 15] },
+  { id: "balanza",     nombre: "La Balanza de Maat", icono: "balanza",     href: "balanza.html",     grupo: 1, alto: [-.18, .300, .48, 14.5], ancho: [-.365, .62, .46, 13.5] },
+  { id: "puente",      nombre: "El Puente de Rama",  icono: "puente",      href: "puente.html",      grupo: 1, alto: [.20, .575, .46, 14],   ancho: [-.185, .48, .44, 15] },
+  { id: "mictlan",     nombre: "El Viaje al Mictlán", icono: "mictlan",    href: "mictlan.html",     grupo: 1, alto: [-.20, .840, .46, 12.5], ancho: [.015, .66, .50, 12.5] },
+  { id: "encrucijada", nombre: "La Encrucijada",     icono: "encrucijada", href: "encrucijada.html", grupo: 1, alto: [.29, .195, .33, 18],  ancho: [.205, .46, .40, 16],
+    espera: "Cada desafío va a ser un problema sacado de un mito. Vas a elegir cuál de tus héroes puede resolverlo." },
+  { id: "reliquias",   nombre: "Las Reliquias",      icono: "reliquia",   href: "reliquias.html",   grupo: 1, alto: [.27, .885, .34, 14.5], ancho: [.385, .60, .42, 14],
+    espera: "Van a ser objetos de los mitos que quedaron bajo tierra. Vas a limpiarlos y descubrir de quién era cada uno." },
 ];
+const GRUPOS = ["Islas cercanas", "Islas lejanas"];
+const CLAVE_GRUPO = "mitos-grupo-de-islas"; // al volver de un juego se ve el mismo grupo
 
 let nombresConstelaciones = {};
 let portada = null; // la escena 3D, o null si no hay
+let grupoVisible = sessionStorage.getItem(CLAVE_GRUPO) === "1" ? 1 : 0;
+const grupoDe = m => m.grupo || 0;
 
 // progreso de un módulo: lo que se lee y cuánto se enciende su isla (0 si todavía
 // no hay nada para jugar, de .3 a 1 según lo que lleva hecho)
@@ -79,9 +92,43 @@ async function progresoEspejo() {
   } catch (e) { return fraccion(0, 0, "por abrir"); }
 }
 
+/* Los módulos nuevos devuelven null mientras no tengan nada publicado: su isla
+   queda en construcción y se abre sola el día que se publica el primer contenido. */
+async function publicadosDe(archivo) {
+  try { return [await (await fetch(`data/${archivo}.json`)).json()].flat().filter(x => x.estado === "publicado"); } catch (e) { return []; }
+}
+
+async function progresoEncrucijada() {
+  const publicados = await publicadosDe("encrucijadas");
+  if (!publicados.length) return null;
+  const hechos = estado.encrucijada?.completados || [];
+  const disponibles = publicados.filter(d => d.respuestas.some(r => estaDesbloqueada(r.personaje)));
+  return fraccion(disponibles.filter(d => hechos.some(h => h.startsWith(`${d.id}:`))).length, disponibles.length, "por abrir");
+}
+
+async function progresoReliquias() {
+  const publicadas = await publicadosDe("reliquias");
+  if (!publicadas.length) return null;
+  const disponibles = publicadas.filter(r => estaDesbloqueada(r.personaje));
+  return fraccion(disponibles.filter(r => (estado.reliquias?.completados || []).includes(r.id)).length, disponibles.length, "por abrir");
+}
+
+// los tres minijuegos de modulos/aventura.js: "final" vale por todas las etapas,
+// porque al volver a jugar se empiezan de nuevo
+async function progresoEtapas(id, campo) {
+  const [datosJuego] = await publicadosDe(id);
+  if (!datosJuego) return null;
+  const total = datosJuego[campo].length, hechas = estado[id]?.completos || [];
+  return fraccion(hechas.includes("final") ? total : Math.min(total, hechas.length), total);
+}
+
 const PROGRESO_POR_MODULO = {
   oraculo: progresoOraculo, coleccion: progresoColeccion, cielo: progresoCielo,
   mapa: progresoMapa, ordena: progresoOrdena, espejo: progresoEspejo,
+  encrucijada: progresoEncrucijada, reliquias: progresoReliquias,
+  balanza: () => progresoEtapas("balanza", "casos"),
+  puente: () => progresoEtapas("puente", "dias"),
+  mictlan: () => progresoEtapas("mictlan", "etapas"),
 };
 
 /* ---------- Cielo de fondo cuando no hay 3D: estrellas + niebla ---------- */
@@ -110,13 +157,53 @@ function renderHeader() {
 
 async function renderLugares() {
   const progresos = await Promise.all(MODULOS.map(m => PROGRESO_POR_MODULO[m.id]()));
-  document.getElementById("hub-lugares").innerHTML = MODULOS.map((m, i) => `
-    <a class="hub-lugar" href="${m.href}" aria-label="${m.nombre}, ${progresos[i].texto}">
+  document.getElementById("hub-lugares").innerHTML = MODULOS.map((m, i) => {
+    const adentro = texto => `
       <span class="hub-lugar-icono">${iconoUI(m.icono)}</span>
-      <span class="hub-lugar-texto"><b>${m.nombre}</b><i>${progresos[i].texto}</i></span>
-    </a>`).join("");
+      <span class="hub-lugar-texto"><b>${m.nombre}</b><i>${texto}</i></span>`;
+    return progresos[i]
+      ? `<a class="hub-lugar" data-grupo="${grupoDe(m)}" href="${m.href}" draggable="false" aria-label="${m.nombre}, ${progresos[i].texto}">${adentro(progresos[i].texto)}</a>`
+      : `<button class="hub-lugar hub-lugar--obra" data-grupo="${grupoDe(m)}" data-modulo="${m.id}" aria-label="${m.nombre}, en construcción">${adentro("en construcción")}</button>`;
+  }).join("");
   ubicarLugares();
-  portada?.luces(progresos.map(p => p.luz));
+  portada?.luces(progresos.map(p => p && p.luz));
+}
+
+/* ---------- Los dos grupos de islas: se cambia con los botones de abajo o
+   deslizando el dedo hacia el costado. ---------- */
+
+function mostrarGrupo(g, ya = false) {
+  grupoVisible = g;
+  sessionStorage.setItem(CLAVE_GRUPO, g);
+  document.getElementById("hub-lugares").dataset.grupo = g;
+  document.querySelectorAll(".hub-rumbo").forEach((b, i) => b.setAttribute("aria-pressed", String(i === g)));
+  portada?.grupo(g, ya);
+}
+
+function configurarGrupos() {
+  const rumbos = document.getElementById("hub-rumbos"), zona = document.getElementById("hub-lugares");
+  rumbos.innerHTML = GRUPOS.map(nombre => `<button class="hub-rumbo">${nombre}</button>`).join("");
+  rumbos.querySelectorAll("button").forEach((b, i) => b.addEventListener("click", () => mostrarGrupo(i)));
+  let desde = null, deslizo = false;
+  zona.addEventListener("pointerdown", e => { desde = [e.clientX, e.clientY]; deslizo = false; });
+  addEventListener("pointerup", e => {
+    if (!desde) return;
+    const dx = e.clientX - desde[0], dy = e.clientY - desde[1];
+    desde = null;
+    if (Math.abs(dx) < 48 || Math.abs(dx) < Math.abs(dy) * 1.3) return;
+    deslizo = true;
+    mostrarGrupo(dx < 0 ? 1 : 0);
+  });
+  addEventListener("pointercancel", () => { desde = null; });
+  // deslizar por encima de una isla no la abre
+  zona.addEventListener("click", e => {
+    if (deslizo) { deslizo = false; e.preventDefault(); e.stopImmediatePropagation(); return; }
+    const obra = e.target.closest(".hub-lugar--obra");
+    if (!obra) return;
+    const m = MODULOS.find(x => x.id === obra.dataset.modulo);
+    informar(m.nombre, `Esta isla todavía se está construyendo. ${m.espera || ""}`);
+  }, true);
+  mostrarGrupo(grupoVisible, true);
 }
 
 // centro del piso de cada isla y su ancho, en píxeles de la pantalla
@@ -149,9 +236,10 @@ function sinPortada() {
 async function encenderPortada() {
   try {
     const { abrirPortada } = await import("./modulos/carta3d/portada.js");
-    const p = await abrirPortada(document.getElementById("hub-lienzo"), MODULOS.map(m => m.id));
+    const p = await abrirPortada(document.getElementById("hub-lienzo"), MODULOS.map(m => ({ id: m.id, grupo: grupoDe(m) })));
     p.alCortarse(sinPortada);
     portada = p;
+    p.grupo(grupoVisible, true);
     document.body.classList.add("con-portada");
     await actualizarTodo();
   } catch (e) { sinPortada(); }
@@ -347,6 +435,7 @@ async function iniciar() {
   reconciliarVinculos();
   configurarPerfiles();
   configurarOpciones();
+  configurarGrupos();
   configurarVuelo();
   addEventListener("resize", ubicarLugares);
   document.fonts?.ready.then(ubicarLugares);

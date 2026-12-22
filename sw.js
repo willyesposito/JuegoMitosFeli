@@ -1,7 +1,7 @@
 /* Service worker: deja el juego disponible offline una vez cargado.
    Al cambiar cualquier archivo, subir la versión para que se actualice la caché. */
 
-const VERSION = "feli-mitos-v3.19.0";
+const VERSION = "feli-mitos-v3.20.0";
 const ARCHIVOS = [
   "./",
   "index.html",
@@ -77,6 +77,7 @@ const ARCHIVOS = [
   "modulos/carta3d/cuadro.js",
   "modulos/carta3d/formas.js",
   "modulos/carta3d/portada.js",
+  "modulos/carta3d/islas-lejanas.js",
   "modulos/carta3d/cielo.js",
   "modulos/carta3d/mapa.js",
   "modulos/carta3d/oraculo.js",
@@ -332,6 +333,8 @@ const IMAGENES = [
   "imagenes/mini/maat.jpg",
   "imagenes/carta3d/comun/dorso.webp",
   "imagenes/carta3d/comun/marco-egipcia.webp",
+  "imagenes/carta3d/comun/marco-hindu.webp",
+  "imagenes/carta3d/comun/marco-azteca.webp",
   "imagenes/pantallas/dorso.webp",
   "imagenes/pantallas/cielo.webp",
   "imagenes/pantallas/coleccion.webp",
@@ -349,6 +352,12 @@ const IMAGENES = [
   "imagenes/pantallas/marco-egipcia-bronce.webp",
   "imagenes/pantallas/marco-egipcia-plata.webp",
   "imagenes/pantallas/marco-egipcia-oro.webp",
+  "imagenes/pantallas/marco-hindu-bronce.webp",
+  "imagenes/pantallas/marco-hindu-plata.webp",
+  "imagenes/pantallas/marco-hindu-oro.webp",
+  "imagenes/pantallas/marco-azteca-bronce.webp",
+  "imagenes/pantallas/marco-azteca-plata.webp",
+  "imagenes/pantallas/marco-azteca-oro.webp",
   "imagenes/pantallas/oraculo.webp",
   "imagenes/carta3d/comun/humo.jpg",
   "imagenes/carta3d/comun/marco-griega.webp",
