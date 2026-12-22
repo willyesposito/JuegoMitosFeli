@@ -1832,7 +1832,7 @@
       2
     ],
     "porque": "Cada paso nace del anterior: primero la burla, después el castigo, y recién cuando nadie puede frenarlo aparece el plan. La cerveza solo tiene sentido si antes la fuerza no alcanzó.",
-    "estado": "borrador"
+    "estado": "publicado"
   },
   {
     "id": "escorpiones_isis",
@@ -1872,7 +1872,7 @@
       3
     ],
     "porque": "El portazo parece un detalle, pero es lo que pone en marcha todo lo demás. Y el final vuelve sobre el principio: quien cerró la puerta termina llevando sus joyas a quien sí la abrió.",
-    "estado": "borrador"
+    "estado": "publicado"
   },
   {
     "id": "cofre_set",
@@ -1912,7 +1912,7 @@
       1
     ],
     "porque": "La trampa se arma mucho antes de la fiesta: sin la medida tomada en secreto, el juego del cofre no sirve de nada. Set gana por preparar cada paso antes de dar el siguiente.",
-    "estado": "borrador"
+    "estado": "publicado"
   },
   {
     "id": "dados_thot",
@@ -1952,7 +1952,7 @@
       1
     ],
     "porque": "Primero el problema, después la solución: la maldición habla de meses y años, así que Thot fabrica días que no están en ninguno. Recién entonces los dioses pueden nacer.",
-    "estado": "borrador"
+    "estado": "publicado"
   },
   {
     "id": "libro_thot",
@@ -1992,7 +1992,7 @@
       0
     ],
     "porque": "El aviso llega antes de cada paso peligroso. El príncipe puede con la serpiente y con las cajas, pero no con el dueño del libro, que se entera después.",
-    "estado": "borrador"
+    "estado": "publicado"
   },
   {
     "id": "principe_destino",
@@ -2032,6 +2032,6 @@
       3
     ],
     "porque": "El anuncio de las Hathors explica el encierro, y el encierro explica las ganas de salir. Los peligros llegan recién cuando el príncipe vive su propia vida, y ahí es donde alguien puede ayudarlo.",
-    "estado": "borrador"
+    "estado": "publicado"
   }
 ]
