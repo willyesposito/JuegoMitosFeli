@@ -42,7 +42,7 @@ void main(){
   // de adentro: metal pulido, o cuero, lana, madera y hueso
   float me=step(.5,vX.x);vec3 L1=normalize(vec3(-.45,.75,.62)),L2=normalize(vec3(.8,.1,.45));
   vec3 Nm=bulto(N0,w,me>.5?.9:1.9,me>.5?(uEspejo>.5?.006:.022):.055);float cav=.72+.34*smoothstep(.25,.70,n1);
-  vec3 c;if(me>.5){c=metalico(Nm,V,vC,cav);c+=vC*uCo*.10*pow(max(0.,dot(Nm,normalize(vec3(0.,-.8,.4)))),1.5);
+  vec3 c;if(me>.5){c=metalico(Nm,V,vC,cav);c=mix(c,.85+.75*(1.-exp(-(c-.85)*.9)),step(vec3(.85),c));c+=vC*uCo*.10*pow(max(0.,dot(Nm,normalize(vec3(0.,-.8,.4)))),1.5);
     // obsidiana: casi negra, con el humo que se mueve adentro
     if(uEspejo>1.5&&length(vL.xy)<.58){vec3 r=reflect(-V,Nm);vec2 q=vL.xy*.55;q+=.16*vec2(fb(q*1.3+uT*.03),fb(q*1.3+4.-uT*.02));float h=smoothstep(.42,.80,fb(q*vec2(1.2,.7)-vec2(0.,uT*.045)));c=vec3(.012,.010,.022)+vec3(.30,.27,.44)*h*.60*smoothstep(.62,.15,length(vL.xy))+vec3(.55,.60,.85)*smoothstep(.25,.95,r.y)*.22+vec3(1.)*pow(max(0.,dot(r,L1)),40.)*1.1;}
     else if(vX.x>1.5){vec3 r=reflect(-V,Nm);float d=max(0.,dot(Nm,L1)*.7+.3),f=pow(1.-max(dot(Nm,V),0.),3.);c=vC*(.70+.55*n2)*(vec3(.26,.24,.36)+vec3(1.,.95,.88)*d*1.30+uCo*.10*max(0.,dot(Nm,L2)));c+=vec3(1.,.97,.92)*(pow(max(0.,dot(r,L1)),70.)*1.0+pow(max(0.,dot(r,L1)),9.)*.13)+(vC+.10)*vec3(.5,.55,.8)*f*.8;}

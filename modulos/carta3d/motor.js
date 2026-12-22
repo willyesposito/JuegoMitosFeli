@@ -53,6 +53,8 @@ export class Ritmo {
   // milisegundos desde el dibujo anterior, o -1 si este cuadro no se dibuja
   toca(ms, activa = true) {
     // mientras busca hasta dónde subir, mide siempre a 30 cuadros: es lo que después va a necesitar al jugar
+    // y al que todavía puede subir, a todos los cuadros: las pantallas de fondo andan a la mitad y ahí no se sabe si le sobra
+    if (!activa && this.puedeSubir()) activa = true;
     const L = EQUIPO.liviano, ideal = L ? (activa || !this.firme ? 33.4 : 50) : activa ? 16.7 : 33.4; if (ideal !== this.ideal) { this.ideal = ideal; this.reinicia(); }
     const d = this.antes ? ms - this.antes : 0; if (L ? d && d < ideal - 6 : !activa && this.n++ % 2) return -1;
     this.antes = ms; if (d) this.mide(d); return d;
@@ -75,11 +77,12 @@ export class Ritmo {
     if (falta > 2.4 || antes * k < .55) { E.liviano = true; E.calidad = Math.min(antes, .7); recuerda(); }
     else { E.calidad *= k; E.cambios++; this.prueba = { falta, calidad: antes, n: 1 }; }
   }
+  puedeSubir() { const E = EQUIPO; return !E.fijo && !E.liviano && E.calidad === 1 && !this.prueba && extraMaximo() - E.extra > .04 && this.quieta(); }
   // le sobra: un escalón más de resolución. Se compara con lo que tardaba antes, así una pantalla de 120 cuadros no baja a 60
   alta(falta) {
-    const E = EQUIPO; if (this.ideal > 20) return false; const m = falta * this.ideal;
-    if (E.extra > 1 && (falta > 1.14 || m > E.base * 1.2)) { E.extra = E.techoAlto = Math.max(1, E.extra / 1.25); this.bien = 0; recuerda(); return true; }
-    if (falta > 1.14 || E.calidad < 1) { this.bien = 0; return false; }
+    const E = EQUIPO, m = falta * this.ideal, lenta = this.ideal > 20;
+    if (E.extra > 1 && (falta > 1.14 || !lenta && m > E.base * 1.2)) { E.extra = E.techoAlto = Math.max(1, E.extra / 1.25); this.bien = 0; recuerda(); return true; }
+    if (lenta || falta > 1.14 || E.calidad < 1) { this.bien = 0; return false; }
     E.base = Math.min(E.base ?? m, m); const hasta = extraMaximo();
     if (hasta - E.extra > .04 && this.quieta() && ++this.bien > 1) { this.bien = 0; E.extra = Math.min(hasta, E.extra * 1.25); recuerda(); }
     return true;
@@ -97,7 +100,9 @@ export class Ritmo {
 
 export const G = { uT: { value: 0 }, uN: { value: null }, uLuz: { value: new T.Color(1, .8, .5) }, uLuzDir: { value: new T.Vector3(0, -.6, .8).normalize() }, uLuzK: { value: 0 } };
 
+// En el borde de una figura el valor puede pasarse apenas de su límite, y una potencia de un número negativo da un punto roto: el brillo lo agranda y queda una raya de luz.
 export const RUIDO = /* glsl */`
+#define pow(a,b) pow(abs(a),b)
 uniform sampler2D uN; uniform float uT;
 float fb(vec2 p){return texture2D(uN,p).r;}
 float fl(vec2 p){return textureLod(uN,p,0.).r;}
@@ -149,7 +154,7 @@ export class Motor {
   _materiales() {
     const m = (frag, u) => new T.ShaderMaterial({ vertexShader: VERT_PLENO, fragmentShader: frag, uniforms: u, depthTest: false, depthWrite: false });
     this.mBaja = m(`varying vec2 vUv;uniform sampler2D t;uniform vec2 px;uniform float umbral;
-      vec3 s(vec2 o){return min(texture2D(t,vUv+o*px).rgb,vec3(7.));}
+      vec3 s(vec2 o){return clamp(texture2D(t,vUv+o*px).rgb,0.,7.);}
       void main(){vec3 a=s(vec2(0.))*4.;a+=s(vec2(-1.,-1.))+s(vec2(1.,-1.))+s(vec2(-1.,1.))+s(vec2(1.,1.));
       a+=(s(vec2(-2.,0.))+s(vec2(2.,0.))+s(vec2(0.,-2.))+s(vec2(0.,2.)))*.5;a/=10.;
       if(umbral>0.){float l=max(a.r,max(a.g,a.b));a*=smoothstep(umbral,umbral+.9,l);}gl_FragColor=vec4(a,1.);}`,
@@ -160,7 +165,7 @@ export class Motor {
       a+=s(vec2(-1.,-1.))+s(vec2(1.,-1.))+s(vec2(-1.,1.))+s(vec2(1.,1.));gl_FragColor=vec4(texture2D(t2,vUv).rgb+a/16.*k,1.);}`,
       { t: { value: null }, t2: { value: null }, px: { value: new T.Vector2 }, k: { value: 1 } });
     const fin = `varying vec2 vUv;uniform sampler2D t,tb;uniform float asp,brillo,croma,zoom,expo,vin,calor;uniform vec4 onda;uniform vec4 flash;uniform vec2 foco,px;
-      vec3 lee(vec2 u){return texture2D(t,u).rgb;}
+      vec3 lee(vec2 u){return max(texture2D(t,u).rgb,0.);}
       #ifdef LIVIANO
       // la escena viene más chica que la pantalla: al agrandarla se afila, sin pasarse de los puntos vecinos
       vec3 agranda(vec2 u){vec3 m=lee(u),a=lee(u+vec2(px.x,0.)),b=lee(u-vec2(px.x,0.)),c=lee(u+vec2(0.,px.y)),d=lee(u-vec2(0.,px.y));
