@@ -167,6 +167,9 @@ Todas las imágenes de la columna «Imagen integrada» están integradas. La col
 | Mictlantecuhtli (`mictlantecuhtli`) | [imagenes/mictlantecuhtli.jpg](../imagenes/mictlantecuhtli.jpg) | Aprobada 2026-12-22, hilo del proyecto |
 | Xochiquetzal (`xochiquetzal`) | [imagenes/xochiquetzal.jpg](../imagenes/xochiquetzal.jpg) | Aprobada 2026-12-22, hilo del proyecto |
 | El Conejo de la Luna (`conejo_luna`) | [imagenes/conejo_luna.jpg](../imagenes/conejo_luna.jpg) | Aprobada 2026-12-22, hilo del proyecto |
+| Tláloc (`tlaloc`) | [imagenes/tlaloc.jpg](../imagenes/tlaloc.jpg) | Aprobada 2026-12-22, hilo del proyecto |
+| Saraswati (`saraswati`) | [imagenes/saraswati.jpg](../imagenes/saraswati.jpg) | Aprobada 2026-12-22, hilo del proyecto |
+| Coyolxauhqui (`coyolxauhqui`) | [imagenes/coyolxauhqui.jpg](../imagenes/coyolxauhqui.jpg) | Aprobada 2026-12-22, hilo del proyecto |
 
 Las revisiones individuales y hashes están en [el registro de coherencia][R] y su [manifest](../Produccion/revision_coherencia_2026-11-05/manifest.json). Las propuestas del 4/11 de Andrómeda y Casiopea se conservan como antecedentes en [reconstrucciones](../Produccion/reconstrucciones_2026-11-04/); las últimas localizadas son las del 5/11 de la tabla. No se localizaron propuestas adicionales de Selene o Eneas del 4/11.
 
