@@ -3,7 +3,7 @@
    que las escenas quedan en su lugar. Al completarla estalla y el personaje se
    adelanta. Si el dispositivo no puede con el 3D, abrirCuadro rechaza y el
    módulo muestra la misma ilustración quieta. */
-import { T, G, textura, texturaCapas } from './motor.js';
+import { T, G, EQUIPO, textura, texturaCapas } from './motor.js';
 import { Base, vivir } from './base.js';
 import { fichaDe } from './carta.js';
 import { Particulas, Anillo, Fondo } from './efectos.js';
@@ -18,7 +18,8 @@ void main(){
   // el fondo se corre al revés que el personaje: eso da la profundidad
   vec2 ub=(a-.5)*.93+.5-uMira*.045+(vec2(fb(a*.4+uT*.012),fb(a*.4+.4-uT*.011))-.5)*.014;
   vec2 cl=clamp(ub,.01,.99);float fuera=length((ub-cl)*uRec.zw*vec2(uAsp,1.));
-  vec3 c=mix(texture2D(tFondo,cl).rgb,texture2D(tFondo,clamp(ub,.06,.94),5.).rgb,smoothstep(0.,.05,max(abs(ub.x-.5),abs(ub.y-.5))-.44));c*=exp(-fuera*2.6);
+  vec3 fo=texture2D(tFondo,cl).rgb;${EQUIPO.liviano ? '' : 'fo=mix(texture2D(tArte,cl).rgb,fo,smoothstep(0.,.6,texture2D(tCapas,cl).b));'} // lejos del personaje, la ilustración original
+  vec3 c=mix(fo,texture2D(tFondo,clamp(ub,.06,.94),5.).rgb,smoothstep(0.,.05,max(abs(ub.x-.5),abs(ub.y-.5))-.44));c*=exp(-fuera*2.6);
   vec2 pi=vec2(.5,.08);vec2 p=(a-pi)/(1.+.09*uSale)+pi+uMira*.020;
   float z=texture2D(tCapas,clamp(p,.003,.997)).g;p+=uMira*(z-.5)*.035;float alto=smoothstep(.12,.9,p.y);p.x+=(sin(uT*1.1+p.y*4.)*.0016+(fb(p*.35+uT*.03)-.5)*.010*smoothstep(0.,.5,abs(p.x-.5)*1.4))*alto;p.y-=sin(uT*1.5)*.0018*alto;
   vec2 k=clamp(p,.003,.997);float den=step(distance(p,k),.0001);float al=texture2D(tCapas,k).r*den;

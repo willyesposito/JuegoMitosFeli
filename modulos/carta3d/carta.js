@@ -1,5 +1,5 @@
 // La carta: metal con relieve, ventana con profundidad y personaje que sale del marco.
-import { T, G, RUIDO, textura, texturaCapas } from './motor.js';
+import { T, G, RUIDO, EQUIPO, textura, texturaCapas } from './motor.js';
 
 export const AN = 2.1, AL = 2.8, RC = .12;
 export const METAL = { oro: [1, .70, .27], plata: [.80, .86, .96], bronce: [.86, .50, .29] };
@@ -47,6 +47,10 @@ vec3 tinte(vec2 u){return mix(uTinte,mix(uTinte2,uTinte,uArco),smoothstep(0.,.03
 float hayArco(vec2 u){return uArco*smoothstep(0.,.06,conv(u));}
 vec3 filo(vec2 u){float k=conv(u);return mix(uTinte2,arc(u.x*1.2-u.y*.4+uT*.15)*1.35+.1,uArco)*(exp(-abs(k)*42.)*3.2+exp(-max(k,0.)*7.)*step(0.,k)*.55)*step(.001,uConv)*step(uConv,.999);}
 vec3 apaga(vec3 c,vec2 u){float g=uGris*(1.-smoothstep(0.,.05,conv(u)));return mix(c,vec3(dot(c,vec3(.3,.59,.11)))*vec3(.80,.76,.74),g);}
+// el metal de la carta: el reflejo fuerte se frena antes de quemarse, así el dibujo del marco se ve siempre
+vec3 metalCarta(vec3 nW,vec3 vW,vec3 t,float cav){
+  vec3 r=reflect(-vW,nW);vec3 e=ambiente(r);float m=max(e.r,max(e.g,e.b));e*=m>1.?(1.+.75*(1.-exp(1.-m)))/m:1.;float f=pow(1.-max(dot(nW,vW),0.),4.);
+  float l=dot(e,vec3(.33));return (e*mix(t,vec3(1.),f*.5)*1.12+pow(l,3.)*.16*mix(t,vec3(1.),.6))*cav;}
 float placa(vec2 u){vec2 p=vec2((u.x-.5)*768.,(u.y-104./1024.)*1024.);p=abs(p);return max(p.y-46.,(p.x-268.)+p.y*.55);}
 float quema(vec2 u){float n=fb(u*vec2(.55,.75))*.7+fb(u*vec2(1.7,2.2)+.3)*.3;return mix(-.45,1.45,uQuema)-(u.y+(n-.5)*.85);}
 vec3 brasa(float t){return vec3(1.55,.36,.05)*t+vec3(.55,.75,.30)*t*t*t;}
@@ -59,7 +63,7 @@ vec3 agua(vec2 u,inout vec3 n,out float gota){vec2 q=u*vec2(1.5,.75);float a=fb(
 const V_CARTA = `varying vec3 vP,vW;varying vec2 vU;void main(){vP=position;vU=position.xy/vec2(${AN},${AL})+.5;vec4 w=modelMatrix*vec4(position,1.);vW=w.xyz;gl_Position=projectionMatrix*viewMatrix*w;}`;
 
 const F_FRENTE = COMUN + /* glsl */`
-uniform sampler2D tFondo,tCapas,tMarco,tNombre;uniform float uSombra,uTapa,uSil,uLat;uniform vec3 uTapaC;
+uniform sampler2D tFondo,tCapas,tMarco,tNombre,tArte;uniform float uSombra,uTapa,uSil,uLat;uniform vec3 uTapaC;
 void main(){
   if(vW.y<uCorte)discard;
   vec3 V=normalize(uCamL-vP);vec2 px=V.xy/max(V.z,.3);px=clamp(px,-1.2,1.2);
@@ -75,6 +79,9 @@ void main(){
   ub+=(vec2(fb(vU*.5+uT*.012),fb(vU*.5+.4-uT*.011))-.5)*.012*smoothstep(.35,.9,vU.y);
   ub=clamp(ub,.004,.996);
   vec3 c=texture2D(tFondo,ub).rgb;
+  #ifdef FINO
+  c=mix(texture2D(tArte,ub).rgb,c,smoothstep(.0,.6,texture2D(tCapas,ub).b)); // lejos del personaje, la ilustración original
+  #endif
   float s=0.;vec2 o=vec2(.018,-.016)+px*.045;
   s+=texture2D(tCapas,vU+o).r*.4+texture2D(tCapas,vU+o*1.5+vec2(.012,0.)).r*.15+texture2D(tCapas,vU+o*.6+vec2(-.01,.004)).r*.2+texture2D(tCapas,vU+o*1.4-vec2(.012,.01)).r*.25;
   s*=uSombra;c*=1.-.42*s;
@@ -96,7 +103,7 @@ void main(){
   if(uMojado>.001){vec3 rA=reflect(-vV,normalize(R*nA));c=mix(c,c*.86+pow(ambiente(rA),vec3(1.6))*.12,uMojado);}
   // metal
   float cav=smoothstep(.36,1.,m.b);cav=.35+.85*cav;vec3 nM=normalize(n+nA*vec3(1.,1.,0.)*.16);
-  vec3 me=metalico(normalize(R*nM),vV,tinte(vU),cav)*(1.-.45*s)+filo(vU)*(.4+cav);
+  vec3 me=metalCarta(normalize(R*nM),vV,tinte(vU),cav)*(1.-.45*s)+filo(vU)*(.4+cav);
   if(ia>0.){float lm=dot(me,vec3(.33));me=mix(me,me*(.30+ir*1.55)+ir*(.10+.35*lm)*cav,ia*.8);}
   vec2 ce=floor(vU*vec2(230.,307.));float h=hash(ce);me+=tinte(vU)*3.*step(.972,h)*pow(max(0.,sin(h*91.+dot(px,vec2(17.,-13.))*(1.+h)+uT*.4)),36.);
   float ff=clamp(uFundido*1.35-(1.-cav)*.35,0.,1.);me=mix(me,brasa(ff*ff*1.1)*(.18+1.05*cav*cav),smoothstep(0.,.45,ff));
@@ -124,7 +131,7 @@ void main(){
 `;
 
 const F_CANTO = COMUN + `varying vec3 vN;void main(){if(vW.y<uCorte||quema(vU)<0.||perimetro(vU)>uTraza)discard;
-  vec3 c=metalico(normalize(mat3(modelMatrix)*vN),normalize(cameraPosition-vW),tinte(vU),.9);{float ia=hayArco(vU);c=mix(c,c*(.3+irisa(vU,vN.xy*.3)*1.6),ia*.8);}c=mix(c,brasa(uFundido),smoothstep(0.,.4,uFundido));gl_FragColor=vec4(c*uLuzG+uBrillo*uTinte,1.);}`;
+  vec3 c=metalCarta(normalize(mat3(modelMatrix)*vN),normalize(cameraPosition-vW),tinte(vU),.9);{float ia=hayArco(vU);c=mix(c,c*(.3+irisa(vU,vN.xy*.3)*1.6),ia*.8);}c=mix(c,brasa(uFundido),smoothstep(0.,.4,uFundido));gl_FragColor=vec4(c*uLuzG+uBrillo*uTinte,1.);}`;
 const V_CANTO = `varying vec3 vP,vW,vN;varying vec2 vU;void main(){vP=position;vN=normal;vU=position.xy/vec2(${AN},${AL})+.5;vec4 w=modelMatrix*vec4(position,1.);vW=w.xyz;gl_Position=projectionMatrix*viewMatrix*w;}`;
 
 const F_PERS = COMUN + /* glsl */`
@@ -166,7 +173,7 @@ function rotulo(f) {
   const c = document.createElement('canvas'); c.width = 1072; c.height = 184; const x = c.getContext('2d');
   x.fillStyle = '#000'; x.fillRect(0, 0, 1072, 184); x.fillStyle = '#fff'; x.textAlign = 'center'; x.textBaseline = 'alphabetic';
   x.letterSpacing = '4px'; let t = 138; const n = f.nombre.toUpperCase(); do { x.font = `800 ${t -= 2}px Cinzel, serif`; } while (x.measureText(n).width > 980); x.fillText(n, 538, 92 + t * .35);
-  const t2 = new T.CanvasTexture(c); t2.colorSpace = T.NoColorSpace; t2.anisotropy = 4; return t2;
+  const t2 = new T.CanvasTexture(c); t2.colorSpace = T.NoColorSpace; t2.anisotropy = 8; return t2;
 }
 
 const cache = {}, C3D = 'imagenes/carta3d/';
@@ -191,7 +198,7 @@ export class Carta extends T.Group {
     };
     const forma = formaRedonda(AN, AL, RC), geo = new T.ShapeGeometry(forma, 10);
     const mat = (vs, fs, extra) => new T.ShaderMaterial({ vertexShader: vs, fragmentShader: fs, uniforms: u, transparent: true, blending: T.NoBlending, ...extra });
-    this.frente = new T.Mesh(geo, mat(V_CARTA, F_FRENTE)); this.frente.position.z = .022;
+    this.frente = new T.Mesh(geo, mat(V_CARTA, (EQUIPO.liviano ? '' : '#define FINO\n') + F_FRENTE)); this.frente.position.z = .022;
     this.atras = new T.Mesh(geo, new T.ShaderMaterial({ vertexShader: V_CARTA, fragmentShader: F_DORSO, uniforms: { ...u, tMarco: { value: t.dorso } }, side: T.BackSide, transparent: true, blending: T.NoBlending })); this.atras.position.z = -.022;
     this.canto = new T.Mesh(new T.ExtrudeGeometry(forma, { depth: .044, bevelEnabled: false, curveSegments: 10 }), [new T.MeshBasicMaterial({ visible: false }), mat(V_CANTO, F_CANTO)]); this.canto.position.z = -.022;
     this.pers = new T.Mesh(new T.PlaneGeometry(AN, AL), mat(V_CARTA, F_PERS, { transparent: true, depthWrite: false, blending: T.CustomBlending, blendSrc: T.OneFactor, blendDst: T.OneMinusSrcAlphaFactor }));
