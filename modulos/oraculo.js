@@ -49,9 +49,10 @@ async function encenderSala() {
   try {
     const { abrirCamara } = await import("./carta3d/oraculo.js");
     const escena = await abrirCamara(document.getElementById("oraculo-lienzo"));
+    // las piezas se apagan al pasar por debajo del encabezado; el telar acompaña el deslizamiento hasta salir entero
     escena.zona(() => [...document.querySelectorAll("[data-pieza]")].map(e => {
       const r = e.getBoundingClientRect(), techo = document.getElementById("oraculo-main").getBoundingClientRect().top - 8;
-      return { clase: e.dataset.pieza, x: r.left + r.width / 2, y: r.top + r.height / 2, alto: r.height, oculto: r.top < techo, metal: e.dataset.metal, enredado: "enredado" in e.dataset };
+      return { clase: e.dataset.pieza, x: r.left + r.width / 2, y: r.top + r.height / 2, alto: r.height, oculto: (e.dataset.pieza === "tapiz" ? r.bottom : r.top) < techo, metal: e.dataset.metal, enredado: "enredado" in e.dataset };
     }));
     escena.alCortarse(() => { sala = null; document.body.classList.remove("con-lienzo"); });
     document.getElementById("oraculo-main").addEventListener("scroll", () => escena.mide(), { passive: true });
@@ -377,7 +378,27 @@ async function contestarHilo(cosa, bien, boton) {
   if (bien) { tejerHilo(cosa); return; }
   sonar("error"); vibrar(60);
   enredarHilo(cosa);
-  cerrarHilo(cosa.enredado ? "Esa no es. El hilo se enredó: se suelta cuando abras otro sobre" : "Esa no es. El hilo te espera en la mesa");
+  const texto = cosa.enredado ? "Esa no es. El hilo se enredó: se suelta cuando abras otro sobre" : "Esa no es. El hilo te espera en la mesa";
+  if (await despejar(texto)) cerrarHilo(texto);
+}
+
+/* El telar queda a la vista hasta cambiar de pantalla: si con el texto y el botón
+   del final no entra todo, la pregunta ya contestada se retira en vez de deslizar.
+   Devuelve false si mientras tanto se cambió de pantalla. */
+async function despejar(texto) {
+  const main = document.getElementById("oraculo-main"), pregunta = main.querySelector(".oraculo-guardian");
+  if (!pregunta) return true;
+  const dicho = document.getElementById("oraculo-dicho"), boton = document.getElementById("oraculo-dejar"), antes = [dicho.textContent, boton.textContent, boton.className];
+  cerrarHilo(texto, false);
+  const entra = main.scrollHeight <= main.clientHeight;
+  [dicho.textContent, boton.textContent, boton.className] = antes;
+  if (entra) return true;
+  boton.inert = true;
+  await new Promise(ok => setTimeout(ok, 700)); // que se vea si estuvo bien o mal
+  pregunta.remove();
+  boton.inert = false;
+  if (sala) sala.mide();
+  return boton.isConnected;
 }
 
 async function tejerHilo(cosa) {
@@ -387,20 +408,21 @@ async function tejerHilo(cosa) {
   sonar("correcto"); vibrar(30);
   document.getElementById("oraculo-dejar").classList.add("oculto");
   document.querySelector(".tapiz--grande").style.setProperty("--n", tejido(p, n));
-  document.getElementById("oraculo-main").scrollTo({ top: 0, behavior: "smooth" });
+  const texto = hilosDe(p) - n === 1 ? "Solo falta un hilo: el que dice quién es" : `Le faltan ${faltanHilos(p, n)}`;
+  if (!await despejar(texto)) return;
   document.getElementById("oraculo-dicho").textContent = "El tapiz crece";
   await Promise.race([sala ? sala.teje(tejido(p, n)) : pausaConToque(1400), new Promise(ok => setTimeout(ok, 4000))]);
   sonar("sello");
   if (!document.querySelector(".tapiz--grande")) return; // cambió de pantalla mientras tejía
-  cerrarHilo(hilosDe(p) - n === 1 ? "Solo falta un hilo: el que dice quién es" : `Le faltan ${faltanHilos(p, n)}`);
+  cerrarHilo(texto);
 }
 
-function cerrarHilo(texto) {
+function cerrarHilo(texto, desliza = true) {
   document.getElementById("oraculo-dicho").textContent = texto;
   const b = document.getElementById("oraculo-dejar");
   b.textContent = "Seguir";
   b.className = "boton boton--oro oraculo-quien";
-  b.scrollIntoView({ behavior: "smooth", block: "nearest" });
+  if (desliza) b.scrollIntoView({ behavior: "smooth", block: "nearest" });
 }
 
 /* ---------- Modo fácil ---------- */

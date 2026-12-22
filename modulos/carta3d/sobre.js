@@ -49,16 +49,16 @@ export class Sobre extends T.Group {
   // `b` es el estado que anima la línea de tiempo; `t`, los segundos desde que se rasga
   pone(b, t, fx) {
     this.u.uRas.value = b.ras; this.u.uDentro.value = b.dentro; this.u.uFx.value = fx; this.fuga.material.uniforms.uK.value = b.fuga;
-    this.cuerpo.position.y = b.py; this.cuerpo.rotation.z = b.prz; this.tira.position.set(b.tx, b.ty, Math.max(0, b.tx) * .5); this.tira.rotation.z = b.tr;
+    this.cuerpo.position.y = b.py; this.cuerpo.rotation.z = b.prz; this.tira.position.set(b.tx, b.ty, Math.max(0, b.tx) * .5); this.tira.rotation.z = b.tr; this.tira.visible = b.te > .01; this.tira.scale.setScalar(Math.max(.01, b.te));
     this.chispas.u.uT.value = this.sale.u.uT.value = t;
   }
 }
-export const cerrado = () => ({ ras: -.1, dentro: 0, fuga: 0, py: 0, prz: 0, tx: 0, ty: 0, tr: 0 });
-// rasgar, que salga la luz y que el sobre vacío caiga. Lo de adentro sale en SALE.
+export const cerrado = () => ({ ras: -.1, dentro: 0, fuga: 0, py: 0, prz: 0, tx: 0, ty: 0, tr: 0, te: 1 });
+// rasgar, que la tira cortada vuele y se pierda, que salga la luz y que el sobre vacío caiga. Lo de adentro sale en SALE.
 export const SALE = 1.35, FIN = 2.3;
 export function rasga(tl, b) {
   return tl.to(b, { ras: 1.12, duration: .8, ease: 'none' }, .25).to(b, { dentro: .6, fuga: .5, duration: .5 }, .25)
-    .to(b, { tx: 1.6, ty: 1.5, tr: -1.9, duration: .8, ease: 'power2.in' }, .92).to(b, { fuga: .95, dentro: 1, duration: .3 }, .95)
+    .to(b, { tx: 1.6, ty: 1.5, tr: -1.9, duration: .8, ease: 'power2.in' }, .92).to(b, { te: 0, duration: .5, ease: 'power2.in' }, 1.22).to(b, { fuga: .95, dentro: 1, duration: .3 }, .95)
     .to(b, { py: -9, prz: -.18, duration: .95, ease: 'power2.in' }, SALE).to(b, { fuga: 0, duration: .5 }, SALE + .25);
 }
 
