@@ -63,6 +63,22 @@ Catorce ilustraciones para rehacer. Pan, Esfinge y Eros tenían prohibidos o con
 | Hera | Los ojos de Argos en la cola del pavo real | Ovidio, *Metamorfosis* 1.722 |
 | Perséfone | Granada y reino compartido con Hades; los hilos de luz son interpretación | *Himno homérico a Deméter*; *Teogonía* 767 |
 
+### Quinta tanda, momentos de tensión (pedida el 22/12/2026)
+
+| Personaje | Episodio elegido | Fuente |
+|---|---|---|
+| Zeus | Frente a Tifón y sus cabezas de serpiente | Hesíodo, *Teogonía* 820 |
+| Artemisa | Defiende a la cierva de cuernos de oro frente a Heracles | Apolodoro, *Biblioteca* 2.5.3 |
+| Orfeo | Canta ante Hades y Perséfone; Eurídice en la música es interpretación | Ovidio, *Metamorfosis* 10.1 |
+| Penélope | La descubren destejiendo; el barco en la tela es interpretación | *Odisea* 2.85 |
+| Medea | Duerme con su canto y enebro al dragón del vellocino | Apolonio de Rodas, *Argonáuticas* 4 |
+| Psique | El agua negra guardada por dragones; la mariposa es interpretación | Apuleyo, *El asno de oro* 6 |
+| Atalanta | La primera flecha contra el jabalí de Calidón | Ovidio, *Metamorfosis* 8 |
+| Ariadna | Sostiene el hilo en la puerta del laberinto; el hilo de luz es interpretación | Ovidio, *Metamorfosis* 8.152 |
+| Midas | El banquete se vuelve oro; Dioniso mirando es interpretación | Ovidio, *Metamorfosis* 11 |
+| Calipso | Reclama a los dioses ante Hermes; el mar que responde es interpretación | *Odisea* 5 |
+| Eco | Hera le quita la voz; volverse de aire se adelanta como interpretación | Ovidio, *Metamorfosis* 3.356 |
+
 ## Fuentes y límites de la investigación
 
 - Frigg: *Gylfaginning*, capítulos de las diosas y conocimiento del destino: https://www.gutenberg.org/files/18947/18947-h/18947-h.htm y https://www.mythopedia.com/library/prose-edda-brodeur-1916/gylfaginning/ . Sustentan su posición y conocimiento; el vestido y borde tejido son diseño.
