@@ -17,7 +17,7 @@ const NOMBRE_TIER = { dorado: "Dorado", plateado: "Plateado" };
 
 let filtroActivo = "todas";
 let textoBusqueda = "";
-let ordenActivo = "sugerido";  // sugerido | az | nuevas
+let ordenActivo = "nuevas";    // nuevas | az | mitologia | nivel
 let vistaActiva = "grilla";    // grilla (grandes) | lista (chicas)
 let nombresConstelaciones = {}; // id de constelación → nombre, para las pistas de capítulos velados
 
@@ -73,37 +73,63 @@ function casiCompleta(p) {
 
 /* ---------- Galería ---------- */
 
-/* Una ficha por mitología: dice cuántas cartas hay y filtra al tocarla. */
+/* Una ficha por cada mitología de la que ya tiene cartas: dice cuántas y filtra al
+   tocarla. Con una sola mitología no hay nada que elegir y la fila no aparece. */
 function renderMitos() {
-  const cuenta = lista => `${lista.filter(p => estaDesbloqueada(p.id)).length}/${lista.length}`;
-  const fichas = [{ id: "todas", nombre: "Todas", icono: "coleccion", lista: personajes },
-    ...MITOLOGIAS.map(m => ({ id: m.id, nombre: m.nombre, icono: m.id, lista: personajes.filter(p => p.mitologia === m.id) }))];
-  const enCamino = f => personajesEnCamino.some(p => p.mitologia === f.id);
-  document.getElementById("mitos").innerHTML = fichas.filter(f => f.lista.length || enCamino(f)).map(f => `
-    <button class="ficha${filtroActivo === f.id ? " activo" : ""}${f.lista.length ? "" : " ficha--obra"}" data-filtro="${f.id}" aria-pressed="${filtroActivo === f.id}">
-      <span class="ficha-dibujo">${iconoUI(f.icono)}</span><span>${f.nombre}<small>${f.lista.length ? cuenta(f.lista) : "en construcción"}</small></span>
+  const mias = personajes.filter(p => estaDesbloqueada(p.id));
+  const fichas = MITOLOGIAS.map(m => ({ id: m.id, nombre: m.nombre, icono: m.id, cuantas: mias.filter(p => p.mitologia === m.id).length })).filter(f => f.cuantas);
+  const fila = document.getElementById("mitos");
+  fila.classList.toggle("oculto", fichas.length < 2);
+  fila.innerHTML = [{ id: "todas", nombre: "Todas", icono: "coleccion", cuantas: mias.length }, ...fichas].map(f => `
+    <button class="ficha${filtroActivo === f.id ? " activo" : ""}" data-filtro="${f.id}" aria-pressed="${filtroActivo === f.id}">
+      <span class="ficha-dibujo">${iconoUI(f.icono)}</span><span>${f.nombre}<small>${f.cuantas}</small></span>
     </button>`).join("");
-  document.getElementById("contador").innerHTML = `${iconoUI("coleccion")}${personajes.filter(p => estaDesbloqueada(p.id)).length} de ${personajes.length}`;
+  document.getElementById("contador").innerHTML = `${iconoUI("coleccion")}${mias.length} de ${personajes.length}`;
 }
-
-/* Secciones de la grilla por tier cada tier se muestra
-   por separado con su propio progreso, dorados primero. */
-const TIERS_SECCION = [
-  { id: "dorado",   nombre: "Dorados" },
-  { id: "plateado", nombre: "Plateados" },
-  { id: "normal",   nombre: "Normales" }
-];
 
 /* "Nuevas" usa el orden real de desbloqueo: estado.global.descubiertos crece
    con push() en desbloquear() (nucleo.js), así que el índice ya es el orden
-   cronológico sin necesitar timestamps. */
+   cronológico sin necesitar timestamps. Es el orden por defecto y el desempate
+   de los demás. Las favoritas van siempre primero, con cualquier orden. */
+const NIVELES = ["dorado", "plateado", "normal"];
+
+const esFavorita = id => estado.coleccion.favoritas.includes(id);
+
 function ordenarVisibles(lista) {
-  if (ordenActivo === "az") return [...lista].sort((a, b) => a.nombre.localeCompare(b.nombre, "es"));
-  if (ordenActivo === "nuevas") {
-    const orden = estado.global.descubiertos;
-    return [...lista].sort((a, b) => orden.indexOf(b.id) - orden.indexOf(a.id));
-  }
-  return lista; // sugerido: orden curado del roster, tal cual viene en personajes.json
+  const ganadas = estado.global.descubiertos;
+  const criterio = {
+    az: (a, b) => a.nombre.localeCompare(b.nombre, "es"),
+    mitologia: (a, b) => MITOLOGIAS.findIndex(m => m.id === a.mitologia) - MITOLOGIAS.findIndex(m => m.id === b.mitologia),
+    nivel: (a, b) => NIVELES.indexOf(a.tier) - NIVELES.indexOf(b.tier)
+  }[ordenActivo];
+  return [...lista].sort((a, b) => esFavorita(b.id) - esFavorita(a.id)
+    || (criterio ? criterio(a, b) : 0)
+    || ganadas.indexOf(b.id) - ganadas.indexOf(a.id));
+}
+
+function alternarFavorita(id) {
+  const favoritas = estado.coleccion.favoritas;
+  if (esFavorita(id)) favoritas.splice(favoritas.indexOf(id), 1);
+  else favoritas.push(id);
+  guardarEstado();
+  sonar("correcto");
+  renderGaleria();
+  document.querySelector(`#galeria .estrella[data-id="${id}"]`)?.focus();
+}
+
+/* La estrella va al lado de la carta y no adentro: un botón no puede tener otro. */
+function crearCelda(p) {
+  const celda = document.createElement("div");
+  celda.className = "celda";
+  const estrella = document.createElement("button");
+  estrella.className = "estrella" + (esFavorita(p.id) ? " activa" : "");
+  estrella.dataset.id = p.id;
+  estrella.setAttribute("aria-label", `Favorita: ${p.nombre}`);
+  estrella.setAttribute("aria-pressed", String(esFavorita(p.id)));
+  estrella.innerHTML = iconoUI("favorita");
+  estrella.addEventListener("click", () => alternarFavorita(p.id));
+  celda.append(crearCartaGaleria(p), estrella);
+  return celda;
 }
 
 function crearCartaGaleria(p) {
@@ -120,32 +146,8 @@ function crearCartaGaleria(p) {
   return carta;
 }
 
-/* El lugar de una carta que todavía no se descubrió: el dorso, a oscuras. No
-   dice quién es ni de qué mitología. */
-function crearCartaVelada() {
-  const carta = document.createElement("div");
-  carta.className = "carta carta--velada";
-  carta.setAttribute("aria-hidden", "true");
-  carta.innerHTML = '<span class="naipe-caja"></span>';
-  return carta;
-}
-
-/* El lugar de una carta que todavía se está haciendo: el marco de su mitología,
-   en gris. No dice quién va a ser. */
-function crearCartaEnCamino({ mitologia }) {
-  const carta = document.createElement("div");
-  carta.className = "carta carta--obra";
-  carta.innerHTML = `
-    <span class="naipe-caja" style="--marco:url(imagenes/pantallas/marco-${mitologia}-plata.webp)">
-      ${iconoUI(mitologia)}<i class="naipe-marco" aria-hidden="true"></i>
-    </span>
-    <span class="carta-nombre">${NOMBRE_MITO[mitologia]}</span>`;
-  return carta;
-}
-
-/* Las cartas descubiertas y, al lado, el dorso de cada una que falta (del mismo
-   tier y la mitología elegida). Buscando por nombre no se muestran las que
-   faltan: no hay nombre que puedan tener. */
+/* Solo las cartas que ya tiene, todas juntas: el tier no separa nada, se lee al
+   abrir la carta y en el metal del marco cuando completa su historia. */
 function renderGaleria() {
   const galeria = document.getElementById("galeria");
   const busqueda = normalizar(textoBusqueda.trim());
@@ -158,44 +160,12 @@ function renderGaleria() {
   }));
 
   document.getElementById("mensaje-vacio").classList.toggle("oculto", !busqueda || visibles.length > 0);
+  const sinCartas = !personajes.some(p => estaDesbloqueada(p.id));
+  document.getElementById("sin-cartas").classList.toggle("oculto", !sinCartas);
+  document.querySelector(".herramientas").classList.toggle("oculto", sinCartas);
 
   galeria.classList.toggle("galeria--chicas", vistaActiva === "lista");
-  galeria.innerHTML = "";
-
-  for (const t of TIERS_SECCION) {
-    const enFiltro = personajes.filter(p => p.tier === t.id && (filtroActivo === "todas" || p.mitologia === filtroActivo));
-    const delTier = visibles.filter(p => p.tier === t.id);
-    // Buscando por nombre, una sección sin coincidencias no tiene nada que
-    // mostrar (ni cartas ni casilleros: "no encontré..." ya lo dice arriba).
-    // Sin búsqueda, la sección se muestra igual aunque esté en 0 — ahí abajo
-    // van los casilleros velados.
-    if (busqueda ? !delTier.length : !enFiltro.length) continue;
-
-    const tengo = enFiltro.filter(p => estaDesbloqueada(p.id)).length;
-    const total = enFiltro.length;
-    const veladas = busqueda ? 0 : total - tengo;
-
-    const seccion = document.createElement("section");
-    seccion.className = "estante";
-    seccion.innerHTML = `
-      <h2>${iconoUI(t.id === "normal" ? "carta" : t.id)}${t.nombre}<small>${tengo} de ${total}</small></h2>
-      <span class="estante-barra"><i style="width:${total ? tengo / total * 100 : 0}%"></i></span>`;
-    const grilla = document.createElement("div");
-    grilla.className = "estante-cartas";
-    delTier.forEach(p => grilla.appendChild(crearCartaGaleria(p)));
-    for (let i = 0; i < veladas; i++) grilla.appendChild(crearCartaVelada());
-    seccion.appendChild(grilla);
-    galeria.appendChild(seccion);
-  }
-
-  const enCamino = busqueda ? [] : personajesEnCamino.filter(p => filtroActivo === "todas" || p.mitologia === filtroActivo);
-  if (enCamino.length) {
-    const seccion = document.createElement("section");
-    seccion.className = "estante estante--obra";
-    seccion.innerHTML = `<h2>${iconoUI("piedra")}En construcción<small>${enCamino.length} cartas</small></h2><div class="estante-cartas"></div>`;
-    enCamino.forEach(p => seccion.lastElementChild.appendChild(crearCartaEnCamino(p)));
-    galeria.appendChild(seccion);
-  }
+  galeria.replaceChildren(...visibles.map(crearCelda));
 
   document.getElementById("abrir-otra").classList.toggle("oculto", personajes.every(p => estaDesbloqueada(p.id)));
   renderMitos();

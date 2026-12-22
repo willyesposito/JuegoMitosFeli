@@ -54,6 +54,11 @@
         <h2>No está entre tus cartas</h2>
         <p>Puede ser alguien que todavía no descubriste</p>
       </div>
+      <div class="vacio oculto" id="sin-cartas">
+        <i data-icono="coleccion"></i>
+        <h2>Acá van a estar tus cartas</h2>
+        <p>Abrí un sobre en el Oráculo y adiviná quién es para ganar la primera</p>
+      </div>
       <section class="galeria" id="galeria" aria-label="Tus cartas"></section>
       <p class="sala-pie"><button class="boton boton--llano" id="boton-config"><i data-icono="opciones"></i>Opciones</button></p>
     </main>
@@ -72,9 +77,10 @@
     <div class="ventana placa">
       <h2 id="titulo-orden">Ordenar las cartas</h2><i class="greca" aria-hidden="true"></i>
       <div class="renglones">
-        <button class="renglon" data-orden="sugerido"><i data-icono="orden"></i><span>Como vienen</span></button>
-        <button class="renglon" data-orden="az"><i data-icono="capitulo"></i><span>Por nombre</span></button>
         <button class="renglon" data-orden="nuevas"><i data-icono="deseo"></i><span>Las últimas primero</span></button>
+        <button class="renglon" data-orden="az"><i data-icono="capitulo"></i><span>Por nombre</span></button>
+        <button class="renglon" data-orden="mitologia"><i data-icono="coleccion"></i><span>Por mitología</span></button>
+        <button class="renglon" data-orden="nivel"><i data-icono="dorado"></i><span>Por nivel: oro, plata, bronce</span></button>
       </div>
       <p class="ventana-aparte">Tamaño</p>
       <div class="dilema" role="group" aria-label="Tamaño de las cartas">

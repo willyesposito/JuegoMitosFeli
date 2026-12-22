@@ -50,6 +50,7 @@
 * **Recompensa binaria del modo difícil descartada.** Va degradación en tres niveles: run perfecto → capítulo especial + bonus; 1-2 errores → capítulo especial solo; 3+ errores → capítulo estándar.
 * **El sistema ya no elige por la jugadora.** El abanico de 3 cartas veladas antes de cada consulta del Oráculo salió de esa corrección: elegir a quién perseguir es de ella, el desafío sigue siendo del juego.
 * **Colección con 85+ cartas:** el layout de 2 por fila se volvió inusable. Va secciones por tier con barras de progreso, selector de orden (Sugerido / A-Z / Nuevas) y toggle de densidad.
+* [2026-12-22] **Reemplaza lo de las secciones por tier.** La Colección muestra solo las cartas ganadas, en una sola grilla: el tier agregaba complejidad visual. Orden por defecto: las últimas conseguidas; también por nombre, mitología y nivel. Una estrella en cada carta la marca como favorita y las favoritas van siempre primero.
 * **Perfil nuevo o reiniciado arranca en 0 cartas.** El mazo curado pasó a opt-in manual desde Opciones. Precargar cartas mataba el momento del descubrimiento.
 * **Problemas visuales corregidos o pendientes de verificar:** pista de capítulo velado con opacidad y tamaño demasiado bajos; texto de capítulo sin `max-width`; áreas táctiles chicas en vista compacta.
 * **Un capítulo velado cuyo ancla estaba en otra carta se quedaba sin destino.** Al agregar fuentes cruzadas, verificar siempre que la pista tenga a dónde apuntar.
