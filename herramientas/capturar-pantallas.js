@@ -82,7 +82,8 @@ function armarPerfilDePrueba(personajes, cantidad = 40) {
     const idsCapitulos = (p.capitulos || [])
       .filter(c => c.estado !== "borrador")
       .map(c => c.id);
-    if (i % 3 === 0) { capitulos[p.id] = idsCapitulos.slice(); completas.push(p.id); }
+    completas.push(p.id); // ya festejadas: si no, la conversión tapa la grilla
+    if (i % 3 === 0) capitulos[p.id] = idsCapitulos.slice();
     else capitulos[p.id] = idsCapitulos.slice(0, Math.max(1, Math.ceil(idsCapitulos.length / 2)));
   });
   return {
