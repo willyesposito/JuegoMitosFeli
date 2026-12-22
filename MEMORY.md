@@ -102,6 +102,7 @@
 * [2026-09] **La búsqueda externa decide el canon, nunca la imagen.** El detalle mundialmente reconocible de cada personaje se investiga una vez, se escribe en la ficha con su fuente y recién ahí se dibuja. El precedente es el rubio de Agamenón, documentado con Pseudo-Dares y con la aclaración de que es decisión visual y no dato homérico. Buscar mientras se genera es por donde entraron la valva de Botticelli en Afrodita y la Vía Láctea de astrofotografía en Atlas. Un `SIN ATESTACIÓN` es un resultado válido y habilita decisión de diseño declarada, no un hueco a rellenar.
 * [2026-09] **La contaminación de cultura pop es la falla más frecuente y la más difícil de ver desde adentro.** Casos confirmados: Thor de Marvel, Loki de Marvel, Sif como Rapunzel de *Enredados*, una valquiria como Merida de *Valiente*. Por eso la investigación de los 85 incluye un campo específico de contaminación pop: hay que nombrar la obra concreta a evitar por personaje, no confiar en una prohibición genérica.
 * [2026-09] **Un historial de fallas que el proceso de producción no lee no previene nada.** Las 30 imágenes que no son Zeus se generaron afuera, en chats de GPT, con el prompt maestro, que no tenía blacklist ni gate posterior. La skill nunca gobernó ninguna. Prueba: la imagen 
+* [2026-12] **Se permiten librerías cuando mejoran lo visual.** Reemplaza la regla de no usar ninguna. Condición: el archivo se guarda dentro del repo y entra en la precarga de `sw.js`, porque el juego tiene que seguir andando sin conexión.
 
 ## Corrección vigente — 2026-11-04
 

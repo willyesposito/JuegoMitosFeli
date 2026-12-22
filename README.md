@@ -2,7 +2,7 @@
 
 Hub web offline de mini-juegos de mitología griega, nórdica y romana, pensado para una lectora fuerte que disfruta el desafío intelectual y entender el porqué de cada mito.
 
-Sin backend, sin build y sin dependencias de red en tiempo de ejecución: HTML, CSS y JavaScript puros.
+Sin backend, sin build y sin dependencias de red en tiempo de ejecución: HTML, CSS y JavaScript. Si un módulo usa una librería, va guardada dentro del repo.
 
 ## Cómo jugarlo
 
@@ -66,7 +66,7 @@ Al publicar un cambio real en archivos de runtime (HTML, CSS, JS, JSON o imágen
 
 Si abrís este repositorio con Claude, Gemini, Antigravity u otro asistente, seguí este orden de autoridad para no mezclar reglas viejas con vigentes:
 
-1. **`AGENTS.md` y `CLAUDE.md`** — Guardrails operativos no negociables: privacidad (sin datos personales en el repo público), suavizado de contenido, estado `"borrador"` para contenido nuevo, stack Vanilla JS y flujo de deploy.
+1. **`AGENTS.md` y `CLAUDE.md`** — Guardrails operativos no negociables: privacidad (sin datos personales en el repo público), suavizado de contenido, estado `"borrador"` para contenido nuevo, stack (librerías permitidas si van guardadas en el repo) y flujo de deploy.
 2. **`MEMORY.md`** — Preferencias de trabajo, reglas de negocio aprendidas y correcciones vigentes. Leer al inicio de cada sesión.
 3. **`ROADMAP.md`** — Estado vivo por ola, módulos en producción, deuda de contenido e ideas abiertas (por ejemplo, expansión a nuevas mitologías).
 4. **`Documentacion/olas_y_fuentes_de_capitulos.md`** — Contrato mecánico y presupuesto de capítulos. Prevalece sobre resúmenes.

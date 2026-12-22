@@ -53,9 +53,9 @@ Todo contenido nuevo nace con `"estado": "borrador"`. El hub y los módulos solo
 
 Si falta información para completar un capítulo, un módulo o un mapeo, decilo expresamente. No inventar mitos, no inventar pasos, no completar huecos por analogía.
 
-### 2.5 Stack (lockeado)
+### 2.5 Stack
 
-Vanilla JS + HTML + CSS. No migrar a React. Mobile-first, cero dependencias de red en runtime, cero texto visible en inglés, español rioplatense sin diminutivos forzados. Los puntos de entrada HTML y el núcleo compartido viven en la raíz; los JSON de datos en `data/`; el código/estilos de cada módulo en `modulos/`; la documentación en `Documentacion/`.
+HTML + CSS + JavaScript. **Se permiten librerías** (decisión de Willy, 2026-12-21) cuando mejoran lo visual, por ejemplo animación o 3D, con una condición: el archivo de la librería se guarda dentro del repo y entra en la precarga de `sw.js`, para que el juego siga andando sin conexión. No migrar a React. Mobile-first, cero dependencias de red en runtime, cero texto visible en inglés, español rioplatense sin diminutivos forzados. Los puntos de entrada HTML y el núcleo compartido viven en la raíz; los JSON de datos en `data/`; el código/estilos de cada módulo en `modulos/`; la documentación en `Documentacion/`.
 
 ### 2.6 Seguridad de datos
 
