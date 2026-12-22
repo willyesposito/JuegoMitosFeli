@@ -177,6 +177,13 @@ const SETS_TEMATICOS = [
   }
 ];
 
+/* Sobres al azar e hilos del destino (reglas en spec_funcional §3). */
+const SOBRES_DE_REGALO = 3;
+const HILOS = { plateado: 3, dorado: 4 };        // cuántos teje el tapiz de cada héroe
+const EN_EL_TELAR = { plateado: 3, dorado: 2 };  // tapices empezados a la vez
+const CONTENIDO_SOBRE = ["normal", "normal", "plateado", "plateado", "dorado"];
+const PROB_DESEO = 0.6;                          // chance de que salga el deseado, si puede salir
+
 let personajes = [];
 let datos = null;   // el contenido completo de feli-mitos-v2 (todos los perfiles)
 let estado = null;  // atajo: datos.perfiles[datos.perfilActivo]
@@ -193,7 +200,8 @@ function perfilNuevo(nombre, dificultad) {
     coleccion: { vistas: [] },
     oraculo: { fecha: "", modo: "facil", resueltas: [], deseo: null, abanicosSinDeseo: 0 },
     cielo: { completadas: [] },
-    sets: { revelados: [] }
+    sets: { revelados: [] },
+    sobres: { tengo: SOBRES_DE_REGALO, mesa: [], telar: {} }
   };
 }
 
@@ -223,6 +231,8 @@ function normalizarPerfil(p) {
   }
   if (p.cielo && Array.isArray(p.cielo.completadas)) base.cielo = p.cielo;
   if (p.sets && Array.isArray(p.sets.revelados)) base.sets = p.sets;
+  // Una partida anterior a los sobres conserva todo y recibe los de regalo.
+  if (p.sobres && Array.isArray(p.sobres.mesa) && p.sobres.telar && Number.isInteger(p.sobres.tengo)) base.sobres = p.sobres;
   // "mapa" y "ordena" no se declaran en perfilNuevo (cada módulo inicializa su
   // propio namespace de forma perezosa, ver estadoMapa()/estadoOrdena() en sus
   // JS), pero si no se preservan acá quedan afuera del perfil normalizado y la
@@ -450,8 +460,8 @@ function estaDesbloqueada(id) {
 }
 
 /* ---------- Deseo del Oráculo ----------
-   Un solo deseo activo por perfil. Sesga el abanico sin garantizar (la piedad
-   suave la maneja el módulo). Se limpia solo cuando el deseado se descubre. A
+   Un solo deseo activo por perfil. Hace más probable que salga de un sobre, sin
+   garantizarlo; si es de plata o de oro, su tapiz entra al telar. Se limpia solo cuando el deseado se descubre. A
    diferencia de la dificultad, el deseo SÍ tiene setter: es una elección de la
    jugadora, no un parámetro fijo de la partida. */
 function deseoActual() {
@@ -500,6 +510,7 @@ function encenderVinculosDe(nuevoId) {
 function desbloquear(id) {
   if (estaDesbloqueada(id)) return { vinculos: [], setsNuevos: [] };
   estado.global.descubiertos.push(id);
+  sacarDeLosSobres(id);
   encenderCapitulo(id, "base");
   const vinculos = encenderVinculosDe(id);
   const setsNuevos = revisarSets();
@@ -526,6 +537,171 @@ function reconciliarVinculos() {
   const setsNuevos = revisarSets();
   if (encendidos.length || setsNuevos.length) guardarEstado();
   return { vinculos: encendidos, setsNuevos };
+}
+
+/* ---------- Sobres e hilos del destino ----------
+   De cada sobre salen cartas de bronce cerradas e hilos de plata o de oro. Todo
+   queda en la mesa hasta que se lo adivina: nada se pierde. Cada hilo teje una
+   parte del tapiz de un héroe y el último es decir quién es.
+
+   estado.sobres = {
+     tengo: sobres sin abrir,
+     mesa:  [{ id }]  carta de bronce  |  [{ id, paso, intento, enredado }]  hilo,
+     telar: { id: hilos ya ganados }
+   }
+   `paso` es qué desafío del tapiz trae ese hilo, desde 0. */
+
+const esHilo = cosa => Number.isInteger(cosa.paso);
+const hilosDe = p => HILOS[p.tier] || 0;
+const hilosGanados = id => estado.sobres.telar[id] || 0;
+const esUltimoHilo = cosa => cosa.paso === hilosDe(porId(cosa.id)) - 1;
+const enLaMesa = id => estado.sobres.mesa.filter(c => c.id === id).length;
+
+/* Un personaje descubierto por otro camino (una constelación, el mazo inicial)
+   deja la mesa y el telar. */
+function sacarDeLosSobres(id) {
+  estado.sobres.mesa = estado.sobres.mesa.filter(c => c.id !== id);
+  delete estado.sobres.telar[id];
+}
+
+function ordenarSobres() {
+  const s = estado.sobres;
+  for (const id of new Set([...Object.keys(s.telar), ...s.mesa.map(c => c.id)])) if (!porId(id) || estaDesbloqueada(id)) sacarDeLosSobres(id);
+  guardarEstado();
+}
+
+// los tapices empezados de un metal que todavía pueden recibir un hilo
+function tapicesConLugar(tier) {
+  return Object.keys(estado.sobres.telar).filter(id => porId(id).tier === tier && hilosGanados(id) + enLaMesa(id) < hilosDe(porId(id)));
+}
+
+/* Saca una cosa al azar de ese metal, o null si por ahora no queda ninguna. Los
+   hilos van a unos pocos tapices a la vez, para que se vayan completando. */
+function sortear(tier) {
+  const { telar, mesa } = estado.sobres, deseo = deseoActual();
+  const elegir = ids => ids.includes(deseo) && Math.random() < PROB_DESEO ? deseo : alAzar(ids);
+  const sinSalir = personajes.filter(p => p.tier === tier && !estaDesbloqueada(p.id) && !(p.id in telar) && !enLaMesa(p.id)).map(p => p.id);
+  if (!hilosDe({ tier })) return sinSalir.length ? { id: elegir(sinSalir) } : null;
+  // el deseado entra al telar aunque esté lleno
+  if (sinSalir.includes(deseo)) { telar[deseo] = 0; sinSalir.splice(sinSalir.indexOf(deseo), 1); }
+  while (sinSalir.length && Object.keys(telar).filter(id => porId(id).tier === tier).length < EN_EL_TELAR[tier]) {
+    telar[sinSalir.splice(Math.floor(Math.random() * sinSalir.length), 1)[0]] = 0;
+  }
+  const ids = tapicesConLugar(tier);
+  if (!ids.length) return null;
+  const id = elegir(ids);
+  return { id, paso: hilosGanados(id) + mesa.filter(c => c.id === id).length, intento: 0, enredado: false };
+}
+
+/* Lo que se puede intentar ahora. Un hilo enredado espera al próximo sobre, y el
+   último de un tapiz, a que estén los demás. */
+function sePuedeIntentar(cosa) {
+  return !esHilo(cosa) || (!cosa.enredado && (!esUltimoHilo(cosa) || hilosGanados(cosa.id) === cosa.paso));
+}
+
+function quedaAlgoPorSalir() {
+  return personajes.some(p => !estaDesbloqueada(p.id) && (hilosDe(p) ? hilosGanados(p.id) + enLaMesa(p.id) < hilosDe(p) : !enLaMesa(p.id)));
+}
+
+function desenredar() {
+  estado.sobres.mesa.forEach(c => { if (c.enredado) { c.enredado = false; c.intento++; } });
+}
+
+/* Abre un sobre y devuelve lo que salió. Si un metal se acabó, su lugar lo ocupa
+   otro. También suelta los hilos enredados. */
+function abrirSobre() {
+  if (!estado.sobres.tengo) return [];
+  estado.sobres.tengo--;
+  desenredar();
+  const salio = [];
+  for (const tier of CONTENIDO_SOBRE) {
+    const cosa = [tier, "plateado", "dorado", "normal"].reduce((hay, t) => hay || sortear(t), null);
+    if (cosa) { estado.sobres.mesa.push(cosa); salio.push(cosa); }
+  }
+  guardarEstado();
+  return salio;
+}
+
+function ganarHilo(cosa) {
+  estado.sobres.telar[cosa.id] = hilosGanados(cosa.id) + 1;
+  estado.sobres.mesa.splice(estado.sobres.mesa.indexOf(cosa), 1);
+  guardarEstado();
+}
+
+/* Un error no pierde el hilo. Si ya no queda nada por salir de un sobre, no hay
+   a qué esperar: se suelta enseguida. */
+function enredarHilo(cosa) {
+  cosa.enredado = true;
+  if (!quedaAlgoPorSalir()) desenredar();
+  guardarEstado();
+}
+
+/* La pregunta de un hilo. En los de plata sobra una: es la del segundo intento. */
+function preguntaDeHilo(cosa) {
+  const p = porId(cosa.id), lista = p.preguntas || [];
+  return lista[cosa.intento % 2 && lista.length >= hilosDe(p) ? lista.length - 1 : cosa.paso] || null;
+}
+
+/* Las pistas que cuelgan del tapiz: una por hilo, la del que se está intentando
+   incluida. Las más reveladoras quedan para el final. */
+function pistasDelTapiz(p, cuantas) {
+  return [...(p.pistas_deduccion || []).slice(0, 2), ...(p.pistas_historia || []).slice(0, 1)].slice(0, Math.min(cuantas, hilosDe(p) - 1));
+}
+
+/* ---------- Cómo se ganan los sobres ----------
+   Uno por cada aventura terminada por primera vez. Si no queda ninguna nueva,
+   repetir también da, así nunca se traba. */
+
+const MODULOS_AVENTURA = {
+  cielo:  { nombre: "El Cielo de los Mitos", href: id => `cielo.html?const=${id}` },
+  ordena: { nombre: "Ordená el Mito",        href: id => `ordena.html?mito=${id}` },
+  mapa:   { nombre: "El Mapa del Héroe",     href: id => `mapa.html?viaje=${id}` },
+  espejo: { nombre: "Espejo de los Mundos",  href: () => "espejo.html" }
+};
+let aventuras = null;
+let sobreRecienGanado = false; // lo lee la hoja del capítulo (pantalla.js)
+
+async function cargarAventuras() {
+  if (aventuras) return aventuras;
+  const leer = async archivo => (await (await fetch(archivo)).json()).filter(x => x.estado === "publicado");
+  try {
+    const [cielo, ordena, mapa, espejo] = await Promise.all([leer("data/constelaciones.json"), leer("data/mitos_ordena.json"), leer("data/viajes.json"), cargarParesEspejo()]);
+    aventuras = [
+      ...cielo.map(c => ({ modulo: "cielo", id: c.id, heroes: [c.personajeId] })),
+      ...ordena.map(m => ({ modulo: "ordena", id: m.id, heroes: [m.personaje] })),
+      ...mapa.map(v => ({ modulo: "mapa", id: v.id, heroes: [v.personajeAsociado] })),
+      ...(espejo || []).map(e => ({ modulo: "espejo", id: e.id, mundo: e.mundo, heroes: [e.griego, e.nordico] }))
+    ];
+  } catch (e) { aventuras = null; }
+  return aventuras;
+}
+
+function aventuraHecha(a) {
+  const m = estado[a.modulo];
+  return ((m && (m.completadas || m.completados)) || []).includes(a.id);
+}
+
+const aventurasAbiertas = () => (aventuras || []).filter(a => a.heroes.every(estaDesbloqueada) && (a.modulo !== "espejo" || espejoAbierto(a.mundo)));
+const aventurasNuevas = () => aventurasAbiertas().filter(a => !aventuraHecha(a));
+// los pares del Espejo quedan unidos: no se vuelven a jugar
+const aventurasParaRepetir = () => aventurasAbiertas().filter(a => aventuraHecha(a) && a.modulo !== "espejo");
+
+/* La llama cada módulo al terminar una aventura, ya guardada. `nueva`: si era la
+   primera vez. Devuelve si hubo sobre. */
+function ganarSobre(nueva) {
+  sobreRecienGanado = quedaAlgoPorSalir() && (nueva || (!!aventuras && !aventurasNuevas().length));
+  if (sobreRecienGanado) { estado.sobres.tengo++; guardarEstado(); }
+  return sobreRecienGanado;
+}
+
+/* Con muy pocas cartas puede no haber ninguna aventura para jugar. En ese caso el
+   Oráculo regala un sobre: nunca hay un callejón sin salida. */
+function regaloSiHaceFalta() {
+  if (!aventuras || estado.sobres.tengo || !quedaAlgoPorSalir() || estado.sobres.mesa.some(sePuedeIntentar)) return false;
+  if (aventurasNuevas().length || aventurasParaRepetir().length) return false;
+  estado.sobres.tengo++;
+  guardarEstado();
+  return true;
 }
 
 /* ---------- Sets temáticos ---------- */

@@ -259,7 +259,7 @@
     ],
     "preguntas": [
       {
-        "texto": "¿Qué hacía Penélope cada noche con su tejido?",
+        "texto": "¿Qué hacía cada noche esta reina con su tejido?",
         "opciones": [
           "Lo destejía en secreto",
           "Lo regalaba a los pretendientes",
@@ -268,7 +268,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Qué prometió Penélope a los pretendientes?",
+        "texto": "¿Qué les prometió esta reina a los pretendientes?",
         "opciones": [
           "Elegir a uno cuando terminara de tejer un manto",
           "Casarse enseguida",
@@ -277,7 +277,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Cuánto tiempo ganó Penélope con su plan del tejido?",
+        "texto": "¿Cuánto tiempo ganó con su plan del tejido?",
         "opciones": [
           "Años",
           "Solo una noche",
@@ -347,7 +347,7 @@
     ],
     "preguntas": [
       {
-        "texto": "¿Qué sostiene Atlas sobre sus hombros?",
+        "texto": "¿Qué sostiene este titán sobre los hombros?",
         "opciones": [
           "La bóveda celeste",
           "Una montaña gigante",
@@ -356,7 +356,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿En qué guerra participó Atlas antes de su castigo?",
+        "texto": "¿En qué guerra participó antes de su castigo?",
         "opciones": [
           "La guerra entre titanes y dioses del Olimpo",
           "La guerra de Troya",
@@ -365,10 +365,10 @@
         "correcta": 0
       },
       {
-        "texto": "¿Dónde carga Atlas el cielo entero?",
+        "texto": "¿Dónde carga el peso de su castigo?",
         "opciones": [
-          "Sobre sus hombros",
-          "En sus manos",
+          "Sobre los hombros",
+          "En las manos",
           "En la cabeza"
         ],
         "correcta": 0
@@ -739,7 +739,7 @@
     ],
     "preguntas": [
       {
-        "texto": "¿Con qué materiales fabricó Dédalo las alas?",
+        "texto": "¿Con qué materiales fabricó unas alas este inventor?",
         "opciones": [
           "Plumas y cera",
           "Madera y tela",
@@ -748,7 +748,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Qué construyó Dédalo en Creta?",
+        "texto": "¿Qué construyó este inventor en Creta?",
         "opciones": [
           "El laberinto",
           "Un templo",
@@ -757,7 +757,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Qué advertencia le hizo Dédalo a Ícaro antes de volar?",
+        "texto": "¿Qué le advirtió a su hijo antes de volar?",
         "opciones": [
           "Que no volara demasiado alto",
           "Que no mirara hacia abajo",
@@ -1127,7 +1127,7 @@
     ],
     "preguntas": [
       {
-        "texto": "¿Qué animales tiran del carro de Freya?",
+        "texto": "¿Qué animales tiran del carro de esta diosa?",
         "opciones": [
           "Dos gatos",
           "Dos cabras",
@@ -1136,7 +1136,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Qué usa Freya para volar por los nueve mundos?",
+        "texto": "¿Qué usa esta diosa para volar por los nueve mundos?",
         "opciones": [
           "Una capa de plumas de halcón",
           "Un carro de fuego",
@@ -1145,7 +1145,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿A quién le enseñó magia Freya, según su historia?",
+        "texto": "¿A quién le enseñó magia esta diosa, según su historia?",
         "opciones": [
           "A los propios dioses, incluso a Odín",
           "A los gigantes de hielo",
@@ -1208,7 +1208,7 @@
     ],
     "preguntas": [
       {
-        "texto": "¿Qué puente cuida Heimdall?",
+        "texto": "¿Qué puente cuida este dios?",
         "opciones": [
           "El Bifröst, el puente arcoíris",
           "Un puente de hielo eterno",
@@ -1217,7 +1217,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Cómo se llama el cuerno de Heimdall?",
+        "texto": "¿Cómo se llama el cuerno de este dios?",
         "opciones": [
           "Gjallarhorn",
           "Mjölnir",
@@ -1226,7 +1226,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Qué puede escuchar Heimdall, según el mito?",
+        "texto": "¿Qué puede escuchar este dios, según el mito?",
         "opciones": [
           "Crecer el pasto",
           "Los pensamientos de los dioses",
@@ -1295,7 +1295,7 @@
     ],
     "preguntas": [
       {
-        "texto": "¿Quiénes forjaron el cabello nuevo de Sif?",
+        "texto": "¿Quiénes forjaron el cabello nuevo de esta diosa?",
         "opciones": [
           "Los enanos herreros",
           "Los gigantes de hielo",
@@ -1304,7 +1304,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Quién le cortó el pelo a Sif como broma?",
+        "texto": "¿Quién le cortó el pelo a esta diosa como broma?",
         "opciones": [
           "Loki",
           "Thor",
@@ -1313,7 +1313,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Cómo era el cabello nuevo que le hicieron a Sif?",
+        "texto": "¿Cómo era el cabello nuevo que le hicieron a esta diosa?",
         "opciones": [
           "De oro puro, pero crecía como pelo real",
           "De plata que nunca crecía",
@@ -1384,7 +1384,7 @@
     ],
     "preguntas": [
       {
-        "texto": "¿Qué se animó a hacer Tyr que ningún otro dios se animaba?",
+        "texto": "¿Qué se animó a hacer este dios que ningún otro se animaba?",
         "opciones": [
           "Acercarse al lobo Fenrir para que pudieran atarlo",
           "Cruzar un anillo de fuego",
@@ -1393,7 +1393,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Qué perdió Tyr al atar a Fenrir?",
+        "texto": "¿Qué perdió este dios al atar a Fenrir?",
         "opciones": [
           "Una mano",
           "Un ojo",
@@ -1578,7 +1578,7 @@
     ],
     "preguntas": [
       {
-        "texto": "¿Cuál es el animal sagrado de Hera?",
+        "texto": "¿Cuál es el animal sagrado de esta diosa?",
         "opciones": [
           "El pavo real",
           "El águila",
@@ -1587,7 +1587,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Cuántos ojos tenía Argos, el guardián leal de Hera?",
+        "texto": "¿Cuántos ojos tenía Argos, el guardián leal de esta diosa?",
         "opciones": [
           "Cien",
           "Diez",
@@ -1596,7 +1596,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿De qué es diosa Hera, además de la familia?",
+        "texto": "¿De qué es diosa, además de la familia?",
         "opciones": [
           "Del matrimonio",
           "De la guerra",
@@ -1886,7 +1886,7 @@
     ],
     "preguntas": [
       {
-        "texto": "¿Qué pasa con los campos cuando Deméter está triste?",
+        "texto": "¿Qué pasa con los campos cuando esta diosa está triste?",
         "opciones": [
           "Descansan (llega el otoño y el invierno)",
           "Se incendian",
@@ -1895,7 +1895,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿De qué es diosa Deméter?",
+        "texto": "¿De qué es diosa?",
         "opciones": [
           "De las cosechas y la tierra fértil",
           "Del mar",
@@ -1904,7 +1904,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Qué pasa con los campos cuando Deméter está feliz con su hija?",
+        "texto": "¿Qué pasa con los campos cuando esta diosa está feliz con su hija?",
         "opciones": [
           "Se llenan de trigo y fruta",
           "Se cubren de nieve",
@@ -1967,7 +1967,7 @@
     ],
     "preguntas": [
       {
-        "texto": "¿Qué pasa en la superficie cuando Perséfone vuelve con su madre?",
+        "texto": "¿Qué pasa en la superficie cuando esta diosa vuelve con su madre?",
         "opciones": [
           "Florece todo (primavera y verano)",
           "Nieva sin parar",
@@ -1976,7 +1976,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Con quién vive Perséfone la mitad del año?",
+        "texto": "¿Con quién vive esta diosa la mitad del año?",
         "opciones": [
           "Con Hades, en su reino",
           "Con Zeus, en el Olimpo",
@@ -1985,7 +1985,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Quién es la madre de Perséfone?",
+        "texto": "¿Quién es la madre de esta diosa?",
         "opciones": [
           "Deméter",
           "Hera",
@@ -2135,7 +2135,7 @@
     ],
     "preguntas": [
       {
-        "texto": "¿En qué templo la gente iba a preguntarle a Apolo sobre el futuro?",
+        "texto": "¿En qué templo la gente iba a preguntarle a este dios sobre el futuro?",
         "opciones": [
           "En Delfos",
           "En Atenas",
@@ -2144,7 +2144,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Con qué instrumento tocaba música Apolo?",
+        "texto": "¿Con qué instrumento tocaba música este dios?",
         "opciones": [
           "Con la lira",
           "Con la flauta",
@@ -2153,7 +2153,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Quién es la hermana melliza de Apolo?",
+        "texto": "¿Quién es la hermana melliza de este dios?",
         "opciones": [
           "Artemisa",
           "Atenea",
@@ -2233,7 +2233,7 @@
     ],
     "preguntas": [
       {
-        "texto": "¿De qué es diosa Artemisa?",
+        "texto": "¿De qué es diosa?",
         "opciones": [
           "De la caza y la luna",
           "Del amor",
@@ -2242,7 +2242,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Qué nunca falla cuando Artemisa lo usa?",
+        "texto": "¿Qué nunca falla cuando esta diosa lo usa?",
         "opciones": [
           "Su arco",
           "Su lanza",
@@ -2251,7 +2251,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿A qué protege especialmente Artemisa?",
+        "texto": "¿A qué protege especialmente esta diosa?",
         "opciones": [
           "A los animales salvajes del bosque",
           "A los marineros",
@@ -2322,7 +2322,7 @@
     ],
     "preguntas": [
       {
-        "texto": "¿Qué diosa griega prefería pensar la estrategia antes de pelear, a diferencia de Ares?",
+        "texto": "¿Qué diosa griega prefería pensar la estrategia antes de pelear, a diferencia de este dios?",
         "opciones": [
           "Atenea",
           "Afrodita",
@@ -2331,7 +2331,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Cómo actúa Ares frente a un enemigo?",
+        "texto": "¿Cómo actúa este dios frente a un enemigo?",
         "opciones": [
           "Pelea sin dudar y nunca retrocede",
           "Piensa mucho antes de actuar",
@@ -2340,7 +2340,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Quién le tenía un poco de desconfianza a Ares?",
+        "texto": "¿Quién le tenía un poco de desconfianza a este dios?",
         "opciones": [
           "Los propios griegos",
           "Los romanos",
@@ -2419,7 +2419,7 @@
     ],
     "preguntas": [
       {
-        "texto": "¿Cómo nació Afrodita, según el mito?",
+        "texto": "¿Cómo nació esta diosa, según el mito?",
         "opciones": [
           "De la espuma del mar",
           "De un rayo",
@@ -2428,7 +2428,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿En qué llegó Afrodita a la orilla, según el mito?",
+        "texto": "¿En qué llegó esta diosa a la orilla, según el mito?",
         "opciones": [
           "Flotando sobre una concha",
           "En un carro de oro",
@@ -2437,7 +2437,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Qué puede despertar Afrodita con solo proponérselo?",
+        "texto": "¿Qué puede despertar esta diosa con solo proponérselo?",
         "opciones": [
           "El amor entre dioses y mortales",
           "Tormentas en el mar",
@@ -2508,7 +2508,7 @@
     ],
     "preguntas": [
       {
-        "texto": "¿Dónde queda la fragua de Hefesto?",
+        "texto": "¿Dónde queda la fragua de este dios?",
         "opciones": [
           "Bajo los volcanes",
           "En el fondo del mar",
@@ -2517,7 +2517,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Qué forjó Hefesto para Zeus?",
+        "texto": "¿Qué forjó este dios para Zeus?",
         "opciones": [
           "Su rayo",
           "Su escudo",
@@ -2526,7 +2526,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Qué inventó Hefesto que podía moverse solo?",
+        "texto": "¿Qué inventó este dios que podía moverse solo?",
         "opciones": [
           "Figuras de bronce",
           "Caballos de piedra",
@@ -2605,7 +2605,7 @@
     ],
     "preguntas": [
       {
-        "texto": "¿Qué inventó Hermes para hacer las paces con Apolo?",
+        "texto": "¿Qué inventó este dios para hacer las paces con Apolo?",
         "opciones": [
           "La lira",
           "El arco",
@@ -2614,7 +2614,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Con qué inventó Hermes la lira?",
+        "texto": "¿Con qué fabricó este dios la primera lira?",
         "opciones": [
           "Con el caparazón de una tortuga",
           "Con cuernos de cabra",
@@ -2623,7 +2623,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿De quién escondió el ganado Hermes cuando era bebé?",
+        "texto": "¿De quién escondió el ganado este dios cuando era bebé?",
         "opciones": [
           "De su hermano Apolo",
           "De su padre Zeus",
@@ -2692,7 +2692,7 @@
     ],
     "preguntas": [
       {
-        "texto": "¿Qué arte nació en los festivales dedicados a Dioniso?",
+        "texto": "¿Qué arte nació en los festivales dedicados a este dios?",
         "opciones": [
           "El teatro",
           "La escultura",
@@ -2701,7 +2701,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Qué organizaban los griegos en honor a Dioniso?",
+        "texto": "¿Qué organizaban los griegos en honor a este dios?",
         "opciones": [
           "Grandes festivales con obras de teatro",
           "Carreras de carros",
@@ -2710,7 +2710,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Qué le gusta hacer a Dioniso?",
+        "texto": "¿Qué le gusta hacer a este dios?",
         "opciones": [
           "Reunir a la gente para celebrar juntos",
           "Vigilar el Olimpo en silencio",
@@ -3154,7 +3154,7 @@
     ],
     "preguntas": [
       {
-        "texto": "¿Quién liberó a Prometeo de su castigo?",
+        "texto": "¿Quién liberó a este titán de su castigo?",
         "opciones": [
           "Heracles",
           "Zeus",
@@ -3163,7 +3163,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Dónde escondió Prometeo el fuego para robarlo?",
+        "texto": "¿Dónde escondió este titán el fuego para robarlo?",
         "opciones": [
           "Dentro de una caña hueca",
           "En su capa",
@@ -3172,7 +3172,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Cómo vivían los humanos antes de recibir el fuego de Prometeo?",
+        "texto": "¿Cómo vivían los humanos antes de recibir el fuego de este titán?",
         "opciones": [
           "A oscuras y con frío",
           "En guerra constante",
@@ -3339,7 +3339,7 @@
     ],
     "preguntas": [
       {
-        "texto": "¿Por qué peleaba Héctor, sobre todo?",
+        "texto": "¿Por qué peleaba este guerrero, sobre todo?",
         "opciones": [
           "Para proteger a su familia y su ciudad",
           "Para conseguir tesoros",
@@ -3348,7 +3348,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿A qué ciudad defendió Héctor?",
+        "texto": "¿A qué ciudad defendió este guerrero?",
         "opciones": [
           "A Troya",
           "A Esparta",
@@ -3357,7 +3357,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Quién es considerado el rival y el espejo de Héctor?",
+        "texto": "¿Quién es considerado el rival y el espejo de este guerrero?",
         "opciones": [
           "Aquiles",
           "Odiseo",
@@ -3522,7 +3522,7 @@
     ],
     "preguntas": [
       {
-        "texto": "¿Con qué instrumento encantaba Orfeo a todo el mundo?",
+        "texto": "¿Con qué instrumento encantaba este músico a todo el mundo?",
         "opciones": [
           "La lira",
           "El tambor",
@@ -3531,7 +3531,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿A quién fue a buscar Orfeo al mundo subterráneo?",
+        "texto": "¿A quién fue a buscar este músico al mundo subterráneo?",
         "opciones": [
           "A su amada Eurídice",
           "A su padre",
@@ -3540,7 +3540,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿A quién logró conmover Orfeo con su música en el inframundo?",
+        "texto": "¿A quién logró conmover con su música en el inframundo?",
         "opciones": [
           "Al mismísimo Hades",
           "A Cerbero solamente",
@@ -3760,7 +3760,7 @@
     ],
     "preguntas": [
       {
-        "texto": "¿Qué le regaló Atenea a Belerofonte para domar a Pegaso?",
+        "texto": "¿Qué le regaló Atenea a este héroe para domar a Pegaso?",
         "opciones": [
           "Una brida de oro",
           "Una espada mágica",
@@ -3769,7 +3769,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿A qué criatura enfrentó Belerofonte montado en Pegaso?",
+        "texto": "¿A qué criatura enfrentó este héroe montado en Pegaso?",
         "opciones": [
           "A la Quimera",
           "Al Minotauro",
@@ -3778,7 +3778,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Desde dónde atacó Belerofonte a la Quimera?",
+        "texto": "¿Desde dónde atacó este héroe a la Quimera?",
         "opciones": [
           "Desde el aire, volando",
           "Desde el mar",
@@ -4614,16 +4614,16 @@
     ],
     "preguntas": [
       {
-        "texto": "¿Qué día de la semana en inglés viene del nombre de Frigg?",
+        "texto": "¿Qué día de la semana lleva el nombre de esta diosa en inglés?",
         "opciones": [
-          "Friday (viernes)",
-          "Monday (lunes)",
-          "Sunday (domingo)"
+          "El viernes",
+          "El lunes",
+          "El domingo"
         ],
         "correcta": 0
       },
       {
-        "texto": "¿Qué conoce Frigg de todos los dioses y humanos?",
+        "texto": "¿Qué conoce esta diosa de todos los dioses y humanos?",
         "opciones": [
           "Su destino",
           "Su nombre secreto",
@@ -4632,7 +4632,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Con quién está casada Frigg?",
+        "texto": "¿Con quién está casada esta diosa?",
         "opciones": [
           "Con Odín",
           "Con Thor",
@@ -4703,7 +4703,7 @@
     ],
     "preguntas": [
       {
-        "texto": "¿Qué planta quedó afuera del juramento que protegía a Balder?",
+        "texto": "¿Qué planta quedó afuera del juramento que protegía a este dios?",
         "opciones": [
           "El muérdago",
           "La rosa",
@@ -4712,7 +4712,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿A quién le pidió Frigg el juramento de no dañar a Balder?",
+        "texto": "¿A quién le pidió Frigg el juramento de no dañar a este dios?",
         "opciones": [
           "A cada cosa del mundo: animales, plantas, piedras, metales",
           "Solo a los dioses",
@@ -4721,7 +4721,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Cómo era Balder, según su historia?",
+        "texto": "¿Cómo era este dios, según su historia?",
         "opciones": [
           "Brillaba con luz propia",
           "Era invisible",
@@ -4792,7 +4792,7 @@
     ],
     "preguntas": [
       {
-        "texto": "¿Qué tipo de mar prefiere Njörd?",
+        "texto": "¿Qué tipo de mar prefiere este dios?",
         "opciones": [
           "El mar calmo",
           "El mar tormentoso",
@@ -4801,7 +4801,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿A qué protege Njörd?",
+        "texto": "¿A qué protege este dios?",
         "opciones": [
           "A quienes navegan",
           "A los animales del bosque",
@@ -4810,7 +4810,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Cómo prefiere el mar Njörd, a diferencia de otros dioses marinos?",
+        "texto": "¿Cómo prefiere el mar este dios, a diferencia de otros dioses marinos?",
         "opciones": [
           "Calmo",
           "Congelado",
@@ -4881,7 +4881,7 @@
     ],
     "preguntas": [
       {
-        "texto": "¿En qué es experta Skadi?",
+        "texto": "¿En qué es experta esta giganta?",
         "opciones": [
           "Esquiar y cazar en la nieve",
           "Nadar en el mar",
@@ -4890,7 +4890,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Adónde viajó sola Skadi para reclamar justicia?",
+        "texto": "¿Adónde viajó sola esta giganta para reclamar justicia?",
         "opciones": [
           "A Asgard",
           "Al pozo de Mimir",
@@ -4899,7 +4899,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿De dónde es giganta Skadi?",
+        "texto": "¿De dónde es esta giganta?",
         "opciones": [
           "De las montañas",
           "Del mar",
@@ -4970,7 +4970,7 @@
     ],
     "preguntas": [
       {
-        "texto": "¿A qué dragón venció Sigurd?",
+        "texto": "¿A qué dragón venció este héroe?",
         "opciones": [
           "A Fafnir",
           "A Fenrir",
@@ -4979,7 +4979,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Qué pudo entender Sigurd después de vencer al dragón?",
+        "texto": "¿Qué pudo entender este héroe después de vencer al dragón?",
         "opciones": [
           "El idioma de los pájaros",
           "El idioma de los peces",
@@ -4988,7 +4988,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Qué le advirtieron los pájaros a Sigurd?",
+        "texto": "¿Qué le advirtieron los pájaros a este héroe?",
         "opciones": [
           "Una traición que se preparaba en su contra",
           "Una tormenta que se acercaba",
@@ -5275,7 +5275,7 @@
     ],
     "preguntas": [
       {
-        "texto": "¿Qué profecía perseguía a Cronos?",
+        "texto": "¿Qué profecía perseguía a este titán?",
         "opciones": [
           "Que uno de sus hijos lo reemplazaría",
           "Que perdería el mar",
@@ -5284,19 +5284,19 @@
         "correcta": 0
       },
       {
-        "texto": "¿Quién gobernaba el mundo antes que los dioses del Olimpo?",
+        "texto": "¿Quiénes gobernaban el mundo antes que los dioses del Olimpo?",
         "opciones": [
-          "Cronos y los titanes",
+          "Los titanes",
           "Zeus y sus hermanos",
           "Los gigantes de hielo"
         ],
         "correcta": 0
       },
       {
-        "texto": "¿Cómo creció el hijo que finalmente reemplazó a Cronos?",
+        "texto": "¿Cómo creció el hijo que finalmente reemplazó a este titán?",
         "opciones": [
           "Escondido",
-          "En el propio palacio de Cronos",
+          "En el propio palacio de su padre",
           "En el fondo del mar"
         ],
         "correcta": 0
@@ -5355,7 +5355,7 @@
     ],
     "preguntas": [
       {
-        "texto": "¿Qué aportó Medea a la aventura de los Argonautas?",
+        "texto": "¿Qué aportó esta hechicera a la aventura de los Argonautas?",
         "opciones": [
           "Su inteligencia y su magia para superar las pruebas",
           "Un barco más veloz",
@@ -5364,7 +5364,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿De dónde era Medea?",
+        "texto": "¿De dónde era esta hechicera?",
         "opciones": [
           "De una lejana ciudad a la que llegó Jasón",
           "De Ítaca",
@@ -5375,7 +5375,7 @@
       {
         "texto": "¿Sin qué jamás hubieran vuelto a casa los Argonautas, según su historia?",
         "opciones": [
-          "Sin la mente táctica de Medea",
+          "Sin la mente táctica de esta hechicera",
           "Sin el barco Argo",
           "Sin las armas de Heracles"
         ],
@@ -5443,7 +5443,7 @@
     ],
     "preguntas": [
       {
-        "texto": "¿Qué reino administra Hel en la mitología nórdica?",
+        "texto": "¿Qué reino administra quien se esconde en esta carta, en la mitología nórdica?",
         "opciones": [
           "El de los muertos que no caen en batalla",
           "El de los gigantes de hielo",
@@ -5452,7 +5452,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿A quiénes reciben en el reino de Hel?",
+        "texto": "¿A quiénes reciben en su reino?",
         "opciones": [
           "A quienes no caen en batalla",
           "A todos los guerreros valientes",
@@ -5461,7 +5461,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿A qué dios griego se parece Hel en su función?",
+        "texto": "¿A qué dios griego se parece por lo que hace?",
         "opciones": [
           "A Hades",
           "A Zeus",
@@ -5532,7 +5532,7 @@
     ],
     "preguntas": [
       {
-        "texto": "¿Qué hizo Eneas al escapar de Troya en llamas?",
+        "texto": "¿Qué hizo este héroe al escapar de Troya en llamas?",
         "opciones": [
           "Cargó a su padre sobre los hombros",
           "Se escondió en un caballo de madera",
@@ -5541,7 +5541,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿A qué costas llegó Eneas después de su largo viaje?",
+        "texto": "¿A qué costas llegó este héroe después de su largo viaje?",
         "opciones": [
           "A las costas de Italia",
           "A las costas de España",
@@ -5550,7 +5550,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Qué ciudad fundarían con el tiempo los descendientes de Eneas?",
+        "texto": "¿Qué ciudad fundarían con el tiempo los descendientes de este héroe?",
         "opciones": [
           "Roma",
           "Cartago",
@@ -5612,7 +5612,7 @@
     ],
     "preguntas": [
       {
-        "texto": "¿Qué resolvió Edipo para poder entrar a Tebas?",
+        "texto": "¿Qué resolvió este héroe para poder entrar a Tebas?",
         "opciones": [
           "El acertijo de la Esfinge",
           "Un laberinto secreto",
@@ -5621,7 +5621,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Qué ciudad estaba bloqueada por la Esfinge cuando llegó Edipo?",
+        "texto": "¿Qué ciudad estaba bloqueada por la Esfinge cuando llegó este héroe?",
         "opciones": [
           "Tebas",
           "Atenas",
@@ -5630,7 +5630,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Qué recibió Edipo por resolver el acertijo?",
+        "texto": "¿Qué recibió este héroe por resolver el acertijo?",
         "opciones": [
           "Fue coronado rey de Tebas",
           "Recibió un caballo alado",
@@ -5692,7 +5692,7 @@
     ],
     "preguntas": [
       {
-        "texto": "¿Qué expresión usamos hoy en referencia a Helena?",
+        "texto": "¿Qué expresión usamos hoy para hablar de esta reina?",
         "opciones": [
           "«El rostro que lanzó mil barcos»",
           "«El talón de Aquiles»",
@@ -5701,7 +5701,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿De qué ciudad era Helena antes de terminar en Troya?",
+        "texto": "¿De qué ciudad era antes de terminar en Troya?",
         "opciones": [
           "De Esparta",
           "De Atenas",
@@ -5710,7 +5710,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Cuántos barcos dice la expresión que se reunieron por Helena?",
+        "texto": "¿Cuántos barcos dice la expresión que se reunieron por esta reina?",
         "opciones": [
           "Mil",
           "Cien",
@@ -5771,7 +5771,7 @@
     ],
     "preguntas": [
       {
-        "texto": "¿Cuál era la maldición que acompañaba el don de Casandra?",
+        "texto": "¿Cuál era la maldición que acompañaba el don de esta princesa?",
         "opciones": [
           "Que nadie le creería aunque tuviera razón",
           "Que solo podía hablar de noche",
@@ -5780,7 +5780,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Quién le dio a Casandra el don de ver el futuro?",
+        "texto": "¿Quién le dio a esta princesa el don de ver el futuro?",
         "opciones": [
           "Apolo",
           "Zeus",
@@ -5789,7 +5789,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Sobre qué advirtió Casandra una y otra vez?",
+        "texto": "¿Sobre qué advirtió esta princesa una y otra vez?",
         "opciones": [
           "Sobre el peligro que se acercaba a Troya",
           "Sobre una inundación",
@@ -5852,7 +5852,7 @@
     ],
     "preguntas": [
       {
-        "texto": "¿Qué hacía Circe con su magia a quienes llegaban a su isla?",
+        "texto": "¿Qué hacía esta hechicera con su magia a quienes llegaban a su isla?",
         "opciones": [
           "Los transformaba",
           "Los volvía invisibles",
@@ -5861,7 +5861,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Dónde vive Circe?",
+        "texto": "¿Dónde vive esta hechicera?",
         "opciones": [
           "En una isla remota",
           "En un palacio bajo el mar",
@@ -5870,7 +5870,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Qué hizo Circe después de devolver a los marineros a su forma original?",
+        "texto": "¿Qué hizo esta hechicera después de devolver a los marineros a su forma original?",
         "opciones": [
           "Ayudó a Odiseo a seguir su camino",
           "Los encerró para siempre",
@@ -5940,7 +5940,7 @@
     ],
     "preguntas": [
       {
-        "texto": "¿Qué animal crió a Rómulo y Remo de bebés, según la leyenda?",
+        "texto": "¿Qué animal crió a estos hermanos de bebés, según la leyenda?",
         "opciones": [
           "Una loba",
           "Una águila",
@@ -5949,7 +5949,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Dónde fueron abandonados de bebés Rómulo y Remo?",
+        "texto": "¿Dónde fueron abandonados de bebés estos hermanos?",
         "opciones": [
           "Cerca de un río",
           "En un bosque",
@@ -5960,9 +5960,9 @@
       {
         "texto": "¿Quién le dio nombre y forma final a la ciudad?",
         "opciones": [
-          "Rómulo",
-          "Remo",
-          "Los dos juntos por igual"
+          "Uno solo de los dos hermanos",
+          "Los dos juntos por igual",
+          "El rey que los había abandonado"
         ],
         "correcta": 0
       }
@@ -6020,7 +6020,7 @@
     ],
     "preguntas": [
       {
-        "texto": "¿Qué logró Agamenón que nadie había hecho antes?",
+        "texto": "¿Qué logró este rey que nadie había hecho antes?",
         "opciones": [
           "Reunir a todos los reyes griegos bajo un solo mando",
           "Construir el caballo de Troya",
@@ -6029,7 +6029,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Con qué héroe chocó varias veces el orgullo de Agamenón?",
+        "texto": "¿Con qué héroe chocó varias veces el orgullo de este rey?",
         "opciones": [
           "Con Aquiles",
           "Con Héctor",
@@ -6038,7 +6038,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Cuánto duró la guerra que puso a prueba el liderazgo de Agamenón?",
+        "texto": "¿Cuánto duró la guerra que puso a prueba el liderazgo de este rey?",
         "opciones": [
           "Diez años",
           "Un año",
@@ -7016,11 +7016,29 @@
     ],
     "preguntas": [
       {
-        "texto": "¿Cuántas estrellas tiene el cinturón de Orión?",
+        "texto": "¿Cuántas estrellas tiene el cinturón de este cazador?",
         "opciones": [
           "Tres",
           "Cinco",
           "Siete"
+        ],
+        "correcta": 0
+      },
+      {
+        "texto": "¿Quién quedó en el lado opuesto del cielo, persiguiendo a este cazador?",
+        "opciones": [
+          "Un escorpión",
+          "Un león",
+          "Una serpiente de mar"
+        ],
+        "correcta": 0
+      },
+      {
+        "texto": "¿De qué presumía este cazador?",
+        "opciones": [
+          "De poder vencer a cualquier animal",
+          "De correr más rápido que el viento",
+          "De conocer el futuro"
         ],
         "correcta": 0
       }
@@ -7154,7 +7172,7 @@
     ],
     "preguntas": [
       {
-        "texto": "¿Qué hace Ra cada mañana frente al monstruo Apofis?",
+        "texto": "¿Qué hace este dios cada mañana frente al monstruo Apofis?",
         "opciones": [
           "Lo frena con un conjuro y vuelve a salir",
           "Lo atrapa y lo encierra para siempre en su barca",
@@ -7163,7 +7181,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Dónde se hunde Ra al atardecer?",
+        "texto": "¿Dónde se hunde este dios al atardecer?",
         "opciones": [
           "En el oeste, hacia el mundo de la noche",
           "En el este, junto al río sagrado",
@@ -7172,7 +7190,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Qué detalle hace especial al nombre de Ra?",
+        "texto": "¿Qué detalle hace especial al nombre de este dios?",
         "opciones": [
           "Es secreto y de él depende su poder",
           "Es el único nombre que se escribe en piedra",
@@ -7255,7 +7273,7 @@
     ],
     "preguntas": [
       {
-        "texto": "¿Qué enseñó Osiris al pueblo cuando fue rey?",
+        "texto": "¿Qué enseñó este dios al pueblo cuando fue rey?",
         "opciones": [
           "El uso del grano, las leyes y el culto a los dioses",
           "La forma de construir barcas, fortalezas y caminos",
@@ -7273,7 +7291,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Qué papel tiene Osiris en el otro mundo?",
+        "texto": "¿Qué papel tiene este dios en el otro mundo?",
         "opciones": [
           "Es el señor de los muertos y su modelo",
           "Es el guardián que cuida las puertas de entrada",
@@ -7356,7 +7374,7 @@
     ],
     "preguntas": [
       {
-        "texto": "¿Quién le dijo a Isis por dónde había salido el cofre?",
+        "texto": "¿Quién le dijo a esta diosa por dónde había salido el cofre?",
         "opciones": [
           "Unos niños que habían visto todo",
           "Un pescador que vivía en la costa",
@@ -7365,7 +7383,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Qué hizo Isis para que no la reconocieran en el palacio de Biblos?",
+        "texto": "¿Qué hizo esta diosa para que no la reconocieran en el palacio de Biblos?",
         "opciones": [
           "Se sentó junto a un pozo y trató bien a las sirvientas",
           "Se disfrazó de reina y entró por la puerta principal",
@@ -7374,7 +7392,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Con qué recitaba Isis los conjuros que curaban?",
+        "texto": "¿Con qué recitaba esta diosa los conjuros que curaban?",
         "opciones": [
           "Con palabras de poder",
           "Con hierbas del desierto",
@@ -7457,7 +7475,7 @@
     ],
     "preguntas": [
       {
-        "texto": "¿Dónde creció escondido Horus de niño?",
+        "texto": "¿Dónde creció escondido este dios de niño?",
         "opciones": [
           "En una isla flotante de los pantanos",
           "En un templo secreto bajo la arena",
@@ -7475,7 +7493,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿En qué se convirtió Horus en Edfu?",
+        "texto": "¿En qué se convirtió este dios en Edfu?",
         "opciones": [
           "En un gran disco alado de fuego",
           "En un halcón de plumas doradas",
@@ -7550,7 +7568,7 @@
     ],
     "preguntas": [
       {
-        "texto": "¿Cuántos cómplices tenía Set en el banquete, según Plutarco?",
+        "texto": "¿Cuántos cómplices tenía este dios en el banquete, según Plutarco?",
         "opciones": [
           "Setenta y dos",
           "Doce",
@@ -7568,7 +7586,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Qué forma tomó Set en la batalla de Edfu?",
+        "texto": "¿Qué forma tomó este dios en la batalla de Edfu?",
         "opciones": [
           "La de un hipopótamo rojo",
           "La de un gran león de desierto",
@@ -7627,7 +7645,7 @@
     ],
     "preguntas": [
       {
-        "texto": "¿A quién cuida Anubis, según Plutarco?",
+        "texto": "¿A quién cuida este dios, según Plutarco?",
         "opciones": [
           "A los dioses, como los perros cuidan a las personas",
           "A los faraones, como un halcón cuida su nido y sus crías",
@@ -7636,7 +7654,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Qué parte de la balanza está a cargo de Anubis?",
+        "texto": "¿Qué parte de la balanza está a cargo de este dios?",
         "opciones": [
           "La aguja que marca el resultado",
           "El plato donde se pone la pluma",
@@ -7712,7 +7730,7 @@
     ],
     "preguntas": [
       {
-        "texto": "¿Qué diosa griega se parecía a Bastet, según Heródoto?",
+        "texto": "¿Qué diosa griega se parecía a esta diosa, según Heródoto?",
         "opciones": [
           "Artemis",
           "Atenea",
@@ -7721,7 +7739,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Qué tenía de especial el templo de Bubastis?",
+        "texto": "¿Qué tenía de especial el templo de esta diosa en Bubastis?",
         "opciones": [
           "Estaba rodeado de agua y de árboles",
           "Estaba construido sobre una montaña",
@@ -7805,7 +7823,7 @@
     ],
     "preguntas": [
       {
-        "texto": "¿Qué anota Thot en el juicio de los muertos?",
+        "texto": "¿Qué anota este dios en el juicio de los muertos?",
         "opciones": [
           "El resultado de pesar el corazón",
           "El nombre de cada dios presente",
@@ -7814,7 +7832,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Qué le entregó Thot a Ra para enfrentar a Apofis?",
+        "texto": "¿Qué le entregó este dios a Ra para enfrentar a Apofis?",
         "opciones": [
           "Un conjuro que lo paraliza",
           "Una lanza hecha de luz de luna",
@@ -7823,7 +7841,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Dónde vive Thot?",
+        "texto": "¿Dónde vive este dios?",
         "opciones": [
           "En Khemenu, que los griegos llamaron Hermópolis",
           "En Menfis, junto a la gran pirámide de piedra",
@@ -7890,7 +7908,7 @@
     ],
     "preguntas": [
       {
-        "texto": "¿Qué hizo Ra para que Hathor dejara de castigar?",
+        "texto": "¿Qué hizo Ra para que esta diosa dejara de castigar?",
         "opciones": [
           "Mandó derramar cerveza roja en los campos",
           "Le pidió ayuda a Thot con un conjuro de escriba",
@@ -7908,7 +7926,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Qué hacen las Hathors cuando nace un niño?",
+        "texto": "¿Qué hacen las siete diosas que llevan su nombre cuando nace un niño?",
         "opciones": [
           "Fijan su destino",
           "Le dan su nombre",

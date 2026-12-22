@@ -286,11 +286,13 @@ function mostrarIdea(par) {
 
 function completar(par) {
   const e = estadoEspejo();
-  if (!e.completados.includes(par.id)) e.completados.push(par.id);
+  const nueva = !e.completados.includes(par.id);
+  if (nueva) e.completados.push(par.id);
   // Ambos ya están descubiertos (regla de disponibilidad): solo encendemos.
   encenderCapitulo(par.griego, par.capituloGriego);
   encenderCapitulo(par.nordico, par.capituloNordico);
   guardarEstado();
+  ganarSobre(nueva);
 }
 
 function cerrarHoja() {
@@ -383,6 +385,7 @@ function renderHoja() {
     </div>
     <div class="hoja-pie botones">
       <button class="boton boton--oro" type="button">Buscar otro reflejo</button>
+      ${sobreRecienGanado ? `<a class="boton" href="oraculo.html">${iconoUI("sobre")}Abrir el sobre que ganaste</a>` : ""}
       <div class="espejo-cartas">
         <a class="boton" href="coleccion.html?ver=${encodeURIComponent(par.griego)}">Ver a ${nombre(par.griego)}</a>
         <a class="boton" href="coleccion.html?ver=${encodeURIComponent(par.nordico)}">Ver a ${nombre(par.nordico)}</a>
@@ -451,6 +454,7 @@ async function iniciar() {
   }
 
   cargarEstado();
+  cargarAventuras();
 
   // Regla de disponibilidad (doc §4.2): solo pares donde AMBOS ya están
   // descubiertos. El módulo enciende capítulos, no descubre — nunca spoilea.

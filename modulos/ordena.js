@@ -127,12 +127,14 @@ function capituloDeMito(mito) {
 
 function completarMito(mito) {
   const o = estadoOrdena();
-  if (!o.completados.includes(mito.id)) o.completados.push(mito.id);
+  const nueva = !o.completados.includes(mito.id);
+  if (nueva) o.completados.push(mito.id);
 
   const capitulo = capituloDeMito(mito);
   if (capitulo) encenderConSuBase(mito.personaje, capitulo.id);
 
   guardarEstado();
+  ganarSobre(nueva);
 }
 
 /* ---------- Interacción ---------- */
@@ -395,6 +397,7 @@ async function iniciar() {
   }
 
   cargarEstado();
+  cargarAventuras();
 
   // Igual que El Cielo y El Mapa: solo se ofrecen mitos de héroes que ya
   // están en la colección. Ordená el Mito enciende capítulos adicionales,

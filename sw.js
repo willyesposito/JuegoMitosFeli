@@ -1,7 +1,7 @@
 /* Service worker: deja el juego disponible offline una vez cargado.
    Al cambiar cualquier archivo, subir la versión para que se actualice la caché. */
 
-const VERSION = "feli-mitos-v3.18.0";
+const VERSION = "feli-mitos-v3.19.0";
 const ARCHIVOS = [
   "./",
   "index.html",
@@ -80,6 +80,7 @@ const ARCHIVOS = [
   "modulos/carta3d/cielo.js",
   "modulos/carta3d/mapa.js",
   "modulos/carta3d/oraculo.js",
+  "modulos/carta3d/sobre.js",
   "modulos/carta3d/vitrina.js",
   "modulos/aventura.js",
   "balanza.html",
@@ -106,6 +107,9 @@ const ARCHIVOS = [
 // igual queda disponible sin conexión y esa carta se reintenta en la próxima
 // apertura con internet.
 const IMAGENES = [
+  "imagenes/pantallas/sobre.webp",
+  "imagenes/pantallas/hilo-plata.webp",
+  "imagenes/pantallas/hilo-oro.webp",
   "imagenes/pantallas/encrucijada.webp",
   "imagenes/pantallas/reliquias.webp",
   "imagenes/reliquias/mjolnir.webp",

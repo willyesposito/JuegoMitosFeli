@@ -32,7 +32,8 @@ function fraccion(hechos, total, vacio) {
 
 async function progresoOraculo() {
   const faltan = personajes.filter(p => !estaDesbloqueada(p.id)).length;
-  return { texto: faltan ? `te faltan ${faltan} héroes` : "ya están todos", luz: 1 - .7 * faltan / personajes.length };
+  const sobres = estado.sobres.tengo;
+  return { texto: faltan && sobres ? `${sobres} ${sobres === 1 ? "sobre" : "sobres"} para abrir` : faltan ? `te faltan ${faltan} héroes` : "ya están todos", luz: 1 - .7 * faltan / personajes.length };
 }
 
 async function progresoColeccion() {
@@ -180,6 +181,9 @@ function configurarVuelo() {
    tareas). ---------- */
 
 function proximaAventura() {
+  const faltan = personajes.some(p => !estaDesbloqueada(p.id));
+  if (faltan && estado.sobres.tengo) return { href: "oraculo.html", texto: `Tenés <b>${estado.sobres.tengo} ${estado.sobres.tengo === 1 ? "sobre" : "sobres"}</b> para abrir en el Oráculo` };
+  if (faltan && estado.sobres.mesa.some(sePuedeIntentar)) return { href: "oraculo.html", texto: "Quedó algo por adivinar en la mesa del Oráculo" };
   let mejor = null;
   for (const p of personajes) {
     if (!estaDesbloqueada(p.id) || historiaCompleta(p)) continue;
@@ -196,9 +200,8 @@ function proximaAventura() {
     }
   }
   if (mejor) return mejor;
-  const deseo = deseoActual();
-  if (deseo) { const q = porId(deseo); return { href: "oraculo.html", texto: `Tu deseo te espera en el Oráculo${q ? `: <b>${q.nombre}</b>` : ""}` }; }
-  if (personajes.some(p => !estaDesbloqueada(p.id))) return { href: "oraculo.html", texto: "Consultá el Oráculo para descubrir un héroe nuevo" };
+  // le faltan héroes pero no hay sobres: se ganan con cualquier aventura, y el Oráculo dice cuál
+  if (faltan) return { href: "oraculo.html", texto: "Terminá una aventura y ganás un sobre" };
   return null;
 }
 

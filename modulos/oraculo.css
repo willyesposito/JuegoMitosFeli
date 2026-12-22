@@ -11,24 +11,59 @@ body { background: linear-gradient(180deg, #171038, #3a1d42 60%, #120a26) fixed;
 .oraculo-main > .guia { padding-inline: 0; }
 .oraculo-main > .vacio { width: 100%; }
 
-/* ---------- Elegir entre las tres ---------- */
-.oraculo-abanico { margin: auto 0 0; padding-top: 24vh; display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; align-items: start; }
-.oraculo-abanico--2 { grid-template-columns: repeat(2, 1fr); padding-inline: 14%; }
-.oraculo-abanico--1 { grid-template-columns: minmax(0, 170px); justify-content: center; }
-.oraculo-velada { display: flex; flex-direction: column; align-items: center; gap: 12px; min-width: 0; color: var(--marfil); transition: scale .16s; }
-.oraculo-velada:active { scale: .96; }
-.oraculo-abanico--3 .oraculo-velada:nth-child(2) { margin-top: -26px; }
-.oraculo-pista { font: 800 1.0625rem/1.18 var(--voz); text-wrap: balance; text-shadow: 0 1px 2px var(--noche-0), 0 0 12px var(--noche-0), 0 0 5px var(--noche-0); }
-.oraculo-pista small { display: block; margin-top: 4px; font: 800 1rem/1.1 var(--voz); color: var(--oro); }
+/* ---------- El sobre ---------- */
+.oraculo-altar { flex: 1 0 auto; display: grid; place-items: center; min-height: min(46vh, 400px); padding: 10px 0; }
+.oraculo-abrir { transition: scale .16s; }
+.oraculo-abrir:active { scale: .97; }
+.oraculo-sobre { display: block; height: min(42vh, 370px); aspect-ratio: 2.28 / 3.25; background: url("../imagenes/pantallas/sobre.webp") center / contain no-repeat; filter: drop-shadow(0 0 26px rgba(190, 130, 255, .45)); }
+.oraculo-sin-sobre .icono-ui { width: 96px; height: 96px; color: var(--marfil-suave); opacity: .4; }
+.oraculo-nota { text-align: center; font: 500 1.0625rem/1.3 var(--voz); color: var(--marfil-suave); text-shadow: 0 1px 2px var(--noche-0), 0 0 10px var(--noche-0); }
+.oraculo-se-va { opacity: 0; transition: opacity .25s; }
+.oraculo-abrir.oraculo-se-va { opacity: 1; }
+
+/* ---------- La mesa: cartas cerradas e hilos ---------- */
+.oraculo-mesa-sobre { flex: 1 0 auto; display: flex; flex-wrap: wrap; justify-content: center; align-content: center; gap: 20px 12px; padding: 8px 0 16px; }
+.oraculo-cosa { width: min(28vw, 15vh, 132px); display: flex; flex-direction: column; align-items: center; gap: 10px; color: var(--marfil); transition: scale .16s; }
+.oraculo-cosa:active { scale: .95; }
+.oraculo-cosa:disabled { cursor: default; }
+.oraculo-cosa:disabled .oraculo-pista { color: var(--marfil-suave); }
+.oraculo-cosa:disabled:active { scale: 1; }
+.oraculo-pista { text-align: center; font: 800 1.0625rem/1.18 var(--voz); text-wrap: balance; text-shadow: 0 1px 2px var(--noche-0), 0 0 12px var(--noche-0), 0 0 5px var(--noche-0); }
+.oraculo-pista small { display: block; margin-top: 3px; font: 500 1rem/1.1 var(--voz); color: var(--marfil-suave); }
+.oraculo-hilo { display: block; width: 100%; aspect-ratio: 2.1 / 2.8; background: url("../imagenes/pantallas/hilo-plata.webp") center / contain no-repeat; }
+.oraculo-hilo--oro { background-image: url("../imagenes/pantallas/hilo-oro.webp"); }
+.oraculo-hilo[data-enredado] { opacity: .5; }
+
+/* ---------- Los tapices ----------
+   --n es cuánto está tejido. La tela crece de abajo hacia arriba y va teñida de
+   su metal: la ilustración a color recién se ve al abrir la carta. */
+.tapiz { --hebra: #cfdcf2; position: relative; display: block; width: 100%; aspect-ratio: 3 / 4; overflow: hidden; border: solid #5b3620; border-width: 5px 3px; border-radius: 4px; background: repeating-linear-gradient(90deg, color-mix(in srgb, var(--hebra) 42%, transparent) 0 1px, transparent 1px 4px), rgba(11, 7, 32, .72); box-shadow: 0 0 0 1px rgba(255, 216, 103, .4), 0 8px 18px rgba(0, 0, 0, .45); }
+.tapiz--oro { --hebra: #f3c25c; }
+.tapiz img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: grayscale(1) contrast(1.15); }
+.tapiz img, .tapiz::after { clip-path: inset(calc(100% - var(--n) * 100%) 0 0 0); transition: clip-path 1.6s ease-in-out; }
+.tapiz::after { content: ""; position: absolute; inset: 0; background: repeating-linear-gradient(0deg, rgba(0, 0, 0, .28) 0 1px, transparent 1px 3px), var(--hebra); mix-blend-mode: multiply; }
+.con-lienzo .tapiz--grande { background: none; border-color: transparent; box-shadow: none; }
+.con-lienzo .tapiz--grande > img, .con-lienzo .tapiz--grande::after { display: none; }
+
+.oraculo-estante { flex: none; margin-top: 18px; padding: 12px 14px 14px; border-radius: 14px; background: rgba(var(--tinte), .72); border: 1px solid rgba(255, 216, 103, .22); }
+.oraculo-estante h2 { font: 800 1.0625rem/1.2 var(--inscripcion); color: var(--oro); text-align: center; }
+.oraculo-estante > div { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; margin-top: 10px; }
+.oraculo-estante button { width: 58px; display: grid; gap: 6px; justify-items: center; color: var(--marfil); font: 800 1rem/1 var(--voz); }
+.oraculo-estante button:active { scale: .95; }
+
+.oraculo-mesa--telar { grid-template-columns: minmax(0, 42%) minmax(0, 1fr); }
+.oraculo-mesa--telar .placa .falta { margin-top: 10px; }
+.oraculo-opciones--una { grid-template-columns: 1fr; }
+.oraculo-dicho { min-height: 2.6em; padding-top: 12px; }
+.oraculo-quien { align-self: center; width: calc(100% - 26px); max-width: 380px; margin-top: 6px; }
 
 /* El hueco donde va la carta cerrada */
 .oraculo-carta { display: block; width: 100%; aspect-ratio: 2.1 / 2.8; border-radius: 7%; background: url("../imagenes/pantallas/dorso.webp") center / 100% 100%; box-shadow: 0 0 26px rgba(190, 130, 255, .45), 0 12px 26px rgba(0, 0, 0, .5); }
-.oraculo-carta--oro { box-shadow: 0 0 34px rgba(255, 200, 90, .75), 0 12px 26px rgba(0, 0, 0, .5); }
-.con-lienzo .oraculo-carta { background: none; box-shadow: none; }
+.con-lienzo :is(.oraculo-carta, .oraculo-sobre, .oraculo-hilo) { background: none; box-shadow: none; filter: none; }
 
-.oraculo-pie { display: flex; flex-direction: column; align-items: center; gap: 12px; margin-top: 22px; }
+.oraculo-pie { flex: none; display: flex; flex-direction: column; align-items: center; gap: 12px; margin-top: 12px; }
+.oraculo-pedido { flex: none; display: flex; justify-content: center; margin-top: 12px; }
 .oraculo-pie .boton--oro { display: grid; justify-items: center; width: calc(100% - 26px); max-width: 380px; }
-.oraculo-pie .boton--oro small { font: 800 1rem/1.15 var(--voz); letter-spacing: 0; }
 .oraculo-deseo { display: inline-flex; align-items: center; gap: 10px; font: 800 1.0625rem/1.2 var(--voz); color: var(--oro-claro); text-shadow: 0 1px 2px var(--noche-0), 0 0 10px var(--noche-0); }
 .oraculo-deseo .icono-ui { color: var(--oro); }
 .oraculo-deseo .moneda { width: 44px; height: 44px; }
@@ -83,14 +118,14 @@ body { background: linear-gradient(180deg, #171038, #3a1d42 60%, #120a26) fixed;
 .oraculo-abierta p { font: italic 400 1.25rem/1.3 var(--lectura); }
 .oraculo-abierta .botones { width: min(340px, 100%); }
 
-@media (max-height: 700px) { .oraculo-abanico { padding-top: 16vh; } .oraculo-abanico .oraculo-carta { width: 88%; } .oraculo-pie { margin-top: 14px; gap: 6px; } }
-@media (min-width: 700px) { .oraculo-abanico { padding-inline: 40px; } }
+@media (max-height: 700px) { .oraculo-altar { min-height: 0; } .oraculo-sobre { height: 34vh; } .oraculo-mesa--telar { grid-template-columns: minmax(0, 34%) minmax(0, 1fr); } }
 @media (max-height: 480px) and (orientation: landscape) {
   .pantalla { max-width: 860px; }
   .oraculo-main { padding-top: 0; }
-  .oraculo-abanico { margin: 0 auto; padding: 22px 0 0; grid-template-columns: repeat(var(--n, 3), 200px); gap: 26px; }
-  .oraculo-abanico .oraculo-carta { width: 104px; }
-  .oraculo-abanico--3 .oraculo-velada:nth-child(2) { margin-top: -10px; }
+  .oraculo-altar { min-height: 0; }
+  .oraculo-sobre { height: 50vh; }
+  .oraculo-cosa { width: 104px; }
+  .oraculo-mesa--telar { grid-template-columns: 150px minmax(0, 1fr); }
   .oraculo-pie { flex-direction: row; justify-content: center; margin-top: auto; }
   .oraculo-pie .boton--oro { width: auto; }
   .oraculo-guardian { flex-direction: row; flex-wrap: wrap; justify-content: center; }
