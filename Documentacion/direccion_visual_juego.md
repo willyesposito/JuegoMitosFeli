@@ -146,6 +146,10 @@ El modo Difícil del Oráculo conserva su desafío de comparación de cualidades
    - el **modo liviano**: 30 cuadros parejos, el fondo dibujado aparte y más chico y la mitad del humo. Los bordes siguen alisados y, si la escena se dibuja más chica que la pantalla, el último paso la afila al agrandarla. La resolución se busca sola en cada pantalla: sube mientras al equipo le sobra y, si un escalón no entra, vuelve al anterior;
    - las imágenes fijas, si ni así llega.
 
+   **Al que le sobra se le sube** (Willy, 2026-12-22): la escena se dibuja con más puntos que los de siempre (`extra`, hasta el doble en una pantalla común y hasta los propios en una fina), de a un escalón y con la escena en calma. Se compara con lo que tardaba antes: si pierde cuadros, vuelve al escalón anterior y ese día no insiste. Una pantalla de 120 cuadros no baja a 60 por esto. Los equipos de 4 GB o menos no suben. Para probarlo: `{"fijo":true,"calidad":1,"extra":1.5}`.
+
+   Salvo en modo liviano, el fondo de cada carta sale de la ilustración original lejos del personaje, y del archivo `-fondo.webp` solo en el hueco que él tapa. El reflejo del marco se frena antes de quemarse (`metalCarta`, en `carta.js`), en todos los equipos.
+
    Se recuerda en el dispositivo (`mitos-equipo`, fuera de la partida) por pantalla, y cada día vuelve a probar desde ahí para arriba. En una escena nueva: `M.liviano` dice si el equipo es lento, `alLiviano()` se llama cuando pasa a serlo, `userData.fondo` marca la malla que cubre toda la pantalla y dice cuánto se achica, y la clase `equipo-lento` en `<html>` saca adornos de CSS. Para probar un modo: `localStorage.setItem("mitos-equipo", '{"fijo":true,"calidad":0.7,"liviano":true}')`.
 2. **Sin conexión funciona igual.**
 3. **Si el dispositivo no puede con el 3D**, sale la ceremonia anterior en CSS. Nadie se queda sin su carta por un efecto.

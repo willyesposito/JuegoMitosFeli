@@ -15,7 +15,7 @@ const FASES = ['p1', 'p2', 'no', 'sil'];
 const TIPO_METAL = { dorado: 'oro', plateado: 'plata' };
 const mezclar = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [a[i], a[j]] = [a[j], a[i]]; } return a; };
 
-const ritmo = new Ritmo;
+const ritmo = new Ritmo(() => !!juego?.listo);
 let M, raiz, lienzo, $, ap, cv = {}, actual = null, carta = null, dorada = null, t = 0, corre = 0, baja = null, juego = null;
 
 /* ---------- Preparación ----------

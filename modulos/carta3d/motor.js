@@ -10,12 +10,21 @@ export { T };
    cuando un escalón no entra vuelve al anterior y se queda ahí. Si ni con el piso
    alcanza, esa pantalla pasa a las imágenes fijas. Se recuerda en el dispositivo,
    fuera de la partida, y cada día vuelve a probar, para que una lentitud pasajera
-   no deje marca. */
+   no deje marca.
+   Al que le sobra, en cambio, se le sube la resolución por encima de la de siempre
+   (`extra`), de a un escalón: si con el nuevo pierde cuadros, vuelve al anterior y
+   ese día no insiste. */
 const CLAVE = 'mitos-equipo', AQUI = location.pathname.split('/').pop() || 'index.html';
 // nunca menos que poco más de medio punto por punto de pantalla: por debajo se ven los cuadraditos
 export const piso = () => Math.max(.45, .55 / Math.min(2, devicePixelRatio || 1));
-export const EQUIPO = { calidad: 1, liviano: false, plano: false, techo: 1, cambios: 0 };
-let tope = 0, paginas = {}; try { tope = +sessionStorage.getItem(CLAVE) || 0; } catch { /* sin memoria */ }
+export const EQUIPO = { calidad: 1, liviano: false, plano: false, techo: 1, cambios: 0, extra: 1, techoAlto: 9 };
+// hasta dónde vale la pena subir: dos puntos por punto en una pantalla común, los propios en una fina, y nunca más de 6 millones
+function extraMaximo() {
+  if ((navigator.deviceMemory ?? 8) <= 4) return 1;
+  const d = devicePixelRatio || 1, p = Math.min(d, 2), alto = d < 1.5 ? 2 : Math.min(3, Math.max(2.5, d));
+  return Math.max(1, Math.min(alto / p, Math.sqrt(6e6 / (innerWidth * innerHeight)) / p, EQUIPO.techoAlto));
+}
+let tope = 0, paginas = {}, altas = {}; try { tope = +sessionStorage.getItem(CLAVE) || 0; } catch { /* sin memoria */ }
 const hoy = () => new Date().toLocaleDateString('sv');
 try {
   const g = JSON.parse(localStorage.getItem(CLAVE)) ?? {}, mismo = g.dia === hoy();
@@ -26,17 +35,20 @@ try {
     // al que ayer le sobraba en modo liviano se le prueba el completo
     if (mismo || !(a?.calidad > .97)) Object.assign(EQUIPO, { liviano: true, calidad: Math.max(piso(), a?.calidad ?? .7), techo: a?.techo ?? 1, plano: !!a?.plano });
   } else if (g.calidad < 1) EQUIPO.calidad = Math.min(1, Math.max(.45, mismo ? g.calidad : g.calidad / .82));
+  if (!g.fijo && !EQUIPO.liviano && EQUIPO.calidad === 1 && g.altas) { altas = g.altas; if (!mismo) for (const x of Object.values(altas)) x.techoAlto = 9; Object.assign(EQUIPO, altas[AQUI]); EQUIPO.extra = Math.min(EQUIPO.extra, extraMaximo()); }
 } catch { /* sin memoria: arranca completo */ }
 const marca = () => document.documentElement.classList.toggle('equipo-lento', EQUIPO.liviano); marca();
 function recuerda() {
-  const { calidad, liviano, techo, plano } = EQUIPO; EQUIPO.cambios++; marca(); if (liviano) paginas[AQUI] = { calidad, techo, plano };
-  try { localStorage.setItem(CLAVE, JSON.stringify({ liviano, calidad, dia: hoy(), paginas })); } catch { /* sigue sin recordar */ }
+  if (EQUIPO.liviano) EQUIPO.extra = 1;
+  const { calidad, liviano, techo, plano, extra, techoAlto, base } = EQUIPO; EQUIPO.cambios++; marca(); if (liviano) paginas[AQUI] = { calidad, techo, plano }; else altas[AQUI] = { extra, techoAlto, base };
+  try { localStorage.setItem(CLAVE, JSON.stringify({ liviano, calidad, dia: hoy(), paginas, altas: liviano ? undefined : altas })); } catch { /* sigue sin recordar */ }
 }
 
 /* Decide en qué cuadros se dibuja y mide si el equipo llega. Lo usan los dos
    bucles: el de las escenas vivas y el de la apertura de cartas. */
 export class Ritmo {
-  constructor() { this.n = 0; this.firme = false; this.reinicia(); }
+  // `quieta` dice si es buen momento para subir: cambiar la resolución en medio de una animación se nota
+  constructor(quieta = () => true) { this.quieta = quieta; this.bien = 0; this.n = 0; this.firme = false; this.reinicia(); }
   reinicia() { this.antes = 0; this.d = []; this.suma = 0; this.salta = 4; }
   // milisegundos desde el dibujo anterior, o -1 si este cuadro no se dibuja
   toca(ms, activa = true) {
@@ -52,6 +64,7 @@ export class Ritmo {
   }
   decide(falta) {
     const E = EQUIPO, p = this.prueba; if (E.fijo) return; if (E.liviano) { this.busca(falta); return; }
+    if (!p && this.alta(falta)) return;
     this.prueba = null; if (falta <= Math.max(1.14, tope)) return;
     // hay teléfonos que con poca batería se clavan en 30 cuadros: si bajar dos veces no cambia nada, se devuelve la calidad
     if (p && falta > p.falta * .92) {
@@ -61,6 +74,15 @@ export class Ritmo {
     const k = Math.min(.88, Math.max(.5, 1 / Math.sqrt(falta))), antes = E.calidad;
     if (falta > 2.4 || antes * k < .55) { E.liviano = true; E.calidad = Math.min(antes, .7); recuerda(); }
     else { E.calidad *= k; E.cambios++; this.prueba = { falta, calidad: antes, n: 1 }; }
+  }
+  // le sobra: un escalón más de resolución. Se compara con lo que tardaba antes, así una pantalla de 120 cuadros no baja a 60
+  alta(falta) {
+    const E = EQUIPO; if (this.ideal > 20) return false; const m = falta * this.ideal;
+    if (E.extra > 1 && (falta > 1.14 || m > E.base * 1.2)) { E.extra = E.techoAlto = Math.max(1, E.extra / 1.25); this.bien = 0; recuerda(); return true; }
+    if (falta > 1.14 || E.calidad < 1) { this.bien = 0; return false; }
+    E.base = Math.min(E.base ?? m, m); const hasta = extraMaximo();
+    if (hasta - E.extra > .04 && this.quieta() && ++this.bien > 1) { this.bien = 0; E.extra = Math.min(hasta, E.extra * 1.25); recuerda(); }
+    return true;
   }
   // modo liviano: la resolución más alta con la que se mantienen los 30 cuadros
   busca(falta) {
@@ -83,7 +105,7 @@ float hash(vec2 p){p=fract(p*vec2(123.34,456.21));p+=dot(p,p+45.32);return fract
 `;
 
 const cargador = new T.TextureLoader(), RAIZ = new URL('../../', import.meta.url).href;
-export function textura(ruta, { rep = false, mips = true, aniso = EQUIPO.liviano ? 2 : 4 } = {}) {
+export function textura(ruta, { rep = false, mips = true, aniso = EQUIPO.liviano ? 2 : 8 } = {}) {
   return cargador.loadAsync(RAIZ + ruta).then(t => {
     t.colorSpace = T.NoColorSpace;
     if (rep) t.wrapS = t.wrapT = T.RepeatWrapping;
@@ -94,11 +116,16 @@ export function textura(ruta, { rep = false, mips = true, aniso = EQUIPO.liviano
 }
 
 // Las capas viajan en una sola imagen gris: arriba el recorte, abajo la profundidad. Acá pasan a los canales rojo y verde.
+// En el azul va el recorte ensanchado: lejos del personaje, el fondo es la ilustración original y se puede mostrar con todo su detalle.
 export async function texturaCapas(ruta) {
   const im = await new T.ImageLoader().loadAsync(RAIZ + ruta), w = im.width, h = im.height / 2;
   const canal = (y, color) => { const c = document.createElement('canvas'); c.width = w; c.height = h; const x = c.getContext('2d'); x.drawImage(im, 0, y, w, h, 0, 0, w, h); x.globalCompositeOperation = 'multiply'; x.fillStyle = color; x.fillRect(0, 0, w, h); return c; };
   const c = canal(0, '#f00'), x = c.getContext('2d'); x.globalCompositeOperation = 'lighter'; x.drawImage(canal(h, '#0f0'), 0, 0);
-  const t = new T.CanvasTexture(c); t.colorSpace = T.NoColorSpace; t.minFilter = T.LinearMipmapLinearFilter; t.anisotropy = 4; return t;
+  const chico = (q) => { const c = document.createElement('canvas'); c.width = w / q; c.height = h / q; const x = c.getContext('2d'); x.globalCompositeOperation = 'lighter'; return [c, x]; };
+  const [a, xa] = chico(4), [b, xb] = chico(4); for (let i = 0; i < 12; i++) xa.drawImage(im, 0, 0, w, h, 0, 0, a.width, a.height);
+  for (const r of [2, 4]) for (let i = 0; i < 12; i++) xb.drawImage(a, Math.cos(i * Math.PI / 6) * r, Math.sin(i * Math.PI / 6) * r);
+  xb.globalCompositeOperation = 'multiply'; xb.fillStyle = '#00f'; xb.fillRect(0, 0, b.width, b.height); x.drawImage(b, 0, 0, w, h);
+  const t = new T.CanvasTexture(c); t.colorSpace = T.NoColorSpace; t.minFilter = T.LinearMipmapLinearFilter; t.anisotropy = EQUIPO.liviano ? 2 : 8; return t;
 }
 
 const VERT_PLENO = `varying vec2 vUv;void main(){vUv=uv;gl_Position=vec4(position.xy,0.,1.);}`;
@@ -161,7 +188,7 @@ export class Motor {
   }
   medida(w, h, dpr) {
     this.w = w; this.h = h;
-    const L = this.liviano, p = Math.min(dpr, 2) * EQUIPO.calidad; this.cambios = EQUIPO.cambios;
+    const L = this.liviano, p = Math.min(dpr, 2) * EQUIPO.calidad * EQUIPO.extra; this.cambios = EQUIPO.cambios;
     // en modo liviano la escena se achica pero el lienzo no: el último paso la agranda con cuidado
     this.r.setPixelRatio(L ? Math.max(p, Math.min(dpr, 1.25)) : p); this.r.setSize(w, h, false);
     const W = Math.round(w * p), H = Math.round(h * p);
@@ -177,7 +204,8 @@ export class Motor {
     this.rt = new T.WebGLRenderTarget(W, H, { ...op, depthBuffer: true, samples: bordes });
     if (L) this.rtF = new T.WebGLRenderTarget(2, 2, { ...op, depthBuffer: true });
     this.niveles = [];
-    let a = L ? W >> 1 : W, b = L ? H >> 1 : H;
+    // el brillo se calcula siempre del mismo tamaño: si no, al subir la resolución se achicaría
+    let a = L ? W >> 1 : Math.round(W / EQUIPO.extra), b = L ? H >> 1 : Math.round(H / EQUIPO.extra);
     for (let i = 0; i < (L ? 5 : 6); i++) { a = Math.max(2, a >> 1); b = Math.max(2, b >> 1); this.niveles.push({ a: new T.WebGLRenderTarget(a, b, op), b: new T.WebGLRenderTarget(a, b, op) }); }
     this.cam.aspect = w / h;
     this.vertical = w / h < .9;
