@@ -64,7 +64,8 @@ const ARCHIVOS = [
   "modulos/carta3d/mundos.js",
   "modulos/carta3d/cuadro.js",
   "modulos/carta3d/formas.js",
-  "modulos/carta3d/portada.js"
+  "modulos/carta3d/portada.js",
+  "modulos/carta3d/cielo.js"
 ];
 
 // Ilustraciones de personaje. Van una por una y no por carpeta: el service

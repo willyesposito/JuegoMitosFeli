@@ -6,6 +6,7 @@
    pedirNombre({...})              ventana para escribir    → Promise<string|null>
    hojaCapitulo(hoja, {...})       la hoja del capítulo que se acaba de encender
    fichaCatalogo({...})            un botón de la fila para elegir qué jugar
+   llenarCatalogo(fila, fichas)    pone los botones y deja a la vista el elegido
    Reemplazan a alert, confirm y prompt, que muestran la ventana del navegador. */
 
 /* En el HTML un ícono se escribe <i data-icono="volver"></i> y acá se dibuja. */
@@ -104,4 +105,11 @@ function fichaCatalogo({ nombre, personaje, dibujo, activa, hecha, alElegir }) {
   if (hecha) boton.setAttribute("aria-label", `${nombre}, completo`);
   boton.addEventListener("click", alElegir);
   return boton;
+}
+
+function llenarCatalogo(fila, fichas) {
+  const antes = [...fila.children].findIndex(f => f.classList.contains("activo"));
+  fila.replaceChildren(...fichas);
+  const i = fichas.findIndex(f => f.classList.contains("activo"));
+  if (i !== -1 && i !== antes) fila.scrollTo({ left: fichas[i].offsetLeft - (fila.clientWidth - fichas[i].offsetWidth) / 2, behavior: antes === -1 ? "auto" : "smooth" });
 }
