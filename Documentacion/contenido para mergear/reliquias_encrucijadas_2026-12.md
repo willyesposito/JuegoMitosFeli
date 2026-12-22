@@ -333,13 +333,13 @@ Quedaron afuera el pilar djed de Osiris (no se encontró una fuente sólida para
 - Nota de suavizado: Se omite que la piedra roja se asociaba a la sangre de Isis.
 - Dudas: El conjuro no se leyó en una traducción completa, solo por estas fuentes secundarias.
 
-### El anillo de Rama, de Hanuman (`anillo_rama`)
+### El anillo de Rama, de Rama (`anillo_rama`)
 
 - Se gana con: `puente:dia5`
 - Fuente: Ramayana, trad. Griffith, libro 4 canto 44 y libro 5 cantos 36 y 38.
 - Enlace: https://www.gutenberg.org/ebooks/24869
 - Nota de suavizado: El recuerdo que Sita cuenta (el cuervo) solo se menciona.
-- Dudas: El nombre en el sello del dibujo está en escritura devanagari actual: es decisión artística.
+- Dudas: El nombre en el sello del dibujo está en escritura devanagari actual: es decisión artística. El capítulo va en la carta de Rama porque Hanuman pasó a bronce y ya tiene tres.
 
 ### El Sudarshana, de Vishnu (`disco_vishnu`)
 

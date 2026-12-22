@@ -357,7 +357,7 @@
     "id": "anillo_rama",
     "nombre": "El anillo de Rama",
     "que": "El anillo que cruzó el mar",
-    "personaje": "hanuman",
+    "personaje": "rama",
     "condicion": "puente:dia5",
     "enigma": "Es chiquito y tiene un nombre grabado. Cruzó un océano para decir una sola cosa: podés confiar.",
     "estado": "borrador",
