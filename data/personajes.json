@@ -1226,7 +1226,7 @@
     },
     "colorCarta": "#B25E7E",
     "icono": "gato",
-    "tier": "plateado",
+    "tier": "dorado",
     "capitulos": [
       {
         "id": "base",
@@ -1315,7 +1315,7 @@
     },
     "colorCarta": "#3D8FA8",
     "icono": "arcoiris",
-    "tier": "normal",
+    "tier": "plateado",
     "capitulos": [
       {
         "id": "base",
@@ -1693,7 +1693,7 @@
     },
     "colorCarta": "#5C4A7A",
     "icono": "pavorreal",
-    "tier": "plateado",
+    "tier": "dorado",
     "capitulos": [
       {
         "id": "base",
@@ -2274,7 +2274,7 @@
     },
     "colorCarta": "#D4A017",
     "icono": "sol",
-    "tier": "plateado",
+    "tier": "dorado",
     "capitulos": [
       {
         "id": "base",
@@ -3510,7 +3510,7 @@
     },
     "colorCarta": "#6B4A2E",
     "icono": "lanza",
-    "tier": "normal",
+    "tier": "plateado",
     "capitulos": [
       {
         "id": "base",
@@ -3590,7 +3590,7 @@
     },
     "colorCarta": "#B58A2A",
     "icono": "vellocino",
-    "tier": "dorado",
+    "tier": "plateado",
     "capitulos": [
       {
         "id": "base",
@@ -4585,7 +4585,7 @@
     },
     "colorCarta": "#4A6B4A",
     "icono": "serpientes",
-    "tier": "normal",
+    "tier": "plateado",
     "capitulos": [
       {
         "id": "base",
@@ -5173,7 +5173,7 @@
     },
     "colorCarta": "#5C6B3D",
     "icono": "dragon",
-    "tier": "normal",
+    "tier": "dorado",
     "capitulos": [
       {
         "id": "base",
@@ -5406,7 +5406,7 @@
     },
     "colorCarta": "#4A5045",
     "icono": "fenrir",
-    "tier": "normal",
+    "tier": "plateado",
     "capitulos": [
       {
         "id": "base",
@@ -5751,7 +5751,7 @@
     },
     "colorCarta": "#8C4A3D",
     "icono": "padre_hombros",
-    "tier": "plateado",
+    "tier": "dorado",
     "capitulos": [
       {
         "id": "base",
@@ -6159,7 +6159,7 @@
     },
     "colorCarta": "#A64B2E",
     "icono": "loba_capitolina",
-    "tier": "plateado",
+    "tier": "dorado",
     "capitulos": [
       {
         "id": "base",
@@ -7911,7 +7911,7 @@
     "colorCarta": "#4A3B2A",
     "icono": "llave_acertijo",
     "imagen": "imagenes/anubis.jpg",
-    "tier": "normal",
+    "tier": "plateado",
     "capitulos": [
       {
         "id": "base",
@@ -8186,7 +8186,7 @@
     "colorCarta": "#A84850",
     "icono": "espejo",
     "imagen": "imagenes/hathor.jpg",
-    "tier": "normal",
+    "tier": "plateado",
     "capitulos": [
       {
         "id": "base",
@@ -8751,7 +8751,7 @@
     },
     "colorCarta": "#C0571F",
     "icono": "padre_hombros",
-    "tier": "normal",
+    "tier": "plateado",
     "capitulos": [
       {
         "id": "base",
@@ -8840,7 +8840,7 @@
     },
     "colorCarta": "#D0662B",
     "icono": "llave_acertijo",
-    "tier": "plateado",
+    "tier": "dorado",
     "capitulos": [
       {
         "id": "base",
@@ -8937,7 +8937,7 @@
     },
     "colorCarta": "#B8445F",
     "icono": "flor_narciso",
-    "tier": "normal",
+    "tier": "plateado",
     "capitulos": [
       {
         "id": "base",
@@ -9018,7 +9018,7 @@
     },
     "colorCarta": "#5C7FA8",
     "icono": "ondas_sonido",
-    "tier": "normal",
+    "tier": "plateado",
     "capitulos": [
       {
         "id": "base",
@@ -9091,7 +9091,7 @@
     },
     "colorCarta": "#B0713A",
     "icono": "yggdrasil",
-    "tier": "normal",
+    "tier": "plateado",
     "capitulos": [
       {
         "id": "base",
@@ -9172,7 +9172,7 @@
     },
     "colorCarta": "#A8342C",
     "icono": "leon",
-    "tier": "plateado",
+    "tier": "dorado",
     "capitulos": [
       {
         "id": "base",
@@ -9552,7 +9552,7 @@
     },
     "colorCarta": "#1E7FA0",
     "icono": "rayo",
-    "tier": "plateado",
+    "tier": "dorado",
     "capitulos": [
       {
         "id": "base",
@@ -10103,7 +10103,7 @@
     },
     "colorCarta": "#7C4A72",
     "icono": "vision",
-    "tier": "dorado",
+    "tier": "plateado",
     "capitulos": [
       {
         "id": "base",
@@ -10192,7 +10192,7 @@
     },
     "colorCarta": "#8A3B5C",
     "icono": "lanza",
-    "tier": "plateado",
+    "tier": "normal",
     "capitulos": [
       {
         "id": "base",

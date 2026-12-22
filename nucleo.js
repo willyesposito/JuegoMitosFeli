@@ -629,6 +629,17 @@ function sacarDeLosSobres(id) {
 function ordenarSobres() {
   const s = estado.sobres;
   for (const id of new Set([...Object.keys(s.telar), ...s.mesa.map(c => c.id)])) if (!porId(id) || estaDesbloqueada(id)) sacarDeLosSobres(id);
+  // una carta que pasó de oro a plata teje menos hilos: sobran los de más y siempre queda el último
+  for (const id of new Set([...Object.keys(s.telar), ...s.mesa.filter(esHilo).map(c => c.id)])) {
+    const total = hilosDe(porId(id));
+    if (!total) continue;
+    const suyos = s.mesa.filter(c => c.id === id);
+    if (hilosGanados(id) < total && hilosGanados(id) + suyos.length <= total && suyos.every(c => c.paso < total)) continue;
+    const ganados = Math.min(hilosGanados(id), total - 1);
+    if (id in s.telar) s.telar[id] = ganados;
+    suyos.slice(0, total - ganados).forEach((c, i) => c.paso = ganados + i);
+    s.mesa = s.mesa.filter(c => c.id !== id || suyos.indexOf(c) < total - ganados);
+  }
   // una carta que pasó a bronce ya no se teje: si tenía hilos, queda cerrada en la mesa
   for (const id of new Set([...Object.keys(s.telar), ...s.mesa.filter(esHilo).map(c => c.id)])) {
     if (hilosDe(porId(id))) continue;

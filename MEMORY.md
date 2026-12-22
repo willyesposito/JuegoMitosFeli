@@ -31,7 +31,7 @@
 
 ## 2. Reglas de negocio aprendidas
 
-* **El tier se asigna por alcance del ciclo mítico, no solo por peso narrativo.** Caso testigo: Perseo pasó a dorado porque su ciclo cubre 4 de las 10 constelaciones planificadas.
+* **El tier se asigna por la importancia del personaje en su mitología** (Willy, 2026-12-22): dorados son los dioses que la gobiernan y sus héroes o fundadores máximos, sin mirar cuántos capítulos hay escritos (se completan después). Reemplaza la regla anterior de "alcance del ciclo mítico". Jasón y la Sibila de Cumas quedaron en plateado por decisión suya.
 * **Los pares del Espejo se definen por el texto ya escrito, no por la equivalencia clásica.** Zeus↔Thor y Atenea↔Odín (no Zeus↔Odín), porque las fichas existentes ya sostienen esos pares palabra por palabra. Prometeo↔Tyr por encima de Ares↔Tyr: gana el arquetipo del sacrificio sobre el match superficial de dios de la guerra.
 * **Arquitectura de todo capítulo:** un Enfoque con nombre (encuadre cognitivo), una Historia suavizada (cortada antes del contenido gráfico) y un "¿Por qué?" que explica la relevancia antropológica o de pensamiento sistémico.
 * **Restricciones de diseño de exigencia:** sin penalizaciones de corte duro por error; sin timers ni presión de velocidad motriz fina; el desafío intelectual alto es apropiado y no hay que bajarlo; sin rachas ni recordatorios por obligación.
