@@ -6,7 +6,7 @@
  * localStorage con un perfil de prueba (nada de datos reales — es un
  * personaje inventado, "Jugadora", con progreso sintético) y saca capturas
  * de pantalla de las pantallas principales: hub (con progreso y vacío),
- * colección (grilla, lista, mobile y desktop), las tres caras de una carta
+ * colección (grilla, cartas chicas, mobile y desktop), las tres caras de una carta
  * abierta, y los módulos (Oráculo, Cielo, Mapa, Ordená el Mito, Espejo).
  *
  * Para qué sirve: cualquier revisión visual futura arranca viendo estas
@@ -117,13 +117,21 @@ async function sembrarPerfil(page, base, estado) {
   await page.evaluate(e => localStorage.setItem("feli-mitos-v2", JSON.stringify(e)), estado);
 }
 
+// El juego apaga el 3D en los dispositivos lentos. Acá se lo pide igual.
+function permitir3D() {
+  const original = HTMLCanvasElement.prototype.getContext;
+  HTMLCanvasElement.prototype.getContext = function (tipo, opciones) {
+    return original.call(this, tipo, opciones && { ...opciones, failIfMajorPerformanceCaveat: false });
+  };
+}
+
 async function capturar(page, base, url, nombreArchivo, accionExtra) {
   await page.goto(base + url);
-  await page.waitForTimeout(1000);
+  await page.waitForTimeout(accionExtra ? 2000 : 6000);
   if (accionExtra) {
     try { await accionExtra(page); } catch (e) { console.log(`  (acción extra falló en ${nombreArchivo}: ${e.message})`); }
   }
-  await page.waitForTimeout(500);
+  await page.waitForTimeout(accionExtra ? 3500 : 0);
   await page.screenshot({ path: path.join(SALIDA, nombreArchivo + ".png") });
   console.log(`  ✓ ${nombreArchivo}.png`);
 }
@@ -136,11 +144,13 @@ async function main() {
   const puerto = servidor.address().port;
   const base = `http://127.0.0.1:${puerto}/`;
 
-  const browser = await chromium.launch();
+  // Sin placa de video, el navegador dibuja el 3D por software: anda, pero lento.
+  const browser = await chromium.launch({ args: ["--use-angle=swiftshader", "--enable-unsafe-swiftshader", "--ignore-gpu-blocklist"] });
 
   try {
     // ---- Vista mobile (390×844, la que más importa: mobile-first) ----
     const ctxMobile = await browser.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 2 });
+    await ctxMobile.addInitScript(permitir3D);
     const mobile = await ctxMobile.newPage();
     await mobile.goto(base + "index.html");
 
@@ -163,12 +173,12 @@ async function main() {
     });
     await capturar(mobile, base, "coleccion.html", "05-carta-capitulos", async p => {
       await p.locator(".carta").first().click(); await p.waitForTimeout(400);
-      await p.locator('[data-cara="dorso"]').click(); await p.waitForTimeout(300);
       await p.locator('[data-cara="capitulos"]').click();
     });
-    await capturar(mobile, base, "coleccion.html", "06-coleccion-lista", async p => {
-      await p.locator("#trigger-vista").click(); await p.waitForTimeout(200);
+    await capturar(mobile, base, "coleccion.html", "06-coleccion-chicas", async p => {
+      await p.locator("#boton-orden").click(); await p.waitForTimeout(200);
       await p.locator('[data-vista="lista"]').click();
+      await p.locator("#modal-orden [data-cerrar]").click();
     });
     await capturar(mobile, base, "oraculo.html", "07-oraculo");
     await capturar(mobile, base, "cielo.html", "08-cielo");
@@ -183,6 +193,7 @@ async function main() {
     // ---- Vista desktop, solo colección (para chequear el grid ancho) ----
     console.log("Capturando pantallas desktop...");
     const ctxDesktop = await browser.newContext({ viewport: { width: 1280, height: 800 } });
+    await ctxDesktop.addInitScript(permitir3D);
     const desktop = await ctxDesktop.newPage();
     await sembrarPerfil(desktop, base, perfilVar);
     await capturar(desktop, base, "coleccion.html", "14-coleccion-desktop");

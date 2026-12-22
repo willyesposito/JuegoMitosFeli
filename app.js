@@ -400,7 +400,7 @@ function cartaLeida(p) {
 }
 
 /* El arcoíris es el último escalón de la carta: pide la historia completa Y
-   leída. Leer lo ganado hasta el momento deja la marca 📖 y abre la galería de
+   leída. Leer lo ganado hasta el momento deja la marca de leída y abre la galería de
    obras, pero el arcoíris recién llega cuando no queda ningún capítulo por
    descubrir ni por leer (decisión de Willy, 2026-12-21). */
 function cartaArcoiris(p) {
