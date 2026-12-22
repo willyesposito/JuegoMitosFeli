@@ -201,3 +201,16 @@ export class Carta extends T.Group {
     this.inversa ??= new T.Matrix4; this.inversa.copy(this.matrixWorld).invert();
   }
 }
+
+/* Una carta sin abrir: solo el dorso, sin nada del personaje, así no hace falta
+   cargarlo (ni se puede espiar quién es). `uOroK` la enciende. */
+export class Cerrada extends T.Group {
+  static async crea() { return new Cerrada(await una(`${C3D}comun/dorso.webp`)); }
+  constructor(dorso) {
+    super(); const u = this.u = { uN: G.uN, uT: G.uT, uLuz: G.uLuz, uLuzDir: G.uLuzDir, uLuzK: G.uLuzK, uCamL: { value: new T.Vector3(0, 0, -8) }, uTinte: { value: new T.Vector3(...METAL.oro) }, uTinte2: { value: new T.Vector3(...METAL.oro) }, uCol: { value: new T.Color('#33276e') }, uFuego: { value: new T.Color(1.6, .55, .14) }, uQuema: { value: 1 }, uTraza: { value: 1.1 }, uFundido: { value: 0 }, uConv: { value: 0 }, uGris: { value: 0 }, uVelo: { value: 0 }, uVeloC: { value: new T.Vector3 }, uArco: { value: 0 }, uBrillo: { value: 0 }, uLuzG: { value: 1 }, uCorte: { value: -99 }, uMojado: { value: 0 }, uOro: { value: 1 }, tMarco: { value: dorso } };
+    const forma = formaRedonda(AN, AL, RC), dos = { transparent: true, blending: T.NoBlending };
+    const cara = new T.Mesh(new T.ShapeGeometry(forma, 10), new T.ShaderMaterial({ vertexShader: V_CARTA, fragmentShader: F_DORSO, uniforms: u, side: T.BackSide, ...dos })), canto = new T.Mesh(new T.ExtrudeGeometry(forma, { depth: .044, bevelEnabled: false, curveSegments: 10 }), [new T.MeshBasicMaterial({ visible: false }), new T.ShaderMaterial({ vertexShader: V_CANTO, fragmentShader: F_CANTO, uniforms: u, ...dos })]);
+    cara.position.z = canto.position.z = -.022; for (const m of [cara, canto]) { m.renderOrder = 10; this.add(m); } this._v = new T.Vector3;
+  }
+  prepara(cam) { this.updateWorldMatrix(true, true); this.u.uCamL.value.copy(this.worldToLocal(this._v.copy(cam.position))); }
+}

@@ -29,7 +29,7 @@ ANCHO, ALTO = 768, 1024
 # Partes que el recorte automático deja afuera y se recuperan por profundidad:
 # (x0, x1, y0, y1, profundidad mínima), en fracciones de la imagen.
 ZONAS = {
-    "thor": (0, 0.19, 0.50, 0.67, 0.30),
+    "thor": [(0.40, 0.56, 0.11, 0.24, 0.35), (0.47, 0.85, 0.50, 0.70, 0.45)],
     "poseidon": (0.68, 1, 0.30, 0.76, 0.22),
     "cronos": (0.30, 0.70, 0.42, 0.88, 0.30),
     "casiopea": (0.03, 0.82, 0.20, 0.90, 0.20),
@@ -37,7 +37,27 @@ ZONAS = {
     "isis": (0, 1, 0.18, 0.62, 0.60),
     "thot": (0.54, 0.90, 0.48, 0.72, 0.55),
     "maat": (0.03, 0.97, 0.04, 0.62, 0.45),
+    "apolo": (0.02, 0.64, 0.68, 0.875, 0.41),
+    "eros": (0, 0.90, 0.05, 0.42, 0.24),
+    "helios": (0.30, 1, 0.42, 0.76, 0.25),
+    "medusa": (0.46, 0.64, 0.10, 0.32, 0.30),
+    "odiseo": (0.20, 0.42, 0, 0.80, 0.38),
 }
+
+# Al revés: cosas lejanas que el recorte mete en la figura y tienen que quedar en el fondo.
+# (x0, x1, y0, y1, profundidad máxima que se quita)
+FUERA = {
+    "quiron": (0.03, 0.23, 0.22, 0.42, 0.30),
+    "selene": (0.24, 0.77, 0.05, 0.43, 0.36),
+}
+
+
+def quitar_zona(m, d, zona):
+    x0, x1, y0, y1, maximo = zona
+    z = np.zeros((ALTO, ANCHO), np.float32)
+    z[int(y0 * ALTO):int(y1 * ALTO), int(x0 * ANCHO):int(x1 * ANCHO)] = 1
+    z = cv2.GaussianBlur(z, (0, 0), 4)
+    return (m * (1 - z * np.clip((maximo - d) / 0.06, 0, 1))).astype(np.float32)
 
 
 def abrir_modelo(ruta):
@@ -99,7 +119,11 @@ def main():
         rgb = cv2.cvtColor(im, cv2.COLOR_BGR2RGB).astype(np.float32) / 255
         m, d = recorte(recortador, rgb), profundidad(medidor, rgb)
         if pid in ZONAS:
-            m = sumar_zona(m, d, ZONAS[pid])
+            zonas = ZONAS[pid] if isinstance(ZONAS[pid], list) else [ZONAS[pid]]
+            for zona in zonas:
+                m = sumar_zona(m, d, zona)
+        if pid in FUERA:
+            m = quitar_zona(m, d, FUERA[pid])
         fondo = cv2.resize(fondo_sin_personaje(im, m), (576, 768), interpolation=cv2.INTER_AREA)
         capas = cv2.cvtColor((np.vstack([m, d]) * 255).astype(np.uint8), cv2.COLOR_GRAY2BGR)
         cv2.imwrite(str(SALIDA / f"{pid}-fondo.webp"), fondo, [cv2.IMWRITE_WEBP_QUALITY, 74])

@@ -5,6 +5,9 @@ const VERSION = "feli-mitos-v3.14.0";
 const ARCHIVOS = [
   "./",
   "index.html",
+  "tema.css",
+  "pantalla.js",
+  "icono.svg",
   "hub.css",
   "hub.js",
   "coleccion.html",
@@ -40,6 +43,11 @@ const ARCHIVOS = [
   "modulos/espejo.css",
   "modulos/espejo.js",
   "data/espejos.json",
+  "fonts/alegreya-400.woff2",
+  "fonts/alegreya-400-italic.woff2",
+  "fonts/alegreya-700.woff2",
+  "fonts/alegreya-sans-500.woff2",
+  "fonts/alegreya-sans-800.woff2",
   "fonts/cinzel-700.woff2",
   "fonts/cinzel-800.woff2",
   "lib/gsap.min.js",
@@ -56,7 +64,10 @@ const ARCHIVOS = [
   "modulos/carta3d/mundos.js",
   "modulos/carta3d/cuadro.js",
   "modulos/carta3d/formas.js",
-  "modulos/carta3d/portada.js"
+  "modulos/carta3d/portada.js",
+  "modulos/carta3d/cielo.js",
+  "modulos/carta3d/mapa.js",
+  "modulos/carta3d/oraculo.js"
 ];
 
 // Ilustraciones de personaje. Van una por una y no por carpeta: el service
@@ -274,6 +285,8 @@ const IMAGENES = [
   "imagenes/mini/hathor.jpg",
   "imagenes/mini/maat.jpg",
   "imagenes/carta3d/comun/dorso.webp",
+  "imagenes/pantallas/dorso.webp",
+  "imagenes/pantallas/oraculo.webp",
   "imagenes/carta3d/comun/humo.jpg",
   "imagenes/carta3d/comun/marco-griega.webp",
   "imagenes/carta3d/comun/marco-nordica.webp",

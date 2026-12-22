@@ -4,8 +4,8 @@
    forma cómoda de scrollear una fila sin barra, así que las flechas hacen
    accesibles los chips que quedan fuera de la vista a la derecha o a la
    izquierda. Autocontenido y genérico: no sabe nada del contenido de los
-   chips, solo scrollea el contenedor que le pasan. La piel (colores) la
-   pone cada módulo en su CSS via las clases .deslizador-*. */
+   chips, solo scrollea el contenedor que le pasan. El
+   aspecto está en tema.css (.deslizador-*). */
 
 function montarDeslizador(catalogo) {
   if (!catalogo || catalogo.dataset.deslizador) return;
@@ -15,8 +15,8 @@ function montarDeslizador(catalogo) {
   marco.className = "deslizador";
   catalogo.parentNode.insertBefore(marco, catalogo);
 
-  const prev = crearFlecha("deslizador-prev", "‹", "Ver anteriores");
-  const next = crearFlecha("deslizador-next", "›", "Ver siguientes");
+  const prev = crearFlecha("deslizador-prev", "volver", "Ver anteriores");
+  const next = crearFlecha("deslizador-next", "seguir", "Ver siguientes");
 
   marco.appendChild(prev);
   marco.appendChild(catalogo);
@@ -44,11 +44,11 @@ function montarDeslizador(catalogo) {
   requestAnimationFrame(actualizar);
 }
 
-function crearFlecha(clase, glifo, etiqueta) {
+function crearFlecha(clase, icono, etiqueta) {
   const b = document.createElement("button");
   b.type = "button";
-  b.className = "deslizador-flecha " + clase + " oculto-flecha";
+  b.className = "moneda deslizador-flecha " + clase + " oculto-flecha";
   b.setAttribute("aria-label", etiqueta);
-  b.textContent = glifo;
+  b.innerHTML = iconoUI(icono);
   return b;
 }
