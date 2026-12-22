@@ -762,11 +762,21 @@ function aventuraHecha({ modulo, id }) {
 
 const CARTAS_PARA_ENCRUCIJADA = 8; // con menos puede no alcanzar para armar la mano
 
+/* "modulo:id": lo que hay que haber jugado para ganar una reliquia. En los
+   minijuegos cuenta la parte jugada aunque después se haya vuelto a empezar, y
+   "final" quiere decir que se jugaron todas. */
+function condicionCumplida(condicion) {
+  const [modulo, id] = condicion.split(":");
+  if (!AVENTURAS[modulo]) return aventuraHecha({ modulo, id });
+  const jugadas = [...(estado[modulo]?.pagados || []), ...(estado[modulo]?.completos || [])];
+  return jugadas.includes(id) || jugadas.includes("final");
+}
+
 function aventuraDisponible(a) {
   if (!a.heroes.every(estaDesbloqueada)) return false;
   if (a.modulo === "espejo") return espejoAbierto(a.mundo);
   if (a.alguno) return estado.global.descubiertos.length >= CARTAS_PARA_ENCRUCIJADA && a.alguno.some(estaDesbloqueada);
-  if (a.pide) { const [modulo, id] = a.pide.split(":"); return aventuraHecha({ modulo, id }); }
+  if (a.pide) return condicionCumplida(a.pide);
   return true;
 }
 
