@@ -126,6 +126,7 @@ async function ceremonia(c) {
   render();
   vibrar([30, 50, 30]);
   const token = ++tokenSecuencia;
+  completarConstelacion(c); // se guarda ya: si sale en plena animación, es suyo
   setTimeout(() => { if (token === tokenSecuencia) sonar("fanfarria"); }, cielo3d ? 800 : 250);
   if (cielo3d) {
     cielo3d.dedo(null);
@@ -135,7 +136,6 @@ async function ceremonia(c) {
   if (token !== tokenSecuencia) return;
   sonar("sello");
   fase = "capitulo";
-  completarConstelacion(c);
   render();
 }
 

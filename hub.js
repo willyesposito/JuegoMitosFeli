@@ -68,6 +68,7 @@ async function progresoCielo() {
 async function progresoMapa() {
   try {
     const todos = await (await fetch("data/viajes.json")).json();
+    todos.forEach(v => { nombresViajes[v.id] = v.nombre; });
     const publicados = todos.filter(v => v.estado === "publicado" && estaDesbloqueada(v.personajeAsociado));
     const completados = (estado.mapa?.completados || []).filter(id => publicados.some(v => v.id === id)).length;
     return fraccion(completados, publicados.length, "por abrir");
@@ -407,6 +408,26 @@ function configurarOpciones() {
   document.getElementById("boton-perfiles-config").addEventListener("click", () => {
     modal.classList.add("oculto");
     abrirModalPerfiles();
+  });
+  document.getElementById("boton-guardar-copia").addEventListener("click", () => {
+    guardarCopia();
+    modal.classList.add("oculto");
+    avisar("La copia quedó en las descargas", "bajar");
+  });
+  const archivo = document.getElementById("archivo-copia");
+  document.getElementById("boton-recuperar-copia").addEventListener("click", () => archivo.click());
+  archivo.addEventListener("change", async () => {
+    const elegido = archivo.files[0];
+    archivo.value = "";
+    if (!elegido) return;
+    const copia = leerCopia(await elegido.text());
+    modal.classList.add("oculto");
+    if (!copia) { informar("Ese archivo no sirve", "No es una copia de Mundo de Mitos. La partida quedó como estaba."); return; }
+    const quienes = copia.perfiles.map(p => `${p.nombre} (${p.global.descubiertos.length} héroes)`).join(", ");
+    if (await preguntar({ titulo: "¿Recuperar esta copia?", texto: `Trae: ${quienes}. Reemplaza todo lo que hay ahora en este dispositivo.`, si: "Recuperar", no: "Cancelar", peligro: true })) {
+      recuperarCopia(copia);
+      location.reload();
+    }
   });
   document.getElementById("boton-mazo-curado").addEventListener("click", async () => {
     if (await preguntar({ titulo: "¿Cargar el mazo inicial?", texto: "Suma cartas ya elegidas a este perfil, sin pasar por el Oráculo.", si: "Cargar", no: "Cancelar" })) {

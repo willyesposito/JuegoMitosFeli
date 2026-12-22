@@ -323,6 +323,7 @@ async function ceremonia(v) {
   render();
   vibrar([30, 50, 30]);
   const token = ++tokenSecuencia;
+  completarViaje(v); // se guarda ya: si sale en plena animación, es suyo
   const fanfarria = () => { if (token === tokenSecuencia) sonar("fanfarria"); };
   if (mapa3d) {
     addEventListener("pointerdown", () => mapa3d && mapa3d.salta(), { once: true });
@@ -334,7 +335,6 @@ async function ceremonia(v) {
   if (token !== tokenSecuencia) return;
   sonar("sello");
   fase = "capitulo";
-  completarViaje(v);
   render();
 }
 

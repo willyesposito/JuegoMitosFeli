@@ -148,6 +148,7 @@ async function llegar() {
 }
 
 async function terminar() {
+  const encendidos = completarAventura("mictlan", "final"); // antes del final animado, para no perderlo
   $m("placa").classList.add("oculto");
   guia("Mictlantecuhtli los estaba esperando.");
   sonar("fanfarria");
@@ -157,7 +158,6 @@ async function terminar() {
     await mundo.final();
     removeEventListener("pointerdown", saltar);
   }
-  const encendidos = completarAventura("mictlan", "final");
   hojaCuento($m("hoja"), {
     previo: "El noveno lugar", ...datosMictlan.final, encendidos,
     botones: [{ texto: "Hacer el viaje otra vez", alTocar: () => { estado.mictlan.completos = ["final"]; guardarEstado(); empezarEtapa(0); } }]

@@ -656,11 +656,31 @@ function conTransicion(id, cambia) {
   }).finished.finally(() => [deDetalle(), deGrilla()].forEach(c => { if (c) c.style.viewTransitionName = ""; }));
 }
 
+/* El "atrás" del celular cierra la carta en vez de salir de la colección: al
+   abrirla desde la grilla se suma un paso al historial, y ese paso la cierra. */
 function abrirDetalleConTransicion(id) {
+  if (!history.state?.carta) history.pushState({ carta: true }, "");
   conTransicion(id, () => abrirDetalle(id));
 }
 
+function alVolverAtras() {
+  if (!document.getElementById("detalle").dataset.personajeId) return;
+  const encima = document.querySelector(".obras, .velo:not(.oculto):not(.ceremonia)");
+  if (encima || caraDetalle !== "frente" || document.body.classList.contains("c3d-abierto")) {
+    history.pushState({ carta: true }, "");
+    if (document.querySelector("dialog[open]") || document.body.classList.contains("c3d-abierto")) return;
+    if (encima?.classList.contains("obras")) encima.remove();
+    else if (encima) encima.classList.add("oculto");
+    else volverDeCara();
+  } else quitarDetalle();
+}
+
 function cerrarDetalle() {
+  if (history.state?.carta) history.back(); // alVolverAtras() la cierra
+  else quitarDetalle();
+}
+
+function quitarDetalle() {
   const detalle = document.getElementById("detalle"), id = detalle.dataset.personajeId;
   if (!id) return;
   conTransicion(id, () => {
@@ -904,6 +924,7 @@ function configurarControles() {
     textoBusqueda = e.target.value;
     renderGaleria();
   });
+  window.addEventListener("popstate", alVolverAtras);
   // Escape cierra lo que esté más arriba
   document.addEventListener("keydown", e => {
     if (e.key !== "Escape" || document.querySelector("dialog[open]") || document.body.classList.contains("c3d-abierto")) return;
