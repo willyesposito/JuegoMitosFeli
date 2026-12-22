@@ -299,6 +299,16 @@ Agregados que vienen de otra obra:
 
 12 objetos de los personajes sumados en diciembre de 2026, pedidos por Willy el 22/12/2026. **Están en borrador:** se ven solo con `reliquias.html?borrador`. El texto corto, el denso (`dificil`) y la pregunta de lectura viven en `data/reliquias.json`; al publicar, `herramientas/volcar_ola3.py --publicar` los reparte en sus archivos.
 
+**Segunda revisión, a pedido de Willy (22/12/2026).** Se volvió a abrir cada fuente y se corrigió:
+
+- Espejo: faltaba el final. Quetzalcóatl sí vuelve a salir, con un traje de plumas y una máscara de turquesa, después de mirarse otra vez. Decir que no quiso que lo vieran nunca más cambiaba el mito.
+- Caracola: es de Mictlantecuhtli, no de Quetzalcóatl. Se cambió el nombre.
+- Xiuhcóatl: la tea de la fiesta tenía forma de llama; la serpiente está en el nombre. La enciende Tochancalqui y no se dice quién la empuña.
+- Ojo: la alegría de Horus viene cuando Ra le regala la ciudad de Pé.
+- Tridente: Sanjna va al bosque a hacer penitencia, no a descansar. Se sacó que quisiera al sol.
+- Disco: el texto no explica por qué el sol y la luna reaparecen. Ahora se dice que es una deducción.
+- Sistro: Plutarco habla de las fiestas de Isis, no de los templos en general.
+
 Quedaron afuera el pilar djed de Osiris (no se encontró una fuente sólida para contarlo) y el arco de Rama, los cántaros de Tláloc y la pluma de Maat (ya están contados en sus cartas).
 
 ### El Ojo de Horus, de Horus (`ojo_horus`)
@@ -370,10 +380,10 @@ Quedaron afuera el pilar djed de Osiris (no se encontró una fuente sólida para
 - Se gana con: `mictlan:serpiente`
 - Fuente: Anales de Cuauhtitlán (el espejo y Quetzalcóatl); Spence, The Gods of Mexico, que cita a Acosta (el espejo donde ve todo). Espejo de John Dee: LiveScience, 2021.
 - Enlace: https://pages.ucsd.edu/~dkjordan/nahuatl/ReadingQuetzalcoatl.html · https://www.gutenberg.org/ebooks/71503
-- Nota de suavizado: Se omite la parte de la bebida y la hermana, que viene después.
-- Dudas: El color negro es el de los espejos de obsidiana conocidos; los Anales no dicen de qué era ese.
+- Nota de suavizado: Se omite la burla de los otros y el episodio de la bebida, que viene después.
+- Dudas: El color negro es el de los espejos de obsidiana conocidos; los Anales no dicen de qué era ese. Espejo de Dee: https://phys.org/news/2021-10-aztec-elizabethan-spirit-mirror.html
 
-### La caracola de Quetzalcóatl, de Quetzalcóatl (`caracola`)
+### La caracola del Mictlán, de Quetzalcóatl (`caracola`)
 
 - Se gana con: `mictlan:lagartija`
 - Fuente: Leyenda de los Soles (UNAM).
@@ -392,7 +402,14 @@ Quedaron afuera el pilar djed de Osiris (no se encontró una fuente sólida para
 ### La piedra verde, de Mictlantecuhtli (`piedra_verde`)
 
 - Se gana con: `mictlan:rio`
-- Fuente: Códice Florentino, apéndice del libro 3; Spence, The Gods of Mexico (los bultos de los dioses y el de Tlalmanalco); Pitt Rivers Museum.
+- Fuente: Códice Florentino, apéndice del libro 3; Spence, The Gods of Mexico (los bultos de los dioses y el de Tlalmanalco); Pitt Rivers Museum (la ley que reservaba el jade a los nobles).
 - Enlace: https://pages.ucsd.edu/~dkjordan/nahuatl/ReadingMictlan.html · https://www.gutenberg.org/ebooks/71503
 - Nota de suavizado: «Partir» en lugar de morir. El sacrificio de los dioses se dice como «se entregaron».
 - Dudas: El dibujo usa el signo de la piedra preciosa de los códices: es decisión artística. No se confirmó en qué tramo del viaje se dejaba la piedra, y no se dice.
+
+## Detalles de los doce objetos (22/12/2026)
+
+Willy pidió las imágenes lo más pulidas posibles. Qué viene del mito o de piezas conocidas, y qué es diseño nuestro:
+
+- **Con respaldo en los textos de arriba:** la gata con cara de persona y las dos caras del sistro (Plutarco), las cuatro varillas flojas, la barca con el disco del sol, el nombre de Rama en el anillo, las virutas del sol en el tridente, los agujeros y las abejas de la caracola, las teas encendidas y la forma de llama de la xiuhcóatl.
+- **Diseño nuestro, sin presentarlo como dato del mito:** el oro que rodea al ojo y sus tres enganches, el pie de oro y los flecos del nudo de Isis, los remos y sus colores, el tallo con hojas y las piedritas del anillo, las piedras de los pétalos del disco, el cordón y la borla de la flauta, el marco de mosaico y las volutas de humo del espejo, los colores y el mosaico de turquesa de la xiuhcóatl, y el collar, el centro rojo y el oro de la piedra verde.
