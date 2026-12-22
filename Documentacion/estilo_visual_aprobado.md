@@ -51,6 +51,7 @@ Decisión de Willy del 22 de diciembre de 2026, después de aprobar ocho ilustra
 3. **Fiel al mito.** La magia sale de un episodio con fuente. Primero se elige el episodio, después el efecto. Si el efecto contradice la historia, se saca aunque quede lindo: en Frigg, el muérdago es lo único sin hilo de luz, porque no juró.
 4. **En mortales, la magia viene de afuera.** De los dioses, de un objeto o del entorno, nunca de un poder propio. En Paris son las tres diosas; en Helena, la flota y la tormenta que se arma.
 5. **Desafiantes y maduras.** Decisión de Willy del 22/12/2026, posterior a las tres primeras tandas. Mostrar el momento de tensión, justo antes del choque, con el rival o el peligro a la vista: Sigurd a punto de enfrentar al dragón. Sigue valiendo el punto 2. Si una ficha de `Produccion/` pide una pose quieta, manda este punto.
+6. **Sumar antes que rehacer.** Decisión de Willy del 22/12/2026. Si la carta actual gusta o no está mal, se conservan cara, ropa, pose y lugar, y se le agrega magia o escena. De cero se rehacen solo las flojas o genéricas.
 
 Las ocho aprobadas con este criterio, con su episodio: `criterio_riqueza_narrativa_2026-11-04.md`, sección de diciembre.
 

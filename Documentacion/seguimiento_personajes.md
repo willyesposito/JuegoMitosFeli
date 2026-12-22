@@ -106,9 +106,9 @@ Todas las imágenes de la columna «Imagen integrada» están integradas. La col
 | Jasón (`jason`) | [imagenes/jason.jpg](../imagenes/jason.jpg) | — | Retocada en diciembre de 2026 sobre la anterior, con más magia; se aprueba al mergear su PR. | — | Tercera tanda |
 | Las Valquirias (`valquirias`) | [imagenes/valquirias.jpg](../imagenes/valquirias.jpg) | — | Sin constancia | — | [C] |
 | Loki (`loki`) | [imagenes/loki.jpg](../imagenes/loki.jpg) | — | Sin constancia | — | [C] |
-| Medea (`medea`) | [imagenes/medea.png](../imagenes/medea.png) | — | Sin constancia | — | [C] |
+| Medea (`medea`) | [imagenes/medea.jpg](../imagenes/medea.jpg) | — | Rehecha el 2026-12-22 con el criterio de tensión; se aprueba al mergear. Duerme al dragón del vellocino con canto y enebro (Argonáuticas 4) | — | `criterio_riqueza_narrativa_2026-11-04.md`, quinta tanda |
 | Medusa (`medusa`) | [imagenes/medusa.jpg](../imagenes/medusa.jpg) | — | Rehecha en diciembre de 2026; se aprueba al mergear su PR. Animales y plantas de piedra, sin personas (Metamorfosis 4) | — | Tanda 2, [episodios y fuentes](criterio_riqueza_narrativa_2026-11-04.md) |
-| Midas (`midas`) | [imagenes/midas.png](../imagenes/midas.png) | — | Sin constancia | — | [C] |
+| Midas (`midas`) | [imagenes/midas.jpg](../imagenes/midas.jpg) | — | Rehecha el 2026-12-22 con el criterio de tensión; se aprueba al mergear. El banquete se vuelve oro y Dioniso mira (Ovidio, Metamorfosis 11). Se borraron tenedor y cuchillo | — | `criterio_riqueza_narrativa_2026-11-04.md`, quinta tanda |
 | Minotauro (`minotauro`) | [imagenes/minotauro.jpg](../imagenes/minotauro.jpg) | — | Rehecha en diciembre de 2026; se aprueba al mergear su PR. Laberinto de noche, hilo rojo y estrellas en el pelaje (interpretación) | — | Tanda 2, [episodios y fuentes](criterio_riqueza_narrativa_2026-11-04.md) |
 | Narciso (`narciso`) | [imagenes/narciso.png](../imagenes/narciso.png) | — | Sin constancia | — | [C] |
 | Nausícaa (`nausicaa`) | [imagenes/nausicaa.jpg](../imagenes/nausicaa.jpg) | — | Retocada en diciembre de 2026 sobre la anterior, con más magia; se aprueba al mergear su PR. | — | Tercera tanda |
@@ -116,7 +116,7 @@ Todas las imágenes de la columna «Imagen integrada» están integradas. La col
 | Njörd (`njord`) | [imagenes/njord.jpg](../imagenes/njord.jpg) | — | Retocada en diciembre de 2026 sobre la anterior, con más magia; se aprueba al mergear su PR. | — | Tercera tanda |
 | Odín (`odin`) | [imagenes/odin.jpg](../imagenes/odin.jpg) | — | Rehecha en diciembre de 2026. Inclinado sobre el pozo de Mímir, con su ojo en el agua, los dos cuervos y Gungnir; la visión del lobo es interpretación | — | Cuarta tanda, [episodios y fuentes](criterio_riqueza_narrativa_2026-11-04.md) |
 | Odiseo (`odiseo`) | [imagenes/odiseo.jpg](../imagenes/odiseo.jpg) | — | Rehecha en diciembre de 2026; se aprueba al mergear su PR. Atado al mástil frente a las sirenas (Odisea 12); el canto como cintas de luz es interpretación. Pecho de las sirenas cubierto con plumas en el repo | — | Tanda 2, [episodios y fuentes](criterio_riqueza_narrativa_2026-11-04.md) |
-| Orfeo (`orfeo`) | [imagenes/orfeo.png](../imagenes/orfeo.png) | — | Sin constancia | — | [C] |
+| Orfeo (`orfeo`) | [imagenes/orfeo.jpg](../imagenes/orfeo.jpg) | — | Rehecha el 2026-12-22 con el criterio de tensión; se aprueba al mergear. Canta ante Hades y Perséfone; Eurídice en la música es interpretación (Ovidio, Metamorfosis 10) | — | `criterio_riqueza_narrativa_2026-11-04.md`, quinta tanda |
 | Orión (`orion`) | [imagenes/orion.jpg](../imagenes/orion.jpg) | — | Rehecha en diciembre de 2026; se aprueba al mergear su PR. Tres estrellas en el cinturón, maza de bronce, perro y escorpión en el cielo | — | Tanda 2, [episodios y fuentes](criterio_riqueza_narrativa_2026-11-04.md) |
 | Pan (`pan`) | [imagenes/pan.jpg](../imagenes/pan.jpg) | — | Rehecha en diciembre de 2026; se aprueba al mergear su PR. Patas de cabra, cuernos y piel de lince, ninfas (Himno homérico 19) | — | Tanda 2, [episodios y fuentes](criterio_riqueza_narrativa_2026-11-04.md) |
 | Pandora (`pandora`) | [imagenes/pandora.jpg](../imagenes/pandora.jpg) | — | Sin constancia | — | [C] |
@@ -139,7 +139,7 @@ Todas las imágenes de la columna «Imagen integrada» están integradas. La col
 | Teseo (`teseo`) | [imagenes/teseo.jpg](../imagenes/teseo.jpg) | — | Mención histórica; sin acta individual | — | [H] |
 | Thor (`thor`) | [imagenes/thor.jpg](../imagenes/thor.jpg) | — | Rehecha en diciembre de 2026; se aprueba al mergear su PR. En su carro tirado por dos cabras, con Mjölnir y rayos (Gylfaginning) | — | Tanda 2, [episodios y fuentes](criterio_riqueza_narrativa_2026-11-04.md) |
 | Tyr (`tyr`) | [imagenes/tyr.jpg](../imagenes/tyr.jpg) | — | Retocada en diciembre de 2026 sobre la anterior, con más magia; se aprueba al mergear su PR. Fenrir más grande y desconfiado, sin mordida (Gylfaginning 34, fuente citada de memoria). | — | Tercera tanda |
-| Zeus (`zeus`) | [imagenes/zeus.jpg](../imagenes/zeus.jpg) | — | Integrada el 2026-12-21 con OK de Willy, que quiere volver a revisarla. Rayo en la mano y cielo de tormenta | — | Archivo `25_zeus_TESEO_20261107T1720.png` de Drive |
+| Zeus (`zeus`) | [imagenes/zeus.jpg](../imagenes/zeus.jpg) | — | Rehecha el 2026-12-22 con el criterio de tensión; se aprueba al mergear. Frente a Tifón (Hesíodo, Teogonía 820). Se acortó la punta del rayo | — | `criterio_riqueza_narrativa_2026-11-04.md`, quinta tanda |
 
 ## Propuestas pendientes: qué queda por decidir
 
