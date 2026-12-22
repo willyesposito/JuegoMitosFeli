@@ -9472,11 +9472,11 @@
         "correcta": 0
       },
       {
-        "texto": "¿Cómo se llama su paraíso?",
+        "texto": "¿Dónde guardaba las distintas aguas?",
         "opciones": [
-          "Tlalocan",
-          "Mictlán",
-          "Tlapallan"
+          "En cuatro recipientes",
+          "En un pozo muy hondo",
+          "En una sola caracola"
         ],
         "correcta": 0
       },
@@ -9699,15 +9699,15 @@
     ],
     "pistas_historia": [
       "Para llegar a su casa hay que atravesar muchas pruebas.",
-      "Gobierna el Mictlán junto a su esposa."
+      "Gobierna el mundo de abajo junto a su esposa."
     ],
     "preguntas": [
       {
-        "texto": "¿Cómo se llama el reino que gobierna?",
+        "texto": "¿Quién ayudaba a cruzar el último río?",
         "opciones": [
-          "Mictlán",
-          "Tlalocan",
-          "Tollan"
+          "Un perro rojizo",
+          "Un caimán verde",
+          "Una garza blanca"
         ],
         "correcta": 0
       },
@@ -9856,11 +9856,11 @@
         "correcta": 0
       },
       {
-        "texto": "¿Qué significa xochitl?",
+        "texto": "¿Cómo se celebraba su fiesta?",
         "opciones": [
-          "Flor",
-          "Agua",
-          "Piedra"
+          "Con danzas junto al agua",
+          "Con carreras en el monte",
+          "Con silencio en la noche"
         ],
         "correcta": 0
       },
@@ -9914,7 +9914,7 @@
       "Lo arrojaron contra un astro y ahí quedó dibujado."
     ],
     "pistas_historia": [
-      "Se lo puede buscar en las noches de luna llena.",
+      "Se lo puede buscar de noche, cuando el disco del cielo está completo.",
       "Sirve para que una luz brille menos que otra."
     ],
     "preguntas": [
@@ -9937,11 +9937,11 @@
         "correcta": 0
       },
       {
-        "texto": "¿Qué salió primero en el cielo?",
+        "texto": "¿Cómo era el que saltó sin dudar?",
         "opciones": [
-          "El sol",
-          "La luna",
-          "Una estrella"
+          "Humilde y enfermo",
+          "Rico y orgulloso",
+          "Joven y guerrero"
         ],
         "correcta": 0
       }
