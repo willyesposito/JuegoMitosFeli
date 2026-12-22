@@ -57,7 +57,7 @@ Todo queda en **la mesa** hasta que se lo adivina: nada se pierde al salir del j
 
 | | Bronce | Plata | Oro |
 |---|---|---|---|
-| Cartas publicadas | 62 | 29 | 24 |
+| Cartas publicadas | 63 | 30 | 25 |
 | Cómo se consigue | Sale entera y se adivina | 3 hilos | 4 hilos |
 
 - Cada **hilo**, salvo el último, trae una pista y una pregunta sobre la historia del personaje. Acertar teje una parte del tapiz.
@@ -77,8 +77,8 @@ Cada capítulo se enciende de una manera fija, y la carta dice cuál:
 
 | Cómo se enciende | Capítulos |
 |---|---|
-| Conseguir la carta (el primero) | 115 |
-| Tener también la carta de otro personaje relacionado (se enciende solo) | 57 |
+| Conseguir la carta (el primero) | 118 |
+| Tener también la carta de otro personaje relacionado (se enciende solo) | 62 |
 | Ordená el Mito | 55 |
 | Espejo de los Mundos | 38 |
 | La Encrucijada | 17 |
@@ -171,7 +171,7 @@ El progreso vive en cada aparato: el celular y la tablet no comparten partida sa
 
 ## 7. Cargado pero todavía no publicado
 
-- 3 personajes romanos: la Sibila de Cumas, Camila y Numa.
+Nada por ahora.
 
 ## 8. Cosas para revisar
 
