@@ -107,7 +107,7 @@ class Perseo extends Dorada {
     this.golpe(2.35, { flash: .14, temblor: .2, onda: 0, zoom: 0, expo: 1.12 }); this.remate({ golpe: { flash: .2, temblor: .8 } });
   }
   vive(t) {
-    const s = this.s, u = this.carta.u, W = Math.min(this.an * .5, 2.3), E = this.escudo, x = mezcla(W * .60, W + 1.5, Math.abs(s.ex)), y = mezcla(-1.32, s.ex < 0 ? 1 : -2.4, Math.abs(s.ex)); u.uGris.value = s.gris; u.uConv.value = s.conv; u.uLuzG.value = s.osc; u.uVida.value = s.conv;
+    const s = this.s, u = this.carta.u, W = Math.min(this.an * .5, 2.3), E = this.escudo, x = mezcla(W * .60, W + 1.5, Math.abs(s.ex)), y = mezcla(-1.32, s.ex < 0 ? 1 : -2.4, Math.abs(s.ex)); u.uGris.value = s.gris; u.uConv.value = s.conv; u.uLuzG.value = s.osc; u.uVida.value = this.oro ? 1 : s.conv;
     E.position.set(x, y, 1.15); E.material.uniforms.uM.value.set(Math.sin(t * 1.3) * .5 + (1 - s.haz) * .9, .1); E.visible = Math.abs(s.ex) < .98; const H = this.haz; E.material.uniforms.uZ.value = .6 + s.haz * 1.6; const dx = -x - .1, dy = .25 - y, l = Math.hypot(dx, dy); H.position.set(x + dx / 2, y + dy / 2, 1.1); H.rotation.z = Math.atan2(dy, dx) - Math.PI / 2; H.scale.set(.75, l / 2 + .1, 1); H.material.uniforms.uK.value = s.haz; H.visible = s.haz > .01;
   }
 }

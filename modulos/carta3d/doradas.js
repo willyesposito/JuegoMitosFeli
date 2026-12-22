@@ -31,10 +31,12 @@ function limpia(c) {
 const velo = L => L[0] > L[2] && L[0] > L[1] ? [L[0] * 1.2, L[1] * .88, L[2] * 1.0] : por(L, 1.15);
 // segundos entre que la carta llega tapada y se descubre
 export const ESPERA = 2.0;
-/* La transformación a oro de un dorado usa el mismo mundo que su entrada, desde un
-   rato antes de que llegue la carta. Llega de bronce y a la vista, y en vez del
-   suspenso el oro trepa por el marco mientras el mundo se funde en él (`s.funde`). */
+/* La transformación a oro de un dorado usa el mismo mundo que su entrada, pero no la
+   repite: arranca en `desde`, con la carta de bronce ya puesta y su mundo alrededor.
+   El oro trepa por el marco mientras ese mundo se funde en él (`s.funde`). */
 export const ESPERA_ORO = 3.1, ORO = [2.6, 1.6, .5];
+// un bronce más oscuro y rojizo, para que ninguna luz lo haga parecer de oro antes de tiempo
+const BRONCE = [.60, .31, .18];
 
 export class Dorada extends Base {
   /* o: { L color de la luz, T segundo en que aparece la carta, fondo, motas, humo,
@@ -53,7 +55,7 @@ export class Dorada extends Base {
     // ver: si la carta ya está en escena · zona: 0 en su mundo, 1 en su lugar de la pantalla
     Object.assign(s, { zona: 0, ver: 1, halo: 0, haces: 0, anf: 0, brilloC: 0, sal: .02, g: .3, r: 0, a: 0, b: 0, vin: .62, camZ: 1.04, miraY: -.14, camY: .35, expo: 1, tapa: 1, sil: 0, lat: 0, ant: 0, apaga: 1, acerca: 0, conv: 0, gris: 0, vida: 0, funde: 0 });
     if (oro) {
-      Object.assign(s, { tapa: 0 }); this.desde = Math.max(0, Tc - 1.9); const A = Tc + .7, B = Tr - .3;
+      Object.assign(s, { tapa: 0 }); this.desde = Tc + .62; const A = Tc + 1, B = Tr - .3;
       // gotas de oro que saltan del marco a medida que trepa
       esc.add(new Particulas({ tipo: 'chispa', n: 620, semilla: 7, orden: 21, gen: (r, q, i) => { const p = borde(1 - q * .98, i % 2 ? 1 : -1), g = r() * TAU, v = .3 + r() * 1.9; return { p: [p[0], p[1], .06], v: [Math.cos(g) * v, Math.sin(g) * v + .7, r() * 1.6], t0: A + (B - A) * (.14 + q * .8) + r() * .08, vida: .35 + r() * .8, tam: .007 + r() * .011 }; }, arr: 1.5, grav: [0, -3, 0], estira: .018, c0: [5, 3.4, 1.3], c1: [2.4, .9, .15] }),
         new Particulas({ tipo: 'chispa', n: 620, semilla: 41, orden: 21, gen: r => { const a = r() * TAU, v = .8 + r() * 6; return { p: [Math.cos(a) * .95, Math.sin(a) * 1.3, .05], v: [Math.cos(a) * v, Math.sin(a) * v, (r() - .4) * 4], t0: Tr + r() * .04, vida: .6 + r() * 1.5, tam: .007 + r() * .013 }; }, arr: 2.2, grav: [0, -1.5, 0], turb: .8, estira: .020, c0: [5, 3.4, 1.3], c1: [2.4, .9, .15] }),
@@ -80,12 +82,11 @@ export class Dorada extends Base {
       .to(s, { ctrl: 1, duration: 1, ease: 'sine.inOut' }, u + .65).to(s, { zona: 1, duration: 1.15, ease: 'power2.inOut' }, u + .5);
     this.golpe(u, { flash: Math.max(.17, G1.flash * .8), temblor: Math.max(.8, G1.temblor), onda: Math.max(.06, G1.onda), zoom: .3, expo: 1.22 }); this.final = u + 1.7;
   }
-  // La transformación: llega de bronce, el lugar se apaga, el oro trepa y el mundo se funde en el marco
+  // La transformación: con la carta puesta, el lugar se apaga, el oro trepa y el mundo se funde en el marco
   remateOro(o = {}) {
-    const { tl, s, Tc: t, Tr: u } = this, ry = o.ry ?? 0, A = t + .7, B = u - .3;
-    tl.set(s, { ver: 1 }, t).fromTo(s, { anf: 0 }, { anf: 1, duration: 1.1, ease: 'none', immediateRender: false }, t).fromTo(s, { e: 1.08 }, { e: 1, duration: .8, ease: 'elastic.out(1,.45)', immediateRender: false }, t).to(s, { halo: .3, haces: .08, luz: .5, duration: .4 }, t).to(s, { x: 0, y: 0, z: 0, rx: 0, rz: 0, ry, duration: .5, ease: 'power2.inOut' }, t + .1);
-    this.golpe(t, { flash: .06, temblor: .4, onda: .025, zoom: 0, expo: 1.06 });
-    tl.to(s, { gris: .8, duration: .7, ease: 'sine.inOut' }, t + .3).to(s, { apaga: .72, vin: .95, duration: .9, ease: 'sine.inOut' }, t + .3).to(s, { acerca: .13, duration: u - t - .4, ease: 'sine.in' }, t + .4)
+    const { tl, s, Tc: t, Tr: u } = this, ry = o.ry ?? 0, A = t + 1, B = u - .3;
+    tl.set(s, { ver: 1 }, t).set(s, { e: 1 }, t + .02).to(s, { halo: .3, haces: .08, luz: .5, duration: .4 }, t).to(s, { x: 0, y: 0, z: 0, rx: 0, rz: 0, ry, duration: .5, ease: 'power2.inOut' }, t + .1);
+    tl.set(s, { conv: 0, gris: 0 }, this.desde - .02).to(s, { gris: .8, duration: .6, ease: 'sine.inOut' }, t + .95).to(s, { apaga: .72, vin: .95, duration: .8, ease: 'sine.inOut' }, t + .95).to(s, { acerca: .13, duration: u - t - .4, ease: 'sine.in' }, t + .4)
       .to(s, { conv: 1, duration: B - A, ease: 'power1.in' }, A).to(s, { funde: 1, duration: B - A, ease: 'power2.in' }, A).to(s, { halo: .85, haces: .45, duration: B - A, ease: 'power2.in' }, A).to(s, { ry: ry + .16, duration: 1.6, ease: 'sine.inOut' }, A)
       .fromTo(s, { temblor: 0 }, { temblor: .4, duration: 1.1, ease: 'power2.in', immediateRender: false }, u - 1.1).to(s, { e: .86, rx: -.10, duration: .34, ease: 'power2.out' }, u - .62).to(s, { ry: ry + TAU, duration: .5, ease: 'power3.in' }, u - .5);
     // estalla: vuelve el color, el marco ya es de oro y el mundo se abre otra vez alrededor
@@ -108,7 +109,7 @@ export class Dorada extends Base {
   }
   dora(t) {
     this.luzPropia ??= this.luzC; const { s, L } = this, u = this.carta.u, k = t < this.Tr ? s.conv * .55 : .8, luz = mz(L, ORO, k);
-    u.uTinte2.value.set(...METAL.oro); u.uConv.value = s.conv; u.uGris.value = s.gris; u.uOro.value = .5 + .5 * s.vida; this.halo.u.uC?.value.set(...luz); this.haces.u.uC?.value.set(...por(luz, .55)); this.anT.u.uC?.value.set(...por(ORO, 1.3)); this.luzC = mz(this.luzPropia, por(ORO, .6), k);
+    u.uTinte.value.set(...BRONCE); u.uTinte2.value.set(...METAL.oro); u.uConv.value = s.conv; u.uGris.value = s.gris; u.uOro.value = .5 + .5 * s.vida; this.halo.u.uC?.value.set(...luz); this.haces.u.uC?.value.set(...por(luz, .55)); this.anT.u.uC?.value.set(...por(ORO, 1.3)); this.luzC = mz(this.luzPropia, por(ORO, .6), k);
   }
   alLiviano() { this.leves.forEach(x => { x.visible = false; }); }
   // al cerrar: la carta queda como nueva y se libera todo lo demás

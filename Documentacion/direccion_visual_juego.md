@@ -16,7 +16,7 @@ La primera implementación aprobada es la carta en 3D, probada en dos páginas: 
 |---|---|---|
 | Abrir una carta | **La apertura común.** La carta cerrada suelta luz y pistas hasta que se la adivina, y ahí gira y estalla. | La usan bronce y plata. Cambian el color de la luz, el marco y la ilustración. |
 | Conseguir una dorada | **Una entrada propia, sacada de su mito.** Al decir quién es en el último hilo, o al recibirla de regalo en un minijuego, la pantalla pasa al mundo de ese personaje y la carta llega desde ahí. | Solo dorados. La carta llega tapada y se descubre recién al final. Dura entre 7 y 8 segundos y un toque la saltea. Detalle en 2 bis. |
-| Convertir a plata u oro | **Una sola conversión.** La carta se apaga, el metal trepa por el marco y estalla. | Se dispara al completar la historia de un plateado o un dorado, en el momento y en el mismo juego que encendió el último capítulo (`festejo.js`, Willy 2026-12-22). El metal ganado no se pierde si la carta suma capítulos. |
+| Convertir a plata u oro | **Las de plata, una sola conversión:** la carta se apaga, el metal trepa por el marco y estalla. **Las doradas, en su propio mundo** (ver 2 bis). | Se dispara al completar la historia de un plateado o un dorado, en el momento y en el mismo juego que encendió el último capítulo (`festejo.js`, Willy 2026-12-22). El metal ganado no se pierde si la carta suma capítulos. |
 | Arcoíris | La misma conversión, con el metal en arcoíris. | Solo en partida Difícil, y solo con la **historia completa y leída**. Es el último escalón. |
 | Leer un capítulo | Marca de leído, sin ceremonia. | La marca y la galería de obras aparecen al leer lo ganado hasta el momento. |
 | Abrir un sobre en el Oráculo | El sobre flota delante del fuego, se rasga de lado a lado con luz y chispas, y lo de adentro sale volando a su lugar. | Dura unos 2 segundos. Lo que salió ya quedó guardado antes de empezar. |
@@ -46,6 +46,8 @@ Pedido de Willy (2026-12-22): que cada dorado tenga una animación especial, com
 4. Va a su lugar y aparecen el nombre y los botones.
 
 Ninguna escena puede mostrar la ilustración, el nombre ni una figura que sea el personaje antes del paso 3. En el código, `Tc` es cuando la carta llega y `Tr` cuando se descubre (`Tr = Tc + ESPERA`, en `doradas.js`). Lo que festeja, como pétalos, plumas y hojas, sale en `Tr`.
+
+**Cuando una dorada completa su historia** vuelve su mundo y ahí se vuelve de oro (Willy, 2026-12-22). **No repite la entrada**: arranca con la carta de bronce ya puesta, a la vista, y su mundo alrededor; el oro trepa por el marco, la carta gira, estalla y queda dorada. Dura unos cinco segundos. Es común a todas (`remateOro` en `doradas.js`, desde `this.desde`), así que una dorada nueva la tiene sin hacer nada. Dos suman un detalle propio: a Hera se le doran las plumas y se pliegan detrás de la carta, y a Thor cada rayo le dora el marco. Para agregar otro, la escena usa `s.funde`, que va de 0 a 1 y vuelve.
 
 | Personaje | Qué se ve |
 |---|---|
