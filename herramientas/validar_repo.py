@@ -90,9 +90,10 @@ def validar() -> tuple[list[str], list[str]]:
     }
     pares_espejo: set[tuple[str, str]] = set()
     for e in (datos_json.get("espejos.json") or []):
-        if isinstance(e, dict) and "griego" in e and "nordico" in e:
-            pares_espejo.add((e["griego"], e["nordico"]))
-            pares_espejo.add((e["nordico"], e["griego"]))
+        otro = isinstance(e, dict) and (e.get("nordico") or e.get("egipcio"))
+        if otro and "griego" in e:
+            pares_espejo.add((e["griego"], otro))
+            pares_espejo.add((otro, e["griego"]))
 
     iconos_disponibles = extraer_claves_iconos(RAIZ / "iconos.js")
     if not iconos_disponibles:
@@ -169,7 +170,12 @@ def validar() -> tuple[list[str], list[str]]:
     # 4. Validar cobertura de preguntas_lectura.json y capitulos_dificil.json
     if "capitulos_dificil.json" in datos_json and isinstance(datos_json["capitulos_dificil.json"], dict):
         dificil_keys = set(datos_json["capitulos_dificil.json"].keys())
-        faltan = sorted(capitulos_por_clave - dificil_keys)
+        # Un capítulo en borrador puede no tener todavía su versión difícil.
+        borradores = {
+            f"{p['id']}|{c.get('id')}" for p in personajes if isinstance(p, dict) and "id" in p
+            for c in p.get("capitulos", []) if c.get("estado") == "borrador"
+        }
+        faltan = sorted(capitulos_por_clave - dificil_keys - borradores)
         sobran = sorted(dificil_keys - capitulos_por_clave)
         if faltan:
             errores.append(f"capitulos_dificil.json: faltan {len(faltan)} capítulos ({faltan[:5]})")

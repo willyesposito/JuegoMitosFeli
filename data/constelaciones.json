@@ -424,5 +424,137 @@
     "personajeId": "orion",
     "capituloId": "escorpion",
     "estado": "publicado"
+  },
+  {
+    "id": "sotis",
+    "nombre": "Sotis",
+    "sub": "La estrella que anunciaba el río",
+    "emoji": "🌟",
+    "dificultad": 1,
+    "estrellaInicio": 0,
+    "estrellas": [
+      [
+        17,
+        79
+      ],
+      [
+        33,
+        66
+      ],
+      [
+        43,
+        78
+      ],
+      [
+        83,
+        82
+      ],
+      [
+        81,
+        28
+      ],
+      [
+        57,
+        22
+      ],
+      [
+        38,
+        18
+      ]
+    ],
+    "brillante": 5,
+    "personajeId": "isis",
+    "capituloId": "estrella_sotis",
+    "estado": "borrador"
+  },
+  {
+    "id": "sah",
+    "nombre": "Sah",
+    "sub": "Orión visto desde el Nilo",
+    "emoji": "✨",
+    "dificultad": 2,
+    "estrellaInicio": 0,
+    "estrellas": [
+      [
+        58,
+        28
+      ],
+      [
+        36,
+        26
+      ],
+      [
+        42,
+        48
+      ],
+      [
+        48,
+        51
+      ],
+      [
+        54,
+        54
+      ],
+      [
+        64,
+        76
+      ],
+      [
+        40,
+        74
+      ]
+    ],
+    "brillante": 0,
+    "personajeId": "osiris",
+    "capituloId": "estrellas_sah",
+    "tambienEnciende": [
+      {
+        "personajeId": "horus",
+        "capituloTitulo": "El alma en Orión"
+      }
+    ],
+    "estado": "borrador"
+  },
+  {
+    "id": "osa_set",
+    "nombre": "La Osa de Set",
+    "sub": "El alma que gira en el norte",
+    "emoji": "🌌",
+    "dificultad": 1,
+    "estrellaInicio": 0,
+    "estrellas": [
+      [
+        14,
+        36
+      ],
+      [
+        26,
+        40
+      ],
+      [
+        37,
+        45
+      ],
+      [
+        47,
+        50
+      ],
+      [
+        62,
+        48
+      ],
+      [
+        66,
+        63
+      ],
+      [
+        50,
+        64
+      ]
+    ],
+    "brillante": 0,
+    "personajeId": "set",
+    "capituloId": "alma_en_la_osa",
+    "estado": "borrador"
   }
 ]

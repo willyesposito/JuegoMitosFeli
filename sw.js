@@ -1,7 +1,7 @@
 /* Service worker: deja el juego disponible offline una vez cargado.
    Al cambiar cualquier archivo, subir la versión para que se actualice la caché. */
 
-const VERSION = "feli-mitos-v3.15.0";
+const VERSION = "feli-mitos-v3.16.0";
 const ARCHIVOS = [
   "./",
   "index.html",
@@ -207,6 +207,16 @@ const IMAGENES = [
   "imagenes/tyr.jpg",
   "imagenes/valquirias.jpg",
   "imagenes/zeus.jpg",
+  "imagenes/ra.jpg",
+  "imagenes/osiris.jpg",
+  "imagenes/isis.jpg",
+  "imagenes/horus.jpg",
+  "imagenes/set.jpg",
+  "imagenes/anubis.jpg",
+  "imagenes/bastet.jpg",
+  "imagenes/thot.jpg",
+  "imagenes/hathor.jpg",
+  "imagenes/maat.jpg",
   // Miniaturas de la grilla (~11 KB c/u), una por personaje.
   "imagenes/mini/afrodita.jpg",
   "imagenes/mini/agamenon.jpg",
@@ -293,6 +303,16 @@ const IMAGENES = [
   "imagenes/mini/tyr.jpg",
   "imagenes/mini/valquirias.jpg",
   "imagenes/mini/zeus.jpg",
+  "imagenes/mini/ra.jpg",
+  "imagenes/mini/osiris.jpg",
+  "imagenes/mini/isis.jpg",
+  "imagenes/mini/horus.jpg",
+  "imagenes/mini/set.jpg",
+  "imagenes/mini/anubis.jpg",
+  "imagenes/mini/bastet.jpg",
+  "imagenes/mini/thot.jpg",
+  "imagenes/mini/hathor.jpg",
+  "imagenes/mini/maat.jpg",
   "imagenes/carta3d/comun/dorso.webp",
   "imagenes/carta3d/comun/marco-egipcia.webp",
   "imagenes/pantallas/dorso.webp",
@@ -487,7 +507,27 @@ const IMAGENES = [
   "imagenes/carta3d/valquirias-capas.webp",
   "imagenes/carta3d/valquirias-fondo.webp",
   "imagenes/carta3d/zeus-capas.webp",
-  "imagenes/carta3d/zeus-fondo.webp"
+  "imagenes/carta3d/zeus-fondo.webp",
+  "imagenes/carta3d/ra-capas.webp",
+  "imagenes/carta3d/ra-fondo.webp",
+  "imagenes/carta3d/osiris-capas.webp",
+  "imagenes/carta3d/osiris-fondo.webp",
+  "imagenes/carta3d/isis-capas.webp",
+  "imagenes/carta3d/isis-fondo.webp",
+  "imagenes/carta3d/horus-capas.webp",
+  "imagenes/carta3d/horus-fondo.webp",
+  "imagenes/carta3d/set-capas.webp",
+  "imagenes/carta3d/set-fondo.webp",
+  "imagenes/carta3d/anubis-capas.webp",
+  "imagenes/carta3d/anubis-fondo.webp",
+  "imagenes/carta3d/bastet-capas.webp",
+  "imagenes/carta3d/bastet-fondo.webp",
+  "imagenes/carta3d/thot-capas.webp",
+  "imagenes/carta3d/thot-fondo.webp",
+  "imagenes/carta3d/hathor-capas.webp",
+  "imagenes/carta3d/hathor-fondo.webp",
+  "imagenes/carta3d/maat-capas.webp",
+  "imagenes/carta3d/maat-fondo.webp"
 ];
 
 function guardar(cache, url) {
