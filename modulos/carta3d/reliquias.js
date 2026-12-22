@@ -9,16 +9,33 @@ import { Particulas, Humo, Haces, Anillo, Fondo } from './efectos.js';
 import { caja, cil, toro, bola, pieza, mueve, junta, columna, materialPiedra, malla, resplandor, rayo } from './formas.js';
 import { RELIQUIAS, formaDe } from './reliquias-formas.js';
 
-const TAU = Math.PI * 2, ORO = [1, .70, .30], MARMOL = [.62, .58, .64], RADIO = 1.32, N = 80, ALTO = 2.75, veces = (n, f) => Array.from({ length: n }, (_, i) => f(i, n)).flat();
+const TAU = Math.PI * 2, ORO = [1, .70, .30], MARMOL = [.62, .58, .64], RADIO = 1.32, RADIO_VOL = 1.45, N = 80, ALTO = 2.75, veces = (n, f) => Array.from({ length: n }, (_, i) => f(i, n)).flat();
 
 const V_RELIQUIA = `attribute vec3 aC;attribute vec2 aX;varying vec3 vL,vN,vW,vNw,vC;varying vec2 vX;uniform float uCae;
 void main(){vL=position;vN=normal;vC=aC;vX=aX;vec4 w=modelMatrix*vec4(position,1.);vW=w.xyz;vNw=mat3(modelMatrix)*normal;gl_Position=projectionMatrix*viewMatrix*w;}`;
 const F_RELIQUIA = RUIDO + AMBIENTE + /* glsl */`
-varying vec3 vL,vN,vW,vNw,vC;varying vec2 vX;uniform sampler2D tLi;uniform vec3 uCo,uVer;uniform float uPiedra,uToda,uVelo,uFx,uBri,uEspejo;
+varying vec3 vL,vN,vW,vNw,vC;varying vec2 vX;uniform sampler2D tLi;uniform vec3 uCo,uVer;uniform float uPiedra,uToda,uVelo,uFx,uBri,uEspejo,uPulido;uniform sampler3D tVol;
 float tri(vec3 p,vec3 w){return fb(p.zy)*w.x+fb(p.xz)*w.y+fb(p.xy)*w.z;}
 uniform mat4 modelMatrix;
 // relieve: la pendiente del ruido medida sobre el objeto, así no aparecen cuadraditos
 vec3 bulto(vec3 N,vec3 w,float e,float k){vec3 p=vL*e;vec2 d=vec2(.012,0.);float h=tri(p,w);vec3 g=(vec3(tri(p+d.xyy,w),tri(p+d.yxy,w),tri(p+d.yyx,w))-h)/.012;g=mat3(modelMatrix)*g;return normalize(N-(g-dot(g,N)*N)*k);}
+// cuánto material hay cerca: oscurece los rincones y da la sombra que se hace a sí misma
+float cerca(vec3 p){return texture(tVol,p/${(RADIO_VOL * 2).toFixed(2)}+.5).r;}
+vec3 pulida(vec3 N0,vec3 V,vec3 L1,vec3 L2,vec3 w,float n1,float n2){
+  mat3 a=transpose(mat3(modelMatrix));vec3 nl=normalize(a*N0),ll=normalize(a*L1);
+  float oc=0.;oc+=max(0.,cerca(vL+nl*.09)-.22)*.9;oc+=cerca(vL+nl*.17)*.75;oc+=cerca(vL+nl*.32)*.5;float ao=exp(-oc*2.1);
+  float so=0.;for(int i=0;i<5;i++)so+=cerca(vL+nl*.10+ll*(.10+float(i)*.15));so=exp(-so*1.5);
+  float nv=max(dot(N0,V),0.),fr=pow(1.-nv,4.);vec3 c;
+  if(vX.y>.01){float h=nv*nv;c=vC*(.42+.62*h)+vec3(.42,.20,.03)*vC.r*h*h*h*.55+vC*.12*sin(uT*2.+vL.y*3.);c*=.85+.35*n2;c*=mix(.75,1.,ao);}
+  if(vX.x<.5&&vX.y<=.01){float d=max(0.,dot(N0,L1)*.82+.18),d2=max(0.,dot(N0,L2));vec3 N=bulto(N0,w,2.6,.03);c=vC*(.78+.45*n2)*((vec3(.26,.22,.36)+uCo*.05)*ao+vec3(1.,.93,.82)*1.30*d*mix(.12,1.,so)+uCo*.14*d2*ao)+vec3(1.,.95,.9)*pow(max(0.,dot(reflect(-V,N),L1)),22.)*.14*so+vC*fr*.6*ao;}
+  else if(vX.x>1.5&&(vX.y<=.01||vX.y>.05&&vX.y<.2)){vec3 N=bulto(N0,w,1.2,.004),r=reflect(-V,N);float d=max(0.,dot(N,L1)*.72+.28);vec3 t=vC*(.86+.34*n1)*mix(vec3(1.),vec3(1.10,1.04,.92),n2);
+    // jade: vetas claras y un poco de luz que lo atraviesa
+    if(vX.y>.05){t=mix(t,t*1.7+vec3(.02,.05,.03),smoothstep(.10,.0,abs(n1-.52))*.32)*(.75+.5*n2);t+=vC*.35*pow(1.-nv,1.5);}
+    c=t*((vec3(.30,.27,.40)+uCo*.05)*ao+vec3(1.,.95,.88)*1.12*d*mix(.22,1.,so)+uCo*.10*max(0.,dot(N,L2))*ao);c+=(t*1.1+.02)*pow(1.-nv,2.)*.55*ao;c+=ambiente(r)*(.045+.50*fr)*mix(.3,1.,ao);c+=vec3(1.,.98,.94)*pow(max(0.,dot(r,L1)),90.)*1.15*so;}
+  else if(vX.x>.5&&vX.x<1.5){vec3 N=bulto(N0,w,1.1,.0016);c=metalico(N,V,vC,1.);c=c*mix(.55,1.,so)+vC*vC*(vec3(.20,.17,.24)+vec3(1.,.90,.74)*.50*max(0.,dot(N,L1))*so+uCo*.10*max(0.,dot(N,L2)));c*=mix(vC*.42,vec3(1.),ao);}
+  // lo muy claro se comprime, así el brillo no se come el dibujo
+  if(vX.y<.2)c=mix(c,.70+.42*(1.-exp(-(c-.70)*1.25)),step(vec3(.70),c));
+  return c;}
 void main(){
   vec3 N0=normalize(vNw),V=normalize(cameraPosition-vW);if(dot(N0,V)<0.)N0=-N0;vec3 w=abs(normalize(vN));w=w*w;w/=w.x+w.y+w.z;
   float n1=tri(vL*.62,w),n2=tri(vL*2.3+.3,w);
@@ -27,11 +44,12 @@ void main(){
   vec3 Nm=bulto(N0,w,me>.5?.9:1.9,me>.5?(uEspejo>.5?.006:.022):.055);float cav=.72+.34*smoothstep(.25,.70,n1);
   vec3 c;if(me>.5){c=metalico(Nm,V,vC,cav);c+=vC*uCo*.10*pow(max(0.,dot(Nm,normalize(vec3(0.,-.8,.4)))),1.5);
     // obsidiana: casi negra, con el humo que se mueve adentro
-    if(uEspejo>1.5&&length(vL.xy)<.60){vec3 r=reflect(-V,Nm);vec2 q=vL.xy*.55;q+=.16*vec2(fb(q*1.3+uT*.03),fb(q*1.3+4.-uT*.02));float h=smoothstep(.42,.80,fb(q*vec2(1.2,.7)-vec2(0.,uT*.045)));c=vec3(.012,.010,.022)+vec3(.30,.27,.44)*h*.60*smoothstep(.62,.15,length(vL.xy))+vec3(.55,.60,.85)*smoothstep(.25,.95,r.y)*.22+vec3(1.)*pow(max(0.,dot(r,L1)),40.)*1.1;}
+    if(uEspejo>1.5&&length(vL.xy)<.58){vec3 r=reflect(-V,Nm);vec2 q=vL.xy*.55;q+=.16*vec2(fb(q*1.3+uT*.03),fb(q*1.3+4.-uT*.02));float h=smoothstep(.42,.80,fb(q*vec2(1.2,.7)-vec2(0.,uT*.045)));c=vec3(.012,.010,.022)+vec3(.30,.27,.44)*h*.60*smoothstep(.62,.15,length(vL.xy))+vec3(.55,.60,.85)*smoothstep(.25,.95,r.y)*.22+vec3(1.)*pow(max(0.,dot(r,L1)),40.)*1.1;}
     else if(vX.x>1.5){vec3 r=reflect(-V,Nm);float d=max(0.,dot(Nm,L1)*.7+.3),f=pow(1.-max(dot(Nm,V),0.),3.);c=vC*(.70+.55*n2)*(vec3(.26,.24,.36)+vec3(1.,.95,.88)*d*1.30+uCo*.10*max(0.,dot(Nm,L2)));c+=vec3(1.,.97,.92)*(pow(max(0.,dot(r,L1)),70.)*1.0+pow(max(0.,dot(r,L1)),9.)*.13)+(vC+.10)*vec3(.5,.55,.8)*f*.8;}
     else if(uEspejo>.5&&uEspejo<1.5&&length(vL.xy)<.60){vec3 r=reflect(-V,Nm);float b=fb(r.xy*.35+vec2(uT*.01,.2));vec3 e=mix(vec3(.10,.10,.22),vec3(.72,.78,.95),smoothstep(-.35,.55,r.y+(b-.5)*.8));float se=0.;vec2 q=r.xy*2.1;for(int i=0;i<3;i++){float f=float(i)-1.;se+=smoothstep(.055,.0,abs(q.x-f*.45-.09*sin(q.y*7.+f*2.+uT*.7)))*smoothstep(.75,.1,abs(q.y-.05));}c=mix(e,vec3(.18,.42,.28),se*.55*smoothstep(.0,.4,uVer.x))+vec3(1.)*pow(max(0.,dot(r,L1)),30.)*1.3;}}
   else{float d=max(0.,dot(Nm,L1)*.8+.2),d2=max(0.,dot(Nm,L2));c=vC*(.62+.65*n2)*(vec3(.20,.17,.30)+vec3(1.,.93,.82)*d*1.15+uCo*.16*d2);c+=vec3(1.,.95,.9)*pow(max(0.,dot(reflect(-V,Nm),L1)),18.)*.16;}
-  c+=uCo*pow(1.-max(dot(N0,V),0.),3.)*.22;c+=vC*vX.y*(.55+.12*sin(uT*2.+vL.y*3.));
+  if(uPulido<.5){c+=uCo*pow(1.-max(dot(N0,V),0.),3.)*.22;c+=vC*vX.y*(.55+.12*sin(uT*2.+vL.y*3.));}
+  else if(!(uEspejo>1.5&&vX.x>.5&&vX.x<1.5&&length(vL.xy)<.575&&abs(vL.z)<.085))c=pulida(N0,V,L1,L2,w,n1,n2)+uCo*pow(1.-max(dot(N0,V),0.),3.)*.14;
   // la piedra que la cubre
   if(uPiedra>.001){
     float li=max(texture2D(tLi,vL.xy/${(RADIO * 2).toFixed(2)}+.5).r,uToda*1.6-.3+(vL.y*.10));float q=li*1.25-(n2*.45+n1*.25)+.14;float k=smoothstep(.47,.53,q);
@@ -61,6 +79,20 @@ void main(){vec3 o=cameraPosition,d=normalize(vR);vec3 c;float tp=-o.y/d.y,tz=(-
   vec2 q=(o+d*(-o.z/d.z)).xy-vec2(0.,8.6);float a=atan(q.x,-q.y);float h=pow(fl(vec2(a*1.3+uT*.004,.31))*fl(vec2(a*3.1-uT*.006,.62))*2.5,1.5);c+=(uCo*.45+vec3(.40,.32,.26))*h*smoothstep(.36,.03,abs(a))*smoothstep(9.,2.,length(q))*(.24+uLuzR*.45);
   gl_FragColor=vec4(c*uK,1.);}`;
 
+/* La reliquia metida en una grilla de cubitos, borroneada: con eso la pintura sabe
+   qué queda cerca de cada punto, sin calcular sombras en cada cuadro. */
+const VACIO = new T.Data3DTexture(new Uint8Array(1), 1, 1, 1); Object.assign(VACIO, { format: T.RedFormat, needsUpdate: true });
+function volumen(g, n = 44) {
+  const P = g.attributes.position.array, e = n / 2 / RADIO_VOL, paso = 1 / e * .8; let A = new Float32Array(n ** 3), B = new Float32Array(n ** 3);
+  for (let i = 0; i < P.length; i += 9) {
+    const ax = P[i], ay = P[i + 1], az = P[i + 2], ux = P[i + 3] - ax, uy = P[i + 4] - ay, uz = P[i + 5] - az, vx = P[i + 6] - ax, vy = P[i + 7] - ay, vz = P[i + 8] - az, k = Math.min(40, Math.ceil(Math.max(Math.hypot(ux, uy, uz), Math.hypot(vx, vy, vz)) / paso));
+    for (let a = 0; a <= k; a++) for (let b = 0; b <= k - a; b++) { const s = a / k, t = b / k, x = Math.floor((ax + ux * s + vx * t + RADIO_VOL) * e), y = Math.floor((ay + uy * s + vy * t + RADIO_VOL) * e), z = Math.floor((az + uz * s + vz * t + RADIO_VOL) * e); if (x > 0 && y > 0 && z > 0 && x < n - 1 && y < n - 1 && z < n - 1) A[x + n * (y + n * z)] = 1; if (!k) break; }
+  }
+  for (const d of [1, n, n * n]) { for (let i = d; i < A.length - d; i++) B[i] = A[i] * .5 + (A[i - d] + A[i + d]) * .25; [A, B] = [B, A]; }
+  const D = new Uint8Array(A.length); for (let i = 0; i < D.length; i++) D[i] = Math.min(255, A[i] * 255);
+  const t = new T.Data3DTexture(D, n, n, n); Object.assign(t, { format: T.RedFormat, minFilter: T.LinearFilter, magFilter: T.LinearFilter, unpackAlignment: 1, needsUpdate: true }); return t;
+}
+
 // el pedestal y los tesoros que hay alrededor
 function pedestal() {
   const c = MARMOL, L = [pieza(cil(1.30, 1.38, .16, 64), { c, p: [0, .08, 0] }), pieza(cil(1.12, 1.18, .14, 64), { c, p: [0, .23, 0] })], g = new T.CylinderGeometry(.66, .74, .82, 96, 1), P = g.attributes.position; for (let i = 0; i < P.count; i++) { const x = P.getX(i), z = P.getZ(i), q = Math.hypot(x, z); if (q < .3) continue; const k = 1 - .05 * (Math.round(Math.atan2(z, x) / (Math.PI / 48)) & 1); P.setX(i, x * k); P.setZ(i, z * k); } g.computeVertexNormals();
@@ -84,7 +116,7 @@ class Tesoro extends Base {
     this.uS = { uLp: { value: new T.Vector3(0, ALTO - .1, .5) }, uLc: { value: new T.Vector3(1, 1, 1) }, uK: { value: 1 }, uEsc: { value: 1 }, uFx: { value: 0 }, uLuna: { value: .55 } }; esc.add(malla(junta([...pedestal(), ...tesoro()]), materialPiedra(this.uS)));
     // la mascarilla de lo ya limpio: un mapa chico, visto de frente
     this.datos = new Uint8Array(N * N); this.li = new T.DataTexture(this.datos, N, N, T.RedFormat); this.li.minFilter = this.li.magFilter = T.LinearFilter; this.li.needsUpdate = true;
-    this.uR = { uT: G.uT, uN: G.uN, uLuz: G.uLuz, uLuzDir: G.uLuzDir, uLuzK: G.uLuzK, tLi: { value: this.li }, uCo: { value: new T.Vector3 }, uVer: { value: new T.Vector3 }, uPiedra: { value: 0 }, uToda: { value: 0 }, uVelo: { value: 1 }, uFx: { value: 0 }, uBri: { value: 0 }, uEspejo: { value: 0 } };
+    this.uR = { uT: G.uT, uN: G.uN, uLuz: G.uLuz, uLuzDir: G.uLuzDir, uLuzK: G.uLuzK, tLi: { value: this.li }, uCo: { value: new T.Vector3 }, uVer: { value: new T.Vector3 }, uPiedra: { value: 0 }, uToda: { value: 0 }, uVelo: { value: 1 }, uFx: { value: 0 }, uBri: { value: 0 }, uEspejo: { value: 0 }, uPulido: { value: 0 }, tVol: { value: VACIO } };
     this.rel = malla(new T.BufferGeometry, new T.ShaderMaterial({ vertexShader: V_RELIQUIA, fragmentShader: F_RELIQUIA, uniforms: this.uR, side: T.DoubleSide })); this.rel.visible = false; esc.add(this.rel);
     this.haces = new Haces([1, 1, 1], 8, 3); esc.add(this.haces); this.brillo = resplandor([1, 1, 1], 5); this.brillo.renderOrder = 4; this.col = rayo([1, 1, 1], 2.6, 6.5); esc.add(this.brillo, this.col);
     this.motas = new Particulas({ tipo: 'polvo', n: 110, semilla: 12, orden: 22, gen: r => ({ p: [(r() - .5) * 5, .4 + r() * 5, -3 + r() * 5], v: [(r() - .5) * .08, -.02 - r() * .05, 0], t0: -r() * 12, vida: 12, tam: .008 + r() * .017 }), arr: .01, bucle: 12, turb: .8, c0: [1.1, .85, .45], c1: [.7, .65, 1.2] }); esc.add(this.motas);
@@ -101,10 +133,11 @@ class Tesoro extends Base {
     if (this.id === id && this.estado === estado) return; const mismo = this.id === id, r = RELIQUIAS[id]; this.estado = estado; this.sola = null; this.v.toda = 0; this.v.luz = 0; this.va = 1e9; this.tl = gsap.timeline({ paused: true });
     if (!mismo) {
       this.id = id; this.rel.geometry.dispose(); this.rel.geometry = formaDe(id); this.coM = r.color; if (!this.rel.visible) this.co = [...r.color]; this.rel.visible = true; this.entra = this.M.reducido ? 1 : 0; Object.assign(this.g, { x: 0, y: 0, vx: 0, vy: 0 }); this.velo = estado === 'velada' ? 1 : 0;
+      if (this.uR.tVol.value !== VACIO) this.uR.tVol.value.dispose(); this.uR.tVol.value = r.pulido ? volumen(this.rel.geometry) : VACIO;
       // qué partes del mapa tienen reliquia debajo: sobre eso se cuenta cuánto falta
       const P = this.rel.geometry.attributes.position, C = this.cubre = new Uint8Array(N * N); this.total = 0; for (let i = 0; i < P.count; i += 3) { const x = (P.getX(i) + P.getX(i + 1) + P.getX(i + 2)) / 3, y = (P.getY(i) + P.getY(i + 1) + P.getY(i + 2)) / 3, q = Math.floor((x / RADIO / 2 + .5) * N) + N * Math.floor((y / RADIO / 2 + .5) * N); if (q >= 0 && q < N * N && !C[q]) { C[q] = 1; this.total++; } }
     }
-    this.datos.fill(0); this.li.needsUpdate = true; this.uR.uEspejo.value = r.espejo || 0;
+    this.datos.fill(0); this.li.needsUpdate = true; this.uR.uEspejo.value = r.espejo || 0; this.uR.uPulido.value = r.pulido || 0;
   }
   // de un punto de la pantalla al plano de la reliquia
   local(px, py) {
@@ -164,10 +197,11 @@ export async function abrirCamara(lienzo) {
     apura() { if (E.fin && v.t - E.va > .5) E.va = v.t - E.final; },
     prueba: v,
     // para generar las imágenes fijas: la reliquia sola, sobre transparente
-    retrato(id, lado) {
+    retrato(id, final) {
+      const lado = final * 2;
       E.pon(id, 'entera'); v.vivo = false; E.velo = 0; E.k = E.entra = 1; for (let i = 0; i < 40; i++) v.cuadro(.05, false); E.rel.rotation.set(.05, RELIQUIAS[id].giro, 0); E.rel.position.set(0, 0, 0); E.rel.scale.setScalar(1); E.rel.updateMatrixWorld(); E.uR.uFx.value = 1; E.uR.uVelo.value = 0;
       const rt = new T.WebGLRenderTarget(lado, lado, { samples: 4 }), cam = new T.PerspectiveCamera(24, 1, .1, 50), es = new T.Scene, d = new Uint8Array(lado * lado * 4); cam.position.set(0, .5, 6.3); cam.lookAt(0, 0, 0); cam.updateMatrixWorld(); es.add(E.rel); M.r.setRenderTarget(rt); M.r.setClearColor(0, 0); M.r.clear(); M.r.render(es, cam); M.r.readRenderTargetPixels(rt, 0, 0, lado, lado, d); E.esc.add(E.rel); M.r.setClearColor(0, 1);
-      const l = document.createElement('canvas'); l.width = l.height = lado; const x = l.getContext('2d'), im = x.createImageData(lado, lado); for (let j = 0; j < lado; j++) im.data.set(d.subarray((lado - 1 - j) * lado * 4, (lado - j) * lado * 4), j * lado * 4); for (let i = 0; i < im.data.length; i += 4) { const a = im.data[i + 3] / 255; if (a > 0 && a < 1) for (let k = 0; k < 3; k++) im.data[i + k] /= a; } x.putImageData(im, 0, 0); return l.toDataURL('image/webp', .86);
+      const l = document.createElement('canvas'); l.width = l.height = lado; const x = l.getContext('2d'), im = x.createImageData(lado, lado); for (let j = 0; j < lado; j++) im.data.set(d.subarray((lado - 1 - j) * lado * 4, (lado - j) * lado * 4), j * lado * 4); for (let i = 0; i < im.data.length; i += 4) { const a = im.data[i + 3] / 255; if (a > 0 && a < 1) for (let k = 0; k < 3; k++) im.data[i + k] /= a; } x.putImageData(im, 0, 0); const f = document.createElement('canvas'); f.width = f.height = final; const y = f.getContext('2d'); y.imageSmoothingQuality = 'high'; y.drawImage(l, 0, 0, final, final); return f.toDataURL('image/webp', .90);
     },
   };
 }
