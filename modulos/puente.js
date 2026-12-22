@@ -260,7 +260,7 @@ async function terminarDia() {
   await pausaConToque(900);
   if (mar) mar.firme();
   const ultimo = dia === datosPuente.dias.length - 1;
-  placaPuente(`<p class="puente-dia">Fin del día ${dia + 1}</p><p class="relato">${hoy().logro}</p><button class="boton boton--oro" type="button">${ultimo ? "Cruzar a Lanka" : `Empezar el día ${dia + 2}`}</button>`)
+  placaPuente(`<p class="puente-dia">Fin del día ${dia + 1}</p><p class="relato">${hoy().logro}</p>${avisoDeSobre()}<button class="boton boton--oro" type="button">${ultimo ? "Cruzar a Lanka" : `Empezar el día ${dia + 2}`}</button>`)
     .querySelector("button").addEventListener("click", ultimo ? cruzar : () => empezarDia(dia + 1), { once: true });
 }
 
@@ -288,7 +288,7 @@ async function iniciar() {
     guia("No pude cargar el puente. Probá de nuevo con conexión.");
     return;
   }
-  await prepararAventura();
+  await prepararAventura("puente");
   addEventListener("pointermove", moverMano);
   addEventListener("pointerup", soltarMano);
   addEventListener("pointercancel", soltarMano);

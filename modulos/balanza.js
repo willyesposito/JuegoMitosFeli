@@ -159,7 +159,7 @@ async function iniciar() {
     placa(`<p class="balanza-luego">No pude abrir la sala. Probá de nuevo con conexión.</p>`);
     return;
   }
-  await prepararAventura();
+  await prepararAventura("balanza");
   montarEscena();
   empezar(datosBalanza.casos.find(c => !pesado(c)) || datosBalanza.casos[0]);
 }
