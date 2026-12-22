@@ -713,9 +713,9 @@ async function cargarAventuras() {
       ...(espejo || []).map(e => ({ modulo: "espejo", id: e.id, mundo: e.mundo, heroes: [e.griego, e.nordico] })),
       ...encrucijada.map(d => ({ modulo: "encrucijada", id: d.id, heroes: [], alguno: d.respuestas.map(r => r.personaje) })),
       ...reliquias.map(r => ({ modulo: "reliquias", id: r.id, heroes: [r.personaje], pide: r.condicion })),
-      ...balanza.flatMap(b => b.casos.map(c => ({ modulo: "balanza", id: c.id, heroes: cartasDeAventura("balanza", c.id) }))),
-      ...puente.map(() => ({ modulo: "puente", id: "final", heroes: cartasDeAventura("puente") })),
-      ...mictlan.map(() => ({ modulo: "mictlan", id: "final", heroes: cartasDeAventura("mictlan") }))
+      ...balanza.flatMap(b => b.casos.map(c => ({ modulo: "balanza", id: c.id, heroes: [] }))),
+      ...puente.map(() => ({ modulo: "puente", id: "final", heroes: [] })),
+      ...mictlan.map(() => ({ modulo: "mictlan", id: "final", heroes: [] }))
     ];
   } catch (e) { aventuras = null; }
   return aventuras;
@@ -749,35 +749,36 @@ function ganarSobre(nueva) {
   return sobreRecienGanado;
 }
 
-/* Con muy pocas cartas puede no haber ninguna aventura para jugar. En ese caso el
-   Oráculo regala un sobre: nunca hay un callejón sin salida. */
-function regaloSiHaceFalta() {
-  if (!aventuras || estado.sobres.tengo || !quedaAlgoPorSalir() || estado.sobres.mesa.some(sePuedeIntentar)) return false;
-  if (aventurasNuevas().length || aventurasParaRepetir().length) return false;
-  estado.sobres.tengo++;
-  guardarEstado();
-  return true;
-}
-
 /* ---------- Aventuras: los minijuegos de las mitologías nuevas ----------
-   `cartas`: qué carta hay que tener para jugar cada caso; con una sola se abre el
-   juego entero. `premios`: qué capítulo enciende cada tramo completo. Se cobran al
-   terminar el tramo y también al abrir cualquier módulo. Ningún juego regala la
-   carta: si falta, lo jugado queda guardado y el capítulo se enciende al tenerla. */
+   Se juegan desde el principio, sin tener ninguna carta. Por eso siempre hay una
+   aventura para ganar un sobre.
+   `tramos`: lo que hay que completar para terminar el juego. `premios`: qué
+   capítulo enciende cada tramo; si falta la carta, queda guardado y se enciende al
+   conseguirla. Al terminar el juego entero, regala un héroe dorado al azar de su
+   `mitologia`, que se descubre en el Oráculo. */
 const AVENTURAS = {
-  balanza: { nombre: "La Balanza de Maat", cartas: { tehutinejt: "maat", setna: "osiris", mentira: "maat" }, premios: { tehutinejt: ["maat", "cuarenta_y_dos"], setna: ["osiris", "juez_difuntos"] } },
-  puente: { nombre: "El Puente de Rama", cartas: "rama", premios: { final: ["rama", "puente"] } },
-  mictlan: { nombre: "El Viaje al Mictlán", cartas: "mictlantecuhtli", premios: { final: ["mictlantecuhtli", "guardian"] } }
+  balanza: { nombre: "La Balanza de Maat", mitologia: "egipcia", dorado: "héroe dorado egipcio", tramos: ["tehutinejt", "setna", "mentira"], premios: { tehutinejt: ["maat", "cuarenta_y_dos"], setna: ["osiris", "juez_difuntos"] } },
+  puente: { nombre: "El Puente de Rama", mitologia: "hindu", dorado: "héroe dorado hindú", tramos: ["final"], premios: { final: ["rama", "puente"] } },
+  mictlan: { nombre: "El Viaje al Mictlán", mitologia: "azteca", dorado: "héroe dorado azteca", tramos: ["final"], premios: { final: ["mictlantecuhtli", "guardian"] } }
 };
 
-/* Sin `caso`, dice si hay algo para jugar en ese juego. */
-function cartasDeAventura(id, caso) {
-  const { cartas } = AVENTURAS[id];
-  return typeof cartas === "string" ? [cartas] : caso ? [cartas[caso]] : Object.values(cartas);
+const doradosDe = id => personajes.filter(p => p.tier === "dorado" && p.mitologia === AVENTURAS[id].mitologia);
+
+/* El héroe de regalo de un juego: "listo" para descubrir, "guardado" hasta que se
+   publiquen los dorados de su mitología, o null si no hay nada que dar. */
+function regaloDeAventura(id) {
+  if (estado[id]?.heroe || !AVENTURAS[id].tramos.every(t => estado[id]?.completos?.includes(t))) return null;
+  const dorados = doradosDe(id);
+  return !dorados.length ? "guardado" : dorados.some(p => !estaDesbloqueada(p.id)) ? "listo" : null;
 }
-const aventuraAbierta = (id, caso) => cartasDeAventura(id, caso).some(estaDesbloqueada);
-// ninguna de sus cartas está publicada: todavía no hay manera de abrirlo
-const aventuraEnConstruccion = id => !cartasDeAventura(id).some(porId);
+const regalosListos = () => Object.keys(AVENTURAS).filter(id => regaloDeAventura(id) === "listo");
+
+// elige al héroe y lo anota, para que cada juego regale uno solo; descubrirlo le toca a quien llama
+function tomarRegalo(id) {
+  estado[id].heroe = alAzar(doradosDe(id).filter(p => !estaDesbloqueada(p.id))).id;
+  guardarEstado();
+  return estado[id].heroe;
+}
 
 function cobrarAventuras() {
   const nuevos = [];

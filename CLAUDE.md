@@ -22,7 +22,7 @@ El producto no es una app de cartas: es un mundo modular donde cada juego compar
 1. **Descubrir cartas es el enganche inicial.** Barato y rápido. Es la puerta, no la casa. Si descubrir cuesta, el juego se agota.
 2. **Enriquecer historias es lo que retiene.** Cada carta se cuenta en capítulos que se encienden jugando otros módulos. El premio de jugar es más historia para leer.
 
-**Regla de oro derivada:** jugar cualquier módulo siempre suma historia y fallar nunca bloquea. Cada mito, viaje o minijuego se abre al conseguir la carta de su personaje (Willy, 2026-12-22), y ningún juego regala una carta. El progreso es acumulativo y siempre hacia adelante.
+**Regla de oro derivada:** jugar cualquier módulo siempre suma historia y fallar nunca bloquea. Cada mito o viaje se abre al conseguir la carta de su personaje. Los minijuegos de otras mitologías (Balanza, Puente y Mictlán) se juegan desde el principio y, al terminarlos, cada uno regala un héroe dorado al azar de su cultura (Willy, 2026-12-22). El progreso es acumulativo y siempre hacia adelante.
 
 **Criterio de terminado:** una ola está terminada cuando la jugadora la usó sola, entendió las reglas sin que se las expliquen dos veces, y volvió por decisión propia. No cuando compila.
 

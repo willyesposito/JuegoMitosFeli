@@ -206,14 +206,26 @@ function pantallaTodoDescubierto() {
     </div>`);
 }
 
-/* ---------- El comienzo: la mesa si quedó algo por adivinar; si no, el sobre ---------- */
+/* ---------- El comienzo: el regalo si hay uno; la mesa si quedó algo por adivinar; si no, el sobre ---------- */
 
 function iniciarConsulta() {
   if (!candidatosSinDescubrir().length) { pantallaTodoDescubierto(); return; }
+  if (regalosListos().length) { pantallaRegalo(regalosListos()[0]); return; }
   if (estado.sobres.mesa.some(sePuedeIntentar)) { pantallaMesa(); return; }
-  const regalo = regaloSiHaceFalta();
   pantallaSobre();
-  if (regalo) avisar("El Oráculo te regala un sobre", "sobre");
+}
+
+/* El héroe dorado que se gana al terminar un juego de otra mitología: es un regalo,
+   así que se abre sin adivinar. */
+function pantallaRegalo(juego) {
+  const { nombre, dorado } = AVENTURAS[juego];
+  pintar(`
+    <p class="guia">Terminaste ${nombre} y ganaste un ${dorado}</p>
+    <div class="oraculo-altar"><button class="oraculo-cosa" id="oraculo-tocar-regalo" aria-label="Descubrir quién es">${dibujoCarta()}</button></div>
+    <div class="oraculo-pie"><button class="boton boton--oro" id="oraculo-regalo">Descubrir quién es</button></div>`);
+  const abrir = () => { if (!abriendo && regaloDeAventura(juego) === "listo") revelar(tomarRegalo(juego), false); };
+  alTocar("oraculo-regalo", abrir);
+  alTocar("oraculo-tocar-regalo", abrir);
 }
 
 // una aventura para ganar el próximo sobre: primero las que no jugó

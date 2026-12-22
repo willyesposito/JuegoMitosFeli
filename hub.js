@@ -121,9 +121,8 @@ async function progresoReliquias() {
 // porque al volver a jugar se empiezan de nuevo
 async function progresoEtapas(id, campo) {
   const [datosJuego] = await publicadosDe(id);
-  if (!datosJuego || aventuraEnConstruccion(id)) return null;
-  if (!aventuraAbierta(id)) return fraccion(0, 0, "por abrir");
-  const hechas = estado[id]?.completos || [], abiertos = datosJuego[campo].filter(x => aventuraAbierta(id, x.id));
+  if (!datosJuego) return null;
+  const hechas = estado[id]?.completos || [], abiertos = datosJuego[campo];
   const hechos = campo === "casos" ? abiertos.filter(c => hechas.includes(c.id)).length : hechas.includes("final") ? abiertos.length : hechas.length;
   return fraccion(Math.min(hechos, abiertos.length), abiertos.length);
 }
@@ -274,6 +273,7 @@ function configurarVuelo() {
    tareas). ---------- */
 
 function proximaAventura() {
+  if (regalosListos().length) return { href: "oraculo.html", texto: `Un <b>${AVENTURAS[regalosListos()[0]].dorado}</b> te espera en el Oráculo` };
   const faltan = personajes.some(p => !estaDesbloqueada(p.id));
   if (faltan && estado.sobres.tengo) return { href: "oraculo.html", texto: `Tenés <b>${estado.sobres.tengo} ${estado.sobres.tengo === 1 ? "sobre" : "sobres"}</b> para abrir en el Oráculo` };
   if (faltan && estado.sobres.mesa.some(sePuedeIntentar)) return { href: "oraculo.html", texto: "Quedó algo por adivinar en la mesa del Oráculo" };

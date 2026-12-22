@@ -94,7 +94,7 @@ Nada de acá se construye sin instrucción explícita.
 
 ## 4 bis. Minijuegos de las mitologías nuevas (publicados)
 
-Publicados el 22/12/2026 por pedido de Willy. Corregido el mismo día por Willy: se juegan recién al conseguir la carta, como el resto. Qué carta abre cada uno y qué capítulo enciende está en `AVENTURAS`, en `nucleo.js` (`aventuraAbierta`). Mientras las cartas de Rama y Mictlantecuhtli no estén publicadas, sus islas quedan en construcción y se abren solas al publicarlas. Falta medir la fluidez en un celular. Fuentes, interpretaciones y notas de suavizado: `Documentacion/contenido para mergear/minijuegos_nuevos_2026-12.md`. Lo común a los tres (progreso, hoja de cuento, arranque de la escena) está en `modulos/aventura.js`.
+Publicados el 22/12/2026 por pedido de Willy. Decisión final de Willy, del mismo día: se juegan desde el principio, sin ninguna carta, y al terminar cada uno regala un héroe dorado al azar de su cultura, que se descubre en el Oráculo sin adivinar. Qué capítulo enciende cada uno está en `AVENTURAS`, en `nucleo.js`; si falta la carta, el capítulo queda guardado. Mientras no haya dorados hindúes o aztecas publicados, el regalo también queda guardado y aparece solo al publicarlos. Falta medir la fluidez en un celular. Fuentes, interpretaciones y notas de suavizado: `Documentacion/contenido para mergear/minijuegos_nuevos_2026-12.md`. Lo común a los tres (progreso, hoja de cuento, arranque de la escena) está en `modulos/aventura.js`.
 
 ### La Balanza de Maat (egipcia) — `balanza.html`
 
@@ -109,7 +109,7 @@ Publicados el 22/12/2026 por pedido de Willy. Corregido el mismo día por Willy:
 | 3 | `final` | Mira cómo quedó la balanza | Cómo sigue la historia y ¿Por qué? |
 | 4 | `cierre` | Termina los tres casos | «Los dos entierros» |
 
-* **Fuente de capítulos:** `balanza:<caso>`, 2 capítulos. `tehutinejt` enciende `cuarenta_y_dos` de Maat y `setna` enciende `juez_difuntos` de Osiris. `mentira` solo suma su propia historia. `tehutinejt` y `mentira` se abren con la carta de Maat; `setna`, con la de Osiris.
+* **Fuente de capítulos:** `balanza:<caso>`, 2 capítulos. `tehutinejt` enciende `cuarenta_y_dos` de Maat y `setna` enciende `juez_difuntos` de Osiris. `mentira` solo suma su propia historia. Al terminar los tres casos, un héroe dorado egipcio.
 * **Excepciones:** al errar, la frase vuelve más tarde y se dice qué parte releer. En Difícil no se puede releer hasta errar.
 
 ### El Puente de Rama (hindú) — `puente.html`
@@ -124,7 +124,7 @@ Publicados el 22/12/2026 por pedido de Willy. Corregido el mismo día por Willy:
 | 2 | `piedras`, `escollos` | Gira y arrastra las piedras hasta tapar el agua | El tramo queda firme |
 | 3 | `final` | Completa los cinco días | Vuelo sobre el puente, historia y ¿Por qué? |
 
-* **Fuente de capítulos:** `puente:final`, 1 capítulo: `puente` de Rama. Se abre con la carta de Rama.
+* **Fuente de capítulos:** `puente:final`, 1 capítulo: `puente` de Rama. Al terminar, un héroe dorado hindú.
 * **Excepciones:** se puede sacar y probar sin límite. Hanuman siempre puede traer una piedra a su lugar. En Fácil la primera viene puesta; en Difícil sobra una.
 
 ### El Viaje al Mictlán (azteca) — `mictlan.html`
@@ -139,7 +139,7 @@ Publicados el 22/12/2026 por pedido de Willy. Corregido el mismo día por Willy:
 | 2 | `modulos/mictlan-reglas.js` | Avanza o espera, por turnos y sin reloj | Llegan los dos a la puerta |
 | 3 | `final` | Completa las cinco etapas | Llegada ante Mictlantecuhtli y ¿Por qué? |
 
-* **Fuente de capítulos:** `mictlan:final`, 1 capítulo: `guardian` de Mictlantecuhtli. Se abre con la carta de Mictlantecuhtli.
+* **Fuente de capítulos:** `mictlan:final`, 1 capítulo: `guardian` de Mictlantecuhtli. Al terminar, un héroe dorado azteca.
 * **Excepciones:** si algo los alcanza, se vuelve un solo paso. "Olfatear" muestra el próximo paso bueno. En Fácil hay un tablero por etapa; en Difícil no se marca el peligro del turno siguiente.
 
 ## 5. Checklist antes de publicar algo en vivo

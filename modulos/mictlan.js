@@ -159,7 +159,7 @@ async function terminar() {
     removeEventListener("pointerdown", saltar);
   }
   hojaCuento($m("hoja"), {
-    previo: "El noveno lugar", ...datosMictlan.final, encendidos,
+    previo: "El noveno lugar", ...datosMictlan.final, encendidos, juego: "mictlan",
     botones: [{ texto: "Hacer el viaje otra vez", alTocar: () => { estado.mictlan.completos = ["final"]; guardarEstado(); empezarEtapa(0); } }]
   });
 }
@@ -186,7 +186,7 @@ async function iniciar() {
     guia("No pude cargar el camino. Probá de nuevo con conexión.");
     return;
   }
-  if (!await prepararAventura("mictlan")) return;
+  await prepararAventura();
   $m("camino").addEventListener("pointerdown", bajaDedo);
   addEventListener("pointerup", subeDedo);
   addEventListener("pointercancel", () => { tactoCamino = null; });
