@@ -33,7 +33,7 @@ void main(){
   if(uPiedra>.001){
     float li=max(texture2D(tLi,vL.xy/${(RADIO * 2).toFixed(2)}+.5).r,uToda*1.6-.3+(vL.y*.10));float q=li*1.25-(n2*.45+n1*.25)+.14;float k=smoothstep(.47,.53,q);
     vec3 Np=bulto(N0,w,1.5,.16);float d=max(0.,dot(Np,L1));float gr=smoothstep(.030,.0,abs(fb(vL.xy*.42+n1*.12)-.5))*.55;
-    vec3 p=vec3(.34,.32,.38)*(.45+.95*n2)*(1.-gr)*(vec3(.24,.22,.36)+vec3(1.,.95,.88)*d*1.05);p+=uCo*gr*(.10+.10*sin(uT*1.7+vL.x*4.));p+=vec3(.4,.42,.8)*pow(1.-max(dot(N0,V),0.),3.)*.14;
+    vec3 p=vec3(.44,.41,.47)*(.45+.95*n2)*(1.-gr)*(vec3(.24,.22,.36)+vec3(1.,.95,.88)*d*1.05);p+=uCo*gr*(.10+.10*sin(uT*1.7+vL.x*4.));p+=vec3(.4,.42,.8)*pow(1.-max(dot(N0,V),0.),3.)*.14;
     c=mix(p,c,mix(1.,k,uPiedra));c+=uCo*(exp(-abs(q-.5)*30.)*.95+exp(-max(.5-q,0.)*9.)*step(q,.5)*.30*smoothstep(.02,.25,li))*uPiedra*step(.02,li);}
   // en sombras: solo se adivina la forma
   if(uVelo>.001){float f=pow(1.-max(dot(N0,V),0.),2.2);vec3 v=vec3(.020,.014,.045)+uCo*f*(.16+.30*fb(vL.xy*.4+uT*.02))+vec3(.35,.32,.7)*pow(max(0.,dot(N0,L1)),6.)*.05;c=mix(c,v,uVelo);}
@@ -119,7 +119,7 @@ class Tesoro extends Base {
   // la piedra que queda salta toda junta
   rescata(t) {
     this.sola = null; const { v } = this, tl = this.tl = gsap.timeline({ paused: true }), p = .42; for (let i = 0; i < 60; i++) this.tira((Math.random() - .5) * 1.7, (Math.random() - .5) * 1.7, 1);
-    this.golpe(p, { flash: .55, temblor: .4, onda: .035, zoom: .12, expo: 1.35 }); tl.fromTo(v, { toda: 0 }, { toda: .45, duration: p, ease: 'power2.in' }, 0).to(v, { toda: 1, duration: .35, ease: 'power2.out' }, p).fromTo(v, { bri: 0 }, { bri: .12, duration: p, ease: 'power3.in' }, 0).to(v, { bri: 0, duration: .7 }, p + .04).fromTo(v, { an: 0 }, { an: 1, duration: 1.1, ease: 'none', immediateRender: false }, p)
+    this.golpe(p, { flash: .32, temblor: .4, onda: .035, zoom: .12, expo: 1.35 }); tl.fromTo(v, { toda: 0 }, { toda: .45, duration: p, ease: 'power2.in' }, 0).to(v, { toda: 1, duration: .35, ease: 'power2.out' }, p).fromTo(v, { bri: 0 }, { bri: .06, duration: p, ease: 'power3.in' }, 0).to(v, { bri: 0, duration: .7 }, p + .04).fromTo(v, { an: 0 }, { an: 1, duration: 1.1, ease: 'none', immediateRender: false }, p)
       .fromTo(v, { luz: 0 }, { luz: 1, duration: .3 }, p - .08).to(v, { luz: .35, duration: 1.6 }, p + .5).fromTo(v, { giro: 0 }, { giro: TAU, duration: 1.9, ease: 'power2.inOut' }, p - .1).fromTo(v, { sube: 0 }, { sube: .16, duration: .6, ease: 'back.out(2)' }, p).to(v, { sube: 0, duration: .8, ease: 'sine.inOut' }, p + .9); this.p0 = p; this.final = p + 2.0; this.va = t;
   }
   cada(t) {
