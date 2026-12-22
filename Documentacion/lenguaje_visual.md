@@ -82,7 +82,7 @@ Salen todos de `iconos-ui.js`, con `iconoUI("clave")`. Dos tonos: línea y zona 
 Decisión de Willy (2026-12-22): lo que no está disponible se ve en gris o en construcción, no se esconde. Sale solo de los datos, no hay nada que prender a mano:
 
 - **Una isla** está en construcción mientras su archivo de `data/` no tenga ningún elemento en `"publicado"`: gris, con andamios, y al tocarla una ventana cuenta qué va a ser (campo `espera` de `MODULOS`, en `hub.js`).
-- **Una carta** está en construcción mientras su personaje no tenga ningún capítulo publicado: la Colección muestra el marco de su mitología en gris, sin decir quién es. No entra al Oráculo ni a ninguna cuenta, así la colección siempre se puede completar.
+- **Una carta** cuyo personaje no tiene ningún capítulo publicado no se muestra: la Colección solo tiene las cartas ya ganadas (decisión de Guille, 2026-12-22, posterior a la anterior). No entra al Oráculo ni a ninguna cuenta, así la colección siempre se puede completar.
 
 Los marcos hindú (flores de loto) y azteca (greca escalonada) siguen el mismo armado que los demás: uno con relieve para la carta en 3D y tres planos, uno por metal.
 

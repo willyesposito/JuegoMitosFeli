@@ -2,7 +2,7 @@
 
 Cómo funciona Mundo de Mitos hoy: qué desbloquea qué, cuándo hay premio, qué pasa al fallar y qué cambia con la dificultad.
 
-Al día con la versión **3.28.1** (22/12/2026). Describe lo que está publicado. Lo que está en borrador figura aparte, al final.
+Al día con la versión **3.29.0** (22/12/2026). Describe lo que está publicado. Lo que está en borrador figura aparte, al final.
 
 ## 1. El juego en un minuto
 
@@ -89,6 +89,12 @@ Cada capítulo se enciende de una manera fija, y la carta dice cuál:
 | El Mapa del Héroe | 14 |
 | Las Reliquias | 26 |
 | Balanza, Puente y Mictlán | 4 |
+
+**La Colección** muestra solo las cartas que ya se ganaron, todas juntas. Arriba se ve cuántas son de las que hay en total.
+
+- **Orden:** primero las últimas conseguidas. Se puede cambiar a por nombre, por mitología o por nivel (oro, plata, bronce).
+- **Favoritas:** la estrella en la esquina de cada carta la marca. Las favoritas van siempre primero, con cualquier orden, y cada perfil tiene las suyas.
+- **Mitologías:** los botones de arriba dejan ver una sola, y aparecen las que ya tienen alguna carta.
 
 Los premios que se ven en la carta:
 

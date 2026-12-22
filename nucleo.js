@@ -197,7 +197,7 @@ function perfilNuevo(nombre, dificultad) {
     dificultad: DIFICULTADES.includes(dificultad) ? dificultad : "normal",
     creado: new Date().toISOString().slice(0, 10),
     global,
-    coleccion: { vistas: [] },
+    coleccion: { vistas: [], favoritas: [] },
     oraculo: { fecha: "", modo: "facil", resueltas: [], deseo: null, abanicosSinDeseo: 0 },
     cielo: { completadas: [] },
     sets: { revelados: [] },
@@ -219,7 +219,7 @@ function normalizarPerfil(p) {
   // historia completa ya celebrada, sin importar el tier.
   base.global.completas = Array.isArray(g.completas) ? g.completas : (Array.isArray(g.doradas) ? g.doradas : []);
   base.global.logros = Array.isArray(g.logros) ? g.logros : [];
-  if (p.coleccion && Array.isArray(p.coleccion.vistas)) base.coleccion = p.coleccion;
+  if (p.coleccion && Array.isArray(p.coleccion.vistas)) base.coleccion = { ...p.coleccion, favoritas: Array.isArray(p.coleccion.favoritas) ? p.coleccion.favoritas : [] };
   if (p.oraculo && typeof p.oraculo === "object") {
     base.oraculo = {
       fecha: typeof p.oraculo.fecha === "string" ? p.oraculo.fecha : "",

@@ -18,14 +18,16 @@ body { --luz: #ffd867; --tinte: 26, 16, 52; }
 .herramientas { display: flex; align-items: center; gap: 10px; padding: 8px 14px 4px; }
 .herramientas .campo { flex: 1; min-width: 0; }
 
-.estante { padding: 20px 14px 0; }
-.estante h2 { display: flex; align-items: center; gap: 9px; font: 800 1.3rem/1.2 var(--inscripcion); color: var(--oro); text-shadow: 0 1px 2px var(--noche-0), 0 0 14px var(--noche-0); }
-.estante h2 .icono-ui { width: 26px; height: 26px; }
-.estante h2 small { margin-left: auto; font: 800 1.0625rem/1 var(--voz); color: var(--marfil-suave); }
-.estante-barra { display: block; height: 4px; margin: 8px 0 16px; border-radius: 9px; background: rgba(255, 216, 103, .2); overflow: hidden; }
-.estante-barra i { display: block; height: 100%; border-radius: 9px; background: linear-gradient(90deg, #d48a25, #ffe08a); }
-.estante-cartas { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 20px 14px; }
-.galeria--chicas .estante-cartas { grid-template-columns: repeat(auto-fill, minmax(98px, 1fr)); gap: 16px 10px; }
+.galeria { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 20px 14px; padding: 16px 14px 0; }
+.galeria--chicas { grid-template-columns: repeat(auto-fill, minmax(98px, 1fr)); gap: 16px 10px; }
+
+.celda { position: relative; min-width: 0; display: grid; }
+.estrella { position: absolute; z-index: 4; top: 0; right: 0; width: 44px; height: 44px; display: grid; place-items: center; border-radius: 50%; }
+.estrella::before { content: ""; position: absolute; inset: 6px; border-radius: 50%; background: rgba(8, 5, 24, .72); box-shadow: inset 0 0 0 1px rgba(255, 216, 103, .45); }
+.estrella .icono-ui { position: relative; width: 21px; height: 21px; color: var(--marfil); }
+.estrella.activa .icono-ui { color: var(--oro); }
+.estrella.activa .icono-ui path { fill: currentColor; }
+.estrella:active { scale: .9; }
 
 .carta { display: flex; flex-direction: column; align-items: stretch; gap: 7px; min-width: 0; content-visibility: auto; contain-intrinsic-size: auto 280px; padding: 3px; margin: -3px; transition: scale .16s; border-radius: 12px; }
 button.carta:active { scale: .965; }
@@ -50,8 +52,8 @@ button.carta:active { scale: .965; }
 .naipe-caja--arco .naipe-marco::after { content: ""; position: absolute; inset: 0; background: linear-gradient(120deg, #ff5a6e, #ff9f43, #ffd867, #6ee7a0, #5ec8ff, #7b8cff, #c77dff, #ff5a6e); mix-blend-mode: color; -webkit-mask: var(--marco) center / 100% 100%; mask: var(--marco) center / 100% 100%; }
 /* un reflejo que cruza la carta cada tanto */
 .naipe-brillo { position: absolute; z-index: 3; inset: -20% -60%; background: linear-gradient(105deg, transparent 42%, rgba(255, 248, 224, .42) 50%, transparent 58%); translate: -70% 0; animation: naipe-reflejo 7s ease-in-out infinite; pointer-events: none; }
-.carta:nth-child(3n) .naipe-brillo { animation-delay: 1.7s; }
-.carta:nth-child(4n + 1) .naipe-brillo { animation-delay: 3.4s; }
+.celda:nth-child(3n) .naipe-brillo { animation-delay: 1.7s; }
+.celda:nth-child(4n + 1) .naipe-brillo { animation-delay: 3.4s; }
 .naipe-caja--arco .naipe-brillo { background: linear-gradient(105deg, transparent 34%, rgba(255, 90, 110, .3) 40%, rgba(255, 216, 103, .36) 46%, rgba(110, 231, 160, .36) 52%, rgba(94, 200, 255, .36) 58%, transparent 66%); }
 @keyframes naipe-reflejo { 0%, 62% { translate: -70% 0; } 88%, 100% { translate: 70% 0; } }
 .naipe-placa { position: absolute; left: 15%; right: 15%; bottom: 5.7%; height: 9%; display: grid; place-items: center; clip-path: polygon(5% 0, 95% 0, 100% 50%, 95% 100%, 5% 100%, 0 50%); background: var(--metal-canto); }
@@ -60,15 +62,6 @@ button.carta:active { scale: .965; }
 /* le falta un solo capítulo: late una luz detrás */
 .carta--casi .naipe-caja::after { content: ""; position: absolute; inset: 0; z-index: 3; border-radius: inherit; box-shadow: inset 0 0 0 2px var(--oro-claro), inset 0 0 26px rgba(255, 216, 103, .6); animation: carta-late 2.4s ease-in-out infinite alternate; }
 @keyframes carta-late { from { opacity: .12; } to { opacity: .9; } }
-
-.carta--velada .naipe-caja { background: url("imagenes/pantallas/dorso.webp") center / 100% 100%; opacity: .72; filter: brightness(.6) saturate(.85); box-shadow: none; }
-/* Todavía en construcción: el marco de su mitología, en gris y vacío */
-.estante--obra h2 { margin-bottom: 14px; }
-.estante--obra .estante-cartas { grid-template-columns: repeat(auto-fill, minmax(98px, 1fr)); gap: 16px 10px; }
-.carta--obra { cursor: default; }
-.carta--obra .naipe-caja { display: grid; place-items: center; color: #8f8ca3; background: repeating-linear-gradient(135deg, #232036 0 14px, #1c1a2d 14px 28px); filter: grayscale(1) brightness(.78); }
-.carta--obra .naipe-caja > .icono-ui { width: 38%; height: auto; aspect-ratio: 1; }
-.carta--obra .carta-nombre, .estante--obra h2, .estante--obra h2 small { color: #b9b6c8; }
 
 /* La acción de la pantalla, siempre a mano */
 .abrir-otra { position: absolute; z-index: 4; left: 50%; bottom: calc(16px + env(safe-area-inset-bottom)); margin: 0; translate: -50% 0; white-space: nowrap; }
@@ -194,9 +187,9 @@ button.carta:active { scale: .965; }
 
 /* ---------- Tablet y pantallas grandes ---------- */
 @media (min-width: 600px) and (min-height: 600px) {
-  .estante-cartas { grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 24px 18px; }
-  .galeria--chicas .estante-cartas, .estante--obra .estante-cartas { grid-template-columns: repeat(auto-fill, minmax(124px, 1fr)); }
-  .mitos, .herramientas, .estante { padding-inline: 22px; }
+  .galeria { grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 24px 18px; }
+  .galeria--chicas { grid-template-columns: repeat(auto-fill, minmax(124px, 1fr)); }
+  .mitos, .herramientas, .galeria { padding-inline: 22px; }
   .abierta-carta { width: min(78cqw, 96cqh * .75, 640px); }
   .abierta-pie { max-width: 34rem; padding-bottom: calc(26px + env(safe-area-inset-bottom)); }
   .reverso { width: min(80cqw, 100cqh * .75, 620px); min-height: min(106cqw, 100cqh, 800px); }
