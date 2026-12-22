@@ -381,6 +381,32 @@ function guardarEstado() {
   } catch (e) { /* sin localStorage (modo incógnito): el juego sigue, sin persistir */ }
 }
 
+/* ---------- Copia de la partida ----------
+   Un archivo con todos los perfiles, que se guarda y se lee en el dispositivo.
+   No se manda a ningún lado. */
+
+function guardarCopia() {
+  const enlace = document.createElement("a");
+  enlace.href = URL.createObjectURL(new Blob([JSON.stringify(datos)], { type: "application/json" }));
+  enlace.download = `mundo-de-mitos-partida-${new Date().toLocaleDateString("sv")}.json`;
+  enlace.click();
+  setTimeout(() => URL.revokeObjectURL(enlace.href), 1000);
+}
+
+// devuelve la copia lista para usar, o null si el archivo no es una partida
+function leerCopia(texto) {
+  try {
+    const d = JSON.parse(texto);
+    if (!Array.isArray(d.perfiles) || !d.perfiles.length || !d.perfiles.every(p => Array.isArray(p?.global?.descubiertos))) return null;
+    d.perfiles.forEach(p => { p.nombre = String(p.nombre || "Jugadora").replace(/[<>&"]/g, "").slice(0, 24); });
+    return { perfilActivo: d.perfilActivo, perfiles: d.perfiles.slice(0, MAX_PERFILES) };
+  } catch (e) { return null; }
+}
+
+function recuperarCopia(copia) {
+  localStorage.setItem(CLAVE_GUARDADO, JSON.stringify(copia));
+}
+
 /* ---------- Personajes ----------
    Un personaje solo entra al juego en vivo cuando tiene al menos un capítulo
    "publicado" (ver regla de despliegue de CLAUDE.md). Mientras tanto puede
@@ -857,6 +883,9 @@ function contarHistoriasCompletas() {
    pre-activado. `nombresConstelaciones` es un mapa opcional id → nombre que
    la Colección arma tras leer constelaciones.json. */
 
+/* id de viaje → nombre, para que la pista diga cuál es. Lo llena quien lee viajes.json. */
+const nombresViajes = {};
+
 function pistaCapituloVelado(capitulo, encendido, nombresConstelaciones, personaje) {
   if (encendido) return "Ya lo desbloqueaste — el texto todavía se está terminando de escribir.";
   const fuente = capitulo.fuente || "";
@@ -884,10 +913,11 @@ function pistaCapituloVelado(capitulo, encendido, nombresConstelaciones, persona
     return "Resolvé el desafío del Oráculo en modo difícil, sin fallar ni una vez.";
   }
   if (modulo === "ordena") {
-    return "Secuenciá ese mito en Ordená el Mito para encender este capítulo.";
+    return "Poné en orden su historia en Ordená el Mito para encender este capítulo.";
   }
   if (modulo === "mapa") {
-    return "Recorré ese viaje en El Mapa del Héroe para encender este capítulo.";
+    const viaje = nombresViajes[condicion];
+    return `Recorré ${viaje ? `«${viaje}»` : "su viaje"} en El Mapa del Héroe para encender este capítulo.`;
   }
   if (modulo === "espejo") {
     // No nombra al compañero: decirlo de antemano resuelve media tarea del
@@ -918,7 +948,7 @@ function pistaCapituloVelado(capitulo, encendido, nombresConstelaciones, persona
   }
   if (modulo === "encrucijada") {
     // No dice cuál es el desafío: saberlo de antemano regala la respuesta.
-    return `En La Encrucijada hay un problema que ${personaje ? personaje.nombre : "este personaje"} sabe resolver. Encontralo para encender este capítulo.`;
+    return `Encontrá en La Encrucijada el problema que ${personaje ? personaje.nombre : "este personaje"} sabe resolver para encender este capítulo.`;
   }
   const nombre = NOMBRE_MODULO_FUENTE[modulo];
   return nombre
@@ -997,6 +1027,9 @@ async function cargarCatalogosDestino() {
     leer("data/reliquias.json"), leer("data/encrucijadas.json"), cargarParesEspejo()
   ]);
   catalogosDestino = { cielo, ordena, mapa, reliquia, encrucijada };
+  try {
+    (await (await fetch("data/viajes.json")).json()).forEach(v => { nombresViajes[v.id] = v.nombre; });
+  } catch (e) { /* sin archivo: la pista dice "su viaje" */ }
   return catalogosDestino;
 }
 

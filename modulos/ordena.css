@@ -57,6 +57,7 @@ body:has(#ordena-area.oculto) .lienzo { display: none; }
 
 /* el nombre del capítulo, grande, cuando la ilustración se completa */
 .ordena-nombre { position: absolute; left: 16px; right: 16px; bottom: 11%; z-index: 9; text-align: center; text-wrap: balance; font: 800 clamp(1.8rem, 8.4vw, 2.9rem)/1.12 var(--inscripcion); color: #fff8e4; text-shadow: 0 0 26px #ffb848, 0 2px 5px #000, 0 0 3px #000; animation: ordena-nombre .6s cubic-bezier(.2, 1.5, .4, 1) both; }
+.ordena-nombre small { display: block; margin-top: 8px; font-size: .45em; }
 body:not(.con-lienzo) .ordena-nombre { animation-delay: .35s; }
 @keyframes ordena-nombre { from { opacity: 0; transform: scale(1.8); } }
 
