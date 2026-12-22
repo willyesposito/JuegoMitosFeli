@@ -10111,7 +10111,7 @@
         "texto": "Cerca de Cumas, en la costa de Italia, había una cueva enorme abierta en la roca. Ahí vivía la Sibila, una mujer que podía decir lo que iba a pasar. Escribía sus versos en hojas de árbol, las ordenaba y las dejaba guardadas adentro. Mientras nadie entraba, el mensaje se quedaba quieto y se podía leer. Pero si alguien abría la puerta, entraba una brisa, las hojas volaban por toda la cueva y la Sibila no se molestaba en juntarlas. Muchos se iban sin respuesta. Por eso a Eneas le dieron un consejo antes de llegar: pedirle que no escribiera su futuro, que lo dijera con su propia voz.",
         "porque": "Las hojas que se desordenan dicen que saber el futuro no alcanza: hay que saber preguntar y prestar atención. Una respuesta mal cuidada se convierte en un montón de palabras sueltas.",
         "fuente": "descubrimiento",
-        "estado": "borrador"
+        "estado": "publicado"
       },
       {
         "id": "rama_dorada",
@@ -10119,7 +10119,7 @@
         "texto": "Eneas quería volver a ver a su padre, que ya había muerto. La Sibila le advirtió que bajar al mundo de abajo era fácil; lo difícil era volver. Para entrar y salir necesitaba una rama de oro escondida en un árbol, en lo más cerrado del bosque: era el regalo que pedía Proserpina, la reina de ese lugar. Si el destino lo llamaba, la rama se dejaría cortar; si no, ninguna fuerza podría arrancarla. Eneas la encontró y la Sibila lo guió por la oscuridad. Cuando Cerbero, el perro de tres cabezas, les cortó el paso, ella le tiró una torta que lo hizo dormir. Así llegaron hasta su padre.",
         "porque": "La Sibila no pelea ni reemplaza a Eneas: sabe el camino, las condiciones y los peligros. El mito muestra que un buen guía no camina por vos, camina con vos.",
         "fuente": "vinculo:eneas",
-        "estado": "borrador"
+        "estado": "publicado"
       },
       {
         "id": "granos_de_polvo",
@@ -10127,7 +10127,7 @@
         "texto": "Cuando la Sibila era joven, el dios Apolo se enamoró de ella y le ofreció cualquier cosa que quisiera. Ella señaló un montoncito de polvo y pidió vivir tantos años como granos tenía. Se olvidó de un detalle: pedir también ser joven todo ese tiempo. Apolo podía darle eso, pero solo si ella aceptaba su amor, y ella dijo que no. Los años empezaron a pasar. Cuando conoció a Eneas llevaba siete siglos de vida y todavía le faltaban trescientos. Contaba que de a poco se iba a hacer cada vez más pequeña, hasta que nadie la reconociera al verla. Pero le iba a quedar algo: la voz.",
         "porque": "Es un cuento sobre pedir deseos con cuidado: la cantidad no es lo mismo que la calidad. Y también sobre lo que queda de alguien que sabe mucho: aun cuando no se lo ve, se lo escucha.",
         "fuente": "vinculo:apolo",
-        "estado": "borrador"
+        "estado": "publicado"
       }
     ],
     "pistas_deduccion": [
@@ -10167,7 +10167,8 @@
         ],
         "correcta": 0
       }
-    ]
+    ],
+    "imagen": "imagenes/sibila_cumas.jpg"
   },
   {
     "id": "camila",
@@ -10199,7 +10200,7 @@
         "texto": "Metabo era un rey al que su pueblo echó por gobernar con dureza. Escapó llevando en brazos a su hija, todavía bebé, con los enemigos pisándole los talones. De pronto se topó con un río crecido por las lluvias. Podía cruzarlo nadando, pero no con la nena encima. Entonces la envolvió en corteza suave, la ató a su lanza y le pidió a la diosa Diana que la cuidara: si la salvaba, sería suya. Arrojó la lanza con toda su fuerza y la bebé pasó volando sobre el agua. Él se tiró al río, llegó a la otra orilla y encontró la lanza clavada en el pasto, con su hija sana. La llamó Camila.",
         "porque": "Camila empieza su vida cruzando un río por el aire, sostenida por un arma y por una promesa. El mito anuncia desde el principio cómo va a ser: veloz, valiente y dedicada a Diana.",
         "fuente": "descubrimiento",
-        "estado": "borrador"
+        "estado": "publicado"
       },
       {
         "id": "hija_del_bosque",
@@ -10207,7 +10208,7 @@
         "texto": "Camila creció en los montes, lejos de las ciudades. Su padre le enseñó a usar la jabalina, el arco y la honda, y de chica ya cazaba aves. No aprendió a hilar lana como se esperaba de las muchachas: aprendió a correr. Era tan veloz que, dicen, podía pasar por encima de un campo de trigo sin doblar las espigas, o cruzar el mar sin mojarse los pies. Muchas familias la querían como esposa para sus hijos, pero ella eligió quedarse libre y fiel a Diana, la diosa de la caza, que la quería más que a nadie de su grupo y la llamaba su preferida.",
         "porque": "La velocidad imposible de Camila es la forma poética de decir que nadie podía encasillarla. Elige su propia vida, y el mito la admira por eso.",
         "fuente": "vinculo:artemisa",
-        "estado": "borrador"
+        "estado": "publicado"
       },
       {
         "id": "la_guerra",
@@ -10215,7 +10216,7 @@
         "texto": "Cuando Eneas llegó a Italia, no todos lo recibieron bien, y hubo guerra. Camila se presentó al frente de su propia caballería, con sus compañeras Larina, Tula y Tarpeya a su lado. La gente salía de las casas para verla pasar, con su manto púrpura. En la batalla fue la más valiente de su bando. Un guerrero llamado Arruns no se animó a enfrentarla de frente: la siguió a escondidas, esperó a que estuviera distraída y la hirió desde lejos. Antes de caer, Camila pensó en los suyos y mandó un último mensaje para que alguien defendiera la ciudad. Diana hizo que la recordaran con honor.",
         "porque": "Camila pelea contra el bando de Eneas, y aun así el poema la admira y la llora. Los romanos podían reconocer grandeza en quien estaba del otro lado.",
         "fuente": "vinculo:eneas",
-        "estado": "borrador"
+        "estado": "publicado"
       }
     ],
     "pistas_deduccion": [
@@ -10255,7 +10256,8 @@
         ],
         "correcta": 0
       }
-    ]
+    ],
+    "imagen": "imagenes/camila.jpg"
   },
   {
     "id": "numa",
@@ -10287,7 +10289,7 @@
         "texto": "Después de Rómulo, Roma necesitaba un rey. Eligieron a Numa Pompilio, un hombre de otra ciudad famoso por ser justo y sabio. Antes de aceptar, Numa pidió que les preguntaran a los dioses: un sacerdote le apoyó la mano en la cabeza, miró el cielo y esperó las señales, hasta que llegaron. Numa encontró una ciudad acostumbrada a la guerra y quiso enseñarle a vivir de otra manera. Iba solo a un bosque donde brotaba una fuente, y contaba que ahí conversaba de noche con la ninfa Egeria, que le aconsejaba qué fiestas y reglas establecer. Mientras reinó, Roma estuvo en paz.",
         "porque": "Los romanos tenían un fundador guerrero y le pusieron al lado, como sucesor, un rey pacífico. Así contaban que una ciudad no se hace solo con fuerza: también con leyes, calma y costumbres compartidas.",
         "fuente": "descubrimiento",
-        "estado": "borrador"
+        "estado": "publicado"
       },
       {
         "id": "puertas_cerradas",
@@ -10295,7 +10297,7 @@
         "texto": "Rómulo le había dado a Roma murallas y soldados. Numa quiso darle tiempo para otras cosas. Levantó un templo para Jano, el dios de dos caras, con una regla muy clara: si las puertas estaban abiertas, la ciudad estaba en guerra; si estaban cerradas, había paz. Numa hizo acuerdos con los pueblos vecinos y las cerró. También ordenó el año. Lo dividió en doce meses siguiendo a la luna, agregó días cada tanto para que no se desacomodara con el sol, y marcó qué días eran para trabajar y cuáles para celebrar. Después de él, esas puertas casi nunca volvieron a estar cerradas.",
         "porque": "Unas puertas que se abren o se cierran hacen visible algo que no se puede tocar: la paz. Y ordenar el calendario es ordenar la vida de todos, para que la ciudad tenga un ritmo común.",
         "fuente": "vinculo:romulo_remo",
-        "estado": "borrador"
+        "estado": "publicado"
       }
     ],
     "pistas_deduccion": [
@@ -10335,6 +10337,7 @@
         ],
         "correcta": 0
       }
-    ]
+    ],
+    "imagen": "imagenes/numa.jpg"
   }
 ]

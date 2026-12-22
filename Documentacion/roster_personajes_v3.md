@@ -178,6 +178,6 @@ El mergeo de contenido escrito quedó cerrado, y desde el PR #31 (27 de julio de
 
 Cuando Feli pida un personaje nuevo, se agrega al JSON siguiendo la misma ficha: dones, historia suavizada, sección "¿Por qué?", atributos, tier asignado según densidad de historia (regla 6), y nota de suavizado si el mito original lo necesita. Registrar qué personajes pidió ella (dato de interés para el documento de contexto del proyecto padre).
 
-## Romana: segunda tanda (diciembre 2026, en borrador)
+## Romana: segunda tanda (publicada en diciembre 2026)
 
-Sibila de Cumas (dorado, 3 capítulos), Camila (plateado, 3) y Numa Pompilio (normal, 2). Sin ilustración todavía. Fuentes en `contenido para mergear/romanos_2026-12.md`; el resto de la propuesta, en `ROADMAP.md`.
+Sibila de Cumas (dorado, 3 capítulos), Camila (plateado, 3) y Numa Pompilio (normal, 2). Con ilustración. Fuentes en `contenido para mergear/romanos_2026-12.md`; el resto de la propuesta, en `ROADMAP.md`.

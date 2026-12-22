@@ -1,5 +1,6 @@
 /* Las Reliquias — cada objeto famoso de los mitos se gana jugando otro módulo y
-   se rescata acá, sacándole la piedra con el dedo (doc de olas §5.1). Usa el
+   se rescata acá, sacándole la piedra con un juego de ojo y dedos (el `gesto` de
+   cada una, en modulos/reliquias-gestos.js; doc de olas §5.1). Usa el
    núcleo compartido (nucleo.js) y las piezas comunes (pantalla.js). Los datos
    viven en data/reliquias.json, con el capítulo de cada una adentro mientras
    estén en borrador.
@@ -7,9 +8,9 @@
    Una reliquia puede estar:
    - velada:  falta jugar lo que la gana, o descubrir a su dueño. Se ve la sombra,
               una adivinanza y a dónde ir.
-   - piedra:  está ganada. Se frota hasta que aparece.
+   - piedra:  está ganada. Se acompañan sus luces con los dedos hasta que aparece.
    - entera:  se da vuelta con el dedo y se lee su historia.
-   Frotar no se puede hacer mal, y también se puede limpiar sola con un botón. */
+   No se puede perder, y también se puede limpiar sola con un botón. */
 
 const ALCANZA = .66; // cuánto hay que limpiar para que el resto de la piedra salte
 const CAMINOS = {
@@ -26,6 +27,7 @@ let actual = null;
 let camara = null;
 let ocupada = false; // mientras la piedra salta
 let limpio = 0;
+let gesto = null; // el juego de dedos de la piedra que está a la vista
 
 const el = id => document.getElementById(id);
 
@@ -73,18 +75,40 @@ function abrir(r) {
   el("reliquias-hoja").className = "oculto";
   camara?.pon(r.id, situacion(r));
   render();
+  quitarGesto();
+  if (situacion(r) === "piedra") gesto = crearGesto({
+    escena: el("reliquia-escena"), gesto: r.gesto, nivel: dificultadActual(),
+    alGuiar: frase => { el("reliquias-guia").textContent = frase; },
+    alAvanzar: avanzaGesto
+  });
+}
+
+function quitarGesto() {
+  gesto?.quitar();
+  gesto = null;
+}
+
+/* Cada avance hace caer la piedra más cercana a los dedos */
+let sonado = 0;
+function avanzaGesto(cuanto, puntos) {
+  const paso = Math.floor(cuanto * 12);
+  if (cuanto < 1 && paso !== sonado) { sonar("estrella", paso); vibrar(8); }
+  sonado = paso;
+  camara?.lima(cuanto * .9, puntos);
+  avanzaLimpieza(cuanto * ALCANZA);
 }
 
 function avanzaLimpieza(cuanto) {
   if (ocupada || situacion(actual) !== "piedra") return;
   limpio = Math.max(limpio, cuanto);
   renderProgreso();
-  if (limpio >= ALCANZA) rescatar();
+  if (limpio >= ALCANZA - 1e-6) rescatar();
 }
 
 async function rescatar() {
   const r = actual;
   ocupada = true;
+  quitarGesto();
   el("reliquia-escena").classList.add("salta");
   el("reliquias-guia").textContent = "";
   el("reliquia-accion").replaceChildren();
@@ -114,37 +138,36 @@ function leer() {
 
 const siguiente = () => catalogo.find(r => r !== actual && situacion(r) === "piedra");
 
-/* El dedo frota la piedra o hace girar la reliquia. Sin 3D, cada tramo frotado
-   descubre un poco de la imagen. */
+/* Los dedos juegan con las luces de la piedra, o hacen girar la reliquia. */
 function conectarDedo() {
   const zona = el("reliquia-escena");
-  let antes = null, avisado = 0;
+  let girando = null;
   const suelta = e => {
-    if (!antes) return;
-    antes = null;
+    gesto?.sube(e);
+    if (e.pointerId !== girando) return;
+    girando = null;
     camara?.toca(e.clientX, e.clientY, "suelta");
-  };
-  const mueve = e => {
-    if (!antes || ocupada) return;
-    const tramo = Math.hypot(e.clientX - antes.x, e.clientY - antes.y);
-    antes = { x: e.clientX, y: e.clientY };
-    const c = camara ? camara.toca(e.clientX, e.clientY) : limpio + tramo / 2600;
-    if (situacion(actual) !== "piedra") return;
-    if (e.timeStamp - avisado > 130 && tramo > 2) { avisado = e.timeStamp; sonar("estrella", Math.round(c * 12)); vibrar(8); }
-    avanzaLimpieza(c);
   };
   zona.addEventListener("pointerdown", e => {
     if (ocupada) { camara?.apura(); return; }
     zona.setPointerCapture(e.pointerId);
-    antes = { x: e.clientX, y: e.clientY };
+    if (gesto) { gesto.baja(e); return; }
+    if (girando !== null || situacion(actual) !== "entera") return;
+    girando = e.pointerId;
     camara?.toca(e.clientX, e.clientY);
   });
-  zona.addEventListener("pointermove", mueve);
+  zona.addEventListener("pointermove", e => {
+    gesto?.mueve(e);
+    if (e.pointerId === girando && !ocupada) camara?.toca(e.clientX, e.clientY);
+  });
   zona.addEventListener("pointerup", suelta);
   zona.addEventListener("pointercancel", suelta);
 }
 
 function limpiarSola() {
+  quitarGesto();
+  el("reliquias-guia").textContent = "";
+  el("reliquia-accion").replaceChildren();
   if (camara) { camara.solita(c => avanzaLimpieza(c)); return; }
   const paso = () => { avanzaLimpieza(limpio + .03); if (!ocupada && situacion(actual) === "piedra") setTimeout(paso, 60); };
   paso();
@@ -184,7 +207,6 @@ function render() {
     el("reliquia-texto").textContent = r.que;
     accion.replaceChildren(boton("Leer su historia", "boton--oro", leer));
   } else if (s === "piedra") {
-    el("reliquias-guia").textContent = "Frotala con el dedo para sacarle la piedra";
     el("reliquia-nombre").textContent = "Una reliquia dormida";
     el("reliquia-texto").textContent = r.enigma;
     accion.replaceChildren(boton("Que se limpie sola", "boton--llano", limpiarSola));

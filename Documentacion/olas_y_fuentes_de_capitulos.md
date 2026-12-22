@@ -157,6 +157,8 @@ Sin cambios sobre lo spec'd en `spec_funcional.md` §5. Se ratifica su rol: cap�
 
 ### 5.1 Las Reliquias (`reliquia:`)
 
+> **Cómo se rescatan desde el 2026-12-22 (SW v3.23.0):** el frotado se reemplazó por un juego de coordinación de ojo y dedos (`modulos/reliquias-gestos.js`). El campo `gesto` de cada reliquia dice cuál: `acorde`, o `seguir:`, `juntas:` y `ancla:` más el nombre del recorrido.
+
 **Qué es:** los objetos míticos como micro-colección que vive **adentro de las cartas de sus dueños**, no como colección paralela. Resuelve la pregunta abierta de "¿cartas de objetos?" sin crear una segunda colección que compita con la principal.
 
 **Mecánica:** las reliquias aparecen como hallazgos al completar acciones en cualquier módulo (definición exacta del drop por reliquia en el anexo de contenido: ej. Mjölnir aparece al completar el viaje o constelación que toca a Thor; el hilo de Ariadna, al resolver el mito del laberinto en Ordená). Encontrar una reliquia dispara una pantalla de hallazgo y enciende el capítulo del objeto en la carta de su dueño. La ficha del personaje muestra sus reliquias como íconos: encontradas a color, no encontradas como silueta con pista.

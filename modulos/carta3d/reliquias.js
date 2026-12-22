@@ -1,6 +1,6 @@
 /* Las Reliquias: la cámara del tesoro. Sobre el pedestal está la reliquia elegida:
    en sombras si todavía no se ganó, hecha piedra si está lista para rescatar (se
-   frota con el dedo y la piedra se va cayendo), o entera y brillante, para darla
+   acompañan sus luces con los dedos y la piedra se va cayendo), o entera y brillante, para darla
    vuelta. Sin 3D, abrirCamara rechaza y quedan las imágenes fijas. */
 import { T, G, RUIDO } from './motor.js';
 import { Base, vivir, gsap } from './base.js';
@@ -9,7 +9,7 @@ import { Particulas, Humo, Haces, Anillo, Fondo } from './efectos.js';
 import { caja, cil, toro, bola, pieza, mueve, junta, columna, materialPiedra, malla, resplandor, rayo } from './formas.js';
 import { RELIQUIAS, formaDe } from './reliquias-formas.js';
 
-const TAU = Math.PI * 2, ORO = [1, .70, .30], MARMOL = [.62, .58, .64], RADIO = 1.32, RADIO_VOL = 1.45, N = 80, ALTO = 2.75, veces = (n, f) => Array.from({ length: n }, (_, i) => f(i, n)).flat();
+const TAU = Math.PI * 2, ORO = [1, .70, .30], MARMOL = [.62, .58, .64], RADIO = 1.32, RADIO_VOL = 1.45, N = 80, ALTO = 2.75, VISTA = 70 /* desde acá la piedra ya se ve caída */, veces = (n, f) => Array.from({ length: n }, (_, i) => f(i, n)).flat();
 
 const V_RELIQUIA = `attribute vec3 aC;attribute vec2 aX;varying vec3 vL,vN,vW,vNw,vC;varying vec2 vX;uniform float uCae;
 void main(){vL=position;vN=normal;vC=aC;vX=aX;vec4 w=modelMatrix*vec4(position,1.);vW=w.xyz;vNw=mat3(modelMatrix)*normal;gl_Position=projectionMatrix*viewMatrix*w;}`;
@@ -151,7 +151,12 @@ class Tesoro extends Base {
   tira(x, y, n) {
     const g = this.migas.geometry.attributes, p = new T.Vector3, t = G.uT.value; for (let i = 0; i < n; i++) { const q = this.miga = (this.miga + 1) % 260; p.set(x + (Math.random() - .5) * .3, y + (Math.random() - .5) * .3, .3).applyMatrix4(this.rel.matrixWorld); g.aP.setXYZ(q, p.x, p.y, p.z); g.aV.setXYZ(q, (Math.random() - .5) * 1.6, .4 + Math.random() * 1.5, .3 + Math.random() * 1.1); g.aD.setXYZW(q, t, .8 + Math.random() * .7, .018 + Math.random() * .040, Math.random()); } g.aP.needsUpdate = g.aV.needsUpdate = g.aD.needsUpdate = true;
   }
-  limpio() { let n = 0; for (let i = 0; i < N * N; i++) if (this.cubre[i] && this.datos[i] > 120) n++; return n / Math.max(1, this.total); }
+  // hace caer piedra hasta llegar a `meta`, siempre la que está más cerca de los dedos
+  lima(meta, puntos) {
+    if (this.estado !== 'piedra' || this.fin) return; const L = puntos.map(p => this.local(...p));
+    for (let v = 0; v < 24 && this.limpio(VISTA) < meta; v++) { const p = L[v % L.length]; let mejor = null, menos = 1e9; for (let q = 0; q < N * N; q++) { if (!this.cubre[q] || this.datos[q] > VISTA) continue; const x = ((q % N + .5) / N - .5) * RADIO * 2, y = ((Math.floor(q / N) + .5) / N - .5) * RADIO * 2, d = Math.hypot(x - p.x, y - p.y); if (d < menos) { menos = d; mejor = [x, y]; } } if (!mejor) return; this.frota(...mejor, 1.3); }
+  }
+  limpio(desde = 120) { let n = 0; for (let i = 0; i < N * N; i++) if (this.cubre[i] && this.datos[i] > desde) n++; return n / Math.max(1, this.total); }
   // la piedra que queda salta toda junta
   rescata(t) {
     this.sola = null; const { v } = this, tl = this.tl = gsap.timeline({ paused: true }), p = .42; for (let i = 0; i < 60; i++) this.tira((Math.random() - .5) * 1.7, (Math.random() - .5) * 1.7, 1);
@@ -185,11 +190,12 @@ export async function abrirCamara(lienzo) {
     // el hueco libre: centro (0 a 1), alto y ancho en píxeles
     zona(f) { E.zona = f; },
     pon(id, estado) { E.pon(id, estado); },
-    // el dedo: frota la piedra, o hace girar la reliquia si ya está entera. Devuelve cuánto va limpio.
+    // la piedra cae cerca de `puntos` (en píxeles) hasta que quede limpia la parte `meta`
+    lima(meta, puntos) { E.lima(meta, puntos); },
+    // el dedo hace girar la reliquia si ya está entera
     toca(x, y, tipo) {
-      const g = E.g; if (tipo === 'suelta') { g.dedo = false; antes = null; return E.estado === 'piedra' ? E.limpio() : 0; }
-      if (E.estado === 'piedra') { const p = E.local(x, y); g.dedo = true; if (antes) { const d = Math.hypot(p.x - antes.x, p.y - antes.y), n = Math.max(1, Math.ceil(d / .07)); for (let i = 1; i <= n; i++) E.frota(antes.x + (p.x - antes.x) * i / n, antes.y + (p.y - antes.y) * i / n, Math.min(1, .25 + d * 5)); } antes = p; return E.limpio(); }
-      if (E.estado === 'entera' && !E.fin) { if (antes) { const dx = (x - antes.x) / 110, dy = (y - antes.y) / 160; g.x += dx; g.y = Math.max(-.9, Math.min(.9, g.y + dy)); g.vx = g.vx * .6 + dx * 60 * .4; g.vy = 0; } g.dedo = true; antes = { x, y }; } return 0;
+      const g = E.g; if (tipo === 'suelta') { g.dedo = false; antes = null; return; }
+      if (E.estado === 'entera' && !E.fin) { if (antes) { const dx = (x - antes.x) / 110, dy = (y - antes.y) / 160; g.x += dx; g.y = Math.max(-.9, Math.min(.9, g.y + dy)); g.vx = g.vx * .6 + dx * 60 * .4; g.vy = 0; } g.dedo = true; antes = { x, y }; }
     },
     // se limpia sola, de lado a lado, para quien no puede o no quiere frotar
     solita(alAvanzar) { let k = 0; E.sola = dt => { k += dt * .62; for (let i = 0; i < 5; i++) { const q = k + i * .004; E.frota(Math.sin(q * 34) * 1.05, 1.15 - q * 2.3, .8); } const l = E.limpio(); if (k >= 1) E.sola = null; alAvanzar(k >= 1 ? 1 : l); }; },

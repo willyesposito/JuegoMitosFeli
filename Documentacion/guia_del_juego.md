@@ -2,7 +2,7 @@
 
 Cómo funciona Mundo de Mitos hoy: qué desbloquea qué, cuándo hay premio, qué pasa al fallar y qué cambia con la dificultad.
 
-Al día con la versión **3.22.12** (22/12/2026). Describe lo que está publicado. Lo que está en borrador figura aparte, al final.
+Al día con la versión **3.23.0** (22/12/2026). Describe lo que está publicado. Lo que está en borrador figura aparte, al final.
 
 ## 1. El juego en un minuto
 
@@ -32,7 +32,8 @@ Cambia cuánto exige cada juego, no a qué se puede acceder.
 | La Encrucijada | 5 cartas; pista al primer error | 6 cartas; pista al segundo | 9 cartas, sin mostrar sus dones; pista al segundo |
 | La Balanza de Maat | En el caso de las pruebas muestra solo la parte del cuento donde está | Muestra todo el cuento | No se puede releer hasta equivocarse |
 | El Puente y el Mictlán | Ver sección 5 | Ver sección 5 | Ver sección 5 |
-| Espejo de los Mundos y Las Reliquias | Igual | Igual | Igual (salvo el texto de los capítulos) |
+| Las Reliquias | Luces más lentas y recorrido más corto | Intermedio | Luces más rápidas, recorrido largo y sin la línea de puntos que muestra por dónde van |
+| Espejo de los Mundos | Igual | Igual | Igual (salvo el texto de los capítulos) |
 
 ## 3. Sobres y cartas
 
@@ -56,7 +57,7 @@ Todo queda en **la mesa** hasta que se lo adivina: nada se pierde al salir del j
 
 | | Bronce | Plata | Oro |
 |---|---|---|---|
-| Cartas publicadas | 62 | 29 | 24 |
+| Cartas publicadas | 63 | 30 | 25 |
 | Cómo se consigue | Sale entera y se adivina | 3 hilos | 4 hilos |
 
 - Cada **hilo**, salvo el último, trae una pista y una pregunta sobre la historia del personaje. Acertar teje una parte del tapiz.
@@ -76,8 +77,8 @@ Cada capítulo se enciende de una manera fija, y la carta dice cuál:
 
 | Cómo se enciende | Capítulos |
 |---|---|
-| Conseguir la carta (el primero) | 115 |
-| Tener también la carta de otro personaje relacionado (se enciende solo) | 57 |
+| Conseguir la carta (el primero) | 118 |
+| Tener también la carta de otro personaje relacionado (se enciende solo) | 62 |
 | Ordená el Mito | 55 |
 | Espejo de los Mundos | 38 |
 | La Encrucijada | 17 |
@@ -115,9 +116,18 @@ Errar una pregunta de lectura no muestra la respuesta: vuelve la próxima vez qu
 | El Mapa del Héroe (14 viajes) | Con la carta del héroe | Capítulo y sobre | No avanza; en Difícil marca la parada a los 3 errores |
 | Espejo de los Mundos (19 pares) | Con 6 pares completos (las dos cartas) de un mismo mundo: nórdico o egipcio | Capítulo en las dos cartas y sobre | Las cartas vuelven, o se elige de nuevo qué idea comparten |
 | La Encrucijada (13 desafíos) | Cada desafío aparece con una carta que lo resuelva y al menos otras 3 para ofrecer | Capítulo de la carta elegida y sobre | La carta vuelve con una explicación y después una pista |
-| Las Reliquias (26) | La reliquia se gana jugando otro juego, y hace falta la carta de su dueño | Capítulo y sobre | No se puede fallar: se frota la piedra o se limpia sola |
+| Las Reliquias (26) | La reliquia se gana jugando otro juego, y hace falta la carta de su dueño | Capítulo y sobre | No se puede fallar: si el dedo pierde la luz, la luz lo espera. También se puede limpiar sola |
 
 Algunas constelaciones encienden además un capítulo de una segunda carta. Si todavía no se tiene, queda guardado y se enciende al conseguirla: la constelación no regala cartas.
+
+**Cómo se rescata una reliquia.** Es un juego de coordinar la mirada con los dedos: sobre la piedra aparecen luces y, mientras los dedos las acompañan, la piedra se va cayendo. Hay cuatro maneras y cada reliquia tiene la suya:
+
+- **Seguir:** un dedo va con una luz que pasea (el hilo de Ariadna, el rayo).
+- **Juntas:** dos luces a la vez, un dedo en cada una (el tridente, las sandalias).
+- **Ancla:** un dedo se queda quieto y el otro viaja; a la mitad se cambian (el arco de Odiseo, Gungnir).
+- **Acorde:** tocar dos luces al mismo tiempo, cada vez en otro lugar (la lira, la flauta, el martillo).
+
+No hay reloj. Con mouse se juega con una luz por vez. Una reliquia rescatada no se vuelve a jugar.
 
 En La Encrucijada, 4 desafíos tienen dos respuestas: la segunda enciende otro capítulo.
 
@@ -161,7 +171,7 @@ El progreso vive en cada aparato: el celular y la tablet no comparten partida sa
 
 ## 7. Cargado pero todavía no publicado
 
-- 3 personajes romanos: la Sibila de Cumas, Camila y Numa.
+Nada por ahora.
 
 ## 8. Cosas para revisar
 
