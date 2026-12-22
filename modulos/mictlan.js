@@ -9,7 +9,7 @@
    Reglas: modulos/mictlan-reglas.js. Datos: data/mictlan.json. */
 
 const $m = id => document.getElementById("mictlan-" + id);
-let datosMictlan = null, etapa = 0, tablero = 0, nivel = null, ahora = null, historia = [], mundo = null, quieto = true, sigueA = null, tactoCamino = null;
+let datosMictlan = null, etapa = 0, tablero = 0, nivel = null, ahora = null, historia = [], mundo = null, quieto = true, puedeOlfatear = true, sigueA = null, tactoCamino = null;
 
 const laEtapa = () => datosMictlan.etapas[etapa];
 const tablerosDe = e => dificultadActual() === "facil" ? e.tableros.slice(0, 1) : e.tableros;
@@ -89,8 +89,11 @@ async function deshacer() {
   mostrarTurno();
 }
 
+// una vez por tablero, para que la ayuda no haga el camino entero
 async function olfatear() {
-  if (quieto) return;
+  if (quieto || !puedeOlfatear) return;
+  puedeOlfatear = false;
+  $m("olfatear").disabled = true;
   let c = MICTLAN.camino(nivel, ahora), pasos = 0;
   // si desde acá ya no hay salida, retrocede hasta donde la hubo
   while (!c && historia.length) { ahora = historia.pop(); pasos++; c = MICTLAN.camino(nivel, ahora); }
@@ -122,7 +125,8 @@ function placaMictlan(html, alTocar) {
 
 function armarTablero() {
   nivel = MICTLAN.preparar(tablerosDe(laEtapa())[tablero]);
-  ahora = MICTLAN.inicio(nivel); historia = []; sigueA = null;
+  ahora = MICTLAN.inicio(nivel); historia = []; sigueA = null; puedeOlfatear = true;
+  $m("olfatear").disabled = false;
   if (mundo) mundo.nivel(nivel, ahora);
   mostrarTurno();
 }
