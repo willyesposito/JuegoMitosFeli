@@ -179,20 +179,21 @@ function crearCartaGaleria(p) {
   if (tieneMaterial) carta.classList.add(p.tier === "dorado" ? "carta--dorada" : "carta--plateada");
   if (!tieneMaterial && casiCompleta(p)) carta.classList.add("carta--casi-completa");
   const leida = cartaLeida(p);
-  if (leida) carta.classList.add("carta--leida");
+  const arcoiris = cartaArcoiris(p);
+  if (arcoiris) carta.classList.add("carta--leida");
   carta.dataset.id = p.id;
   carta.classList.add("mito-" + p.mitologia);
   if (!tieneMaterial) carta.style.background = fondoCarta(p.colorCarta);
   carta.setAttribute("aria-label", `Ver la carta de ${p.nombre}`);
   carta.innerHTML = resumida ? `
-    ${tieneMaterial ? capasMaterialHTML(p.tier === "dorado" ? "oro" : "plata") : (leida ? '<i class="holo holo--leida" aria-hidden="true"></i>' : "")}
+    ${tieneMaterial ? capasMaterialHTML(p.tier === "dorado" ? "oro" : "plata") : (arcoiris ? '<i class="holo holo--leida" aria-hidden="true"></i>' : "")}
     ${medallonTier(p)}
     <span class="ilustracion">${svgIcono(p.icono)}</span>
     <span class="nombre">${p.nombre}</span>
     ${leida ? '<span class="marca-leida" title="Historia leída">📖</span>' : ""}
     <span class="chip-mito-mini">${NOMBRE_MITO_CORTO[p.mitologia] || p.mitologia.toUpperCase()}</span>
     ${barraCapitulosMini(p)}` : `
-    ${tieneMaterial ? capasMaterialHTML(p.tier === "dorado" ? "oro" : "plata") : (leida ? '<i class="holo holo--leida" aria-hidden="true"></i>' : "")}
+    ${tieneMaterial ? capasMaterialHTML(p.tier === "dorado" ? "oro" : "plata") : (arcoiris ? '<i class="holo holo--leida" aria-hidden="true"></i>' : "")}
     ${medallonTier(p)}
     <span class="ilustracion">${svgIcono(p.icono)}</span>
     <span class="nombre">${p.nombre}</span>
@@ -465,7 +466,7 @@ const ICONO_LEER = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" s
 
 function cajaIlustracionHTML(p, completa) {
   const material = clasesMaterial(p, completa);
-  const leida = cartaLeida(p);
+  const leida = cartaArcoiris(p);
   const clases = ["frente-caja", "mito-" + p.mitologia, material.clase, leida ? "frente--leida" : ""].filter(Boolean).join(" ");
   const estilo = material.tieneMaterial ? "" : ` style="background:${fondoCarta(p.colorCarta)}"`;
 
@@ -666,6 +667,26 @@ function cartaLeida(p) {
   return conPregunta.length > 0 && conPregunta.every(c => capituloLeido(p.id, c.id));
 }
 
+/* El arcoíris es el último escalón de la carta: pide la historia completa Y
+   leída. Leer lo ganado hasta el momento deja la marca 📖 y abre la galería de
+   obras, pero el arcoíris recién llega cuando no queda ningún capítulo por
+   descubrir ni por leer (decisión de Willy, 2026-12-21). */
+function cartaArcoiris(p) {
+  return historiaCompleta(p) && cartaLeida(p);
+}
+
+/* Antes el arcoíris se festejaba con los capítulos ganados hasta el momento.
+   Si una carta ya festejada todavía no llegó al arcoíris, se olvida ese
+   festejo para que la ceremonia salga cuando corresponde. */
+function revisarFestejosLeida() {
+  const lectura = estadoLectura();
+  if (!lecturaActiva() || !Array.isArray(lectura.festejadas) || !Object.keys(preguntasLectura).length) return;
+  const vigentes = lectura.festejadas.filter(id => porId(id) && cartaArcoiris(porId(id)));
+  if (vigentes.length === lectura.festejadas.length) return;
+  lectura.festejadas = vigentes;
+  guardarEstado();
+}
+
 /* Ceremonia "Carta leída" (variante 4 de la maqueta): barrido arcoíris, destello,
    rayos y chispas de colores, sello "Leída". Se festeja una sola vez por carta
    (estado.lectura.festejadas). El arcoíris queda después como borde y brillo
@@ -792,9 +813,12 @@ function responderLectura(contenedor, personaje, capituloId, indice) {
     sonar("correcto");
     contenedor.outerHTML = `<p class="lectura-hecha lectura-hecha--nueva">✓ ¡Leído!</p>`;
     actualizarProgresoLectura(personaje);
-    if (cartaLeida(personaje)) {
+    if (cartaArcoiris(personaje)) {
       if (festejoLeidaPendiente(personaje)) ceremoniaCartaLeida(personaje);
       else mostrarToast(`📖 Leíste toda la historia de ${personaje.nombre}`);
+    } else if (cartaLeida(personaje)) {
+      const faltan = capitulosDe(personaje).length - capitulosGanadosDe(personaje).length;
+      mostrarToast(`📖 Leíste todo lo que ganaste. ${faltan === 1 ? "Falta 1 capítulo" : `Faltan ${faltan} capítulos`} para el arcoíris`);
     }
     return;
   }
@@ -1419,6 +1443,7 @@ async function iniciar() {
   await cargarPreguntasLectura();
   await cargarGaleriaObras();
   reconciliarVinculos();
+  revisarFestejosLeida();
   sembrarEstrellas();
   inyectarKeyframesIconos();
   configurarControles();

@@ -109,7 +109,7 @@ def cargar():
         try: nums = [int(x) for x in c[5:20]]
         except ValueError: continue
         mat[c[0]] = {'tier':c[1],'mit':c[2],'morf':c[3],'lect':c[4], **dict(zip(EJES, nums))}
-    with open(r('personajes.json'), encoding='utf-8') as archivo:
+    with open(r('data/personajes.json'), encoding='utf-8') as archivo:
         pj = {c['nombre']: c for c in json.load(archivo)}
     regla = leer_regla_vestimenta(txt)
     if regla:

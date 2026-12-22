@@ -2,7 +2,7 @@
 
 Hub web offline de mini-juegos de mitología griega, nórdica y romana, pensado para una lectora fuerte que disfruta el desafío intelectual y entender el porqué de cada mito.
 
-Sin backend, sin build y sin dependencias de red en tiempo de ejecución: HTML, CSS y JavaScript puros.
+Sin backend, sin build y sin dependencias de red en tiempo de ejecución: HTML, CSS y JavaScript. Si un módulo usa una librería, va guardada dentro del repo.
 
 ## Cómo jugarlo
 
@@ -66,11 +66,12 @@ Al publicar un cambio real en archivos de runtime (HTML, CSS, JS, JSON o imágen
 
 Si abrís este repositorio con Claude, Gemini, Antigravity u otro asistente, seguí este orden de autoridad para no mezclar reglas viejas con vigentes:
 
-1. **`AGENTS.md` y `CLAUDE.md`** — Guardrails operativos no negociables: privacidad (sin datos personales en el repo público), suavizado de contenido, estado `"borrador"` para contenido nuevo, stack Vanilla JS y flujo de deploy.
+1. **`AGENTS.md` y `CLAUDE.md`** — Guardrails operativos no negociables: privacidad (sin datos personales en el repo público), suavizado de contenido, estado `"borrador"` para contenido nuevo, stack (librerías permitidas si van guardadas en el repo) y flujo de deploy.
 2. **`MEMORY.md`** — Preferencias de trabajo, reglas de negocio aprendidas y correcciones vigentes. Leer al inicio de cada sesión.
 3. **`ROADMAP.md`** — Estado vivo por ola, módulos en producción, deuda de contenido e ideas abiertas (por ejemplo, expansión a nuevas mitologías).
 4. **`Documentacion/olas_y_fuentes_de_capitulos.md`** — Contrato mecánico y presupuesto de capítulos. Prevalece sobre resúmenes.
-5. **`Documentacion/seguimiento_personajes.md` y `Documentacion/estilo_visual_aprobado.md`** — Estado central de las 85 imágenes, aprobaciones documentadas y calibración visual vigente.
-6. **`Documentacion/spec_funcional.md` y `Documentacion/roster_personajes_v3.md`** — Especificación funcional de módulos y composición del roster.
-7. **`Produccion/`** — Órdenes precompiladas de generación de imágenes y lotes históricos de propuestas.
-8. **`Archivos anteriores/`** — Material superado. **No partir de estos archivos para tomar decisiones.**
+5. **`Documentacion/direccion_visual_juego.md`** — Animaciones, efectos, cartas en 3D y pantallas. En esos temas manda sobre el resto.
+6. **`Documentacion/seguimiento_personajes.md` y `Documentacion/estilo_visual_aprobado.md`** — Estado central de las 85 imágenes, aprobaciones documentadas y calibración visual vigente.
+7. **`Documentacion/spec_funcional.md` y `Documentacion/roster_personajes_v3.md`** — Especificación funcional de módulos y composición del roster.
+8. **`Produccion/`** — Órdenes precompiladas de generación de imágenes y lotes históricos de propuestas.
+9. **`Archivos anteriores/`** — Material superado. **No partir de estos archivos para tomar decisiones.**
