@@ -5,6 +5,7 @@
     "que": "El martillo de Thor",
     "personaje": "thor",
     "condicion": "ordena:mjolnir",
+    "gesto": "acorde",
     "enigma": "Siempre vuelve a la mano que lo lanza. Los herreros se disculparon por un solo defecto.",
     "estado": "publicado",
     "capitulo": {
@@ -22,6 +23,7 @@
     "que": "La lanza de Odín",
     "personaje": "odin",
     "condicion": "ordena:pozo_mimir",
+    "gesto": "ancla:lazo",
     "enigma": "Nunca erra. En la punta lleva grabadas letras que su dueño aprendió con mucho esfuerzo.",
     "estado": "publicado",
     "capitulo": {
@@ -39,6 +41,7 @@
     "que": "El ovillo que venció a un laberinto",
     "personaje": "ariadna",
     "condicion": "ordena:laberinto",
+    "gesto": "seguir:espiral",
     "enigma": "No corta, no pega y no brilla. Y es lo único que sirve cuando entrar es fácil y salir es imposible.",
     "estado": "publicado",
     "capitulo": {
@@ -56,6 +59,7 @@
     "que": "El arma de Poseidón",
     "personaje": "poseidon",
     "condicion": "ordena:atenas_olivo",
+    "gesto": "juntas:opuestas",
     "enigma": "Tiene tres puntas y dejó una marca en una roca de Atenas. Cuando sopla el viento del sur, ahí adentro se escucha el mar.",
     "estado": "publicado",
     "capitulo": {
@@ -73,6 +77,7 @@
     "que": "El arma de Zeus",
     "personaje": "zeus",
     "condicion": "ordena:titanomaquia",
+    "gesto": "seguir:rayo",
     "enigma": "Estuvo escondido bajo la tierra hasta que alguien liberó a quienes sabían hacerlo. Lo oís después de verlo.",
     "estado": "publicado",
     "capitulo": {
@@ -90,6 +95,7 @@
     "que": "El calzado de Hermes",
     "personaje": "hermes",
     "condicion": "ordena:robo_ganado",
+    "gesto": "juntas:alas",
     "enigma": "El primer par fue de ramas y servía para borrar huellas. El segundo fue de oro y ya no dejaba ninguna.",
     "estado": "publicado",
     "capitulo": {
@@ -107,6 +113,7 @@
     "que": "La protección de Atenea",
     "personaje": "atenea",
     "condicion": "ordena:areopago",
+    "gesto": "juntas:ruedas",
     "enigma": "Tiene cien flecos de oro y una cara que asusta. Quizás viene de una prenda que usaban mujeres de otro continente.",
     "estado": "publicado",
     "capitulo": {
@@ -124,6 +131,7 @@
     "que": "El arco que nadie podía tensar",
     "personaje": "odiseo",
     "condicion": "mapa:odisea",
+    "gesto": "ancla:arco",
     "enigma": "Esperó veinte años colgado de un clavo. Cuando por fin lo tensaron, cantó como una golondrina.",
     "estado": "publicado",
     "capitulo": {
@@ -141,6 +149,7 @@
     "que": "El tesoro de los Argonautas",
     "personaje": "jason",
     "condicion": "mapa:argonautas",
+    "gesto": "seguir:onda",
     "enigma": "Colgaba de un roble y parecía una nube al amanecer. Hay lugares donde la gente lo fabricaba en el río.",
     "estado": "publicado",
     "capitulo": {
@@ -158,6 +167,7 @@
     "que": "El escudo que miró por Perseo",
     "personaje": "perseo",
     "condicion": "cielo:perseo",
+    "gesto": "juntas:alas",
     "enigma": "Con él se puede mirar lo que no se puede mirar.",
     "estado": "publicado",
     "capitulo": {
@@ -175,6 +185,7 @@
     "que": "La lira que está en el cielo",
     "personaje": "orfeo",
     "condicion": "ordena:inframundo",
+    "gesto": "acorde",
     "enigma": "Fue de un dios bebé, después de un dios músico y después de un hombre. Hoy se la ve en las noches despejadas.",
     "estado": "publicado",
     "capitulo": {
@@ -192,6 +203,7 @@
     "que": "El casco que vuelve invisible",
     "personaje": "hades",
     "condicion": "ordena:orfeo",
+    "gesto": "ancla:lazo",
     "enigma": "Lo usaron tres que no eran su dueño. Cuando alguien lo usa, no hay quien lo cuente.",
     "estado": "publicado",
     "capitulo": {
@@ -209,6 +221,7 @@
     "que": "La cinta que sujetó a un lobo",
     "personaje": "fenrir",
     "condicion": "ordena:fenrir_paradoja",
+    "gesto": "seguir:ocho",
     "enigma": "Es suave como una cinta de seda. Está hecha con seis cosas que no existen, y por eso ya no existen.",
     "estado": "publicado",
     "capitulo": {
@@ -226,6 +239,7 @@
     "que": "La armadura de Heracles",
     "personaje": "heracles",
     "condicion": "cielo:leo",
+    "gesto": "juntas:opuestas",
     "enigma": "Ningún cuchillo la corta. Solo una cosa en el mundo pudo hacerlo, y la tenía puesta su primer dueño.",
     "estado": "publicado",
     "capitulo": {
@@ -243,6 +257,7 @@
     "que": "El ojo que volvió a estar entero",
     "personaje": "horus",
     "condicion": "mapa:batallas_horus",
+    "gesto": "seguir:circulo",
     "enigma": "Se rompió y se curó, y por eso protege. Su nombre quiere decir «el que está sano otra vez».",
     "estado": "publicado",
     "capitulo": {
@@ -260,6 +275,7 @@
     "que": "El sonajero de Bastet",
     "personaje": "bastet",
     "condicion": "balanza:mentira",
+    "gesto": "acorde",
     "enigma": "Es un instrumento, pero nadie toca una canción con él. Se sacude para que nada se quede dormido.",
     "estado": "publicado",
     "capitulo": {
@@ -277,6 +293,7 @@
     "que": "La barca de los Millones de Años",
     "personaje": "ra",
     "condicion": "ordena:escorpiones_isis",
+    "gesto": "seguir:onda",
     "enigma": "Cruza el cielo todos los días y nunca se atrasa. Una sola vez se detuvo, y fue por un chico.",
     "estado": "publicado",
     "capitulo": {
@@ -294,6 +311,7 @@
     "que": "El lazo rojo que protege",
     "personaje": "isis",
     "condicion": "mapa:busqueda_isis",
+    "gesto": "seguir:ocho",
     "enigma": "Se parece a la cruz de la vida, pero con los brazos bajos. No está atado para sujetar: está atado para cuidar.",
     "estado": "publicado",
     "capitulo": {
@@ -311,6 +329,7 @@
     "que": "El anillo que cruzó el mar",
     "personaje": "rama",
     "condicion": "puente:dia5",
+    "gesto": "seguir:circulo",
     "enigma": "Es chiquito y tiene un nombre grabado. Cruzó un océano para decir una sola cosa: podés confiar.",
     "estado": "publicado",
     "capitulo": {
@@ -328,6 +347,7 @@
     "que": "El disco de Vishnu",
     "personaje": "vishnu",
     "condicion": "puente:dia1",
+    "gesto": "juntas:ruedas",
     "enigma": "Gira, brilla y aparece apenas su dueño piensa en él. Por su culpa, cada tanto alguien intenta comerse el sol.",
     "estado": "publicado",
     "capitulo": {
@@ -345,6 +365,7 @@
     "que": "El tridente hecho de sol",
     "personaje": "shiva",
     "condicion": "puente:dia2",
+    "gesto": "juntas:opuestas",
     "enigma": "Lo hicieron con lo que le sobraba al sol. Sus hermanos son un disco y una lanza.",
     "estado": "publicado",
     "capitulo": {
@@ -362,6 +383,7 @@
     "que": "La flauta que frenaba los ríos",
     "personaje": "krishna",
     "condicion": "puente:dia4",
+    "gesto": "acorde",
     "enigma": "Es una caña con agujeros. Cuando suena, los que corren se quedan quietos y los que están quietos se mueven.",
     "estado": "publicado",
     "capitulo": {
@@ -379,6 +401,7 @@
     "que": "El espejo de Tezcatlipoca",
     "personaje": "tezcatlipoca",
     "condicion": "mictlan:serpiente",
+    "gesto": "juntas:alas",
     "enigma": "Es negro y sin embargo refleja. Su dueño ve ahí todo lo que hacemos, y una vez lo usó para asustar a un rey.",
     "estado": "publicado",
     "capitulo": {
@@ -396,6 +419,7 @@
     "que": "La caracola sin agujeros",
     "personaje": "quetzalcoatl",
     "condicion": "mictlan:lagartija",
+    "gesto": "seguir:espiral",
     "enigma": "Le pidieron que la hiciera sonar, y era imposible. La ayudaron los más chiquitos.",
     "estado": "publicado",
     "capitulo": {
@@ -413,6 +437,7 @@
     "que": "La serpiente de fuego",
     "personaje": "huitzilopochtli",
     "condicion": "mictlan:viento",
+    "gesto": "ancla:arco",
     "enigma": "Es una serpiente y es una antorcha. Una vez al año bajaba encendida por la escalera de un templo.",
     "estado": "publicado",
     "capitulo": {
@@ -430,6 +455,7 @@
     "que": "El corazón de jade",
     "personaje": "mictlantecuhtli",
     "condicion": "mictlan:rio",
+    "gesto": "acorde",
     "enigma": "Es verde, entra en una mano y no late. Igual le decían corazón.",
     "estado": "publicado",
     "capitulo": {

@@ -86,6 +86,12 @@ Nada de acá se construye sin instrucción explícita.
 
 **En evaluación:**
 
+* **Juegos motrices (Willy, 2026-12-22): "que no todo sea tan intelectual sino que aprenda a coordinar más dedos con mirada".** Tenerlo en cuenta en todo lo que se construya de acá en adelante. Lo primero ya está en Las Reliquias (SW v3.23.0). Ideas para módulos propios, sin construir:
+  1. *La lira de Orfeo:* tocar las cuerdas con varios dedos para que su música tape el canto de las sirenas (Apolonio de Rodas, *Argonáuticas* 4).
+  2. *El laberinto a dos manos:* un dedo lleva la luz y el otro a Teseo con el hilo (Ovidio, *Metamorfosis* 8; la luz es interpretación artística).
+  3. *El vuelo de Dédalo e Ícaro:* mantener el vuelo entre el sol y el mar (Ovidio, *Metamorfosis* 8).
+  Límites: sin reloj ni perder (`MEMORY.md` §2) y nunca más de dos dedos a la vez, porque con tres muchos teléfonos sacan una captura de pantalla.
+
 * **Expansión del roster a nuevas mitologías.** Egipcia (10 personajes publicados el 22/12/2026: Ra, Osiris, Isis, Horus, Set, Anubis, Bastet, Thot, Hathor, Maat; con textos de Difícil, Ordená, Cielo, Mapa y Espejo), hindú (10 personajes publicados el 22/12/2026: Vishnu, Shiva, Brahma, Lakshmi, Saraswati, Ganesha, Hanuman, Rama, Krishna, Durga), azteca (10 personajes publicados el 22/12/2026: Quetzalcóatl, Huitzilopochtli, Tezcatlipoca, Tláloc, Coyolxauhqui, Xochiquetzal, Xólotl, Mictlantecuhtli, Conejo de la Luna, Chalchiuhtlicue), japonesa (Amaterasu como ancla, Susanoo, Raijin/Fujin, Momotarō), celta/escocesa (Fionn mac Cumhaill, selkies, Cú Chulainn, kelpie). Sin decisión de cuándo ni de cuántas entran.
 * **Modular las preguntas de los hilos por dificultad.** Hoy son iguales en las tres. Anotado como fuera de alcance por ahora.
 * **Laboratorio de Mitos en modo lector.** Estaba en Ola 2 y quedó sin construir. Definir si sigue vivo o se descarta.
