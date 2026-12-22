@@ -15,7 +15,10 @@ const ALCANZA = .66; // cuánto hay que limpiar para que el resto de la piedra s
 const CAMINOS = {
   ordena: ["Ordená el Mito", "Se gana ordenando un mito."],
   mapa: ["El Mapa del Héroe", "Se gana completando un viaje."],
-  cielo: ["El Cielo de los Mitos", "Se gana trazando una constelación."]
+  cielo: ["El Cielo de los Mitos", "Se gana trazando una constelación."],
+  balanza: ["La Balanza de Maat", "Se gana jugando la balanza."],
+  puente: ["El Puente de Rama", "Se gana construyendo el puente."],
+  mictlan: ["El Viaje al Mictlán", "Se gana avanzando en el viaje."]
 };
 
 let catalogo = [];
@@ -55,15 +58,10 @@ function estadoReliquias() {
   return estado.reliquias;
 }
 
-function estaGanada(r) {
-  const [modulo, id] = r.condicion.split(":");
-  const jugado = modulo === "cielo" ? estado.cielo?.completadas : estado[modulo]?.completados;
-  return Array.isArray(jugado) && jugado.includes(id);
-}
 
 function situacion(r) {
   if (estadoReliquias().completados.includes(r.id)) return "entera";
-  return estaGanada(r) && estaDesbloqueada(r.personaje) ? "piedra" : "velada";
+  return condicionCumplida(r.condicion) && estaDesbloqueada(r.personaje) ? "piedra" : "velada";
 }
 
 /* ---------- Jugar ---------- */
@@ -223,7 +221,11 @@ function renderCatalogo() {
 /* En el ensayo está todo jugado, salvo que se pida `?borrador=nueva`. */
 function completadosDeEnsayo(reliquias) {
   const jugado = m => reliquias.filter((r, i) => r.condicion.startsWith(m + ":") && !(ENSAYO.includes("nueva") && i % 2)).map(r => r.condicion.split(":")[1]);
-  return { ordena: { completados: jugado("ordena") }, mapa: { completados: jugado("mapa") }, cielo: { completadas: jugado("cielo") } };
+  const minijuego = m => ({ completos: jugado(m), pagados: jugado(m) });
+  return {
+    ordena: { completados: jugado("ordena") }, mapa: { completados: jugado("mapa") }, cielo: { completadas: jugado("cielo") },
+    balanza: minijuego("balanza"), puente: minijuego("puente"), mictlan: minijuego("mictlan")
+  };
 }
 
 (async function iniciar() {
