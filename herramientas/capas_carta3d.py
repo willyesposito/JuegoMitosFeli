@@ -49,6 +49,12 @@ ZONAS = {
 FUERA = {
     "quiron": (0.03, 0.23, 0.22, 0.42, 0.30),
     "selene": (0.24, 0.77, 0.05, 0.43, 0.36),
+    # Con máximo 1.1 se quita todo lo que haya en la zona: restos que quedaban a medias.
+    "circe": (0.42, 1, 0.79, 1, 1.1),
+    "hector": (0, 0.36, 0.72, 0.97, 1.1),
+    "hestia": (0.84, 0.98, 0.54, 0.67, 1.1),
+    "jason": (0.45, 1, 0.05, 0.62, 0.35),
+    "nausicaa": (0, 0.19, 0.67, 0.93, 1.1),
 }
 
 
