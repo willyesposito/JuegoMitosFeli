@@ -629,6 +629,13 @@ function sacarDeLosSobres(id) {
 function ordenarSobres() {
   const s = estado.sobres;
   for (const id of new Set([...Object.keys(s.telar), ...s.mesa.map(c => c.id)])) if (!porId(id) || estaDesbloqueada(id)) sacarDeLosSobres(id);
+  // una carta que pasó a bronce ya no se teje: si tenía hilos, queda cerrada en la mesa
+  for (const id of new Set([...Object.keys(s.telar), ...s.mesa.filter(esHilo).map(c => c.id)])) {
+    if (hilosDe(porId(id))) continue;
+    const empezada = hilosGanados(id) || enLaMesa(id);
+    sacarDeLosSobres(id);
+    if (empezada) s.mesa.push({ id });
+  }
   guardarEstado();
 }
 

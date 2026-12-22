@@ -358,7 +358,7 @@
     },
     "colorCarta": "#3E5C76",
     "icono": "atlas",
-    "tier": "plateado",
+    "tier": "normal",
     "capitulos": [
       {
         "id": "base",
@@ -1315,7 +1315,7 @@
     },
     "colorCarta": "#3D8FA8",
     "icono": "arcoiris",
-    "tier": "plateado",
+    "tier": "normal",
     "capitulos": [
       {
         "id": "base",
@@ -1394,7 +1394,7 @@
     },
     "colorCarta": "#C9A227",
     "icono": "trigo",
-    "tier": "plateado",
+    "tier": "normal",
     "capitulos": [
       {
         "id": "base",
@@ -3510,7 +3510,7 @@
     },
     "colorCarta": "#6B4A2E",
     "icono": "lanza",
-    "tier": "plateado",
+    "tier": "normal",
     "capitulos": [
       {
         "id": "base",
@@ -3963,7 +3963,7 @@
     },
     "colorCarta": "#5C8CA6",
     "icono": "brida",
-    "tier": "plateado",
+    "tier": "normal",
     "capitulos": [
       {
         "id": "base",
@@ -4995,7 +4995,7 @@
     },
     "colorCarta": "#2E6B7A",
     "icono": "ola",
-    "tier": "plateado",
+    "tier": "normal",
     "capitulos": [
       {
         "id": "base",
@@ -5084,7 +5084,7 @@
     },
     "colorCarta": "#7A8C9E",
     "icono": "esquis",
-    "tier": "plateado",
+    "tier": "normal",
     "capitulos": [
       {
         "id": "base",
@@ -5173,7 +5173,7 @@
     },
     "colorCarta": "#5C6B3D",
     "icono": "dragon",
-    "tier": "plateado",
+    "tier": "normal",
     "capitulos": [
       {
         "id": "base",
@@ -5574,7 +5574,7 @@
     },
     "colorCarta": "#3D5C4A",
     "icono": "pocion",
-    "tier": "plateado",
+    "tier": "normal",
     "capitulos": [
       {
         "id": "base",
@@ -5839,7 +5839,7 @@
     },
     "colorCarta": "#6B5C3D",
     "icono": "llave_acertijo",
-    "tier": "plateado",
+    "tier": "normal",
     "capitulos": [
       {
         "id": "base",
@@ -5919,7 +5919,7 @@
     },
     "colorCarta": "#B25E7E",
     "icono": "espejo",
-    "tier": "plateado",
+    "tier": "normal",
     "capitulos": [
       {
         "id": "base",
@@ -5998,7 +5998,7 @@
     },
     "colorCarta": "#5C3D5C",
     "icono": "vision",
-    "tier": "plateado",
+    "tier": "normal",
     "capitulos": [
       {
         "id": "base",
@@ -6079,7 +6079,7 @@
     },
     "colorCarta": "#4A6B5C",
     "icono": "vara_magica",
-    "tier": "plateado",
+    "tier": "normal",
     "capitulos": [
       {
         "id": "base",
@@ -6247,7 +6247,7 @@
     "colorCarta": "#6B4A4A",
     "icono": "cetro",
     "imagen": "imagenes/agamenon.jpg",
-    "tier": "plateado",
+    "tier": "normal",
     "capitulos": [
       {
         "id": "base",
@@ -7243,7 +7243,7 @@
     },
     "colorCarta": "#3C5A8A",
     "icono": "cazador",
-    "tier": "plateado",
+    "tier": "normal",
     "capitulos": [
       {
         "id": "base",
@@ -7887,7 +7887,7 @@
     "colorCarta": "#4A3B2A",
     "icono": "llave_acertijo",
     "imagen": "imagenes/anubis.jpg",
-    "tier": "plateado",
+    "tier": "normal",
     "capitulos": [
       {
         "id": "base",
@@ -8154,7 +8154,7 @@
     "colorCarta": "#A84850",
     "icono": "espejo",
     "imagen": "imagenes/hathor.jpg",
-    "tier": "plateado",
+    "tier": "normal",
     "capitulos": [
       {
         "id": "base",
@@ -8687,7 +8687,7 @@
     },
     "colorCarta": "#C0571F",
     "icono": "padre_hombros",
-    "tier": "plateado",
+    "tier": "normal",
     "capitulos": [
       {
         "id": "base",
@@ -8873,7 +8873,7 @@
     },
     "colorCarta": "#B8445F",
     "icono": "flor_narciso",
-    "tier": "plateado",
+    "tier": "normal",
     "capitulos": [
       {
         "id": "base",
@@ -9545,7 +9545,7 @@
     },
     "colorCarta": "#2A9C9A",
     "icono": "vasija_agua",
-    "tier": "plateado",
+    "tier": "normal",
     "capitulos": [
       {
         "id": "base",
@@ -9626,7 +9626,7 @@
     },
     "colorCarta": "#7A5130",
     "icono": "lobo",
-    "tier": "plateado",
+    "tier": "normal",
     "capitulos": [
       {
         "id": "base",

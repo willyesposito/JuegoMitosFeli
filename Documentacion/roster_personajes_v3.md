@@ -1,5 +1,7 @@
 # Roster de personajes v3 — Master de tiers y estado
 
+**22/12/2026, reparto de tiers (decisión de Willy):** pasan de plateado a normal (bronce) Héctor, Agamenón, Edipo, Helena, Casandra, Circe, Medea, Belerofonte, Atlas, Orión, Heimdall, Sif, Njord, Skadi, Sigurd, Anubis, Hathor, Hanuman, Lakshmi, Chalchiuhtlicue y Xólotl. Conservan sus capítulos. Las tablas de abajo muestran el tier anterior de estos personajes: manda `data/personajes.json`.
+
 **Reemplaza a:** `roster_personajes_v2.md` y a la sección de clasificación de `Especificación de Implementación de Tiers`. Las **fichas individuales** (dones, historia, ¿por qué?, atributos, notas de suavizado) de los personajes heredados siguen vigentes tal como están en `roster_personajes.md` (v1); este documento gobierna composición del roster, tiers y qué falta producir.
 
 **Roadmap de módulos y fuentes de capítulo:** ver `olas_y_fuentes_de_capitulos.md` — ese documento manda sobre el roadmap por olas donde haya conflicto. Este archivo sigue siendo la fuente de verdad de **composición del roster** (quién está, tier, ficha) y del **estado de producción de capítulos** (qué está escrito, mergeado y publicado).
