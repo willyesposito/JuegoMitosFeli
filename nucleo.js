@@ -671,6 +671,13 @@ function pistaCapituloVelado(capitulo, encendido, nombresConstelaciones, persona
     }
     return `Alguien ${zona} cuenta la misma idea que ${pronombre}. ${busca} en Espejo de los Mundos.`;
   }
+  if (modulo === "reliquia") {
+    return `Rescatá en Las Reliquias el objeto que ${personaje ? `cuenta la historia de ${personaje.nombre}` : "falta"} para encender este capítulo.`;
+  }
+  if (modulo === "encrucijada") {
+    // No dice cuál es el desafío: saberlo de antemano regala la respuesta.
+    return `En La Encrucijada hay un problema que ${personaje ? personaje.nombre : "este personaje"} sabe resolver. Encontralo para encender este capítulo.`;
+  }
   const nombre = NOMBRE_MODULO_FUENTE[modulo];
   return nombre
     ? `Se enciende jugando ${nombre} (llega en una próxima ola).`
@@ -743,10 +750,11 @@ async function cargarCatalogosDestino() {
       return mapa;
     } catch (e) { return null; }
   };
-  const [cielo, ordena, mapa] = await Promise.all([
-    leerCielo(), leer("data/mitos_ordena.json"), leer("data/viajes.json"), cargarParesEspejo()
+  const [cielo, ordena, mapa, reliquia, encrucijada] = await Promise.all([
+    leerCielo(), leer("data/mitos_ordena.json"), leer("data/viajes.json"),
+    leer("data/reliquias.json"), leer("data/encrucijadas.json"), cargarParesEspejo()
   ]);
-  catalogosDestino = { cielo, ordena, mapa };
+  catalogosDestino = { cielo, ordena, mapa, reliquia, encrucijada };
   return catalogosDestino;
 }
 
@@ -772,6 +780,8 @@ function destinoCapituloVelado(capitulo) {
   if (modulo === "oraculo") return "oraculo.html?modo=dificil";
   if (modulo === "ordena") return existe("ordena") ? `ordena.html?mito=${encodeURIComponent(condicion || "")}` : null;
   if (modulo === "mapa") return existe("mapa") ? `mapa.html?viaje=${encodeURIComponent(condicion || "")}` : null;
+  if (modulo === "reliquia") return existe("reliquia") ? `reliquias.html?reliquia=${encodeURIComponent(condicion || "")}` : null;
+  if (modulo === "encrucijada") return existe("encrucijada") ? "encrucijada.html" : null;
   // El Espejo solo aparea pares con los DOS personajes descubiertos. Si el
   // reflejo todavía está velado, la carta no abre el módulo (no habría a
   // quién aparear): manda al Oráculo, igual que "vinculo".

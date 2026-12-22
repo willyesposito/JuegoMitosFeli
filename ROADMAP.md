@@ -14,7 +14,7 @@
 |---|---|---|
 | **1** | Hub · Perfiles (5 slots) · Colección · Oráculo (fácil + difícil) · El Cielo de los Mitos · Sets latentes · Vínculos | **Cerrada** |
 | **2** | Mapa del Héroe · Ordená el Mito · Espejo de los Mundos · Laboratorio de Mitos (modo lector) | **Cerrada en lo mecánico.** Laboratorio sin construir. Falta contenido incremental. |
-| **3** | Las Reliquias · La Encrucijada | **Construida, en borrador (2026-12-22).** 13 encrucijadas, 14 reliquias y 31 capítulos sin publicar ni registrar en el hub. Se prueban con `encrucijada.html?borrador` y `reliquias.html?borrador`. |
+| **3** | Las Reliquias · La Encrucijada | **Publicada (2026-12-22, SW v3.19.0).** 13 encrucijadas, 14 reliquias y 31 capítulos, con versión densa y pregunta de lectura. Falta que la jugadora la use. |
 | **4** | Escritura propia de capítulos · Taller de creación de personajes | **No empezada.** Sin decisión de si entra. |
 
 ## 2. Módulos en vivo
@@ -29,6 +29,8 @@
 | El Mapa del Héroe | `mapa:` | 12 viajes | sí |
 | Ordená el Mito | `ordena:` | 49 de 49 mitos | sí |
 | Espejo de los Mundos | `espejo:` | 12 pares / 24 capítulos | sí |
+| La Encrucijada | `encrucijada:` | 13 decisiones, 17 capítulos | isla en construcción |
+| Las Reliquias | `reliquia:` | 14 objetos, 14 capítulos | isla en construcción |
 
 Espejo de los Mundos subió su exigencia (agosto 2026, handoff "subir la exigencia"): mezcla las columnas en cada apertura y pide nombrar la idea compartida antes de sellar el par — la pista del capítulo velado ya no nombra al compañero. Cambio de mecánica, no de contenido: sigue con 12 pares / 24 capítulos.
 
@@ -58,7 +60,7 @@ Ya corregido: las preguntas del guardián no nombran al personaje, y el arcoíri
 
 * **Vínculos:** 25 escritos contra el presupuesto de ~35. Faltan para dar segundo capítulo a los 25 personajes normales que hoy solo tienen el capítulo base (cumplen el piso igual; es enriquecimiento, no falta).
 * **Nota de contenido anotada, sin implementar a propósito:** reemplazar `ordena:forja_enana` de Freya por el robo del Brisingamen. Hoy juega con la versión publicada (la forja del collar).
-* **Ola 3:** falta que Willy la pruebe y la publique. Pasos al publicar: `python3 herramientas/volcar_ola3.py --publicar`, versión densa de los 31 capítulos para Difícil, sus preguntas de lectura, isla en la portada, pista y destino de `reliquia:` y `encrucijada:` en `nucleo.js`, y subir `VERSION`. Fuentes, suavizado y dudas: `Documentacion/contenido para mergear/reliquias_encrucijadas_2026-12.md`.
+* **Ola 3:** publicada. Falta verla en un celular de verdad. Fuentes, suavizado y dudas: `Documentacion/contenido para mergear/reliquias_encrucijadas_2026-12.md`.
 
 * **Íconos propios de Ordená el Mito: ya no hacen falta.** Las escenas se muestran sin ícono y la ilustración del protagonista cuenta el avance. Los ~250 campos `icono` siguen en `mitos_ordena.json`, sin uso.
 

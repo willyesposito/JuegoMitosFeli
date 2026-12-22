@@ -295,7 +295,7 @@ function caraDorsoHTML(p) {
 function iconoCapituloVelado(capitulo, destino) {
   if (!destino) return "candado";
   const modulo = (capitulo.fuente || "").split(":")[0];
-  return ["ordena", "cielo", "espejo", "mapa"].includes(modulo) ? modulo : "oraculo";
+  return ["ordena", "cielo", "espejo", "mapa", "reliquia", "encrucijada"].includes(modulo) ? modulo : "oraculo";
 }
 
 /* Un capítulo velado con destino conocido es un botón que lleva al módulo que lo

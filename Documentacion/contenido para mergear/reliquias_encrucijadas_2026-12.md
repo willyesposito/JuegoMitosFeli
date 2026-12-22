@@ -1,21 +1,28 @@
-# La Encrucijada y Las Reliquias: catálogo en borrador (diciembre 2026)
+# La Encrucijada y Las Reliquias: catálogo publicado (diciembre 2026)
 
 31 capítulos nuevos: 17 de La Encrucijada (13 decisiones) y 14 de Las Reliquias (14 objetos).
-Los textos completos viven en `data/encrucijadas.json` y `data/reliquias.json`, todos con `"estado": "borrador"`.
+**Publicados el 22/12/2026** por instrucción de Willy («Sí, publica todo»). Los textos están en `data/personajes.json` (Fácil y Normal) y en `data/capitulos_dificil.json` (Difícil), con su pregunta en `data/preguntas_lectura.json`.
 Acá está de dónde sale cada uno, qué se suavizó y qué dudas quedan.
 
-## Por qué los capítulos no están en `personajes.json`
+## Versión densa para Difícil
 
-Una historia cuenta como completa solo cuando todos sus capítulos están publicados. Si estos entraran ahora como borrador,
-las cartas ya completadas perderían el sello. Se vuelcan recién al publicar, con `python3 herramientas/volcar_ola3.py`.
+Misma fuente que la versión corta, con más detalle del episodio. Lo que se sumó sale de la misma obra citada en cada entrada, de memoria: en esa pasada no se volvieron a abrir los textos.
+Agregados que vienen de otra obra, para revisar primero si algo no cierra:
 
-## Lo que falta antes de publicar
+- Teseo: los bandidos con nombre (Perifetes, Sinis, Escirón, Procrustes) son de Plutarco. Se omite cómo mata cada uno.
+- Poseidón: la muralla que Troya no pagó está en Ilíada 21, no en el rescate de Eneas.
+- Hades: que Heracles bajaba por Cerbero es de Apolodoro 2.5.12. Que Teseo sabía que era una locura es interpretación.
+- Aquiles: la visita de Tetis tras la muerte de Patroclo es Ilíada 18. Es el capítulo más pesado.
+- Medea: la flor nacida de la sangre de Prometeo y el pedido de que recuerde su nombre son de Argonáuticas 3.
+- Mjölnir: se cuenta el origen de la apuesta (el pelo de Sif). Se omite que Loki apostó la cabeza.
+- Arco: Ífito murió a manos de Heracles; se dice solo que murió poco después.
+- Hilo: la promesa de llevarla a Atenas es de Apolodoro, Epítome 1.8.
+- Casco: a diferencia de la versión corta, la densa no dice que Hades lo prestaba, porque las fuentes no lo cuentan.
 
-- Versión densa de los 31 capítulos para la partida Difícil (`data/capitulos_dificil.json`).
-- La Colección muestra cada capítulo en un solo párrafo; estos vienen en tres. Al volcarlos hay que sumar `white-space: pre-line` al texto del capítulo.
-- Una pregunta de lectura por capítulo (`data/preguntas_lectura.json`).
-- Decisión de Willy: al sumar capítulos, las cartas que ya estaban completas vuelven a quedar con historia por descubrir.
-- Decisión de Willy: la regla decía que los personajes normales no dependen de la Ola 3, y Ariadna y Fenrir son dueños de una reliquia.
+## Decisiones que quedaron tomadas al publicar
+
+- Las cartas que ya estaban completas vuelven a tener historia por descubrir. Los capítulos ganados no se pierden.
+- Ariadna y Fenrir, de tier normal, son dueños de una reliquia.
 
 ## La Encrucijada
 
