@@ -22,7 +22,7 @@ export async function entradaDe(p, M, carta, oro = false) {
   const m = await DE[p.mitologia]?.(), C = m?.default[p.id]; if (!C) return null;
   const previo = await C.previo?.(); limpia(carta); carta.oro = oro; if (!oro) carta.u.uTapa.value = 1; carta.u.uTapaC.value.set(...velo(carta.ficha.luz)); if (C.refleja) foto(carta, M); return new C(M, carta, previo);
 }
-function limpia(c) {
+export function limpia(c) {
   const u = c.u; for (const [k, v] of Object.entries({ uQuema: 1, uTraza: 1.1, uFundido: 0, uConv: 0, uGris: 0, uVelo: 0, uArco: 0, uBrillo: 0, uLuzG: 1, uCorte: -99, uMojado: 0, uOro: .45, uSombra: 1, uVida: 1, uTapa: 0, uSil: 0, uLat: 0 })) u[k].value = v;
   u.uTinte.value.set(...METAL.bronce); u.uTinte2.value.set(...METAL.bronce); c.visible = true;
 }

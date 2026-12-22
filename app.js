@@ -189,7 +189,7 @@ async function encenderVitrina() {
       const r = lugar.getBoundingClientRect();
       return { x: r.left + r.width / 2, y: r.top + r.height / 2, alto: r.height };
     });
-    v.alCortarse(() => { vitrina = null; document.getElementById("detalle").classList.remove("con-vitrina", "con-carta3d"); });
+    v.alCortarse(() => { vitrina = null; document.getElementById("detalle").classList.remove("con-vitrina", "con-carta3d", "con-mundo"); });
     vitrina = v;
     const abierta = document.getElementById("detalle").dataset.personajeId;
     if (abierta) mostrarEnVitrina(porId(abierta));
@@ -202,8 +202,9 @@ async function mostrarEnVitrina(p, desdeDorso = false) {
   detalle.classList.add("con-vitrina");
   if (!p.imagen) return;
   try {
-    const llego = await vitrina.muestra(p, { metal: metalDe(p), arco: cartaArcoiris(p), desdeDorso });
+    const llego = await vitrina.muestra(p, { metal: metalDe(p), arco: cartaArcoiris(p), viva: metalGanado(p), desdeDorso });
     if (!llego || detalle.dataset.personajeId !== p.id) return;
+    detalle.classList.toggle("con-mundo", vitrina.viva);
     if (caraDetalle === "frente") detalle.classList.add("con-carta3d");
     else vitrina.esconde();
   } catch { /* falta alguna capa de esta carta: queda la plana */ }
@@ -701,7 +702,7 @@ function mostrarLogroSet(setId) {
 
 /* ---------- Ceremonias de material ----------
    Se disparan cuando un capítulo recién publicado completa la historia de
-   un personaje dorado/plateado. Los capítulos los encienden otros módulos
+   un personaje. Las de bronce tienen un cierre corto, solo en 3D. Los capítulos los encienden otros módulos
    (Oráculo difícil, vínculos, El Cielo de los Mitos) — acá solo la celebración. */
 
 let tokenCeremonia = 0;
@@ -710,7 +711,7 @@ let tokenCeremonia = 0;
 /* La carta cambia de metal (festejo.js). Si el dispositivo no puede con el 3D, sale ceremoniaPlana. */
 async function convertirCarta(p, tipo, final) {
   try { return await convertirEn3D(p, tipo, final); }
-  catch (e) { sonar("carga"); return ceremoniaPlana(p, tipo, final); }
+  catch (e) { if (tipo === "bronce") return; sonar("carga"); return ceremoniaPlana(p, tipo, final); }
 }
 
 /* La misma ceremonia sin 3D: la carta de bronce, un destello y el metal nuevo. */
@@ -749,7 +750,7 @@ function marcarCompletaSiCorresponde(personajeId) {
   if (!p || !historiaCompleta(p) || estado.global.completas.includes(personajeId)) return false;
   estado.global.completas.push(personajeId);
   guardarEstado();
-  return p.tier === "dorado" || p.tier === "plateado";
+  return true;
 }
 
 let colaCeremonias = [];
@@ -760,7 +761,7 @@ async function procesarColaCeremonias() {
   procesandoCeremonias = true;
   while (colaCeremonias.length) {
     const p = porId(colaCeremonias.shift());
-    await convertirCarta(p, METAL_DE_TIER[p.tier], finalDeCompleta(p));
+    await convertirCarta(p, METAL_DE_TIER[p.tier] || "bronce", finalDeCompleta(p));
     renderGaleria();
     if (document.getElementById("detalle").dataset.personajeId === p.id && caraDetalle === "frente") mostrarEnVitrina(p);
   }

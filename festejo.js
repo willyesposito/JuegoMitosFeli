@@ -2,7 +2,7 @@
    en el momento, en el mismo juego que encendió el último capítulo.
    Va después de nucleo.js y pantalla.js, en todos los módulos y en la Colección.
 
-   porFestejar()          las cartas de plata y oro completas que todavía no se festejaron
+   porFestejar()          las cartas completas que todavía no se festejaron
    fraseCompleta(ids)     el renglón que lo anuncia en la hoja, y deja lista la animación
    festejarCompletas()    muestra las que haya, de a una
    trasFestejar(f)        lo que corre un botón: primero el festejo, después `f`
@@ -25,7 +25,7 @@ function metalDe(p) {
 }
 
 const recienCompleta = p => estaDesbloqueada(p.id) && historiaCompleta(p) && !estado.global.completas.includes(p.id);
-const porFestejar = () => personajes.filter(p => METAL_DE_TIER[p.tier] && recienCompleta(p));
+const porFestejar = () => personajes.filter(recienCompleta);
 
 /* La carta cambia de metal. Se resuelve cuando se cierra, con lo que se eligió;
    rechaza si no se pudo mostrar en 3D. */
@@ -52,12 +52,9 @@ let festejando = false;
 async function festejarCompletas() {
   if (festejando) return;
   festejando = true;
-  // las de bronce no cambian de metal: alcanza con el renglón de la hoja
-  personajes.filter(p => !METAL_DE_TIER[p.tier] && recienCompleta(p)).forEach(p => estado.global.completas.push(p.id));
-  guardarEstado();
   try {
     for (const p of porFestejar()) {
-      await convertirEn3D(p, METAL_DE_TIER[p.tier], finalDeCompleta(p));
+      await convertirEn3D(p, METAL_DE_TIER[p.tier] || "bronce", finalDeCompleta(p)); // las de bronce no cambian de metal: es un cierre corto
       estado.global.completas.push(p.id); // recién al cerrarla: si se corta antes, la Colección la vuelve a mostrar
       guardarEstado();
     }

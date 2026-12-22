@@ -72,6 +72,10 @@ button.carta:active { scale: .965; }
 .detalle { position: fixed; inset: 0; z-index: 10; background: radial-gradient(90% 55% at 50% 38%, color-mix(in srgb, var(--luz-carta) 30%, transparent), transparent 75%), linear-gradient(180deg, var(--noche-1), var(--noche-0)); overflow: hidden; }
 .detalle .lienzo { position: absolute; }
 .con-vitrina .lienzo { opacity: 1; }
+/* con un mundo detrás, el pie y el título llevan sombra propia para que se lean siempre */
+.con-mundo #detalle-contenido::before { content: ""; position: absolute; z-index: -1; inset: 0 0 auto; height: 120px; pointer-events: none; background: linear-gradient(rgba(10, 8, 26, .78), transparent); }
+.con-mundo .abierta-pie { position: relative; }
+.con-mundo .abierta-pie::before { content: ""; position: absolute; inset: -34px 0 0; z-index: -1; pointer-events: none; background: linear-gradient(transparent, rgba(10, 8, 26, .72) 46px, rgba(10, 8, 26, .82)); }
 .abierta { flex: 1; min-height: 0; display: flex; flex-direction: column; }
 .abierta-lugar { flex: 1; min-height: 0; display: grid; place-items: center; container-type: size; padding: 8px 0; }
 .abierta-carta { width: min(82cqw, 96cqh * .75, 420px); transition: opacity .35s .1s; }
@@ -199,4 +203,9 @@ button.carta:active { scale: .965; }
   .abierta { flex-direction: row; }
   .abierta-lugar { flex: 1.25; }
   .abierta-pie { flex: 1; justify-content: center; margin: 0 5vw 0 0; }
+}
+
+/* con la carta al costado, la sombra del pie entra suave desde la izquierda */
+@media (orientation: landscape) {
+  .con-mundo .abierta-pie::before { inset: -40px -14px; background: radial-gradient(closest-side, rgba(10, 8, 26, .78) 30%, transparent); }
 }
