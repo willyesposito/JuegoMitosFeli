@@ -130,14 +130,14 @@ async function terminar() {
   if (sala) sala.luz(true);
   sonar("fanfarria");
   const primeraVez = !progresoAventura("balanza").includes(caso.id);
-  completarAventura("balanza", caso.id);
+  const encendidos = completarAventura("balanza", caso.id);
   await pausaConToque(2600);
   ocupada = false;
   verCatalogo();
   const falta = datosBalanza.casos.find(c => !progresoAventura("balanza").includes(c.id));
   const otra = falta ? { texto: `Seguir con ${falta.nombre}`, alTocar: () => empezar(falta) } : null;
   hojaCuento($b("hoja"), {
-    previo: "Cómo sigue la historia", ...caso.final,
+    previo: "Cómo sigue la historia", ...caso.final, encendidos,
     botones: otra ? [otra, { texto: "Volver a pesar este corazón", alTocar: () => empezar(caso) }]
       : [{ texto: primeraVez ? "Entrar a la séptima sala" : "Leer «Los dos entierros»", alTocar: cierre }, { texto: "Volver a pesar este corazón", alTocar: () => empezar(caso) }]
   });
@@ -157,7 +157,7 @@ async function iniciar() {
     placa(`<p class="balanza-luego">No pude abrir la sala. Probá de nuevo con conexión.</p>`);
     return;
   }
-  cargarEstado();
+  await prepararAventura();
   montarEscena();
   empezar(datosBalanza.casos.find(c => !progresoAventura("balanza").includes(c.id)) || datosBalanza.casos[0]);
 }
