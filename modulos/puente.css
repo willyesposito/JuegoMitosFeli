@@ -36,6 +36,6 @@ body { background: linear-gradient(180deg, #2b1a52 0%, #a14a48 16%, #17565f 30%,
 @media (min-width: 700px) { .puente-piedras { min-height: 96px; } .puente-bandeja { background: none; } }
 @media (max-height: 480px) and (orientation: landscape) {
   .pantalla { max-width: none; }
-  .puente-mar { margin-right: 50%; }
+  .puente-mar, .guia { margin-right: 50%; }
   .puente-bandeja, .puente-placa { position: absolute; right: 8px; top: 62px; width: 49%; margin: 0; }
 }

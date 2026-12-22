@@ -33,6 +33,6 @@ body { background: radial-gradient(ellipse at 50% 34%, #6b3c1c, #2b1522 48%, #0f
 @media (max-height: 700px) { .balanza-placa { min-height: 226px; padding: 14px 18px 12px; gap: 9px; } .balanza-frase { font-size: 1.25rem; } }
 @media (max-height: 480px) and (orientation: landscape) {
   .pantalla { max-width: none; }
-  .balanza-sala { margin-right: 52%; }
+  .balanza-sala, .guia { margin-right: 52%; }
   .balanza-placa { position: absolute; z-index: 4; right: 10px; top: 64px; width: 50%; margin: 0; }
 }

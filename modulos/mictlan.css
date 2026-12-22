@@ -29,6 +29,6 @@ body { background: radial-gradient(ellipse at 50% 20%, #12616a, #0a2c3e 46%, #07
 
 @media (max-height: 480px) and (orientation: landscape) {
   .pantalla { max-width: none; }
-  .mictlan-camino { margin-right: 46%; }
+  .mictlan-camino, .guia { margin-right: 46%; }
   .mictlan-acciones, .mictlan-placa { position: absolute; right: 8px; top: 62px; width: 45%; margin: 0; }
 }
