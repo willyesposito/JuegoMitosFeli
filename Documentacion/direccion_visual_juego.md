@@ -15,7 +15,7 @@ La primera implementación aprobada es la carta en 3D, probada en dos páginas: 
 | Momento | Qué pasa | Regla |
 |---|---|---|
 | Abrir una carta | **La apertura común.** La carta cerrada suelta luz y pistas hasta que se la adivina, y ahí gira y estalla. | La usan bronce y plata. Cambian el color de la luz, el marco y la ilustración. |
-| Conseguir una dorada | **Una entrada propia, sacada de su mito.** Al decir quién es en el último hilo, o al recibirla de regalo en un minijuego, la pantalla pasa al mundo de ese personaje y la carta llega desde ahí. | Solo dorados. Dura entre 5 y 6 segundos y un toque la saltea. Detalle en 2 bis. |
+| Conseguir una dorada | **Una entrada propia, sacada de su mito.** Al decir quién es en el último hilo, o al recibirla de regalo en un minijuego, la pantalla pasa al mundo de ese personaje y la carta llega desde ahí. | Solo dorados. La carta llega tapada y se descubre recién al final. Dura entre 7 y 8 segundos y un toque la saltea. Detalle en 2 bis. |
 | Convertir a plata u oro | **Una sola conversión.** La carta se apaga, el metal trepa por el marco y estalla. | Se dispara al completar la historia de un plateado o un dorado. |
 | Arcoíris | La misma conversión, con el metal en arcoíris. | Solo en partida Difícil, y solo con la **historia completa y leída**. Es el último escalón. |
 | Leer un capítulo | Marca de leído, sin ceremonia. | La marca y la galería de obras aparecen al leer lo ganado hasta el momento. |
@@ -36,7 +36,16 @@ La primera implementación aprobada es la carta en 3D, probada en dos páginas: 
 
 ## 2 bis. Las entradas de los dorados
 
-Pedido de Willy (2026-12-22): que cada dorado tenga una animación especial, como la de Thor con truenos. Todas terminan igual que la apertura común: estalla la luz, la carta va a su lugar y aparecen el nombre y los botones. **El marco sigue siendo de bronce**: el oro se gana al completar la historia.
+Pedido de Willy (2026-12-22): que cada dorado tenga una animación especial, como la de Thor con truenos. **El marco sigue siendo de bronce**: el oro se gana al completar la historia.
+
+**La carta se descubre al final, siempre** (Willy, 2026-12-22: «que las cartas se descubran al final de la animación, todas tienen que tener un poco más de suspenso y espectacularidad»). El cierre es común a todas:
+
+1. La carta llega **tapada** por un velo de luz del color del personaje, sin ilustración ni nombre.
+2. **Suspenso, dos segundos.** El mundo se oscurece, la cámara se acerca y la carta late tres veces. Desde el segundo latido se adivina la silueta.
+3. La carta gira, el velo se rasga desde el centro y **estalla la luz**: ahí se la ve por primera vez.
+4. Va a su lugar y aparecen el nombre y los botones.
+
+Ninguna escena puede mostrar la ilustración, el nombre ni una figura que sea el personaje antes del paso 3. En el código, `Tc` es cuando la carta llega y `Tr` cuando se descubre (`Tr = Tc + ESPERA`, en `doradas.js`). Lo que festeja, como pétalos, plumas y hojas, sale en `Tr`.
 
 | Personaje | Qué se ve |
 |---|---|
@@ -46,13 +55,17 @@ Pedido de Willy (2026-12-22): que cada dorado tenga una animación especial, com
 | Heracles | Doce fuegos, uno por trabajo, y la carta cae con todo su peso. |
 | Odiseo | Su nave navega de noche hasta que amanece. |
 | Perseo | Los ojos de Medusa, la carta hecha piedra y el escudo que devuelve la luz. |
+| Hera | Los cien ojos de Argos se abren en la oscuridad y vuelan a formar la cola del pavo real. |
+| Apolo | Una lira de luz suena cuerda por cuerda y, con el acorde, sale el sol. |
 | Aquiles | El escudo de cinco anillos que forja Hefesto (Ilíada, canto 18). |
-| Jasón | Las rocas que chocan, la paloma y la carta que pasa justo. |
+| Jasón (hoy de plata) | Las rocas que chocan, la paloma y la carta que pasa justo. |
 | Poseidón | La carta sube del mar entre cintas de agua. |
 | Hades | Un portal del que salen fragmentos que se arman. |
 | Thor | La tormenta: la carta cae con el rayo y parte el piso. |
 | Odín | Sus dos cuervos, las runas y la aurora. |
 | Loki | Cinco cartas iguales que se mezclan; cuatro eran humo. |
+| Freya | El collar Brisingamen se enciende piedra por piedra, se abre su capa de plumas de halcón y aparecen sus dos gatos. |
+| Sigurd | El ojo del dragón se abre y busca, sube la espada Gram y el ojo se deshace en oro. |
 | Ra | La barca solar y el amanecer. |
 | Osiris | Catorce pedazos que se juntan y lotos que se abren. |
 | Isis | Dos alas que cubren la carta y se despliegan. |
@@ -61,12 +74,19 @@ Pedido de Willy (2026-12-22): que cada dorado tenga una animación especial, com
 | Shiva | El Ganges cae sobre la carta y sale en siete corrientes (Ramayana, Bala Kanda). |
 | Krishna | El monte Govárdhana levantado como paraguas contra la lluvia. |
 | Rama | El arco de Shiva que se tensa y se parte. |
+| Durga | Ocho luces de ocho dioses se juntan en una sola, y queda alrededor lo que cada uno le dio. |
+| Ganesha | Una puerta cerrada con piedras en el camino: una luz da siete vueltas, las piedras ruedan y la puerta se abre. |
 | Quetzalcóatl | La serpiente emplumada sube del agua hacia la estrella de la mañana. |
 | Huitzilopochtli | La bolita de plumas, la serpiente de fuego y los colibríes. |
 | Tezcatlipoca | El espejo de obsidiana que humea. |
-| Sibila de Cumas | Los versos se escriben en las hojas, entra la brisa y las hojas vuelan hasta formar la carta (Eneida, libro III). |
+| Tláloc | Cuatro vasijas se rompen una por una con truenos y agua, aparece su cara de anteojeras y colmillos, y todo se pone verde. |
+| Eneas | Troya arde en el horizonte, una estrella marca el camino (Eneida, libro II) y la flota avanza hasta el amanecer. |
+| Rómulo y Remo | La loba con dos luces, el surco que se dibuja en el piso (Plutarco, *Rómulo*) y los doce buitres (Tito Livio, libro I). |
+| Sibila de Cumas (hoy de plata) | Los versos se escriben en las hojas, entra la brisa y las hojas vuelan hasta formar la carta (Eneida, libro III). |
 
 **Las formas de la escena son interpretación; el episodio sale del mito y de los capítulos del personaje.** Que la carta se arme con las hojas de la Sibila, por ejemplo, es nuestro: en la Eneida las hojas quedan desordenadas.
+
+Jasón y la Sibila pasaron a plata y usan la apertura común. Sus escenas quedan guardadas: si alguno vuelve a oro, se usan solas.
 
 **Sumar un dorado nuevo:** su escena va en `modulos/carta3d/doradas-<mitología>.js`, sobre la clase `Dorada` de `doradas.js`, y se anota en la lista del final del archivo. Las piezas (rayos, rocas, aves, alas, hojas, serpientes, trazos de luz, cielos y pisos) están en `efectos-dorados.js`. Un dorado sin escena usa la apertura común, así que nunca queda sin abrir. Lo mismo pasa si el equipo no tiene 3D, si está activado "reducir movimiento" o si la escena falla.
 

@@ -1,8 +1,9 @@
 // Entradas doradas de la mitología griega
 import { Dorada, T, G, azar, mezcla, paso, suave, SU, TAU, por, junta, salto, bruma, polvareda, disco, piedra } from './doradas.js';
-import { Particulas, Humo, Anillo } from './efectos.js';
+import { RUIDO } from './motor.js';
+import { MEZCLA, Particulas, Humo, Anillo } from './efectos.js';
 import { Rayos, Rocas, Fragmentos, Cinta, Hojas, Ave, Trazo, mundo } from './efectos-dorados.js';
-import { nave, isla, mueve, junta as une } from './formas.js';
+import { nave, isla, columna, mueve, junta as une } from './formas.js';
 
 const ORO = [2.3, 1.45, .5], BLANCO = [2.4, 2.3, 2.1];
 /* Zeus: las nubes del Olimpo se abren, su águila las cruza y tres rayos caen en el mismo punto. */
@@ -32,7 +33,7 @@ class Atenea extends Dorada {
       float an=exp(-pow((r-.96*R)*60.,2.))*1.2+exp(-pow((r-.80*R)*70.,2.))+exp(-pow((r-.40*R)*70.,2.));float u=fract((a+g)*28.),v=(r/max(R,.01)-.82)/.12;float me=0.;if(v>0.&&v<1.){me=step(.12,u)*step(u,.24)+step(v,.16)+step(.84,v)*step(.12,u)*step(u,.80)+step(.70,u)*step(u,.80)*step(.36,v)+step(.36,v)*step(v,.50)*step(.42,u)*step(u,.80);me=min(me,1.)*.9;}
       float w=(r/max(R,.01)-.42)/.36;float ho=0.;if(w>0.&&w<1.){float t=fract((a-g*1.5)*16.)-.5;float s=abs(t)-.30*sin(w*3.1416)*(1.-.3*w);ho=smoothstep(.04,-.04,s)*(.35+.4*exp(-abs(t)*20.));}
       float br=.45+.8*pow(.5+.5*cos((a+uT*.09)*12.566),6.);gl_FragColor=vec4(vec3(1.7,1.1,.42)*(an+me*.75+ho*.55)*br*uK*1.7*step(r,1.),0.);}`, { uA: { value: 0 } }, 2.15, 4); this.esc2.position.z = -.4;
-    this.hojas = new Hojas({ forma: 'hoja', n: 90, semilla: 5, asp: .30, vuelta: 2.4, gen: r => { const a = r() * TAU, v = 1.2 + r() * 3; return { p: [Math.cos(a) * .4, Math.sin(a) * .5, -.2], v: [Math.cos(a) * v, Math.sin(a) * v + .6, (r() - .3) * 3], t0: Tc - .1 + r() * .25, vida: 3 + r() * 3, tam: .05 + r() * .05 }; }, arr: 1.5, grav: [0, -.35, 0], turb: 1.2, c0: [.34, .46, .20], c1: [.62, .68, .44], focoC: [1.6, 1.2, .6] });
+    this.hojas = new Hojas({ forma: 'hoja', n: 90, semilla: 5, asp: .30, vuelta: 2.4, gen: r => { const a = r() * TAU, v = 1.2 + r() * 3; return { p: [Math.cos(a) * .4, Math.sin(a) * .5, -.2], v: [Math.cos(a) * v, Math.sin(a) * v + .6, (r() - .3) * 3], t0: this.Tr - .1 + r() * .25, vida: 3 + r() * 3, tam: .05 + r() * .05 }; }, arr: 1.5, grav: [0, -.35, 0], turb: 1.2, c0: [.34, .46, .20], c1: [.62, .68, .44], focoC: [1.6, 1.2, .6] });
     esc.add(this.gri, this.esc2, this.hojas, junta(ORO, .9, 1.7, { radio: 1.2 }), bruma([.32, .27, .30], { k: .24 }));
     Object.assign(s, { ver: 0, g: .05, gr: 0, gk: 1, es: 0, e: .15, z: -.35, camZ: .9, camY: .2 });
     tl.to(s, { gr: .10, duration: .9, ease: 'power3.out' }, .3).to(s, { gr: .16, duration: 1 }, 1.2).to(s, { g: .8, duration: 1.8 }, .4).to(s, { camZ: 1.05, duration: 2.4, ease: 'sine.inOut' }, .7).to(s, { gr: 1, duration: .7, ease: 'power3.in' }, Tc - .7).set(s, { ver: 1 }, Tc - .45).to(s, { e: 1, z: 0, duration: .5, ease: 'power2.in' }, Tc - .5)
@@ -99,7 +100,7 @@ class Perseo extends Dorada {
     const { esc, tl, s, Tc } = this;
     this.escudo = disco(`uniform vec2 uM;uniform float uZ;void main(){float r=length(vP);if(r>1.)discard;float a=atan(vP.y,vP.x);vec3 n=normalize(vec3(vP*(.45+.25*smoothstep(.75,1.,r)),1.));vec2 q=n.xy+uM;float e=fb(q*.7+.2)*.5+.2;float ba=exp(-pow((q.x+q.y*.6)*2.6,2.));vec3 c=mix(vec3(.10,.14,.20),vec3(.62,.74,.90),e*.7)+vec3(1.1,1.25,1.5)*ba*.55*uZ;float bo=smoothstep(.80,.83,r);vec3 br=vec3(.92,.62,.30)*(.25+ba*1.3+.35*fb(vP*2.));br*=.8+.35*sin(a*48.)*smoothstep(.03,.0,abs(r-.91)-.03);c=mix(c,br,bo);c*=1.-.6*exp(-abs(r-.815)*70.);gl_FragColor=vec4(c*uK,uK*smoothstep(1.,.985,r));}`, { uM: { value: new T.Vector2 }, uZ: { value: 1 } }, M.vertical ? .68 : .92, 16, { blendDst: T.OneMinusSrcAlphaFactor });
     this.haz = disco(`uniform float uA;void main(){float y=vP.y*.5+.5;float x=abs(vP.x);float k=exp(-x*x*(26.-20.*y))*(.5+fb(vec2(vP.x*.5,y*.4-uT*.3)))+exp(-x*28.)*.9;gl_FragColor=vec4(vec3(1.2,1.6,2.2)*k*uK*smoothstep(0.,.1,y)*smoothstep(1.,.45,y)*.55,0.);}`, { uA: { value: 0 } }, 1, 17);
-    esc.add(this.escudo, this.haz, this.rocas = new Rocas({ n: 130, semilla: 12, gen: r => { const x = (r() - .5) * 2, y = (r() - .5) * 2.7; return { p: [x, y, .12], v: [x * 2.2 + (r() - .5), 1 + y * .8 + r() * 1.6, 1 + r() * 3], t0: Tc + r() * .06, vida: 1.5 + r() * 1.3, tam: .02 + r() * r() * .11 }; }, arr: .3, grav: [0, -8.5, 0], suelo: SU + .02, foco: [0, .1, 1], focoC: [.7, .95, 1.3] }), new Hojas({ forma: 'pluma', n: 44, semilla: 9, asp: .24, vuelta: 1.6, gen: r => { const a = r() * TAU, v = .8 + r() * 2.4; return { p: [Math.cos(a) * .8, Math.sin(a) * 1.1, .1], v: [Math.cos(a) * v, Math.sin(a) * v + .5, (r() - .3) * 2], t0: Tc + .1 + r() * .3, vida: 3 + r() * 3, tam: .07 + r() * .06 }; }, arr: 1.3, grav: [0, -.4, 0], turb: 1.3, c0: [.8, .82, .88], c1: [1, .95, .82], focoC: [.8, 1, 1.4] }), polvareda(Tc, [.38, .42, .46], { k: .5, y: SU + .4 }), bruma([.14, .20, .20], { k: .28 }));
+    esc.add(this.escudo, this.haz, this.rocas = new Rocas({ n: 130, semilla: 12, gen: r => { const x = (r() - .5) * 2, y = (r() - .5) * 2.7; return { p: [x, y, .12], v: [x * 2.2 + (r() - .5), 1 + y * .8 + r() * 1.6, 1 + r() * 3], t0: Tc + r() * .06, vida: 1.5 + r() * 1.3, tam: .02 + r() * r() * .11 }; }, arr: .3, grav: [0, -8.5, 0], suelo: SU + .02, foco: [0, .1, 1], focoC: [.7, .95, 1.3] }), new Hojas({ forma: 'pluma', n: 44, semilla: 9, asp: .24, vuelta: 1.6, gen: r => { const a = r() * TAU, v = .8 + r() * 2.4; return { p: [Math.cos(a) * .8, Math.sin(a) * 1.1, .1], v: [Math.cos(a) * v, Math.sin(a) * v + .5, (r() - .3) * 2], t0: this.Tr + .1 + r() * .3, vida: 3 + r() * 3, tam: .07 + r() * .06 }; }, arr: 1.3, grav: [0, -.4, 0], turb: 1.3, c0: [.8, .82, .88], c1: [1, .95, .82], focoC: [.8, 1, 1.4] }), polvareda(Tc, [.38, .42, .46], { k: .5, y: SU + .4 }), bruma([.14, .20, .20], { k: .28 }));
     Object.assign(s, { g: .3, gris: 1, conv: 0, osc: .55, ex: 1, haz: 0, camZ: .94, camY: .15, ry: .28, rx: -.04 });
     tl.to(s, { a: 1, duration: .5 }, .3).to(s, { a: .5, duration: .3 }, 1).to(s, { a: 1.3, duration: .4 }, 1.4).to(s, { camZ: 1.05, duration: 2.6, ease: 'sine.inOut' }, .3).to(s, { ex: 0, duration: 1.0, ease: 'power3.out' }, 1.35).to(s, { haz: 1, duration: .25 }, 2.35).to(s, { a: 0, duration: .5 }, 2.5).to(s, { osc: 1, g: 1.2, duration: .8 }, 2.4)
       .to(s, { conv: 1, duration: .8, ease: 'power1.in' }, Tc - .75).to(s, { haz: 0, duration: .4 }, Tc).to(s, { ex: -1, duration: .9, ease: 'power2.in' }, Tc + .1).to(s, { ry: 0, rx: 0, duration: .5 }, Tc).to(s, { g: .6, duration: 1.4 }, Tc + .3);
@@ -196,4 +197,65 @@ class Hades extends Dorada {
   }
 }
 
-export default { zeus: Zeus, atenea: Atenea, teseo: Teseo, heracles: Heracles, odiseo: Odiseo, perseo: Perseo, aquiles: Aquiles, jason: Jason, poseidon: Poseidon, hades: Hades };
+/* La cola del pavo real: cien plumas. Primero son solo los ojos de Argos, sueltos en la oscuridad; después cada uno vuela a su pluma.
+   uOjo: cuántos se abrieron (0 a 1) · uVa: cuánto viajaron a la cola · uAb: cuánto se abre el abanico */
+class Cola extends T.Mesh {
+  constructor(an, al, lp) {
+    const g = new T.InstancedBufferGeometry, p = new T.PlaneGeometry(2, 2, 1, 6), r = azar(17), FILAS = [28, 24, 20, 16, 12], A = [], B = []; let n = 0;
+    FILAS.forEach((c, f) => { for (let i = 0; i < c; i++) { const q = (n * .618034) % 1; A.push(((i + .5) / c - .5) * 2, 1 - f * .17, r(), q); B.push((r() - .5) * an * .95, (.5 - (n + .5) / 100) * al * .82 + .1, -1.6 + r() * 1.0); n++; } });
+    g.setIndex(p.index); g.setAttribute('position', p.attributes.position); g.setAttribute('aA', new T.InstancedBufferAttribute(new Float32Array(A), 4)); g.setAttribute('aB', new T.InstancedBufferAttribute(new Float32Array(B), 3)); g.instanceCount = n;
+    super(g, new T.ShaderMaterial({ side: T.DoubleSide, vertexShader: RUIDO + `attribute vec4 aA;attribute vec3 aB;uniform float uOjo,uVa,uAb,uLp;varying vec2 vQ;varying float vO,vV,vH;void main(){float h=aA.z,v=smoothstep(0.,1.,clamp(uVa*1.5-aA.w*.5,0.,1.));vV=v;vH=h;
+      vO=clamp(uOjo*7.-aA.w*6.,0.,1.);float a=aA.x*1.92*uAb,L=uLp*aA.y*(.90+.10*cos(aA.x*1.5));vec2 d=vec2(sin(a),cos(a));vec3 f=vec3(0.,-1.05,-.55-aA.y*.35)+vec3(d*L,0.);f.xy+=vec2(d.y,-d.x)*sin(uT*1.6+h*9.+aA.x*3.)*.018;
+      vec3 c=mix(aB+vec3(0.,sin(uT*.9+h*20.)*.03,0.),f,v);c.z+=sin(v*3.1416)*.9;float e=mix(.20+.10*h,.27,v);float g=a*v+sin(v*3.1416)*(h-.5)*3.;
+      vec2 l=vec2(position.x*e,mix(position.y*e,(position.y>.99?1.:position.y*2.9-1.9)*e,v));vQ=vec2(position.x,l.y/e);l=vec2(l.x*cos(g)+l.y*sin(g),-l.x*sin(g)+l.y*cos(g));gl_Position=projectionMatrix*modelViewMatrix*vec4(c+vec3(l,0.),1.);}`,
+      fragmentShader: RUIDO + `uniform float uK,uLuz;varying vec2 vQ;varying float vO,vV,vH;void main(){if(vO<=.01||uK<.01)discard;vec2 q=vQ;float r=length(q*vec2(1.12,.92)-vec2(0.,.02));
+        // el ojo de un guardián: párpados que se abren, iris y pupila que miran alrededor
+        float ab=vO*(1.-.95*exp(-pow((fract(uT*.21+vH)-.5)*26.,2.)))*(1.-vV);float pa=.46*ab*(1.-q.x*q.x*1.5);float en=smoothstep(.03,-.03,abs(q.y)-pa)*step(abs(q.x),.80);vec2 m=q-vec2(sin(floor(uT*.7+vH*5.)*4.+vH*30.)*.20,.02);float ri=length(m);float a=atan(m.y,m.x);
+        vec3 oj=mix(vec3(.80,.86,.80),vec3(.30,.40,.42),smoothstep(.3,.8,abs(q.x)));vec3 ir=mix(vec3(1.3,.85,.20),vec3(.05,.62,.55),smoothstep(.12,.34,ri))*(.65+.5*sin(a*22.+fb(m)*4.)*.4+.3);oj=mix(oj,ir,smoothstep(.37,.34,ri));oj*=1.-.92*smoothstep(.16,.13,ri);oj+=vec3(1.4)*smoothstep(.07,.03,length(m-vec2(-.10,.12)));oj*=.35+.65*smoothstep(0.,.22,pa-abs(q.y));
+        float bo=exp(-abs(abs(q.y)-pa)*16.)*step(abs(q.x),.86)*vO*(1.-vV);
+        // la pluma: ocelo azul, turquesa, bronce y verde, y las barbas hacia abajo
+        vec2 k=q-vec2(0.,.05);float o=length(k*vec2(1.15,.95));float cz=length((k-vec2(0.,-.10))*vec2(1.2,1.))+.10*smoothstep(.12,.0,abs(k.x))*step(0.,k.y);float irz=.75+.5*sin(vH*20.+q.y*2.+uT*.8);
+        float ba=.5+.5*sin((q.y*1.1+abs(q.x)*1.7)*34.);vec3 pl=mix(vec3(.03,.20,.10),vec3(.10,.50,.20),ba)*irz;pl=mix(pl,vec3(.34,.40,.08),smoothstep(.95,.70,o)*.6);pl=mix(pl,vec3(.95,.55,.16)*(.7+.4*ba),smoothstep(.70,.64,o));pl=mix(pl,vec3(.03,.72,.72)*irz,smoothstep(.47,.42,o));pl=mix(pl,vec3(.03,.05,.36),smoothstep(.31,.26,cz));pl+=vec3(.5,.42,.2)*exp(-abs(q.x)*30.)*step(q.y,-.4);
+        float w=q.y>-.1?1.-smoothstep(.93,1.,o):(.80+.12*ba)*smoothstep(-4.6,-.4,q.y)*.9;float ap=q.y>-.1?w:smoothstep(.04,-.04,abs(q.x)-w)*smoothstep(-4.75,-3.6,q.y)*(.55+.45*ba);pl*=.42+uLuz*(.55+.5*smoothstep(.75,.1,o));
+        float av=max(en,bo*.35)*(1.-vV),A=max(av,ap*smoothstep(.05,.6,vV));vec3 c=mix(mix(vec3(.55,.40,.12),oj*.9,en)*max(en,bo*.7),pl*ap,smoothstep(.15,.75,vV));if(A<.01)discard;gl_FragColor=vec4(c*uK,A*uK);}`,
+      uniforms: { uT: G.uT, uN: G.uN, uOjo: { value: 0 }, uVa: { value: 0 }, uAb: { value: .12 }, uLp: { value: lp }, uLuz: { value: .4 }, uK: { value: 1 } }, ...MEZCLA, depthTest: false }));
+    this.frustumCulled = false; this.renderOrder = 7; this.u = this.material.uniforms;
+  }
+}
+
+/* Hera: los cien ojos de Argos se abren en la oscuridad y ella los pone en la cola del pavo real. */
+class Hera extends Dorada {
+  constructor(M, c) {
+    super(M, c, { L: [.75, 1.55, 1.55], T: 4.0, humo: false, fondo: mundo({ suelo: 'piedra', horizonte: [.09, .07, .16], alto: [.018, .014, .05], piso: [.10, .085, .13], luz: [.6, 1.2, 1.1], estrellas: .05, nubes: { c0: [.03, .022, .06], c1: [.20, .14, .27], k: .6 }, lejos: 6, niebla: .14 }) });
+    const { esc, tl, s, Tc } = this; this.cola = new Cola(this.an, this.al, M.vertical ? 3.15 : 2.95);
+    esc.add(this.cola, bruma([.22, .18, .34], { k: .26 }), junta([.6, 1.7, 1.5], Tc - 1.2, .9), new Hojas({ forma: 'petalo', n: 80, semilla: 5, asp: .62, vuelta: 1.8, gen: r => { const a = r() * TAU, v = .9 + r() * 2.2; return { p: [Math.cos(a) * .8, Math.sin(a), .1], v: [Math.cos(a) * v, Math.sin(a) * v + .7, (r() - .3) * 2], t0: this.Tr + r() * .3, vida: 3 + r() * 3, tam: .035 + r() * .04 }; }, arr: 1.3, grav: [0, -.4, 0], turb: 1.2, c0: [1, .92, .90], c1: [.98, .66, .80], focoC: [.7, .8, .8] }));
+    Object.assign(s, { ver: 0, ojo: 0, va: 0, ab: .10, lz: .35, ck: 1, g: .1, camY: .1, miraY: 0, camZ: .96, e: .15, ry: Math.PI });
+    tl.to(s, { ojo: 1, duration: 2.0, ease: 'power1.in' }, .2).to(s, { va: 1, duration: 1.15, ease: 'power2.inOut' }, 2.25).to(s, { camZ: 1.05, miraY: -.1, duration: 2.6, ease: 'sine.inOut' }, 1).to(s, { ab: 1, duration: .85, ease: 'back.out(1.25)' }, Tc - .72).to(s, { lz: 1.35, g: 1, duration: .8, ease: 'power2.in' }, Tc - .85)
+      .set(s, { ver: 1 }, Tc - .42).to(s, { e: 1, ry: 0, duration: .42, ease: 'power2.in' }, Tc - .42).to(s, { lz: .85, g: .5, duration: 1.4 }, Tc + .3).to(s, { ck: .8, duration: 1 }, Tc + .5);
+    this.remate({ golpe: { flash: .2, temblor: .35 } });
+  }
+  vive() { const s = this.s, u = this.cola.u; u.uOjo.value = s.ojo; u.uVa.value = s.va; u.uAb.value = s.ab; u.uLuz.value = s.lz; u.uK.value = s.ck; }
+}
+
+/* Apolo: en el templo de Delfos suenan las siete cuerdas de la lira, una por una, y con el acorde sale el sol. */
+class Apolo extends Dorada {
+  constructor(M, c) {
+    super(M, c, { L: [2.4, 1.6, .55], T: 3.95, fondo: mundo({ suelo: 'piedra', horizonte: [.13, .09, .13], alto: [.02, .025, .08], piso: [.15, .12, .11], luz: [1.7, 1.1, .42], estrellas: .04, nubes: { c0: [.06, .04, .08], c1: [.44, .27, .22], k: .65, de: .46 }, disco: { p: [0, -.12], c: [1.7, 1.05, .40], r: .075, halo: 2.8 }, lejos: 8, niebla: .09, masCielo: `c+=(vec3(.62,.30,.13)*exp(-h*4.2)+vec3(.20,.13,.20)*exp(-h*1.5))*uA;{vec2 z=s-uDi.xy;float a=atan(z.y,z.x)/6.28318;float ra=fl(vec2(a*3.+uT*.006,.3))*fl(vec2(a*7.-uT*.01,.7))*2.6;c+=vec3(1.0,.56,.18)*pow(ra,2.)*exp(-length(z)*2.6)*smoothstep(.06,.16,length(z))*uB*gD;}` }) });
+    const { esc, tl, s, Tc } = this, L = [], W = M.vertical ? 1.75 : 2.5; for (const k of [-1, 1]) for (let i = 0; i < 3; i++) L.push(...mueve(columna(4.6, .30, { c: [.74, .68, .60] }), { p: [k * (W + i * .28), SU, -1.4 - i * 2.1] }));
+    this.templo = piedra(une(L), { lp: [0, .8, -1.2], lc: [2.2, 1.3, .55], k: 1.0 }); this.templo.material.uniforms.uLuna.value = .35;
+    const e = this.lE = M.vertical ? 1 : .92, br = k => [[k * .34, -1.02], [k * .72, -.80], [k * .92, -.30], [k * .80, .28], [k * .66, .72], [k * .80, 1.16], [k * 1.02, 1.36]].map(p => [p[0] * e, p[1] * e, 0]);
+    this.marco = new Trazo({ lineas: [br(-1), br(1), [[-.34, -1.02, 0], [0, -1.16, 0], [.34, -1.02, 0]].map(p => p.map(x => x * e)), [[-.92, .98, 0], [0, 1.02, 0], [.92, .98, 0]].map(p => p.map(x => x * e))], an: .085, c: [2.4, 1.35, .42], orden: 12, suave: 30 });
+    this.cuerdas = disco(`uniform float uV[7];uniform float uS;void main(){vec2 p=vP*1.6;vec3 c=vec3(0.);for(int i=0;i<7;i++){float x0=(float(i)-3.)*.135,v=uV[i];if(uS<=float(i)/7.)continue;float y=(p.y+1.)/1.98;float en=step(0.,y)*step(y,1.);float mo=sin(clamp(y,0.,1.)*3.1416);float x=abs(p.x-x0*mix(.75,1.15,clamp(y,0.,1.)));float an=.004+.030*v*mo;
+        c+=vec3(1.9,1.45,.75)*en*(smoothstep(an+.006,an-.002,x)*(.55+v*.6)*(1.-.45*v*mo)+exp(-x*60.)*(.10+v*.8)+exp(-x*14.)*v*.22);float r=length(p-vec2(x0,.05)),R=(1.-v)*2.1;c+=vec3(1.5,.95,.36)*exp(-pow((r-R)*26.,2.))*v*v*.55*step(.02,v);}gl_FragColor=vec4(c*uK*smoothstep(1.,.75,max(abs(vP.x),abs(vP.y))),0.);}`, { uV: { value: new Float32Array(7) }, uS: { value: 0 } }, 1.6 * e, 13);
+    this.toca = [0, 1, 2, 3, 4, 5, 6].map(i => .95 + i * .27);
+    esc.add(this.templo, this.marco, this.cuerdas, bruma([.34, .25, .22], { k: .22 }), junta(ORO, Tc - 1.1, .8), ...this.toca.map((t0, i) => new Particulas({ tipo: 'chispa', n: 26, semilla: 40 + i, orden: 21, gen: r => { const a = r() * TAU, v = .5 + r() * 1.6; return { p: [(i - 3) * .135 * e, (r() - .5) * 1.4 * e, .05], v: [Math.cos(a) * v, Math.sin(a) * v, r()], t0: t0 + r() * .05, vida: .5 + r() * .7, tam: .006 + r() * .009 }; }, arr: 2, c0: [4, 2.8, 1.2], c1: [2, 1, .2] })),
+      new Hojas({ forma: 'hoja', n: 80, semilla: 5, asp: .28, vuelta: 2.2, gen: r => { const a = r() * TAU, v = 1.1 + r() * 2.7; return { p: [Math.cos(a) * .5, Math.sin(a) * .7, -.1], v: [Math.cos(a) * v, Math.sin(a) * v + .6, (r() - .3) * 3], t0: this.Tr - .05 + r() * .25, vida: 3 + r() * 3, tam: .055 + r() * .05 }; }, arr: 1.5, grav: [0, -.35, 0], turb: 1.2, c0: [.20, .36, .12], c1: [.62, .58, .20], focoC: [1.7, 1.2, .5] }));
+    Object.assign(s, { ver: 0, sol: -.13, ma: 0, cu: 0, lk: 1, le: 1, g: .15, camY: .2, miraY: .05, camZ: .97, e: .12 });
+    tl.to(s, { ma: 1.001, duration: .8, ease: 'power1.inOut' }, .15).to(s, { cu: 1, duration: .5, ease: 'none' }, .5).to(s, { a: .35, duration: 2 }, .9).to(s, { sol: M.vertical ? .20 : .16, a: 1, b: 1, duration: 1.0, ease: 'power2.out' }, 2.95).to(s, { camZ: 1.05, miraY: -.12, duration: 2.6, ease: 'sine.inOut' }, 1.2).to(s, { g: .75, duration: .9, ease: 'power2.in' }, Tc - .9)
+      .set(s, { ver: 1 }, Tc - .38).to(s, { e: 1, duration: .38, ease: 'power2.in' }, Tc - .38).to(s, { le: 1.5, lk: 0, duration: .45, ease: 'power2.in' }, Tc - .33).to(s, { g: .4, b: .6, duration: 1.4 }, Tc + .3);
+    this.golpe(2.95, { flash: .05, temblor: .25, onda: .03, zoom: 0, expo: 1.1 }); this.remate({ golpe: { flash: .18, temblor: .4 } });
+  }
+  vive(t) { const s = this.s, C = this.cuerdas, u = C.material.uniforms; this.fondo.u.uDi.value.y = s.sol; this.fondo.u.uDi.value.z = .22 + s.a * .36; this.marco.u.uCab.value = s.ma; this.marco.u.uK.value = s.lk * .8; this.marco.scale.setScalar(s.le); u.uK.value = s.lk; u.uS.value = s.cu; C.scale.setScalar(1.6 * this.lE * s.le); C.visible = this.marco.visible = s.lk > .01; this.toca.forEach((t0, i) => { const f = (x, k) => x < 0 ? 0 : Math.exp(-x * k); u.uV.value[i] = Math.min(1, f(t - t0, 2.4) + f(t - 2.95 - i * .012, 1.6)); }); }
+}
+
+export default { zeus: Zeus, atenea: Atenea, teseo: Teseo, heracles: Heracles, odiseo: Odiseo, perseo: Perseo, aquiles: Aquiles, jason: Jason, poseidon: Poseidon, hades: Hades, hera: Hera, apolo: Apolo };

@@ -104,6 +104,12 @@ export function foto(c, M) {
   c.rotation.set(0, 0, 0); c.prepara(cam); r.setRenderTarget(c.fotoFrente); r.render(e, cam); c.rotation.y = Math.PI; c.prepara(cam); c.pers.visible = false; r.setRenderTarget(c.fotoDorso); r.render(e, cam); r.setRenderTarget(null);
   c.rotation.y = 0; if (padre) padre.add(c); else e.remove(c);
 }
+// vuelve a sacar la foto del frente, ya descubierta, para el reflejo en el agua
+export function fotoNueva(c, M, esconde) {
+  if (!c.fotoFrente) return; const r = M.r, e = new T.Scene, cam = new T.OrthographicCamera(-AN / 2, AN / 2, AL / 2, -AL / 2, .1, 20), padre = c.parent, p = c.position.clone(), g = c.rotation.clone(), k = c.scale.x, u = c.u, b = u.uBrillo.value, co = u.uCorte.value, ta = u.uTapa.value, ve = c.visible;
+  cam.position.set(0, 0, 8); e.add(c); c.visible = true; c.position.set(0, 0, 0); c.rotation.set(0, 0, 0); c.scale.setScalar(1); esconde.visible = false; u.uBrillo.value = 0; u.uCorte.value = -99; u.uTapa.value = 0; c.prepara(cam); r.setRenderTarget(c.fotoFrente); r.render(e, cam); r.setRenderTarget(null);
+  esconde.visible = true; u.uBrillo.value = b; u.uCorte.value = co; u.uTapa.value = ta; c.visible = ve; c.position.copy(p); c.rotation.copy(g); c.scale.setScalar(k); padre.add(c); c.prepara(M.cam);
+}
 
 const ROT = `mat3 rot(vec3 a,float g){a=normalize(a);float c=cos(g),s=sin(g),d=1.-c;return mat3(d*a.x*a.x+c,d*a.x*a.y+a.z*s,d*a.z*a.x-a.y*s,d*a.x*a.y-a.z*s,d*a.y*a.y+c,d*a.y*a.z+a.x*s,d*a.z*a.x+a.y*s,d*a.y*a.z-a.x*s,d*a.z*a.z+c);}`;
 /* Formas planas que comparten hojas, plumas, pétalos y alas: reciben q (-1 a 1) y devuelven
