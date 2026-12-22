@@ -43,6 +43,7 @@ ZONAS = {
     "isis": (0, 1, 0.18, 0.62, 0.60),
     "thot": (0.54, 0.90, 0.48, 0.72, 0.55),
     "maat": (0.03, 0.97, 0.04, 0.62, 0.45),
+    "sibila_cumas": (0.18, 0.50, 0.09, 0.32, 0.30),
 }
 
 # Al revés: cosas lejanas que el recorte mete en la figura y tienen que quedar en el fondo.

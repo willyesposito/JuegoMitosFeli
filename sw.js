@@ -111,6 +111,12 @@ const ARCHIVOS = [
 // igual queda disponible sin conexión y esa carta se reintenta en la próxima
 // apertura con internet.
 const IMAGENES = [
+  "imagenes/mini/sibila_cumas.jpg",
+  "imagenes/sibila_cumas.jpg",
+  "imagenes/mini/camila.jpg",
+  "imagenes/camila.jpg",
+  "imagenes/mini/numa.jpg",
+  "imagenes/numa.jpg",
   "imagenes/mini/coyolxauhqui.jpg",
   "imagenes/coyolxauhqui.jpg",
   "imagenes/mini/saraswati.jpg",
@@ -637,6 +643,12 @@ const IMAGENES = [
   "imagenes/carta3d/saraswati-fondo.webp",
   "imagenes/carta3d/coyolxauhqui-capas.webp",
   "imagenes/carta3d/coyolxauhqui-fondo.webp",
+  "imagenes/carta3d/numa-capas.webp",
+  "imagenes/carta3d/numa-fondo.webp",
+  "imagenes/carta3d/camila-capas.webp",
+  "imagenes/carta3d/camila-fondo.webp",
+  "imagenes/carta3d/sibila_cumas-capas.webp",
+  "imagenes/carta3d/sibila_cumas-fondo.webp",
   "imagenes/carta3d/ra-capas.webp",
   "imagenes/carta3d/ra-fondo.webp",
   "imagenes/carta3d/osiris-capas.webp",
