@@ -147,7 +147,7 @@ function trono() {
 class Camino extends Base {
   constructor(M, R) {
     super(M); this.R = R; const { esc, s } = this; Object.assign(s, { vin: .48, brillo: .62, croma: .0010 }); this.luzC = [1.2, .75, .4]; this.luzD = [0, .6, .5]; this.zona = () => null; this.k = 0; this.tv = 0; this.fin = 0; this.finM = 0; this.vivo = 1; this.vivoM = 1;
-    const cor = this.cor = new Array(8).fill(0); this.fondo = new Fondo(F_ABISMO, { uK: { value: 0 }, uRio: { value: 0 }, uFinal: { value: 0 }, uCor: { value: cor } }); Object.assign(this.fondo.material, { transparent: false, depthTest: true }); this.fondo.renderOrder = 1; this.fondo.userData.fondo = true; esc.add(this.fondo);
+    const cor = this.cor = new Array(8).fill(0); this.fondo = new Fondo(F_ABISMO, { uK: { value: 0 }, uRio: { value: 0 }, uFinal: { value: 0 }, uCor: { value: cor } }); Object.assign(this.fondo.material, { transparent: false, depthTest: true }); this.fondo.renderOrder = 1; esc.add(this.fondo);
     const u = this.u = { uFx: { value: 1 }, uLp: { value: new T.Vector3 }, uLc: { value: new T.Vector3(1.9, .92, .36) }, uK: { value: .95 }, uEsc: { value: 1 }, uLuna: { value: .95 } };
     this.mat = (x = {}) => { const m = materialPiedra({ ...u, ...x }); m.fragmentShader = m.fragmentShader.replace(/c=mix\(c,vec3\(\.17,\.12,\.30\)[^;]*;/, `c+=al*vec3(.10,.62,.60)*max(0.,-N.y*.6+.25)*.55;c=mix(c,vec3(.010,.105,.130),smoothstep(-.10,-.75,vW.y)*.92);float le=length(cameraPosition-vW);c=mix(c,vec3(.016,.14,.155),1.-exp(-max(0.,le-17.)*.030));`); return m; };
     this.m0 = this.mat(); this.mV = this.mat({ uLp: { value: new T.Vector3(.35, 1.0, -.5) }, uK: { value: .75 }, uEsc: { value: .35 }, uLuna: { value: 1.15 } });
