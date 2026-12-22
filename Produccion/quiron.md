@@ -111,7 +111,7 @@ Ejes numéricos que ya los separan: masa corporal 7 contra 10, apertura corporal
 
 **Contra Esfinge.**
 
-Silueta de Esfinge, para no repetirla: cabeza humana alta + pecho y patas de león en reposo; no sumar alas si no están autorizadas.
+Silueta de Esfinge, para no repetirla: cabeza humana alta + pecho y patas de león en reposo + alas de ave plegadas.
 
 Pose de Esfinge, para no repetirla: mira con curiosidad a quien responde; quietud de acertijo, no amenaza.
 
@@ -122,7 +122,7 @@ Ejes numéricos que ya los separan: apertura corporal 7 contra 3, oscuridad 3 co
 **Por qué se controla este par:** híbrido de rostro humano y cuerpo cuadrúpedo en reposo.
 **Filtro numérico:** distancia ponderada 0.944; misma morfología y lectura; riesgo numérico medio. No sustituye la comparación textual.
 
-- **Separador de silueta:** Quirón: cuerpo de centauro + arco o instrumento de enseñanza en diagonal + postura abierta de maestro. Cuerpo: parte humana de adulto mayor con torso atlético moderado; parte equina completa y estable. Frente a Esfinge: cabeza humana alta + pecho y patas de león en reposo; no sumar alas si no están autorizadas. Cuerpo: figura híbrida adulta; cuerpo de león robusto y presencia majestuosa. Conservar este contraste anatómico/corporal además del atributo; no resolverlo sólo por color u objeto.
+- **Separador de silueta:** Quirón: cuerpo de centauro + arco o instrumento de enseñanza en diagonal + postura abierta de maestro. Cuerpo: parte humana de adulto mayor con torso atlético moderado; parte equina completa y estable. Frente a Esfinge: cabeza humana alta + pecho y patas de león en reposo + alas de ave plegadas. Cuerpo: figura híbrida adulta; cuerpo de león robusto y presencia majestuosa. Conservar este contraste anatómico/corporal además del atributo; no resolverlo sólo por color u objeto.
 - **Separador de pose:** Quirón: enseña o indica; no corre. Frente a Esfinge: mira con curiosidad a quien responde; quietud de acertijo, no amenaza. No sustituir la acción del objetivo por la del comparador.
 - **Separador de composición:** Quirón: espacio negativo frente al gesto docente; cuerpo equino completo para que la hibridez no quede escondida. Frente a Esfinge: camino bloqueado queda visible y el cuerpo leonino debe leerse completo; aire alrededor del rostro humano. Conservar la distribución y el espacio negativo del objetivo, no copiar los del comparador.
 
