@@ -18,29 +18,34 @@ vec3 cielo(vec3 d){
   vec3 c=mix(vec3(1.05,.47,.20),vec3(.62,.22,.32),smoothstep(0.,.16,h));c=mix(c,vec3(.20,.11,.36),smoothstep(.10,.40,h));c=mix(c,vec3(.045,.045,.17),smoothstep(.32,.85,h));
   c+=vec3(1.5,.75,.28)*(pow(l,10.)*.35+pow(l,90.)*.8)+vec3(2.2,1.6,.9)*smoothstep(.9986,.9990,l);
   float nu=smoothstep(.50,.78,n*.65+m*.35)*exp(-h*2.4);c=mix(c,mix(vec3(.34,.12,.26),vec3(1.65,.75,.36),pow(l,5.)*.8+.12),nu*.75);
-  vec2 e=vec2(d.x/max(.2,-d.z),d.y)*90.;float s=step(.985,hash(floor(e)));c+=vec3(.9,.92,1.)*s*smoothstep(.32,0.,length(fract(e)-.5))*smoothstep(.28,.6,h)*(.5+.5*sin(uT*1.6+hash(floor(e)+3.)*400.));
+  c=mix(c,mix(vec3(.60,.26,.24),vec3(.030,.035,.14),smoothstep(0.,.22,h))+c*.10,uFiesta*.92);
+  vec2 e=vec2(d.x/max(.2,-d.z),d.y)*90.;float s=step(.985,hash(floor(e)));c+=vec3(.9,.92,1.)*s*smoothstep(.32,0.,length(fract(e)-.5))*smoothstep(.28-.24*uFiesta,.6-.4*uFiesta,h)*(.5+.5*sin(uT*1.6+hash(floor(e)+3.)*400.));
   // la fiesta de los dioses: una Vía Láctea sobre el puente
-  c+=mix(vec3(.55,.42,.85),vec3(1.1,.85,.6),m)*uFiesta*exp(-pow((d.x+(n-.5)*.35)*5.,2.))*smoothstep(.02,.30,h)*(.25+1.6*m*m);return c;}
-float olas(vec2 p){return fb(p*.075+uT*vec2(.006,.010))*.6+fb(p*.19-uT*vec2(.010,.006))*.3+fb(p*.47+uT*vec2(.014,.012))*.12;}
+  c+=mix(vec3(.55,.42,.85),vec3(1.1,.85,.6),m)*uFiesta*exp(-pow((d.x+(n-.5)*.35)*5.,2.))*smoothstep(.02,.30,h)*(.25+2.2*m*m);return c;}
+// oleaje: seis ondas en distintas direcciones, torcidas por ruido. Devuelve altura y pendiente
+vec3 olas(vec2 p,float le){vec2 w=p+(vec2(fb(p*.045+uT*.004),fb(p.yx*.05-uT*.004))-.5)*2.2,g=vec2(0.);float h=0.,A=.50,F=2.3,a=.35;for(int i=0;i<6;i++){vec2 D=vec2(sin(a),cos(a));float x=dot(D,w)*F+uT*sqrt(F)*.95,e=exp(sin(x)-1.),q=e*cos(x);h+=A*e;g+=D*q*A*F*.5;w+=D*q*A*.14;A*=mix(.42,.64,le);F*=1.62;a+=2.17;}return vec3(h,g);}
+// la red de luz que dibuja el sol en el agua (efecto clásico de Dave Hoskins)
+float red(vec2 q){vec2 p=mod(q,6.2832)-250.,i=p;float c=1.;for(int n=0;n<4;n++){float t=uT*.55*(1.-3.5/float(n+1));i=p+vec2(cos(t-i.x)+sin(t+i.y),sin(t-i.y)+cos(t+i.x));c+=1./length(vec2(p.x/(sin(i.x+t)/.005),p.y/(cos(i.y+t)/.005)));}return pow(abs(1.17-pow(c/4.,1.4)),7.);}
 vec2 ocupa(vec2 q){return texture2D(tO,(q+3.5)/vec2(7.,41.)).rg;}
 void main(){
   vec3 d=normalize(vR),c;if(d.y>=-.0005)c=cielo(d);
   else{
-    float t=-cameraPosition.y/d.y;vec3 p=cameraPosition+d*t;float le=exp(-t*.020);vec2 e=vec2(.10+t*.004,0.);float o=olas(p.xz);
-    vec3 n=normalize(vec3((o-olas(p.xz+e.xy))*2.6*le/e.x*.12+.0,1.,(o-olas(p.xz+e.yx))*2.6*le/e.x*.12));vec3 r=reflect(d,n);r.y=abs(r.y);
-    float fr=.05+.90*pow(1.-max(dot(-d,n),0.),4.);vec3 a=mix(vec3(.012,.135,.175),vec3(.03,.32,.34),smoothstep(.35,.75,o));
-    c=mix(a,cielo(normalize(r)),fr);c+=vec3(2.,1.1,.45)*pow(max(0.,dot(normalize(r),uSol)),60.)*.8;
+    float t=-cameraPosition.y/d.y;vec3 p=cameraPosition+d*t;float le=exp(-t*.045);vec3 o=olas(p.xz,le);
+    vec3 n=normalize(vec3(-o.y*.42*(le+.12),1.,-o.z*.42*(le+.12))),r=reflect(d,n);r.y=abs(r.y);r=normalize(r);
+    float fr=.03+.93*pow(1.-max(dot(-d,n),0.),4.),f=fb(p.xz*.23+uT*.013)*.55+fb(mat2(.8,.6,-.6,.8)*p.xz*.081-uT*.006)*.45,cr=smoothstep(.40,1.0,o.x);
+    vec3 a=mix(vec3(.006,.095,.17),vec3(.03,.44,.46),cr*.9+(f-.5)*.35);a=mix(a,vec3(.05,.50,.46),smoothstep(-5.,2.6,p.z)*.45);
+    c=mix(a,cielo(r),fr);c*=1.+clamp(o.y*.5-o.z*.9,-.5,.9)*le;c+=mix(vec3(.10,.55,.52),vec3(1.3,.75,.40),smoothstep(-3.,-16.,p.z-cameraPosition.z)*.6)*min(1.4,red(p.xz*2.5+o.yz*.4+vec2(f,-f)*4.))*(.25+.9*cr)*le*.62;c+=vec3(1.5,.62,.24)*max(0.,-n.z)*max(0.,-n.z)*1.1;c+=vec3(2.4,1.4,.6)*pow(max(0.,dot(r,normalize(uSol+vec3(0.,.42*le,0.)))),70.)*.9;
+    c+=vec3(.70,.80,.78)*smoothstep(.86,1.12,o.x+(f-.5)*.7)*(.25+.75*smoothstep(.35,.6,fb(p.xz*.31-uT*.02)))*.50*le;
     // casillas: x de 0 a 2, fila hacia el fondo
-    vec2 q=vec2(p.x+1.,-p.z);vec2 oc=ocupa(q);float f=fb(p.xz*.55+uT*.03);
-    float bo=smoothstep(.04,.42,oc.r+(f-.5)*.34)*smoothstep(1.,.45,oc.r);c+=vec3(.75,.80,.82)*bo*(.35+.9*f*f);c*=1.-.45*smoothstep(.3,.9,oc.r);
-    c+=vec3(.55,.62,.60)*smoothstep(.60,.74,fb(p.xz*vec2(.031,.047)+uT*.004)*.55+fb(p.zx*vec2(.23,.31)-uT*.01)*.5)*.30*le;c+=vec3(.95,.42,.22)*(.10+.55*smoothstep(.42,.72,o))*smoothstep(1.,14.,t)*.55;
+    vec2 q=vec2(p.x+1.,-p.z);vec2 oc=ocupa(q);
+    float bo=smoothstep(.04,.42,oc.r+(f-.5)*.34)*smoothstep(1.,.45,oc.r);c+=vec3(.75,.80,.82)*bo*(.10+1.1*f*f+.25*cr+.8*min(1.,red(p.xz*3.4+f*5.)));c*=1.-.45*smoothstep(.3,.9,oc.r);
     if(uDia.z>0.&&q.x>-.5&&q.x<2.5&&q.y>uDia.x-.5&&q.y<uDia.y-.5){
       vec2 i=floor(q+.5),u=abs(q-i);vec4 z=texelFetch(tO,ivec2(i+3.),0);float li=1.-step(.5,z.r);
       float b=max(u.x,u.y);float px=fwidth(q.y)*1.2+.012;float lin=smoothstep(px,0.,abs(b-.455))*step(b,.47+px);float es=smoothstep(.22,.40,min(u.x,u.y));
       c=mix(c,c*.72+vec3(.05,.11,.13),li*step(b,.46)*uDia.z*.8);c+=vec3(1.7,1.12,.46)*lin*li*uDia.z*(.30+.75*es);c+=vec3(1.3,.95,.42)*step(.5,z.g)*step(b,.46)*(.45+.12*sin(uT*5.));
     }
     // reflejo de las luces de Lanka y bruma del horizonte
-    c+=vec3(1.7,.95,.35)*exp(-pow(p.x*.16+(o-.5)*2.,2.))*smoothstep(-22.,-46.,p.z)*.26*uLanka;c=mix(c,cielo(vec3(d.x,.004,d.z))*.92,1.-exp(-max(0.,t-14.)*.022));
+    c+=vec3(1.7,.95,.35)*exp(-pow(p.x*.16+(o.x-.7)*2.,2.))*smoothstep(-22.,-46.,p.z)*.26*uLanka;c=mix(c,cielo(vec3(d.x,.004,d.z))*.92,1.-exp(-max(0.,t-14.)*.022));
   }
   gl_FragColor=vec4(c*uK,1.);}`;
 
@@ -106,10 +111,10 @@ function orilla() {
 }
 // Lanka: la ciudad de oro sobre la montaña Trikuta
 function lanka() {
-  const L = [], m = new T.SphereGeometry(1, 70, 30, 0, TAU, 0, Math.PI / 2), P = m.attributes.position; for (let i = 0; i < P.count; i++) { const x = P.getX(i), y = P.getY(i), z = P.getZ(i), q = 1 + .22 * ruido(x * 2.6, y * 2, z * 2.6 + 4) + .08 * ruido(x * 8, y * 6, z * 8); P.setXYZ(i, x * 11 * q, y ** 1.5 * 3.4 * q - .15, z * 5 * q); } m.computeVertexNormals(); L.push(pieza(m, { c: [.20, .16, .20] }));
-  const torre = (x, y, z, r, h) => { L.push(pieza(cil(r, r * 1.1, h, 16), { c: ORO, m: 1, p: [x, y + h / 2, z] })); for (let i = 1; i < 4; i++) L.push(pieza(cil(r * 1.22, r * 1.05, r * .25, 16), { c: ORO, m: 1, p: [x, y + h * i / 3.2, z] })); L.push(pieza(bola(r * 1.15, 3), { c: ORO, m: 1, p: [x, y + h + r * .3, z], s: [1, 1.1, 1] }), pieza(new T.ConeGeometry(r * .30, r * 2.2, 10), { c: ORO, m: 1, p: [x, y + h + r * 2.3, z] })); for (let i = 0; i < 3; i++) for (let k = 0; k < 3; k++) L.push(pieza(caja(r * .28, h * .10, .04), { c: [2.6, 1.4, .5], e: 1.3, p: [x + (i - 1) * r * .55, y + h * (.18 + k * .30), z + r * 1.02] })); };
+  const L = [], m = new T.SphereGeometry(1, 70, 30, 0, TAU, 0, Math.PI / 2), P = m.attributes.position; for (let i = 0; i < P.count; i++) { const x = P.getX(i), y = P.getY(i), z = P.getZ(i), q = 1 + .22 * ruido(x * 2.6, y * 2, z * 2.6 + 4) + .08 * ruido(x * 8, y * 6, z * 8); P.setXYZ(i, x * 11 * q, y ** 1.5 * 3.4 * q - .15, z * 5 * q); } m.computeVertexNormals(); L.push(pieza(m, { c: [.30, .24, .20] }));
+  const torre = (x, y, z, r, h) => { L.push(pieza(cil(r, r * 1.1, h, 16), { c: ORO, m: 1, p: [x, y + h / 2, z] }), pieza(cil(r * 1.12, r * 1.5, 1.4, 16), { c: por(ORO, .8), m: 1, p: [x, y - .7, z] })); for (let i = 1; i < 4; i++) L.push(pieza(cil(r * 1.22, r * 1.05, r * .25, 16), { c: ORO, m: 1, p: [x, y + h * i / 3.2, z] })); L.push(pieza(bola(r * 1.15, 3), { c: ORO, m: 1, p: [x, y + h + r * .3, z], s: [1, 1.1, 1] }), pieza(new T.ConeGeometry(r * .30, r * 2.2, 10), { c: ORO, m: 1, p: [x, y + h + r * 2.3, z] })); for (let i = 0; i < 3; i++) for (let k = 0; k < 3; k++) L.push(pieza(caja(r * .28, h * .10, .04), { c: [2.6, 1.4, .5], e: 1.3, p: [x + (i - 1) * r * .55, y + h * (.18 + k * .30), z + r * 1.02] })); };
   torre(0, 3.0, 1.2, .62, 2.6); torre(-1.7, 2.4, 1.6, .42, 1.9); torre(1.7, 2.4, 1.6, .42, 1.9); torre(-3.4, 1.8, 2, .36, 1.5); torre(3.4, 1.8, 2, .36, 1.5); torre(-5.2, 1.0, 2.4, .30, 1.2); torre(5.2, 1.0, 2.4, .30, 1.2); torre(-.95, 2.2, 2.5, .26, 1.3); torre(.95, 2.2, 2.5, .26, 1.3);
-  for (let i = 0; i < 26; i++) { const x = -6.4 + i * .512; L.push(pieza(caja(.46, .62, .28), { c: por(ORO, .8), m: 1, p: [x, .75 + 1.35 * Math.cos(x / 6.4 * 1.35) ** 1.4, 3.6 - Math.abs(x) * .12] })); } return junta(L);
+  for (let i = 0; i < 26; i++) { const x = -6.4 + i * .512; const y = .75 + 1.35 * Math.cos(x / 6.4 * 1.35) ** 1.4, z = 3.9 - Math.abs(x) * .12; L.push(pieza(caja(.53, .9, .30), { c: por(ORO, .8), m: 1, p: [x, y - .15, z] }), pieza(caja(.56, .07, .38), { c: ORO, m: 1, p: [x, y + .32, z] })); for (const k of [-.15, .15]) L.push(pieza(caja(.14, .16, .22), { c: ORO, m: 1, p: [x + k, y + .42, z] })); if (i % 3 === 1) L.push(pieza(caja(.12, .20, .04), { c: [2.6, 1.4, .5], e: 1.2, p: [x, y - .05, z + .16] })); } return junta(L);
 }
 
 class Mar extends Base {
@@ -120,7 +125,7 @@ class Mar extends Base {
     // la piedra se tiñe del color del agua cuando se hunde
     const u = this.u = { uLp: { value: new T.Vector3(0, .9, 0) }, uLc: { value: new T.Vector3(1.6, .85, .40) }, uK: { value: .55 }, uEsc: { value: 1 }, uFx: { value: 1 }, uLuna: { value: .95 }, uOro: { value: 0 } };
     this.mat = (x = {}) => { const m = materialPiedra({ ...u, ...x }); m.fragmentShader = m.fragmentShader.replace('uniform vec3 uLp', 'uniform float uOro;uniform vec3 uLp').replace(/c=mix\(c,vec3\(\.17,\.12,\.30\)[^;]*;/, `c+=al*vec3(1.35,.62,.26)*max(0.,dot(N,normalize(vec3(-.30,.30,-.75))))*1.2;c+=vec3(1.5,.9,.32)*uOro*(.10+.5*pow(1.-max(dot(N,V),0.),2.));c=mix(c,vec3(.02,.13,.16),smoothstep(.03,-.20,vW.y)*.9);if(vW.y<-.34)discard;`); return m; };
-    const m0 = this.mat(); this.m0 = m0; const lj = this.mat({ uEsc: { value: 2 }, uLuna: { value: .55 }, uK: { value: 0 } });
+    const m0 = this.mat(); this.m0 = m0; const lj = this.mat({ uEsc: { value: .30 }, uLuna: { value: .75 }, uK: { value: 0 } });
     esc.add(malla(orilla(), m0)); this.lanka = malla(lanka(), lj); this.lanka.position.set(0, 0, -(FILAS + 5.2)); esc.add(this.lanka); this.resL = resplandor([1.8, .95, .35], 15); this.resL.position.set(0, 3.8, -(FILAS + 3)); this.resL.material.uniforms.uK.value = .32; esc.add(this.resL);
     this.tramos = new T.Group; esc.add(this.tramos); this.piezas = new Map; this.escollos = new T.Group; esc.add(this.escollos);
     const c = document.createElement('canvas'); c.width = 278; c.height = 200; const x = c.getContext('2d'); x.scale(2, 2); x.fillStyle = '#fff'; x.fill(new Path2D(RAMA)); this.tRama = new T.CanvasTexture(c); this.tRama.anisotropy = 4;

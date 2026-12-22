@@ -33,7 +33,7 @@ body { background: linear-gradient(180deg, #2b1a52 0%, #a14a48 16%, #17565f 30%,
 .puente-dia { font: 800 1.0625rem/1.2 var(--voz); color: var(--luz); }
 
 @media (max-height: 700px) { .puente-piedra { width: 66px; height: 66px; } .puente-piedra svg { width: 58px; height: 58px; } .puente-piedras { min-height: 138px; gap: 4px; } }
-@media (min-width: 700px) { .puente-piedras { min-height: 96px; } }
+@media (min-width: 700px) { .puente-piedras { min-height: 96px; } .puente-bandeja { background: none; } }
 @media (max-height: 480px) and (orientation: landscape) {
   .pantalla { max-width: none; }
   .puente-mar { margin-right: 50%; }
