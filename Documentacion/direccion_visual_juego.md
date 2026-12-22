@@ -97,8 +97,9 @@ Jasón y la Sibila pasaron a plata y usan la apertura común. Sus escenas quedan
 
 ## 2 ter. La carta completa queda viva
 
-Pedido de Willy (2026-12-22). Una carta con la historia completa, al abrirla en la Colección, ya no flota en la vitrina común: tiene atrás un lugar que se mueve. Al darla vuelta, el lugar se atenúa para que se lean los datos.
+Pedido de Willy (2026-12-22). Una carta con **todos** sus capítulos encendidos, al abrirla en la Colección, ya no flota en la vitrina común: tiene atrás un lugar que se mueve. Al darla vuelta, el lugar se atenúa para que se lean los datos.
 
+- Si una carta ya completa suma capítulos, deja de estar viva hasta encenderlos (Willy, 2026-12-22). El metal ganado sí se conserva.
 - **Las doradas** usan el mundo de su entrada (2 bis), sin repetir la animación.
 - **Las de plata y bronce** combinan un lugar y algo que cae o flota: el bosque con hojas de laurel de Dafne, la nieve de Skadi, el cielo con plumas de Pegaso. Son 18 lugares, en `modulos/carta3d/lugares.js`, y la tabla `DE` dice cuál lleva cada personaje. **Una carta nueva de plata o bronce necesita su renglón en `DE`**; si falta, sale una noche con destellos. Es ambientación, no un dato del mito: el lugar sale de su ilustración o de su historia.
 - **El cierre de las de bronce** usa ese mismo lugar y no cambia el metal.

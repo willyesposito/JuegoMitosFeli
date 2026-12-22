@@ -911,6 +911,9 @@ function capitulosEncendidosDe(id) {
 function encenderCapitulo(personajeId, capituloId) {
   const encendidos = estado.global.capitulos[personajeId] || (estado.global.capitulos[personajeId] = []);
   if (!encendidos.includes(capituloId)) {
+    // una de bronce que ya se había festejado y después sumó capítulos vuelve a tener su cierre
+    const p = porId(personajeId);
+    if (p?.tier === "normal" && !historiaCompleta(p)) estado.global.completas = estado.global.completas.filter(id => id !== personajeId);
     encendidos.push(capituloId);
     guardarEstado();
   }
