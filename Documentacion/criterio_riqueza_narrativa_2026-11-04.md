@@ -48,6 +48,21 @@ Catorce ilustraciones para rehacer. Pan, Esfinge y Eros tenían prohibidos o con
 | Quirón | Cueva del Pelión, hierbas y lira, con Aquiles de alumno | Estacio, *Aquileida* 1 y 2; *Ilíada* 11.832 |
 | Thor | Carro tirado por sus dos cabras | *Gylfaginning* 21 |
 
+### Cuarta tanda, momentos de tensión (pedida el 22/12/2026)
+
+| Personaje | Episodio elegido | Fuente |
+|---|---|---|
+| Sigurd | Espera a Fafnir en un pozo, con la espada lista | *Saga de los Volsungos* 18 |
+| Fenrir | Tira de Gleipnir en la isla, con dos cadenas de hierro ya rotas | *Gylfaginning* 34 |
+| Heracles | La hidra de Lerna, con Yolao | Hesíodo, *Teogonía* 313 |
+| Perseo | Medusa en el reflejo del escudo de bronce; animales de piedra | Ovidio, *Metamorfosis* 4.782 |
+| Rómulo y Remo | Seis buitres para Remo y doce para Rómulo; la loba de luz es interpretación | Tito Livio 1.7 |
+| Atenea | Duelo con Poseidón; la lanza hace brotar el olivo | Ovidio, *Metamorfosis* 6 |
+| Hades | Casco que vuelve invisible y perro que no deja salir | *Ilíada* 5.845; *Teogonía* 767 |
+| Odín | Ojo en prenda en el pozo de Mímir; ver al lobo en el agua es interpretación | *Gylfaginning* 15 y 51 |
+| Hera | Los ojos de Argos en la cola del pavo real | Ovidio, *Metamorfosis* 1.722 |
+| Perséfone | Granada y reino compartido con Hades; los hilos de luz son interpretación | *Himno homérico a Deméter*; *Teogonía* 767 |
+
 ## Fuentes y límites de la investigación
 
 - Frigg: *Gylfaginning*, capítulos de las diosas y conocimiento del destino: https://www.gutenberg.org/files/18947/18947-h/18947-h.htm y https://www.mythopedia.com/library/prose-edda-brodeur-1916/gylfaginning/ . Sustentan su posición y conocimiento; el vestido y borde tejido son diseño.
