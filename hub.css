@@ -82,4 +82,3 @@
 .perfil-fila .renglon { flex: 1; min-width: 0; }
 .perfil-inicial { width: 30px; text-align: center; font: 800 1.4rem/1 var(--inscripcion); color: var(--oro); }
 .dificultad-nota { margin-bottom: 14px; }
-.ventana .ventana-aparte { margin: 18px 0 8px; font-size: 1rem; }

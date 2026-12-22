@@ -10,7 +10,7 @@ const AJUSTES = {
   heracles: { luz: [2.1, 1.05, .3] }, loki: { luz: [.4, 1.7, .8], sale: [0, 1, 1] }, freya: { luz: [2.0, .75, 1.3] }, fenrir: { luz: [.6, 1.1, 1.6] }, dido: { luz: [1.7, .7, 1.7] }, minotauro: { luz: [2.1, .7, .3] },
   pandora: { luz: [1.8, .9, 1.4], sale: [0, 1, 1] }, teseo: { luz: [2.1, .9, .35] }, medusa: { luz: [.45, 1.5, .75] },
 };
-const MARCOS = ['griega', 'nordica', 'romana'];
+const MARCOS = ['griega', 'nordica', 'romana', 'egipcia'];
 // Sin ajuste propio, la luz sale del color de la carta, más viva y siempre con la misma fuerza.
 function luzDe(hex) {
   const c = new T.Color(hex), h = {}; c.getHSL(h); c.setHSL(h.h, h.s < .08 ? .25 : .7, .5); const k = 3.3 / (c.r + c.g + c.b); return [c.r, c.g, c.b].map(x => Math.min(2.3, x * k));

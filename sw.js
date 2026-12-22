@@ -67,7 +67,8 @@ const ARCHIVOS = [
   "modulos/carta3d/portada.js",
   "modulos/carta3d/cielo.js",
   "modulos/carta3d/mapa.js",
-  "modulos/carta3d/oraculo.js"
+  "modulos/carta3d/oraculo.js",
+  "modulos/carta3d/vitrina.js"
 ];
 
 // Ilustraciones de personaje. Van una por una y no por carpeta: el service
@@ -265,7 +266,21 @@ const IMAGENES = [
   "imagenes/mini/valquirias.jpg",
   "imagenes/mini/zeus.jpg",
   "imagenes/carta3d/comun/dorso.webp",
+  "imagenes/carta3d/comun/marco-egipcia.webp",
   "imagenes/pantallas/dorso.webp",
+  "imagenes/pantallas/coleccion.webp",
+  "imagenes/pantallas/marco-griega-bronce.webp",
+  "imagenes/pantallas/marco-griega-plata.webp",
+  "imagenes/pantallas/marco-griega-oro.webp",
+  "imagenes/pantallas/marco-nordica-bronce.webp",
+  "imagenes/pantallas/marco-nordica-plata.webp",
+  "imagenes/pantallas/marco-nordica-oro.webp",
+  "imagenes/pantallas/marco-romana-bronce.webp",
+  "imagenes/pantallas/marco-romana-plata.webp",
+  "imagenes/pantallas/marco-romana-oro.webp",
+  "imagenes/pantallas/marco-egipcia-bronce.webp",
+  "imagenes/pantallas/marco-egipcia-plata.webp",
+  "imagenes/pantallas/marco-egipcia-oro.webp",
   "imagenes/pantallas/oraculo.webp",
   "imagenes/carta3d/comun/humo.jpg",
   "imagenes/carta3d/comun/marco-griega.webp",
