@@ -1,0 +1,97 @@
+# Dirección visual del juego
+
+**Manda sobre todo lo que se mueve o se ve en pantalla: animaciones, efectos, cartas en 3D, módulos y portada.** Decisión de Willy del 2026-12-21. Si otro archivo dice algo distinto sobre estos temas, vale este.
+
+No gobierna las ilustraciones de los personajes. Para eso sigue mandando `estilo_visual_aprobado.md`.
+
+## 1. Qué buscamos
+
+Calidad de videojuego actual: luz que tiñe lo que toca, humo, chispas, metal con relieve, profundidad y movimiento con peso. Una animación hecha solo con emojis, destellos dibujados o giros planos no alcanza.
+
+La primera implementación aprobada es la carta en 3D, probada en dos páginas: siete escenas de muestra y, después, la apertura con pistas más la conversión. El código de la segunda es la base de lo que entra al juego.
+
+## 2. Qué animación va en cada momento
+
+| Momento | Qué pasa | Regla |
+|---|---|---|
+| Abrir una carta | **Una sola apertura para las 85.** La carta cerrada suelta luz y pistas hasta que se la adivina, y ahí gira y estalla. | Sin entradas especiales por personaje ni por tier. Cambian el color de la luz, el marco y la ilustración. |
+| Convertir a plata u oro | **Una sola conversión.** La carta se apaga, el metal trepa por el marco y estalla. | Se dispara al completar la historia de un plateado o un dorado. |
+| Arcoíris | La misma conversión, con el metal en arcoíris. | Solo en partida Difícil, y solo con la **historia completa y leída**. Es el último escalón. |
+| Leer un capítulo | Marca de leído, sin ceremonia. | El 📖 y la galería de obras aparecen al leer lo ganado hasta el momento. |
+
+| Encontrar un par en Espejo de los Mundos | Las dos cartas bajan y quedan enfrentadas sobre el agua que separa Grecia del norte. Al nombrar la idea que comparten, se cierran como un libro, estallan y se abren unidas. | El agua está viva detrás del tablero. Un par equivocado solo la agita. |
+| Poner una escena en su lugar en Ordená el Mito | La ilustración del protagonista está detrás, apagada, y la pintura la recorre un poco más. | En Difícil solo cambia al confirmar, para no delatar qué escena quedó bien. |
+| Completar un mito en Ordená | La luz recorre las escenas en el orden de la historia, la ilustración estalla en color y el personaje se adelanta. | El nombre del capítulo aparece grande antes del texto. |
+| La portada | Cielo de noche sobre un mar de nubes, con una isla por módulo. El fondo acompaña la inclinación del celular. Al tocar una isla, la cámara vuela hacia ella y se abre el módulo. | Cada isla se enciende con el progreso real. Un haz de luz marca la próxima aventura. |
+
+**Orden de los marcos.** Bronce al descubrirla, plata u oro al completar la historia según su tier, arcoíris al completarla y leerla. Un personaje normal completo lleva su sello y pasa de bronce a arcoíris.
+
+**Color de la luz por mitología**, en el modo Difícil y la consulta dorada: dorada para griega, hielo para nórdica, cobre para romana. Al estallar toma el color propio de la carta. Una mitología nueva define su luz y su marco antes de entrar.
+
+## 3. Las pistas son el desafío
+
+En el modo Fácil del Oráculo la carta empieza con **una sola pista**. Cada fallo suelta la siguiente, en este orden (corrección de Willy después de probarlo en el celular, 2026-12-21):
+
+1. Algo de su historia, amplio. Está desde el principio.
+2. Algo de su historia que casi lo dice.
+3. Una mitología de la que **no** es.
+4. La silueta.
+
+- Los cinco nombres están desde el principio y se puede contestar en cualquier momento. Las pistas no caen por tiempo ni hay botón para pedirlas.
+- Las dos primeras están en `pistas_historia` de `personajes.json`. No nombran al personaje ni su mitología. La tercera la arma el juego, y elige una que descarte alguno de los nombres que quedan.
+- Hasta que se adivina, la luz de la carta es violeta para todas: el color de la mitología la delataría.
+- No hay cuenta regresiva ni apuro: la carta espera.
+- Errar apaga ese nombre. Nunca bloquea ni saca la carta.
+- Los nombres de relleno salen de personajes sin descubrir. Dos son de otra mitología, para que la tercera pista sirva.
+- La jugadora sigue eligiendo qué carta perseguir en el abanico.
+
+El modo Difícil del Oráculo conserva su desafío de comparación de cualidades y la consulta dorada conserva su guardián. Los dos terminan con la misma apertura.
+
+**Preguntas del guardián:** ni la pregunta ni sus opciones nombran al personaje de la carta. Se habla de "este héroe", "esta diosa" o "su martillo".
+
+**Textos que se lean.** En la placa de la carta va solo el nombre, claro sobre fondo oscuro y lo más grande que entre. El título del personaje y las pistas van como texto común de la pantalla, nunca dibujados dentro de la carta. Mínimo 16 px.
+
+## 4. Con qué se hace
+
+- **Three.js** (dibuja en 3D) y **GSAP** (ordena los tiempos de cada movimiento). Van guardadas en `lib/`, sin internet y sin paso de armado.
+- El código de la carta vive en `modulos/carta3d/` y lo comparten todos los módulos. Antes de escribir un efecto nuevo, usar o ampliar los que ya están ahí.
+- Cada personaje suma dos archivos en `imagenes/carta3d/`: el fondo sin el personaje y las capas de recorte y profundidad. Salen de su ilustración con `herramientas/capas_carta3d.py`. **Si cambia la ilustración, hay que volver a generarlos.**
+- Un módulo con una escena siempre viva detrás de la pantalla usa `vivir()` de `base.js`: ya resuelve el ahorro de batería, la calidad que baja sola y el corte del 3D. Ejemplos: `mundos.js` (Espejo), `cuadro.js` (Ordená) y `portada.js`.
+- Los lugares de la portada se construyen con formas simples (`formas.js`), sin imágenes ni modelos descargados. Un módulo nuevo suma su isla en `portada.js`. Una nave griega lleva casco largo, espolón y ojo en la proa, nunca escudos en la borda ni vela a rayas, que son vikingos.
+- Todo archivo nuevo entra en la precarga de `sw.js`, porque el juego tiene que andar sin conexión.
+
+## 5. Límites que no se negocian
+
+1. **60 cuadros por segundo como piso** en un celular común. Si no llega, baja sola la resolución antes que la fluidez.
+2. **Sin conexión funciona igual.**
+3. **Si el dispositivo no puede con el 3D**, sale la ceremonia anterior en CSS. Nadie se queda sin su carta por un efecto.
+4. **Con "reducir movimiento" activado** se muestra el resultado sin giros, temblores ni destellos.
+5. Un toque salta al final de cualquier animación.
+6. Sin timers de presión, sin rachas y sin castigo por errar. Un efecto nunca decide el acceso a contenido.
+7. Nada de texto en inglés, y nada que tape el rostro, el nombre o la pista que hay que leer.
+8. No realizar giros rápidos de pantalla completa ni destellos repetidos. Un solo destello por estallido.
+
+## 6. Cómo sigue el resto del juego
+
+Orden acordado. Cada paso se prueba en el celular antes de pasar al siguiente.
+
+1. Oráculo y Colección: apertura con pistas, conversión y arcoíris.
+2. Espejo de los Mundos y Ordená el Mito.
+3. Portada.
+4. El Cielo de los Mitos y El Mapa del Héroe.
+
+El detalle por pantalla se define al llegar a cada una. Mientras tanto, los módulos que no se tocaron conservan su aspecto actual.
+
+## 7. Quién hace qué
+
+Todo se genera en Claude, salvo las **ilustraciones de los personajes**, que se producen aparte y entran al repo ya aprobadas (`seguimiento_personajes.md`).
+
+## 8. Qué reemplaza
+
+- La regla de no usar librerías.
+- "Animaciones suaves" como techo visual en `spec_funcional.md`. Sigue valiendo para lo cotidiano (botones, paneles), no para abrir o convertir cartas.
+- Los mockups de `mockups visuales/` en lo que hace a animaciones y ceremonias. Quedan como historial.
+- El arcoíris con los capítulos ganados hasta el momento.
+- La pista única del modo Fácil.
+- La portada como constelación de íconos. Queda solo para el dispositivo que no puede con el 3D.
+- Los íconos en emoji de las escenas de Ordená el Mito. El campo `icono` sigue en los datos, pero no se muestra.

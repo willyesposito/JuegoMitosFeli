@@ -34,7 +34,7 @@ Espejo de los Mundos subió su exigencia (agosto 2026, handoff "subir la exigenc
 
 **Partida Difícil con exigencia propia (diciembre 2026).** Hasta acá solo el Oráculo leía la dificultad. Ahora también: Ordená el Mito (sin marcas mientras se ordena: se propone el orden completo, se confirma y el juego dice cuántas escenas están en su lugar, sin decir cuáles), El Mapa del Héroe (la próxima parada no se resalta; el panel da su nombre y dónde queda, la cámara muestra el viaje entero y la pista llega a los 3 errores) y El Cielo (+5 estrellas señuelo y pista a los 5 errores). Normal y Fácil no cambian. Espejo sigue igual en las tres.
 
-**Preguntas de lectura en partida Difícil (diciembre 2026).** Cada capítulo tiene una pregunta de comprensión sobre su propio texto (`preguntas_lectura.json`, 206, una por capítulo). En partida difícil aparece "¿Lo leíste?" al final de cada capítulo encendido: acertar lo marca leído; errar no revela la correcta y la pregunta vuelve en la próxima apertura de la historia. Una carta con todos sus capítulos ganados leídos muestra 📖 en la grilla. **Publicadas el 2026-12-20 por indicación de Willy.** De yapa, el guardián de la consulta dorada ahora mezcla sus opciones (la correcta salía siempre primera). Pendiente acordado: galería de obras de arte reales como premio por carta leída (prueba con 5 personajes griegos).
+**Preguntas de lectura en partida Difícil (diciembre 2026).** Cada capítulo tiene una pregunta de comprensión sobre su propio texto (`preguntas_lectura.json`, 206, una por capítulo). En partida difícil aparece "¿Lo leíste?" al final de cada capítulo encendido: acertar lo marca leído; errar no revela la correcta y la pregunta vuelve en la próxima apertura de la historia. Una carta con todos sus capítulos ganados leídos muestra 📖 en la grilla; el arcoíris pide además la historia completa. **Publicadas el 2026-12-20 por indicación de Willy.** De yapa, el guardián de la consulta dorada ahora mezcla sus opciones (la correcta salía siempre primera). Pendiente acordado: galería de obras de arte reales como premio por carta leída (prueba con 5 personajes griegos).
 
 **Textos densos en Difícil (diciembre 2026).** Los 206 capítulos se reescribieron con más contexto (mediana de ~940 caracteres contra ~330), con fuentes de autor y obra, notas de suavizado y dudas registradas en `Documentacion/contenido para mergear/capitulos_dificil_2026-12.md`. Viven en `capitulos_dificil.json` y `nucleo.js` los aplica solo si la partida es Difícil (`aplicarTextosDificil`). Las preguntas de lectura se revisaron contra estos textos (12 ajustadas); se publicaron el 2026-12-20 por indicación de Willy.
 
@@ -42,13 +42,24 @@ Los señuelos que había sumado esa misma sesión se sacaron (septiembre 2026, c
 
 Presupuesto vigente: 85 personajes (13 dorados, 37 plateados, 35 normales), 206 capítulos publicados (verificado contra `personajes.json`, agosto 2026), de los cuales 85 son el capítulo base del descubrimiento. **Cero capítulos en `"borrador"` y cero anclas rotas**: las 85 cartas cumplen hoy el piso de su tier con contenido jugable.
 
+**Rediseño visual, en curso (diciembre 2026).** Decisión de Willy: llevar el juego a calidad de videojuego, con librerías permitidas. Qué va en cada momento, con qué se hace y sus límites: `Documentacion/direccion_visual_juego.md`.
+
+| Paso | Alcance | Estado |
+|---|---|---|
+| 1 | Oráculo y Colección: apertura con pistas, conversión a plata u oro, arcoíris | Integrado (SW v3.12.0). Willy lo probó en el celular: va fluido. |
+| 2 | Espejo de los Mundos y Ordená el Mito: cartas enfrentadas sobre el agua, e ilustración que toma color con cada escena | Integrado (SW v3.12.0). Falta que se use en el celular de verdad. |
+| 3 | Portada: una isla por módulo sobre un mar de nubes, que se enciende con el progreso | Armado. Falta que se use en el celular de verdad. |
+| 4 | El Cielo de los Mitos y El Mapa del Héroe | Sin empezar |
+
+Ya corregido: las preguntas del guardián no nombran al personaje, y el arcoíris sale recién con la historia completa y leída. Ordená el Mito ya no muestra íconos en emoji.
+
 ## 3. Deuda de contenido (no bloquea, se salda en lotes)
 
 * **Vínculos:** 25 escritos contra el presupuesto de ~35. Faltan para dar segundo capítulo a los 25 personajes normales que hoy solo tienen el capítulo base (cumplen el piso igual; es enriquecimiento, no falta).
 * **Nota de contenido anotada, sin implementar a propósito:** reemplazar `ordena:forja_enana` de Freya por el robo del Brisingamen. Hoy juega con la versión publicada (la forja del collar).
 * **Ola 3:** antes de construir Reliquias o Encrucijada hay que producir su catálogo: ~14 reliquias, ~13 encrucijadas. Ningún personaje depende hoy de estas fuentes (no hay capítulos `reliquia:` ni `encrucijada:` en `personajes.json`), así que no bloquean nada existente.
 
-* **Íconos propios de Ordená el Mito.** `mitos_ordena.json` tiene ~250 campos `icono` en emoji del sistema operativo (mismo problema que se corrigió en hub/atributos/mitología/tier/dificultad: se ven distinto por dispositivo, rompen el registro Cinzel/oro, y alguno mete error de sentido — el caso testigo era el mono tapándose los oídos para "los otros cíclopes escuchan"). Es una producción de volumen (~250 SVG propios), no un ajuste de una sesión: queda pendiente como frente aparte.
+* **Íconos propios de Ordená el Mito: ya no hacen falta.** Las escenas se muestran sin ícono y la ilustración del protagonista cuenta el avance. Los ~250 campos `icono` siguen en `mitos_ordena.json`, sin uso.
 
 ## 4. Ideas abiertas (esperando decisión de Willy)
 

@@ -1,6 +1,8 @@
 # GUÍA VISUAL MAESTRA v2.1 — Mundo de Mitos
 
-> **Criterio visual vigente — 2026-11-05: coherencia con Frigg.** Todos los personajes deben tener apariencia humana creíble, cercana a una persona real, con el mismo grado de realismo de Frigg en rostros, anatomía, materiales e iluminación. Mantener magia, edad e identidad individual. Frigg es la referencia común, no una excepción. Quedan reemplazadas las instrucciones anteriores de acabado de animación 3D, ojos grandes, piel plástica y rechazo del realismo; no copiarlas al prompt aunque aparezcan en órdenes generadas o notas históricas. Leer `Documentacion/estilo_visual_aprobado.md`, abrir la imagen del personaje y `Produccion/reconstrucciones_2026-11-04/frigg/propuesta.png` antes de editar. Casiopea: cinco estrellas principales aisladas en W inequívoca; la constelación tiene prioridad sobre la forma del respaldo. Las nuevas versiones quedan pendientes de aprobación y las anteriores se conservan. Registro: `Produccion/revision_coherencia_2026-11-05/README.md`.
+> **Estilo vigente desde el 7/11/2026.** Teseo calibra el acabado de todo el elenco: animación fantástica cinematográfica semirrealista. Abrir `Documentacion/estilo_visual_aprobado.md`. Reemplaza a la calibración con Frigg del 5/11/2026, que queda como historial.
+>
+> Este archivo es solo para **ilustraciones de personajes**. Animaciones, efectos y pantallas del juego: `Documentacion/direccion_visual_juego.md`.
 
 
 **Regla vigente — 2026-11-04: riqueza narrativa e identidad mítica.** Priorizar que se entienda quién es el personaje y qué episodio representa. Se permiten prendas de cortes distintos, capas, tejidos, bordados, cierres, equipo, desgaste y objetos narrativos cuando aporten identidad o sentido a la escena; no hay un máximo fijo de prendas ni de detalles. Antes de generar, registrar los detalles elegidos en la ficha o el preflight y distinguir: (a) atributo o episodio respaldado, citando fuente; (b) interpretación artística autorizada, sin presentarla como dato del mito. La autorización general de Willy permite estas decisiones de diseño sin pedir aprobación por cada cierre o material. Para nuevos poderes, animales, símbolos de identidad o hechos narrativos, verificar la fuente y actualizar la ficha antes de dibujarlos. No agregar por rutina ni copiar el mismo kit entre personajes. Mantener rostro, identificador, acción, silueta y jerarquía legibles. Revisar también las omisiones de elementos exigidos; respetar condiciones y alternativas. Esta regla reemplaza las prohibiciones generales de adornos, el inventario cerrado absoluto y la base lisa obligatoria. Las exclusiones específicas contra errores míticos, anacronismos y clones siguen vigentes salvo decisión posterior expresa. La calibración común de acabado se actualizó el 2026-11-05: seguir Documentacion/estilo_visual_aprobado.md.
@@ -52,7 +54,7 @@ Los personajes oscuros del mito, las criaturas, los dioses del inframundo y los 
 
 Deben imponer respeto o curiosidad, no susto.
 
-Si una imagen puede asustar a una nena que la mira sola de noche, está mal resuelta.
+Si una imagen puede asustar a quien la mira a solas de noche, está mal resuelta.
 
 ---
 

@@ -161,7 +161,7 @@ Ejes numéricos que ya los separan: dependencia del identificador 3 contra 10, a
 | Piel | clara luminosa | clara neutra |
 | Ojos | azul claro ⚠ igual | azul claro |
 
-Silueta de Eros, para no repetirla: arco curvo + flecha diagonal + cuerpo ligero; alas sólo si ya están autorizadas por la implementación visual del personaje.
+Silueta de Eros, para no repetirla: arco curvo + flecha diagonal + cuerpo ligero + alas doradas.
 
 Pose de Eros, para no repetirla: apunta sin tensión bélica; gesto travieso-amable.
 
@@ -170,7 +170,7 @@ Ejes numéricos que ya los separan: dependencia del identificador 3 contra 9, di
 **Por qué se controla este par:** varones juveniles livianos y abiertos.
 **Filtro numérico:** distancia ponderada 1.754; misma morfología y lectura; riesgo numérico bajo. No sustituye la comparación textual.
 
-- **Separador de silueta:** Balder: cuerpo abierto y limpio + luminosidad propia contenida; ninguna armadura pesada. Cuerpo: adulto joven; alto y esbelto. Frente a Eros: arco curvo + flecha diagonal + cuerpo ligero; alas sólo si ya están autorizadas por la implementación visual del personaje. Cuerpo: adulto joven de aspecto claramente juvenil pero no infantil; delgado. Conservar este contraste anatómico/corporal además del atributo; no resolverlo sólo por color u objeto.
+- **Separador de silueta:** Balder: cuerpo abierto y limpio + luminosidad propia contenida; ninguna armadura pesada. Cuerpo: adulto joven; alto y esbelto. Frente a Eros: arco curvo + flecha diagonal + cuerpo ligero + alas doradas. Cuerpo: adulto joven de aspecto claramente juvenil pero no infantil; delgado. Conservar este contraste anatómico/corporal además del atributo; no resolverlo sólo por color u objeto.
 - **Separador de pose:** Balder: manos visibles y bajas; quietud abierta. Frente a Eros: apunta sin tensión bélica; gesto travieso-amable. No sustituir la acción del objetivo por la del comparador.
 - **Separador de composición:** Balder: fondo claro y limpio, con luz propia que no se convierta en halo solar genérico. Frente a Eros: dejar aire delante de la flecha; evitar que arco y cuerpo formen una masa cerrada. Conservar la distribución y el espacio negativo del objetivo, no copiar los del comparador.
 

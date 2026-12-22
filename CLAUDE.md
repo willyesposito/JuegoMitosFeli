@@ -3,6 +3,10 @@
 > **Estilo vigente desde el 7/11/2026.** Teseo calibra la animación fantástica cinematográfica semirrealista de todo el elenco. Abrir `Documentacion/estilo_visual_aprobado.md` y `Documentacion/atlas_visual/README.md` antes de revisar imágenes. Las calibraciones anteriores se conservan como historial.
 
 
+> **Dirección visual del juego, desde el 21/12/2026.** Para animaciones, efectos, cartas en 3D, pantallas y portada manda `Documentacion/direccion_visual_juego.md`. Leerlo antes de tocar cualquier cosa visual. Las reglas de estilo de abajo gobiernan las ilustraciones de los personajes, no el movimiento ni las pantallas.
+
+> **Magia en las ilustraciones, desde el 22/12/2026.** Más magia, sin llegar a dar miedo y fiel al mito. Detalle en `Documentacion/estilo_visual_aprobado.md` §7.
+
 **Regla vigente — 2026-11-04: riqueza narrativa e identidad mítica.** Priorizar que se entienda quién es el personaje y qué episodio representa. Se permiten prendas de cortes distintos, capas, tejidos, bordados, cierres, equipo, desgaste y objetos narrativos cuando aporten identidad o sentido a la escena; no hay un máximo fijo de prendas ni de detalles. Antes de generar, registrar los detalles elegidos en la ficha o el preflight y distinguir: (a) atributo o episodio respaldado, citando fuente; (b) interpretación artística autorizada, sin presentarla como dato del mito. La autorización general de Willy permite estas decisiones de diseño sin pedir aprobación por cada cierre o material. Para nuevos poderes, animales, símbolos de identidad o hechos narrativos, verificar la fuente y actualizar la ficha antes de dibujarlos. No agregar por rutina ni copiar el mismo kit entre personajes. Mantener rostro, identificador, acción, silueta y jerarquía legibles. Revisar también las omisiones de elementos exigidos; respetar condiciones y alternativas. Esta regla reemplaza las prohibiciones generales de adornos, el inventario cerrado absoluto y la base lisa obligatoria. Las exclusiones específicas contra errores míticos, anacronismos y clones siguen vigentes salvo decisión posterior expresa. La calibración común de acabado se actualizó el 2026-11-07: seguir Documentacion/estilo_visual_aprobado.md.
 
 Detalle y decisiones individuales: `Documentacion/criterio_riqueza_narrativa_2026-11-04.md`. Ante contradicción con restricciones anteriores de detalle, rige esta decisión.
@@ -53,9 +57,9 @@ Todo contenido nuevo nace con `"estado": "borrador"`. El hub y los módulos solo
 
 Si falta información para completar un capítulo, un módulo o un mapeo, decilo expresamente. No inventar mitos, no inventar pasos, no completar huecos por analogía.
 
-### 2.5 Stack (lockeado)
+### 2.5 Stack
 
-Vanilla JS + HTML + CSS. No migrar a React. Mobile-first, cero dependencias de red en runtime, cero texto visible en inglés, español rioplatense sin diminutivos forzados. Los puntos de entrada HTML y el núcleo compartido viven en la raíz; los JSON de datos en `data/`; el código/estilos de cada módulo en `modulos/`; la documentación en `Documentacion/`.
+HTML + CSS + JavaScript. **Se permiten librerías** (decisión de Willy, 2026-12-21) cuando mejoran lo visual, por ejemplo animación o 3D, con una condición: el archivo de la librería se guarda dentro del repo y entra en la precarga de `sw.js`, para que el juego siga andando sin conexión. No migrar a React. Mobile-first, cero dependencias de red en runtime, cero texto visible en inglés, español rioplatense sin diminutivos forzados. Los puntos de entrada HTML y el núcleo compartido viven en la raíz; los JSON de datos en `data/`; el código/estilos de cada módulo en `modulos/`; la documentación en `Documentacion/`.
 
 ### 2.6 Seguridad de datos
 
@@ -73,9 +77,10 @@ Subir `VERSION` en `sw.js` en cada deploy real.
 
 1. **Al iniciar cada sesión, leer obligatoriamente `MEMORY.md`** para recuperar preferencias de formato, reglas aprendidas y correcciones previas.
 2. **Antes de planificar o construir un módulo, leer `ROADMAP.md`** (backlog de ideas y estado por ola) y `Documentacion/olas_y_fuentes_de_capitulos.md` (detalle mecánico y presupuesto de capítulos).
-3. **Antes de escribir capítulos**, leer `Documentacion/roster_personajes_v3.md` para saber qué está diseñado, escrito o publicado.
-4. **Ante cualquier corrección explícita de Willy** sobre formato, criterio, preferencia o regla de negocio durante la conversación: registrar la norma aprendida en `MEMORY.md` antes de cerrar la sesión. Esto no requiere que Willy lo pida.
-5. **Al publicar algo en vivo**, repasar el bloque de ideas abiertas de `ROADMAP.md` y actualizar su estado en el mismo commit.
+3. **Antes de tocar animaciones, efectos o el aspecto de una pantalla**, leer `Documentacion/direccion_visual_juego.md`.
+4. **Antes de escribir capítulos**, leer `Documentacion/roster_personajes_v3.md` para saber qué está diseñado, escrito o publicado.
+5. **Ante cualquier corrección explícita de Willy** sobre formato, criterio, preferencia o regla de negocio durante la conversación: registrar la norma aprendida en `MEMORY.md` antes de cerrar la sesión. Esto no requiere que Willy lo pida.
+6. **Al publicar algo en vivo**, repasar el bloque de ideas abiertas de `ROADMAP.md` y actualizar su estado en el mismo commit.
 
 ---
 
@@ -85,13 +90,14 @@ Campos base: `id`, `nombre`, `mitologia`, `titulo`, `dones`, `historia`, `porque
 
 - `imagen`: ruta opcional a la ilustración del personaje (`imagenes/<id>.jpg`), en 3:4. Si está, el frente de la carta la muestra entera; si no está, el frente muestra el nombre con el tratamiento de su mitología. Ningún personaje la necesita para funcionar: es enriquecimiento visual, no un requisito.
 
-- `tier`: `"dorado"` | `"plateado"` | `"normal"`. Estático. Define el tratamiento visual máximo al completar todos los capítulos: dorado (marco dorado + holográfico), plateado (marco plateado), normal (solo sello). El sello **"Historia completa"** aparece en toda carta completada, sin importar el tier.
+- `tier`: `"dorado"` | `"plateado"` | `"normal"`. Estático. Define el tratamiento visual máximo al completar todos los capítulos: dorado (marco dorado + holográfico), plateado (marco plateado), normal (solo sello). El sello **"Historia completa"** aparece en toda carta completada, sin importar el tier. En partida Difícil, una carta con la historia completa **y leída** pasa a arcoíris, en los tres tiers.
 - `capitulos`: array de `{ id, titulo, texto, porque, fuente, estado }`. El primero es siempre el base. `fuente` = `"descubrimiento"` o `<modulo>:<condicion>` (`cielo:`, `vinculo:`, `mapa:`, `ordena:`, `espejo:`, `reliquia:`, `encrucijada:`).
 - **Capítulos por tier:** dorado piso 3 sin techo; plateado 2-4; normal 1-3. Un personaje no está terminado hasta cubrir su piso. Los contadores publicados no se recalculan hacia abajo.
 - `tags_secretos`: clasificadores latentes para sets temáticos. Nunca se muestran como texto plano.
-- `pistas_deduccion`: 3 strings, de lo amplio a lo singular (Oráculo difícil).
-- `preguntas`: pregunta guardián de la consulta dorada. La correcta se guarda en `correcta`; el Oráculo mezcla las opciones al mostrarlas.
-- Preguntas de lectura (otro archivo, `preguntas_lectura.json`): una por capítulo, `{ personaje, capitulo, texto, opciones, correcta, estado }`. Solo partida difícil, en la cara de capítulos de la Colección. Tienen que poder contestarse con el texto del propio capítulo, sin saber nada de afuera.
+- `pistas_historia`: 2 strings sobre su historia, de lo amplio a lo singular. Las usa el modo Fácil del Oráculo. Nunca nombran al personaje ni su mitología.
+- `pistas_deduccion`: 3 strings, de lo amplio a lo singular. Las usa el modo Difícil del Oráculo. Nunca nombran al personaje.
+- `preguntas`: pregunta guardián de la consulta dorada. La correcta se guarda en `correcta`; el Oráculo mezcla las opciones al mostrarlas. Ni la pregunta ni las opciones nombran al personaje de la carta.
+- Preguntas de lectura (otro archivo, `data/preguntas_lectura.json`): una por capítulo, `{ personaje, capitulo, texto, opciones, correcta, estado }`. Solo partida difícil, en la cara de capítulos de la Colección. Tienen que poder contestarse con el texto del propio capítulo, sin saber nada de afuera.
 - `constelacion`, `espejo`: ids opcionales de vínculo con módulos.
 
 ---
@@ -110,7 +116,11 @@ Cuando diseñes o documentes un módulo nuevo, usá esta estructura en `ROADMAP.
 
 ## 6. Mapa de Archivos
 
-**Código y datos (raíz):** `index.html`/`app.js`/`estilos.css` (Colección) · `nucleo.js` (estado y persistencia compartidos, key `feli-mitos-v2`, 5 perfiles) · `cielo.*`, `mapa.*`, `ordena.*`, `espejo.*`, `oraculo.*`, `hub.js` (módulos) · `motor-trazado.js` (motor SVG desacoplado, lo usan Cielo y Mapa) · `personajes.json`, `capitulos_dificil.json` (textos densos de capítulos, solo partida Difícil), `preguntas_lectura.json`, `constelaciones.json`, `espejos.json`, `viajes.json`, `mitos_ordena.json`, `datos_ola1.json` · `iconos.js` · `sw.js` · `fonts/`.
+**En la raíz:** los HTML de entrada (`index.html`, `coleccion.html`, `oraculo.html`, `cielo.html`, `mapa.html`, `ordena.html`, `espejo.html`), `nucleo.js` (estado y persistencia compartidos, key `feli-mitos-v2`, 5 perfiles), `app.js` y `estilos.css` (Colección), `hub.js` y `hub.css` (portada), `iconos.js`, `iconos-ui.js`, `sw.js` y `fonts/`. Las librerías (Three.js y GSAP) viven en `lib/`.
+
+**En `modulos/`:** `cielo.*`, `mapa.*`, `mapa-geo.js`, `ordena.*`, `espejo.*`, `oraculo.*`, `carrusel.js` y `motor-trazado.js` (motor SVG desacoplado, lo usan Cielo y Mapa). En `modulos/carta3d/`, todo lo que va en 3D: la apertura y la conversión de cartas (Oráculo y Colección), el agua de Espejo (`mundos.js`), la ilustración de Ordená (`cuadro.js`) y las islas de la portada (`portada.js` y `formas.js`); las capas por personaje están en `imagenes/carta3d/`.
+
+**En `data/`:** `personajes.json`, `capitulos_dificil.json` (textos densos, solo partida Difícil), `preguntas_lectura.json`, `galeria_obras.json`, `constelaciones.json`, `espejos.json`, `viajes.json`, `mitos_ordena.json`, `datos_ola1.json`.
 
 **Documentación:**
 
@@ -123,8 +133,11 @@ Cuando diseñes o documentes un módulo nuevo, usá esta estructura en `ROADMAP.
 | `Documentacion/spec_funcional.md` | Spec del hub, formato de carta, perfiles, dificultad, mecánica de cada módulo. |
 | `Documentacion/roster_personajes.md` | Fichas heredadas v1, vigentes para personajes no tocados en v2/v3. |
 | `Documentacion/contenido para mergear/` | Capítulos escritos sin volcar al JSON. |
-| `Documentacion/mockups visuales/` | Referencia visual. |
+| `Documentacion/direccion_visual_juego.md` | **Animaciones, efectos, cartas en 3D y pantallas.** Qué va en cada momento, con qué se hace y sus límites. |
+| `Documentacion/estilo_visual_aprobado.md` | Acabado de las ilustraciones de personajes. |
+| `Documentacion/mockups visuales/` | Historial de referencias. En animaciones lo reemplaza la dirección visual. |
 | `skills/nuevo-personaje-mitos/SKILL.md` | Skill de producción visual controlada para generar una única imagen desde el ADN del repo y con preflight anti-clonación. |
+| `herramientas/capas_carta3d.py` | Regenera las capas 3D de un personaje. Correrla siempre que cambie su ilustración. |
 | `herramientas/capturar-pantallas.js` | No es parte del juego. Herramienta de Claude Code para sembrar un perfil de prueba y sacar capturas de las pantallas principales, así una revisión visual arranca viendo el juego real en vez de leer CSS. |
 | `Archivos anteriores/` | Superado. **No partir de estos archivos.** |
 

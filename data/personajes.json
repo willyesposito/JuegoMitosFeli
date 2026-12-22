@@ -66,7 +66,7 @@
     ],
     "preguntas": [
       {
-        "texto": "¿Quién le dio el hilo a Teseo para salir del laberinto?",
+        "texto": "¿Quién le dio el hilo a este héroe para que pudiera salir del laberinto?",
         "opciones": [
           "Ariadna",
           "Atenea",
@@ -75,7 +75,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿De qué ciudad era príncipe Teseo?",
+        "texto": "¿De qué ciudad era príncipe este héroe?",
         "opciones": [
           "Atenas",
           "Esparta",
@@ -84,7 +84,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Adónde viajó Teseo para enfrentar al Minotauro?",
+        "texto": "¿Adónde viajó para enfrentar a la bestia que nadie había podido vencer?",
         "opciones": [
           "A Creta",
           "A Troya",
@@ -97,6 +97,10 @@
       "Un joven príncipe griego se ofreció a enfrentar a una bestia que nadie había logrado vencer.",
       "Su astucia y su valentía son iguales, y superan a su liderazgo por muy poco.",
       "Siguió su propio hilo en la oscuridad hasta salir, tras vencer a la bestia del centro."
+    ],
+    "pistas_historia": [
+      "Se ofreció para enfrentar a una bestia a la que nadie había logrado vencer.",
+      "Entró a un laberinto y encontró la salida siguiendo un hilo."
     ]
   },
   {
@@ -174,7 +178,7 @@
     ],
     "preguntas": [
       {
-        "texto": "¿Cómo limpió Heracles los establos de Augías en un solo día?",
+        "texto": "¿Cómo limpió este héroe los establos de Augías en un solo día?",
         "opciones": [
           "Desviando un río entero",
           "Con una escoba gigante",
@@ -205,6 +209,10 @@
       "Un héroe griego debió cumplir muchas tareas imposibles para reparar un error que había cometido.",
       "Su fuerza y su valentía tocan el máximo de la escala; su astucia iguala a su liderazgo.",
       "Cumplió doce tareas imposibles, una detrás de otra, sin abandonar ninguna."
+    ],
+    "pistas_historia": [
+      "Le encargaron una lista larguísima de tareas que parecían imposibles.",
+      "Limpió en un solo día unos establos enormes desviando un río entero."
     ],
     "espejo": "thor"
   },
@@ -282,6 +290,10 @@
       "La figura oculta jamás cruzó el puente Bifröst.",
       "Su astucia es cinco veces su fuerza.",
       "Su mayor victoria fue tejida de día y destejida de noche."
+    ],
+    "pistas_historia": [
+      "Gobernó sola durante años, rodeada de gente que quería quedarse con el trono.",
+      "De día tejía un manto y de noche lo destejía en secreto, para ganar tiempo."
     ]
   },
   {
@@ -366,6 +378,10 @@
       "Un titán perdió la guerra contra los dioses del Olimpo y quedó condenado para siempre.",
       "Su fuerza es más del triple de su liderazgo, aunque su valentía no se queda atrás.",
       "Sostiene sobre los hombros el peso del cielo entero, sin poder soltarlo nunca."
+    ],
+    "pistas_historia": [
+      "Peleó en una gran guerra y, cuando terminó, le tocó una tarea para siempre.",
+      "Sostiene el cielo entero sobre los hombros."
     ]
   },
   {
@@ -435,7 +451,7 @@
     ],
     "preguntas": [
       {
-        "texto": "¿Qué inventó Odiseo para entrar a Troya?",
+        "texto": "¿Qué se le ocurrió a este héroe para entrar a Troya?",
         "opciones": [
           "El caballo de madera",
           "Una catapulta gigante",
@@ -444,7 +460,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Cuánto tardó Odiseo en volver a Ítaca después de la guerra?",
+        "texto": "¿Cuánto tardó en volver a Ítaca después de la guerra?",
         "opciones": [
           "Diez años",
           "Un año",
@@ -453,7 +469,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Cómo escaparon Odiseo y sus hombres de la cueva de Polifemo?",
+        "texto": "¿Cómo escaparon él y sus hombres de la cueva de Polifemo?",
         "opciones": [
           "Escondidos entre las ovejas",
           "Volando por una ventana",
@@ -466,6 +482,10 @@
       "Un guerrero griego tardó diez años en volver a su casa después de una guerra.",
       "Su astucia es el doble de su fuerza, y su liderazgo iguala a su valentía.",
       "Ideó un caballo gigante de madera para entrar a una ciudad que ninguna espada pudo abrir."
+    ],
+    "pistas_historia": [
+      "Tardó diez años en volver a su casa después de una guerra.",
+      "Se le ocurrió esconder guerreros adentro de un caballo de madera."
     ]
   },
   {
@@ -519,7 +539,7 @@
     ],
     "preguntas": [
       {
-        "texto": "¿De dónde nació Atenea?",
+        "texto": "¿De dónde nació esta diosa?",
         "opciones": [
           "De la cabeza de Zeus",
           "De la espuma del mar",
@@ -528,7 +548,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Qué ofreció Atenea en su competencia con Poseidón?",
+        "texto": "¿Qué ofreció cuando compitió con Poseidón por una ciudad?",
         "opciones": [
           "Un olivo",
           "Un caballo",
@@ -537,7 +557,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Con qué nació puesta Atenea?",
+        "texto": "¿Con qué nació puesta esta diosa?",
         "opciones": [
           "Con su armadura",
           "Con una corona",
@@ -550,6 +570,10 @@
       "Esta diosa griega vela sobre los héroes más valientes en el fragor de la batalla.",
       "Su astucia toca el máximo de la escala, y su magia casi la alcanza.",
       "Nació de la cabeza de un dios, ya vestida con su armadura."
+    ],
+    "pistas_historia": [
+      "Compitió por una ciudad ofreciendo un árbol de regalo, y ganó.",
+      "Nació de la cabeza de su padre, ya con la armadura puesta."
     ]
   },
   {
@@ -620,7 +644,7 @@
     ],
     "preguntas": [
       {
-        "texto": "¿Cómo hizo Perseo para mirar a Medusa sin convertirse en piedra?",
+        "texto": "¿Cómo hizo este héroe para mirar a Medusa sin convertirse en piedra?",
         "opciones": [
           "La miró por el reflejo de su escudo",
           "Cerró los ojos todo el tiempo",
@@ -629,7 +653,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Qué le permitía hacer el casco que le dieron los dioses a Perseo?",
+        "texto": "¿Qué le permitía hacer el casco que le dieron los dioses?",
         "opciones": [
           "Volverse invisible",
           "Respirar bajo el agua",
@@ -638,7 +662,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Qué le permitían hacer las sandalias que le dieron los dioses a Perseo?",
+        "texto": "¿Qué le permitían hacer las sandalias que le dieron los dioses?",
         "opciones": [
           "Volar",
           "Correr bajo el agua",
@@ -651,6 +675,10 @@
       "Un héroe griego recibió regalos mágicos de los dioses para cumplir una misión imposible.",
       "Su valentía supera a todos sus demás atributos, aunque por muy poco margen.",
       "Venció a una criatura cuya mirada directa convertía en piedra, mirándola solo de reflejo."
+    ],
+    "pistas_historia": [
+      "Recibió regalos mágicos para cumplir una misión que parecía imposible.",
+      "Venció a su enemiga mirándola solo en el reflejo de su escudo."
     ]
   },
   {
@@ -743,6 +771,10 @@
       "Su astucia toca el máximo de la escala; su fuerza es de las más bajas.",
       "Construyó con sus propias manos el laberinto que un héroe después logró atravesar."
     ],
+    "pistas_historia": [
+      "Un rey no lo dejaba irse de una isla, así que buscó la manera de escapar.",
+      "Fabricó alas de plumas y cera para él y para su hijo."
+    ],
     "imagen": "imagenes/dedalo.jpg"
   },
   {
@@ -812,7 +844,7 @@
     ],
     "preguntas": [
       {
-        "texto": "¿Qué hace Mjölnir, el martillo de Thor, después de ser lanzado?",
+        "texto": "¿Qué hace el martillo de este dios después de que lo lanza?",
         "opciones": [
           "Vuelve solo a su mano",
           "Se convierte en rayo",
@@ -821,7 +853,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Qué tira del carro de Thor por el cielo?",
+        "texto": "¿Qué tira de su carro por el cielo?",
         "opciones": [
           "Dos cabras",
           "Dos lobos",
@@ -830,7 +862,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Qué controla Thor con su martillo?",
+        "texto": "¿Qué controla este dios con su martillo?",
         "opciones": [
           "Los truenos y los rayos",
           "Las mareas",
@@ -843,6 +875,10 @@
       "El Olimpo nunca fue su hogar.",
       "Su fuerza es máxima, pero su astucia es de las más bajas.",
       "Su arma favorita siempre vuelve a su mano."
+    ],
+    "pistas_historia": [
+      "Protege a los dioses y a los humanos, y cuando pasa, el cielo retumba.",
+      "Su martillo siempre vuelve a su mano, por más lejos que lo lance."
     ],
     "espejo": "heracles"
   },
@@ -905,7 +941,7 @@
     ],
     "preguntas": [
       {
-        "texto": "¿Cuál es el gran talento de Loki?",
+        "texto": "¿Cuál es el gran talento de quien se esconde en esta carta?",
         "opciones": [
           "Cambiar de forma",
           "Volar más rápido que todos",
@@ -914,7 +950,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿En qué animales puede transformarse Loki, según su historia?",
+        "texto": "¿En qué animales puede transformarse, según su historia?",
         "opciones": [
           "En halcón o en mosca, entre otras formas",
           "Solo en lobo",
@@ -923,7 +959,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Qué suele pasar con los problemas que causa Loki?",
+        "texto": "¿Qué suele pasar con los problemas que causa?",
         "opciones": [
           "Él mismo termina encontrando la solución",
           "Nunca se resuelven",
@@ -936,6 +972,10 @@
       "El Olimpo nunca fue su morada.",
       "Su astucia es máxima, pero su fuerza no llega ni a la mitad de eso.",
       "Una apuesta que él mismo perdió fue el origen del martillo más famoso de Asgard."
+    ],
+    "pistas_historia": [
+      "Se mete en líos enormes y después encuentra la manera de arreglarlos.",
+      "Le cortó el pelo a una diosa como broma, y la broma le salió carísima."
     ],
     "espejo": "hermes"
   },
@@ -998,7 +1038,7 @@
     ],
     "preguntas": [
       {
-        "texto": "¿Qué hacen Hugin y Munin, los cuervos de Odín?",
+        "texto": "¿Qué hacen los dos cuervos de este dios?",
         "opciones": [
           "Le cuentan todo lo que pasa en el mundo",
           "Le traen comida del bosque",
@@ -1007,7 +1047,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Cómo se llaman los cuervos de Odín?",
+        "texto": "¿Cómo se llaman los dos cuervos que le cuentan todo a este dios?",
         "opciones": [
           "Hugin y Munin",
           "Geri y Freki",
@@ -1016,7 +1056,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Qué le pidió el guardián del pozo de Mimir a Odín a cambio del conocimiento?",
+        "texto": "¿Qué le pidió el guardián del pozo de Mimir a cambio del conocimiento?",
         "opciones": [
           "Uno de sus ojos",
           "Su martillo",
@@ -1029,6 +1069,10 @@
       "Jamás cruzó las puertas del Olimpo.",
       "Su liderazgo es máximo, y su bondad es exactamente la mitad de eso.",
       "Sacrificó uno de sus propios ojos para beber la sabiduría de un pozo antiguo."
+    ],
+    "pistas_historia": [
+      "Hizo un viaje muy largo solo para saber más que nadie.",
+      "Entregó uno de sus ojos a cambio de beber agua de un pozo."
     ],
     "espejo": "zeus"
   },
@@ -1115,6 +1159,10 @@
       "Su magia es máxima, y su fuerza es apenas la mitad de ese poder.",
       "Un carro de dos gatos y una capa de plumas la llevan por los nueve mundos."
     ],
+    "pistas_historia": [
+      "Les enseñó magia a los propios dioses, hasta al más sabio de todos.",
+      "Viaja en un carro tirado por dos gatos."
+    ],
     "espejo": "afrodita"
   },
   {
@@ -1191,6 +1239,10 @@
       "Las columnas del Olimpo nunca lo conocieron.",
       "Cuatro de sus dones valen exactamente lo mismo, y su valentía supera a todos los demás.",
       "Su cuerno suena tan fuerte que se escucha en los nueve mundos al mismo tiempo."
+    ],
+    "pistas_historia": [
+      "Hace guardia sin dormir jamás, por si algún peligro se acerca.",
+      "Vigila un puente hecho de arcoíris."
     ]
   },
   {
@@ -1274,6 +1326,10 @@
       "El Olimpo nunca fue su templo.",
       "Su bondad y su valentía son máximas; su liderazgo, el más bajo de todos.",
       "Su cabello fue cortado como broma y reemplazado por hebras de oro verdadero que crecen como pelo real."
+    ],
+    "pistas_historia": [
+      "Fue víctima de una broma pesada que terminó en un regalo increíble.",
+      "Unos enanos le forjaron un cabello de oro que crece como pelo de verdad."
     ],
     "espejo": "demeter"
   },
@@ -1360,6 +1416,10 @@
       "Su valentía es máxima, y su magia es la más baja de todas sus virtudes.",
       "Perdió una mano al ofrecerla como garantía para poder atar a un lobo gigante."
     ],
+    "pistas_historia": [
+      "Se animó a hacer algo que ningún otro dios quería hacer, para protegerlos a todos.",
+      "Perdió una mano para que pudieran atar a un lobo gigante."
+    ],
     "espejo": "ares"
   },
   {
@@ -1429,7 +1489,7 @@
     ],
     "preguntas": [
       {
-        "texto": "¿Con qué arma gobierna el cielo Zeus?",
+        "texto": "¿Con qué arma gobierna este dios?",
         "opciones": [
           "El rayo",
           "El tridente",
@@ -1438,7 +1498,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Contra quiénes ganó la guerra Zeus junto a sus hermanos?",
+        "texto": "¿Contra quiénes ganó la guerra junto a sus hermanos?",
         "opciones": [
           "Contra los titanes",
           "Contra los gigantes de hielo",
@@ -1447,7 +1507,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Qué le tocó gobernar a Zeus al repartir el mundo con sus hermanos?",
+        "texto": "¿Qué le tocó gobernar cuando repartió el mundo con sus hermanos?",
         "opciones": [
           "El cielo",
           "El mar",
@@ -1460,6 +1520,10 @@
       "El Bifröst nunca lo vio cruzar.",
       "Su magia y su liderazgo son máximos, y su bondad es apenas la mitad de esos dos.",
       "Solo a él le tocó liderar a los dioses en la guerra contra los titanes."
+    ],
+    "pistas_historia": [
+      "Lideró una guerra enorme y, al ganarla, repartió el mundo con sus hermanos.",
+      "Le tocó gobernar el cielo, y desde ahí lanza el rayo."
     ],
     "espejo": "odin"
   },
@@ -1546,6 +1610,10 @@
       "Tres de sus dones valen exactamente lo mismo, y su bondad es la mitad de ese valor.",
       "Su ave sagrada lleva en la cola cien ojos que pertenecieron a su guardián más fiel."
     ],
+    "pistas_historia": [
+      "Protege a quienes cumplen sus promesas y no perdona fácil una traición.",
+      "La cola de su ave sagrada recuerda los cien ojos de un guardián muy leal."
+    ],
     "espejo": "frigg"
   },
   {
@@ -1608,7 +1676,7 @@
     ],
     "preguntas": [
       {
-        "texto": "¿Qué animal creó Poseidón, según los mitos griegos?",
+        "texto": "¿Qué animal creó este dios, según los mitos griegos?",
         "opciones": [
           "El caballo",
           "El delfín",
@@ -1617,7 +1685,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Qué pasa cuando Poseidón golpea el suelo con su tridente?",
+        "texto": "¿Qué pasa cuando golpea el suelo con su arma?",
         "opciones": [
           "Tiembla la tierra",
           "Llueve fuego",
@@ -1626,11 +1694,11 @@
         "correcta": 0
       },
       {
-        "texto": "¿A qué hermanos les tocó repartir el mundo junto a Poseidón?",
+        "texto": "¿Con qué hermanos repartió el mundo este dios?",
         "opciones": [
-          "A Zeus y a Hades",
-          "A Ares y a Apolo",
-          "A Hermes y a Hefesto"
+          "Con Zeus y con Hades",
+          "Con Ares y con Apolo",
+          "Con Hermes y con Hefesto"
         ],
         "correcta": 0
       }
@@ -1639,6 +1707,10 @@
       "Asgard nunca fue su reino.",
       "Su fuerza es más del doble que su bondad, y su magia iguala a esa fuerza.",
       "Los griegos decían que él inventó al caballo, el animal que más admiraban."
+    ],
+    "pistas_historia": [
+      "Repartió el mundo con sus hermanos y le tocó la parte que más se mueve.",
+      "Lleva un tridente que agita las olas y hace temblar la tierra."
     ],
     "espejo": "njord"
   },
@@ -1709,7 +1781,7 @@
     ],
     "preguntas": [
       {
-        "texto": "¿Qué le permite hacer el casco de Hades?",
+        "texto": "¿Qué le permite hacer su casco a este dios?",
         "opciones": [
           "Volverse invisible",
           "Volar",
@@ -1718,7 +1790,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿De qué es dueño Hades bajo la tierra?",
+        "texto": "¿De qué es dueño este dios bajo la tierra?",
         "opciones": [
           "De todas las riquezas, desde el oro hasta las piedras preciosas",
           "Solo de las almas",
@@ -1727,7 +1799,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Qué reparto le tocó a Hades junto a sus hermanos?",
+        "texto": "¿Qué parte del mundo le tocó cuando lo repartió con sus hermanos?",
         "opciones": [
           "El reino de abajo",
           "El cielo",
@@ -1740,6 +1812,10 @@
       "Gobierna un reino que no conoce la luz del sol, muy lejos de los salones del Olimpo.",
       "Su fuerza iguala a su astucia, y su valentía iguala a su liderazgo.",
       "Ni una sola alma del mundo griego escapa de cruzar su umbral alguna vez."
+    ],
+    "pistas_historia": [
+      "Cuando repartieron el mundo, le tocó un reino que nunca ve el sol.",
+      "Tiene un casco que lo vuelve invisible y es dueño de las riquezas bajo tierra."
     ],
     "espejo": "hel"
   },
@@ -1834,6 +1910,10 @@
       "Su magia iguala a su bondad, y es el doble de su fuerza.",
       "Cuando se aleja de su hija, ningún campo del mundo antiguo logra dar una sola cosecha."
     ],
+    "pistas_historia": [
+      "Pasa una parte del año feliz y otra parte triste, siempre por el mismo motivo.",
+      "Cuando su hija se va, los campos dejan de dar cosechas."
+    ],
     "espejo": "sif"
   },
   {
@@ -1910,6 +1990,10 @@
       "Reparte su año entre dos mundos opuestos, uno de luz y otro de sombra.",
       "Su astucia, su valentía y su bondad son exactamente iguales entre sí.",
       "Por comer unas semillas de una fruta roja, quedó condenada a vivir siempre entre dos mundos."
+    ],
+    "pistas_historia": [
+      "Reparte su año entre dos mundos opuestos, uno de luz y otro de sombra.",
+      "Comió unas semillas de una fruta roja y por eso tiene que volver siempre abajo."
     ]
   },
   {
@@ -1977,6 +2061,10 @@
       "Es la más calma de todos los dioses: jamás se mete en peleas ni conquistas.",
       "Su bondad es máxima, y su astucia iguala exactamente a su valentía.",
       "Cada casa griega guardaba, solo para ella, un fuego que nunca debía apagarse."
+    ],
+    "pistas_historia": [
+      "Nunca participa en peleas ni en aventuras: prefiere cuidar.",
+      "Cada casa tenía encendido un fuego dedicado a ella."
     ],
     "imagen": "imagenes/hestia.jpg"
   },
@@ -2062,6 +2150,10 @@
       "Su música, dicen los relatos, es capaz de calmar a cualquiera que la escuche.",
       "Su fuerza, su liderazgo y su bondad son exactamente iguales entre sí.",
       "Su templo en Delfos recibía visitantes que viajaban muy lejos para conocer su futuro."
+    ],
+    "pistas_historia": [
+      "La gente viajaba desde muy lejos para preguntarle por el futuro.",
+      "Representa el día y su melliza representa la noche."
     ],
     "espejo": "balder"
   },
@@ -2149,6 +2241,10 @@
       "Su astucia iguala a su magia, y su liderazgo iguala a su bondad.",
       "Nunca, en ningún relato, se cuenta que su flecha haya errado un tiro."
     ],
+    "pistas_historia": [
+      "Eligió vivir libre en el bosque, sin atarse a nadie.",
+      "Es melliza del dios del sol, y con su arco nunca falla un tiro."
+    ],
     "espejo": "skadi"
   },
   {
@@ -2233,6 +2329,10 @@
       "Prefiere resolver todo a los golpes, sin pensar la estrategia primero.",
       "Su fuerza iguala a su valentía, y ambas superan el doble de su astucia.",
       "Es, de todo el Olimpo, a quien más desconfianza le tienen los griegos que lo crearon."
+    ],
+    "pistas_historia": [
+      "Se lanza directo a la acción, sin pensar antes la estrategia.",
+      "Hasta quienes contaban su historia le tenían desconfianza, por impulsivo."
     ],
     "espejo": "tyr"
   },
@@ -2319,6 +2419,10 @@
       "Su astucia iguala a su magia, y su valentía es exactamente el doble de su fuerza.",
       "Llegó a la orilla del mundo flotando sobre una concha, recién nacida de la espuma del mar."
     ],
+    "pistas_historia": [
+      "Puede hacer que dos personas se enamoren con solo proponérselo.",
+      "Nació de la espuma del mar y llegó a la orilla sobre una concha."
+    ],
     "espejo": "freya"
   },
   {
@@ -2403,6 +2507,10 @@
       "Mientras los demás discuten en el Olimpo, este sigue trabajando bajo la montaña.",
       "Su astucia iguala a su magia, y su fuerza es el doble de su liderazgo.",
       "De su fragua bajo un volcán salió el rayo más temido de todo el Olimpo."
+    ],
+    "pistas_historia": [
+      "Trabaja sin parar mientras los demás dioses discuten o festejan.",
+      "En su fragua, bajo los volcanes, inventó figuras de bronce que se mueven solas."
     ]
   },
   {
@@ -2489,6 +2597,10 @@
       "Su astucia es máxima, y duplica exactamente a su liderazgo.",
       "De bebé, inventó un instrumento musical con el caparazón de una tortuga."
     ],
+    "pistas_historia": [
+      "De bebé se escapó de la cuna y le escondió el ganado a su hermano.",
+      "Inventó un instrumento con el caparazón de una tortuga para pedir perdón."
+    ],
     "espejo": "loki"
   },
   {
@@ -2564,6 +2676,10 @@
       "Su magia es el doble exacto de su fuerza.",
       "En sus festivales nació el arte de representar historias frente a todo un pueblo."
     ],
+    "pistas_historia": [
+      "Le gusta reunir a la gente para celebrar juntos.",
+      "En los festivales que se hacían en su honor nació el teatro."
+    ],
     "imagen": "imagenes/dioniso.jpg"
   },
   {
@@ -2632,6 +2748,10 @@
       "En la mitología griega, revolotea junto a quien está por conquistar un triunfo.",
       "Su valentía es exactamente el doble de su fuerza.",
       "Hoy, una marca de zapatillas conocida en todo el mundo lleva puesto su nombre."
+    ],
+    "pistas_historia": [
+      "Aparece justo al lado de quien está por ganar.",
+      "Tiene alas y es la victoria misma: la grababan en templos y monedas."
     ]
   },
   {
@@ -2699,6 +2819,10 @@
       "En la mitología griega, cruza el cielo llevando noticias por un camino que aparece después de la lluvia.",
       "Su valentía es el doble exacto de su fuerza, y su bondad es la más alta.",
       "Los griegos la imaginaron como el reflejo de aquel guardián nórdico que vigila un puente de colores."
+    ],
+    "pistas_historia": [
+      "Lleva noticias de un lado a otro a toda velocidad.",
+      "Su camino entre el cielo y la tierra aparece después de la lluvia."
     ]
   },
   {
@@ -2766,6 +2890,10 @@
       "En la mitología griega, es el motivo de que exista luz durante todo el día.",
       "Su magia es el doble exacto de su liderazgo.",
       "Solo él puede sostener esas riendas ardientes sin quemarse en el intento."
+    ],
+    "pistas_historia": [
+      "Hace todos los días el mismo viaje, de una punta a la otra del cielo.",
+      "Nadie más puede sostener las riendas de su carro ardiente sin quemarse."
     ]
   },
   {
@@ -2833,6 +2961,10 @@
       "En la mitología griega, ilumina el cielo mientras el resto del mundo duerme.",
       "Su bondad duplica exactamente a su liderazgo, aunque prefiere brillar en silencio.",
       "Su recorrido nocturno es el reflejo exacto del viaje diurno de quien enciende el amanecer."
+    ],
+    "pistas_historia": [
+      "Trabaja mientras casi todo el mundo duerme.",
+      "Conduce un carro plateado por el cielo de la noche."
     ]
   },
   {
@@ -2901,6 +3033,10 @@
       "Vive entre montañas y bosques griegos: mitad persona, mitad animal de rebaño.",
       "Su fuerza es igual a su valentía, y su magia iguala a su bondad.",
       "De su grito repentino en el bosque nació la palabra que usamos para el miedo súbito."
+    ],
+    "pistas_historia": [
+      "Vive entre montañas y pastores, y le encanta la música.",
+      "Es mitad cabra, y de su grito viene la palabra «pánico»."
     ]
   },
   {
@@ -2993,6 +3129,10 @@
       "Es un titán, no un dios del Olimpo, y le cambió la vida a la humanidad entera.",
       "Su astucia es máxima, y su bondad iguala exactamente a su valentía.",
       "Escondió el fuego robado dentro de una caña hueca para entregárselo a los humanos."
+    ],
+    "pistas_historia": [
+      "Les hizo a los humanos un regalo que les cambió la vida, y lo castigaron por eso.",
+      "Escondió el fuego robado adentro de una caña hueca."
     ]
   },
   {
@@ -3062,7 +3202,7 @@
     ],
     "preguntas": [
       {
-        "texto": "¿Qué parte del cuerpo de Aquiles quedó sin protección?",
+        "texto": "¿Qué parte del cuerpo de este guerrero quedó sin protección?",
         "opciones": [
           "El talón",
           "La mano",
@@ -3071,7 +3211,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Para qué sumergió la madre de Aquiles a su hijo en las aguas mágicas?",
+        "texto": "¿Para qué lo sumergió su madre en las aguas mágicas cuando era bebé?",
         "opciones": [
           "Para volverlo invulnerable",
           "Para curarlo de una enfermedad",
@@ -3080,7 +3220,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿En qué guerra peleó Aquiles?",
+        "texto": "¿En qué guerra peleó este guerrero?",
         "opciones": [
           "En la guerra de Troya",
           "En la guerra de los titanes",
@@ -3093,6 +3233,10 @@
       "Peleó en una guerra legendaria, y muy pocas armas podían siquiera rozarlo.",
       "Su fuerza y su valentía son máximas por igual, pero su magia es de las más bajas.",
       "Su madre lo volvió invulnerable en aguas mágicas, menos en el único lugar que sostuvo con la mano."
+    ],
+    "pistas_historia": [
+      "Fue el guerrero más veloz de una guerra legendaria, y casi nada podía lastimarlo.",
+      "Su madre lo sumergió en aguas mágicas sosteniéndolo del talón."
     ],
     "espejo": "sigurd"
   },
@@ -3170,6 +3314,10 @@
       "No es un dios del Olimpo: peleó como mortal en la guerra griega más recordada.",
       "Su valentía es máxima, pero su magia es mínima.",
       "Su propia leyenda lo llama 'el rival y el espejo' de otro gran guerrero."
+    ],
+    "pistas_historia": [
+      "No peleaba por la gloria, sino para proteger a su familia y a su gente.",
+      "Fue el gran defensor de una ciudad sitiada, y hasta sus enemigos lo respetaban."
     ]
   },
   {
@@ -3239,7 +3387,7 @@
     ],
     "preguntas": [
       {
-        "texto": "¿Qué buscaban Jasón y los Argonautas en su viaje?",
+        "texto": "¿Qué fueron a buscar este héroe y su tripulación hasta el fin del mundo conocido?",
         "opciones": [
           "El vellocino de oro",
           "La lanza dorada",
@@ -3248,7 +3396,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Cómo se llamaba el barco de Jasón y los Argonautas?",
+        "texto": "¿Cómo se llamaba el barco de este héroe?",
         "opciones": [
           "El Argo",
           "El Titán",
@@ -3257,7 +3405,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Qué aportaba cada Argonauta al grupo?",
+        "texto": "¿Qué aportaba al grupo cada integrante de su tripulación?",
         "opciones": [
           "Un talento distinto",
           "La misma fuerza que todos",
@@ -3270,6 +3418,10 @@
       "No gobierna ningún reino: es un mortal que armó una tripulación para una travesía legendaria.",
       "Su valentía y su liderazgo son idénticos, y ninguno de sus otros dones los alcanza.",
       "Es el único que reunió a los mejores héroes de toda Grecia en un solo barco."
+    ],
+    "pistas_historia": [
+      "Reunió a los mejores héroes en un solo barco para un viaje hasta el fin del mundo.",
+      "Fue a buscar la piel dorada de un carnero mágico."
     ]
   },
   {
@@ -3345,6 +3497,10 @@
       "No pelea con armas: su talento es un arte que hasta los dioses del inframundo escucharon.",
       "Su valentía es exactamente el triple de su fuerza.",
       "Su arte fue tan grande que casi logra que el rey del inframundo revirtiera la muerte."
+    ],
+    "pistas_historia": [
+      "Bajó al mundo de los muertos sin ninguna espada, para buscar a su amada.",
+      "Tocaba la lira tan bien que encantaba a los animales y hasta a las piedras."
     ]
   },
   {
@@ -3421,6 +3577,10 @@
       "No empuña ninguna arma: su plan salvó a un héroe mucho más fuerte que ella.",
       "Su astucia es máxima, pero su fuerza es de las más bajas.",
       "Le entregó un ovillo de hilo a un héroe para que encontrara la salida de un laberinto."
+    ],
+    "pistas_historia": [
+      "Con una sola idea salvó a un héroe mucho más fuerte que ella.",
+      "Le regaló un ovillo de hilo para que encontrara la salida de un laberinto."
     ]
   },
   {
@@ -3489,6 +3649,10 @@
       "No lidera reinos ni ejércitos: nadie logró alcanzarla corriendo, hasta que usaron un truco.",
       "Su valentía es nueve veces su magia.",
       "Solo se la pudo vencer distrayéndola con tres frutos dorados en plena carrera."
+    ],
+    "pistas_historia": [
+      "Solo aceptaba casarse con quien pudiera ganarle en lo que mejor hacía.",
+      "Perdió una carrera por juntar tres manzanas de oro."
     ]
   },
   {
@@ -3572,6 +3736,10 @@
       "Su valentía es tres veces su magia.",
       "Domó a un caballo alado con una brida de oro para enfrentar a un monstruo combinado."
     ],
+    "pistas_historia": [
+      "Venció a un monstruo atacándolo desde donde no podía alcanzarlo.",
+      "Domó a un caballo alado con una brida de oro."
+    ],
     "imagen": "imagenes/belerofonte.jpg"
   },
   {
@@ -3648,6 +3816,10 @@
       "No es inmortal, pero fue moldeada por muchas manos divinas antes de conocer el mundo.",
       "Su fuerza y su liderazgo son iguales, los más bajos entre sus dones.",
       "Abrió un recipiente prohibido y liberó todos los males del mundo, menos uno que quedó adentro."
+    ],
+    "pistas_historia": [
+      "Cada uno de los dioses le hizo un regalo distinto.",
+      "Abrió una jarra prohibida, y en el fondo quedó la esperanza."
     ]
   },
   {
@@ -3723,6 +3895,10 @@
       "No lidera ejércitos ni reinos: su talento está en las manos, no en la fuerza.",
       "Su astucia es más del cuádruple de su fuerza.",
       "Terminó convertida en el primer animal tejedor, tras un concurso de telar contra una diosa."
+    ],
+    "pistas_historia": [
+      "Estaba tan orgullosa de su talento que desafió a una diosa.",
+      "Compitió con un telar y terminó convertida en araña."
     ]
   },
   {
@@ -3790,6 +3966,10 @@
       "Un solo deseo cambió su vida entera, casi para peor: hasta pidió que se lo quitaran.",
       "Cuatro de sus seis atributos son exactamente iguales entre sí.",
       "Pidió que todo lo que tocara se volviera oro, y por poco no pudo alimentarse nunca más."
+    ],
+    "pistas_historia": [
+      "Pidió un deseo que parecía perfecto, y después rogó que se lo quitaran.",
+      "Todo lo que tocaba se volvía de oro, hasta la comida."
     ]
   },
   {
@@ -3866,6 +4046,10 @@
       "El Bifröst nunca lo vio pasar: su cielo es el de los mitos griegos.",
       "Su valentía es exactamente cuatro veces su liderazgo, el don más débil que posee.",
       "De una patada de su casco brotó la fuente que inspira a poetas y artistas."
+    ],
+    "pistas_historia": [
+      "Acompañó a varios héroes en sus aventuras más importantes.",
+      "De una patada de su casco brotó una fuente que inspira a los poetas."
     ]
   },
   {
@@ -3942,6 +4126,10 @@
       "No conoció el frío de los nueve mundos: enseña sabiduría en los mitos griegos.",
       "Su astucia llega al máximo posible, y es el doble de su liderazgo.",
       "Fue quien entrenó a Aquiles en su cueva de la montaña, antes de que se transformara en héroe."
+    ],
+    "pistas_historia": [
+      "Era paciente y sabio, muy distinto de los demás de su especie.",
+      "Es mitad caballo, y fue el maestro de muchos grandes héroes."
     ]
   },
   {
@@ -4008,6 +4196,10 @@
       "No cruzó jamás el arcoíris de Asgard: vive entre las llamas de los mitos griegos.",
       "Su magia es máxima, cinco veces mayor que su liderazgo.",
       "Cuando su vida termina, vuelve a nacer de sus propias cenizas, con las plumas más brillantes."
+    ],
+    "pistas_historia": [
+      "Para esta criatura ningún final es definitivo.",
+      "Renace de sus propias cenizas, con las plumas más brillantes que antes."
     ],
     "imagen": "imagenes/fenix.jpg"
   },
@@ -4077,6 +4269,10 @@
       "Nunca hizo guardia en Asgard: vigila las puertas del inframundo griego.",
       "Su fuerza es casi máxima, pero su liderazgo es el más bajo de sus dones.",
       "Orfeo logró dormirlo tocando la lira, y luego Heracles lo llevó consigo sin lastimarlo."
+    ],
+    "pistas_historia": [
+      "Cuida una puerta por la que nadie puede pasar sin permiso.",
+      "Tiene tres cabezas, y la música lo hace dormir."
     ]
   },
   {
@@ -4153,6 +4349,10 @@
       "No conoció el hielo de los nueve mundos: habita una isla apartada de los mitos griegos.",
       "Su astucia es el triple de su liderazgo, el más débil de sus dones.",
       "De su encuentro con quien la venció sin mirarla nació una criatura que voló hasta las estrellas."
+    ],
+    "pistas_historia": [
+      "Vivía en una isla lejana, y nadie se animaba a acercarse.",
+      "Convertía en piedra a quien la mirara de frente."
     ]
   },
   {
@@ -4220,6 +4420,10 @@
       "No llegó desde los hielos del norte: desafía con ingenio en los mitos griegos.",
       "Su astucia es máxima, y su valentía es exactamente el doble de su liderazgo.",
       "Solo dejaba pasar a quien resolviera su acertijo sobre las tres edades del ser humano."
+    ],
+    "pistas_historia": [
+      "Vigila un camino y solo deja pasar a quien demuestra que es inteligente.",
+      "Preguntaba qué camina en cuatro patas, después en dos y después en tres."
     ],
     "imagen": "imagenes/esfinge.jpg"
   },
@@ -4297,6 +4501,10 @@
       "No nació entre los hielos nórdicos: vive encerrado en un rincón de los mitos griegos.",
       "Su fuerza es casi máxima, pero su liderazgo apenas alcanza el mínimo de la escala.",
       "Solo Teseo, guiado por un hilo que jamás se rompió, logró encontrar la salida de su encierro."
+    ],
+    "pistas_historia": [
+      "Vivía encerrado en un lugar que construyeron especialmente para él.",
+      "Es mitad toro, y conocía cada rincón de su laberinto."
     ]
   },
   {
@@ -4381,6 +4589,10 @@
       "El Olimpo nunca fue su morada: guarda los secretos de todos los mitos nórdicos.",
       "Su liderazgo es el doble de su fuerza, y su astucia casi llega al máximo.",
       "Recorrió los nueve mundos pidiéndole a cada cosa que existe que jurara no lastimar a su hijo."
+    ],
+    "pistas_historia": [
+      "Conoce el destino de todos, pero nunca se lo cuenta a nadie.",
+      "Le pidió a cada cosa del mundo que jurara no lastimar a su hijo."
     ],
     "espejo": "hera"
   },
@@ -4467,6 +4679,10 @@
       "Su bondad es máxima, el doble de su liderazgo.",
       "El muérdago fue la única cosa en todo el mundo que nunca prometió protegerlo."
     ],
+    "pistas_historia": [
+      "Era tan querido que todos prometieron no hacerle daño.",
+      "Una plantita, el muérdago, fue lo único que quedó afuera de esa promesa."
+    ],
     "espejo": "apolo"
   },
   {
@@ -4551,6 +4767,10 @@
       "No vive en el Olimpo: reina sobre mares y vientos en las tierras heladas del norte.",
       "Su bondad iguala a su magia, y ambas superan claramente a su liderazgo.",
       "Nadie más calma el viento para que los barcos regresen a salvo a puerto."
+    ],
+    "pistas_historia": [
+      "Prefiere que los viajeros lleguen tranquilos antes que mostrar su fuerza.",
+      "Calma el mar y manda buenos vientos a los barcos."
     ],
     "espejo": "poseidon"
   },
@@ -4637,6 +4857,10 @@
       "Su valentía es la más alta de sus dones, muy por encima de su magia.",
       "Eligió a su compañero mirando solo sus pies, detrás de una cortina."
     ],
+    "pistas_historia": [
+      "Llegó sola a la casa de los dioses para exigir justicia, y la escucharon.",
+      "Vive en las montañas, y es experta en esquiar y cazar en la nieve."
+    ],
     "espejo": "artemisa"
   },
   {
@@ -4722,6 +4946,10 @@
       "Su valentía es máxima, y su magia es una de las más bajas.",
       "Después de su gran hazaña, entendió el idioma de las aves, y eso le salvó la vida."
     ],
+    "pistas_historia": [
+      "Después de su mayor hazaña descubrió una traición y se salvó a tiempo.",
+      "Venció a un dragón y desde entonces entendió el idioma de los pájaros."
+    ],
     "espejo": "aquiles"
   },
   {
@@ -4790,6 +5018,10 @@
       "No son diosas griegas: cabalgan el cielo del norte sobre los campos de batalla.",
       "Su liderazgo iguala a su bondad, y ambos son sus valores más bajos.",
       "Son las únicas que eligen quién entra al gran salón de los héroes caídos."
+    ],
+    "pistas_historia": [
+      "Aparecen en las batallas, pero no van a pelear: van a elegir.",
+      "Llevan a los guerreros más valientes al gran salón de los héroes."
     ]
   },
   {
@@ -4858,6 +5090,10 @@
       "No es un dios: es una criatura pequeña que vive en un gran árbol nórdico.",
       "Su astucia es nueve veces su fuerza.",
       "Es la única que lleva chismes entre un águila en la copa y un dragón en las raíces."
+    ],
+    "pistas_historia": [
+      "Se pasa el día llevando mensajes, y con lo que cuenta mantiene una pelea.",
+      "Sube y baja por un árbol inmenso, entre un águila y un dragón."
     ]
   },
   {
@@ -4934,6 +5170,10 @@
       "No es un dios: es una bestia legendaria del norte helado, temida por su tamaño.",
       "Su fuerza es máxima, y su liderazgo es de los más bajos.",
       "Solo una cinta hecha de cosas imposibles logró atarlo, y solo un dios se animó a acercarse."
+    ],
+    "pistas_historia": [
+      "Crecía sin parar, y los dioses empezaron a preocuparse.",
+      "Ninguna cadena lo sujetaba, hasta que usaron una cinta hecha de cosas imposibles."
     ]
   },
   {
@@ -5010,6 +5250,10 @@
       "No es un dios del Olimpo: gobernó el mundo antes que ellos, como titán.",
       "Su bondad es su valor más bajo, muy lejos de su fuerza y su magia.",
       "Una profecía sobre uno de sus hijos se cumplió tal como él más temía."
+    ],
+    "pistas_historia": [
+      "Gobernó el mundo con miedo de que alguien le sacara el trono.",
+      "Una profecía le advirtió que uno de sus hijos lo iba a reemplazar."
     ]
   },
   {
@@ -5086,6 +5330,10 @@
       "El hielo del norte nunca fue su hogar: su magia nació en tierra griega.",
       "Su astucia es máxima, y su fuerza es una de las más bajas.",
       "Sin su ingenio, la búsqueda de un objeto dorado jamás habría tenido éxito."
+    ],
+    "pistas_historia": [
+      "Sin su inteligencia, una expedición de héroes habría vuelto con las manos vacías.",
+      "Usó su magia para ayudar a conseguir un vellocino de oro."
     ]
   },
   {
@@ -5171,6 +5419,10 @@
       "Su magia es su punto más alto, muy por encima de su fuerza.",
       "Recibe a quienes mueren de enfermedad o vejez, no en batalla, y les da un lugar justo."
     ],
+    "pistas_historia": [
+      "Gobierna con reglas claras y cuida que cada uno tenga su lugar.",
+      "Recibe a quienes mueren de enfermedad o de vejez, no en batalla."
+    ],
     "espejo": "hades"
   },
   {
@@ -5255,6 +5507,10 @@
       "No es griego ni nórdico: su pueblo nace de la caída de una ciudad en llamas.",
       "Su valentía iguala a su liderazgo: son, los dos, lo más alto que tiene.",
       "Cargó a su padre anciano sobre los hombros para escapar de una ciudad que ardía."
+    ],
+    "pistas_historia": [
+      "Escapó de su ciudad en llamas y viajó por mar hasta encontrar un nuevo hogar.",
+      "Salió cargando a su padre anciano sobre los hombros, con su hijo de la mano."
     ]
   },
   {
@@ -5331,6 +5587,10 @@
       "No es hijo de dioses nórdicos: toda su leyenda transcurre bajo el cielo griego.",
       "Su astucia es diez veces su magia.",
       "Fue el único que respondió bien al acertijo que bloqueaba las puertas de una ciudad."
+    ],
+    "pistas_historia": [
+      "Llegó a una ciudad bloqueada y logró lo que muchos habían intentado antes.",
+      "Lo coronaron rey por responder un acertijo."
     ]
   },
   {
@@ -5407,6 +5667,10 @@
       "No es nórdica ni romana: pertenece al mundo griego, aunque nunca peleó una batalla.",
       "Su astucia es seis veces su fuerza.",
       "Por ella, dicen, zarparon mil barcos hacia una guerra de diez años."
+    ],
+    "pistas_historia": [
+      "Su nombre quedó unido para siempre al comienzo de una guerra.",
+      "Dicen que mil barcos salieron a buscarla."
     ]
   },
   {
@@ -5482,6 +5746,10 @@
       "No es nórdica: recibió de un dios el don de conocer lo que va a pasar.",
       "Su astucia, su valentía y su magia son exactamente iguales.",
       "Nadie le creyó jamás, aunque todo lo que anunciaba se cumplía tal cual."
+    ],
+    "pistas_historia": [
+      "Avisó una y otra vez de un peligro, y nadie le hizo caso.",
+      "Podía ver el futuro, pero estaba condenada a que no le creyeran."
     ],
     "imagen": "imagenes/casandra.jpg"
   },
@@ -5559,6 +5827,10 @@
       "No es nórdica ni romana: su magia nació en tierra griega, lejos de cualquier trono.",
       "Su astucia es exactamente el doble de su liderazgo.",
       "Convirtió en animales a los marineros que llegaron a su isla, y después los devolvió a su forma."
+    ],
+    "pistas_historia": [
+      "Vive sola en una isla, y no recibe bien a todos los que llegan.",
+      "Convirtió en animales a unos marineros, y después les devolvió su forma."
     ]
   },
   {
@@ -5643,6 +5915,10 @@
       "No son de mitología griega ni nórdica: son dos hermanos criados lejos de cualquier palacio real.",
       "Su liderazgo es nueve veces su magia.",
       "De bebés los abandonaron junto a un río, y una loba los crió como si fueran suyos."
+    ],
+    "pistas_historia": [
+      "Los abandonaron cuando eran bebés, y de grandes quisieron fundar una ciudad.",
+      "Los crió una loba como si fueran sus cachorros."
     ]
   },
   {
@@ -5719,6 +5995,10 @@
       "No es un dios ni un monstruo: es un rey que logró unir a todos los demás reyes.",
       "Su liderazgo es más del doble de su bondad.",
       "Fue el único capaz de reunir a todos los reyes y héroes de Grecia bajo un solo mando."
+    ],
+    "pistas_historia": [
+      "Su orgullo lo hizo pelear hasta con sus propios aliados.",
+      "Logró que todos los reyes navegaran juntos bajo su mando."
     ]
   },
   {
@@ -5787,6 +6067,10 @@
       "Su magia es más de cuatro veces su fuerza.",
       "Se enamoró en secreto de una mortal: su historia tiene pruebas, curiosidad y un reencuentro final."
     ],
+    "pistas_historia": [
+      "Se enamoró en secreto de alguien, y su historia estuvo llena de pruebas.",
+      "Sus flechas no lastiman: hacen que la gente se enamore."
+    ],
     "imagen": "imagenes/eros.jpg"
   },
   {
@@ -5854,6 +6138,10 @@
       "No es griega ni nórdica: llegó exiliada a una costa lejana y ahí empezó de nuevo.",
       "Su valentía iguala exactamente a su liderazgo.",
       "Fundó una ciudad en el norte de África que se convirtió en una potencia del Mediterráneo."
+    ],
+    "pistas_historia": [
+      "Escapó de su tierra con un grupo de gente leal y empezó de nuevo muy lejos.",
+      "Con astucia consiguió el terreno para fundar una ciudad en el norte de África."
     ],
     "imagen": "imagenes/dido.jpg"
   },
@@ -5931,6 +6219,10 @@
       "Entre las princesas griegas, una debe su lugar en el cielo al valor de otro, no al propio.",
       "Su valentía y su bondad están perfectamente empatadas, y ninguna otra virtud suya las alcanza.",
       "Estuvo encadenada a una roca junto al mar hasta que un héroe alado la salvó del monstruo marino."
+    ],
+    "pistas_historia": [
+      "Su reino estaba en peligro, y la ayuda llegó justo a tiempo.",
+      "Estuvo encadenada a una roca junto al mar, y hoy es una constelación."
     ]
   },
   {
@@ -5999,6 +6291,10 @@
       "Entre las princesas griegas, una se volvió leyenda por recibir a un extraño, no por pelear.",
       "Su bondad es la más alta de sus virtudes, y su magia la más baja de todas.",
       "Encontró a un náufrago junto al mar mientras lavaba ropa, y lo llevó al palacio de su padre."
+    ],
+    "pistas_historia": [
+      "Se hizo recordar por ser generosa con un desconocido.",
+      "Encontró a un náufrago mientras lavaba ropa junto al mar."
     ]
   },
   {
@@ -6067,6 +6363,10 @@
       "Entre las ninfas griegas, una retuvo durante años a un héroe que solo quería volver a casa.",
       "Su magia es exactamente cuatro veces su fuerza.",
       "Retuvo en su isla a un náufrago durante años, hasta que los propios dioses ordenaron dejarlo partir."
+    ],
+    "pistas_historia": [
+      "Vive en una isla hermosa y escondida, en medio del mar.",
+      "Tuvo a un náufrago en su isla durante años, hasta que los dioses le pidieron que lo dejara ir."
     ]
   },
   {
@@ -6135,6 +6435,10 @@
       "Entre las historias griegas de amor, hay una mortal que amó a un dios sin poder mirarlo nunca.",
       "Su astucia es exactamente el triple de su fuerza.",
       "Tuvo que cumplir pruebas imposibles después de romper la única promesa que le había pedido su amor invisible."
+    ],
+    "pistas_historia": [
+      "Se enamoró de alguien a quien no podía ver.",
+      "La curiosidad le ganó, y tuvo que superar pruebas muy difíciles para recuperar a su amor."
     ]
   },
   {
@@ -6203,6 +6507,10 @@
       "Entre las ninfas griegas, una eligió transformarse para siempre antes que dejarse alcanzar por un dios.",
       "Su valentía iguala a su bondad, sus dos virtudes más altas.",
       "Sus pies se volvieron raíces y sus brazos ramas para escapar por siempre de un dios enamorado."
+    ],
+    "pistas_historia": [
+      "Quería vivir libre y corrió para que no la alcanzaran.",
+      "Sus pies se volvieron raíces y sus brazos, ramas de laurel."
     ]
   },
   {
@@ -6271,6 +6579,10 @@
       "Entre las ninfas griegas, una perdió su propia voz por hablar de más.",
       "Su magia es la más alta de sus virtudes, y su fuerza, la más baja de todas.",
       "Solo puede repetir las últimas palabras que escucha, ni siquiera para hablarle a quien ama."
+    ],
+    "pistas_historia": [
+      "Hablaba tanto que terminó perdiendo su propia voz.",
+      "Solo puede repetir las últimas palabras que escucha."
     ]
   },
   {
@@ -6339,6 +6651,10 @@
       "Entre los mitos griegos de amor, hay un joven que jamás correspondió el afecto de nadie.",
       "Su bondad es la más baja de sus virtudes, empatada con su liderazgo.",
       "Se quedó mirando su propio reflejo en un estanque hasta que en ese lugar nació una flor."
+    ],
+    "pistas_historia": [
+      "Muchos se enamoraban, pero nunca le correspondió a nadie.",
+      "Se quedó mirando su propio reflejo en el agua, y ahí nació una flor."
     ]
   },
   {
@@ -6407,6 +6723,10 @@
       "Entre las guerreras del mito griego, una reina lideró a un pueblo legendario de mujeres en combate.",
       "Su valentía toca el techo de la escala, y su magia, el piso.",
       "Cruzó el mar al mando de guerreras para pelear en Troya del lado troyano."
+    ],
+    "pistas_historia": [
+      "Cruzó el mar para pelear en una guerra que no era suya.",
+      "Era la reina de un pueblo de mujeres guerreras."
     ]
   },
   {
@@ -6475,6 +6795,10 @@
       "Entre los mitos griegos, un joven troyano quedó en el medio de una disputa de belleza entre diosas.",
       "Su fuerza iguala a su valentía, y su magia es la más baja de todas.",
       "La manzana de oro que entregó desató, sin quererlo, la guerra de Troya."
+    ],
+    "pistas_historia": [
+      "Tres diosas le pidieron que eligiera, y su elección trajo una guerra.",
+      "Tuvo que decidir a cuál de ellas le daba una manzana de oro."
     ]
   },
   {
@@ -6533,6 +6857,10 @@
       "Su astucia es el doble de su liderazgo.",
       "Un hechizo injusto la convirtió en la osa que vigila el cielo sin ponerse nunca."
     ],
+    "pistas_historia": [
+      "Un hechizo injusto le cambió la vida para siempre.",
+      "Se transformó en osa y hoy es una constelación."
+    ],
     "imagen": "imagenes/calisto.jpg"
   },
   {
@@ -6583,6 +6911,10 @@
       "El Ragnarök nunca llegó hasta su reino.",
       "Su astucia iguala a su liderazgo, y ambos duplican su fuerza.",
       "Su orgullo la sentó para siempre en un trono que dibuja una W en el cielo."
+    ],
+    "pistas_historia": [
+      "Presumió demasiado, y su orgullo le salió caro.",
+      "Está sentada en un trono de estrellas con forma de W."
     ]
   },
   {
@@ -6641,6 +6973,10 @@
       "El Valhalla nunca lo reclamó como suyo.",
       "Su fuerza es cuatro veces su magia.",
       "Un cinturón de tres estrellas marca su lugar exacto en el cielo."
+    ],
+    "pistas_historia": [
+      "Era tan bueno en lo suyo que terminó en el cielo.",
+      "Tres estrellas en fila forman su cinturón."
     ]
   },
   {
@@ -6691,6 +7027,10 @@
       "El Yggdrasil nunca fue parte de su historia.",
       "Su bondad es el doble de su magia.",
       "Uno era mortal y el otro no, hasta que decidieron compartir la misma inmortalidad para siempre."
+    ],
+    "pistas_historia": [
+      "Nunca quisieron separarse, ni siquiera cuando parecía inevitable.",
+      "Uno era mortal y el otro no, así que compartieron la inmortalidad."
     ]
   },
   {

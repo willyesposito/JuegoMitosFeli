@@ -23,13 +23,15 @@
 </head>
 <body>
 
+  <img class="ordena-lamina" id="ordena-lamina" alt="" aria-hidden="true">
+  <canvas class="ordena-lienzo" id="ordena-lienzo" aria-hidden="true"></canvas>
+
   <div class="ordena-pantalla">
 
     <header class="ordena-header">
       <a class="ordena-volver" href="index.html" aria-label="Volver al hub">‹</a>
       <div class="ordena-titulo-grupo">
         <span class="ordena-titulo">Ordená el Mito</span>
-        <span class="ordena-subtitulo">Secuenciá la historia y encendé capítulos</span>
       </div>
       <span class="ordena-contador" id="ordena-contador" aria-live="polite"></span>
     </header>
@@ -50,6 +52,8 @@
     </p>
 
     <div class="ordena-catalogo oculto" id="ordena-catalogo"></div>
+
+    <p class="ordena-nombre oculto" id="ordena-nombre" role="status"></p>
 
     <div class="ordena-hoja oculto" id="ordena-hoja"></div>
 

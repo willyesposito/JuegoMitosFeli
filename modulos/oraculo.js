@@ -1,6 +1,6 @@
 /* El Oráculo de Delfos — descubrimiento de cartas, dos modos (spec_funcional §3).
-   Fácil (por defecto): una pista y un tap sobre una grilla chica de
-   candidatos, casi regalado — el mazo tiene que crecer rápido. Difícil
+   Fácil (por defecto): la carta suelta pistas hasta que se la adivina entre
+   cinco nombres, sin apuro — el mazo tiene que crecer rápido. Difícil
    (opcional): 3 pistas secuenciales con feedback paramétrico tipo Mastermind
    entre intentos; resolverlo sin fallar da la versión especial del capítulo
    base. Sin límite diario (decisión de Willy, julio 2026): se puede abrir
@@ -43,6 +43,30 @@ let busquedaDificil = "";
 
 // ---- estado compartido de la ceremonia de revelación ----
 let ultimoResultado = null; // { id, sinFallar } — usado por la pantalla de revelación
+
+/* ---------- Carta en 3D (modulos/carta3d) ----------
+   Queda en null si el dispositivo no puede: ahí todo sigue con la grilla de
+   nombres y el giro en CSS de siempre. */
+const carta3d = import("./carta3d/carta3d.js")
+  .then(m => { if (!m.puede()) return null; m.calentar(); return m; })
+  .catch(() => null);
+let abriendo = false;
+
+const SONIDO_ESTALLIDO = () => { sonar("impacto"); sonar("arpegio"); vibrar([30, 50, 30]); };
+
+function finalDeApertura(p, sinFallar, resultado) {
+  setTimeout(() => contarLoQueEncendio(resultado()), 900);
+  return {
+    sello: `¡Apareció ${p.nombre}!`,
+    texto: p.titulo + (sinFallar ? "\nSin fallar ni una vez 🌟" : ""),
+    acciones: [["ver", "Ver su carta"], ["otra", "Abrir otra"]]
+  };
+}
+
+function despuesDeApertura(que, id) {
+  if (que === "ver") location.href = `coleccion.html?ver=${encodeURIComponent(id)}`;
+  else if (que === "otra") iniciarConsulta();
+}
 
 function candidatosSinDescubrir() {
   return personajes.filter(p => !estaDesbloqueada(p.id));
@@ -159,22 +183,48 @@ function fxRayos(parent, color) {
 
 let tokenFlip = 0;
 
-/* Revela un personaje con un flip 3D del dorso a su cara y un estallido de
-   partículas del color de su mitología. `sinFallar` (solo modo difícil)
+/* Revela un personaje ya adivinado (modo difícil y consulta dorada): la carta
+   toma la luz de su mitología, gira y se abre. `sinFallar` (solo modo difícil)
    agrega la versión especial del capítulo base si existe (doc de olas §2:
    "oraculo:dificil"). Los vínculos y sets que se enciendan de yapa se cuentan
    después, en un toast — es "el momento que enseña la mecánica sin
    explicarla" (doc de olas §3.1). */
-function revelar(id, sinFallar) {
+async function revelar(id, sinFallar) {
+  if (abriendo) return;
+  abriendo = true;
+  const resultado = registrarDescubrimiento(id, sinFallar);
+  const p = porId(id);
+  try {
+    const m = await carta3d;
+    if (!m) throw new Error("sin 3D");
+    const que = await m.revelar({
+      personaje: p,
+      alEstallar: SONIDO_ESTALLIDO,
+      alFinal: () => finalDeApertura(p, sinFallar, () => resultado)
+    });
+    despuesDeApertura(que, id);
+  } catch (e) {
+    revelarSin3D(id, sinFallar, resultado);
+  } finally {
+    abriendo = false;
+  }
+}
+
+function registrarDescubrimiento(id, sinFallar) {
   const resultado = desbloquear(id);
-  sonar("arpegio");
-  vibrar([30, 50, 30]);
 
   if (sinFallar) {
     const p = porId(id);
     const bonus = p && capitulosDe(p).find(c => c.fuente === "oraculo:dificil");
     if (bonus) encenderCapitulo(id, bonus.id);
   }
+  return resultado;
+}
+
+/* La revelación en CSS, para dispositivos que no pueden con el 3D. */
+function revelarSin3D(id, sinFallar, resultado) {
+  sonar("arpegio");
+  vibrar([30, 50, 30]);
 
   const p = porId(id);
   const acc = ACENTO_MITO[p.mitologia] || ACENTO_MITO.griega;
@@ -237,18 +287,20 @@ function revelar(id, sinFallar) {
     });
   }, 1980);
 
-  setTimeout(() => {
-    if (resultado.vinculos.length) {
-      const v = resultado.vinculos[0];
-      mostrarToast(`✨ Eso encendió un capítulo en ${porId(v.personajeId) ? porId(v.personajeId).nombre : v.personajeId}`);
-    }
-    if (resultado.setsNuevos.length) {
-      setTimeout(() => {
-        const s = setPorId(resultado.setsNuevos[0]);
-        if (s) mostrarToast(`🏆 ¡Completaste el set "${s.nombre}"! Mirá la vitrina en tu colección.`);
-      }, resultado.vinculos.length ? 2600 : 0);
-    }
-  }, 2700);
+  setTimeout(() => contarLoQueEncendio(resultado), 2700);
+}
+
+function contarLoQueEncendio(resultado) {
+  if (resultado.vinculos.length) {
+    const v = resultado.vinculos[0];
+    mostrarToast(`✨ Eso encendió un capítulo en ${porId(v.personajeId) ? porId(v.personajeId).nombre : v.personajeId}`);
+  }
+  if (resultado.setsNuevos.length) {
+    setTimeout(() => {
+      const s = setPorId(resultado.setsNuevos[0]);
+      if (s) mostrarToast(`🏆 ¡Completaste el set "${s.nombre}"! Mirá la vitrina en tu colección.`);
+    }, resultado.vinculos.length ? 2600 : 0);
+  }
 }
 
 function mostrarToast(texto) {
@@ -385,7 +437,7 @@ function elegirDelAbanico(id) {
 /* ---------- Modo fácil ---------- */
 
 function pistaFacilDe(p) {
-  if (Array.isArray(p.pistas_deduccion) && p.pistas_deduccion[2]) return p.pistas_deduccion[2];
+  if (Array.isArray(p.pistas_historia)) return p.pistas_historia[1];
   return `Un héroe o dios de mitología ${gentilicioMitologia(p.mitologia)}, con dones como «${(p.dones || [])[0] || "algo especial"}».`;
 }
 
@@ -393,8 +445,48 @@ function pistaFacilDe(p) {
    La jugadora elige una carta velada (elegirDelAbanico → desafioFacil). */
 function iniciarFacil() { iniciarConsulta(); }
 
-/* El desafío de siempre, pero contra el id ya elegido en el abanico. */
-function desafioFacil(id) {
+/* Nombra una mitología de la que NO es. Prefiere una que descarte a alguno de
+   los nombres que siguen en juego. */
+function pistaDeOtraMitologia(p, quedan) {
+  const ajenas = lista => mezclar([...new Set(lista)].filter(m => m !== p.mitologia))[0];
+  const cual = ajenas(quedan.map(id => porId(id).mitologia)) || ajenas(personajes.map(x => x.mitologia));
+  return `No es de la mitología ${gentilicioMitologia(cual)}`;
+}
+
+/* La carta elegida suelta pistas hasta que se la adivina. El descubrimiento se
+   guarda apenas acierta: si se cierra el juego en plena animación, la carta ya
+   es suya. "Volver" deja el abanico tal como estaba. */
+async function desafioFacil(id) {
+  if (abriendo) return;
+  abriendo = true;
+  const p = porId(id);
+  let resultado = null;
+  try {
+    const m = await carta3d;
+    if (!m) throw new Error("sin 3D");
+    let dichas = 0;
+    const que = await m.abrirConPistas({
+      personaje: p,
+      pistas: p.pistas_historia,
+      descarta: quedan => pistaDeOtraMitologia(p, quedan),
+      nombres: m.elegirNombres(p, candidatosSinDescubrir()),
+      alPista: () => sonar("estrella", dichas++),
+      alErrar: () => { sonar("error"); vibrar(60); },
+      alAcertar: () => { resultado = registrarDescubrimiento(id, false); sonar("carga"); },
+      alEstallar: SONIDO_ESTALLIDO,
+      alFinal: () => finalDeApertura(p, false, () => resultado)
+    });
+    despuesDeApertura(que, id);
+  } catch (e) {
+    if (resultado) revelarSin3D(id, false, resultado);
+    else desafioFacilSin3D(id);
+  } finally {
+    abriendo = false;
+  }
+}
+
+/* El desafío con una sola pista y la grilla de nombres, sin 3D. */
+function desafioFacilSin3D(id) {
   secretoFacil = id;
   erroresFacil = 0;
   const sinDescubrir = candidatosSinDescubrir();

@@ -6,6 +6,10 @@ Inventario contrastado con el árbol y `personajes.json` del commit [`bc4d3e4`](
 
 Este es el punto de entrada para retomar la producción visual en un chat nuevo. Reúne la imagen integrada, la última propuesta localizada y la aprobación registrada de cada personaje. Las rutas son relativas a la raíz del repo; los enlaces se pueden abrir desde este documento.
 
+## Al integrar una imagen nueva (desde el 22/12/2026)
+
+Además de la ilustración y su miniatura, regenerar las dos capas de la carta en 3D con `herramientas/capas_carta3d.py` y mirar el recorte. Si no, el juego anima la ilustración anterior.
+
 ## Actualización del 27/11/2026
 
 [Teseo, candidata de Zeus y revisión visual](atlas_visual/README.md). La candidata del Egeo sigue pendiente. El [elenco visual](atlas_visual/elenco.md) identifica las 40 imágenes integradas como aprobadas por el [PR #59](https://github.com/willyesposito/JuegoMitosFeli/pull/59), posterior al inventario individual de abajo. Para esas versiones prevalece el registro de ese PR. Teseo fija el acabado de toda la colección.
@@ -57,24 +61,24 @@ Todas las imágenes de la columna «Imagen integrada» están integradas. La col
 | Apolo (`apolo`) | [imagenes/apolo.png](../imagenes/apolo.png) | — | Aprobada documentada; mismo blob | 2026-10-02 23:23:45 (UTC−03) | [A] |
 | Aquiles (`aquiles`) | [imagenes/aquiles.png](../imagenes/aquiles.png) | — | Sin constancia | — | [C] |
 | Aracne (`aracne`) | [imagenes/aracne.png](../imagenes/aracne.png) | — | Sin constancia | — | [C] |
-| Ares (`ares`) | [imagenes/ares.png](../imagenes/ares.png) | — | Sin constancia | — | [C] |
+| Ares (`ares`) | [imagenes/ares.jpg](../imagenes/ares.jpg) | — | Rehecha en diciembre de 2026; se aprueba al mergear el PR #75. Fobos y Deimos, sus hijos, lo acompañan (Ilíada 13); forma de humo y brasas: interpretación artística | — | [PR #75](https://github.com/willyesposito/JuegoMitosFeli/pull/75) |
 | Ariadna (`ariadna`) | [imagenes/ariadna.png](../imagenes/ariadna.png) | — | Sin constancia | — | [C] |
 | Artemisa (`artemisa`) | [imagenes/artemisa.jpg](../imagenes/artemisa.jpg) | — | Sin constancia | — | [C] |
 | Atalanta (`atalanta`) | [imagenes/atalanta.png](../imagenes/atalanta.png) | — | Sin constancia | — | [C] |
-| Atenea (`atenea`) | [imagenes/atenea.jpg](../imagenes/atenea.jpg) | — | Mención histórica; sin acta individual | — | [H] |
-| Atlas (`atlas`) | [imagenes/atlas.jpg](../imagenes/atlas.jpg) | — | Sin constancia | — | [C] |
-| Balder (`balder`) | [imagenes/balder.png](../imagenes/balder.png) | — | Sin constancia | — | [C] |
-| Belerofonte (`belerofonte`) | [imagenes/belerofonte.png](../imagenes/belerofonte.png) | — | Sin constancia | — | [C] |
+| Atenea (`atenea`) | [imagenes/atenea.jpg](../imagenes/atenea.jpg) | — | Integrada el 2026-12-21 con OK de Willy, que quiere volver a revisarla. Escudo con la lechuza y olivo | — | Archivo `16_atenea_TESEO_20261107T1720.png` de Drive |
+| Atlas (`atlas`) | [imagenes/atlas.jpg](../imagenes/atlas.jpg) | — | Integrada el 2026-12-21 con OK de Willy, que quiere volver a revisarla. De pie en la galaxia, con el cielo en alto | — | Archivo `14_atlas_TESEO_20261107T1720.png` de Drive |
+| Balder (`balder`) | [imagenes/balder.jpg](../imagenes/balder.jpg) | — | Rehecha en diciembre de 2026; se aprueba al mergear el PR #75. Salón Breidablik y cosas que juraron no dañarlo (Gylfaginning 22 y 49); objetos flotando: interpretación artística | — | [PR #75](https://github.com/willyesposito/JuegoMitosFeli/pull/75) |
+| Belerofonte (`belerofonte`) | [imagenes/belerofonte.jpg](../imagenes/belerofonte.jpg) | — | Aprobada por Willy en la carpeta `02_Aprobadas` de Drive, noviembre de 2026; integrada en diciembre. Montado en Pegaso con la brida de oro | — | Archivo `08_belerofonte_TESEO_20261107T1720.png` |
 | Calipso (`calipso`) | [imagenes/calipso.jpg](../imagenes/calipso.jpg) | — | Sin constancia | — | [C] |
 | Calisto (`calisto`) | [imagenes/calisto.png](../imagenes/calisto.png) | — | Sin constancia | — | [C] |
 | Casandra (`casandra`) | [imagenes/casandra.png](../imagenes/casandra.png) | — | Sin constancia | — | [C] |
-| Casiopea (`casiopea`) | [imagenes/casiopea.png](../imagenes/casiopea.png) | [Produccion/revision_coherencia_2026-11-05/casiopea/propuesta.png](../Produccion/revision_coherencia_2026-11-05/casiopea/propuesta.png) | Propuesta pendiente de aprobación | — | [R] |
-| Cástor y Pólux (`castor_polux`) | [imagenes/castor_polux.png](../imagenes/castor_polux.png) | — | Sin constancia | — | [C] |
+| Casiopea (`casiopea`) | [imagenes/casiopea.jpg](../imagenes/casiopea.jpg) | — | Aprobada por Willy en la carpeta `02_Aprobadas` de Drive, noviembre de 2026; integrada en diciembre. Cinco estrellas en W inequívoca y trono completo | — | Archivo `06_casiopea_TESEO_20261107T1720.png` |
+| Cástor y Pólux (`castor_polux`) | [imagenes/castor_polux.jpg](../imagenes/castor_polux.jpg) | — | Rehecha en diciembre de 2026; se aprueba al mergear el PR #75. Cástor domador de caballos y Pólux boxeador (Ilíada 3); luz compartida por la inmortalidad: interpretación artística | — | [PR #75](https://github.com/willyesposito/JuegoMitosFeli/pull/75) |
 | Cerbero (`cerbero`) | [imagenes/cerbero.png](../imagenes/cerbero.png) | — | Sin constancia | — | [C] |
 | Circe (`circe`) | [imagenes/circe.png](../imagenes/circe.png) | — | Sin constancia | — | [C] |
-| Cronos (`cronos`) | [imagenes/cronos.png](../imagenes/cronos.png) | — | Sin constancia | — | [C] |
+| Cronos (`cronos`) | [imagenes/cronos.jpg](../imagenes/cronos.jpg) | — | Rehecha en diciembre de 2026; se aprueba al mergear el PR #75. Hoz y piedra envuelta en pañales en lugar de Zeus (Teogonía); rayo de luz y titanes en las nubes: interpretación artística | — | [PR #75](https://github.com/willyesposito/JuegoMitosFeli/pull/75) |
 | Dafne (`dafne`) | [imagenes/dafne.png](../imagenes/dafne.png) | — | Sin constancia | — | [C] |
-| Dédalo (`dedalo`) | [imagenes/dedalo.png](../imagenes/dedalo.png) | — | Sin constancia | — | [C] |
+| Dédalo (`dedalo`) | [imagenes/dedalo.jpg](../imagenes/dedalo.jpg) | — | Aprobada por Willy en la carpeta `02_Aprobadas` de Drive, noviembre de 2026; integrada en diciembre. Alas en construcción, plano y laberinto al fondo | — | Archivo `05_dedalo_TESEO_20261107T1720.png` |
 | Deméter (`demeter`) | [imagenes/demeter.jpg](../imagenes/demeter.jpg) | — | Sin constancia | — | [C] |
 | Dido (`dido`) | [imagenes/dido.png](../imagenes/dido.png) | — | Sin constancia | — | [C] |
 | Dioniso (`dioniso`) | [imagenes/dioniso.png](../imagenes/dioniso.png) | — | Sin constancia | — | [C] |
@@ -86,15 +90,15 @@ Todas las imágenes de la columna «Imagen integrada» están integradas. La col
 | Fénix (`fenix`) | [imagenes/fenix.png](../imagenes/fenix.png) | — | Sin constancia | — | [C] |
 | Fenrir (`fenrir`) | [imagenes/fenrir.png](../imagenes/fenrir.png) | — | Sin constancia | — | [C] |
 | Freya (`freya`) | [imagenes/freya.jpg](../imagenes/freya.jpg) | — | Sin constancia | — | [C] |
-| Frigg (`frigg`) | [imagenes/frigg.png](../imagenes/frigg.png) | [Produccion/revision_coherencia_2026-11-05/frigg/referencia.png](../Produccion/revision_coherencia_2026-11-05/frigg/referencia.png) | Propuesta pendiente; referencia de acabado | — | [R] |
-| Hades (`hades`) | [imagenes/hades.jpg](../imagenes/hades.jpg) | — | Sin constancia | — | [C] |
+| Frigg (`frigg`) | [imagenes/frigg.jpg](../imagenes/frigg.jpg) | — | Rehecha en diciembre de 2026; se aprueba al mergear el PR #75. Juramento de todas las cosas, menos el muérdago (Gylfaginning 49); hilos de luz: interpretación artística | — | [PR #75](https://github.com/willyesposito/JuegoMitosFeli/pull/75) |
+| Hades (`hades`) | [imagenes/hades.jpg](../imagenes/hades.jpg) | — | Integrada el 2026-12-21 con OK de Willy, que quiere volver a revisarla. Casco en la mano, en su reino | — | Archivo `28_hades_TESEO_20261107T1720.png` de Drive |
 | Héctor (`hector`) | [imagenes/hector.png](../imagenes/hector.png) | — | Sin constancia | — | [C] |
 | Hefesto (`hefesto`) | [imagenes/hefesto.png](../imagenes/hefesto.png) | — | Sin constancia | — | [C] |
 | Heimdall (`heimdall`) | [imagenes/heimdall.jpg](../imagenes/heimdall.jpg) | — | Sin constancia | — | [C] |
-| Hel (`hel`) | [imagenes/hel.png](../imagenes/hel.png) | — | Sin constancia | — | [C] |
-| Helena (`helena`) | [imagenes/helena.jpg](../imagenes/helena.jpg) | — | Sin constancia | — | [C] |
+| Hel (`hel`) | [imagenes/hel.jpg](../imagenes/hel.jpg) | — | Rehecha en diciembre de 2026; se aprueba al mergear el PR #75. Mitad color piel y mitad azul oscuro (Gylfaginning 34); almas al fondo y brillo: interpretación artística | — | [PR #75](https://github.com/willyesposito/JuegoMitosFeli/pull/75) |
+| Helena (`helena`) | [imagenes/helena.jpg](../imagenes/helena.jpg) | — | Rehecha en diciembre de 2026; se aprueba al mergear el PR #75. En las murallas de Troya (Ilíada 3), con la flota griega; bordados de barcos: interpretación artística | — | [PR #75](https://github.com/willyesposito/JuegoMitosFeli/pull/75) |
 | Helios (`helios`) | [imagenes/helios.png](../imagenes/helios.png) | — | Sin constancia | — | [C] |
-| Hera (`hera`) | [imagenes/hera.jpg](../imagenes/hera.jpg) | — | Sin constancia | — | [C] |
+| Hera (`hera`) | [imagenes/hera.jpg](../imagenes/hera.jpg) | — | Integrada el 2026-12-21 con OK de Willy, que quiere volver a revisarla. Pavo real, en un jardín | — | Archivo `26_hera_TESEO_20261107T1720.png` de Drive |
 | Heracles (`heracles`) | [imagenes/heracles.jpg](../imagenes/heracles.jpg) | — | Sin constancia | — | [C] |
 | Hermes (`hermes`) | [imagenes/hermes.jpg](../imagenes/hermes.jpg) | — | Sin constancia | — | [C] |
 | Hestia (`hestia`) | [imagenes/hestia.png](../imagenes/hestia.png) | — | Sin constancia | — | [C] |
@@ -110,19 +114,19 @@ Todas las imágenes de la columna «Imagen integrada» están integradas. La col
 | Nausícaa (`nausicaa`) | [imagenes/nausicaa.png](../imagenes/nausicaa.png) | — | Sin constancia | — | [C] |
 | Nike (`nike`) | [imagenes/nike.png](../imagenes/nike.png) | — | Sin constancia | — | [C] |
 | Njörd (`njord`) | [imagenes/njord.png](../imagenes/njord.png) | — | Sin constancia | — | [C] |
-| Odín (`odin`) | [imagenes/odin.jpg](../imagenes/odin.jpg) | — | Sin constancia | — | [C] |
+| Odín (`odin`) | [imagenes/odin.jpg](../imagenes/odin.jpg) | — | Integrada el 2026-12-21 con OK de Willy, que quiere volver a revisarla. Lanza, dos cuervos y nieve | — | Archivo `20_odin_TESEO_20261107T1720.png` de Drive |
 | Odiseo (`odiseo`) | [imagenes/odiseo.png](../imagenes/odiseo.png) | — | Sin constancia | — | [C] |
 | Orfeo (`orfeo`) | [imagenes/orfeo.png](../imagenes/orfeo.png) | — | Sin constancia | — | [C] |
 | Orión (`orion`) | [imagenes/orion.png](../imagenes/orion.png) | — | Sin constancia | — | [C] |
 | Pan (`pan`) | [imagenes/pan.png](../imagenes/pan.png) | — | Sin constancia | — | [C] |
 | Pandora (`pandora`) | [imagenes/pandora.jpg](../imagenes/pandora.jpg) | — | Sin constancia | — | [C] |
-| Paris (`paris`) | [imagenes/paris.png](../imagenes/paris.png) | — | Sin constancia | — | [C] |
+| Paris (`paris`) | [imagenes/paris.jpg](../imagenes/paris.jpg) | — | Rehecha en diciembre de 2026; se aprueba al mergear el PR #75. Juicio de las tres diosas, con sus aves; siluetas de luz: interpretación artística | — | [PR #75](https://github.com/willyesposito/JuegoMitosFeli/pull/75) |
 | Pegaso (`pegaso`) | [imagenes/pegaso.png](../imagenes/pegaso.png) | — | Sin constancia | — | [C] |
 | Penélope (`penelope`) | [imagenes/penelope.jpg](../imagenes/penelope.jpg) | — | Sin constancia | — | [C] |
 | Pentesilea (`pentesilea`) | [imagenes/pentesilea.png](../imagenes/pentesilea.png) | — | Sin constancia | — | [C] |
 | Perséfone (`persefone`) | [imagenes/persefone.jpg](../imagenes/persefone.jpg) | — | Sin constancia | — | [C] |
 | Perseo (`perseo`) | [imagenes/perseo.jpg](../imagenes/perseo.jpg) | — | Sin constancia | — | [C] |
-| Poseidón (`poseidon`) | [imagenes/poseidon.png](../imagenes/poseidon.png) | — | Sin constancia | — | [C] |
+| Poseidón (`poseidon`) | [imagenes/poseidon.jpg](../imagenes/poseidon.jpg) | — | Integrada el 2026-12-21 con OK de Willy, que quiere volver a revisarla. Tridente que levanta el mar | — | Archivo `27_poseidon_TESEO_20261107T1720.png` de Drive |
 | Prometeo (`prometeo`) | [imagenes/prometeo.png](../imagenes/prometeo.png) | — | Sin constancia | — | [C] |
 | Psique (`psique`) | [imagenes/psique.jpg](../imagenes/psique.jpg) | — | Sin constancia | — | [C] |
 | Quirón (`quiron`) | [imagenes/quiron.png](../imagenes/quiron.png) | — | Sin constancia | — | [C] |
@@ -135,14 +139,14 @@ Todas las imágenes de la columna «Imagen integrada» están integradas. La col
 | Teseo (`teseo`) | [imagenes/teseo.jpg](../imagenes/teseo.jpg) | — | Mención histórica; sin acta individual | — | [H] |
 | Thor (`thor`) | [imagenes/thor.png](../imagenes/thor.png) | — | Sin constancia | — | [C] |
 | Tyr (`tyr`) | [imagenes/tyr.png](../imagenes/tyr.png) | — | Sin constancia | — | [C] |
-| Zeus (`zeus`) | [imagenes/zeus.jpg](../imagenes/zeus.jpg) | — | Aprobada histórica; revisar estilo vigente | 2026-09-04 (sin hora/zona en fuente) | [Z] |
+| Zeus (`zeus`) | [imagenes/zeus.jpg](../imagenes/zeus.jpg) | — | Integrada el 2026-12-21 con OK de Willy, que quiere volver a revisarla. Rayo en la mano y cielo de tormenta | — | Archivo `25_zeus_TESEO_20261107T1720.png` de Drive |
 
 ## Propuestas pendientes: qué queda por decidir
 
 | Personaje | Fecha de la propuesta | Pendiente documentado |
 |---|---|---|
 | Andrómeda | 2026-11-05 | Aprobar rostro humano, liberación y fuerza fantástica; la evocación celeste no acredita exactitud de Cetus. |
-| Casiopea | 2026-11-05 | Aprobar W de cinco estrellas aisladas, rostro, tono de piel y madurez. No se localizó otra versión humana mencionada fuera de este registro. |
+| Casiopea | Resuelta en diciembre de 2026 | Se integró la versión aprobada en Drive, con la W de cinco estrellas. |
 | Eneas | 2026-11-05 | Aprobar rostro, resistencia y equipo de viaje; los detalles de equipo son diseño artístico autorizado. |
 | Frigg | 2026-11-04; conservada el 2026-11-05 | Aprobar la variante de tejido grueso y porte regio. La copia `referencia.png` es el mismo blob que `reconstrucciones_2026-11-04/frigg/propuesta.png`; no es otra generación. |
 | Selene | 2026-11-05 | Aprobar acabado, vestido y carro; perspectiva del eje y recorte de estola siguen observados. |

@@ -701,7 +701,7 @@ async function cargarCatalogosDestino() {
     } catch (e) { return null; }
   };
   const [cielo, ordena, mapa] = await Promise.all([
-    leerCielo(), leer("mitos_ordena.json"), leer("viajes.json"), cargarParesEspejo()
+    leerCielo(), leer("data/mitos_ordena.json"), leer("data/viajes.json"), cargarParesEspejo()
   ]);
   catalogosDestino = { cielo, ordena, mapa };
   return catalogosDestino;
@@ -795,6 +795,15 @@ function vibrar(patron) {
 }
 
 /* ---------- Utilidades genéricas ---------- */
+
+/* Espera `ms`. Un toque en la pantalla la corta: ninguna animación obliga a esperar. */
+function pausaConToque(ms) {
+  return new Promise(listo => {
+    const fin = () => { clearTimeout(reloj); removeEventListener("pointerdown", fin); listo(); };
+    const reloj = setTimeout(fin, ms);
+    addEventListener("pointerdown", fin);
+  });
+}
 
 function normalizar(texto) {
   return texto.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");

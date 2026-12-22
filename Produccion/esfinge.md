@@ -44,7 +44,7 @@ Es la acción de la ficha y no se cambia. Si la acción no se puede representar 
 
 ## 4. Silueta y composición
 
-- **Firma de silueta:** Cabeza humana alta + pecho y patas de león en reposo; no sumar alas si no están autorizadas.
+- **Firma de silueta:** Cabeza humana alta + pecho y patas de león en reposo + alas de ave plegadas.
 - **Composición:** Camino bloqueado queda visible y el cuerpo leonino debe leerse completo; aire alrededor del rostro humano.
 - **Densidad visual:** alta (matriz: 8 de 10).
 
@@ -102,7 +102,7 @@ Ejes numéricos que ya los separan: contorno superior 5 contra 10, angulosidad f
 **Por qué se controla este par:** figura femenina fantástica detenida y mirada no dirigida al espectador.
 **Filtro numérico:** distancia ponderada 1.570; morfología o lectura distinta: control semántico/compositivo, no colisión anatómica. No sustituye la comparación textual.
 
-- **Separador de silueta:** Esfinge: cabeza humana alta + pecho y patas de león en reposo; no sumar alas si no están autorizadas. Cuerpo: figura híbrida adulta; cuerpo de león robusto y presencia majestuosa. Frente a Medusa: cabello de serpientes como firma total, con cabezas orientadas en direcciones variadas para evitar casco simétrico. Cuerpo: adulta madura; contextura media. Conservar este contraste anatómico/corporal además del atributo; no resolverlo sólo por color u objeto.
+- **Separador de silueta:** Esfinge: cabeza humana alta + pecho y patas de león en reposo + alas de ave plegadas. Cuerpo: figura híbrida adulta; cuerpo de león robusto y presencia majestuosa. Frente a Medusa: cabello de serpientes como firma total, con cabezas orientadas en direcciones variadas para evitar casco simétrico. Cuerpo: adulta madura; contextura media. Conservar este contraste anatómico/corporal además del atributo; no resolverlo sólo por color u objeto.
 - **Separador de pose:** Esfinge: mira con curiosidad a quien responde; quietud de acertijo, no amenaza. Frente a Medusa: quietud controlada; nunca amenaza dirigida a cámara. No sustituir la acción del objetivo por la del comparador.
 - **Separador de composición:** Esfinge: camino bloqueado queda visible y el cuerpo leonino debe leerse completo; aire alrededor del rostro humano. Frente a Medusa: piedras en fondo como pista y aire alrededor de las serpientes para que cada masa se lea; cero horror. Conservar la distribución y el espacio negativo del objetivo, no copiar los del comparador.
 
@@ -121,7 +121,7 @@ Ejes numéricos que ya los separan: apertura corporal 3 contra 7, oscuridad 6 co
 **Por qué se controla este par:** rostro humano sobre cuerpo cuadrúpedo híbrido.
 **Filtro numérico:** distancia ponderada 0.944; misma morfología y lectura; riesgo numérico medio. No sustituye la comparación textual.
 
-- **Separador de silueta:** Esfinge: cabeza humana alta + pecho y patas de león en reposo; no sumar alas si no están autorizadas. Cuerpo: figura híbrida adulta; cuerpo de león robusto y presencia majestuosa. Frente a Quirón: cuerpo de centauro + arco o instrumento de enseñanza en diagonal + postura abierta de maestro. Cuerpo: parte humana de adulto mayor con torso atlético moderado; parte equina completa y estable. Conservar este contraste anatómico/corporal además del atributo; no resolverlo sólo por color u objeto.
+- **Separador de silueta:** Esfinge: cabeza humana alta + pecho y patas de león en reposo + alas de ave plegadas. Cuerpo: figura híbrida adulta; cuerpo de león robusto y presencia majestuosa. Frente a Quirón: cuerpo de centauro + arco o instrumento de enseñanza en diagonal + postura abierta de maestro. Cuerpo: parte humana de adulto mayor con torso atlético moderado; parte equina completa y estable. Conservar este contraste anatómico/corporal además del atributo; no resolverlo sólo por color u objeto.
 - **Separador de pose:** Esfinge: mira con curiosidad a quien responde; quietud de acertijo, no amenaza. Frente a Quirón: enseña o indica; no corre. No sustituir la acción del objetivo por la del comparador.
 - **Separador de composición:** Esfinge: camino bloqueado queda visible y el cuerpo leonino debe leerse completo; aire alrededor del rostro humano. Frente a Quirón: espacio negativo frente al gesto docente; cuerpo equino completo para que la hibridez no quede escondida. Conservar la distribución y el espacio negativo del objetivo, no copiar los del comparador.
 
@@ -140,7 +140,7 @@ Ejes numéricos que ya los separan: masa corporal 7 contra 10, anchura de hombro
 **Por qué se controla este par:** híbridos masivos detenidos.
 **Filtro numérico:** distancia ponderada 1.101; misma morfología y lectura; riesgo numérico bajo. No sustituye la comparación textual.
 
-- **Separador de silueta:** Esfinge: cabeza humana alta + pecho y patas de león en reposo; no sumar alas si no están autorizadas. Cuerpo: figura híbrida adulta; cuerpo de león robusto y presencia majestuosa. Frente a Minotauro: cuernos largos + hombros enormes + postura ligeramente encorvada sobre anatomía toro-humano. Cuerpo: adulto híbrido; torso humanoide muy ancho y pesado, con piernas taurinas terminadas en pezuñas. Sin piernas ni pies humanos. Conservar este contraste anatómico/corporal además del atributo; no resolverlo sólo por color u objeto.
+- **Separador de silueta:** Esfinge: cabeza humana alta + pecho y patas de león en reposo + alas de ave plegadas. Cuerpo: figura híbrida adulta; cuerpo de león robusto y presencia majestuosa. Frente a Minotauro: cuernos largos + hombros enormes + postura ligeramente encorvada sobre anatomía toro-humano. Cuerpo: adulto híbrido; torso humanoide muy ancho y pesado, con piernas taurinas terminadas en pezuñas. Sin piernas ni pies humanos. Conservar este contraste anatómico/corporal además del atributo; no resolverlo sólo por color u objeto.
 - **Separador de pose:** Esfinge: mira con curiosidad a quien responde; quietud de acertijo, no amenaza. Frente a Minotauro: observa o decide camino; no carga hacia cámara. No sustituir la acción del objetivo por la del comparador.
 - **Separador de composición:** Esfinge: camino bloqueado queda visible y el cuerpo leonino debe leerse completo; aire alrededor del rostro humano. Frente a Minotauro: transición anatómica completa en imagen maestra; laberinto subordinado y aire alrededor de ambos cuernos. Conservar la distribución y el espacio negativo del objetivo, no copiar los del comparador.
 

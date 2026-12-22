@@ -147,7 +147,7 @@ conservan los pendientes indicados; no se resuelven por defecto. El generador le
       "vestimenta": "Base funcional lisa subordinada al vocabulario fenicio autorizado y al manto/púrpura de Tiro; no introducir estética de emperatriz romana."
     },
     "pan": {
-      "notas": "Aplicar la regla humana a las partes humanas descritas; no agregar patas de cabra ni cambiar la anatomía autorizada."
+      "notas": "Aplicar la regla humana a las partes humanas descritas; las patas de cabra van sin calzado, con pezuñas."
     },
     "medusa": {
       "notas": "Aplicar la regla humana a las partes humanas descritas; no agregar cuerpo de serpiente ni cambiar la anatomía autorizada."
@@ -1026,7 +1026,7 @@ caduceo, sin petaso y sin lira, teniendo los tres disponibles.
 - **Identificador principal:** anatomía toro-humano.
 - **Pistas secundarias autorizadas:** laberinto.
 - **Avatar circular:** cabeza completa + ambos cuernos + tramo reconocible de laberinto.
-- **Riesgos de parecido:** Pan. Evitar sumar rasgos caprinos no autorizados a Pan y mantener al Minotauro inequívocamente taurino y masivo.
+- **Riesgos de parecido:** Pan. Los cuernos y las patas de Pan son de cabra, chicos; mantener al Minotauro inequívocamente taurino y masivo.
 
 ### Pandora
 - **Firma de silueta:** gran jarra a un lado + cuerpo inclinado hacia ella + tapa/gesto generando diagonal.
@@ -1170,7 +1170,7 @@ caduceo, sin petaso y sin lira, teniendo los tres disponibles.
 - **Riesgos de parecido:** Iris, Hermes y Narciso. Diferenciar por quietud, ausencia de objeto y sonido como forma gráfica principal.
 
 ### Eros
-- **Firma de silueta:** arco curvo + flecha diagonal + cuerpo ligero; alas sólo si ya están autorizadas por la implementación visual del personaje.
+- **Firma de silueta:** arco curvo + flecha diagonal + cuerpo ligero + alas doradas.
 - **Familia de encuadre:** figura humana.
 - **Densidad visual:** media.
 - **Edad aparente y contextura:** adulto joven de aspecto claramente juvenil pero no infantil; delgado.
@@ -1179,12 +1179,12 @@ caduceo, sin petaso y sin lira, teniendo los tres disponibles.
 - **Acción y pose:** apunta sin tensión bélica; gesto travieso-amable.
 - **Composición y espacio negativo:** dejar aire delante de la flecha; evitar que arco y cuerpo formen una masa cerrada.
 - **Identificador principal:** arco y flechas del amor.
-- **Pistas secundarias autorizadas:** alas sólo si ya están autorizadas; vínculo con Psique como contexto cuando corresponda.
+- **Pistas secundarias autorizadas:** alas doradas; vínculo con Psique como contexto cuando corresponda.
 - **Avatar circular:** rostro + arco/flecha inequívoca.
 - **Riesgos de parecido:** Artemisa y Psique. Diferenciar de Artemisa por escala corporal y energía juguetona; de Psique por arco protagonista.
 
 ### Esfinge
-- **Firma de silueta:** cabeza humana alta + pecho y patas de león en reposo; no sumar alas si no están autorizadas.
+- **Firma de silueta:** cabeza humana alta + pecho y patas de león en reposo + alas de ave plegadas.
 - **Familia de encuadre:** híbrido.
 - **Densidad visual:** alta.
 - **Edad aparente y contextura:** figura híbrida adulta; cuerpo de león robusto y presencia majestuosa.
@@ -1221,7 +1221,7 @@ caduceo, sin petaso y sin lira, teniendo los tres disponibles.
 - **Acción y pose:** conduce el carro, erguido y estable.
 - **Composición y espacio negativo:** sol grande detrás pero subordinado al rostro; aire delante del carro y ruedas completas cuando sean relevantes.
 - **Identificador principal:** carro del sol.
-- **Pistas secundarias autorizadas:** sol y líneas de movimiento.
+- **Pistas secundarias autorizadas:** caballos que tiran del carro, casco dorado con rayos, sol y líneas de movimiento.
 - **Avatar circular:** rostro + porción visible del sol ambiental autorizado en la composición, sin halo decorativo detrás de la cabeza + borde de carro/rienda si entra.
 - **Riesgos de parecido:** Apolo, Selene y Prometeo. Diferenciar por movimiento vehicular, luz cálida y escala solar.
 
@@ -1310,18 +1310,18 @@ caduceo, sin petaso y sin lira, teniendo los tres disponibles.
 - **Riesgos de parecido:** Iris y Fénix. Diferenciar de Iris por alas anatómicas y ausencia de arcoíris; del Fénix por anatomía humana.
 
 ### Pan
-- **Firma de silueta:** flauta de caña horizontal + cuerpo compacto + vegetación de bosque; no agregar patas, cuernos u otros rasgos anatómicos si la ficha visual no los autoriza expresamente.
+- **Firma de silueta:** flauta de caña horizontal + cuerpo compacto + vegetación de bosque + patas de cabra y dos cuernos cortos.
 - **Familia de encuadre:** figura humana / divinidad pastoral según la implementación autorizada.
 - **Densidad visual:** media.
 - **Edad aparente y contextura:** adulto maduro; bajo y compacto.
-- **Geometría general de rostro y cabello:** rostro ancho vivaz y cabello rizado abundante; cualquier rasgo no humano requiere autorización explícita del repo.
+- **Geometría general de rostro y cabello:** rostro ancho vivaz y cabello rizado abundante con dos cuernos cortos de cabra; torso y cara humanos.
 - **Dirección corporal:** lateral y baja.
 - **Acción y pose:** sentado o apoyado tocando la flauta.
 - **Composición y espacio negativo:** composición baja con bosque lateral; aire alrededor de las cañas para que el instrumento sea legible.
 - **Identificador principal:** flauta de caña.
 - **Pistas secundarias autorizadas:** pastores y bosque.
 - **Avatar circular:** rostro + varias cañas de la flauta.
-- **Riesgos de parecido:** Orfeo y Minotauro. Diferenciar por instrumento, cuerpo compacto y entorno rústico; no sumar anatomía caprina no autorizada.
+- **Riesgos de parecido:** Orfeo y Minotauro. Diferenciar por instrumento, cuerpo compacto y entorno rústico; la mitad cabra es de Pan y es chica y liviana, nunca taurina.
 
 ### Paris
 - **Firma de silueta:** manzana dorada separada de la mano + cuerpo girado entre dos direcciones, visualizando una elección.
@@ -1375,7 +1375,7 @@ caduceo, sin petaso y sin lira, teniendo los tres disponibles.
 - **Acción y pose:** conduce el carro con ritmo elegante y silencioso.
 - **Composición y espacio negativo:** carro lunar fantástico suspendido, creciente desplazado y telas horizontales; dos ruedas enteras en un mismo eje transversal y perspectiva coherente; aire delante del carro, luz fría localizada y espacio para las telas completas.
 - **Identificador principal:** carro de la luna.
-- **Pistas secundarias autorizadas:** creciente lunar, luz plateada que ilumina carro/manos/ropa y barandas curvas de motivo creciente como diseño; no agregar animales de tiro en esta variante.
+- **Pistas secundarias autorizadas:** creciente lunar, luz plateada que ilumina carro/manos/ropa y barandas curvas de motivo creciente como diseño; dos caballos de luz plateada tiran del carro (autorizados el 2026-12-22).
 - **Avatar circular:** rostro + creciente lunar plateado.
 - **Riesgos de parecido:** Artemisa y Helios. Diferenciar de Artemisa por carro; de Helios por luz fría y ritmo pausado.
 - **Vestimenta autorizada:** vestido de mangas amplias, estola al viento y bordados plateados pequeños en puños; diseño aprobado el 2026-11-04.

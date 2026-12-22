@@ -93,16 +93,16 @@ El fondo va con profundidad de campo real: menos nitidez y menos contraste que e
 
 **Contra Pan.**
 
-Silueta de Pan, para no repetirla: flauta de caña horizontal + cuerpo compacto + vegetación de bosque; no agregar patas, cuernos u otros rasgos anatómicos si la ficha visual no los autoriza expresamente.
+Silueta de Pan, para no repetirla: flauta de caña horizontal + cuerpo compacto + vegetación de bosque + patas de cabra y dos cuernos cortos.
 
 Pose de Pan, para no repetirla: sentado o apoyado tocando la flauta.
 
 Ejes numéricos que ya los separan: dependencia del identificador 1 contra 9, rareza anatómica 9 contra 1, masa corporal 10 contra 6, escala aparente 8 contra 4.
 
-**Por qué se controla este par:** riesgo taurino/caprino documentado; no introducir patas ni cuernos en Pan.
+**Por qué se controla este par:** riesgo taurino/caprino documentado; los cuernos y las patas de Pan son de cabra.
 **Filtro numérico:** distancia ponderada 3.408; morfología o lectura distinta: control semántico/compositivo, no colisión anatómica. No sustituye la comparación textual.
 
-- **Separador de silueta:** Minotauro: cuernos largos + hombros enormes + postura ligeramente encorvada sobre anatomía toro-humano. Cuerpo: adulto híbrido; torso humanoide muy ancho y pesado, con piernas taurinas terminadas en pezuñas. Sin piernas ni pies humanos. Frente a Pan: flauta de caña horizontal + cuerpo compacto + vegetación de bosque; no agregar patas, cuernos u otros rasgos anatómicos si la ficha visual no los autoriza expresamente. Cuerpo: adulto maduro; bajo y compacto. Conservar este contraste anatómico/corporal además del atributo; no resolverlo sólo por color u objeto.
+- **Separador de silueta:** Minotauro: cuernos largos + hombros enormes + postura ligeramente encorvada sobre anatomía toro-humano. Cuerpo: adulto híbrido; torso humanoide muy ancho y pesado, con piernas taurinas terminadas en pezuñas. Sin piernas ni pies humanos. Frente a Pan: flauta de caña horizontal + cuerpo compacto + vegetación de bosque + patas de cabra y dos cuernos cortos. Cuerpo: adulto maduro; bajo y compacto. Conservar este contraste anatómico/corporal además del atributo; no resolverlo sólo por color u objeto.
 - **Separador de pose:** Minotauro: observa o decide camino; no carga hacia cámara. Frente a Pan: sentado o apoyado tocando la flauta. No sustituir la acción del objetivo por la del comparador.
 - **Separador de composición:** Minotauro: transición anatómica completa en imagen maestra; laberinto subordinado y aire alrededor de ambos cuernos. Frente a Pan: composición baja con bosque lateral; aire alrededor de las cañas para que el instrumento sea legible. Conservar la distribución y el espacio negativo del objetivo, no copiar los del comparador.
 
@@ -146,7 +146,7 @@ Ejes numéricos que ya los separan: angulosidad facial 7 contra 5, contorno supe
 
 **Fuente de los separadores:** `Documentacion/anti_clonacion_lote_2026-09-28.json`, objetivo minotauro, comparación Cerbero; contrastes derivados del ADN y la matriz, sin nuevo diseño.
 
-Criterio de la ficha: Pan. Evitar sumar rasgos caprinos no autorizados a Pan y mantener al Minotauro inequívocamente taurino y masivo.
+Criterio de la ficha: Pan. Los cuernos y las patas de Pan son de cabra, chicos; mantener al Minotauro inequívocamente taurino y masivo.
 
 La diferencia no puede depender sólo del color, del fondo, del objeto sostenido, del peinado ni de una prenda. Matriz §4.1: el objeto no salva un clon.
 

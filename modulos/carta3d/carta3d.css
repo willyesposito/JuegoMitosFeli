@@ -1,0 +1,50 @@
+/* Escena de la carta en 3D (modulos/carta3d/carta3d.js). */
+.c3d { position: fixed; inset: 0; z-index: 500; background: #0b0716; color: #fbf6ea; overflow: hidden; outline: none; animation: c3d-entra .3s ease-out both; }
+.c3d[hidden], .c3d [hidden] { display: none; }
+@keyframes c3d-entra { from { opacity: 0; } }
+body.c3d-abierto { overflow: hidden; }
+.c3d-lienzo { position: absolute; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; }
+.c3d button { font: inherit; color: inherit; cursor: pointer; }
+.c3d button:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+.c3d-volver { position: absolute; z-index: 2; top: max(10px, env(safe-area-inset-top)); left: 14px; min-height: 44px; padding: 0 16px; border-radius: 12px; font: 700 .95rem "Cinzel", serif !important; background: #0b0716a6; border: 1px solid #fbf6ea33; }
+.c3d-panel { position: absolute; left: 0; right: 0; bottom: 0; padding: 0 14px max(14px, env(safe-area-inset-bottom)); display: flex; flex-direction: column; gap: 10px; align-items: center; transition: opacity .35s, transform .5s; pointer-events: none; }
+.c3d-panel > * { width: 100%; max-width: 560px; }
+.c3d-panel.c3d-fuera { opacity: 0; transform: translateY(24px); visibility: hidden; transition: opacity .3s, transform .4s, visibility 0s .4s; }
+.c3d-pistas { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 5px; text-align: center; text-wrap: balance; text-shadow: 0 1px 6px #000, 0 0 2px #000; }
+.c3d-pistas li { font-size: 1.12rem; line-height: 1.34; color: #fff; animation: c3d-cae .6s cubic-bezier(.2, .9, .3, 1.2) both; }
+@keyframes c3d-cae { from { opacity: 0; transform: translateY(-26px) scale(1.06); filter: blur(5px); } }
+.c3d-nombres { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; pointer-events: auto; }
+.c3d-nombres button { min-height: 48px; padding: 0 18px; border-radius: 24px; font: 700 1rem "Cinzel", serif; background: #1c1232d9; border: 1px solid #f3cf7a80; transition: opacity .4s, transform .15s; }
+.c3d-nombres button:active { transform: scale(.95); }
+.c3d-nombres button:disabled { opacity: .32; text-decoration: line-through; border-color: #fff3; cursor: default; }
+.c3d-ayuda { margin: 0; text-align: center; font-size: 1rem; color: #e6def0; text-shadow: 0 1px 6px #000; }
+.c3d-fin { position: absolute; left: 0; right: 0; bottom: 0; padding: 0 14px max(18px, env(safe-area-inset-bottom)); display: flex; flex-direction: column; align-items: center; gap: 10px; opacity: 0; visibility: hidden; transition: opacity .5s; }
+.c3d-fin.c3d-ve { opacity: 1; visibility: visible; }
+.c3d-fin p { margin: 0; text-align: center; text-wrap: balance; text-shadow: 0 1px 10px #000, 0 0 2px #000; }
+.c3d-texto { font-size: 1.12rem; line-height: 1.4; white-space: pre-line; }
+.c3d-texto:empty { display: none; }
+.c3d-sello { font: 800 1.35rem/1.2 "Cinzel", serif; }
+.c3d-ve .c3d-sello { animation: c3d-sello .55s cubic-bezier(.2, 1.5, .4, 1) both; }
+@keyframes c3d-sello { from { opacity: 0; transform: scale(2.1) rotate(-7deg); } }
+.c3d-sello [class^="c3d-m-"] { display: inline-block; padding: 7px 20px; border-radius: 20px; font-size: 1.05rem; color: #1d1430; text-shadow: none; }
+.c3d-m-oro { background: #f3cf7a; }
+.c3d-m-plata { background: linear-gradient(100deg, #fff, #b9c4da); }
+.c3d-m-arco { background: linear-gradient(90deg, #ff8b98, #ffbf7a, #ffe48f, #97efb9, #8fd8ff, #a7b2ff, #dcaaff); }
+.c3d-acciones { display: flex; gap: 8px; flex-wrap: wrap; justify-content: center; }
+.c3d-acciones button { min-height: 48px; padding: 0 20px; border-radius: 24px; font: 700 .95rem "Cinzel", serif; background: #0b0716b0; border: 1px solid #fbf6ea40; }
+.c3d-acciones .c3d-principal { background: #f3cf7a; color: #23160a; border-color: #f3cf7a; }
+/* los avisos del juego se leen por encima de la escena; el botón de volver queda libre */
+body.c3d-abierto .toast-aparicion { z-index: 999; }
+@media (max-height: 720px) { .c3d-pistas li { font-size: 1rem; } }
+@media (min-aspect-ratio: 11/10) {
+  .c3d-panel { left: 52%; top: 64px; justify-content: center; padding-right: 28px; }
+  .c3d-pistas { text-align: left; } .c3d-pistas li { font-size: 1.2rem; }
+  .c3d-nombres { justify-content: flex-start; } .c3d-ayuda { text-align: left; }
+  .c3d-fin { left: 56%; top: 64px; justify-content: center; }
+}
+/* celular acostado */
+@media (min-aspect-ratio: 11/10) and (max-height: 480px) {
+  .c3d-panel { left: 47%; top: 8px; gap: 8px; padding-bottom: max(8px, env(safe-area-inset-bottom)); }
+  .c3d-pistas li { font-size: 1rem; } .c3d-nombres { gap: 6px; } .c3d-nombres button { min-height: 44px; padding: 0 14px; }
+}
+@media (prefers-reduced-motion: reduce) { .c3d, .c3d * { animation: none !important; transition: none !important; } }
