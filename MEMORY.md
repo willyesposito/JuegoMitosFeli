@@ -23,9 +23,9 @@
 * **Separación de herramientas:**
   * Claude Chat: arquitectura, contenido, canon, decisiones estructurales. **Ahí no se escribe código.**
   * Claude Code: ejecución autónoma contra el repo. Commitear y pushear al cierre de cada sesión.
-  * Claude Design: trabajo visual y UI, con handoff a Code vía GitHub.
+  * Desde el 2026-12-21 todo se genera en Claude, incluido lo visual (animaciones, efectos, pantallas). La excepción son las ilustraciones de personajes, que se producen aparte.
 * **Flujo:** diseño en Chat → push a GitHub → Code clona limpio y ejecuta → commitea y mergea → Chat lee el estado desde GitHub.
-* **Estrategia de modelos:** Opus en Chat para arquitectura y canon. Sonnet 5 esfuerzo estándar como default de Code. Esfuerzo alto solo para prompts de complejidad alta puntual. Evitar Fable 5 en este proyecto.
+* **Estrategia de modelos:** Opus en Chat para arquitectura y canon. Sonnet 5 esfuerzo estándar como default de Code. Esfuerzo alto solo para prompts de complejidad alta puntual. Los trabajos visuales van en Opus 5.6 (2026-12-21). Evitar Fable 5 en este proyecto.
 
 ---
 
@@ -103,6 +103,11 @@
 * [2026-09] **La contaminación de cultura pop es la falla más frecuente y la más difícil de ver desde adentro.** Casos confirmados: Thor de Marvel, Loki de Marvel, Sif como Rapunzel de *Enredados*, una valquiria como Merida de *Valiente*. Por eso la investigación de los 85 incluye un campo específico de contaminación pop: hay que nombrar la obra concreta a evitar por personaje, no confiar en una prohibición genérica.
 * [2026-09] **Un historial de fallas que el proceso de producción no lee no previene nada.** Las 30 imágenes que no son Zeus se generaron afuera, en chats de GPT, con el prompt maestro, que no tenía blacklist ni gate posterior. La skill nunca gobernó ninguna. Prueba: la imagen 
 * [2026-12] **Se permiten librerías cuando mejoran lo visual.** Reemplaza la regla de no usar ninguna. Condición: el archivo se guarda dentro del repo y entra en la precarga de `sw.js`, porque el juego tiene que seguir andando sin conexión.
+* [2026-12] **El juego apunta a calidad visual de videojuego.** Luces, humo, brillos y movimiento pulido. Las animaciones hechas con emojis y giros planos se sintieron de otra época. La dirección completa está en `Documentacion/direccion_visual_juego.md` y manda sobre lo visual del juego.
+* [2026-12] **Una sola apertura para todas las cartas y una sola conversión.** Sin entradas especiales por dorado: cuesta sostenerlas y no hacen falta. Lo que cambia es la luz, el marco y la ilustración.
+* [2026-12] **Las pistas son el desafío del modo Fácil.** La carta suelta un dato cada pocos segundos y se contesta cuando se quiere. La gracia es ir adivinando y hacerse ilusiones, no correr contra un reloj: nunca hay cuenta regresiva.
+* [2026-12] **El arcoíris pide historia completa y leída.** Antes saltaba al leer los capítulos ganados hasta el momento, y una carta a medio descubrir ya mostraba el premio máximo.
+* [2026-12] **Una pregunta nunca nombra la respuesta que está tapada.** Casi todas las del guardián decían el nombre del personaje de la carta que protegían. Vale para cualquier pista, pregunta o etiqueta que se muestre antes de revelar una carta.
 
 ## Corrección vigente — 2026-11-04
 
