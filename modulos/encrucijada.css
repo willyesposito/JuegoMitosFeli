@@ -1,0 +1,77 @@
+/* La Encrucijada: solo lo propio del módulo. Lo demás está en tema.css.
+   El cruce de caminos lo dibuja modulos/carta3d/encrucijada.js. */
+
+:root { --luz: #ffb765; --tinte: 24, 15, 54; }
+
+.cruce { position: relative; z-index: 2; flex: 1; min-height: 0; display: flex; flex-direction: column; transition: opacity .3s; }
+.viajando .cruce, .viajando .deslizador { opacity: 0; pointer-events: none; }
+
+.deslizador { transition: opacity .3s; }
+
+/* El planteo: qué pasa y qué hace falta */
+.cruce-planteo { flex: none; margin: 4px 14px 0; padding: 13px 18px 14px; text-align: center; }
+.cruce-planteo h2 { margin-bottom: 4px; font: 800 1.2rem/1.2 var(--inscripcion); color: var(--oro); text-wrap: balance; }
+.cruce-planteo p { font: 400 1.1875rem/1.36 var(--lectura); color: var(--marfil); text-wrap: pretty; }
+
+/* El hueco por donde se ve el cruce */
+.cruce-paso { position: relative; flex: 1; min-height: 130px; display: grid; place-items: center; }
+.cruce-eco { width: calc(100% - 40px); max-width: 480px; padding: 14px 18px; text-align: center; animation: tema-llega .36s cubic-bezier(.2, 1.1, .4, 1); }
+.cruce-eco p { font: 400 1.1875rem/1.36 var(--lectura); text-wrap: pretty; }
+.cruce-pista { margin-top: 8px; padding-top: 8px; border-top: 1px solid rgba(255, 216, 103, .3); color: var(--oro-claro); }
+.cruce-pista .icono-ui { color: var(--oro); }
+
+/* Las cartas para elegir: retratos con su nombre grabado abajo */
+.cruce-mano { flex: none; display: flex; flex-wrap: wrap; justify-content: center; gap: 9px; padding: 0 14px; }
+.cruce-carta {
+  position: relative; flex: 0 0 calc((100% - 18px) / 3); height: 88px; overflow: hidden; isolation: isolate; border: 2px solid transparent; border-radius: 13px; corner-shape: scoop;
+  background: var(--noche-1) padding-box, linear-gradient(145deg, #d9b36a, #7d5420 40%, #caa055 60%, #6a4417) border-box; box-shadow: 0 4px 12px rgba(0, 0, 0, .5);
+  transition: translate .22s cubic-bezier(.2, 1.4, .4, 1), scale .14s, filter .3s, box-shadow .2s; animation: carta-llega .45s calc(var(--i) * 45ms) cubic-bezier(.2, 1.1, .4, 1) backwards;
+}
+@keyframes carta-llega { from { opacity: 0; transform: translateY(34px) rotate(3deg); } }
+.cruce-carta img { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; object-position: 50% 12%; }
+.cruce-carta::before { content: ""; position: absolute; inset: 40% 0 0; z-index: -1; background: linear-gradient(180deg, transparent, rgba(11, 7, 32, .78) 55%, rgba(11, 7, 32, .95)); }
+.cruce-carta span { position: absolute; left: 4px; right: 4px; bottom: 6px; font: 700 1rem/1.05 var(--inscripcion); color: var(--marfil); text-shadow: 0 1px 3px #000; text-align: center; }
+.cruce-carta:active { scale: .96; }
+.cruce-carta.elegida { translate: 0 -6px; border-color: transparent; background: var(--noche-1) padding-box, var(--metal) border-box; box-shadow: 0 0 0 1.5px var(--oro-claro), 0 8px 26px rgba(255, 190, 90, .55); }
+.cruce-carta.elegida span { color: var(--oro); }
+.cruce-carta.fallida { filter: saturate(.15) brightness(.55); cursor: default; }
+.cruce-mano[data-cartas="7"] .cruce-carta, .cruce-mano[data-cartas="8"] .cruce-carta, .cruce-mano[data-cartas="9"] .cruce-carta { height: 72px; }
+
+.cruce-accion { flex: none; display: grid; justify-items: center; gap: 5px; padding: 9px 14px 4px; }
+.cruce-quien { min-height: 1.3em; text-align: center; font: 500 1.0625rem/1.25 var(--voz); color: var(--marfil-suave); text-shadow: 0 1px 3px var(--noche-0), 0 0 10px var(--noche-0); text-wrap: balance; }
+.cruce-quien:empty { display: none; }
+#cruce-mandar { min-width: min(300px, 78vw); }
+
+.cruce-numero { font: 800 1rem/1 var(--inscripcion); letter-spacing: -.5px; }
+
+.hoja .relato, .hoja .porque p { white-space: pre-line; }
+.cruce-exito { margin: 4px 0 6px; font: italic 400 1.1875rem/1.3 var(--lectura); color: var(--marfil); text-wrap: balance; }
+/* en el ensayo la carta todavía no tiene este capítulo para ir a verlo */
+.en-ensayo .hoja-pie .boton--oro { display: none; }
+
+/* Sin 3D: la carta se achica por el camino pintado */
+.con-lienzo .cruce-viajera { display: none; }
+.cruce-viajera { position: fixed; left: 50%; top: 46%; z-index: 5; width: 180px; margin: -120px 0 0 -90px; border-radius: 12px; border: 3px solid var(--oro); box-shadow: 0 0 40px rgba(255, 190, 90, .6); }
+.viajando .cruce:has(.cruce-viajera:not(.oculto)) { opacity: 1; }
+.viajando .cruce:has(.cruce-viajera:not(.oculto)) > :not(.cruce-paso) { opacity: 0; }
+.cruce-viajera.llega { animation: viaja-llega 2.1s ease-in-out both; }
+.cruce-viajera.vuelve { animation: viaja-vuelve 2.1s ease-in-out both; }
+@keyframes viaja-llega { 0% { transform: translateY(260px) scale(.7); opacity: 0; } 25% { transform: none; opacity: 1; } 70% { transform: translateY(-40px) scale(.16); filter: none; } 80% { transform: translateY(-40px) scale(.2); filter: brightness(3); } 100% { transform: scale(1.1); filter: none; } }
+@keyframes viaja-vuelve { 0% { transform: translateY(260px) scale(.7); opacity: 0; } 25% { transform: none; opacity: 1; } 65% { transform: translateY(-40px) scale(.16); opacity: .5; } 100% { transform: rotate(-352deg); opacity: 1; } }
+
+/* Pantallas apaisadas: el planteo de un lado y las cartas del otro */
+@media (orientation: landscape) and (max-height: 620px) {
+  .pantalla { max-width: 1100px; }
+  .cruce { display: grid; grid-template: "planteo mano" auto "paso mano" 1fr "paso accion" auto / 1fr 1fr; }
+  .cruce-planteo { grid-area: planteo; }
+  .cruce-paso { grid-area: paso; min-height: 0; }
+  .cruce-mano { grid-area: mano; align-content: start; overflow-y: auto; padding-top: 6px; }
+  .cruce-carta, .cruce-mano[data-cartas] .cruce-carta { height: 66px; }
+  .cruce-accion { grid-area: accion; }
+  .cruce-planteo p, .cruce-eco p { font-size: 1.0625rem; }
+}
+@media (max-height: 740px) and (orientation: portrait) {
+  .cruce-carta { height: 74px; }
+  .cruce-planteo p { font-size: 1.125rem; line-height: 1.3; }
+  .cruce-paso { min-height: 96px; }
+}
