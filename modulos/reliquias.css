@@ -9,6 +9,20 @@
 .reliquia-escena[data-estado="velada"] { touch-action: auto; cursor: default; }
 .con-lienzo #reliquia-imagen { visibility: hidden; }
 
+/* Las luces que se acompañan con los dedos. El aro es más grande que la yema, así se
+   sigue viendo con el dedo encima. */
+.gesto { position: absolute; left: 50%; top: 50%; width: 0; height: 0; z-index: 1; pointer-events: none; }
+.gesto svg { position: absolute; overflow: visible; width: 1px; height: 1px; fill: none; stroke: #ffe9b8; stroke-width: 3; stroke-linecap: round; stroke-dasharray: 1 11; opacity: .6; }
+.gesto svg polyline + polyline { stroke: #9fe6ff; }
+.luz { --c: 255, 207, 110; position: absolute; left: -46px; top: -46px; width: 92px; height: 92px; border-radius: 50%; border: 3px solid rgba(var(--c), .75); background: radial-gradient(circle, #fff 0 9%, rgba(var(--c), .95) 16%, rgba(var(--c), .28) 42%, transparent 70%); box-shadow: 0 0 0 2px rgba(11, 7, 32, .55), 0 0 22px rgba(var(--c), .5); }
+.luz--2 { --c: 120, 214, 255; }
+.luz::before { content: ""; position: absolute; inset: -3px; border-radius: 50%; border: 3px solid rgba(var(--c), .9); animation: luz-llama 1.7s ease-out infinite; }
+.luz::after { content: ""; position: absolute; inset: -9px; border-radius: 50%; background: conic-gradient(#fff calc(var(--lleno, 0) * 360deg), transparent 0); mask: radial-gradient(farthest-side, transparent calc(100% - 6px), #000 calc(100% - 5px)); }
+.luz.puesta { border-color: #fff; box-shadow: 0 0 0 2px rgba(11, 7, 32, .55), 0 0 34px 8px rgba(var(--c), .8); }
+.luz.puesta::before { animation: none; opacity: 0; }
+@keyframes luz-llama { from { transform: scale(1); opacity: .9; } to { transform: scale(1.45); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .luz::before { animation: none; } }
+
 /* Sin 3D: la misma reliquia, quieta */
 #reliquia-imagen { position: absolute; inset: 0; margin: auto; max-width: 92%; max-height: 96%; pointer-events: none; transition: filter .5s; filter: drop-shadow(0 14px 22px rgba(0, 0, 0, .6)) drop-shadow(0 0 26px rgba(255, 200, 100, .35)); }
 [data-estado="piedra"] > #reliquia-imagen { transition-duration: .12s; filter: grayscale(calc(1 - var(--limpio, 0))) brightness(calc(.55 + var(--limpio, 0) * .45)) contrast(.8) drop-shadow(0 14px 22px rgba(0, 0, 0, .6)); }

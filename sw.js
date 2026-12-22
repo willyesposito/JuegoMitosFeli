@@ -1,7 +1,7 @@
 /* Service worker: deja el juego disponible offline una vez cargado.
    Al cambiar cualquier archivo, subir la versión para que se actualice la caché. */
 
-const VERSION = "feli-mitos-v3.22.14";
+const VERSION = "feli-mitos-v3.23.0";
 const ARCHIVOS = [
   "./",
   "index.html",
@@ -51,6 +51,7 @@ const ARCHIVOS = [
   "data/encrucijadas.json",
   "reliquias.html",
   "modulos/reliquias.css",
+  "modulos/reliquias-gestos.js",
   "modulos/reliquias.js",
   "data/reliquias.json",
   "modulos/carta3d/encrucijada.js",
