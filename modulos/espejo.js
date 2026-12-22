@@ -16,8 +16,12 @@
    que se ve en el tablero aparea. Un personaje cuyo reflejo todavía no fue
    descubierto no entra: mostrarlo lo volvía intocable en la práctica y
    convertía el tablero en prueba y error (corrección de Willy, septiembre
-   2026). Paleta propia: plata y azul de espejo, distinta de la noche del
-   Cielo, el verde del Mapa y el ámbar de Ordená. */
+   2026).
+
+   Lo que se ve: Grecia arriba y el norte abajo, con el agua en el medio
+   (modulos/carta3d/mundos.js). El par encontrado baja en 3D y se enfrenta
+   sobre el agua; al nombrar la idea, los dos mundos se unen. Sin 3D, el
+   mismo juego anda con las miniaturas y una ceremonia simple. */
 
 const LADO_MITOLOGIA = { griego: "griega", nordico: "nordica" };
 
@@ -26,13 +30,37 @@ let catalogo = [];        // pares publicados y con ambos personajes descubierto
 let ordenG = [];           // orden fijo de la columna griega para esta apertura
 let ordenN = [];           // ídem columna nórdica
 let idx = 0;               // par en ceremonia / hoja
-let fase = "apareando";    // apareando | categoria | ceremonia | capitulo
-let tokenSecuencia = 0;
+let fase = "apareando";    // apareando | categoria | elegida | ceremonia | capitulo
 let selG = null;           // id griego elegido
 let selN = null;           // id nórdico elegido
 let parError = null;       // [g, n] con feedback de error momentáneo
 let parEnCurso = null;     // par recién apareado, en paso de categoría o ceremonia
 let opcionesCategoria = [];
+
+/* El agua en 3D. Queda en null si el dispositivo no puede. */
+let mundos = null;
+let enEscena = false; // las dos cartas del par están en 3D sobre el agua
+const mundosListos = import("./carta3d/mundos.js")
+  .then(m => m.abrirMundos(document.getElementById("espejo-lienzo")))
+  .then(m => {
+    mundos = m;
+    m.zona(zonaDeLasCartas);
+    m.alCortarse(() => { mundos = null; enEscena = false; document.body.classList.remove("con-agua"); render(); });
+    document.body.classList.add("con-agua");
+  })
+  .catch(() => {});
+
+/* Dónde van las cartas (centro y alto en píxeles) según lo que haya en pantalla. */
+function zonaDeLasCartas() {
+  const W = innerWidth, H = innerHeight, ancho = W > H, entran = W * (ancho ? .5 : .88) / 4.3 * 2.8;
+  if (fase === "apareando") {
+    const r = document.getElementById("espejo-agua").getBoundingClientRect();
+    return [.5, r.height ? (r.top + r.height / 2) / H : .5, 300];
+  }
+  const abajo = document.getElementById(fase === "capitulo" ? "espejo-hoja" : "espejo-categoria");
+  const libre = ancho ? H : H - (abajo.offsetHeight || H * .36), alto = Math.max(110, Math.min(entran, (libre - 74) * (fase === "capitulo" ? .92 : .74)));
+  return [ancho ? .27 : .5, (62 + (libre - 62) * (fase === "capitulo" ? .5 : .44)) / H, alto];
+}
 
 function estadoEspejo() {
   if (!estado.espejo || !Array.isArray(estado.espejo.completados)) estado.espejo = { completados: [] };
@@ -91,8 +119,8 @@ function capituloDe(personajeId, capituloId) {
 
 /* ---------- Interacción: apareo ---------- */
 
-function tocar(lado, id) {
-  if (fase !== "apareando") return;
+function tocar(lado, id, boton) {
+  if (fase !== "apareando" || parError) return;
 
   // Un personaje ya apareado navega a su carta (no se vuelve a jugar).
   if (idHecho(lado, id)) {
@@ -103,9 +131,29 @@ function tocar(lado, id) {
   if (lado === "griego") selG = (selG === id ? null : id);
   else selN = (selN === id ? null : id);
   sonar("estrella", 0);
+  const elegido = lado === "griego" ? selG : selN;
+  if (mundos && boton) {
+    const r = boton.getBoundingClientRect();
+    if (elegido) mundos.toca(r.left + r.width / 2, lado === "griego" ? 0 : 1);
+    else mundos.suelta(lado === "griego" ? 0 : 1);
+  }
+  if (elegido) archivos3D(id).forEach(ruta => { new Image().src = ruta; });
 
   if (selG && selN) evaluar();
   else render();
+}
+
+const archivos3D = id => [porId(id).imagen, `imagenes/carta3d/${id}-fondo.webp`, `imagenes/carta3d/${id}-capas.webp`];
+
+/* Baja las dos cartas sobre el agua. Si falta un archivo, sigue sin 3D. */
+async function enfrentar(par) {
+  if (!mundos) return;
+  try {
+    await mundos.enfrenta(porId(par.griego), porId(par.nordico));
+    if (parEnCurso !== par) { mundos.vacia(); return; }
+    enEscena = true;
+  } catch (e) { enEscena = false; }
+  render();
 }
 
 function evaluar() {
@@ -114,6 +162,7 @@ function evaluar() {
     sonar("correcto");
     idx = catalogo.indexOf(par);
     parEnCurso = par;
+    const enfrentadas = enfrentar(par);
     // Con menos de 3 pares publicados no hay dos distractores honestos:
     // el paso de categoría se saltea y se sella directo (handoff §Cambio 4).
     if (publicadosTodos.length >= 3) {
@@ -121,12 +170,13 @@ function evaluar() {
       prepararCategoria(par);
       render();
     } else {
-      ceremonia(par);
+      enfrentadas.then(() => ceremonia(par));
     }
   } else {
     // Errar no castiga: pista suave y las cartas vuelven a su lugar.
     sonar("dosNotas");
     parError = [selG, selN];
+    if (mundos) mundos.choca();
     vibrar([20]);
     render();
     setTimeout(() => {
@@ -148,13 +198,15 @@ function prepararCategoria(par) {
 }
 
 function elegirCategoria(opcion, boton) {
+  if (fase !== "categoria") return;
   if (opcion === parEnCurso.nombre) {
     boton.classList.add("bien");
+    fase = "elegida"; // un segundo toque ya no hace nada
     setTimeout(() => ceremonia(parEnCurso), 450);
   } else {
     boton.classList.add("mal");
     document.getElementById("espejo-cat-aviso").textContent =
-      "Casi. Mirá bien qué hacen los dos y probá otra vez.";
+      "Casi. Mirá bien a los dos y probá otra vez.";
     sonar("dosNotas");
     vibrar([20]);
   }
@@ -164,8 +216,9 @@ function renderCategoria() {
   const cont = document.getElementById("espejo-categoria");
   if (fase !== "categoria" || !parEnCurso) { cont.classList.add("oculto"); return; }
 
-  document.getElementById("espejo-cat-par").textContent =
-    `🪞 ${nombre(parEnCurso.griego)} ⟷ ${nombre(parEnCurso.nordico)}`;
+  // sin 3D, el par se ve con sus miniaturas
+  document.getElementById("espejo-cat-par").innerHTML = mundos ? "" :
+    [parEnCurso.griego, parEnCurso.nordico].map(id => `<figure>${miniatura(id)}<figcaption>${nombre(id)}</figcaption></figure>`).join("");
 
   const opcionesEl = document.getElementById("espejo-cat-opciones");
   opcionesEl.innerHTML = "";
@@ -183,20 +236,31 @@ function renderCategoria() {
 
 /* ---------- Ceremonia y sellado ---------- */
 
-function ceremonia(par) {
+async function ceremonia(par) {
+  // se guarda apenas acierta: si cierra el juego en plena animación, ya es suyo
+  completar(par);
   fase = "ceremonia";
   render();
-  vibrar([30, 50, 30]);
-  const token = ++tokenSecuencia;
-  setTimeout(() => { if (token === tokenSecuencia) sonar("fanfarria"); }, 250);
-  setTimeout(() => {
-    if (token !== tokenSecuencia) return;
-    sonar("sello");
-    fase = "capitulo";
-    completar(par);
-    selG = null; selN = null;
-    render();
-  }, 1900);
+  if (mundos && enEscena) {
+    sonar("carga");
+    await mundos.funde(() => { mostrarIdea(par); sonar("impacto"); sonar("fanfarria"); vibrar([30, 50, 30]); });
+  } else {
+    vibrar([30, 50, 30]);
+    sonar("fanfarria");
+    mostrarIdea(par);
+  }
+  await new Promise(listo => setTimeout(listo, 1300));
+  document.getElementById("espejo-idea").classList.add("oculto");
+  sonar("sello");
+  fase = "capitulo";
+  selG = null; selN = null;
+  render();
+}
+
+function mostrarIdea(par) {
+  const el = document.getElementById("espejo-idea");
+  el.textContent = par.nombre;
+  el.classList.remove("oculto");
 }
 
 function completar(par) {
@@ -209,9 +273,10 @@ function completar(par) {
 }
 
 function cerrarHoja() {
-  tokenSecuencia++;
   fase = "apareando";
   parEnCurso = null;
+  enEscena = false;
+  if (mundos) mundos.vacia();
   render();
 }
 
@@ -219,19 +284,24 @@ function cerrarHoja() {
 
 function textoInstruccion() {
   if (fase === "categoria") return "";
-  if (fase === "ceremonia") return "¡Los dos mundos se reflejan! 🪞";
+  if (fase === "ceremonia") return "¡Los dos mundos se reflejan!";
   if (fase === "capitulo") return "";
   const restan = catalogo.filter(par => !hecho(par)).length;
   if (restan === 0) return "Encontraste todos los reflejos ✓";
-  if (selG && !selN) return `Elegiste a ${nombre(selG)} — ¿quién es su reflejo en el norte?`;
-  if (selN && !selG) return `Elegiste a ${nombre(selN)} — ¿quién es su reflejo en Grecia?`;
-  return "Tocá un héroe de cada lado que cuenten la misma idea";
+  if (selG && !selN) return `¿Quién refleja a ${nombre(selG)} en el norte?`;
+  if (selN && !selG) return `¿Quién refleja a ${nombre(selN)} en Grecia?`;
+  return "Tocá uno de cada mundo con la misma idea";
 }
 
-/* ---------- Columnas ---------- */
+/* ---------- Las dos filas ---------- */
+
+/* La ilustración chica; si no está, el ícono de siempre. */
+function miniatura(id) {
+  const p = porId(id);
+  return `<span class="espejo-carta-imagen">${svgIcono(p ? p.icono : "")}${p && p.imagen ? `<img src="imagenes/mini/${id}.jpg" alt="" draggable="false" onerror="this.remove()">` : ""}</span>`;
+}
 
 function tarjetaPersonaje(lado, id) {
-  const p = porId(id);
   const seleccionado = (lado === "griego" ? selG : selN) === id;
   const completo = idHecho(lado, id);
   const conError = parError && parError.includes(id);
@@ -243,21 +313,16 @@ function tarjetaPersonaje(lado, id) {
     + (conError ? " error" : "");
   boton.setAttribute("aria-pressed", String(seleccionado));
   boton.setAttribute("aria-label", `${nombre(id)}${completo ? " (ya reflejado)" : ""}`);
-  boton.innerHTML = `
-    <span class="espejo-carta-icono">${svgIcono(p ? p.icono : "")}</span>
-    <span class="espejo-carta-nombre">${nombre(id)}</span>
-    ${completo ? '<span class="espejo-carta-check">🪞</span>' : ""}`;
-  boton.addEventListener("click", () => tocar(lado, id));
+  boton.innerHTML = `${miniatura(id)}<span class="espejo-carta-nombre">${nombre(id)}</span>`;
+  boton.addEventListener("click", () => tocar(lado, id, boton));
   return boton;
 }
 
 function renderColumnas() {
   const colG = document.getElementById("espejo-col-griego");
   const colN = document.getElementById("espejo-col-nordico");
-  colG.innerHTML = "";
-  colN.innerHTML = "";
-  ordenG.forEach(id => colG.appendChild(tarjetaPersonaje("griego", id)));
-  ordenN.forEach(id => colN.appendChild(tarjetaPersonaje("nordico", id)));
+  colG.replaceChildren(...ordenG.map(id => tarjetaPersonaje("griego", id)));
+  colN.replaceChildren(...ordenN.map(id => tarjetaPersonaje("nordico", id)));
 }
 
 /* ---------- Hoja de capítulo revelado ----------
@@ -294,7 +359,7 @@ function renderHoja() {
   hoja.innerHTML = `
     <div class="espejo-hoja-agarre"></div>
     <div class="espejo-hoja-encabezado">
-      <span class="espejo-hoja-badge">🪞 ${nombre(par.griego)} ⟷ ${nombre(par.nordico)}</span>
+      <span class="espejo-hoja-badge">${nombre(par.griego)} y ${nombre(par.nordico)}</span>
       <span class="espejo-hoja-modulo">Encendido en Espejo de los Mundos</span>
     </div>
     <div class="espejo-hoja-cuerpo">
@@ -302,7 +367,7 @@ function renderHoja() {
       ${bloqueCapituloHoja(par.nordico, par.capituloNordico)}
     </div>
     <div class="espejo-hoja-porque">
-      <strong>🪞 ${par.nombre}</strong>
+      <strong>${par.nombre}</strong>
       <p>${par.porque}</p>
     </div>
     <div class="espejo-hoja-botones">
@@ -320,11 +385,13 @@ function renderHoja() {
 function render() {
   const restan = catalogo.filter(par => !hecho(par)).length;
   document.getElementById("espejo-contador").textContent =
-    `${catalogo.length - restan} de ${catalogo.length} 🪞`;
+    `${catalogo.length - restan} de ${catalogo.length}`;
   document.getElementById("espejo-instruccion").textContent = textoInstruccion();
   renderColumnas();
   renderCategoria();
   renderHoja();
+  document.body.dataset.fase = fase;
+  if (mundos) mundos.zona(zonaDeLasCartas);
 }
 
 /* ---------- Arranque ---------- */

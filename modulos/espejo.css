@@ -27,15 +27,13 @@ button { font-family: inherit; cursor: pointer; }
 
 .espejo-pantalla {
   position: relative;
-  max-width: 430px;
-  margin: 0 auto;
   height: 100dvh;
-  min-height: 640px;
   overflow: hidden;
   display: flex;
   flex-direction: column;
-  background: radial-gradient(circle at 50% 18%, #1b2c44 0%, #121d2e 55%, #0b1119 100%);
 }
+/* sin el agua en 3D, los dos cielos quietos */
+body:not(.con-agua) .espejo-pantalla { background: linear-gradient(180deg, #2b1720 0%, #6b3a22 44%, #14304a 56%, #0b1119 100%); }
 
 /* ---------- Encabezado ---------- */
 .espejo-header {
@@ -81,7 +79,7 @@ button { font-family: inherit; cursor: pointer; }
   color: #bfe0ff;
 }
 
-.espejo-subtitulo { font-size: 11px; color: rgba(238, 244, 251, .6); }
+.espejo-subtitulo { display: none; }
 
 .espejo-contador {
   flex: none;
@@ -96,93 +94,99 @@ button { font-family: inherit; cursor: pointer; }
 
 .espejo-instruccion {
   text-align: center;
-  font-size: 13px;
-  color: rgba(238, 244, 251, .82);
-  padding: 4px 20px 10px;
+  font-size: 16px;
+  color: #fff;
+  text-shadow: 0 1px 6px #000;
+  padding: 2px 16px 8px;
   min-height: 20px;
 }
 
-/* ---------- Tablero de columnas ---------- */
+/* ---------- Tablero: Grecia arriba, el norte abajo, el agua en el medio ---------- */
+.espejo-lienzo { position: fixed; inset: 0; width: 100%; height: 100%; display: none; }
+.con-agua .espejo-lienzo { display: block; }
+
 .espejo-mundo {
+  --alto: clamp(84px, calc((100dvh - 330px) / 4), 150px); /* alto de cada carta chica */
   position: relative;
   z-index: 1;
   flex: 1;
-  display: flex;
-  align-items: flex-start;
-  gap: 6px;
-  padding: 4px 12px 20px;
-  overflow-y: auto;
-}
-
-.espejo-columna {
-  flex: 1;
+  min-height: 0;
   display: flex;
   flex-direction: column;
-  gap: 8px;
-  min-width: 0;
+  justify-content: center;
+  transition: opacity .35s;
 }
+body:not([data-fase="apareando"]) .espejo-mundo { opacity: 0; pointer-events: none; }
 
-.espejo-divisor {
-  flex: none;
-  align-self: stretch;
-  width: 2px;
-  border-radius: 2px;
-  background: linear-gradient(180deg, transparent, rgba(191, 224, 255, .55), rgba(191, 224, 255, .55), transparent);
-  box-shadow: 0 0 10px rgba(150, 200, 255, .35);
+.espejo-lado {
+  font: 700 16px/1 "Cinzel", serif;
+  letter-spacing: 1px;
+  text-align: center;
+  text-shadow: 0 1px 6px #000;
+  margin-bottom: 7px;
 }
+.espejo-lado--griego { color: #ffd98f; }
+.espejo-lado--nordico { color: #bfe6ff; }
+.espejo-agua { flex: 0 1 34px; min-height: 12px; }
+
+.espejo-fila {
+  display: grid;
+  grid-auto-flow: column;
+  grid-template-rows: repeat(2, auto);
+  grid-auto-columns: calc(var(--alto) * .75);
+  justify-content: safe center;
+  gap: 8px;
+  padding: 11px 14px 6px;
+  margin-top: -8px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  overscroll-behavior-x: contain;
+}
+.espejo-fila::-webkit-scrollbar { display: none; }
 
 .espejo-carta {
   display: flex;
-  align-items: center;
-  gap: 9px;
-  width: 100%;
-  padding: 8px 10px;
-  border: 1.5px solid rgba(160, 200, 240, .22);
-  border-radius: 14px;
-  background: rgba(20, 34, 52, .72);
-  color: #eef4fb;
-  text-align: left;
-  transition: transform .12s ease, border-color .15s ease, background .15s ease, box-shadow .15s ease;
+  flex-direction: column;
+  gap: 3px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: #fff;
+  transition: transform .25s cubic-bezier(.2, .9, .3, 1.3), opacity .3s;
 }
-
-.espejo-carta-icono {
-  flex: none;
-  width: 38px;
-  height: 38px;
+.espejo-carta-imagen {
+  position: relative;
   display: block;
+  width: 100%;
+  height: var(--alto);
+  border-radius: 9px;
+  overflow: hidden;
+  background: #16273c;
+  border: 2px solid var(--metal);
+  box-shadow: 0 0 0 1px #0008, 0 5px 14px #0009;
+  transition: box-shadow .25s, border-color .25s;
 }
-.espejo-carta-icono svg { width: 100%; height: 100%; display: block; }
+.espejo-carta-imagen img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.espejo-carta-imagen svg { position: absolute; inset: 18%; width: 64%; height: 64%; }
+#espejo-col-griego, .espejo-cat-par figure:first-child { --metal: #c98f4e; --luz: #ffb648; }
+#espejo-col-nordico, .espejo-cat-par figure:last-child { --metal: #8fb4d6; --luz: #7fd0ff; }
 
 .espejo-carta-nombre {
-  flex: 1;
-  min-width: 0;
-  font-size: 13px;
+  font-size: 15px;
   font-weight: 700;
-  line-height: 1.15;
-  overflow-wrap: anywhere;
+  line-height: 1.2;
+  text-align: center;
+  white-space: nowrap;
+  text-shadow: 0 1px 5px #000, 0 0 2px #000;
 }
 
-.espejo-carta-check { flex: none; font-size: 14px; }
-
-.espejo-carta.seleccionada {
-  border-color: #bfe0ff;
-  background: rgba(60, 110, 160, .5);
-  box-shadow: 0 0 0 2px rgba(191, 224, 255, .35), 0 4px 16px rgba(120, 180, 240, .3);
-  transform: translateY(-1px);
-}
-
-.espejo-carta.hecha {
-  border-color: rgba(150, 210, 255, .5);
-  background: rgba(30, 52, 78, .55);
-  opacity: .82;
-}
-.espejo-carta.hecha .espejo-carta-nombre { color: #bfe0ff; }
-
-.espejo-carta.error {
-  border-color: #e6a15b;
-  background: rgba(120, 70, 30, .4);
-  animation: espejo-temblor .4s ease;
-}
+.espejo-carta:active { transform: scale(.95); }
+.espejo-carta.seleccionada { transform: translateY(-5px) scale(1.05); z-index: 1; }
+.espejo-carta.seleccionada .espejo-carta-imagen { border-color: #fff; box-shadow: 0 0 0 2px var(--luz), 0 0 24px 5px var(--luz); }
+.espejo-carta.hecha { opacity: .5; }
+.espejo-carta.hecha .espejo-carta-imagen { border-color: #f3cf7a; }
+.espejo-carta.error .espejo-carta-imagen { border-color: #e6a15b; }
+.espejo-carta.error { animation: espejo-temblor .4s ease; }
 
 @keyframes espejo-temblor {
   0%, 100% { transform: translateX(0); }
@@ -193,74 +197,59 @@ button { font-family: inherit; cursor: pointer; }
 }
 
 /* ---------- Paso de categoría (nombrar la idea antes de sellar) ----------
-   Pantalla completa a propósito: nombrar la idea compartida es la tarea
-   central del apareo, no un premio posterior (handoff "subir la exigencia",
-   §Cambio 4). Errar acá no cierra el paso ni pierde el par. */
+   Las dos cartas quedan arriba, enfrentadas sobre el agua. Errar acá no
+   cierra el paso ni pierde el par. */
 .espejo-categoria {
   position: absolute;
-  inset: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
   z-index: 8;
-  background: rgba(7, 12, 20, .92);
-  backdrop-filter: blur(3px);
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  padding: 24px 20px;
-  gap: 10px;
+  padding: 26px 18px max(20px, env(safe-area-inset-bottom));
+  background: linear-gradient(180deg, transparent, #070c14d9 24%);
+  animation: espejo-subir .45s cubic-bezier(.2, .8, .3, 1);
 }
-
-.espejo-cat-par {
-  text-align: center;
-  font-family: "Cinzel", serif;
-  font-weight: 700;
-  font-size: 15px;
-  color: #bfe0ff;
-  margin-bottom: 2px;
-}
+.espejo-cat-par { display: flex; justify-content: center; gap: 18px; }
+.espejo-cat-par figure { --alto: 190px; width: 142px; text-align: center; font: 700 17px "Cinzel", serif; }
+.espejo-cat-par:not(:empty) { margin-bottom: 16px; }
+.espejo-cat-par figcaption { margin-top: 6px; }
 
 .espejo-cat-pregunta {
   text-align: center;
-  font-size: 13.5px;
-  color: rgba(238, 244, 251, .85);
-  margin-bottom: 8px;
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 12px;
+  text-shadow: 0 1px 6px #000;
 }
-
-.espejo-cat-opciones {
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-}
-
+.espejo-cat-opciones { display: flex; flex-direction: column; gap: 9px; }
 .espejo-cat-opcion {
-  padding: 13px 14px;
-  border: 1.5px solid rgba(160, 200, 240, .25);
-  border-radius: 14px;
-  background: rgba(20, 34, 52, .85);
-  color: #eef4fb;
-  font-size: 14px;
-  font-weight: 600;
-  text-align: left;
+  min-height: 50px;
+  padding: 10px 16px;
+  border: 1.5px solid #bfe0ff66;
+  border-radius: 25px;
+  background: #101d2fe0;
+  color: #fff;
+  font: 700 17px "Cinzel", serif;
   transition: border-color .15s ease, background .15s ease;
 }
+.espejo-cat-opcion.mal { border-color: #e6a15b; background: #4a3019e0; animation: espejo-temblor .4s ease; }
+.espejo-cat-opcion.bien { border-color: #f3cf7a; background: #f3cf7a; color: #23160a; }
+.espejo-cat-aviso { text-align: center; font-size: 16px; min-height: 22px; margin-top: 8px; color: #ffe0b8; }
 
-.espejo-cat-opcion.mal {
-  border-color: #e6a15b;
-  background: rgba(120, 70, 30, .4);
-  animation: espejo-temblor .4s ease;
-}
-
-.espejo-cat-opcion.bien {
-  border-color: #9be6a1;
-  background: rgba(30, 90, 50, .5);
-}
-
-.espejo-cat-aviso {
+/* la idea que comparten, grande, cuando los dos mundos se unen */
+.espejo-idea {
+  position: absolute;
+  left: 16px;
+  right: 16px;
+  bottom: 17%;
+  z-index: 9;
   text-align: center;
-  font-size: 12.5px;
-  color: rgba(238, 244, 251, .65);
-  min-height: 18px;
-  margin-top: 2px;
+  text-wrap: balance;
+  font: 700 clamp(28px, 8.4vw, 44px)/1.15 "Cinzel", serif;
+  text-shadow: 0 0 22px #ffcf7a, 0 0 46px #7fd0ff, 0 2px 4px #000;
+  animation: espejo-idea .6s cubic-bezier(.2, 1.5, .4, 1) both;
 }
+@keyframes espejo-idea { from { opacity: 0; transform: scale(1.8); } }
 
 /* ---------- Estado vacío / empañado ---------- */
 .espejo-vacio {
@@ -279,7 +268,7 @@ button { font-family: inherit; cursor: pointer; }
   right: 0;
   bottom: 0;
   z-index: 5;
-  max-height: 88%;
+  max-height: 66%;
   overflow-y: auto;
   padding: 8px 18px calc(22px + env(safe-area-inset-bottom));
   background: linear-gradient(180deg, #16273c 0%, #0e1b2b 100%);
@@ -314,11 +303,11 @@ button { font-family: inherit; cursor: pointer; }
 .espejo-hoja-badge {
   font-family: "Cinzel", serif;
   font-weight: 700;
-  font-size: 15px;
+  font-size: 19px;
   color: #bfe0ff;
 }
 
-.espejo-hoja-modulo { font-size: 11px; color: rgba(238, 244, 251, .55); }
+.espejo-hoja-modulo { display: none; color: rgba(238, 244, 251, .55); }
 
 .espejo-hoja-cuerpo {
   display: flex;
@@ -337,14 +326,14 @@ button { font-family: inherit; cursor: pointer; }
   display: flex;
   align-items: center;
   gap: 8px;
-  font-size: 14px;
+  font-size: 16px;
   margin-bottom: 5px;
   color: #dceeff;
 }
 .espejo-hoja-cap-icono { width: 26px; height: 26px; flex: none; }
 .espejo-hoja-cap-icono svg { width: 100%; height: 100%; display: block; }
 
-.espejo-hoja-cap-texto { font-size: 13.5px; line-height: 1.5; color: #eef4fb; }
+.espejo-hoja-cap-texto { font-size: 16px; line-height: 1.5; color: #eef4fb; }
 .espejo-hoja-cap-borrador { color: rgba(238, 244, 251, .68); font-style: italic; }
 
 .espejo-hoja-porque {
@@ -354,8 +343,8 @@ button { font-family: inherit; cursor: pointer; }
   border-radius: 0 12px 12px 0;
   padding: 10px 13px;
 }
-.espejo-hoja-porque strong { display: block; font-size: 13px; color: #bfe0ff; margin-bottom: 3px; }
-.espejo-hoja-porque p { font-size: 13px; line-height: 1.5; color: rgba(238, 244, 251, .92); }
+.espejo-hoja-porque strong { display: block; font-size: 17px; color: #bfe0ff; margin-bottom: 3px; }
+.espejo-hoja-porque p { font-size: 16px; line-height: 1.5; color: rgba(238, 244, 251, .92); }
 
 .espejo-hoja-botones {
   display: flex;
@@ -368,7 +357,7 @@ button { font-family: inherit; cursor: pointer; }
   flex: 1 1 40%;
   text-align: center;
   text-decoration: none;
-  font-size: 13px;
+  font-size: 16px;
   font-weight: 700;
   color: #0b1119;
   background: linear-gradient(180deg, #cfe8ff, #9cc7f0);
@@ -380,7 +369,7 @@ button { font-family: inherit; cursor: pointer; }
 .espejo-boton-secundario {
   flex: 1 1 100%;
   text-align: center;
-  font-size: 13px;
+  font-size: 16px;
   font-weight: 700;
   color: #dceeff;
   background: rgba(255, 255, 255, .08);
@@ -389,17 +378,12 @@ button { font-family: inherit; cursor: pointer; }
   padding: 11px 12px;
 }
 
-/* ---------- Presentación en pantalla grande ----------
-   En celular ocupa toda la pantalla; en compu/tablet se muestra como una
-   tarjeta grande centrada en vez de una columna angosta tamaño teléfono. */
-@media (min-width: 760px) {
-  body { display: flex; align-items: center; justify-content: center; padding: 24px; }
-  .espejo-pantalla {
-    width: 100%;
-    max-width: 720px;
-    height: min(calc(100dvh - 48px), 880px);
-    min-height: 0;
-    border-radius: 28px;
-    box-shadow: 0 24px 70px rgba(0, 0, 0, .55);
-  }
+/* ---------- Pantallas anchas: las cartas a la izquierda, el texto a la derecha ---------- */
+@media (min-aspect-ratio: 1/1) {
+  .espejo-mundo { --alto: clamp(74px, calc((100dvh - 210px) / 2.3), 170px); }
+  .espejo-fila { grid-template-rows: auto; }
+  .con-agua .espejo-categoria { left: 54%; top: 0; display: flex; flex-direction: column; justify-content: center; background: linear-gradient(90deg, transparent, #070c14d9 24%); }
+  .espejo-hoja { left: 54%; max-height: 100%; top: 0; border-radius: 22px 0 0 22px; }
 }
+
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }

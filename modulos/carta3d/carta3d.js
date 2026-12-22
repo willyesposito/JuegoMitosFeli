@@ -5,7 +5,8 @@
    con el 3D o falta un archivo, rechaza la promesa antes de mostrar nada y el
    módulo que llamó usa su versión anterior.
    Reglas y límites: Documentacion/direccion_visual_juego.md. */
-import { Motor, G, textura } from './motor.js';
+import { Motor } from './motor.js';
+import { cargarComun, puede } from './base.js';
 import { Carta, suelta } from './carta.js';
 import Apertura from './apertura.js';
 import Convierte from './convierte.js';
@@ -18,11 +19,6 @@ const mezclar = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { cons
 let M, raiz, lienzo, $, ap, cv = {}, actual = null, carta = null, t = 0, antes = 0, corre = 0, cuadros = [], baja = null, juego = null;
 
 /* ---------- Preparación ---------- */
-
-let comun; const cargarComun = () => comun ??= Promise.all([
-  textura('imagenes/carta3d/comun/ruido.webp', { rep: true }), textura('imagenes/carta3d/comun/humo.jpg', { mips: false }),
-  document.fonts.load('800 40px Cinzel', 'Áé'), document.fonts.load('700 40px Cinzel', 'Áé'),
-]).then(r => { G.uN.value = r[0]; G.tHumo.value = r[1]; }).catch(e => { comun = null; throw e; });
 
 function armar() {
   if (M) return;
@@ -43,7 +39,7 @@ function armar() {
   addEventListener('resize', () => { if (juego) medir(); });
 }
 // el contexto se perdió: la próxima vez se arma todo de nuevo
-function reinicia() { cancelAnimationFrame(corre); raiz.remove(); document.body.classList.remove('c3d-abierto'); M = ap = actual = carta = comun = juego = null; cv = {}; }
+function reinicia() { cancelAnimationFrame(corre); raiz.remove(); document.body.classList.remove('c3d-abierto'); M = ap = actual = carta = juego = null; cv = {}; }
 
 const mueve = e => { const [x, y] = actual?.vista && actual.ev.abre > 1e8 ? actual.vista : [.5, .5]; M.puntero.x = (e.clientX / innerWidth - x) * 2; M.puntero.y = (y - e.clientY / innerHeight) * 2; };
 
@@ -67,11 +63,7 @@ function cierra(que) {
 
 /* ---------- Las tres entradas ---------- */
 
-let apto;
-export function puede() {
-  if (apto === undefined) try { const g = document.createElement('canvas').getContext('webgl2', { failIfMajorPerformanceCaveat: true }); apto = !!g; g?.getExtension('WEBGL_lose_context')?.loseContext(); } catch { apto = false; }
-  return apto;
-}
+export { puede };
 // deja listas las texturas comunes para que la primera carta abra enseguida
 export const calentar = () => cargarComun().catch(() => { });
 
