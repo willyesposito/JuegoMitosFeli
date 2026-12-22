@@ -22,6 +22,7 @@ La primera implementación aprobada es la carta en 3D, probada en dos páginas: 
 | Encontrar un par en Espejo de los Mundos | Las dos cartas bajan y quedan enfrentadas sobre el agua que separa Grecia del norte. Al nombrar la idea que comparten, se cierran como un libro, estallan y se abren unidas. | El agua está viva detrás del tablero. Un par equivocado solo la agita. |
 | Poner una escena en su lugar en Ordená el Mito | La ilustración del protagonista está detrás, apagada, y la pintura la recorre un poco más. | En Difícil solo cambia al confirmar, para no delatar qué escena quedó bien. |
 | Completar un mito en Ordená | La luz recorre las escenas en el orden de la historia, la ilustración estalla en color y el personaje se adelanta. | El nombre del capítulo aparece grande antes del texto. |
+| La portada | Cielo de noche sobre un mar de nubes, con una isla por módulo. El fondo acompaña la inclinación del celular. Al tocar una isla, la cámara vuela hacia ella y se abre el módulo. | Cada isla se enciende con el progreso real. Un haz de luz marca la próxima aventura. |
 
 **Orden de los marcos.** Bronce al descubrirla, plata u oro al completar la historia según su tier, arcoíris al completarla y leerla. Un personaje normal completo lleva su sello y pasa de bronce a arcoíris.
 
@@ -55,7 +56,8 @@ El modo Difícil del Oráculo conserva su desafío de comparación de cualidades
 - **Three.js** (dibuja en 3D) y **GSAP** (ordena los tiempos de cada movimiento). Van guardadas en `lib/`, sin internet y sin paso de armado.
 - El código de la carta vive en `modulos/carta3d/` y lo comparten todos los módulos. Antes de escribir un efecto nuevo, usar o ampliar los que ya están ahí.
 - Cada personaje suma dos archivos en `imagenes/carta3d/`: el fondo sin el personaje y las capas de recorte y profundidad. Salen de su ilustración con `herramientas/capas_carta3d.py`. **Si cambia la ilustración, hay que volver a generarlos.**
-- Un módulo con una escena siempre viva detrás de la pantalla usa `vivir()` de `base.js`: ya resuelve el ahorro de batería, la calidad que baja sola y el corte del 3D. Ejemplos: `mundos.js` (Espejo) y `cuadro.js` (Ordená).
+- Un módulo con una escena siempre viva detrás de la pantalla usa `vivir()` de `base.js`: ya resuelve el ahorro de batería, la calidad que baja sola y el corte del 3D. Ejemplos: `mundos.js` (Espejo), `cuadro.js` (Ordená) y `portada.js`.
+- Los lugares de la portada se construyen con formas simples (`formas.js`), sin imágenes ni modelos descargados. Un módulo nuevo suma su isla en `portada.js`. Una nave griega lleva casco largo, espolón y ojo en la proa, nunca escudos en la borda ni vela a rayas, que son vikingos.
 - Todo archivo nuevo entra en la precarga de `sw.js`, porque el juego tiene que andar sin conexión.
 
 ## 5. Límites que no se negocian
@@ -91,4 +93,5 @@ Todo se genera en Claude, salvo las **ilustraciones de los personajes**, que se 
 - Los mockups de `mockups visuales/` en lo que hace a animaciones y ceremonias. Quedan como historial.
 - El arcoíris con los capítulos ganados hasta el momento.
 - La pista única del modo Fácil.
+- La portada como constelación de íconos. Queda solo para el dispositivo que no puede con el 3D.
 - Los íconos en emoji de las escenas de Ordená el Mito. El campo `icono` sigue en los datos, pero no se muestra.

@@ -27,7 +27,7 @@ El roster vigente tiene **85 personajes** (66 griega, 16 nórdica, 3 romana — 
 
 | Módulo | Archivos principales | Datos | Función |
 |---|---|---|---|
-| **Hub** | `index.html`, `hub.css`, `hub.js` | `data/personajes.json`, `nucleo.js` | Portada, constelación de módulos, perfiles y opciones |
+| **Hub** | `index.html`, `hub.css`, `hub.js`, `modulos/carta3d/portada.js` | `data/personajes.json`, `nucleo.js` | Portada con una isla por módulo, perfiles y opciones |
 | **Colección** | `coleccion.html`, `estilos.css`, `app.js`, `modulos/carta3d/` | `data/personajes.json`, `data/datos_ola1.json`, `data/capitulos_dificil.json`, `data/preguntas_lectura.json`, `data/galeria_obras.json` | Galería por tier, carta de 3 caras (frente, dorso, capítulos), sets latentes y galería de obras |
 | **Oráculo** | `oraculo.html`, `modulos/oraculo.css`, `modulos/oraculo.js`, `modulos/carta3d/` | `data/personajes.json` | Descubrimiento de cartas (fácil y difícil; 85 capítulos base) |
 | **El Cielo de los Mitos** | `cielo.html`, `modulos/cielo.css`, `modulos/cielo.js`, `modulos/motor-trazado.js`, `modulos/carrusel.js` | `data/constelaciones.json` | 10 constelaciones que encienden capítulos `cielo:` |

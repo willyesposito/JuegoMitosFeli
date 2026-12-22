@@ -1,31 +1,28 @@
-/* Mundo de Mitos — hub shell (spec_funcional §0). Portada como constelación
-   (Handoff v13): los módulos son estrellas alrededor del Oráculo, leyendo el
-   progreso real de nucleo.js. El sistema de perfiles/dificultad (más abajo)
-   no cambia — el avatar del header solo lo abre. Agregar un módulo nuevo =
-   sumar una entrada a MODULOS + su arista en CONEXIONES (CLAUDE.md:
-   "arquitectura de hub modular"). */
+/* Mundo de Mitos — hub shell (spec_funcional §0). La portada es un cielo de
+   noche con una isla por módulo (modulos/carta3d/portada.js), y cada isla se
+   enciende con el progreso real de nucleo.js. Sin 3D, cada módulo es un ícono
+   en el mismo lugar. Agregar un módulo nuevo = sumar una entrada a MODULOS y
+   su isla en portada.js (CLAUDE.md: "arquitectura de hub modular"). */
 
+/* `alto` y `ancho`: dónde va cada isla con la pantalla parada o acostada.
+   [x desde el centro, y desde arriba, tamaño, distancia]; x, y y tamaño son
+   fracciones del espacio disponible. */
 const MODULOS = [
-  { id: "oraculo",   nombre: "El Oráculo",     icono: "oraculo",   href: "oraculo.html",   x: 50,   y: 22,   hub: true },
-  { id: "coleccion", nombre: "Héroes y Dioses", icono: "coleccion", href: "coleccion.html", x: 21.5, y: 41.2 },
-  { id: "cielo",     nombre: "El Cielo",       icono: "cielo",     href: "cielo.html",     x: 79,   y: 12.8 },
-  { id: "ordena",    nombre: "Ordená el Mito", icono: "ordena",    href: "ordena.html",    x: 68,   y: 68 },
-  { id: "mapa",      nombre: "El Mapa",        icono: "mapa",      href: "mapa.html",      x: 29.5, y: 78.4 },
-  { id: "espejo",    nombre: "El Espejo",      icono: "espejo",    href: "espejo.html",    x: 85,   y: 46.4 },
-];
-
-/* Aristas de la constelación (el Oráculo es el centro). true = línea punteada tenue. */
-const CONEXIONES = [
-  ["cielo", "oraculo"], ["oraculo", "coleccion"], ["coleccion", "mapa"],
-  ["oraculo", "ordena"], ["ordena", "espejo", true],
+  { id: "oraculo",   nombre: "El Oráculo",      icono: "oraculo",   href: "oraculo.html",   alto: [-.11, .335, .54, 15], ancho: [-.02, .60, .60, 13] },
+  { id: "coleccion", nombre: "Héroes y Dioses", icono: "coleccion", href: "coleccion.html", alto: [-.25, .625, .42, 14], ancho: [-.23, .52, .44, 14] },
+  { id: "cielo",     nombre: "El Cielo",        icono: "cielo",     href: "cielo.html",     alto: [.29, .185, .31, 19],  ancho: [.16, .44, .36, 17] },
+  { id: "ordena",    nombre: "Ordená el Mito",  icono: "ordena",    href: "ordena.html",    alto: [.25, .845, .38, 13],  ancho: [.395, .52, .40, 13] },
+  { id: "mapa",      nombre: "El Mapa",         icono: "mapa",      href: "mapa.html",      alto: [-.22, .870, .42, 12.5], ancho: [-.40, .66, .42, 12.5] },
+  { id: "espejo",    nombre: "El Espejo",       icono: "espejo",    href: "espejo.html",    alto: [.27, .555, .37, 15],  ancho: [.285, .68, .40, 15] },
 ];
 
 let nombresConstelaciones = {};
+let portada = null; // la escena 3D, o null si no hay
 
-function posDe(id) { const m = MODULOS.find(x => x.id === id); return { x: m.x, y: m.y }; }
-
+// progreso de un módulo: lo que se lee y cuánto se enciende su isla (0 si todavía
+// no hay nada para jugar, de .3 a 1 según lo que lleva hecho)
 function fraccion(hechos, total, vacio) {
-  return total ? `${hechos} / ${total}` : vacio;
+  return total ? { texto: `${hechos} / ${total}`, luz: .3 + .7 * hechos / total } : { texto: vacio, luz: 0 };
 }
 
 /* ---------- Progreso real por módulo. Mismo filtro que usaba el hub de
@@ -35,12 +32,12 @@ function fraccion(hechos, total, vacio) {
 
 async function progresoOraculo() {
   const faltan = personajes.filter(p => !estaDesbloqueada(p.id)).length;
-  return faltan ? `te faltan ${faltan} héroes` : "ya los descubriste a todos";
+  return { texto: faltan ? `te faltan ${faltan} héroes` : "ya están todos", luz: 1 - .7 * faltan / personajes.length };
 }
 
 async function progresoColeccion() {
   const tengo = personajes.filter(p => estaDesbloqueada(p.id)).length;
-  return `${tengo} / ${personajes.length}`;
+  return fraccion(tengo, personajes.length);
 }
 
 async function progresoCielo() {
@@ -50,7 +47,7 @@ async function progresoCielo() {
     const publicadas = todas.filter(c => c.estado === "publicado" && estaDesbloqueada(c.personajeId));
     const completadas = (estado.cielo?.completadas || []).filter(id => publicadas.some(c => c.id === id)).length;
     return fraccion(completadas, publicadas.length, "por abrir");
-  } catch (e) { return "por abrir"; }
+  } catch (e) { return fraccion(0, 0, "por abrir"); }
 }
 
 async function progresoMapa() {
@@ -59,7 +56,7 @@ async function progresoMapa() {
     const publicados = todos.filter(v => v.estado === "publicado" && estaDesbloqueada(v.personajeAsociado));
     const completados = (estado.mapa?.completados || []).filter(id => publicados.some(v => v.id === id)).length;
     return fraccion(completados, publicados.length, "por abrir");
-  } catch (e) { return "por abrir"; }
+  } catch (e) { return fraccion(0, 0, "por abrir"); }
 }
 
 async function progresoOrdena() {
@@ -68,18 +65,18 @@ async function progresoOrdena() {
     const publicados = todos.filter(m => m.estado === "publicado" && estaDesbloqueada(m.personaje));
     const completados = (estado.ordena?.completados || []).filter(id => publicados.some(m => m.id === id)).length;
     return fraccion(completados, publicados.length, "por abrir");
-  } catch (e) { return "por abrir"; }
+  } catch (e) { return fraccion(0, 0, "por abrir"); }
 }
 
 async function progresoEspejo() {
   try {
     const todos = await cargarParesEspejo();
-    if (!todos) return "por abrir";
-    if (!espejoAbierto()) return "empañado";
+    if (!todos) return fraccion(0, 0, "por abrir");
+    if (!espejoAbierto()) return fraccion(0, 0, "empañado");
     const disponibles = todos.filter(par => estaDesbloqueada(par.griego) && estaDesbloqueada(par.nordico));
     const completados = (estado.espejo?.completados || []).filter(id => disponibles.some(par => par.id === id)).length;
     return fraccion(completados, disponibles.length, "por abrir");
-  } catch (e) { return "por abrir"; }
+  } catch (e) { return fraccion(0, 0, "por abrir"); }
 }
 
 const PROGRESO_POR_MODULO = {
@@ -87,7 +84,7 @@ const PROGRESO_POR_MODULO = {
   mapa: progresoMapa, ordena: progresoOrdena, espejo: progresoEspejo,
 };
 
-/* ---------- Cielo de fondo: estrellas + niebla ---------- */
+/* ---------- Cielo de fondo cuando no hay 3D: estrellas + niebla ---------- */
 
 function construirCielo(n) {
   const cielo = document.getElementById("hub-cielo");
@@ -104,32 +101,78 @@ function construirCielo(n) {
 
 function renderHeader() {
   const n = personajes.filter(p => estaDesbloqueada(p.id)).length;
-  document.getElementById("hub-contador").textContent = `✧ ${n} de ${personajes.length} héroes descubiertos`;
+  document.getElementById("hub-contador").textContent = `${n} de ${personajes.length} héroes descubiertos`;
   document.getElementById("hub-avatar").textContent = (estado.nombre || "F").trim().charAt(0).toUpperCase() || "F";
 }
 
-/* ---------- Constelación de módulos ---------- */
+/* ---------- Las islas: un enlace por módulo, con su nombre y su progreso.
+   La isla en sí la dibuja la escena 3D detrás del enlace. ---------- */
 
-async function renderConstelacion() {
-  const cont = document.getElementById("hub-constelacion");
-  let svg = '<svg class="hub-lineas" preserveAspectRatio="none">';
-  for (const [a, b, tenue] of CONEXIONES) {
-    const p = posDe(a), q = posDe(b);
-    svg += `<line x1="${p.x}%" y1="${p.y}%" x2="${q.x}%" y2="${q.y}%"${tenue ? ' stroke-dasharray="3 4" class="hub-linea--tenue"' : ''} />`;
-  }
-  svg += "</svg>";
-
+async function renderLugares() {
   const progresos = await Promise.all(MODULOS.map(m => PROGRESO_POR_MODULO[m.id]()));
+  document.getElementById("hub-lugares").innerHTML = MODULOS.map((m, i) => `
+    <a class="hub-lugar" href="${m.href}" aria-label="${m.nombre}, ${progresos[i].texto}">
+      <span class="hub-lugar-icono">${iconoUI(m.icono)}</span>
+      <span class="hub-lugar-texto"><b>${m.nombre}</b><i>${progresos[i].texto}</i></span>
+    </a>`).join("");
+  ubicarLugares();
+  portada?.luces(progresos.map(p => p.luz));
+}
 
-  let html = svg;
-  MODULOS.forEach((m, i) => {
-    const prog = progresos[i];
-    const cls = "hub-astro" + (m.hub ? " hub-astro--oraculo" : "");
-    const delay = (Math.random() * 2).toFixed(2);
-    html += `<a class="${cls}" href="${m.href}" style="left:${m.x}%;top:${m.y}%;animation-delay:${delay}s" aria-label="${m.nombre}, ${prog}">${iconoUI(m.icono)}</a>`;
-    html += `<span class="hub-astro-label" style="left:${m.x}%;top:calc(${m.y}% + ${m.hub ? 42 : 32}px)" aria-hidden="true"><b>${m.nombre}</b><i>${prog}</i></span>`;
+// centro del piso de cada isla y su ancho, en píxeles de la pantalla
+function zonasDeLugares() {
+  const r = document.getElementById("hub-lugares").getBoundingClientRect();
+  const parada = r.width < r.height * 1.25;
+  const u = parada ? Math.min(r.width, r.height * .80) : r.width, t = parada ? Math.min(r.width, r.height * .64) : Math.min(r.height, r.width * .40);
+  return MODULOS.map(m => { const [x, y, tam, lejos] = parada ? m.alto : m.ancho; return { x: r.left + r.width / 2 + x * u, y: r.top + y * r.height, tam: tam * t, lejos }; });
+}
+
+function ubicarLugares() {
+  const r = document.getElementById("hub-lugares").getBoundingClientRect();
+  const enlaces = document.querySelectorAll(".hub-lugar");
+  zonasDeLugares().forEach((z, i) => {
+    if (!enlaces[i]) return;
+    enlaces[i].style.cssText = `--x:${(z.x - r.left).toFixed(1)}px;--y:${(z.y - r.top).toFixed(1)}px;--t:${z.tam.toFixed(1)}px`;
   });
-  cont.innerHTML = html;
+  portada?.zona(zonasDeLugares);
+}
+
+/* ---------- La escena 3D. Si el dispositivo no puede, quedan los íconos. ---------- */
+
+function sinPortada() {
+  portada = null;
+  document.body.classList.remove("con-portada", "hub-volando");
+  document.body.classList.add("sin-portada");
+  construirCielo(28);
+}
+
+async function encenderPortada() {
+  try {
+    const { abrirPortada } = await import("./modulos/carta3d/portada.js");
+    const p = await abrirPortada(document.getElementById("hub-lienzo"), MODULOS.map(m => m.id));
+    p.alCortarse(sinPortada);
+    portada = p;
+    document.body.classList.add("con-portada");
+    await actualizarTodo();
+  } catch (e) { sinPortada(); }
+}
+
+// Vuela hasta la isla y recién ahí cambia de pantalla. Otro toque lo saltea.
+function configurarVuelo() {
+  document.querySelector(".hub-portada").addEventListener("click", async e => {
+    const enlace = e.target.closest("a[href]");
+    if (!enlace || !portada || e.metaKey || e.ctrlKey || e.shiftKey) return;
+    e.preventDefault();
+    if (document.body.classList.contains("hub-volando")) return;
+    const destino = enlace.getAttribute("href");
+    document.body.classList.add("hub-volando");
+    // si el celular va lento, igual se entra: el vuelo nunca traba
+    await Promise.race([portada.entra(MODULOS.findIndex(m => destino.startsWith(m.href))), new Promise(ok => setTimeout(ok, 1600))]);
+    location.href = destino;
+  });
+  addEventListener("pointerdown", () => { if (document.body.classList.contains("hub-volando")) portada?.salta(); });
+  // si el navegador guardó la portada a mitad del vuelo, se vuelve a armar con el progreso nuevo
+  addEventListener("pageshow", e => { if (e.persisted) location.reload(); });
 }
 
 /* ---------- Próxima aventura: una sola sugerencia calculada del estado
@@ -162,17 +205,19 @@ function proximaAventura() {
 function renderProxima() {
   const el = document.getElementById("hub-proxima");
   const pa = proximaAventura();
+  portada?.marca(pa ? MODULOS.findIndex(m => pa.href.startsWith(m.href)) : -1);
   if (!pa) { el.classList.add("oculta"); return; }
   el.href = pa.href;
-  el.innerHTML = `<span aria-hidden="true">✦</span><span style="flex:1">${pa.texto}</span><span aria-hidden="true" style="color:rgba(255,216,103,.7)">›</span>`;
+  el.innerHTML = `<span class="hub-proxima-texto">${pa.texto}</span><span class="hub-proxima-flecha" aria-hidden="true">›</span>`;
   el.classList.remove("oculta");
 }
 
 async function actualizarTodo() {
   await cargarParesEspejo(); // para que la sugerencia de "próxima aventura" sepa si el Espejo está abierto
   renderHeader();
-  await renderConstelacion();
+  await renderLugares();
   renderProxima();
+  ubicarLugares(); // la franja de abajo cambia el espacio que queda para las islas
 }
 
 /* ---------- Perfiles (spec §0.1) ---------- */
@@ -183,7 +228,7 @@ function renderListaPerfiles() {
   cont.innerHTML = lista.map(p => `
     <div class="perfil-fila${p.activo ? " perfil-fila--activo" : ""}" data-indice="${p.indice}">
       <button class="perfil-elegir" data-indice="${p.indice}">
-        <span class="perfil-avatar" aria-hidden="true">👤</span>
+        <span class="perfil-avatar" aria-hidden="true">${p.nombre.trim().charAt(0).toUpperCase()}</span>
         <span class="perfil-datos">
           <strong>${p.nombre}</strong>
           <span>${iconoUI(ICONO_DIFICULTAD[p.dificultad], "icono-ui--inline")} ${NOMBRE_DIFICULTAD[p.dificultad]} · ${p.descubiertos} héroes${p.activo ? " · jugando ahora" : ""}</span>
@@ -259,7 +304,7 @@ function abrirModalDificultad(nombre) {
 
 function actualizarTextoBotonSonido() {
   const boton = document.getElementById("boton-sonido");
-  if (boton) boton.textContent = sonidoActivo ? "🔊 Sonido activado" : "🔇 Sonido silenciado";
+  if (boton) boton.textContent = sonidoActivo ? "Sonido activado" : "Sonido silenciado";
 }
 
 function configurarOpciones() {
@@ -296,7 +341,7 @@ async function iniciar() {
   try {
     await cargarPersonajes();
   } catch (e) {
-    document.getElementById("hub-constelacion").innerHTML =
+    document.getElementById("hub-lugares").innerHTML =
       `<p class="mensaje-vacio">No pude cargar el mundo. Si abriste el archivo directo,
        probá servirlo con un servidor local (ver README).</p>`;
     return;
@@ -306,8 +351,11 @@ async function iniciar() {
   reconciliarVinculos();
   configurarPerfiles();
   configurarOpciones();
-  construirCielo(28);
+  configurarVuelo();
+  addEventListener("resize", ubicarLugares);
+  document.fonts?.ready.then(ubicarLugares);
   await actualizarTodo();
+  encenderPortada();
 
   // Selector de perfil solo si hay más de uno (spec §0.1), y solo la primera
   // vez que se abre el hub en esta pestaña: volver de un módulo a index.html
