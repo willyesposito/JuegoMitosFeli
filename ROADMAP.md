@@ -47,11 +47,11 @@ Presupuesto vigente: 85 personajes (13 dorados, 37 plateados, 35 normales), 206 
 | Paso | Alcance | Estado |
 |---|---|---|
 | 1 | Oráculo y Colección: apertura con pistas, conversión a plata u oro, arcoíris | Integrado (SW v3.11.0). Falta que se use en el celular de verdad. |
-| 2 | Espejo de los Mundos y Ordená el Mito | Sin empezar |
+| 2 | Espejo de los Mundos y Ordená el Mito: cartas enfrentadas sobre el agua, e ilustración que toma color con cada escena | Armado. Falta que se use en el celular de verdad. |
 | 3 | Portada | Sin empezar |
 | 4 | El Cielo de los Mitos y El Mapa del Héroe | Sin empezar |
 
-Ya corregido: las preguntas del guardián no nombran al personaje, y el arcoíris sale recién con la historia completa y leída. Los íconos en emoji de Ordená el Mito (sección 3) se resuelven en el paso 2.
+Ya corregido: las preguntas del guardián no nombran al personaje, y el arcoíris sale recién con la historia completa y leída. Ordená el Mito ya no muestra íconos en emoji.
 
 ## 3. Deuda de contenido (no bloquea, se salda en lotes)
 
@@ -59,7 +59,7 @@ Ya corregido: las preguntas del guardián no nombran al personaje, y el arcoíri
 * **Nota de contenido anotada, sin implementar a propósito:** reemplazar `ordena:forja_enana` de Freya por el robo del Brisingamen. Hoy juega con la versión publicada (la forja del collar).
 * **Ola 3:** antes de construir Reliquias o Encrucijada hay que producir su catálogo: ~14 reliquias, ~13 encrucijadas. Ningún personaje depende hoy de estas fuentes (no hay capítulos `reliquia:` ni `encrucijada:` en `personajes.json`), así que no bloquean nada existente.
 
-* **Íconos propios de Ordená el Mito.** `mitos_ordena.json` tiene ~250 campos `icono` en emoji del sistema operativo (mismo problema que se corrigió en hub/atributos/mitología/tier/dificultad: se ven distinto por dispositivo, rompen el registro Cinzel/oro, y alguno mete error de sentido — el caso testigo era el mono tapándose los oídos para "los otros cíclopes escuchan"). Es una producción de volumen (~250 SVG propios), no un ajuste de una sesión: queda pendiente como frente aparte.
+* **Íconos propios de Ordená el Mito: ya no hacen falta.** Las escenas se muestran sin ícono y la ilustración del protagonista cuenta el avance. Los ~250 campos `icono` siguen en `mitos_ordena.json`, sin uso.
 
 ## 4. Ideas abiertas (esperando decisión de Willy)
 
