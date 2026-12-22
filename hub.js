@@ -393,6 +393,44 @@ function abrirModalDificultad(nombre) {
   });
 }
 
+/* ---------- Recuperar una copia ---------- */
+
+const resumenPerfil = p => `${p.global.descubiertos.length} ${p.global.descubiertos.length === 1 ? "héroe" : "héroes"}, ${NOMBRE_DIFICULTAD[p.dificultad] || NOMBRE_DIFICULTAD.normal}`;
+
+/* Suma el perfil de una copia sin pisar ninguno de los que hay, salvo que se
+   elija. Devuelve si quedó puesto. */
+async function sumarPerfil(copiado) {
+  const { nombre } = copiado;
+  if (datos.perfiles.length === 1 && perfilSinUsar(datos.perfiles[0])) {
+    datos.perfiles = [];
+    ponerPerfil(copiado);
+    return true;
+  }
+  const lleno = datos.perfiles.length >= MAX_PERFILES;
+  const iguales = perfilesIguales(nombre);
+  if (iguales.length) {
+    const eleccion = await elegirOpcion({
+      titulo: `${nombre} ya está acá`,
+      texto: `La copia trae ${resumenPerfil(copiado)}.`,
+      opciones: [
+        ...iguales.map(i => ({ valor: String(i), icono: "subir", nombre: `Actualizar a ${datos.perfiles[i].nombre}`, detalle: `Hoy tiene ${resumenPerfil(datos.perfiles[i])}. Se reemplaza por la copia.` })),
+        { valor: "otro", icono: "sumar", nombre: "Sumar como otro perfil", detalle: lleno ? "Ya hay 5: después elegís cuál sale." : "No se toca ninguno de los que hay." }
+      ]
+    });
+    if (eleccion === null) return false;
+    if (eleccion !== "otro") { ponerPerfil(copiado, Number(eleccion)); return true; }
+  }
+  if (!lleno) { ponerPerfil(copiado); return true; }
+  const sale = await elegirOpcion({
+    titulo: "Ya hay 5 perfiles",
+    texto: `Para sumar a ${nombre} (${resumenPerfil(copiado)}) tiene que salir uno. Lo que tenga se pierde.`,
+    opciones: datos.perfiles.map((p, i) => ({ valor: String(i), icono: "borrar", nombre: `Reemplazar a ${p.nombre}`, detalle: resumenPerfil(p) }))
+  });
+  if (sale === null) return false;
+  ponerPerfil(copiado, Number(sale));
+  return true;
+}
+
 /* ---------- Opciones (para Willy) ---------- */
 
 function actualizarBotonSonido() {
@@ -401,7 +439,10 @@ function actualizarBotonSonido() {
 
 function configurarOpciones() {
   const modal = document.getElementById("modal-config");
-  document.getElementById("boton-config-hub").addEventListener("click", () => modal.classList.remove("oculto"));
+  document.getElementById("boton-config-hub").addEventListener("click", () => {
+    document.querySelector("#boton-guardar-copia span").textContent = `Guardar copia de ${estado.nombre}`;
+    modal.classList.remove("oculto");
+  });
   document.getElementById("boton-cerrar-config").addEventListener("click", () => modal.classList.add("oculto"));
   document.getElementById("boton-sonido").addEventListener("click", () => {
     alternarSonido();
@@ -415,7 +456,7 @@ function configurarOpciones() {
   document.getElementById("boton-guardar-copia").addEventListener("click", () => {
     guardarCopia();
     modal.classList.add("oculto");
-    avisar("La copia quedó en las descargas", "bajar");
+    avisar(`La copia de ${estado.nombre} quedó en las descargas`, "bajar");
   });
   const archivo = document.getElementById("archivo-copia");
   document.getElementById("boton-recuperar-copia").addEventListener("click", () => archivo.click());
@@ -426,11 +467,11 @@ function configurarOpciones() {
     const copia = leerCopia(await elegido.text());
     modal.classList.add("oculto");
     if (!copia) { informar("Ese archivo no sirve", "No es una copia de Mundo de Mitos. La partida quedó como estaba."); return; }
-    const quienes = copia.perfiles.map(p => `${p.nombre} (${p.global.descubiertos.length} héroes)`).join(", ");
-    if (await preguntar({ titulo: "¿Recuperar esta copia?", texto: `Trae: ${quienes}. Reemplaza todo lo que hay ahora en este dispositivo.`, si: "Recuperar", no: "Cancelar", peligro: true })) {
-      recuperarCopia(copia);
-      location.reload();
-    }
+    const puestos = [];
+    for (const p of copia.perfiles) if (await sumarPerfil(p)) puestos.push(estado.nombre);
+    if (!puestos.length) return;
+    await actualizarTodo();
+    avisar(puestos.length === 1 ? `Listo: ${puestos[0]} ya está en este dispositivo` : `Se recuperaron ${puestos.length} perfiles`, "listo");
   });
   document.getElementById("boton-mazo-curado").addEventListener("click", async () => {
     if (await preguntar({ titulo: "¿Cargar el mazo inicial?", texto: "Suma cartas ya elegidas a este perfil, sin pasar por el Oráculo.", si: "Cargar", no: "Cancelar" })) {
