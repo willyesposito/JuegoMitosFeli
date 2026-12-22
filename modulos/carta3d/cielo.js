@@ -89,6 +89,7 @@ class Cielo extends Base {
   constructor(M) {
     super(M); const { esc, tl, s } = this; Object.assign(s, { vin: .30, brillo: .66, croma: .0008, pulso: 0, sale: 0, a: 0, luz2: 0 }); this.flashC = [1, .94, .80];
     this.fondo = new Fondo(F_NOCHE, { uMira: { value: new T.Vector2 }, uCentro: { value: new T.Vector3(.5, .5, .3) }, uK: { value: 0 }, uLuz: { value: 0 }, uPiso: { value: .1 } });
+    this.fondo.userData.fondo = .7; // las estrellas chicas se pierden si se achica más
     this.est = new Estrellas(); this.hil = new Hilos(); this.fig = figura(); this.figK = this.figM = 0; this.hecha = false;
     const chispa = o => new Particulas({ reloj: true, tipo: 'chispa', orden: 21, estira: .018, c0: por(ORO, 1.5), c1: ORO, prof: false, ...o });
     this.soplos = [0, 1, 2].map(i => chispa({ n: 90, semilla: 3 + i, arr: 2.2, grav: [0, -.5, 0], turb: .5, gen: r => { const a = r() * 6.28, v = .3 + r() * 2.1; return { p: [0, 0, 0], v: [Math.cos(a) * v, Math.sin(a) * v, 0], t0: r() * .06, vida: .4 + r() * .8, tam: .005 + r() * .010 }; } })); this.is = 0; this.t0 = [-99, -99, -99];
