@@ -2,7 +2,7 @@
 
 Cómo funciona Mundo de Mitos hoy: qué desbloquea qué, cuándo hay premio, qué pasa al fallar y qué cambia con la dificultad.
 
-Al día con la versión **3.25.0** (22/12/2026). Describe lo que está publicado. Lo que está en borrador figura aparte, al final.
+Al día con la versión **3.26.0** (22/12/2026). Describe lo que está publicado. Lo que está en borrador figura aparte, al final.
 
 ## 1. El juego en un minuto
 
@@ -55,7 +55,7 @@ Todo queda en **la mesa** hasta que se lo adivina: nada se pierde al salir del j
 
 ### Bronce, plata y oro
 
-Son **de oro** los dioses que gobiernan cada mitología y sus héroes o fundadores máximos: 32 cartas. Hay 24 de plata y 62 de bronce. Si una carta cambia de metal, en las partidas empezadas no se pierde ninguna carta; a un tapiz que pasa de oro a plata siempre le queda el último hilo por ganar.
+Son **de oro** los dioses que gobiernan cada mitología y sus héroes o fundadores máximos: 32 cartas. Hay 33 de plata (dioses importantes y protagonistas de mitos muy conocidos) y 53 de bronce. Empezando de cero, conseguir las 118 lleva alrededor de 59 sobres si no se falla. Si una carta cambia de metal, en las partidas empezadas no se pierde ninguna carta; a un tapiz que pasa de oro a plata siempre le queda el último hilo por ganar.
 
 | | Bronce | Plata | Oro |
 |---|---|---|---|
