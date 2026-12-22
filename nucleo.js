@@ -65,6 +65,28 @@ const MITOLOGIAS = [
     linea: "rgba(95, 211, 196, .45)",
     estallido: { acc: "#4fe0cc", acc2: "#ffd867" },
     ornamento: "greca"
+  },
+  {
+    id: "hindu",
+    nombre: "Hindú",
+    corto: "HINDÚ",
+    gentilicio: "hindú",
+    acento: "#ff9a4d",
+    suave: "rgba(255, 154, 77, .92)",
+    linea: "rgba(255, 154, 77, .45)",
+    estallido: { acc: "#ff9a4d", acc2: "#ff5fa2" },
+    ornamento: "laurel"
+  },
+  {
+    id: "azteca",
+    nombre: "Azteca",
+    corto: "AZTECA",
+    gentilicio: "azteca",
+    acento: "#7ddc7a",
+    suave: "rgba(125, 220, 122, .92)",
+    linea: "rgba(125, 220, 122, .45)",
+    estallido: { acc: "#52d9a0", acc2: "#ffd867" },
+    ornamento: "greca"
   }
 ];
 
