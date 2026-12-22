@@ -14,7 +14,7 @@
 |---|---|---|
 | **1** | Hub · Perfiles (5 slots) · Colección · Oráculo (fácil + difícil) · El Cielo de los Mitos · Sets latentes · Vínculos | **Cerrada** |
 | **2** | Mapa del Héroe · Ordená el Mito · Espejo de los Mundos · Laboratorio de Mitos (modo lector) | **Cerrada en lo mecánico.** Laboratorio sin construir. Falta contenido incremental. |
-| **3** | Las Reliquias · La Encrucijada | **Publicada (2026-12-22, SW v3.19.0).** 13 encrucijadas, 14 reliquias y 31 capítulos, con versión densa y pregunta de lectura. Falta que la jugadora la use. En borrador: 12 reliquias más, de Egipto, India y México. |
+| **3** | Las Reliquias · La Encrucijada | **Publicada (2026-12-22, SW v3.19.0).** 13 encrucijadas, 26 reliquias y 43 capítulos, con versión densa y pregunta de lectura. Falta que la jugadora la use. Las 12 de Egipto, India y México se sumaron el mismo día (SW v3.22.12). |
 | **4** | Escritura propia de capítulos · Taller de creación de personajes | **No empezada.** Sin decisión de si entra. |
 
 ## 2. Módulos en vivo
@@ -30,7 +30,7 @@
 | Ordená el Mito | `ordena:` | 49 de 49 mitos | sí |
 | Espejo de los Mundos | `espejo:` | 12 pares / 24 capítulos | sí |
 | La Encrucijada | `encrucijada:` | 13 decisiones, 17 capítulos | sí |
-| Las Reliquias | `reliquia:` | 14 objetos, 14 capítulos (y 12 más en borrador) | sí |
+| Las Reliquias | `reliquia:` | 26 objetos, 26 capítulos | sí |
 
 Espejo de los Mundos subió su exigencia (agosto 2026, handoff "subir la exigencia"): mezcla las columnas en cada apertura y pide nombrar la idea compartida antes de sellar el par — la pista del capítulo velado ya no nombra al compañero. Cambio de mecánica, no de contenido: sigue con 12 pares / 24 capítulos.
 

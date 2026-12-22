@@ -295,9 +295,9 @@ Agregados que vienen de otra obra:
 - Enlace: https://www.gutenberg.org/ebooks/4775
 - Nota de suavizado: Se dice «vencido» y se omite la escena de la lucha.
 
-## Reliquias de Egipto, India y México (en borrador)
+## Reliquias de Egipto, India y México (publicadas)
 
-12 objetos de los personajes sumados en diciembre de 2026, pedidos por Willy el 22/12/2026. **Están en borrador:** se ven solo con `reliquias.html?borrador`. El texto corto, el denso (`dificil`) y la pregunta de lectura viven en `data/reliquias.json`; al publicar, `herramientas/volcar_ola3.py --publicar` los reparte en sus archivos.
+12 objetos de los personajes sumados en diciembre de 2026, pedidos por Willy el 22/12/2026. **Publicadas el 22/12/2026 (SW v3.22.12)** con el OK de Willy. El capítulo vive en `data/personajes.json`, el texto denso en `data/capitulos_dificil.json` y la pregunta en `data/preguntas_lectura.json`.
 
 **Segunda revisión, a pedido de Willy (22/12/2026).** Se volvió a abrir cada fuente y se corrigió:
 
