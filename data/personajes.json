@@ -2210,6 +2210,14 @@
         "porque": "Para los griegos, el hogar era el centro de todo: por eso le dedicaron una diosa entera solo para representar ese calor tranquilo que sostiene a una familia.",
         "fuente": "descubrimiento",
         "estado": "publicado"
+      },
+      {
+        "id": "juramento",
+        "titulo": "El juramento que la dejó en el centro",
+        "texto": "Según un himno antiguo, casi nadie en el mundo podía resistirse al poder de Afrodita, y Hestia fue una de las tres diosas que sí pudo. Dos dioses muy importantes, Poseidón y Apolo, querían casarse con ella. Hestia dijo que no, y no cambió de idea. Puso la mano sobre la cabeza de Zeus y juró que viviría sin casarse. Zeus le dio a cambio un honor enorme: su lugar en el medio de la casa, donde arde el fuego, y una parte en las ofrendas de todos los templos.",
+        "porque": "Muestra que decir que no también podía tener premio. La que no quiso irse a otro hogar terminó siendo el centro de todos los hogares.",
+        "fuente": "vinculo:afrodita",
+        "estado": "publicado"
       }
     ],
     "preguntas": [
@@ -2945,6 +2953,14 @@
         "porque": "Nike encarna ese instante exacto del triunfo: los griegos la ponían en todos lados donde querían celebrar un logro, desde templos hasta monedas.",
         "fuente": "descubrimiento",
         "estado": "publicado"
+      },
+      {
+        "id": "primera_en_llegar",
+        "titulo": "La que llegó primero a su lado",
+        "texto": "Antes de la gran guerra contra los titanes, Zeus llamó a todos los dioses al Olimpo y les hizo una promesa: quien peleara con él no perdería sus honores, y quien no tuviera ninguno, lo iba a recibir. La primera en presentarse fue Estigia, la diosa de un río, y llegó con sus hijos. Entre ellos estaba Nike, junto con la Fuerza, el Poder y el Empeño. Zeus cumplió: desde ese día Nike vive con él y lo acompaña adonde vaya.",
+        "porque": "La Victoria no aparece sola: está al lado de quien cumple su palabra, y llega junto a la fuerza y el empeño. Los griegos lo contaban como una familia.",
+        "fuente": "vinculo:zeus",
+        "estado": "publicado"
       }
     ],
     "preguntas": [
@@ -3015,6 +3031,14 @@
         "texto": "Iris es la mensajera de los dioses griegos, y su camino para viajar entre el cielo y la tierra es el arcoíris. Lleva noticias de un lado a otro tan rápido como aparece un arcoíris después de la lluvia. Es el espejo griego de Heimdall en la mitología nórdica: dos culturas distintas que imaginaron guardianes o mensajeros del mismo puente de colores.",
         "porque": "El arcoíris era, para los griegos, el camino que usaba Iris para moverse entre los mundos. Comparar su historia con la de Heimdall muestra cómo culturas distintas pueden explicar el mismo fenómeno natural con historias diferentes.",
         "fuente": "descubrimiento",
+        "estado": "publicado"
+      },
+      {
+        "id": "mandados_argo",
+        "titulo": "Tres mandados para salvar un barco",
+        "texto": "Cuando Jasón y sus compañeros volvían con el vellocino, Hera quiso protegerlos de un tramo de mar muy peligroso y le pidió ayuda a Iris. La mensajera abrió sus alas y bajó del Olimpo. Primero se hundió en el mar para buscar a la diosa Tetis. Después fue al taller de Hefesto, y los martillos dejaron de golpear. Por último visitó a Eolo, el señor de los vientos, para que solo soplara el viento que ayudaba al barco. Recién entonces descansó.",
+        "porque": "Un mensaje puede cambiar una aventura. Iris no pelea ni navega, pero sin ella el mar, el fuego y los vientos no se habrían puesto de acuerdo.",
+        "fuente": "vinculo:jason",
         "estado": "publicado"
       }
     ],
@@ -3166,6 +3190,14 @@
         "porque": "El recorrido de la luna cada noche, cambiando de forma poco a poco, se explicaba con la historia de Selene cruzando el cielo en su carro.",
         "fuente": "descubrimiento",
         "estado": "publicado"
+      },
+      {
+        "id": "endimion",
+        "titulo": "El secreto de la cueva de Latmos",
+        "texto": "Selene amaba a un joven muy hermoso llamado Endimión, y por las noches iba a verlo a una cueva del monte Latmos. Más de una vez las hechizas de Medea la habían obligado a irse, para que la noche quedara bien oscura y la maga pudiera hacer su magia. Por eso, la noche en que vio a Medea escapar de su casa por amor a Jasón, la Luna sonrió para sí: ahora la que tenía el corazón perdido era ella.",
+        "porque": "Para los antiguos la luna no era una lámpara: miraba, recordaba y sentía. Cuando una noche quedaba sin luna, imaginaban que tenía un motivo.",
+        "fuente": "vinculo:medea",
+        "estado": "publicado"
       }
     ],
     "preguntas": [
@@ -3237,6 +3269,14 @@
         "texto": "Pan es el dios griego de los pastores y de los bosques, mitad hombre y mitad cabra. Le encanta la música y fue él quien inventó la flauta hecha con cañas del río, un instrumento que todavía lleva su nombre en algunas culturas. Vive entre montañas y arboledas, y cuando algo lo sorprende, su grito es tan fuerte que asusta a cualquiera.",
         "porque": "Cuando Pan gritaba de repente en el bosque, sorprendía tanto a viajeros y animales que de ahí surgió la palabra «pánico», el miedo repentino que aparece de la nada.",
         "fuente": "descubrimiento",
+        "estado": "publicado"
+      },
+      {
+        "id": "nacimiento",
+        "titulo": "El bebé que alegró el Olimpo",
+        "texto": "Pan es hijo de Hermes. Cuando nació tenía patas de cabra, dos cuernos, barba y una risa muy ruidosa. La nodriza que iba a cuidarlo se asustó tanto que salió corriendo. Hermes, en cambio, estaba feliz: lo envolvió en pieles de liebre, lo alzó y lo llevó hasta el Olimpo para mostrárselo a Zeus y a los demás dioses. Todos se alegraron muchísimo, sobre todo Dioniso. Y como les había alegrado el corazón a todos, lo llamaron Pan, que en griego quiere decir todo.",
+        "porque": "El mito juega con el nombre para explicarlo. Y deja una idea linda: lo que a uno lo asusta por distinto, a otros los llena de alegría.",
+        "fuente": "vinculo:hermes",
         "estado": "publicado"
       }
     ],
@@ -3902,6 +3942,14 @@
         "porque": "Atalanta es una heroína en un mundo lleno de héroes varones: corrió, cazó y navegó al mismo nivel que cualquiera de ellos, algo poco común en los mitos griegos de la época.",
         "fuente": "descubrimiento",
         "estado": "publicado"
+      },
+      {
+        "id": "jabali",
+        "titulo": "La primera flecha contra el jabalí",
+        "texto": "Un rey se olvidó de hacerle su ofrenda a Artemisa, y la diosa mandó a sus campos un jabalí gigante que arrasaba con todo. Los héroes más famosos de Grecia se juntaron para cazarlo, y con ellos fue Atalanta. La bestia embestía y los desbarataba a todos, hasta que la flecha de Atalanta fue la primera en alcanzarla. El príncipe Meleagro dio el golpe final y le entregó a ella el premio de la cacería, porque había sido la primera en herirlo.",
+        "porque": "El mérito se mide por lo que cada uno hace, no por lo que los demás esperan. La historia le da el premio a una cazadora en medio de tantos héroes famosos.",
+        "fuente": "vinculo:artemisa",
+        "estado": "publicado"
       }
     ],
     "preguntas": [
@@ -4219,6 +4267,14 @@
         "porque": "El mito de Midas es una advertencia clásica: hay que tener cuidado con lo que se desea, porque hasta el deseo más perfecto puede convertirse en el peor problema.",
         "fuente": "descubrimiento",
         "estado": "publicado"
+      },
+      {
+        "id": "orejas",
+        "titulo": "Las orejas que contaron las cañas",
+        "texto": "Midas escuchó una competencia de música entre Pan, con su flauta de cañas, y Apolo, con su lira. El juez fue el monte Tmolo y dio por ganador a Apolo. El único que protestó fue Midas. Apolo decidió que orejas que escuchaban así no merecían forma humana, y se las convirtió en orejas de burro. El rey las tapó con un turbante, pero su peluquero las vio. Como no se animaba a contarlo, hizo un pozo, susurró el secreto adentro y lo tapó. Allí crecieron cañas que, con el viento, repetían lo que él había dicho.",
+        "porque": "Es un mito sobre los secretos: cuando pesan tanto que hay que decirlos en algún lado, suelen encontrar la forma de salir.",
+        "fuente": "vinculo:apolo",
+        "estado": "publicado"
       }
     ],
     "preguntas": [
@@ -4449,6 +4505,14 @@
         "porque": "El Fénix es el símbolo de volver a empezar después de cualquier caída. Los mitos usan esta ave para hablar de la esperanza de recuperarse, sin importar cuán difícil parezca el momento.",
         "fuente": "descubrimiento",
         "estado": "publicado"
+      },
+      {
+        "id": "huevo_de_mirra",
+        "titulo": "El viaje con el huevo de mirra",
+        "texto": "Un viajero griego, Heródoto, contó lo que le dijeron en Egipto, en la ciudad del Sol. El Fénix aparecía muy de vez en cuando, cada quinientos años, cuando moría su padre. Tenía plumas doradas y rojas y era del tamaño de un águila. Hacía un huevo de mirra, una resina perfumada, y probaba si podía volar con él. Después lo ahuecaba, ponía adentro a su padre, lo cerraba y lo llevaba desde Arabia hasta el templo del Sol. Heródoto aclaró que a él le costaba creerlo.",
+        "porque": "Muestra un Fénix que cuida a quien vino antes. Y muestra a alguien que cuenta una historia maravillosa sin ocultar sus dudas, que es una forma honesta de contar.",
+        "fuente": "vinculo:helios",
+        "estado": "publicado"
       }
     ],
     "preguntas": [
@@ -4521,6 +4585,14 @@
         "texto": "Cerbero es el perro guardián de tres cabezas que cuida la entrada al reino de Hades: nadie puede pasar sin su permiso. A pesar de lo imponente que resulta, tiene un punto flojo: la música lo calma. Orfeo logró que se durmiera tocando su lira, y Heracles lo llevó consigo, sin lastimarlo, como parte de uno de sus doce trabajos.",
         "porque": "Hasta el guardián más temible tiene su punto débil: en este caso, una buena canción. El mito enseña que la fuerza no siempre es la única manera de resolver un desafío.",
         "fuente": "descubrimiento",
+        "estado": "publicado"
+      },
+      {
+        "id": "torta_de_miel",
+        "titulo": "La torta de miel de la Sibila",
+        "texto": "Cuando Eneas quiso cruzar al mundo de abajo, la Sibila de Cumas fue su guía. Del otro lado del río los esperaba Cerbero en su cueva, con las tres bocas abiertas y el pelo erizado de serpientes. La Sibila había venido preparada: le tiró una torta amasada con miel y hierbas que daban sueño. El guardián, hambriento, se la tragó de un bocado, se fue aflojando y quedó dormido, ocupando toda la cueva. Eneas pasó rápido, sin pelear.",
+        "porque": "A veces la astucia y la preparación logran lo que la fuerza no. La Sibila no venció al guardián: supo de antemano qué hacer.",
+        "fuente": "vinculo:sibila_cumas",
         "estado": "publicado"
       }
     ],
@@ -4606,7 +4678,7 @@
     ],
     "preguntas": [
       {
-        "texto": "¿Cómo venció Perseo a Medusa sin mirarla directo?",
+        "texto": "¿Cómo logró Perseo vencer a esta criatura sin mirarla directo?",
         "opciones": [
           "Usando el reflejo de su escudo",
           "Con los ojos cerrados",
@@ -4615,7 +4687,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Dónde vivía Medusa?",
+        "texto": "¿Dónde vivía esta criatura?",
         "opciones": [
           "En una isla lejana",
           "En un laberinto",
@@ -4624,7 +4696,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Qué pasaba con quien miraba a Medusa de frente?",
+        "texto": "¿Qué le pasaba a quien la miraba de frente?",
         "opciones": [
           "Se convertía en piedra",
           "Se quedaba ciego",
@@ -4672,6 +4744,14 @@
         "texto": "La Esfinge es una criatura guardiana que solo deja pasar a quien responde bien su acertijo. El más famoso de todos decía: «¿Qué camina en cuatro patas a la mañana, en dos al mediodía y en tres a la tarde?». Edipo fue quien encontró la respuesta correcta: el ser humano, que gatea de bebé, camina de adulto y usa un bastón de anciano.",
         "porque": "La Esfinge muestra el poder de las preguntas: a veces un buen acertijo puede ser un desafío tan grande como cualquier batalla.",
         "fuente": "descubrimiento",
+        "estado": "publicado"
+      },
+      {
+        "id": "enigma_resuelto",
+        "titulo": "El día que alguien contestó",
+        "texto": "Se contaba que la Esfinge no había inventado su acertijo: se lo habían enseñado las Musas, las diosas de las artes. Con él se sentó en un monte, cerca de la ciudad de Tebas, y lo preguntaba a quien pasaba. Mientras nadie supiera contestar, la ciudad vivía con miedo. Cuando Edipo respondió que se trataba del ser humano, la guardiana no discutió ni buscó otra pregunta: se arrojó desde lo alto de la roca y Tebas no volvió a verla.",
+        "porque": "El poder de la Esfinge estaba en que nadie entendiera. Una vez resuelto el enigma, el monstruo ya no tiene de qué vivir.",
+        "fuente": "vinculo:edipo",
         "estado": "publicado"
       }
     ],
@@ -5271,6 +5351,14 @@
         "porque": "Algunos nórdicos creían que las auroras boreales eran, en realidad, el brillo de las armaduras de las Valquirias cruzando el cielo.",
         "fuente": "descubrimiento",
         "estado": "publicado"
+      },
+      {
+        "id": "salon_de_odin",
+        "titulo": "Las que sirven en el gran salón",
+        "texto": "Las Valquirias no solo cabalgan. En el Valhalla, el salón de Odín, son las que llevan la bebida a los guerreros elegidos. Un viejo poema las nombra una por una, con nombres como Gondul o Reginleif. Odín las envía a cada batalla para que elijan a quiénes llevar y decidan de qué lado queda la victoria. A veces las acompaña Skuld, la más joven de las nornas, que son las que conocen el destino.",
+        "porque": "Tener nombre propio las vuelve personajes y no un grupo sin cara. Hacen dos tareas muy distintas: decidir en la batalla y recibir en casa.",
+        "fuente": "vinculo:odin",
+        "estado": "publicado"
       }
     ],
     "preguntas": [
@@ -5342,6 +5430,14 @@
         "texto": "Ratatosk es una ardilla que vive subiendo y bajando el gran árbol Yggdrasil todo el día, llevando mensajes de un extremo a otro. Lleva comentarios entre un águila que vive en la copa del árbol y un dragón que vive entre sus raíces, y los mantiene peleados con lo que les cuenta de cada uno.",
         "porque": "Hasta en la mitología nórdica hay un personaje que muestra qué pasa cuando los mensajes se distorsionan al pasar de boca en boca.",
         "fuente": "descubrimiento",
+        "estado": "publicado"
+      },
+      {
+        "id": "el_fresno",
+        "titulo": "Un árbol lleno de vecinos",
+        "texto": "El fresno Yggdrasil está lleno de habitantes. En una de sus ramas vive un águila que sabe muchas cosas, y entre los ojos del águila se sienta un halcón llamado Vedfolnir. Abajo, junto a las raíces, está el dragón Nidhogg con más serpientes de las que se pueden contar. En las ramas, cuatro ciervos se comen las hojas. Y por el tronco, para arriba y para abajo, va Ratatosk, llevando las palabras rencorosas que el águila y el dragón se mandan.",
+        "porque": "El árbol que sostiene los mundos no está en paz: lo muerden desde arriba y desde abajo, y los chismes mantienen viva la pelea.",
+        "fuente": "vinculo:odin",
         "estado": "publicado"
       }
     ],
@@ -5435,7 +5531,7 @@
     ],
     "preguntas": [
       {
-        "texto": "¿Quién se animó a acercarse a Fenrir para poder atarlo?",
+        "texto": "¿Qué dios se animó a acercarse a esta bestia para poder atarla?",
         "opciones": [
           "Tyr",
           "Thor",
@@ -5444,7 +5540,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿De qué estaba hecha la cinta mágica que ataba a Fenrir?",
+        "texto": "¿De qué estaba hecha la cinta mágica que ató a esta bestia?",
         "opciones": [
           "De cosas imposibles, como el sonido de los pasos de un gato",
           "De hierro forjado por enanos",
@@ -5453,7 +5549,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Por qué ninguna cadena común podía sujetar a Fenrir?",
+        "texto": "¿Por qué ninguna cadena común podía sujetar a esta bestia?",
         "opciones": [
           "Porque era demasiado fuerte",
           "Porque era invisible",
@@ -6335,6 +6431,14 @@
         "porque": "Eros representa el amor como una fuerza que puede llegar de golpe, sin aviso, con solo una flecha. Los romanos lo conocían con otro nombre, Cupido, y así llegó hasta los símbolos que usamos hoy.",
         "fuente": "descubrimiento",
         "estado": "publicado"
+      },
+      {
+        "id": "dos_flechas",
+        "titulo": "Una flecha de oro y otra de plomo",
+        "texto": "Apolo, orgulloso de su puntería, se burló de Eros: le dijo que el arco era cosa de él y no de un chico. Eros le contestó que las flechas de Apolo podían dar en cualquier cosa, pero que las suyas podían dar en Apolo. Voló hasta el monte Parnaso y sacó dos flechas distintas. Una, de oro y con punta aguda, despertaba el amor. La otra, sin filo y con plomo, lo espantaba. Con la de oro le tiró a Apolo, y con la de plomo a la ninfa Dafne.",
+        "porque": "Explica por qué a veces el amor no es de ida y vuelta. Y avisa que burlarse de alguien que parece chico puede salir caro.",
+        "fuente": "vinculo:dafne",
+        "estado": "publicado"
       }
     ],
     "preguntas": [
@@ -6406,6 +6510,14 @@
         "texto": "Dido escapó de su tierra natal después de un conflicto familiar y llegó a las costas del norte de África con un grupo de seguidores leales. Ahí, con astucia, consiguió el terreno para fundar una nueva ciudad: Cartago, que con el tiempo se convertiría en una potencia del Mediterráneo. Cuenta la leyenda que Eneas, en su viaje hacia Italia, llegó a descansar en su reino antes de continuar su camino.",
         "porque": "Dido representa a la fundadora que construye algo grande partiendo de cero, después de perderlo casi todo. Su encuentro con Eneas conecta, en la leyenda, el origen de Cartago con el de Roma.",
         "fuente": "descubrimiento",
+        "estado": "publicado"
+      },
+      {
+        "id": "piel_de_toro",
+        "titulo": "La ciudad que entraba en un cuero",
+        "texto": "Cuando Dido llegó al norte de África, compró un terreno con una condición curiosa: podía quedarse con lo que abarcara el cuero de un toro. Por eso la fortaleza se llamó Birsa, una palabra que en griego quiere decir cuero. Se cuenta que Dido hizo cortar el cuero en tiras muy finas, las ató una con otra y con esa larga soga rodeó toda una colina. Allí empezó a crecer Cartago.",
+        "porque": "Es un problema de matemática hecho leyenda: con el mismo material se puede abarcar muchísimo más si se piensa en el borde y no en la superficie.",
+        "fuente": "vinculo:eneas",
         "estado": "publicado"
       }
     ],
@@ -6560,6 +6672,14 @@
         "porque": "Nausícaa representa un valor que los griegos consideraban sagrado: la hospitalidad hacia el extranjero necesitado. Un gesto simple de ayuda pudo cambiar el rumbo del regreso de un héroe.",
         "fuente": "descubrimiento",
         "estado": "publicado"
+      },
+      {
+        "id": "sueno",
+        "titulo": "El sueño que la mandó a lavar",
+        "texto": "La noche antes de encontrar a Odiseo, Nausícaa tuvo un sueño. Atenea tomó la forma de una amiga suya y le dijo que tenía toda la ropa tirada, y que pronto se iba a casar, así que convenía ir a lavarla apenas amaneciera. Nausícaa le pidió a su padre un carro con mulas y partió con sus compañeras hacia las piletas, lejos de la ciudad. No sabía que la diosa la estaba llevando justo adonde dormía un náufrago que necesitaba ayuda.",
+        "porque": "En los poemas de Homero los dioses muchas veces no hacen las cosas: dan una idea, y la persona decide. Lo bueno que hizo después Nausícaa fue cosa suya.",
+        "fuente": "vinculo:atenea",
+        "estado": "publicado"
       }
     ],
     "preguntas": [
@@ -6631,6 +6751,14 @@
         "texto": "Calipso es una ninfa que vive en una isla remota y hermosa, escondida en medio del mar. Cuando Odiseo naufragó cerca de su costa, ella lo recibió y lo cuidó durante un largo tiempo en su viaje de regreso a casa. Con el paso de los años, y con ayuda de los propios dioses, Odiseo finalmente pudo retomar su camino hacia Ítaca.",
         "porque": "Calipso forma parte del ciclo de aventuras de Odiseo: cada isla de su viaje representa una prueba distinta, y la de ella es la de quedarse cómodo demasiado tiempo lejos del objetivo final.",
         "fuente": "descubrimiento",
+        "estado": "publicado"
+      },
+      {
+        "id": "la_balsa",
+        "titulo": "El mensajero y la balsa",
+        "texto": "Un día Hermes llegó a la isla de Calipso y la encontró tejiendo con una lanzadera de oro, cantando, junto a un fuego que perfumaba toda la cueva. Traía una orden de Zeus: Odiseo tenía que volver a su casa. A Calipso le dolió mucho, pero cumplió. Le dio a Odiseo un hacha de dos filos, le mostró dónde crecían los mejores árboles y lo dejó construir una balsa. También le juró que no le estaba tendiendo ninguna trampa.",
+        "porque": "Querer a alguien no alcanza para retenerlo. Calipso termina ayudando a irse a quien quería que se quedara, y eso la vuelve más grande.",
+        "fuente": "vinculo:hermes",
         "estado": "publicado"
       }
     ],
@@ -6704,6 +6832,14 @@
         "porque": "El nombre de Psique significa «alma» en griego, y su historia se lee como el camino del alma hacia el amor verdadero, superando pruebas y dudas en el camino. De ahí viene también la palabra «psicología».",
         "fuente": "descubrimiento",
         "estado": "publicado"
+      },
+      {
+        "id": "semillas",
+        "titulo": "El montón de semillas",
+        "texto": "Afrodita, enojada, mezcló en un solo montón trigo, cebada, semillas de amapola, arvejas, lentejas y porotos. Le ordenó a Psique separarlos, cada clase en su lugar, antes de la noche, y se fue a una fiesta. Psique se quedó sentada sin decir nada: era imposible. Pero una hormiga chiquita la vio, se compadeció y llamó a todas las demás. Vinieron una tras otra, ordenaron grano por grano y se fueron apuradas. Cuando Afrodita volvió, no lo podía creer.",
+        "porque": "Las tareas imposibles se vuelven posibles de a un grano y con ayuda. En estos cuentos, la ayuda suele llegar de los más pequeños.",
+        "fuente": "vinculo:afrodita",
+        "estado": "publicado"
       }
     ],
     "preguntas": [
@@ -6775,6 +6911,14 @@
         "texto": "Dafne era una ninfa que quería vivir libre, sin atarse a nadie. Cuando Apolo, prendado de ella, la persiguió sin darle descanso, Dafne pidió ayuda a su padre, un dios del río, justo antes de que la alcanzara. Su pedido se cumplió de una manera inesperada: sus pies echaron raíces, su piel se cubrió de corteza y sus brazos se volvieron ramas, hasta convertirse en el primer árbol de laurel.",
         "porque": "El mito de Dafne explica por qué el laurel fue desde entonces el árbol sagrado de Apolo, y por qué las coronas de laurel —como las que reciben ganadores y poetas— vienen de esta historia.",
         "fuente": "descubrimiento",
+        "estado": "publicado"
+      },
+      {
+        "id": "laurel_de_apolo",
+        "titulo": "El árbol de Apolo",
+        "texto": "Cuando Dafne ya era un árbol, Apolo abrazó sus ramas y entendió que no iba a ser su esposa. Entonces le prometió otra cosa: que sería su árbol. Dijo que el laurel adornaría su pelo, su lira y su carcaj, el estuche de las flechas. Que coronaría a los que volvieran victoriosos. Y que, así como él tenía el pelo siempre joven, el laurel tendría las hojas verdes todo el año.",
+        "porque": "Con este mito se explicaba dos cosas que la gente veía: que el laurel nunca queda pelado y que se usaba para coronar a los ganadores.",
+        "fuente": "vinculo:apolo",
         "estado": "publicado"
       }
     ],
@@ -6848,6 +6992,14 @@
         "porque": "El mito de Eco explica un fenómeno real: cuando gritamos en un valle o una montaña y escuchamos nuestra propia voz de vuelta, para los griegos esa era ella respondiendo.",
         "fuente": "descubrimiento",
         "estado": "publicado"
+      },
+      {
+        "id": "por_que_repite",
+        "titulo": "Las charlas que la metieron en problemas",
+        "texto": "Eco tenía un talento: contaba historias tan largas que no había forma de cortarla. Y lo usaba. Cuando Hera andaba buscando a Zeus, Eco la entretenía conversando, para que otras ninfas tuvieran tiempo de escaparse. Hera se dio cuenta del truco. Entonces le quitó justo aquello con lo que la había engañado: desde ese día, Eco no pudo empezar ninguna charla ni quedarse callada cuando otro hablaba. Solo devolver las últimas palabras.",
+        "porque": "El castigo tiene la forma de la falta: usó la palabra para demorar y se quedó sin palabras propias. Muchos mitos arman así sus consecuencias.",
+        "fuente": "vinculo:hera",
+        "estado": "publicado"
       }
     ],
     "preguntas": [
@@ -6919,6 +7071,14 @@
         "texto": "Narciso era un joven tan hermoso que muchos se enamoraban de él con solo verlo, pero él no correspondía a nadie, ni siquiera a la ninfa Eco. Un día se detuvo junto a un estanque de agua tranquila y se quedó mirando su propio reflejo, fascinado, sin poder apartar la vista. Se quedó ahí tanto tiempo que, según cuenta el mito, en ese mismo lugar nació una flor que lleva su nombre.",
         "porque": "De Narciso viene la palabra «narcisismo», que usamos hoy para hablar de quien está demasiado enfocado en sí mismo. El mito advierte sobre quedarse atrapado mirando solo el propio reflejo.",
         "fuente": "descubrimiento",
+        "estado": "publicado"
+      },
+      {
+        "id": "profecia",
+        "titulo": "La respuesta rara del adivino",
+        "texto": "Cuando Narciso nació, su mamá, la ninfa Liríope, fue a consultar a Tiresias, un adivino que nunca se equivocaba. Le preguntó si su hijo iba a llegar a viejo. Tiresias contestó algo muy extraño: sí, siempre que no llegara a conocerse a sí mismo. Durante años pareció una frase sin sentido. Recién se entendió el día en que Narciso se vio en el agua tranquila de una fuente y ya no pudo irse.",
+        "porque": "Las profecías de los mitos suelen entenderse tarde. Además deja una pregunta para pensar: mirarse a uno mismo no es lo mismo que mirar un reflejo.",
+        "fuente": "vinculo:eco",
         "estado": "publicado"
       }
     ],
@@ -6992,6 +7152,14 @@
         "porque": "Pentesilea representa a las amazonas como un pueblo de guerreras poderosas, en un mundo de mitos donde casi todos los grandes guerreros eran varones. Su coraje la volvió leyenda propia.",
         "fuente": "descubrimiento",
         "estado": "publicado"
+      },
+      {
+        "id": "doce_compañeras",
+        "titulo": "La que llegó con doce compañeras",
+        "texto": "Pentesilea no llegó a Troya solo por la gloria. Cargaba una pena: en una cacería, apuntando a un ciervo, su lanza había alcanzado sin querer a su hermana Hipólita. Buscaba reparar ese dolor haciendo algo valiente por otros. Viajó con doce compañeras guerreras, todas princesas, y entre ellas se destacaba como la luna entre las estrellas. La ciudad, que ya no tenía esperanzas, salió a recibirla.",
+        "porque": "Muestra una heroína que lleva un error encima y busca hacer algo bueno con él. El valor no siempre nace del orgullo.",
+        "fuente": "vinculo:aquiles",
+        "estado": "publicado"
       }
     ],
     "preguntas": [
@@ -7063,6 +7231,14 @@
         "texto": "Paris, príncipe de Troya, fue elegido para resolver una disputa entre tres diosas —Hera, Atenea y Afrodita— sobre quién era la más hermosa. Cada una le ofreció un regalo distinto a cambio de su voto, y Paris eligió el que le ofrecía Afrodita. Esa decisión, aparentemente pequeña, terminó encadenando los hechos que llevaron a la guerra de Troya.",
         "porque": "El «juicio de Paris» es el ejemplo griego de cómo una sola decisión, tomada en un momento tranquilo, puede desatar consecuencias enormes tiempo después. Los griegos lo usaban para pensar en el peso oculto de elegir.",
         "fuente": "descubrimiento",
+        "estado": "publicado"
+      },
+      {
+        "id": "flecha_al_talon",
+        "titulo": "La flecha que guió Apolo",
+        "texto": "Paris no era el guerrero más valiente de Troya, pero manejaba bien el arco. En plena batalla, Apolo se le acercó sin que los demás lo vieran y le señaló a Aquiles, el héroe al que ningún troyano podía detener. Paris disparó y el dios guió la flecha hasta el talón, el único punto débil de Aquiles. El más fuerte de los griegos cayó por el arco de quien muchos consideraban poco guerrero.",
+        "porque": "Nadie es invencible del todo. La frase que todavía usamos, el talón de Aquiles, nombra ese punto débil que cada uno tiene.",
+        "fuente": "vinculo:aquiles",
         "estado": "publicado"
       }
     ],
@@ -7198,6 +7374,14 @@
         "porque": "Su forma de W se ve todo el año. Los griegos la usaban para contar que presumir demasiado también deja marca… hasta en el cielo.",
         "fuente": "descubrimiento",
         "estado": "publicado"
+      },
+      {
+        "id": "la_jactancia",
+        "titulo": "Unas palabras de más",
+        "texto": "Todo empezó con una frase. Casiopea se jactó de ser más hermosa que las Nereidas, las ninfas del mar. Ellas se ofendieron y el dios del mar envió una inundación y un monstruo contra su reino. Un oráculo dijo que la única forma de calmarlo era entregar a su hija, Andrómeda. La princesa, que no había dicho nada, quedó atada a una roca frente a las olas, hasta que pasó Perseo volando y la salvó.",
+        "porque": "Las palabras orgullosas pueden caer sobre quien no las dijo. El mito lo muestra para que se note la injusticia, y por eso manda un rescate.",
+        "fuente": "vinculo:andromeda",
+        "estado": "publicado"
       }
     ],
     "preguntas": [
@@ -7331,6 +7515,14 @@
         "texto": "Cástor y Pólux eran gemelos, pero uno era mortal y el otro inmortal. Cuando Cástor murió, Pólux pidió compartir su inmortalidad con su hermano. Zeus los puso juntos en el cielo, para que no se separaran nunca.",
         "porque": "Géminis son dos hileras de estrellas casi iguales, una al lado de la otra: dos hermanos que eligieron estar juntos por sobre todas las cosas.",
         "fuente": "descubrimiento",
+        "estado": "publicado"
+      },
+      {
+        "id": "el_puno_de_polux",
+        "titulo": "El desafío del rey Amico",
+        "texto": "Cástor y Pólux navegaron con Jasón en la nave Argo. En una costa los esperaba Amico, un rey enorme y soberbio que no dejaba ir a ningún viajero sin antes pelear a puño con él. Pólux aceptó. Se envolvieron las manos con correas de cuero crudo. El rey atacaba como una ola, con toda su fuerza. Pólux esquivaba, miraba y esperaba. Cuando Amico se alzó en puntas de pie para dar el golpe final, él se corrió y respondió. Ganó, y los Argonautas siguieron viaje.",
+        "porque": "La cabeza fría le gana a la fuerza desatada. Pólux no es el más grande de los dos: es el que sabe esperar su momento.",
+        "fuente": "vinculo:jason",
         "estado": "publicado"
       }
     ],
@@ -9027,6 +9219,14 @@
         "porque": "Para quienes contaban esto, saber no es solo memorizar: es que algo se enciende y ordena las ideas, y al principio puede costar. Por eso estudiantes y músicos la invocan antes de empezar.",
         "fuente": "descubrimiento",
         "estado": "publicado"
+      },
+      {
+        "id": "el_gran_rio",
+        "titulo": "El río que partía los cerros",
+        "texto": "Mucho antes de ser la diosa de los libros, a Saraswati le cantaban como río. Un himno muy antiguo dice que con sus olas rompía las crestas de los cerros como quien arranca tallos de loto, y que avanzaba con un rugido de tormenta. La llama la más querida de las corrientes, la que tiene siete hermanas, y le pide que proteja a quienes le cantan. También dice que llenó con su fuerza la tierra y el ancho cielo.",
+        "porque": "Un río grande da de beber, hace crecer y suena sin parar. No es raro que de esa corriente que fluye naciera la diosa de las palabras que fluyen.",
+        "fuente": "vinculo:brahma",
+        "estado": "publicado"
       }
     ],
     "pistas_deduccion": [
@@ -9569,6 +9769,14 @@
         "porque": "Muestra que el destino después de la vida no dependía solo de la conducta, sino de cómo se había partido. El agua que da la comida también recibe a los suyos.",
         "fuente": "vinculo:mictlantecuhtli",
         "estado": "publicado"
+      },
+      {
+        "id": "maiz_del_cerro",
+        "titulo": "El maíz escondido en el cerro",
+        "texto": "Después de crear a las personas, los dioses no sabían con qué alimentarlas. Quetzalcóatl vio a una hormiga roja cargando un grano de maíz y la siguió hasta el Cerro de los Mantenimientos, donde estaba guardada la comida. Más tarde, Nanáhuatl desgranó el cerro a golpes. Y entonces llegaron los tlaloque, los ayudantes de Tláloc, y se llevaron todo: el maíz blanco, el negro, el amarillo y el colorado, los porotos y las otras semillas.",
+        "porque": "La comida no está dada: hay que encontrarla, sacarla y después depende de la lluvia. Que se la lleven los ayudantes de Tláloc dice quién decide si hay cosecha.",
+        "fuente": "vinculo:quetzalcoatl",
+        "estado": "publicado"
       }
     ],
     "pistas_deduccion": [
@@ -9893,6 +10101,14 @@
         "porque": "El mito da a la luna una historia: brilla mientras el sol no está y se retira cuando él nace. Cada amanecer repite el combate del cerro.",
         "fuente": "descubrimiento",
         "estado": "publicado"
+      },
+      {
+        "id": "la_piedra",
+        "titulo": "La piedra que apareció en 1978",
+        "texto": "Durante siglos, Coyolxauhqui quedó escondida debajo de la Ciudad de México. El 21 de febrero de 1978, unos trabajadores de la compañía de electricidad que estaban cavando se toparon con una enorme piedra redonda, de más de tres metros, con la diosa tallada. Estaba al pie de la escalinata del Templo Mayor, del lado de Huitzilopochtli. El hallazgo fue tan importante que se empezó a excavar el templo entero.",
+        "porque": "El templo repetía el mito en piedra: arriba su hermano, abajo ella, como al pie de la montaña. Y muestra que las historias antiguas todavía pueden aparecer bajo nuestros pies.",
+        "fuente": "vinculo:huitzilopochtli",
+        "estado": "publicado"
       }
     ],
     "pistas_deduccion": [
@@ -9966,6 +10182,14 @@
         "porque": "Une el arte con la fertilidad: tejer, pintar y florecer son formas de crear. Y su ida y vuelta explica por qué las flores desaparecen y regresan.",
         "fuente": "descubrimiento",
         "estado": "publicado"
+      },
+      {
+        "id": "jardin_sobre_los_cielos",
+        "titulo": "El jardín arriba de los nueve cielos",
+        "texto": "Un cronista de Tlaxcala contó que Xochiquetzal vivía más arriba de los nueve cielos, en un lugar lleno de fuentes, arroyos y flores, donde corría un viento fresco. La cuidaban otras diosas y la acompañaba un grupo de enanos y bufones que la alegraban con música y bailes, y que eran sus mensajeros ante los demás dioses. Allí hilaban y tejían telas tan bellas que nadie entre los humanos podía igualarlas. Decía también que antes había sido compañera de Tláloc.",
+        "porque": "Poner el taller de tejido en el cielo dice cuánto valoraban ese trabajo. Hacer una tela hermosa era, para ellos, cosa de diosas.",
+        "fuente": "vinculo:tlaloc",
+        "estado": "publicado"
       }
     ],
     "pistas_deduccion": [
@@ -10038,6 +10262,14 @@
         "texto": "Todo estaba a oscuras y los dioses se reunieron en Teotihuacan para crear el sol. Alguien tenía que saltar a una gran hoguera y volver transformado en luz. Se ofreció Tecciztécatl, orgulloso y cargado de regalos caros. Pero frente al fuego se frenó una y otra vez. Nanáhuatl, humilde y enfermo, saltó sin dudar. Tecciztécatl, avergonzado, fue detrás. Primero salió el sol, rojo y brillante; después la luna, que brillaba igual. A los dioses les pareció mal que hubiera dos luces iguales, y uno le arrojó un conejo a la cara. Ahí quedó marcado, y por eso la luna brilla menos.",
         "porque": "Explica dos cosas que se ven todos los días y noches: por qué la luna brilla menos que el sol y qué dibujan sus manchas. Y premia al que no tenía nada para mostrar.",
         "fuente": "descubrimiento",
+        "estado": "publicado"
+      },
+      {
+        "id": "el_viento",
+        "titulo": "El sol y la luna que no se movían",
+        "texto": "Cuando por fin salieron el sol y la luna, pasó algo que nadie esperaba: se quedaron quietos. No se movían del lugar. Los dioses probaron de todo, pero el sol seguía clavado en el cielo. Entonces empezó a soplar un viento muy fuerte, y recién ahí el sol se puso en marcha. La luna esperó un poco donde estaba y después arrancó también. Por eso se separaron: desde entonces uno alumbra de día y la otra de noche.",
+        "porque": "Responde una pregunta que parece simple: por qué el sol y la luna no andan juntos. La respuesta es que salieron en distinto momento.",
+        "fuente": "vinculo:quetzalcoatl",
         "estado": "publicado"
       }
     ],

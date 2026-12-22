@@ -2,7 +2,7 @@
 
 Cómo funciona Mundo de Mitos hoy: qué desbloquea qué, cuándo hay premio, qué pasa al fallar y qué cambia con la dificultad.
 
-Al día con la versión **3.26.0** (22/12/2026). Describe lo que está publicado. Lo que está en borrador figura aparte, al final.
+Al día con la versión **3.27.0** (22/12/2026). Describe lo que está publicado. Lo que está en borrador figura aparte, al final.
 
 ## 1. El juego en un minuto
 
@@ -81,7 +81,7 @@ Cada capítulo se enciende de una manera fija, y la carta dice cuál:
 | Cómo se enciende | Capítulos |
 |---|---|
 | Conseguir la carta (el primero) | 118 |
-| Tener también la carta de otro personaje relacionado (se enciende solo) | 62 |
+| Tener también la carta de otro personaje relacionado (se enciende solo) | 91 |
 | Ordená el Mito | 55 |
 | Espejo de los Mundos | 38 |
 | La Encrucijada | 17 |
