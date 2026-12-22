@@ -2,7 +2,8 @@
    nuevas (La Balanza de Maat, El Puente de Rama y El Viaje al Mictlán).
    Va después de nucleo.js, iconos-ui.js y pantalla.js.
 
-   prepararAventura()       carga personajes y perfil, y enciende lo que faltaba
+   prepararAventura(id)     carga personajes y perfil, y enciende lo que faltaba. Si
+                            falta la carta que abre el juego, lo cuenta y devuelve false
    progresoAventura(id)     lo ganado en ese juego, guardado en el perfil activo
    completarAventura(...)   guarda un tramo y devuelve los capítulos que encendió
    hojaCuento(hoja, {...})  la hoja con el final de un tramo: relato y ¿Por qué?
@@ -10,11 +11,19 @@
    Sus textos viven en data/<juego>.json. Qué capítulo enciende cada tramo está en
    AVENTURAS, en nucleo.js. */
 
-/* Los tres se juegan sin cartas: si los personajes no cargan, se sigue igual. */
-async function prepararAventura() {
-  try { await cargarPersonajes(); } catch (e) { /* sin cartas: se juega igual */ }
+async function prepararAventura(id) {
+  try { await cargarPersonajes(); } catch (e) { /* las cartas ganadas están en el perfil: alcanza para jugar */ }
   cargarEstado();
   reconciliarVinculos();
+  if (aventuraAbierta(id)) return true;
+  const enObra = personajes.length > 0 && aventuraEnConstruccion(id);
+  const pantalla = document.querySelector(".pantalla");
+  pantalla.querySelectorAll(":scope > :not(.barra)").forEach(e => e.classList.add("oculto"));
+  pantalla.insertAdjacentHTML("beforeend", `<div class="vacio placa">${iconoUI(id)}
+    <h2>${enObra ? "En construcción" : "Todavía no se abrió"}</h2>
+    <p>${enObra ? "Este juego se abre con una carta que todavía no llegó. Cuando esté lista, vas a poder conseguirla en el Oráculo." : "Este juego se abre cuando conseguís la carta de su personaje. Abrí cartas en el Oráculo y volvé."}</p>
+    <a class="boton boton--oro" href="${enObra ? "index.html" : "oraculo.html"}">${enObra ? "Volver al inicio" : "Ir al Oráculo"}</a></div>`);
+  return false;
 }
 
 function progresoAventura(id) {

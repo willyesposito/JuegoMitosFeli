@@ -17,8 +17,10 @@ const MODULOS = [
   { id: "mapa",      nombre: "El Mapa",         icono: "mapa",      href: "mapa.html",      alto: [-.22, .870, .42, 12.5], ancho: [-.40, .66, .42, 12.5] },
   { id: "espejo",    nombre: "El Espejo",       icono: "espejo",    href: "espejo.html",    alto: [.27, .555, .37, 15],  ancho: [.285, .68, .40, 15] },
   { id: "balanza",     nombre: "La Balanza de Maat", icono: "balanza",     href: "balanza.html",     grupo: 1, alto: [-.18, .300, .48, 14.5], ancho: [-.365, .62, .46, 13.5] },
-  { id: "puente",      nombre: "El Puente de Rama",  icono: "puente",      href: "puente.html",      grupo: 1, alto: [.20, .575, .46, 14],   ancho: [-.185, .48, .44, 15] },
-  { id: "mictlan",     nombre: "El Viaje al Mictlán", icono: "mictlan",    href: "mictlan.html",     grupo: 1, alto: [-.20, .840, .46, 12.5], ancho: [.015, .66, .50, 12.5] },
+  { id: "puente",      nombre: "El Puente de Rama",  icono: "puente",      href: "puente.html",      grupo: 1, alto: [.20, .575, .46, 14],   ancho: [-.185, .48, .44, 15],
+    espera: "Vas a encajar piedras para cruzar el mar hasta Lanka. Se abre cuando llegue la carta de Rama." },
+  { id: "mictlan",     nombre: "El Viaje al Mictlán", icono: "mictlan",    href: "mictlan.html",     grupo: 1, alto: [-.20, .840, .46, 12.5], ancho: [.015, .66, .50, 12.5],
+    espera: "Vas a guiar a un perro por el camino más largo de los mitos aztecas. Se abre cuando llegue la carta de Mictlantecuhtli." },
   { id: "encrucijada", nombre: "La Encrucijada",     icono: "encrucijada", href: "encrucijada.html", grupo: 1, alto: [.29, .195, .33, 18],  ancho: [.205, .46, .40, 16],
     espera: "Cada desafío va a ser un problema sacado de un mito. Vas a elegir cuál de tus héroes puede resolverlo." },
   { id: "reliquias",   nombre: "Las Reliquias",      icono: "reliquia",   href: "reliquias.html",   grupo: 1, alto: [.27, .885, .34, 14.5], ancho: [.385, .60, .42, 14],
@@ -117,9 +119,11 @@ async function progresoReliquias() {
 // porque al volver a jugar se empiezan de nuevo
 async function progresoEtapas(id, campo) {
   const [datosJuego] = await publicadosDe(id);
-  if (!datosJuego) return null;
-  const total = datosJuego[campo].length, hechas = estado[id]?.completos || [];
-  return fraccion(hechas.includes("final") ? total : Math.min(total, hechas.length), total);
+  if (!datosJuego || aventuraEnConstruccion(id)) return null;
+  if (!aventuraAbierta(id)) return fraccion(0, 0, "por abrir");
+  const hechas = estado[id]?.completos || [], abiertos = datosJuego[campo].filter(x => aventuraAbierta(id, x.id));
+  const hechos = campo === "casos" ? abiertos.filter(c => hechas.includes(c.id)).length : hechas.includes("final") ? abiertos.length : hechas.length;
+  return fraccion(Math.min(hechos, abiertos.length), abiertos.length);
 }
 
 const PROGRESO_POR_MODULO = {

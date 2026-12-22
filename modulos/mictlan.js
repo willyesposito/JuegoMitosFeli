@@ -186,7 +186,7 @@ async function iniciar() {
     guia("No pude cargar el camino. Probá de nuevo con conexión.");
     return;
   }
-  await prepararAventura();
+  if (!await prepararAventura("mictlan")) return;
   $m("camino").addEventListener("pointerdown", bajaDedo);
   addEventListener("pointerup", subeDedo);
   addEventListener("pointercancel", () => { tactoCamino = null; });
