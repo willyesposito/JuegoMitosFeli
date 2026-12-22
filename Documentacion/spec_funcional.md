@@ -4,7 +4,7 @@
 
 ## 0. Hub shell
 
-Pantalla principal: título del mundo, contador global ("Descubriste 34 de 80 héroes · 6 con historia completa") y una tarjeta grande por módulo con ícono, nombre y progreso propio. Navegación de una sola profundidad: hub → módulo → volver. Botón volver siempre visible y grande.
+Pantalla principal: título del mundo, contador global ("34 de 85 héroes descubiertos"), una isla por módulo con su nombre y su progreso, y una sola sugerencia de próxima aventura. El aspecto está en `direccion_visual_juego.md`. Navegación de una sola profundidad: hub → módulo → volver. Botón volver siempre visible y grande.
 
 ### 0.1 Perfiles de partida (5 slots)
 

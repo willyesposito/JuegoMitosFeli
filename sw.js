@@ -1,7 +1,7 @@
 /* Service worker: deja el juego disponible offline una vez cargado.
    Al cambiar cualquier archivo, subir la versión para que se actualice la caché. */
 
-const VERSION = "feli-mitos-v3.12.0";
+const VERSION = "feli-mitos-v3.13.0";
 const ARCHIVOS = [
   "./",
   "index.html",
@@ -54,7 +54,9 @@ const ARCHIVOS = [
   "modulos/carta3d/efectos.js",
   "modulos/carta3d/motor.js",
   "modulos/carta3d/mundos.js",
-  "modulos/carta3d/cuadro.js"
+  "modulos/carta3d/cuadro.js",
+  "modulos/carta3d/formas.js",
+  "modulos/carta3d/portada.js"
 ];
 
 // Ilustraciones de personaje. Van una por una y no por carpeta: el service

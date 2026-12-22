@@ -26,24 +26,21 @@
 
   <main class="hub-portada">
     <div class="hub-cielo" id="hub-cielo" aria-hidden="true"></div>
+    <canvas class="hub-lienzo" id="hub-lienzo" aria-hidden="true"></canvas>
 
     <header class="hub-header">
-      <span class="hub-header-spacer" aria-hidden="true"></span>
+      <button class="hub-boton" id="boton-config-hub" aria-label="Opciones"><svg class="icono-ui" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h9M18 7h2M4 12h2M11 12h9M4 17h9M18 17h2"/><circle cx="15.5" cy="7" r="2.2"/><circle cx="8.5" cy="12" r="2.2"/><circle cx="15.5" cy="17" r="2.2"/></svg></button>
       <div class="hub-header-centro">
         <h1 class="hub-wordmark">Mundo de Mitos</h1>
         <p class="hub-contador" id="hub-contador" aria-live="polite">Cargando tu progreso…</p>
       </div>
-      <button class="hub-avatar" id="hub-avatar" aria-haspopup="true" aria-label="Cambiar de perfil"></button>
+      <button class="hub-boton hub-avatar" id="hub-avatar" aria-haspopup="true" aria-label="Cambiar de perfil"></button>
     </header>
 
-    <nav class="hub-constelacion" id="hub-constelacion" aria-label="Módulos del juego"></nav>
+    <nav class="hub-lugares" id="hub-lugares" aria-label="Módulos del juego"></nav>
 
     <a class="hub-proxima oculta" id="hub-proxima" href="#"></a>
   </main>
-
-  <footer class="hub-pie">
-    <button class="boton-config" id="boton-config-hub" aria-label="Opciones" title="Opciones">⚙️</button>
-  </footer>
 
   <!-- Selector / gestión de perfiles -->
   <div class="detalle-fondo oculto" id="modal-perfiles" role="dialog" aria-modal="true">
@@ -81,9 +78,9 @@
   <div class="detalle-fondo oculto" id="modal-config" role="dialog" aria-modal="true">
     <div class="pregunta-caja config-caja">
       <h2>Opciones</h2>
-      <p class="config-nota">Zona para personas grandes 🧑‍🔧</p>
-      <button class="boton-secundario" id="boton-sonido">🔊 Sonido activado</button>
-      <button class="boton-secundario" id="boton-perfiles-config">👤 Gestionar perfiles</button>
+      <p class="config-nota">Zona para personas grandes</p>
+      <button class="boton-secundario" id="boton-sonido">Sonido activado</button>
+      <button class="boton-secundario" id="boton-perfiles-config">Gestionar perfiles</button>
       <button class="boton-secundario" id="boton-mazo-curado">Cargar mazo inicial curado</button>
       <button class="boton-secundario" id="boton-reset">Reiniciar este perfil</button>
       <button class="boton-principal" id="boton-cerrar-config">Cerrar</button>

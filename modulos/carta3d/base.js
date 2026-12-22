@@ -53,13 +53,14 @@ export function encuadra(M, s, cx, cy, alto) { s.camZ = 2.8 * M.h / alto / 2 / M
 /* Una escena siempre viva detrás de la pantalla de un módulo (Espejo, Ordená).
    `crea` recibe el motor y devuelve la escena, que tiene que decir si está `activa`
    (todos los cuadros) o de fondo (la mitad: alcanza y gasta menos batería).
+   Con `inclina`, la escena acompaña el movimiento del teléfono.
    Rechaza si el dispositivo no puede con el 3D. */
-export async function vivir(lienzo, crea) {
+export async function vivir(lienzo, crea, { inclina = false } = {}) {
   if (!puede()) throw new Error('sin 3D');
   await cargarComun();
   const M = new Motor(lienzo), E = crea(M), v = { M, E, t: 0, vivo: true, cuadro, medir }; let antes = 0, n = 0, cuadros = [];
   function medir() { M.medida(innerWidth, innerHeight, devicePixelRatio || 1); E.alMedir?.(); }
-  function cuadro(dt) { v.t += dt; M.mueve(dt, v.t); E.avanza(v.t); E.antes?.(); M.dibuja(E.esc); E.despues?.(v.t); }
+  function cuadro(dt, ver = true) { v.t += dt; M.mueve(dt, v.t); E.avanza(v.t); if (ver) { E.antes?.(); M.dibuja(E.esc); } E.despues?.(v.t); }
   const bucle = ms => {
     if (!v.vivo) return; requestAnimationFrame(bucle); if (document.hidden) { antes = 0; return; } if (!E.activa && n++ % 2) return;
     const d = antes ? ms - antes : 0; antes = ms; if (E.activa && d && d < 250) { cuadros.push(d); if (cuadros.length >= 50) { const m = cuadros.sort((a, b) => a - b)[25]; cuadros = []; if (m > 19 && M.calidad > .5) { M.calidad *= .82; medir(); } } }
@@ -67,9 +68,16 @@ export async function vivir(lienzo, crea) {
   };
   const mueve = e => { M.puntero.activo = e.type !== 'pointerup' && e.type !== 'pointercancel'; M.puntero.x = e.clientX / innerWidth * 2 - 1; M.puntero.y = 1 - e.clientY / innerHeight * 2; };
   for (const x of ['pointerdown', 'pointermove', 'pointerup', 'pointercancel']) addEventListener(x, e => { if (E.activa) mueve(e); }, { passive: true });
+  if (inclina) {
+    // cómo se tiene el teléfono en reposo se va aprendiendo solo: cuenta el cambio, no la posición
+    let base = null; addEventListener('deviceorientation', e => {
+      if (e.gamma == null) return; const a = (screen.orientation?.angle ?? 0) * Math.PI / 180, g = e.gamma, b = e.beta, x = g * Math.cos(a) + b * Math.sin(a), y = b * Math.cos(a) - g * Math.sin(a);
+      base ??= [x, y]; base[0] += (x - base[0]) * .01; base[1] += (y - base[1]) * .01; const c = v => Math.max(-1, Math.min(1, v / 22)); M.giro = { x: c(x - base[0]), y: c(y - base[1]) };
+    });
+  }
   addEventListener('resize', medir); medir(); M.r.setRenderTarget(M.rt); M.r.compile(E.esc, M.cam); requestAnimationFrame(bucle);
   v.alCortarse = f => lienzo.addEventListener('webglcontextlost', e => { e.preventDefault(); v.vivo = false; f(); });
   // para las pruebas: avanza `d` segundos y devuelve la imagen
-  v.ir = d => { v.vivo = false; while (d > 0) { cuadro(Math.min(.05, d)); d -= .05; } return lienzo.toDataURL('image/jpeg', .9); };
+  v.ir = d => { v.vivo = false; while (d > 0) { cuadro(Math.min(.05, d), d <= .05); d -= .05; } return lienzo.toDataURL('image/jpeg', .9); };
   return v;
 }
