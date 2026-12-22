@@ -134,7 +134,7 @@ Todas las imágenes de la columna «Imagen integrada» están integradas. La col
 | Rómulo y Remo (`romulo_remo`) | [imagenes/romulo_remo.jpg](../imagenes/romulo_remo.jpg) | — | Rehecha en diciembre de 2026. Discuten por los buitres: doce para Rómulo y seis para Remo; la loba de luz es interpretación | — | Cuarta tanda, [episodios y fuentes](criterio_riqueza_narrativa_2026-11-04.md) |
 | Selene (`selene`) | [imagenes/selene.jpg](../imagenes/selene.jpg) | — | Rehecha en diciembre de 2026; se aprueba al mergear su PR. Carro de plata con dos caballos de luz y corona (Himno homérico 32) | — | Tanda 2, [episodios y fuentes](criterio_riqueza_narrativa_2026-11-04.md) |
 | Sif (`sif`) | [imagenes/sif.jpg](../imagenes/sif.jpg) | — | Sin constancia | — | [C] |
-| Sigurd (`sigurd`) | [imagenes/sigurd.jpg](../imagenes/sigurd.jpg) | — | Sin constancia | — | [C] |
+| Sigurd (`sigurd`) | [imagenes/sigurd.jpg](../imagenes/sigurd.jpg) | — | Rehecha de cero en diciembre de 2026. Espera a Fafnir en el pozo, con Gram en las manos; la luz de la espada es interpretación | — | Cuarta tanda, [episodios y fuentes](criterio_riqueza_narrativa_2026-11-04.md) |
 | Skadi (`skadi`) | [imagenes/skadi.jpg](../imagenes/skadi.jpg) | — | Retocada en diciembre de 2026 sobre la anterior, con más magia; se aprueba al mergear su PR. | — | Tercera tanda |
 | Teseo (`teseo`) | [imagenes/teseo.jpg](../imagenes/teseo.jpg) | — | Mención histórica; sin acta individual | — | [H] |
 | Thor (`thor`) | [imagenes/thor.jpg](../imagenes/thor.jpg) | — | Rehecha en diciembre de 2026; se aprueba al mergear su PR. En su carro tirado por dos cabras, con Mjölnir y rayos (Gylfaginning) | — | Tanda 2, [episodios y fuentes](criterio_riqueza_narrativa_2026-11-04.md) |
