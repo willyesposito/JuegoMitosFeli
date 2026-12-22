@@ -1,7 +1,7 @@
 /* Service worker: deja el juego disponible offline una vez cargado.
    Al cambiar cualquier archivo, subir la versión para que se actualice la caché. */
 
-const VERSION = "feli-mitos-v3.21.5";
+const VERSION = "feli-mitos-v3.21.6";
 const ARCHIVOS = [
   "./",
   "index.html",
@@ -570,24 +570,27 @@ const IMAGENES = [
 ];
 
 function guardar(cache, url) {
-  return fetch(new Request(url, { cache: "reload" })).then(respuesta => {
+  return fetch(new Request(url, { cache: "no-cache" })).then(respuesta => {
     if (!respuesta.ok) throw new Error(url);
     return cache.put(url, respuesta);
   });
 }
 
+function deAPocos(lista, juntos, hacer) {
+  const cola = [...lista], sigue = () => cola.length ? hacer(cola.shift()).then(sigue) : undefined;
+  return Promise.all(Array.from({ length: juntos }, sigue));
+}
+
 self.addEventListener("install", evento => {
   // cache.addAll(ARCHIVOS) por sí solo puede traer bytes viejos: el fetch
   // interno respeta el caché HTTP del navegador, y el server no manda
-  // cache-control. { cache: "reload" } fuerza a ir siempre a la red en
-  // cada instalación, así una versión nueva de verdad trae contenido nuevo.
+  // cache-control. { cache: "no-cache" } pregunta siempre al server, así una
+  // versión nueva de verdad trae contenido nuevo, pero solo baja lo que cambió.
+  // De a pocos por vez, para no trabar a los equipos lentos mientras juegan.
   evento.waitUntil(
     caches.open(VERSION)
-      .then(cache => Promise.all(
-        ARCHIVOS.map(url => guardar(cache, url))
-      ).then(() => Promise.all(
-        IMAGENES.map(url => guardar(cache, url).catch(() => {}))
-      )))
+      .then(cache => deAPocos(ARCHIVOS, 6, url => guardar(cache, url))
+        .then(() => deAPocos(IMAGENES, 3, url => guardar(cache, url).catch(() => {}))))
       .then(() => self.skipWaiting())
   );
 });
