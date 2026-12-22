@@ -46,8 +46,8 @@ Todas las imágenes de la columna «Imagen integrada» están integradas. La col
 | Ariadna (`ariadna`) | [imagenes/ariadna.png](../imagenes/ariadna.png) | — | Sin constancia | — | [C] |
 | Artemisa (`artemisa`) | [imagenes/artemisa.jpg](../imagenes/artemisa.jpg) | — | Sin constancia | — | [C] |
 | Atalanta (`atalanta`) | [imagenes/atalanta.png](../imagenes/atalanta.png) | — | Sin constancia | — | [C] |
-| Atenea (`atenea`) | [imagenes/atenea.jpg](../imagenes/atenea.jpg) | — | Mención histórica; sin acta individual | — | [H] |
-| Atlas (`atlas`) | [imagenes/atlas.jpg](../imagenes/atlas.jpg) | — | Sin constancia | — | [C] |
+| Atenea (`atenea`) | [imagenes/atenea.jpg](../imagenes/atenea.jpg) | — | Integrada el 2026-12-21 con OK de Willy, que quiere volver a revisarla. Escudo con la lechuza y olivo | — | Archivo `16_atenea_TESEO_20261107T1720.png` de Drive |
+| Atlas (`atlas`) | [imagenes/atlas.jpg](../imagenes/atlas.jpg) | — | Integrada el 2026-12-21 con OK de Willy, que quiere volver a revisarla. De pie en la galaxia, con el cielo en alto | — | Archivo `14_atlas_TESEO_20261107T1720.png` de Drive |
 | Balder (`balder`) | [imagenes/balder.jpg](../imagenes/balder.jpg) | — | Rehecha en diciembre de 2026; se aprueba al mergear el PR #75. Salón Breidablik y cosas que juraron no dañarlo (Gylfaginning 22 y 49); objetos flotando: interpretación artística | — | [PR #75](https://github.com/willyesposito/JuegoMitosFeli/pull/75) |
 | Belerofonte (`belerofonte`) | [imagenes/belerofonte.jpg](../imagenes/belerofonte.jpg) | — | Aprobada por Willy en la carpeta `02_Aprobadas` de Drive, noviembre de 2026; integrada en diciembre. Montado en Pegaso con la brida de oro | — | Archivo `08_belerofonte_TESEO_20261107T1720.png` |
 | Calipso (`calipso`) | [imagenes/calipso.jpg](../imagenes/calipso.jpg) | — | Sin constancia | — | [C] |
@@ -72,14 +72,14 @@ Todas las imágenes de la columna «Imagen integrada» están integradas. La col
 | Fenrir (`fenrir`) | [imagenes/fenrir.png](../imagenes/fenrir.png) | — | Sin constancia | — | [C] |
 | Freya (`freya`) | [imagenes/freya.jpg](../imagenes/freya.jpg) | — | Sin constancia | — | [C] |
 | Frigg (`frigg`) | [imagenes/frigg.jpg](../imagenes/frigg.jpg) | — | Rehecha en diciembre de 2026; se aprueba al mergear el PR #75. Juramento de todas las cosas, menos el muérdago (Gylfaginning 49); hilos de luz: interpretación artística | — | [PR #75](https://github.com/willyesposito/JuegoMitosFeli/pull/75) |
-| Hades (`hades`) | [imagenes/hades.jpg](../imagenes/hades.jpg) | — | Sin constancia | — | [C] |
+| Hades (`hades`) | [imagenes/hades.jpg](../imagenes/hades.jpg) | — | Integrada el 2026-12-21 con OK de Willy, que quiere volver a revisarla. Casco en la mano, en su reino | — | Archivo `28_hades_TESEO_20261107T1720.png` de Drive |
 | Héctor (`hector`) | [imagenes/hector.png](../imagenes/hector.png) | — | Sin constancia | — | [C] |
 | Hefesto (`hefesto`) | [imagenes/hefesto.png](../imagenes/hefesto.png) | — | Sin constancia | — | [C] |
 | Heimdall (`heimdall`) | [imagenes/heimdall.jpg](../imagenes/heimdall.jpg) | — | Sin constancia | — | [C] |
 | Hel (`hel`) | [imagenes/hel.jpg](../imagenes/hel.jpg) | — | Rehecha en diciembre de 2026; se aprueba al mergear el PR #75. Mitad color piel y mitad azul oscuro (Gylfaginning 34); almas al fondo y brillo: interpretación artística | — | [PR #75](https://github.com/willyesposito/JuegoMitosFeli/pull/75) |
 | Helena (`helena`) | [imagenes/helena.jpg](../imagenes/helena.jpg) | — | Rehecha en diciembre de 2026; se aprueba al mergear el PR #75. En las murallas de Troya (Ilíada 3), con la flota griega; bordados de barcos: interpretación artística | — | [PR #75](https://github.com/willyesposito/JuegoMitosFeli/pull/75) |
 | Helios (`helios`) | [imagenes/helios.png](../imagenes/helios.png) | — | Sin constancia | — | [C] |
-| Hera (`hera`) | [imagenes/hera.jpg](../imagenes/hera.jpg) | — | Sin constancia | — | [C] |
+| Hera (`hera`) | [imagenes/hera.jpg](../imagenes/hera.jpg) | — | Integrada el 2026-12-21 con OK de Willy, que quiere volver a revisarla. Pavo real, en un jardín | — | Archivo `26_hera_TESEO_20261107T1720.png` de Drive |
 | Heracles (`heracles`) | [imagenes/heracles.jpg](../imagenes/heracles.jpg) | — | Sin constancia | — | [C] |
 | Hermes (`hermes`) | [imagenes/hermes.jpg](../imagenes/hermes.jpg) | — | Sin constancia | — | [C] |
 | Hestia (`hestia`) | [imagenes/hestia.png](../imagenes/hestia.png) | — | Sin constancia | — | [C] |
@@ -95,7 +95,7 @@ Todas las imágenes de la columna «Imagen integrada» están integradas. La col
 | Nausícaa (`nausicaa`) | [imagenes/nausicaa.png](../imagenes/nausicaa.png) | — | Sin constancia | — | [C] |
 | Nike (`nike`) | [imagenes/nike.png](../imagenes/nike.png) | — | Sin constancia | — | [C] |
 | Njörd (`njord`) | [imagenes/njord.png](../imagenes/njord.png) | — | Sin constancia | — | [C] |
-| Odín (`odin`) | [imagenes/odin.jpg](../imagenes/odin.jpg) | — | Sin constancia | — | [C] |
+| Odín (`odin`) | [imagenes/odin.jpg](../imagenes/odin.jpg) | — | Integrada el 2026-12-21 con OK de Willy, que quiere volver a revisarla. Lanza, dos cuervos y nieve | — | Archivo `20_odin_TESEO_20261107T1720.png` de Drive |
 | Odiseo (`odiseo`) | [imagenes/odiseo.png](../imagenes/odiseo.png) | — | Sin constancia | — | [C] |
 | Orfeo (`orfeo`) | [imagenes/orfeo.png](../imagenes/orfeo.png) | — | Sin constancia | — | [C] |
 | Orión (`orion`) | [imagenes/orion.png](../imagenes/orion.png) | — | Sin constancia | — | [C] |
@@ -107,7 +107,7 @@ Todas las imágenes de la columna «Imagen integrada» están integradas. La col
 | Pentesilea (`pentesilea`) | [imagenes/pentesilea.png](../imagenes/pentesilea.png) | — | Sin constancia | — | [C] |
 | Perséfone (`persefone`) | [imagenes/persefone.jpg](../imagenes/persefone.jpg) | — | Sin constancia | — | [C] |
 | Perseo (`perseo`) | [imagenes/perseo.jpg](../imagenes/perseo.jpg) | — | Sin constancia | — | [C] |
-| Poseidón (`poseidon`) | [imagenes/poseidon.png](../imagenes/poseidon.png) | — | Sin constancia | — | [C] |
+| Poseidón (`poseidon`) | [imagenes/poseidon.jpg](../imagenes/poseidon.jpg) | — | Integrada el 2026-12-21 con OK de Willy, que quiere volver a revisarla. Tridente que levanta el mar | — | Archivo `27_poseidon_TESEO_20261107T1720.png` de Drive |
 | Prometeo (`prometeo`) | [imagenes/prometeo.png](../imagenes/prometeo.png) | — | Sin constancia | — | [C] |
 | Psique (`psique`) | [imagenes/psique.jpg](../imagenes/psique.jpg) | — | Sin constancia | — | [C] |
 | Quirón (`quiron`) | [imagenes/quiron.png](../imagenes/quiron.png) | — | Sin constancia | — | [C] |
@@ -120,7 +120,7 @@ Todas las imágenes de la columna «Imagen integrada» están integradas. La col
 | Teseo (`teseo`) | [imagenes/teseo.jpg](../imagenes/teseo.jpg) | — | Mención histórica; sin acta individual | — | [H] |
 | Thor (`thor`) | [imagenes/thor.png](../imagenes/thor.png) | — | Sin constancia | — | [C] |
 | Tyr (`tyr`) | [imagenes/tyr.png](../imagenes/tyr.png) | — | Sin constancia | — | [C] |
-| Zeus (`zeus`) | [imagenes/zeus.jpg](../imagenes/zeus.jpg) | — | Aprobada histórica; revisar estilo vigente | 2026-09-04 (sin hora/zona en fuente) | [Z] |
+| Zeus (`zeus`) | [imagenes/zeus.jpg](../imagenes/zeus.jpg) | — | Integrada el 2026-12-21 con OK de Willy, que quiere volver a revisarla. Rayo en la mano y cielo de tormenta | — | Archivo `25_zeus_TESEO_20261107T1720.png` de Drive |
 
 ## Propuestas pendientes: qué queda por decidir
 

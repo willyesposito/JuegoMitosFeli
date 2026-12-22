@@ -2187,7 +2187,7 @@
         "composicion": 1179
       },
       "campos": {
-        "silueta": "arco curvo + flecha diagonal + cuerpo ligero; alas sólo si ya están autorizadas por la implementación visual del personaje.",
+        "silueta": "arco curvo + flecha diagonal + cuerpo ligero + alas doradas.",
         "edad": "adulto joven de aspecto claramente juvenil pero no infantil; delgado.",
         "accion": "apunta sin tensión bélica; gesto travieso-amable.",
         "composicion": "dejar aire delante de la flecha; evitar que arco y cuerpo formen una masa cerrada."
@@ -2220,7 +2220,7 @@
         "composicion": 1193
       },
       "campos": {
-        "silueta": "cabeza humana alta + pecho y patas de león en reposo; no sumar alas si no están autorizadas.",
+        "silueta": "cabeza humana alta + pecho y patas de león en reposo + alas de ave plegadas.",
         "edad": "figura híbrida adulta; cuerpo de león robusto y presencia majestuosa.",
         "accion": "mira con curiosidad a quien responde; quietud de acertijo, no amenaza.",
         "composicion": "camino bloqueado queda visible y el cuerpo leonino debe leerse completo; aire alrededor del rostro humano."
@@ -2517,7 +2517,7 @@
         "composicion": 1319
       },
       "campos": {
-        "silueta": "flauta de caña horizontal + cuerpo compacto + vegetación de bosque; no agregar patas, cuernos u otros rasgos anatómicos si la ficha visual no los autoriza expresamente.",
+        "silueta": "flauta de caña horizontal + cuerpo compacto + vegetación de bosque + patas de cabra y dos cuernos cortos.",
         "edad": "adulto maduro; bajo y compacto.",
         "accion": "sentado o apoyado tocando la flauta.",
         "composicion": "composición baja con bosque lateral; aire alrededor de las cañas para que el instrumento sea legible."
@@ -3264,7 +3264,7 @@
           "distancia": 1.340782,
           "lectura_filtro": "misma morfología y lectura; riesgo numérico bajo",
           "separadores": {
-            "silueta": "Dioniso: racimos/vides y tela teatral creando contorno orgánico + postura abierta de anfitrión. Cuerpo: adulto joven-maduro; contextura media. Frente a Pan: flauta de caña horizontal + cuerpo compacto + vegetación de bosque; no agregar patas, cuernos u otros rasgos anatómicos si la ficha visual no los autoriza expresamente. Cuerpo: adulto maduro; bajo y compacto. Conservar este contraste anatómico/corporal además del atributo; no resolverlo sólo por color u objeto.",
+            "silueta": "Dioniso: racimos/vides y tela teatral creando contorno orgánico + postura abierta de anfitrión. Cuerpo: adulto joven-maduro; contextura media. Frente a Pan: flauta de caña horizontal + cuerpo compacto + vegetación de bosque + patas de cabra y dos cuernos cortos. Cuerpo: adulto maduro; bajo y compacto. Conservar este contraste anatómico/corporal además del atributo; no resolverlo sólo por color u objeto.",
             "pose": "Dioniso: una mano invita y otra sostiene máscara teatral o elemento de escena; celebración sin alcohol protagonista. Frente a Pan: sentado o apoyado tocando la flauta. No sustituir la acción del objetivo por la del comparador.",
             "composicion": "Dioniso: formas orgánicas rodean sin cerrar el cuerpo; reservar aire para el gesto de invitación. Frente a Pan: composición baja con bosque lateral; aire alrededor de las cañas para que el instrumento sea legible. Conservar la distribución y el espacio negativo del objetivo, no copiar los del comparador."
           }
@@ -3406,11 +3406,11 @@
       "comparaciones": [
         {
           "riesgo": "Minotauro",
-          "motivo": "riesgo caprino/taurino ya nombrado; evitar inventar híbrido en Pan",
+          "motivo": "riesgo caprino/taurino ya nombrado; Pan es mitad cabra, chico y liviano",
           "distancia": 3.407821,
           "lectura_filtro": "morfología o lectura distinta: control semántico/compositivo, no colisión anatómica",
           "separadores": {
-            "silueta": "Pan: flauta de caña horizontal + cuerpo compacto + vegetación de bosque; no agregar patas, cuernos u otros rasgos anatómicos si la ficha visual no los autoriza expresamente. Cuerpo: adulto maduro; bajo y compacto. Frente a Minotauro: cuernos largos + hombros enormes + postura ligeramente encorvada sobre anatomía toro-humano. Cuerpo: adulto híbrido; torso humanoide muy ancho y pesado, con piernas taurinas terminadas en pezuñas. Sin piernas ni pies humanos. Conservar este contraste anatómico/corporal además del atributo; no resolverlo sólo por color u objeto.",
+            "silueta": "Pan: flauta de caña horizontal + cuerpo compacto + vegetación de bosque + patas de cabra y dos cuernos cortos. Cuerpo: adulto maduro; bajo y compacto. Frente a Minotauro: cuernos largos + hombros enormes + postura ligeramente encorvada sobre anatomía toro-humano. Cuerpo: adulto híbrido; torso humanoide muy ancho y pesado, con piernas taurinas terminadas en pezuñas. Sin piernas ni pies humanos. Conservar este contraste anatómico/corporal además del atributo; no resolverlo sólo por color u objeto.",
             "pose": "Pan: sentado o apoyado tocando la flauta. Frente a Minotauro: observa o decide camino; no carga hacia cámara. No sustituir la acción del objetivo por la del comparador.",
             "composicion": "Pan: composición baja con bosque lateral; aire alrededor de las cañas para que el instrumento sea legible. Frente a Minotauro: transición anatómica completa en imagen maestra; laberinto subordinado y aire alrededor de ambos cuernos. Conservar la distribución y el espacio negativo del objetivo, no copiar los del comparador."
           }
@@ -3421,7 +3421,7 @@
           "distancia": 1.435754,
           "lectura_filtro": "misma morfología y lectura; riesgo numérico bajo",
           "separadores": {
-            "silueta": "Pan: flauta de caña horizontal + cuerpo compacto + vegetación de bosque; no agregar patas, cuernos u otros rasgos anatómicos si la ficha visual no los autoriza expresamente. Cuerpo: adulto maduro; bajo y compacto. Frente a Orfeo: lira amplia cruzada en diagonal baja + hombros relajados + manos finas activas. Cuerpo: adulto joven; delgado. Conservar este contraste anatómico/corporal además del atributo; no resolverlo sólo por color u objeto.",
+            "silueta": "Pan: flauta de caña horizontal + cuerpo compacto + vegetación de bosque + patas de cabra y dos cuernos cortos. Cuerpo: adulto maduro; bajo y compacto. Frente a Orfeo: lira amplia cruzada en diagonal baja + hombros relajados + manos finas activas. Cuerpo: adulto joven; delgado. Conservar este contraste anatómico/corporal además del atributo; no resolverlo sólo por color u objeto.",
             "pose": "Pan: sentado o apoyado tocando la flauta. Frente a Orfeo: sentado o apoyado tocando la lira. No sustituir la acción del objetivo por la del comparador.",
             "composicion": "Pan: composición baja con bosque lateral; aire alrededor de las cañas para que el instrumento sea legible. Frente a Orfeo: pequeños elementos del entorno pueden orientarse hacia la música; mantener aire íntimo alrededor de la figura. Conservar la distribución y el espacio negativo del objetivo, no copiar los del comparador."
           }
@@ -3432,7 +3432,7 @@
           "distancia": 1.340782,
           "lectura_filtro": "misma morfología y lectura; riesgo numérico bajo",
           "separadores": {
-            "silueta": "Pan: flauta de caña horizontal + cuerpo compacto + vegetación de bosque; no agregar patas, cuernos u otros rasgos anatómicos si la ficha visual no los autoriza expresamente. Cuerpo: adulto maduro; bajo y compacto. Frente a Dioniso: racimos/vides y tela teatral creando contorno orgánico + postura abierta de anfitrión. Cuerpo: adulto joven-maduro; contextura media. Conservar este contraste anatómico/corporal además del atributo; no resolverlo sólo por color u objeto.",
+            "silueta": "Pan: flauta de caña horizontal + cuerpo compacto + vegetación de bosque + patas de cabra y dos cuernos cortos. Cuerpo: adulto maduro; bajo y compacto. Frente a Dioniso: racimos/vides y tela teatral creando contorno orgánico + postura abierta de anfitrión. Cuerpo: adulto joven-maduro; contextura media. Conservar este contraste anatómico/corporal además del atributo; no resolverlo sólo por color u objeto.",
             "pose": "Pan: sentado o apoyado tocando la flauta. Frente a Dioniso: una mano invita y otra sostiene máscara teatral o elemento de escena; celebración sin alcohol protagonista. No sustituir la acción del objetivo por la del comparador.",
             "composicion": "Pan: composición baja con bosque lateral; aire alrededor de las cañas para que el instrumento sea legible. Frente a Dioniso: formas orgánicas rodean sin cerrar el cuerpo; reservar aire para el gesto de invitación. Conservar la distribución y el espacio negativo del objetivo, no copiar los del comparador."
           }
@@ -3980,7 +3980,7 @@
           "distancia": 0.944134,
           "lectura_filtro": "misma morfología y lectura; riesgo numérico medio",
           "separadores": {
-            "silueta": "Quirón: cuerpo de centauro + arco o instrumento de enseñanza en diagonal + postura abierta de maestro. Cuerpo: parte humana de adulto mayor con torso atlético moderado; parte equina completa y estable. Frente a Esfinge: cabeza humana alta + pecho y patas de león en reposo; no sumar alas si no están autorizadas. Cuerpo: figura híbrida adulta; cuerpo de león robusto y presencia majestuosa. Conservar este contraste anatómico/corporal además del atributo; no resolverlo sólo por color u objeto.",
+            "silueta": "Quirón: cuerpo de centauro + arco o instrumento de enseñanza en diagonal + postura abierta de maestro. Cuerpo: parte humana de adulto mayor con torso atlético moderado; parte equina completa y estable. Frente a Esfinge: cabeza humana alta + pecho y patas de león en reposo + alas de ave plegadas. Cuerpo: figura híbrida adulta; cuerpo de león robusto y presencia majestuosa. Conservar este contraste anatómico/corporal además del atributo; no resolverlo sólo por color u objeto.",
             "pose": "Quirón: enseña o indica; no corre. Frente a Esfinge: mira con curiosidad a quien responde; quietud de acertijo, no amenaza. No sustituir la acción del objetivo por la del comparador.",
             "composicion": "Quirón: espacio negativo frente al gesto docente; cuerpo equino completo para que la hibridez no quede escondida. Frente a Esfinge: camino bloqueado queda visible y el cuerpo leonino debe leerse completo; aire alrededor del rostro humano. Conservar la distribución y el espacio negativo del objetivo, no copiar los del comparador."
           }
@@ -4137,7 +4137,7 @@
           "distancia": 1.569832,
           "lectura_filtro": "morfología o lectura distinta: control semántico/compositivo, no colisión anatómica",
           "separadores": {
-            "silueta": "Esfinge: cabeza humana alta + pecho y patas de león en reposo; no sumar alas si no están autorizadas. Cuerpo: figura híbrida adulta; cuerpo de león robusto y presencia majestuosa. Frente a Medusa: cabello de serpientes como firma total, con cabezas orientadas en direcciones variadas para evitar casco simétrico. Cuerpo: adulta madura; contextura media. Conservar este contraste anatómico/corporal además del atributo; no resolverlo sólo por color u objeto.",
+            "silueta": "Esfinge: cabeza humana alta + pecho y patas de león en reposo + alas de ave plegadas. Cuerpo: figura híbrida adulta; cuerpo de león robusto y presencia majestuosa. Frente a Medusa: cabello de serpientes como firma total, con cabezas orientadas en direcciones variadas para evitar casco simétrico. Cuerpo: adulta madura; contextura media. Conservar este contraste anatómico/corporal además del atributo; no resolverlo sólo por color u objeto.",
             "pose": "Esfinge: mira con curiosidad a quien responde; quietud de acertijo, no amenaza. Frente a Medusa: quietud controlada; nunca amenaza dirigida a cámara. No sustituir la acción del objetivo por la del comparador.",
             "composicion": "Esfinge: camino bloqueado queda visible y el cuerpo leonino debe leerse completo; aire alrededor del rostro humano. Frente a Medusa: piedras en fondo como pista y aire alrededor de las serpientes para que cada masa se lea; cero horror. Conservar la distribución y el espacio negativo del objetivo, no copiar los del comparador."
           }
@@ -4148,7 +4148,7 @@
           "distancia": 0.944134,
           "lectura_filtro": "misma morfología y lectura; riesgo numérico medio",
           "separadores": {
-            "silueta": "Esfinge: cabeza humana alta + pecho y patas de león en reposo; no sumar alas si no están autorizadas. Cuerpo: figura híbrida adulta; cuerpo de león robusto y presencia majestuosa. Frente a Quirón: cuerpo de centauro + arco o instrumento de enseñanza en diagonal + postura abierta de maestro. Cuerpo: parte humana de adulto mayor con torso atlético moderado; parte equina completa y estable. Conservar este contraste anatómico/corporal además del atributo; no resolverlo sólo por color u objeto.",
+            "silueta": "Esfinge: cabeza humana alta + pecho y patas de león en reposo + alas de ave plegadas. Cuerpo: figura híbrida adulta; cuerpo de león robusto y presencia majestuosa. Frente a Quirón: cuerpo de centauro + arco o instrumento de enseñanza en diagonal + postura abierta de maestro. Cuerpo: parte humana de adulto mayor con torso atlético moderado; parte equina completa y estable. Conservar este contraste anatómico/corporal además del atributo; no resolverlo sólo por color u objeto.",
             "pose": "Esfinge: mira con curiosidad a quien responde; quietud de acertijo, no amenaza. Frente a Quirón: enseña o indica; no corre. No sustituir la acción del objetivo por la del comparador.",
             "composicion": "Esfinge: camino bloqueado queda visible y el cuerpo leonino debe leerse completo; aire alrededor del rostro humano. Frente a Quirón: espacio negativo frente al gesto docente; cuerpo equino completo para que la hibridez no quede escondida. Conservar la distribución y el espacio negativo del objetivo, no copiar los del comparador."
           }
@@ -4159,7 +4159,7 @@
           "distancia": 1.100559,
           "lectura_filtro": "misma morfología y lectura; riesgo numérico bajo",
           "separadores": {
-            "silueta": "Esfinge: cabeza humana alta + pecho y patas de león en reposo; no sumar alas si no están autorizadas. Cuerpo: figura híbrida adulta; cuerpo de león robusto y presencia majestuosa. Frente a Minotauro: cuernos largos + hombros enormes + postura ligeramente encorvada sobre anatomía toro-humano. Cuerpo: adulto híbrido; torso humanoide muy ancho y pesado, con piernas taurinas terminadas en pezuñas. Sin piernas ni pies humanos. Conservar este contraste anatómico/corporal además del atributo; no resolverlo sólo por color u objeto.",
+            "silueta": "Esfinge: cabeza humana alta + pecho y patas de león en reposo + alas de ave plegadas. Cuerpo: figura híbrida adulta; cuerpo de león robusto y presencia majestuosa. Frente a Minotauro: cuernos largos + hombros enormes + postura ligeramente encorvada sobre anatomía toro-humano. Cuerpo: adulto híbrido; torso humanoide muy ancho y pesado, con piernas taurinas terminadas en pezuñas. Sin piernas ni pies humanos. Conservar este contraste anatómico/corporal además del atributo; no resolverlo sólo por color u objeto.",
             "pose": "Esfinge: mira con curiosidad a quien responde; quietud de acertijo, no amenaza. Frente a Minotauro: observa o decide camino; no carga hacia cámara. No sustituir la acción del objetivo por la del comparador.",
             "composicion": "Esfinge: camino bloqueado queda visible y el cuerpo leonino debe leerse completo; aire alrededor del rostro humano. Frente a Minotauro: transición anatómica completa en imagen maestra; laberinto subordinado y aire alrededor de ambos cuernos. Conservar la distribución y el espacio negativo del objetivo, no copiar los del comparador."
           }
@@ -4175,11 +4175,11 @@
       "comparaciones": [
         {
           "riesgo": "Pan",
-          "motivo": "riesgo taurino/caprino documentado; no introducir patas ni cuernos en Pan",
+          "motivo": "riesgo taurino/caprino documentado; los cuernos y las patas de Pan son de cabra",
           "distancia": 3.407821,
           "lectura_filtro": "morfología o lectura distinta: control semántico/compositivo, no colisión anatómica",
           "separadores": {
-            "silueta": "Minotauro: cuernos largos + hombros enormes + postura ligeramente encorvada sobre anatomía toro-humano. Cuerpo: adulto híbrido; torso humanoide muy ancho y pesado, con piernas taurinas terminadas en pezuñas. Sin piernas ni pies humanos. Frente a Pan: flauta de caña horizontal + cuerpo compacto + vegetación de bosque; no agregar patas, cuernos u otros rasgos anatómicos si la ficha visual no los autoriza expresamente. Cuerpo: adulto maduro; bajo y compacto. Conservar este contraste anatómico/corporal además del atributo; no resolverlo sólo por color u objeto.",
+            "silueta": "Minotauro: cuernos largos + hombros enormes + postura ligeramente encorvada sobre anatomía toro-humano. Cuerpo: adulto híbrido; torso humanoide muy ancho y pesado, con piernas taurinas terminadas en pezuñas. Sin piernas ni pies humanos. Frente a Pan: flauta de caña horizontal + cuerpo compacto + vegetación de bosque + patas de cabra y dos cuernos cortos. Cuerpo: adulto maduro; bajo y compacto. Conservar este contraste anatómico/corporal además del atributo; no resolverlo sólo por color u objeto.",
             "pose": "Minotauro: observa o decide camino; no carga hacia cámara. Frente a Pan: sentado o apoyado tocando la flauta. No sustituir la acción del objetivo por la del comparador.",
             "composicion": "Minotauro: transición anatómica completa en imagen maestra; laberinto subordinado y aire alrededor de ambos cuernos. Frente a Pan: composición baja con bosque lateral; aire alrededor de las cañas para que el instrumento sea legible. Conservar la distribución y el espacio negativo del objetivo, no copiar los del comparador."
           }
@@ -4285,7 +4285,7 @@
           "distancia": 1.75419,
           "lectura_filtro": "misma morfología y lectura; riesgo numérico bajo",
           "separadores": {
-            "silueta": "Balder: cuerpo abierto y limpio + luminosidad propia contenida; ninguna armadura pesada. Cuerpo: adulto joven; alto y esbelto. Frente a Eros: arco curvo + flecha diagonal + cuerpo ligero; alas sólo si ya están autorizadas por la implementación visual del personaje. Cuerpo: adulto joven de aspecto claramente juvenil pero no infantil; delgado. Conservar este contraste anatómico/corporal además del atributo; no resolverlo sólo por color u objeto.",
+            "silueta": "Balder: cuerpo abierto y limpio + luminosidad propia contenida; ninguna armadura pesada. Cuerpo: adulto joven; alto y esbelto. Frente a Eros: arco curvo + flecha diagonal + cuerpo ligero + alas doradas. Cuerpo: adulto joven de aspecto claramente juvenil pero no infantil; delgado. Conservar este contraste anatómico/corporal además del atributo; no resolverlo sólo por color u objeto.",
             "pose": "Balder: manos visibles y bajas; quietud abierta. Frente a Eros: apunta sin tensión bélica; gesto travieso-amable. No sustituir la acción del objetivo por la del comparador.",
             "composicion": "Balder: fondo claro y limpio, con luz propia que no se convierta en halo solar genérico. Frente a Eros: dejar aire delante de la flecha; evitar que arco y cuerpo formen una masa cerrada. Conservar la distribución y el espacio negativo del objetivo, no copiar los del comparador."
           }
@@ -4778,7 +4778,7 @@
           "distancia": 1.821229,
           "lectura_filtro": "morfología o lectura distinta: control semántico/compositivo, no colisión anatómica",
           "separadores": {
-            "silueta": "Eros: arco curvo + flecha diagonal + cuerpo ligero; alas sólo si ya están autorizadas por la implementación visual del personaje. Cuerpo: adulto joven de aspecto claramente juvenil pero no infantil; delgado. Frente a Artemisa: arco largo rompiendo un lateral + cuerpo de cazadora en eje diagonal + capa corta o faldón práctico. Cuerpo: adulta joven; atlética ligera. Conservar este contraste anatómico/corporal además del atributo; no resolverlo sólo por color u objeto.",
+            "silueta": "Eros: arco curvo + flecha diagonal + cuerpo ligero + alas doradas. Cuerpo: adulto joven de aspecto claramente juvenil pero no infantil; delgado. Frente a Artemisa: arco largo rompiendo un lateral + cuerpo de cazadora en eje diagonal + capa corta o faldón práctico. Cuerpo: adulta joven; atlética ligera. Conservar este contraste anatómico/corporal además del atributo; no resolverlo sólo por color u objeto.",
             "pose": "Eros: apunta sin tensión bélica; gesto travieso-amable. Frente a Artemisa: arco en reposo hacia abajo; calma vigilante, no disparo ni combate. No sustituir la acción del objetivo por la del comparador.",
             "composicion": "Eros: dejar aire delante de la flecha; evitar que arco y cuerpo formen una masa cerrada. Frente a Artemisa: espacio negativo claro delante de la mirada; el arco debe romper el contorno sin encerrarla. Conservar la distribución y el espacio negativo del objetivo, no copiar los del comparador."
           }
@@ -4789,7 +4789,7 @@
           "distancia": 1.050279,
           "lectura_filtro": "morfología o lectura distinta: control semántico/compositivo, no colisión anatómica",
           "separadores": {
-            "silueta": "Eros: arco curvo + flecha diagonal + cuerpo ligero; alas sólo si ya están autorizadas por la implementación visual del personaje. Cuerpo: adulto joven de aspecto claramente juvenil pero no infantil; delgado. Frente a Psique: mariposa o motivo de mariposa cerca del hombro + postura de avance cauteloso. Cuerpo: adulta joven; delgada. Conservar este contraste anatómico/corporal además del atributo; no resolverlo sólo por color u objeto.",
+            "silueta": "Eros: arco curvo + flecha diagonal + cuerpo ligero + alas doradas. Cuerpo: adulto joven de aspecto claramente juvenil pero no infantil; delgado. Frente a Psique: mariposa o motivo de mariposa cerca del hombro + postura de avance cauteloso. Cuerpo: adulta joven; delgada. Conservar este contraste anatómico/corporal además del atributo; no resolverlo sólo por color u objeto.",
             "pose": "Eros: apunta sin tensión bélica; gesto travieso-amable. Frente a Psique: avanza entre pruebas con cautela y perseverancia. No sustituir la acción del objetivo por la del comparador.",
             "composicion": "Eros: dejar aire delante de la flecha; evitar que arco y cuerpo formen una masa cerrada. Frente a Psique: dejar aire en la dirección de avance; pruebas se sugieren de forma abstracta y no saturan el fondo. Conservar la distribución y el espacio negativo del objetivo, no copiar los del comparador."
           }
@@ -4800,7 +4800,7 @@
           "distancia": 0.932961,
           "lectura_filtro": "misma morfología y lectura; riesgo numérico medio",
           "separadores": {
-            "silueta": "Eros: arco curvo + flecha diagonal + cuerpo ligero; alas sólo si ya están autorizadas por la implementación visual del personaje. Cuerpo: adulto joven de aspecto claramente juvenil pero no infantil; delgado. Frente a Hermes: sandalias aladas abajo + paso largo + caduceo en alto en la mano adelantada mientras el otro brazo va en carrera, con diagonal corporal limpia. Cuerpo: adulto joven; delgado y elástico. Conservar este contraste anatómico/corporal además del atributo; no resolverlo sólo por color u objeto.",
+            "silueta": "Eros: arco curvo + flecha diagonal + cuerpo ligero + alas doradas. Cuerpo: adulto joven de aspecto claramente juvenil pero no infantil; delgado. Frente a Hermes: sandalias aladas abajo + paso largo + caduceo en alto en la mano adelantada mientras el otro brazo va en carrera, con diagonal corporal limpia. Cuerpo: adulto joven; delgado y elástico. Conservar este contraste anatómico/corporal además del atributo; no resolverlo sólo por color u objeto.",
             "pose": "Eros: apunta sin tensión bélica; gesto travieso-amable. Frente a Hermes: carrera terrestre, no vuelo frontal. No sustituir la acción del objetivo por la del comparador.",
             "composicion": "Eros: dejar aire delante de la flecha; evitar que arco y cuerpo formen una masa cerrada. Frente a Hermes: fondo barrido y simple; aire por delante de la carrera y suficiente margen abajo para que las sandalias entren completas. Conservar la distribución y el espacio negativo del objetivo, no copiar los del comparador."
           }
@@ -5125,7 +5125,7 @@
           "distancia": 1.586592,
           "lectura_filtro": "misma morfología y lectura; riesgo numérico bajo",
           "separadores": {
-            "silueta": "Paris: manzana dorada separada de la mano + cuerpo girado entre dos direcciones, visualizando una elección. Cuerpo: adulto joven; contextura media. Frente a Eros: arco curvo + flecha diagonal + cuerpo ligero; alas sólo si ya están autorizadas por la implementación visual del personaje. Cuerpo: adulto joven de aspecto claramente juvenil pero no infantil; delgado. Conservar este contraste anatómico/corporal además del atributo; no resolverlo sólo por color u objeto.",
+            "silueta": "Paris: manzana dorada separada de la mano + cuerpo girado entre dos direcciones, visualizando una elección. Cuerpo: adulto joven; contextura media. Frente a Eros: arco curvo + flecha diagonal + cuerpo ligero + alas doradas. Cuerpo: adulto joven de aspecto claramente juvenil pero no infantil; delgado. Conservar este contraste anatómico/corporal además del atributo; no resolverlo sólo por color u objeto.",
             "pose": "Paris: sostiene la manzana baja y mira lateralmente; gesto de elección, no victoria. Frente a Eros: apunta sin tensión bélica; gesto travieso-amable. No sustituir la acción del objetivo por la del comparador.",
             "composicion": "Paris: la manzana queda aislada del torso; si aparecen las tres diosas, deben permanecer subordinadas y no convertirse en coprotagonistas. Frente a Eros: dejar aire delante de la flecha; evitar que arco y cuerpo formen una masa cerrada. Conservar la distribución y el espacio negativo del objetivo, no copiar los del comparador."
           }

@@ -19,7 +19,7 @@
 | Tier | normal | `personajes.json` |
 | Familia de encuadre | figura humana / divinidad pastoral según la implementación autorizada | ADN |
 | Edad y contextura | Adulto maduro; bajo y compacto. | ADN |
-| Rostro y cabello | Rostro ancho vivaz y cabello rizado abundante; cualquier rasgo no humano requiere autorización explícita del repo. | ADN |
+| Rostro y cabello | Rostro ancho vivaz y cabello rizado abundante con dos cuernos cortos de cabra; torso y cara humanos. | ADN |
 | Cabello, color | castaño muy oscuro | ya declarado en el ADN, precisado sin contradecirlo |
 | Cabello, textura | rizado abundante | ya declarado en el ADN, precisado sin contradecirlo |
 | Piel | canela | ya declarado en el ADN, precisado sin contradecirlo |
@@ -45,7 +45,7 @@ Es la acción de la ficha y no se cambia. Si la acción no se puede representar 
 
 ## 4. Silueta y composición
 
-- **Firma de silueta:** Flauta de caña horizontal + cuerpo compacto + vegetación de bosque; no agregar patas, cuernos u otros rasgos anatómicos si la ficha visual no los autoriza expresamente.
+- **Firma de silueta:** Flauta de caña horizontal + cuerpo compacto + vegetación de bosque + patas de cabra y dos cuernos cortos.
 - **Composición:** Composición baja con bosque lateral; aire alrededor de las cañas para que el instrumento sea legible.
 - **Densidad visual:** media (matriz: 6 de 10).
 
@@ -72,7 +72,7 @@ Elementos de base; completar con detalles narrativos trazables según la regla s
    - **Vestimenta funcional:** Túnica lisa de corte sencillo, ajustada a la acción y a la silueta.
    - **Calzado:** Sandalias simples de cuero, sin motivos ornamentales.
    - **Alcance:** Base funcional de respaldo: las prendas y los detalles específicos de la ficha o del preflight narrativo del 2026-11-04 tienen prioridad. Variar cortes, capas, tejidos y materiales según personaje; no imponer uniforme ni prohibición general de adornos. Mantener anatomía, acción e identificador legibles.
-   - **Excepción anatómica:** Aplicar la regla humana a las partes humanas descritas; no agregar patas de cabra ni cambiar la anatomía autorizada.
+   - **Excepción anatómica:** Aplicar la regla humana a las partes humanas descritas; las patas de cabra van sin calzado, con pezuñas.
 
 **Regla vigente — 2026-11-04: riqueza narrativa e identidad mítica.** Priorizar que se entienda quién es el personaje y qué episodio representa. Se permiten prendas de cortes distintos, capas, tejidos, bordados, cierres, equipo, desgaste y objetos narrativos cuando aporten identidad o sentido a la escena; no hay un máximo fijo de prendas ni de detalles. Antes de generar, registrar los detalles elegidos en la ficha o el preflight y distinguir: (a) atributo o episodio respaldado, citando fuente; (b) interpretación artística autorizada, sin presentarla como dato del mito. La autorización general de Willy permite estas decisiones de diseño sin pedir aprobación por cada cierre o material. Para nuevos poderes, animales, símbolos de identidad o hechos narrativos, verificar la fuente y actualizar la ficha antes de dibujarlos. No agregar por rutina ni copiar el mismo kit entre personajes. Mantener rostro, identificador, acción, silueta y jerarquía legibles. Revisar también las omisiones de elementos exigidos; respetar condiciones y alternativas. Esta regla reemplaza las prohibiciones generales de adornos, el inventario cerrado absoluto y la base lisa obligatoria. Las exclusiones específicas contra errores míticos, anacronismos y clones siguen vigentes salvo decisión posterior expresa. Frigg puede conservar el acabado fotográfico aceptado por Willy; esta excepción no cambia el estilo general de la colección.
 
@@ -114,7 +114,7 @@ Ejes numéricos que ya los separan: masa corporal 6 contra 3, contorno superior 
 **Por qué se controla este par:** figura masculina baja tocando instrumento.
 **Filtro numérico:** distancia ponderada 1.436; misma morfología y lectura; riesgo numérico bajo. No sustituye la comparación textual.
 
-- **Separador de silueta:** Pan: flauta de caña horizontal + cuerpo compacto + vegetación de bosque; no agregar patas, cuernos u otros rasgos anatómicos si la ficha visual no los autoriza expresamente. Cuerpo: adulto maduro; bajo y compacto. Frente a Orfeo: lira amplia cruzada en diagonal baja + hombros relajados + manos finas activas. Cuerpo: adulto joven; delgado. Conservar este contraste anatómico/corporal además del atributo; no resolverlo sólo por color u objeto.
+- **Separador de silueta:** Pan: flauta de caña horizontal + cuerpo compacto + vegetación de bosque + patas de cabra y dos cuernos cortos. Cuerpo: adulto maduro; bajo y compacto. Frente a Orfeo: lira amplia cruzada en diagonal baja + hombros relajados + manos finas activas. Cuerpo: adulto joven; delgado. Conservar este contraste anatómico/corporal además del atributo; no resolverlo sólo por color u objeto.
 - **Separador de pose:** Pan: sentado o apoyado tocando la flauta. Frente a Orfeo: sentado o apoyado tocando la lira. No sustituir la acción del objetivo por la del comparador.
 - **Separador de composición:** Pan: composición baja con bosque lateral; aire alrededor de las cañas para que el instrumento sea legible. Frente a Orfeo: pequeños elementos del entorno pueden orientarse hacia la música; mantener aire íntimo alrededor de la figura. Conservar la distribución y el espacio negativo del objetivo, no copiar los del comparador.
 
@@ -128,10 +128,10 @@ Pose de Minotauro, para no repetirla: observa o decide camino; no carga hacia c�
 
 Ejes numéricos que ya los separan: dependencia del identificador 9 contra 1, rareza anatómica 1 contra 9, masa corporal 6 contra 10, escala aparente 4 contra 8.
 
-**Por qué se controla este par:** riesgo caprino/taurino ya nombrado; evitar inventar híbrido en Pan.
+**Por qué se controla este par:** riesgo caprino/taurino ya nombrado; Pan es mitad cabra, chico y liviano.
 **Filtro numérico:** distancia ponderada 3.408; morfología o lectura distinta: control semántico/compositivo, no colisión anatómica. No sustituye la comparación textual.
 
-- **Separador de silueta:** Pan: flauta de caña horizontal + cuerpo compacto + vegetación de bosque; no agregar patas, cuernos u otros rasgos anatómicos si la ficha visual no los autoriza expresamente. Cuerpo: adulto maduro; bajo y compacto. Frente a Minotauro: cuernos largos + hombros enormes + postura ligeramente encorvada sobre anatomía toro-humano. Cuerpo: adulto híbrido; torso humanoide muy ancho y pesado, con piernas taurinas terminadas en pezuñas. Sin piernas ni pies humanos. Conservar este contraste anatómico/corporal además del atributo; no resolverlo sólo por color u objeto.
+- **Separador de silueta:** Pan: flauta de caña horizontal + cuerpo compacto + vegetación de bosque + patas de cabra y dos cuernos cortos. Cuerpo: adulto maduro; bajo y compacto. Frente a Minotauro: cuernos largos + hombros enormes + postura ligeramente encorvada sobre anatomía toro-humano. Cuerpo: adulto híbrido; torso humanoide muy ancho y pesado, con piernas taurinas terminadas en pezuñas. Sin piernas ni pies humanos. Conservar este contraste anatómico/corporal además del atributo; no resolverlo sólo por color u objeto.
 - **Separador de pose:** Pan: sentado o apoyado tocando la flauta. Frente a Minotauro: observa o decide camino; no carga hacia cámara. No sustituir la acción del objetivo por la del comparador.
 - **Separador de composición:** Pan: composición baja con bosque lateral; aire alrededor de las cañas para que el instrumento sea legible. Frente a Minotauro: transición anatómica completa en imagen maestra; laberinto subordinado y aire alrededor de ambos cuernos. Conservar la distribución y el espacio negativo del objetivo, no copiar los del comparador.
 
@@ -157,13 +157,13 @@ Ejes numéricos que ya los separan: apertura corporal 5 contra 9, dependencia de
 **Por qué se controla este par:** figura masculina artística de contorno orgánico y vegetación.
 **Filtro numérico:** distancia ponderada 1.341; misma morfología y lectura; riesgo numérico bajo. No sustituye la comparación textual.
 
-- **Separador de silueta:** Pan: flauta de caña horizontal + cuerpo compacto + vegetación de bosque; no agregar patas, cuernos u otros rasgos anatómicos si la ficha visual no los autoriza expresamente. Cuerpo: adulto maduro; bajo y compacto. Frente a Dioniso: racimos/vides y tela teatral creando contorno orgánico + postura abierta de anfitrión. Cuerpo: adulto joven-maduro; contextura media. Conservar este contraste anatómico/corporal además del atributo; no resolverlo sólo por color u objeto.
+- **Separador de silueta:** Pan: flauta de caña horizontal + cuerpo compacto + vegetación de bosque + patas de cabra y dos cuernos cortos. Cuerpo: adulto maduro; bajo y compacto. Frente a Dioniso: racimos/vides y tela teatral creando contorno orgánico + postura abierta de anfitrión. Cuerpo: adulto joven-maduro; contextura media. Conservar este contraste anatómico/corporal además del atributo; no resolverlo sólo por color u objeto.
 - **Separador de pose:** Pan: sentado o apoyado tocando la flauta. Frente a Dioniso: una mano invita y otra sostiene máscara teatral o elemento de escena; celebración sin alcohol protagonista. No sustituir la acción del objetivo por la del comparador.
 - **Separador de composición:** Pan: composición baja con bosque lateral; aire alrededor de las cañas para que el instrumento sea legible. Frente a Dioniso: formas orgánicas rodean sin cerrar el cuerpo; reservar aire para el gesto de invitación. Conservar la distribución y el espacio negativo del objetivo, no copiar los del comparador.
 
 **Fuente de los separadores:** `Documentacion/anti_clonacion_lote_2026-09-28.json`, objetivo pan, comparación Dioniso; contrastes derivados del ADN y la matriz, sin nuevo diseño.
 
-Criterio de la ficha: Orfeo y Minotauro. Diferenciar por instrumento, cuerpo compacto y entorno rústico; no sumar anatomía caprina no autorizada.
+Criterio de la ficha: Orfeo y Minotauro. Diferenciar por instrumento, cuerpo compacto y entorno rústico; la mitad cabra es de Pan y es chica y liviana, nunca taurina.
 
 La diferencia no puede depender sólo del color, del fondo, del objeto sostenido, del peinado ni de una prenda. Matriz §4.1: el objeto no salva un clon.
 

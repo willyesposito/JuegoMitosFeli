@@ -100,7 +100,7 @@ El fondo va con profundidad de campo real: menos nitidez y menos contraste que e
 | Piel | oliva clara | clara neutra |
 | Ojos | marrón cálido | azul claro |
 
-Silueta de Eros, para no repetirla: arco curvo + flecha diagonal + cuerpo ligero; alas sólo si ya están autorizadas por la implementación visual del personaje.
+Silueta de Eros, para no repetirla: arco curvo + flecha diagonal + cuerpo ligero + alas doradas.
 
 Pose de Eros, para no repetirla: apunta sin tensión bélica; gesto travieso-amable.
 
