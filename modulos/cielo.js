@@ -24,6 +24,11 @@ let tokenSecuencia = 0;
    (ver crearMotorTrazado, pistaPorDefecto: false). */
 let motor = crearMotorTrazado({ pistaPorDefecto: false, umbralErroresParaPista: 3, alCambiar: () => render() });
 
+/* La escena 3D del cielo (modulos/carta3d/cielo.js). Queda en null si el
+   dispositivo no puede: ahí las estrellas las dibuja el SVG. */
+let cielo3d = null;
+let puesta = null; // la constelación que está dibujada ahora
+
 /* PARTIDA DIFÍCIL: más estrellas señuelo (+5 por constelación) y la pista
    recién a los 5 errores seguidos en vez de 3. El motor se rearma en
    iniciar(), cuando ya se sabe la dificultad de la partida. */
@@ -83,6 +88,7 @@ function tocarEstrella(i) {
   const resultado = motor.tocarPunto(i, c.estrellas.length);
   if (resultado.avanzo) {
     sonar("estrella", motor.paso);
+    if (cielo3d) cielo3d.toca(i);
     if (resultado.completo) ceremonia(c);
     else render();
   } else if (resultado.error) {
@@ -98,31 +104,52 @@ function tocarDecoy(j) {
   render();
 }
 
-function ceremonia(c) {
+/* También se puede trazar sin levantar el dedo: el hilo lo sigue y prende la
+   estrella que corresponde cuando pasa por encima. Pasar por otra no es error. */
+function seguirDedo() {
+  const svg = document.getElementById("cielo-svg");
+  let apoyado = false;
+  const soltar = () => { apoyado = false; if (cielo3d) cielo3d.dedo(null); };
+  svg.addEventListener("pointerdown", () => { apoyado = true; });
+  svg.addEventListener("pointermove", e => {
+    if (!apoyado || fase !== "trazando") return;
+    if (cielo3d) cielo3d.dedo(e.clientX, e.clientY);
+    const proxima = actual().estrellas[motor.paso];
+    const en = new DOMPoint(e.clientX, e.clientY).matrixTransform(svg.getScreenCTM().inverse());
+    if (Math.hypot(en.x - proxima[0], en.y - proxima[1]) < 5) tocarEstrella(motor.paso);
+  });
+  for (const fin of ["pointerup", "pointercancel"]) addEventListener(fin, soltar);
+}
+
+async function ceremonia(c) {
   fase = "ceremonia";
   render();
   vibrar([30, 50, 30]);
   const token = ++tokenSecuencia;
-  setTimeout(() => { if (token === tokenSecuencia) sonar("fanfarria"); }, 250);
-  setTimeout(() => {
-    if (token !== tokenSecuencia) return;
-    sonar("sello");
-    fase = "capitulo";
-    completarConstelacion(c);
-    render();
-  }, 1900);
+  setTimeout(() => { if (token === tokenSecuencia) sonar("fanfarria"); }, cielo3d ? 800 : 250);
+  if (cielo3d) {
+    cielo3d.dedo(null);
+    addEventListener("pointerdown", () => cielo3d && cielo3d.salta(), { once: true });
+    await cielo3d.completa();
+  } else await new Promise(listo => setTimeout(listo, 1900));
+  if (token !== tokenSecuencia) return;
+  sonar("sello");
+  fase = "capitulo";
+  completarConstelacion(c);
+  render();
 }
 
 function elegir(id) {
-  tokenSecuencia++;
   const i = catalogo.findIndex(c => c.id === id);
   if (i === -1) return;
+  tokenSecuencia++;
   idx = i;
   const c = actual();
   const hecha = estadoCielo().completadas.includes(c.id);
   if (hecha) motor.marcarCompleto(c.estrellas.length);
   else motor.reiniciar();
   fase = hecha ? "completada" : "trazando";
+  puesta = null;
   render();
 }
 
@@ -130,6 +157,7 @@ function reiniciar() {
   tokenSecuencia++;
   motor.reiniciar();
   fase = "trazando";
+  puesta = null;
   render();
 }
 
@@ -144,65 +172,69 @@ function cerrarHoja() {
 function renderCielo() {
   const c = actual();
   const completa = fase !== "trazando";
+  const pista = fase === "trazando" && motor.conPista();
+  // Mientras no se tocó ninguna, la que más brilla es la del comienzo: es la
+  // que pide la instrucción. Después vuelve a serlo la del cielo de verdad.
+  const grande = motor.paso === 0 ? c.estrellaInicio || 0 : c.brillante;
+  const senuelos = decoysDeConstelacion(c);
 
   renderTrazado({
     grupoId: "cielo-dinamico",
     puntos: c.estrellas,
-    decoys: decoysDeConstelacion(c),
+    decoys: senuelos,
     paso: motor.paso,
     completo: completa,
     errorKey: motor.errorKey,
-    conPista: fase === "trazando" && motor.conPista(),
-    puntoBrillante: c.brillante,
+    conPista: pista,
+    puntoBrillante: grande,
     decoyRadio: c.dificultad === 3 ? 1.4 : 1.1,
     decoyOpacidad: c.dificultad === 3 ? .9 : .65,
     etiquetaPunto: (i, total) => `Estrella ${i + 1} de ${total}`,
     onTocarPunto: tocarEstrella,
     onTocarDecoy: tocarDecoy
   });
+
+  if (!cielo3d) return;
+  if (puesta !== c.id) {
+    puesta = c.id;
+    cielo3d.pon({ id: c.id, estrellas: c.estrellas, senuelos, tamSenuelo: c.dificultad === 3 ? .95 : .75, hecha: fase === "completada", personaje: porId(c.personajeId) });
+  }
+  cielo3d.muestra({ paso: motor.paso, error: motor.errorKey, pista, grande, completa });
 }
 
 /* ---------- Texto e instrucciones ---------- */
 
 function textoInstruccion() {
   const c = actual();
-  const estrellitas = "★".repeat(c.dificultad) + "☆".repeat(3 - c.dificultad);
-  const errorKey = motor.errorKey;
-  const pistaTemporal = motor.conPista();
-  const paso = motor.paso;
-
-  let instruccion = c.dificultad === 1
-    ? `Tocá la estrella que brilla y uní ${c.nombre} ✨ · ${estrellitas}`
-    : c.dificultad === 2
-      ? `Empezá por la estrella que brilla y seguí el patrón · ${estrellitas}`
-      : `Sin pistas: buscá la estrella más grande y trazá ${c.nombre} · ${estrellitas}`;
-
-  if (errorKey !== null) instruccion = pistaTemporal ? "El cielo te regala una pista ✨" : "Mmm, esa no es… mirá bien el patrón";
-  else if (pistaTemporal && fase === "trazando") instruccion = "El cielo te regala una pista ✨";
-  else if (fase === "ceremonia") instruccion = `¡${c.nombre} se enciende! ${c.emoji}`;
-  else if (fase === "capitulo") instruccion = "";
-  else if (fase === "completada") instruccion = `${c.nombre} trazada ✓ · Elegí otra constelación`;
-  else if (paso > 0) instruccion = `Seguí el trazo · ${paso} de ${c.estrellas.length} estrellas`;
-
-  return instruccion;
+  if (fase === "ceremonia") return `¡${c.nombre} se enciende!`;
+  if (fase === "capitulo") return "";
+  if (fase === "completada") return estadoCielo().completadas.length < catalogo.length ? "Elegí otra constelación" : "¡Encendiste todo el cielo!";
+  if (motor.conPista()) return "El cielo te regala una pista";
+  if (motor.errorKey !== null) return "Mmm, esa no es… mirá bien el patrón";
+  if (motor.paso > 0) return `Seguí el trazo: ${motor.paso} de ${c.estrellas.length} estrellas`;
+  if (c.dificultad === 1) return `Tocá la estrella que más brilla y uní ${c.nombre}`;
+  if (c.dificultad === 2) return `${c.nombre}: empezá por la estrella que más brilla y seguí el patrón`;
+  return `${c.nombre}, sin ayuda: buscá la estrella más grande y seguí desde ahí`;
 }
 
 /* ---------- Catálogo ---------- */
 
+// La que ya se trazó muestra su dibujo; las otras, qué tan difíciles son.
+function dibujoDe(c, hecha) {
+  const astro = (x, y, r) => `<path d="M${x} ${y - r}Q${x} ${y} ${x + r} ${y}Q${x} ${y} ${x} ${y + r}Q${x} ${y} ${x - r} ${y}Q${x} ${y} ${x} ${y - r}Z" fill="currentColor"/>`;
+  if (!hecha) return `<svg viewBox="0 0 34 34" aria-hidden="true">${[[[17, 17, 11]], [[12, 19, 9], [23, 13, 8]], [[17, 10, 8], [10, 22, 8], [24, 22, 8]]][c.dificultad - 1].map(a => astro(...a)).join("")}</svg>`;
+  const xs = c.estrellas.map(p => p[0]), ys = c.estrellas.map(p => p[1]);
+  const x0 = Math.min(...xs), y0 = Math.min(...ys), an = Math.max(...xs) - x0, al = Math.max(...ys) - y0, k = 24 / Math.max(an, al);
+  const pts = c.estrellas.map(([x, y]) => [17 + (x - x0 - an / 2) * k, 17 + (y - y0 - al / 2) * k].map(v => v.toFixed(1)));
+  return `<svg viewBox="0 0 34 34" aria-hidden="true"><polyline points="${pts.join(" ")}" fill="none" stroke="#ffd867" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>${pts.map(p => `<circle cx="${p[0]}" cy="${p[1]}" r="2.300" fill="#fff3c9"/>`).join("")}</svg>`;
+}
+
 function renderCatalogo() {
-  const cont = document.getElementById("cielo-catalogo");
   const completadas = estadoCielo().completadas;
-  cont.innerHTML = "";
-  catalogo.forEach(c => {
-    const boton = document.createElement("button");
-    const activa = c.id === actual().id;
+  llenarCatalogo(document.getElementById("cielo-catalogo"), catalogo.map(c => {
     const hecha = completadas.includes(c.id);
-    boton.className = "cielo-chip" + (activa ? " activo" : "") + (hecha ? " hecho" : "");
-    boton.textContent = `${c.emoji} ${c.nombre}${hecha ? " ✓" : ""}`;
-    boton.setAttribute("aria-pressed", String(activa));
-    boton.addEventListener("click", () => elegir(c.id));
-    cont.appendChild(boton);
-  });
+    return fichaCatalogo({ nombre: c.nombre, dibujo: dibujoDe(c, hecha), activa: c.id === actual().id, hecha, alElegir: () => elegir(c.id) });
+  }));
 }
 
 /* ---------- Hoja de capítulo revelado ----------
@@ -220,58 +252,26 @@ function renderHoja() {
   const capitulo = personaje && capitulosDe(personaje).find(x => x.id === c.capituloId);
   if (!personaje || !capitulo) { hoja.classList.add("oculto"); return; }
 
-  const listo = capituloListoParaMostrar(capitulo, true);
-  const tambien = Array.isArray(c.tambienEnciende) && c.tambienEnciende.length
-    ? c.tambienEnciende.map(t => `También se encendió en la carta de ${porId(t.personajeId) ? porId(t.personajeId).nombre : t.personajeId}: «${t.capituloTitulo}»`).join(" ")
-    : "";
-
-  hoja.innerHTML = `
-    <div class="cielo-hoja-agarre"></div>
-    <div class="cielo-hoja-encabezado">
-      <span class="cielo-hoja-badge">✨ ${listo ? `Nuevo capítulo: ${capitulo.titulo}` : `¡Encendiste algo de ${personaje.nombre}!`}</span>
-      <span class="cielo-hoja-modulo">🌌 Encendido en El Cielo de los Mitos</span>
-    </div>
-    <div class="cielo-hoja-cuerpo">
-      ${listo ? `
-        <div class="cielo-hoja-titulo-fila">
-          <span class="cielo-hoja-numero">✦</span>
-          <strong>${capitulo.titulo} · <span class="cielo-hoja-personaje">${personaje.nombre}</span></strong>
-        </div>
-        <p class="cielo-hoja-texto">${capitulo.texto}</p>
-        <div class="cielo-hoja-porque">
-          <strong>💡 ¿Por qué?</strong>
-          <p>${capitulo.porque}</p>
-        </div>
-      ` : `
-        <p class="cielo-hoja-texto">Esta historia todavía se está terminando de escribir. En cuanto esté lista, la vas a poder leer completa en tu colección.</p>
-      `}
-    </div>
-    ${listo && tambien ? `<p class="cielo-hoja-tambien">${tambien}</p>` : ""}
-    <div class="cielo-hoja-botones">
-      <a class="cielo-boton-primario" href="coleccion.html?ver=${encodeURIComponent(personaje.id)}">Ver la carta de ${personaje.nombre}</a>
-      <button class="cielo-boton-secundario" id="cielo-boton-seguir">Seguir mirando el cielo</button>
-    </div>`;
-
-  hoja.classList.remove("oculto");
-  document.getElementById("cielo-boton-seguir").addEventListener("click", cerrarHoja);
+  const tambien = (c.tambienEnciende || [])
+    .map(t => `También se encendió en la carta de ${porId(t.personajeId) ? porId(t.personajeId).nombre : t.personajeId}: «${t.capituloTitulo}»`).join(". ");
+  hojaCapitulo(hoja, {
+    personaje, tambien,
+    capitulo: capituloListoParaMostrar(capitulo, true) ? capitulo : null,
+    seguir: "Seguir mirando el cielo", alSeguir: cerrarHoja
+  });
 }
 
 /* ---------- Render general ---------- */
 
 function render() {
   const c = actual();
-  const completadas = estadoCielo().completadas;
-
-  document.getElementById("cielo-contador").textContent = `${completadas.length} de ${catalogo.length} ✦`;
+  document.getElementById("cielo-contador").innerHTML = `${iconoUI("cielo")}${estadoCielo().completadas.length} de ${catalogo.length}`;
   document.getElementById("cielo-instruccion").textContent = textoInstruccion();
 
-  const nombreVisible = fase !== "trazando";
-  const bloqueNombre = document.getElementById("cielo-nombre-const");
-  bloqueNombre.classList.toggle("oculto", !nombreVisible);
-  if (nombreVisible) {
-    document.getElementById("cielo-nombre-const-texto").textContent = c.nombre.toUpperCase();
-    document.getElementById("cielo-sub-const").textContent = c.sub;
-  }
+  document.getElementById("cielo-nombre").classList.toggle("oculto", fase === "trazando");
+  document.getElementById("cielo-nombre-texto").textContent = c.nombre;
+  document.getElementById("cielo-sub").textContent = c.sub;
+  document.getElementById("boton-reiniciar-cielo").classList.toggle("oculto", motor.paso === 0 || fase === "ceremonia");
 
   renderCatalogo();
   renderCielo();
@@ -280,7 +280,23 @@ function render() {
 
 /* ---------- Arranque ---------- */
 
+async function encender3d() {
+  try {
+    const { abrirCielo } = await import("./carta3d/cielo.js");
+    const escena = await abrirCielo(document.getElementById("cielo-lienzo"));
+    escena.zona(() => {
+      const r = document.getElementById("cielo-svg").getBoundingClientRect();
+      return [r.left + r.width / 2, r.top + r.height / 2, Math.min(r.width, r.height)];
+    }, () => document.getElementById("cielo-catalogo").offsetHeight);
+    escena.alCortarse(() => { cielo3d = null; document.body.classList.remove("con-lienzo"); });
+    cielo3d = escena;
+    document.body.classList.add("con-lienzo");
+    if (catalogo.length) renderCielo();
+  } catch { /* sin 3D: queda el dibujo SVG */ }
+}
+
 async function iniciar() {
+  const vacio = document.getElementById("cielo-vacio");
   let publicadas = [];
   try {
     await cargarPersonajes();
@@ -288,9 +304,9 @@ async function iniciar() {
     const todas = await respuesta.json();
     publicadas = todas.filter(c => c.estado === "publicado");
   } catch (e) {
-    document.getElementById("cielo-vacio").textContent =
+    document.getElementById("cielo-vacio-texto").textContent =
       "No pude cargar el cielo. Si abriste el archivo directo, probá servirlo con un servidor local (ver README).";
-    document.getElementById("cielo-vacio").classList.remove("oculto");
+    vacio.classList.remove("oculto");
     return;
   }
 
@@ -302,31 +318,24 @@ async function iniciar() {
   catalogo = publicadas.filter(c => estaDesbloqueada(c.personajeId));
 
   if (catalogo.length === 0) {
-    document.getElementById("cielo-vacio").classList.remove("oculto");
-    document.getElementById("cielo-contador").classList.add("oculto");
+    vacio.classList.remove("oculto");
+    encender3d();
     return;
   }
 
   document.getElementById("cielo-area").classList.remove("oculto");
   document.getElementById("cielo-catalogo").classList.remove("oculto");
   montarDeslizador(document.getElementById("cielo-catalogo"));
-
   document.getElementById("boton-reiniciar-cielo").addEventListener("click", reiniciar);
+  seguirDedo();
 
-  idx = 0;
   // ?const=<id>: llegada desde el link de un capítulo velado en la carta.
   // Abre directo esa constelación en vez de la primera del catálogo. Si el
   // id no está (constelación en borrador o carta sin descubrir), queda en 0.
-  const parametros = new URLSearchParams(location.search);
-  const pedido = parametros.get("const");
-  if (pedido) {
-    const i = catalogo.findIndex(c => c.id === pedido);
-    if (i !== -1) idx = i;
-  }
-  const hecha = estadoCielo().completadas.includes(actual().id);
-  if (hecha) motor.marcarCompleto(actual().estrellas.length);
-  fase = hecha ? "completada" : "trazando";
-  render();
+  const pedido = new URLSearchParams(location.search).get("const");
+  idx = Math.max(0, catalogo.findIndex(c => c.id === pedido));
+  elegir(actual().id);
+  encender3d();
 
   if ("serviceWorker" in navigator && location.protocol.startsWith("http")) {
     navigator.serviceWorker.register("sw.js").catch(() => {});

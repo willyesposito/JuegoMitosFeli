@@ -14,9 +14,6 @@ const ATRIBUTOS_ORACULO = [
   { clave: "liderazgo", icono: "liderazgo", nombre: "Liderazgo" },
   { clave: "bondad",    icono: "bondad",    nombre: "Bondad" }
 ];
-const NOMBRE_MITO_ORACULO = Object.fromEntries(MITOLOGIAS.map(m => [m.id, m.nombre]));
-/* Acentos por mitología para el estallido del flip de revelación. */
-const ACENTO_MITO = Object.fromEntries(MITOLOGIAS.map(m => [m.id, m.estallido]));
 
 const TAM_ABANICO = 3;    // cartas veladas por consulta
 const PIEDAD_DESEO = 4;   // consultas sin el deseado antes de forzar su entrada
@@ -27,7 +24,6 @@ let modo = "facil";
 // ---- pantallas nuevas (abanico / dorada / deseo) ----
 let doradaEnConsulta = null;
 let preguntaDorada = null;
-let busquedaDeseo = "";
 
 // ---- modo fácil ----
 let secretoFacil = null;
@@ -52,13 +48,49 @@ const carta3d = import("./carta3d/carta3d.js")
   .catch(() => null);
 let abriendo = false;
 
+/* La sala del Oráculo (modulos/carta3d/oraculo.js): el fondo vivo y las cartas
+   cerradas, que se dibujan en cada .oraculo-carta de la página. */
+let sala = null;
+
+async function encenderSala() {
+  try {
+    const { abrirCamara } = await import("./carta3d/oraculo.js");
+    const escena = await abrirCamara(document.getElementById("oraculo-lienzo"));
+    escena.zona(() => [...document.querySelectorAll(".oraculo-carta")].map(e => {
+      const r = e.getBoundingClientRect();
+      if (r.top < document.getElementById("oraculo-main").getBoundingClientRect().top - 8) return null; // se escondió al bajar la lista
+      return { x: r.left + r.width / 2, y: r.top + r.height / 2, alto: r.height, oro: e.classList.contains("oraculo-carta--oro") };
+    }));
+    escena.alCortarse(() => { sala = null; document.body.classList.remove("con-lienzo"); });
+    document.getElementById("oraculo-main").addEventListener("scroll", () => escena.mide(), { passive: true });
+    sala = escena;
+    document.body.classList.add("con-lienzo");
+    escena.reparte();
+  } catch { /* sin 3D: quedan la lámina y el dorso fijo */ }
+}
+
+/* Pone el contenido de la pantalla y le avisa a la sala dónde quedaron las cartas. */
+function pintar(html, { calma = false, nuevas = true } = {}) {
+  const main = document.getElementById("oraculo-main");
+  main.innerHTML = html;
+  document.getElementById("oraculo-cuenta").innerHTML = `${iconoUI("coleccion")}${personajes.length - candidatosSinDescubrir().length} de ${personajes.length}`;
+  if (sala) { sala.calma(calma); if (nuevas) sala.reparte(); else sala.mide(); }
+  return main;
+}
+
+// Con la carta en 3D a pantalla completa, la sala de atrás descansa.
+async function conSalaEnPausa(espera) {
+  if (sala) sala.pausa(true);
+  try { return await espera; } finally { if (sala) { sala.pausa(false); sala.reparte(); } }
+}
+
 const SONIDO_ESTALLIDO = () => { sonar("impacto"); sonar("arpegio"); vibrar([30, 50, 30]); };
 
 function finalDeApertura(p, sinFallar, resultado) {
   setTimeout(() => contarLoQueEncendio(resultado()), 900);
   return {
     sello: `¡Apareció ${p.nombre}!`,
-    texto: p.titulo + (sinFallar ? "\nSin fallar ni una vez 🌟" : ""),
+    texto: p.titulo + (sinFallar ? "\nSin fallar ni una vez" : ""),
     acciones: [["ver", "Ver su carta"], ["otra", "Abrir otra"]]
   };
 }
@@ -71,117 +103,6 @@ function despuesDeApertura(que, id) {
 function candidatosSinDescubrir() {
   return personajes.filter(p => !estaDesbloqueada(p.id));
 }
-
-/* ---------- Niebla del Oráculo (presentación de la carta) ---------- */
-
-function nieblaFlotanteHTML() {
-  return `
-    <i class="oraculo-niebla oraculo-niebla--1"></i>
-    <i class="oraculo-niebla oraculo-niebla--2"></i>
-    <i class="oraculo-niebla oraculo-niebla--3"></i>
-    <i class="oraculo-niebla oraculo-niebla--4"></i>`;
-}
-
-function nieblaDispersaHTML() {
-  return `
-    <i class="oraculo-niebla oraculo-niebla--parte-a"></i>
-    <i class="oraculo-niebla oraculo-niebla--parte-b"></i>
-    <i class="oraculo-niebla oraculo-niebla--parte-c"></i>
-    <i class="oraculo-niebla oraculo-niebla--parte-d"></i>`;
-}
-
-function caraOraculoHTML(p) {
-  return `
-    <div class="oraculo-cara mito-${p.mitologia}" style="background:${fondoCarta(p.colorCarta)}">
-      <i class="esquina esquina-tl" aria-hidden="true"></i>
-      <i class="esquina esquina-tr" aria-hidden="true"></i>
-      <i class="esquina esquina-bl" aria-hidden="true"></i>
-      <i class="esquina esquina-br" aria-hidden="true"></i>
-      <span class="ilustracion">${svgIcono(p.icono)}</span>
-      <strong class="oraculo-cara-nombre">${p.nombre}</strong>
-      <em class="oraculo-cara-titulo">${p.titulo}</em>
-      <span class="chip-mito">${iconoUI(p.mitologia, "icono-ui--inline")} ${NOMBRE_MITO_ORACULO[p.mitologia] || p.mitologia}</span>
-    </div>`;
-}
-
-/* Dorso "Mundo de Mitos" del flip de revelación — reusa el marco/emblema
-   (rombo, marco, núcleo) que ya vivía en estilos.css sin uso desde el rediseño
-   del abanico. */
-function dorsoOraculoHTML() {
-  return `
-    <div class="oraculo-dorso">
-      <i class="oraculo-dorso-marco" aria-hidden="true"></i>
-      <i class="oraculo-dorso-esq" style="top:14px;left:14px" aria-hidden="true">✦</i>
-      <i class="oraculo-dorso-esq" style="top:14px;right:14px" aria-hidden="true">✦</i>
-      <i class="oraculo-dorso-esq" style="bottom:14px;left:14px" aria-hidden="true">✦</i>
-      <i class="oraculo-dorso-esq" style="bottom:14px;right:14px" aria-hidden="true">✦</i>
-      <div class="oraculo-emblema">
-        <i class="rombo" aria-hidden="true"></i>
-        <i class="marco" aria-hidden="true"></i>
-        <i class="nucleo" aria-hidden="true"></i>
-      </div>
-      <span class="oraculo-dorso-nombre">Mundo de Mitos</span>
-    </div>`;
-}
-
-/* Pinta la cara-personaje dentro del flip (el frente que queda al girar). */
-function pintarCaraOraculo(p) {
-  const frente = document.getElementById("oraculo-cara-frente");
-  if (!frente) return;
-  frente.innerHTML = caraOraculoHTML(p);
-  activarIcono(frente.querySelector(".ilustracion"), p);
-}
-
-/* ---- Helpers de efectos efímeros del flip (partículas, anillo, flash, rayos) ----
-   Duplicados en app.js: coleccion.html y oraculo.html no comparten JS más allá
-   de nucleo.js. */
-
-function conAlpha(hex, a) {
-  const n = parseInt(hex.slice(1), 16);
-  return `rgba(${(n >> 16) & 255},${(n >> 8) & 255},${n & 255},${a})`;
-}
-
-function fxEfimero(parent, css, ms) {
-  const el = document.createElement("i");
-  el.style.cssText = css;
-  parent.appendChild(el);
-  setTimeout(() => el.remove(), ms);
-  return el;
-}
-
-function fxParticulas(parent, { n, colores, dist, dur, modo, delay = 0, glyphs = ["✦"], base = 13 }) {
-  for (let i = 0; i < n; i++) {
-    const ang = (i / n) * Math.PI * 2 + Math.random() * .5;
-    const d = dist * (0.75 + Math.random() * 0.5);
-    const el = document.createElement("span");
-    el.textContent = glyphs[i % glyphs.length];
-    el.style.cssText = `position:absolute;top:50%;left:50%;z-index:9;pointer-events:none;font-size:${base - 4 + Math.random() * 8}px;color:${colores[i % colores.length]};animation:${modo === "in" ? "cer-part-in" : "cer-part-out"} ${dur}s ease-out ${(delay + Math.random() * .12)}s both`;
-    el.style.setProperty("--dx", `${Math.cos(ang) * d}px`);
-    el.style.setProperty("--dy", `${Math.sin(ang) * d}px`);
-    parent.appendChild(el);
-    setTimeout(() => el.remove(), (delay + dur + .3) * 1000);
-  }
-}
-
-function fxAnillo(parent, color, delay = 0, dur = .95) {
-  fxEfimero(parent,
-    `position:absolute;top:50%;left:50%;width:70px;height:70px;margin:-35px 0 0 -35px;border-radius:50%;border:3px solid ${color};pointer-events:none;z-index:8;animation:cer-anillo ${dur}s ease-out ${delay}s both`,
-    (delay + dur + .2) * 1000);
-}
-
-function fxFlash(parent) {
-  fxEfimero(parent,
-    `position:absolute;inset:0;border-radius:18px;background:radial-gradient(circle, rgba(255,255,255,.95), rgba(255,255,255,.6) 60%, transparent);pointer-events:none;z-index:10;animation:cer-flash .45s ease-out both`,
-    800);
-}
-
-function fxRayos(parent, color) {
-  fxEfimero(parent,
-    `position:absolute;top:50%;left:50%;width:480px;height:480px;margin:-240px 0 0 -240px;pointer-events:none;z-index:0;background:repeating-conic-gradient(${color} 0deg 5deg, transparent 5deg 28deg);border-radius:50%;animation:cer-rayos 1.4s ease-out both`,
-    1600);
-}
-
-let tokenFlip = 0;
 
 /* Revela un personaje ya adivinado (modo difícil y consulta dorada): la carta
    toma la luz de su mitología, gira y se abre. `sinFallar` (solo modo difícil)
@@ -197,11 +118,11 @@ async function revelar(id, sinFallar) {
   try {
     const m = await carta3d;
     if (!m) throw new Error("sin 3D");
-    const que = await m.revelar({
+    const que = await conSalaEnPausa(m.revelar({
       personaje: p,
       alEstallar: SONIDO_ESTALLIDO,
       alFinal: () => finalDeApertura(p, sinFallar, () => resultado)
-    });
+    }));
     despuesDeApertura(que, id);
   } catch (e) {
     revelarSin3D(id, sinFallar, resultado);
@@ -221,94 +142,35 @@ function registrarDescubrimiento(id, sinFallar) {
   return resultado;
 }
 
-/* La revelación en CSS, para dispositivos que no pueden con el 3D. */
+/* La revelación para dispositivos que no pueden con el 3D. */
 function revelarSin3D(id, sinFallar, resultado) {
   sonar("arpegio");
   vibrar([30, 50, 30]);
-
   const p = porId(id);
-  const acc = ACENTO_MITO[p.mitologia] || ACENTO_MITO.griega;
-  const main = document.getElementById("oraculo-main");
-  main.innerHTML = `
-    <div class="oraculo-escena estado-revelando">
-      ${nieblaFlotanteHTML()}
-      <div class="oraculo-flip" id="oraculo-flip">
-        <div class="oraculo-flip-inner" id="oraculo-flip-inner">
-          <div class="oraculo-cara-dorso">${dorsoOraculoHTML()}</div>
-          <div class="oraculo-cara-frente" id="oraculo-cara-frente"></div>
-        </div>
+  pintar(`
+    <div class="oraculo-abierta">
+      <img src="${p.imagen || "imagenes/pantallas/dorso.webp"}" alt="">
+      <div><h2>¡Apareció ${p.nombre}!</h2><p>${p.titulo}</p>${sinFallar ? "<p>Sin fallar ni una vez</p>" : ""}</div>
+      <div class="botones">
+        <a class="boton boton--oro" href="coleccion.html?ver=${encodeURIComponent(id)}">Ver su carta</a>
+        <button class="boton" id="oraculo-otra">Abrir otra</button>
       </div>
-      <div class="oraculo-acciones" id="oraculo-acciones"></div>
-    </div>`;
-
-  const escena = main.querySelector(".oraculo-escena");
-  const wrap = document.getElementById("oraculo-flip");
-  const inner = document.getElementById("oraculo-flip-inner");
-  const nucleoEl = wrap.querySelector(".oraculo-emblema .nucleo");
-  pintarCaraOraculo(p);
-
-  const tk = ++tokenFlip;
-
-  // Fase 1 — carga del dorso + partículas que convergen
-  wrap.querySelector(".oraculo-dorso").style.animation = "cer-carga .9s ease-in-out";
-  if (nucleoEl) nucleoEl.style.boxShadow = `0 0 34px 10px ${acc.acc}`;
-  fxParticulas(wrap, { n: 12, colores: [acc.acc, "#ffffff"], dist: 130, dur: .8, modo: "in" });
-
-  // Fase 2 — flip + flash + anillo + rayos
-  setTimeout(() => {
-    if (tk !== tokenFlip) return;
-    fxFlash(wrap);
-    fxRayos(wrap, conAlpha(acc.acc, .3));
-    fxAnillo(wrap, acc.acc);
-    inner.style.transition = "transform .75s cubic-bezier(.25,.6,.3,1.18)";
-    inner.style.transform = "rotateY(180deg)";
-  }, 880);
-
-  // Fase 3 — estallido de salida
-  setTimeout(() => {
-    if (tk !== tokenFlip) return;
-    fxParticulas(wrap, { n: 22, colores: [acc.acc, "#ffffff", acc.acc2], dist: 150, dur: .9, modo: "out", glyphs: ["✦", "✧", "·"] });
-    fxAnillo(wrap, acc.acc2, .1);
-  }, 1300);
-
-  // Fase 4 — asienta + toast + acciones
-  setTimeout(() => {
-    if (tk !== tokenFlip) return;
-    const toast = document.createElement("div");
-    toast.className = "oraculo-toast";
-    toast.textContent = `✨ ¡Apareció ${p.nombre}!${sinFallar ? " · Sin fallar ni una vez 🌟" : ""}`;
-    escena.appendChild(toast);
-    const acciones = document.getElementById("oraculo-acciones");
-    acciones.innerHTML = `
-      <a class="boton-principal" href="coleccion.html?ver=${encodeURIComponent(id)}">Ver su carta</a>
-      <button class="boton-secundario" id="oraculo-otra">Abrir otra</button>`;
-    document.getElementById("oraculo-otra").addEventListener("click", () => {
-      if (modo === "facil") iniciarFacil(); else iniciarDificil();
-    });
-  }, 1980);
-
-  setTimeout(() => contarLoQueEncendio(resultado), 2700);
+    </div>`, { calma: true });
+  document.getElementById("oraculo-otra").addEventListener("click", iniciarConsulta);
+  setTimeout(() => contarLoQueEncendio(resultado), 900);
 }
 
 function contarLoQueEncendio(resultado) {
   if (resultado.vinculos.length) {
     const v = resultado.vinculos[0];
-    mostrarToast(`✨ Eso encendió un capítulo en ${porId(v.personajeId) ? porId(v.personajeId).nombre : v.personajeId}`);
+    avisar(`Eso encendió un capítulo de ${porId(v.personajeId) ? porId(v.personajeId).nombre : v.personajeId}`, "capitulo");
   }
   if (resultado.setsNuevos.length) {
     setTimeout(() => {
       const s = setPorId(resultado.setsNuevos[0]);
-      if (s) mostrarToast(`🏆 ¡Completaste el set "${s.nombre}"! Mirá la vitrina en tu colección.`);
-    }, resultado.vinculos.length ? 2600 : 0);
+      if (s) avisar(`¡Completaste el set «${s.nombre}»! Mirá la vitrina en tu colección`, "laurel");
+    }, resultado.vinculos.length ? 3700 : 0);
   }
-}
-
-function mostrarToast(texto) {
-  const toast = document.createElement("div");
-  toast.className = "toast-aparicion";
-  toast.textContent = texto;
-  document.body.appendChild(toast);
-  setTimeout(() => toast.remove(), 3400);
 }
 
 /* ---------- Consulta: abanico + deseo + acceso dorada ----------
@@ -379,8 +241,13 @@ function componerAbanico() {
 }
 
 function pantallaTodoDescubierto() {
-  document.getElementById("oraculo-main").innerHTML = `
-    <p class="oraculo-vacio">✨ ¡Ya descubriste a todos los héroes! Volvé cuando Willy sume alguno nuevo.</p>`;
+  pintar(`
+    <div class="vacio placa">
+      ${iconoUI("laurel")}
+      <h2>¡Descubriste a todos!</h2>
+      <p>No queda nadie escondido en Delfos. Ahora falta encender todas sus historias.</p>
+      <a class="boton boton--oro" href="coleccion.html">Ver mi colección</a>
+    </div>`);
 }
 
 function iniciarConsulta() {
@@ -389,50 +256,44 @@ function iniciarConsulta() {
   const abanico = componerAbanico();
   const hayDoradas = poolDoradas().length > 0;
   const deseo = deseoActual();
-  const main = document.getElementById("oraculo-main");
 
-  main.innerHTML = `
-    ${hayDoradas ? `
-      <button class="oraculo-acceso-dorada" id="oraculo-acceso-dorada">
-        <span class="oraculo-acceso-dorada-halo" aria-hidden="true"></span>
-        <strong>⭐ Consulta dorada</strong>
-        <em>Un héroe legendario te espera</em>
-      </button>` : ""}
-
-    <div class="oraculo-deseo">
-      ${deseo
-        ? `<span class="oraculo-deseo-chip">✧ Tu deseo: ${porId(deseo).nombre}
-             <button class="oraculo-deseo-quitar" id="oraculo-deseo-quitar" aria-label="Quitar deseo">✕</button>
-           </span>`
-        : `<button class="oraculo-deseo-pedir" id="oraculo-deseo-pedir">✧ Pedí un deseo</button>`}
+  const main = pintar(`
+    <p class="guia">${abanico.length ? "Elegí a quién querés descubrir" : "Quedan solo los legendarios"}</p>
+    <div class="oraculo-abanico oraculo-abanico--${abanico.length}" style="--n:${abanico.length}">
+      ${abanico.map(id => `
+        <button class="oraculo-velada" data-id="${id}">
+          <span class="oraculo-carta${deseo === id ? " oraculo-carta--oro" : ""}" aria-hidden="true"></span>
+          <span class="oraculo-pista">${pistaVeladaDe(porId(id))}${deseo === id ? "<small>Tu deseo</small>" : ""}</span>
+        </button>`).join("")}
     </div>
+    <div class="oraculo-pie">
+      ${hayDoradas ? `
+        <button class="boton boton--oro" id="oraculo-acceso-dorada">Consulta dorada<small>Alguien legendario te espera</small></button>` : ""}
+      ${deseo
+        ? `<span class="oraculo-deseo">${iconoUI("deseo")}Tu deseo: ${porId(deseo).nombre}
+             <button class="moneda" id="oraculo-deseo-quitar" aria-label="Quitar el deseo"><span>${iconoUI("cerrar")}</span></button>
+           </span>`
+        : `<button class="boton boton--llano" id="oraculo-deseo-pedir">${iconoUI("deseo")}Pedir un deseo</button>`}
+    </div>`);
 
-    <p class="oraculo-instruccion">Elegí a quién querés descubrir</p>
-    <div class="oraculo-abanico">
-      ${abanico.map(id => {
-        const p = porId(id);
-        const esDeseo = deseo === id;
-        return `
-          <button class="oraculo-velada${esDeseo ? " oraculo-velada--deseo" : ""}" data-id="${id}">
-            <span class="oraculo-velada-marca" aria-hidden="true">${esDeseo ? "✧" : "🔮"}</span>
-            <span class="oraculo-velada-pista">${pistaVeladaDe(p)}</span>
-          </button>`;
-      }).join("")}
-    </div>`;
-
-  main.querySelectorAll(".oraculo-velada").forEach(b =>
-    b.addEventListener("click", () => elegirDelAbanico(b.dataset.id)));
-  const accesoD = document.getElementById("oraculo-acceso-dorada");
-  if (accesoD) accesoD.addEventListener("click", abrirConsultaDorada);
-  const pedir = document.getElementById("oraculo-deseo-pedir");
-  if (pedir) pedir.addEventListener("click", abrirSelectorDeseo);
-  const quitar = document.getElementById("oraculo-deseo-quitar");
-  if (quitar) quitar.addEventListener("click", () => { quitarDeseo(); iniciarConsulta(); });
+  main.querySelectorAll(".oraculo-velada").forEach((b, i) =>
+    b.addEventListener("click", () => elegirDelAbanico(b.dataset.id, i)));
+  const alTocar = (id, hace) => { const b = document.getElementById(id); if (b) b.addEventListener("click", hace); };
+  alTocar("oraculo-acceso-dorada", abrirConsultaDorada);
+  alTocar("oraculo-deseo-pedir", abrirSelectorDeseo);
+  alTocar("oraculo-deseo-quitar", () => { quitarDeseo(); iniciarConsulta(); });
 }
 
-function elegirDelAbanico(id) {
+let eligiendo = false;
+async function elegirDelAbanico(id, i) {
+  if (eligiendo || abriendo) return;
+  eligiendo = true;
+  sonar("carga");
+  if (sala) await sala.elige(i);
+  eligiendo = false;
   if (modo === "facil") desafioFacil(id); else desafioDificil(id);
 }
+
 
 /* ---------- Modo fácil ---------- */
 
@@ -440,10 +301,6 @@ function pistaFacilDe(p) {
   if (Array.isArray(p.pistas_historia)) return p.pistas_historia[1];
   return `Un héroe o dios de mitología ${gentilicioMitologia(p.mitologia)}, con dones como «${(p.dones || [])[0] || "algo especial"}».`;
 }
-
-/* Entrada del modo fácil: abre el abanico. El desafío corre recién cuando
-   La jugadora elige una carta velada (elegirDelAbanico → desafioFacil). */
-function iniciarFacil() { iniciarConsulta(); }
 
 /* Nombra una mitología de la que NO es. Prefiere una que descarte a alguno de
    los nombres que siguen en juego. */
@@ -465,7 +322,7 @@ async function desafioFacil(id) {
     const m = await carta3d;
     if (!m) throw new Error("sin 3D");
     let dichas = 0;
-    const que = await m.abrirConPistas({
+    const que = await conSalaEnPausa(m.abrirConPistas({
       personaje: p,
       pistas: p.pistas_historia,
       descarta: quedan => pistaDeOtraMitologia(p, quedan),
@@ -475,7 +332,7 @@ async function desafioFacil(id) {
       alAcertar: () => { resultado = registrarDescubrimiento(id, false); sonar("carga"); },
       alEstallar: SONIDO_ESTALLIDO,
       alFinal: () => finalDeApertura(p, false, () => resultado)
-    });
+    }));
     despuesDeApertura(que, id);
   } catch (e) {
     if (resultado) revelarSin3D(id, false, resultado);
@@ -496,25 +353,16 @@ function desafioFacilSin3D(id) {
 }
 
 function renderFacil() {
-  const p = porId(secretoFacil);
-  const main = document.getElementById("oraculo-main");
-  main.innerHTML = `
-    <div class="oraculo-pista-caja">
-      <span class="oraculo-pista-etiqueta">✨ La pista de hoy</span>
-      <p class="oraculo-pista-texto">${pistaFacilDe(p)}</p>
-    </div>
-    <p class="oraculo-instruccion" id="oraculo-feedback-facil" aria-live="polite">Tocá quién creés que es</p>
-    <div class="oraculo-grilla-facil" id="oraculo-grilla-facil"></div>`;
-
-  const grilla = document.getElementById("oraculo-grilla-facil");
-  candidatosFacil.forEach(id => {
-    const cand = porId(id);
-    const boton = document.createElement("button");
-    boton.className = "oraculo-candidato";
-    boton.textContent = cand.nombre;
-    boton.addEventListener("click", () => onTapFacil(id, boton));
-    grilla.appendChild(boton);
-  });
+  const main = pintar(`
+    <div class="oraculo-guardian">
+      <span class="oraculo-carta" aria-hidden="true"></span>
+      <div class="placa"><h2>¿Quién es?</h2><p>${pistaFacilDe(porId(secretoFacil))}</p></div>
+      <p class="guia" id="oraculo-feedback-facil" aria-live="polite">Tocá quién creés que es</p>
+      <div class="oraculo-opciones">
+        ${candidatosFacil.map(id => `<button class="boton" data-id="${id}">${porId(id).nombre}</button>`).join("")}
+      </div>
+    </div>`, { calma: true });
+  main.querySelectorAll(".oraculo-opciones .boton").forEach(b => b.addEventListener("click", () => onTapFacil(b.dataset.id, b)));
 }
 
 function onTapFacil(id, boton) {
@@ -523,10 +371,10 @@ function onTapFacil(id, boton) {
     return;
   }
   erroresFacil++;
-  boton.classList.add("oraculo-candidato--error");
+  boton.classList.add("mal");
   sonar("error");
   document.getElementById("oraculo-feedback-facil").textContent = "Mmm, esa no es… ¡probá con otra!";
-  setTimeout(() => boton.classList.remove("oraculo-candidato--error"), 500);
+  setTimeout(() => { boton.classList.remove("mal"); boton.disabled = true; }, 500);
 }
 
 /* ---------- Modo difícil ---------- */
@@ -542,70 +390,70 @@ function pistasDe(p) {
   ];
 }
 
-/* Entrada del modo difícil: abre el abanico (igual que el fácil). El
-   Mastermind corre recién al elegir una carta velada. */
-function iniciarDificil() { iniciarConsulta(); }
-
 function desafioDificil(id) {
   secretoDificil = id;
   pistasReveladasDificil = 1;
   erroresDificil = 0;
   intentosDificil = [];
   busquedaDificil = "";
-  renderDificil();
+  renderDificil(true);
 }
 
 function flechaComparacion(valorSecreto, valorIntento) {
-  if (valorSecreto === valorIntento) return { simbolo: "✓", clase: "igual" };
-  if (valorSecreto > valorIntento) return { simbolo: "▲", clase: "mayor" };
-  return { simbolo: "▼", clase: "menor" };
+  if (valorSecreto === valorIntento) return { icono: "listo", clase: "igual", dice: "igual" };
+  if (valorSecreto > valorIntento) return { icono: "sube", clase: "mayor", dice: "tiene más" };
+  return { icono: "baja", clase: "menor", dice: "tiene menos" };
 }
 
 function feedbackParametrico(intento) {
   const secreto = porId(secretoDificil);
-  const mismaLinaje = intento.mitologia === secreto.mitologia;
-  const attrs = ATRIBUTOS_ORACULO.map(a => {
-    const f = flechaComparacion(secreto.atributos[a.clave], intento.atributos[a.clave]);
-    return `<span class="oraculo-feedback-attr oraculo-feedback-attr--${f.clase}" title="${a.nombre}">${iconoUI(a.icono)}${f.simbolo}</span>`;
-  }).join("");
+  const misma = intento.mitologia === secreto.mitologia;
   return `
     <div class="oraculo-intento">
-      <div class="oraculo-intento-nombre">${mismaLinaje ? "🏛️" : "🌐"} ${intento.nombre}</div>
-      <div class="oraculo-intento-attrs">${attrs}</div>
+      <div class="oraculo-intento-nombre">${intento.nombre}<small class="${misma ? "si" : ""}">${iconoUI(intento.mitologia, "icono-ui--inline")}${misma ? "Es de su mitología" : "Es de otra mitología"}</small></div>
+      <div class="oraculo-intento-attrs">${ATRIBUTOS_ORACULO.map(a => {
+        const f = flechaComparacion(secreto.atributos[a.clave], intento.atributos[a.clave]);
+        return `<span class="${f.clase}" role="img" aria-label="${a.nombre}: ${f.dice}" title="${a.nombre}: ${f.dice}">${iconoUI(a.icono)}${iconoUI(f.icono)}</span>`;
+      }).join("")}</div>
     </div>`;
 }
 
-function renderDificil() {
-  const sinDescubrir = candidatosSinDescubrir();
-  const main = document.getElementById("oraculo-main");
+function renderDificil(alEmpezar = false) {
   const pistas = pistasDe(porId(secretoDificil)).slice(0, pistasReveladasDificil);
-
-  const filtrados = sinDescubrir.filter(p =>
-    !busquedaDificil || normalizar(p.nombre).includes(normalizar(busquedaDificil))
-  ).slice(0, 40);
-
-  main.innerHTML = `
-    <div class="oraculo-pista-caja oraculo-pista-caja--dificil">
-      <span class="oraculo-pista-etiqueta">🧩 Pistas de Delfos</span>
-      ${pistas.map((texto, i) => `<p class="oraculo-pista-texto">${i + 1}. ${texto}</p>`).join("")}
-      ${pistasReveladasDificil < 3 ? `<p class="oraculo-pista-siguiente">Errá una vez más para desbloquear la próxima pista.</p>` : ""}
+  const main = pintar(`
+    <div class="oraculo-mesa">
+      <span class="oraculo-carta" aria-hidden="true"></span>
+      <div class="placa">
+        <h2>Pistas de Delfos</h2>
+        <ol>${pistas.map(texto => `<li>${texto}</li>`).join("")}</ol>
+        ${pistasReveladasDificil < 3 ? `<p class="falta">Con cada fallo aparece otra</p>` : ""}
+      </div>
     </div>
+    ${intentosDificil.length ? `
+      <div class="oraculo-intentos">
+        ${intentosDificil.map(feedbackParametrico).join("")}
+        <p class="oraculo-clave"><span class="mayor">${iconoUI("sube")}el secreto tiene más</span><span class="menor">${iconoUI("baja")}tiene menos</span><span class="igual">${iconoUI("listo")}igual</span></p>
+      </div>` : ""}
+    <label class="campo">${iconoUI("buscar")}<input type="search" id="oraculo-buscador" placeholder="¿Quién es? Buscá su nombre" autocomplete="off" aria-label="Buscar un nombre"></label>
+    <div class="oraculo-lista" id="oraculo-lista"></div>
+    <button class="boton boton--llano" id="oraculo-dejar">Elegir otra carta</button>`, { calma: true, nuevas: alEmpezar });
+  listaConBuscador(busquedaDificil, texto => { busquedaDificil = texto; }, onGuessDificil, intentosDificil.map(p => p.id));
+  document.getElementById("oraculo-dejar").addEventListener("click", iniciarConsulta);
+  if (alEmpezar) main.scrollTop = 0;
+}
 
-    ${intentosDificil.length ? `<div class="oraculo-intentos">${intentosDificil.map(feedbackParametrico).join("")}</div>` : ""}
-
-    <input type="search" id="oraculo-buscador-dificil" class="buscador oraculo-buscador" placeholder="Escribí un nombre para buscar..." value="${busquedaDificil}">
-    <div class="oraculo-lista-dificil" id="oraculo-lista-dificil">
-      ${filtrados.map(p => `<button class="oraculo-candidato-fila" data-id="${p.id}">${p.nombre}</button>`).join("") || `<p class="oraculo-vacio">Ningún héroe coincide con esa búsqueda.</p>`}
-    </div>`;
-
-  document.getElementById("oraculo-buscador-dificil").addEventListener("input", e => {
-    busquedaDificil = e.target.value;
-    renderDificil();
-    document.getElementById("oraculo-buscador-dificil").focus();
-  });
-  main.querySelectorAll(".oraculo-candidato-fila").forEach(boton => {
-    boton.addEventListener("click", () => onGuessDificil(boton.dataset.id));
-  });
+/* La lista de nombres sin descubrir, con su buscador (difícil y deseo). */
+function listaConBuscador(busqueda, alBuscar, alElegir, probados = []) {
+  const campo = document.getElementById("oraculo-buscador"), lista = document.getElementById("oraculo-lista");
+  const llenar = () => {
+    const hay = candidatosSinDescubrir().filter(p => normalizar(p.nombre).includes(normalizar(campo.value)));
+    lista.innerHTML = hay.map(p => `<button class="renglon" data-id="${p.id}"${probados.includes(p.id) ? " disabled" : ""}>${p.nombre}</button>`).join("") || "<p>Nadie coincide con esa búsqueda</p>";
+    if (sala) sala.mide();
+  };
+  campo.value = busqueda;
+  campo.addEventListener("input", () => { alBuscar(campo.value); llenar(); });
+  lista.addEventListener("click", e => { const b = e.target.closest("[data-id]"); if (b) alElegir(b.dataset.id); });
+  llenar();
 }
 
 function onGuessDificil(id) {
@@ -644,25 +492,20 @@ function abrirConsultaDorada() {
   // Sin pregunta escrita: nunca bloquear por falta de contenido, se revela directo.
   if (!preguntaDorada) { revelar(doradaEnConsulta, false); return; }
 
-  const main = document.getElementById("oraculo-main");
-  main.innerHTML = `
-    <div class="oraculo-consulta-dorada">
-      <div class="oraculo-velada oraculo-velada--dorada">
-        <span class="oraculo-velada-marca" aria-hidden="true">⭐</span>
-        <span class="oraculo-velada-pista">${pistaVeladaDe(p)}</span>
+  const main = pintar(`
+    <div class="oraculo-guardian">
+      <span class="oraculo-carta oraculo-carta--oro" aria-hidden="true"></span>
+      <span class="oraculo-pista">${pistaVeladaDe(p)}</span>
+      <div class="placa"><h2>El guardián te pregunta</h2><p>${preguntaDorada.texto}</p></div>
+      <div class="oraculo-opciones" id="oraculo-guardian-opciones">
+        ${preguntaDorada.opciones.map((op, i) => `<button class="boton" data-i="${i}">${op}</button>`).join("")}
       </div>
-      <p class="oraculo-guardian-texto">El guardián te pregunta:<br><strong>${preguntaDorada.texto}</strong></p>
-      <div class="oraculo-grilla-facil" id="oraculo-guardian-opciones">
-        ${preguntaDorada.opciones.map((op, i) =>
-          `<button class="oraculo-candidato" data-i="${i}">${op}</button>`).join("")}
-      </div>
-      <button class="boton-secundario" id="oraculo-dorada-luego">Mejor la busco después</button>
-    </div>`;
+      <button class="boton boton--llano" id="oraculo-dorada-luego">Mejor la busco después</button>
+    </div>`, { calma: true });
 
-  main.querySelectorAll("#oraculo-guardian-opciones .oraculo-candidato").forEach(b =>
+  main.querySelectorAll("#oraculo-guardian-opciones .boton").forEach(b =>
     b.addEventListener("click", () => responderGuardian(Number(b.dataset.i), b)));
-  document.getElementById("oraculo-dorada-luego")
-    .addEventListener("click", () => iniciarConsulta());
+  document.getElementById("oraculo-dorada-luego").addEventListener("click", iniciarConsulta);
 }
 
 /* Devuelve una copia de la pregunta con las opciones en orden al azar y el
@@ -682,10 +525,10 @@ function responderGuardian(indice, boton) {
   // Sin bloqueo: se marca el error, se muestra la correcta, la dorada vuelve
   // al pool para otro día. No se pierde ni se castiga.
   sonar("error");
-  boton.classList.add("oraculo-candidato--error");
-  document.querySelectorAll("#oraculo-guardian-opciones .oraculo-candidato").forEach((b, i) => {
+  boton.classList.add("mal");
+  document.querySelectorAll("#oraculo-guardian-opciones .boton").forEach((b, i) => {
     b.disabled = true;
-    if (i === preguntaDorada.correcta) b.classList.add("oraculo-candidato--correcta");
+    if (i === preguntaDorada.correcta) b.classList.add("bien");
   });
   document.getElementById("oraculo-dorada-luego").textContent = "Volver al Oráculo";
 }
@@ -694,44 +537,25 @@ function responderGuardian(indice, boton) {
    Un deseo por perfil: aparece más seguido en el abanico, pero igual hay que
    descubrirlo (no lo regala). */
 function abrirSelectorDeseo() {
-  const main = document.getElementById("oraculo-main");
-  const lista = candidatosSinDescubrir()
-    .filter(p => !busquedaDeseo || normalizar(p.nombre).includes(normalizar(busquedaDeseo)))
-    .slice(0, 40);
-
-  main.innerHTML = `
-    <p class="oraculo-instruccion">¿A quién te gustaría descubrir?</p>
-    <p class="oraculo-pista-siguiente" style="text-align:center;margin-bottom:10px">
-      Va a aparecer más seguido en el Oráculo. No te lo regala: igual hay que descubrirlo.</p>
-    <input type="search" id="oraculo-buscador-deseo" class="buscador oraculo-buscador"
-           placeholder="Buscá un nombre..." value="${busquedaDeseo}">
-    <div class="oraculo-lista-dificil">
-      ${lista.map(p => `<button class="oraculo-candidato-fila" data-id="${p.id}">${p.nombre}</button>`).join("")
-        || `<p class="oraculo-vacio">Nadie coincide con esa búsqueda.</p>`}
-    </div>
-    <button class="boton-secundario" id="oraculo-deseo-cancelar" style="margin-top:10px">Cancelar</button>`;
-
-  document.getElementById("oraculo-buscador-deseo").addEventListener("input", e => {
-    busquedaDeseo = e.target.value;
-    abrirSelectorDeseo();
-    document.getElementById("oraculo-buscador-deseo").focus();
-  });
-  main.querySelectorAll(".oraculo-candidato-fila").forEach(b =>
-    b.addEventListener("click", () => { fijarDeseo(b.dataset.id); busquedaDeseo = ""; iniciarConsulta(); }));
-  document.getElementById("oraculo-deseo-cancelar")
-    .addEventListener("click", () => { busquedaDeseo = ""; iniciarConsulta(); });
+  pintar(`
+    <p class="guia">¿A quién te gustaría descubrir?<br>Va a aparecer más seguido, pero igual hay que adivinarlo</p>
+    <label class="campo">${iconoUI("deseo")}<input type="search" id="oraculo-buscador" placeholder="Buscá un nombre" autocomplete="off" aria-label="Buscar un nombre"></label>
+    <div class="oraculo-lista" id="oraculo-lista"></div>
+    <button class="boton boton--llano" id="oraculo-dejar">Mejor sin deseo</button>`, { calma: true });
+  listaConBuscador("", () => {}, id => { fijarDeseo(id); iniciarConsulta(); });
+  document.getElementById("oraculo-dejar").addEventListener("click", iniciarConsulta);
 }
 
 /* ---------- Cambio de modo ---------- */
 
 function cambiarModo(nuevo) {
   modo = nuevo;
-  document.getElementById("toggle-facil").classList.toggle("activo", modo === "facil");
-  document.getElementById("toggle-dificil").classList.toggle("activo", modo === "dificil");
-  document.getElementById("oraculo-subtitulo").textContent = modo === "facil"
-    ? "Consultá para descubrir un héroe nuevo"
-    : "El rompecabezas completo — sin fallar da una versión especial";
-  if (modo === "facil") iniciarFacil(); else iniciarDificil();
+  for (const m of ["facil", "dificil"]) {
+    const boton = document.getElementById("modo-" + m);
+    boton.classList.toggle("activo", modo === m);
+    boton.setAttribute("aria-pressed", String(modo === m));
+  }
+  iniciarConsulta();
 }
 
 /* ---------- Arranque ---------- */
@@ -741,30 +565,30 @@ async function iniciar() {
     await cargarPersonajes();
   } catch (e) {
     document.getElementById("oraculo-main").innerHTML =
-      `<p class="oraculo-vacio">No pude cargar las cartas. Si abriste el archivo directo,
-       probá servirlo con un servidor local (ver README).</p>`;
+      `<div class="vacio placa"><p>No pude cargar las cartas. Si abriste el archivo directo,
+       probá servirlo con un servidor local (ver README).</p></div>`;
     return;
   }
 
   cargarEstado();
   reconciliarVinculos();
-  inyectarKeyframesIconos();
 
   // Dificultad por partida (CLAUDE.md): en partida fácil el Oráculo queda
-  // fijo en modo fácil y en partida difícil queda fijo en difícil — sin
-  // toggle. Solo en normal se elige el modo consulta por consulta, como
-  // hasta ahora. Fallar en difícil nunca bloquea el descubrimiento: solo
-  // se pierde la versión especial del capítulo (regla de oro intacta).
+  // fijo en modo fácil y en partida difícil queda fijo en difícil. Solo en
+  // normal se elige el modo consulta por consulta. Fallar en difícil nunca
+  // bloquea el descubrimiento: solo se pierde la versión especial del
+  // capítulo (regla de oro intacta).
   const dificultadPartida = dificultadActual();
-  if (dificultadPartida === "normal") {
-    document.getElementById("toggle-facil").addEventListener("click", () => cambiarModo("facil"));
-    document.getElementById("toggle-dificil").addEventListener("click", () => cambiarModo("dificil"));
-    const modoInicial = new URLSearchParams(location.search).get("modo") === "dificil" ? "dificil" : "facil";
-    cambiarModo(modoInicial);
+  const elige = dificultadPartida === "normal";
+  document.getElementById("oraculo-dilema").classList.toggle("oculto", !elige);
+  if (elige) {
+    document.getElementById("modo-facil").addEventListener("click", () => cambiarModo("facil"));
+    document.getElementById("modo-dificil").addEventListener("click", () => cambiarModo("dificil"));
+    cambiarModo(new URLSearchParams(location.search).get("modo") === "dificil" ? "dificil" : "facil");
   } else {
-    document.querySelector(".oraculo-toggle").classList.add("oculto");
     cambiarModo(dificultadPartida);
   }
+  encenderSala();
 
   if ("serviceWorker" in navigator && location.protocol.startsWith("http")) {
     navigator.serviceWorker.register("sw.js").catch(() => {});
@@ -772,40 +596,3 @@ async function iniciar() {
 }
 
 iniciar();
-
-/* ============================================================
-   ÍCONOS ANIMADOS Y EVOLUTIVOS (motor en iconos.js)
-   ============================================================ */
-
-/* Inyecta los @keyframes de los íconos una sola vez. */
-function inyectarKeyframesIconos() {
-  if (document.getElementById("iconos-keyframes")) return;
-  if (typeof ICONO_KEYFRAMES === "undefined") return;
-  const style = document.createElement("style");
-  style.id = "iconos-keyframes";
-  style.textContent = ICONO_KEYFRAMES;
-  document.head.appendChild(style);
-}
-
-/* Activa el ícono dentro de un contenedor recién pintado:
-   - Si la historia del personaje todavía no está completa, quita el detalle
-     narrativo ([data-extra]) => estado "antes de leer" del ícono evolutivo.
-   - Arranca la animación sutil del ícono (gestos [data-fx] + movimiento raíz). */
-function activarIcono(contenedorEl, p) {
-  if (!contenedorEl || typeof animarIcono !== "function") return;
-  const svgIco = contenedorEl.querySelector("svg");
-  if (!svgIco) return;
-
-  const completa = historiaCompleta(p);
-  if (!completa) iconoBase(svgIco);
-  animarIcono(svgIco, p.icono);
-
-  // Escena de fondo ambiental del medallón (solo los íconos que la tienen definida).
-  const esc = (typeof ICONO_ESCENA !== "undefined") ? ICONO_ESCENA[p.icono] : null;
-  contenedorEl.style.background = esc || "";
-
-  // Borde punteado = ícono evolutivo que todavía no reveló su detalle narrativo.
-  const esEvolutivo = !!(ICONOS[p.icono] && ICONOS[p.icono].includes("data-extra"));
-  contenedorEl.style.borderStyle = (esEvolutivo && !completa) ? "dashed" : "";
-  contenedorEl.style.borderColor = (esEvolutivo && !completa) ? "rgba(255,216,103,.6)" : "";
-}

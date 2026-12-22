@@ -208,7 +208,7 @@ function renderProxima() {
   portada?.marca(pa ? MODULOS.findIndex(m => pa.href.startsWith(m.href)) : -1);
   if (!pa) { el.classList.add("oculta"); return; }
   el.href = pa.href;
-  el.innerHTML = `<span class="hub-proxima-texto">${pa.texto}</span><span class="hub-proxima-flecha" aria-hidden="true">›</span>`;
+  el.innerHTML = `<span class="hub-proxima-texto">${pa.texto}</span>${iconoUI("seguir", "hub-proxima-flecha")}`;
   el.classList.remove("oculta");
 }
 
@@ -226,15 +226,13 @@ function renderListaPerfiles() {
   const cont = document.getElementById("perfiles-lista");
   const lista = listaPerfiles();
   cont.innerHTML = lista.map(p => `
-    <div class="perfil-fila${p.activo ? " perfil-fila--activo" : ""}" data-indice="${p.indice}">
-      <button class="perfil-elegir" data-indice="${p.indice}">
-        <span class="perfil-avatar" aria-hidden="true">${p.nombre.trim().charAt(0).toUpperCase()}</span>
-        <span class="perfil-datos">
-          <strong>${p.nombre}</strong>
-          <span>${iconoUI(ICONO_DIFICULTAD[p.dificultad], "icono-ui--inline")} ${NOMBRE_DIFICULTAD[p.dificultad]} · ${p.descubiertos} héroes${p.activo ? " · jugando ahora" : ""}</span>
-        </span>
+    <div class="perfil-fila">
+      <button class="renglon perfil-elegir${p.activo ? " activo" : ""}" data-indice="${p.indice}">
+        <span class="perfil-inicial" aria-hidden="true">${p.nombre.trim().charAt(0).toUpperCase()}</span>
+        <span>${p.nombre}<small>${NOMBRE_DIFICULTAD[p.dificultad]}, ${p.descubiertos} héroes</small></span>
+        ${p.activo ? iconoUI("listo") : ""}
       </button>
-      ${lista.length > 1 ? `<button class="perfil-borrar" data-indice="${p.indice}" aria-label="Borrar perfil ${p.nombre}">✕</button>` : ""}
+      ${lista.length > 1 ? `<button class="moneda perfil-borrar" data-indice="${p.indice}" aria-label="Borrar perfil ${p.nombre}">${iconoUI("borrar")}</button>` : ""}
     </div>`).join("");
 
   cont.querySelectorAll(".perfil-elegir").forEach(boton => {
@@ -245,11 +243,10 @@ function renderListaPerfiles() {
     });
   });
   cont.querySelectorAll(".perfil-borrar").forEach(boton => {
-    boton.addEventListener("click", e => {
-      e.stopPropagation();
+    boton.addEventListener("click", async () => {
       const i = Number(boton.dataset.indice);
       const nombre = datos.perfiles[i].nombre;
-      if (confirm(`¿Borrar el perfil "${nombre}"? Se pierde todo su progreso.`)) {
+      if (await preguntar({ titulo: `¿Borrar a ${nombre}?`, texto: "Se pierde todo su progreso. No se puede recuperar.", si: "Borrar", no: "Cancelar", peligro: true })) {
         borrarPerfil(i);
         renderListaPerfiles();
         actualizarTodo();
@@ -273,8 +270,8 @@ function cerrarModalPerfiles() {
 function configurarPerfiles() {
   document.getElementById("hub-avatar").addEventListener("click", abrirModalPerfiles);
   document.getElementById("boton-cerrar-perfiles").addEventListener("click", cerrarModalPerfiles);
-  document.getElementById("boton-nuevo-perfil").addEventListener("click", () => {
-    const nombre = prompt("¿Cómo se llama el nuevo perfil?", `Perfil ${datos.perfiles.length + 1}`);
+  document.getElementById("boton-nuevo-perfil").addEventListener("click", async () => {
+    const nombre = await pedirNombre({ titulo: "¿Cómo se llama?", valor: `Perfil ${datos.perfiles.length + 1}` });
     if (nombre === null) return;
     abrirModalDificultad(nombre);
   });
@@ -288,11 +285,11 @@ function configurarPerfiles() {
 function abrirModalDificultad(nombre) {
   const modal = document.getElementById("modal-dificultad");
   modal.classList.remove("oculto");
-  modal.querySelectorAll(".dificultad-opcion").forEach(boton => {
+  modal.querySelectorAll(".renglon").forEach(boton => {
     boton.onclick = () => {
       modal.classList.add("oculto");
       const i = crearPerfil(nombre, boton.dataset.dificultad);
-      if (i === -1) { alert("Ya hay 5 perfiles, el máximo."); return; }
+      if (i === -1) { informar("Ya hay 5 perfiles", "Es el máximo. Para sumar otro, primero hay que borrar uno."); return; }
       cambiarPerfil(i);
       actualizarTodo();
       renderListaPerfiles();
@@ -302,9 +299,8 @@ function abrirModalDificultad(nombre) {
 
 /* ---------- Opciones (para Willy) ---------- */
 
-function actualizarTextoBotonSonido() {
-  const boton = document.getElementById("boton-sonido");
-  if (boton) boton.textContent = sonidoActivo ? "Sonido activado" : "Sonido silenciado";
+function actualizarBotonSonido() {
+  document.getElementById("boton-sonido").setAttribute("aria-pressed", String(sonidoActivo));
 }
 
 function configurarOpciones() {
@@ -313,23 +309,23 @@ function configurarOpciones() {
   document.getElementById("boton-cerrar-config").addEventListener("click", () => modal.classList.add("oculto"));
   document.getElementById("boton-sonido").addEventListener("click", () => {
     alternarSonido();
-    actualizarTextoBotonSonido();
+    actualizarBotonSonido();
   });
-  actualizarTextoBotonSonido();
+  actualizarBotonSonido();
   document.getElementById("boton-perfiles-config").addEventListener("click", () => {
     modal.classList.add("oculto");
     abrirModalPerfiles();
   });
-  document.getElementById("boton-mazo-curado").addEventListener("click", () => {
-    if (confirm("¿Cargar el mazo inicial curado en este perfil?")) {
+  document.getElementById("boton-mazo-curado").addEventListener("click", async () => {
+    if (await preguntar({ titulo: "¿Cargar el mazo inicial?", texto: "Suma cartas ya elegidas a este perfil, sin pasar por el Oráculo.", si: "Cargar", no: "Cancelar" })) {
       const sumadas = cargarMazoCurado();
       modal.classList.add("oculto");
       actualizarTodo();
-      alert(sumadas ? `Se sumaron ${sumadas} cartas.` : "Este perfil ya tenía todo el mazo curado.");
+      avisar(sumadas ? `Se sumaron ${sumadas} cartas` : "Este perfil ya tenía todo el mazo", "mazo");
     }
   });
-  document.getElementById("boton-reset").addEventListener("click", () => {
-    if (confirm("¿Seguro? Se pierde todo el progreso de este perfil.")) {
+  document.getElementById("boton-reset").addEventListener("click", async () => {
+    if (await preguntar({ titulo: "¿Reiniciar este perfil?", texto: "Se pierde todo su progreso. No se puede recuperar.", si: "Reiniciar", no: "Cancelar", peligro: true })) {
       reiniciarPerfilActivo();
       modal.classList.add("oculto");
       actualizarTodo();

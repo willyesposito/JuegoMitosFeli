@@ -35,16 +35,16 @@ El roster vigente tiene **85 personajes** (66 griega, 16 nórdica, 3 romana — 
 | **Ordená el Mito** | `ordena.html`, `modulos/ordena.css`, `modulos/ordena.js` | `data/mitos_ordena.json` | 49 mitos secuenciables que encienden capítulos `ordena:` |
 | **Espejo de los Mundos** | `espejo.html`, `modulos/espejo.css`, `modulos/espejo.js` | `data/espejos.json` | 12 pares comparativos que encienden 24 capítulos `espejo:` |
 
-**Estructura principal:** puntos de entrada HTML y núcleo compartido en raíz (`nucleo.js`, `iconos.js`, `iconos-ui.js`, `sw.js`, `fonts/`); datos JSON en `data/`; CSS y JS de cada módulo en `modulos/`; ilustraciones en `imagenes/`, miniaturas en `imagenes/mini/` y capas para la carta en 3D en `imagenes/carta3d/`; librerías en `lib/`.
+**Estructura principal:** puntos de entrada HTML y núcleo compartido en raíz (`nucleo.js`, `iconos.js`, `iconos-ui.js`, `sw.js`, `fonts/`); datos JSON en `data/`; CSS y JS de cada módulo en `modulos/`; ilustraciones en `imagenes/`, miniaturas en `imagenes/mini/` y capas para la carta en 3D en `imagenes/carta3d/`, y fondos y marcos de las pantallas en `imagenes/pantallas/`; el aspecto común de todas las pantallas en `tema.css` y `pantalla.js`; librerías en `lib/`.
 
 ## Ilustraciones y respaldo visual
 
 Regla única de imagen y proporción:
 
 - **Frente de carta abierta:** si el personaje tiene `imagen` en `personajes.json`, se muestra la ilustración raster `imagenes/<id>.jpg` en proporción **3:4** (entera, sin recorte agresivo). Si no tiene imagen, se muestra el respaldo SVG de `iconos.js` con el tratamiento de su mitología.
-- **Grilla de colección:** usa las miniaturas livianas `imagenes/mini/<id>.jpg` (~11 KB c/u) dentro del medallón; si una miniatura falla, cae automáticamente al SVG de `iconos.js`.
+- **Grilla de colección:** usa las miniaturas livianas `imagenes/mini/<id>.jpg` (396 × 528, ~44 KB c/u) detrás de un marco de metal.
 - **Glifos de UI:** `iconos-ui.js` se reserva para íconos chicos repetidos (hub, atributos, mitologías, tiers, dificultad).
-- **Peso y formato:** las 85 ilustraciones y sus 85 miniaturas están en JPG (~23 MB en total) y se precargan en una lista aparte dentro de `sw.js` para funcionar offline sin bloquear el shell si una imagen falla. Para cambiar una imagen existente o aprobar una variante, consultar primero `Documentacion/seguimiento_personajes.md`. Al cambiar una ilustración, regenerar también sus capas con `herramientas/capas_carta3d.py`.
+- **Peso y formato:** las 85 ilustraciones y sus 85 miniaturas están en JPG (~27 MB en total) y se precargan en una lista aparte dentro de `sw.js` para funcionar offline sin bloquear el shell si una imagen falla. Para cambiar una imagen existente o aprobar una variante, consultar primero `Documentacion/seguimiento_personajes.md`. Al cambiar una ilustración, regenerar también sus capas con `herramientas/capas_carta3d.py`.
 
 ## Validación antes de hacer push
 
@@ -70,7 +70,7 @@ Si abrís este repositorio con Claude, Gemini, Antigravity u otro asistente, seg
 2. **`MEMORY.md`** — Preferencias de trabajo, reglas de negocio aprendidas y correcciones vigentes. Leer al inicio de cada sesión.
 3. **`ROADMAP.md`** — Estado vivo por ola, módulos en producción, deuda de contenido e ideas abiertas (por ejemplo, expansión a nuevas mitologías).
 4. **`Documentacion/olas_y_fuentes_de_capitulos.md`** — Contrato mecánico y presupuesto de capítulos. Prevalece sobre resúmenes.
-5. **`Documentacion/direccion_visual_juego.md`** — Animaciones, efectos, cartas en 3D y pantallas. En esos temas manda sobre el resto.
+5. **`Documentacion/direccion_visual_juego.md`** — Animaciones, efectos, cartas en 3D y pantallas. En esos temas manda sobre el resto. Botones, ventanas, letras y piezas comunes: `Documentacion/lenguaje_visual.md`.
 6. **`Documentacion/seguimiento_personajes.md` y `Documentacion/estilo_visual_aprobado.md`** — Estado central de las 85 imágenes, aprobaciones documentadas y calibración visual vigente.
 7. **`Documentacion/spec_funcional.md` y `Documentacion/roster_personajes_v3.md`** — Especificación funcional de módulos y composición del roster.
 8. **`Produccion/`** — Órdenes precompiladas de generación de imágenes y lotes históricos de propuestas.

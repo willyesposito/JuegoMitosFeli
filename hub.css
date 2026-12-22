@@ -1,5 +1,5 @@
-/* Mundo de Mitos — hub shell (spec_funcional §0). Reusa fuentes, variables y
-   componentes de estilos.css (botones, modales, --acento); acá el layout propio
+/* Mundo de Mitos — hub shell (spec_funcional §0). Las piezas comunes (botones,
+   ventanas, letras) vienen de tema.css; acá el layout propio
    del hub: escena 3D de fondo, header, islas de los módulos, próxima aventura
    y selector de perfiles. */
 
@@ -11,8 +11,6 @@
   height: 100dvh;
   overflow: hidden;
   background: radial-gradient(circle at 50% 18%, #2c2260 0%, #191142 60%, #120d33 100%);
-  color: #fdfbff;
-  font-family: ui-rounded, "Segoe UI", system-ui, -apple-system, sans-serif;
 }
 
 /* ----- Cielo de fondo: estrellas + niebla (inyectadas por hub.js) ----- */
@@ -30,22 +28,15 @@
 @keyframes hub-drift { 0% { transform: translate(-12px, 7px); } 100% { transform: translate(14px, -9px); } }
 
 /* ----- La escena 3D: aparece cuando está lista ----- */
-.hub-lienzo { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 0; opacity: 0; }
+.hub-lienzo { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 0; opacity: 0; transition: opacity .5s; }
 .con-portada .hub-lienzo { opacity: 1; }
 .con-portada .hub-cielo { display: none; }
 
 /* ----- Header ----- */
 .hub-header { position: relative; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: calc(14px + env(safe-area-inset-top)) 16px 0; }
 .hub-header-centro { text-align: center; text-shadow: 0 1px 3px #0b0720, 0 0 14px #0b0720cc; }
-.hub-wordmark { margin: 0; font-family: "Cinzel", serif; font-size: clamp(1.35rem, 6.4vw, 1.9rem); line-height: 1.15; font-weight: 800; color: #ffd867; letter-spacing: .5px; }
-.hub-contador { margin: 2px 0 0; font-size: 1rem; color: #e9e2ff; }
-.hub-boton {
-  width: 44px; height: 44px; flex: none; border-radius: 50%; display: grid; place-items: center; padding: 0; cursor: pointer;
-  background: #140d33b3; border: 1.5px solid rgba(255, 216, 103, .45); color: #ffe9a8;
-}
-.hub-boton .icono-ui { width: 22px; height: 22px; }
-.hub-avatar { font-family: "Cinzel", serif; font-weight: 800; font-size: 1.1rem; }
-
+.hub-wordmark { margin: 0; font-family: var(--inscripcion); font-size: clamp(1.35rem, 6.4vw, 1.9rem); line-height: 1.15; font-weight: 800; color: #ffd867; letter-spacing: .5px; }
+.hub-contador { margin: 2px 0 0; font-size: 1.0625rem; color: #e9e2ff; }
 /* ----- Las islas: el enlace cubre la isla y el nombre va sobre su roca ----- */
 .hub-lugares { position: relative; z-index: 1; flex: 1; min-height: 0; }
 .hub-lugar { position: absolute; left: calc(var(--x) - var(--t) / 2); top: calc(var(--y) - var(--t) * .5); width: var(--t); height: calc(var(--t) * .7); color: #fff; text-decoration: none; outline: none; transition: opacity .25s; -webkit-tap-highlight-color: transparent; }
@@ -57,21 +48,21 @@
 .sin-portada .hub-lugar-icono { display: grid; }
 .sin-portada .hub-lugar-texto { top: calc(var(--t) * .5 + 20px); }
 .hub-lugar-texto { position: absolute; top: calc(var(--t) * .685); left: 50%; transform: translateX(-50%); width: max-content; text-align: center; line-height: 1.2; text-shadow: 0 1px 2px #0b0720, 0 0 8px #0b0720, 0 0 16px #0b0720; }
-.hub-lugar-texto b { display: block; font-family: "Cinzel", serif; font-size: 1.06rem; font-weight: 700; color: #ffe9b0; }
+.hub-lugar-texto b { display: block; font-family: var(--inscripcion); font-size: 1.06rem; font-weight: 700; color: #ffe9b0; }
 .hub-lugar-texto i { font-style: normal; font-size: 1rem; color: #eee8ff; }
 .hub-lugar:focus-visible .hub-lugar-texto { outline: 2px solid #ffd867; outline-offset: 5px; border-radius: 8px; }
-.hub-lugares .mensaje-vacio { padding: 24px; }
+.hub-lugares .mensaje-vacio { padding: 24px; text-align: center; }
 
 /* ----- Próxima aventura (se oculta si no hay nada que sugerir) ----- */
 .hub-proxima {
   position: relative; z-index: 2; display: flex; align-items: center; gap: 10px; width: calc(100% - 24px); max-width: 560px; box-sizing: border-box;
-  margin: 0 auto calc(12px + env(safe-area-inset-bottom)); padding: 11px 16px; border-radius: 16px; background: #140d33d1; border: 1px solid rgba(255, 216, 103, .35);
-  color: #f3eeff; font-size: 1rem; line-height: 1.3; text-decoration: none; transition: opacity .25s;
+  margin: 0 auto calc(12px + env(safe-area-inset-bottom)); padding: 11px 16px; border-radius: 14px; corner-shape: scoop; border: 1.5px solid transparent; background: linear-gradient(180deg, #2a2063e6, #140d33f0) padding-box, var(--metal-canto) border-box;
+  color: var(--marfil); font-size: 1.125rem; line-height: 1.3; text-decoration: none; transition: opacity .25s;
 }
 .hub-proxima.oculta { display: none; }
 .hub-proxima b { color: #ffe9a8; }
 .hub-proxima-texto { flex: 1; }
-.hub-proxima-flecha { color: #ffd867; font-size: 1.5rem; line-height: 1; }
+.hub-proxima-flecha { color: #ffd867; width: 22px; height: 22px; }
 
 .hub-volando .hub-header, .hub-volando .hub-lugar, .hub-volando .hub-proxima { opacity: 0; pointer-events: none; }
 .hub-header { transition: opacity .25s; }
@@ -86,80 +77,10 @@
 
 @media (prefers-reduced-motion: reduce) { .hub-portada * { animation: none !important; transition: none !important; } }
 
-/* ---------- Selector / gestión de perfiles ---------- */
-.perfiles-caja { text-align: center; }
-
-.perfiles-lista { display: flex; flex-direction: column; gap: 8px; margin: 14px 0 16px; }
-
-.perfil-fila {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-}
-
-.perfil-elegir {
-  flex: 1;
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  border: 1.5px solid rgba(255, 255, 255, .16);
-  background: rgba(255, 255, 255, .06);
-  border-radius: 16px;
-  padding: 10px 14px;
-  color: var(--texto);
-  text-align: left;
-}
-
-.perfil-fila--activo .perfil-elegir {
-  border-color: rgba(255, 216, 103, .6);
-  background: rgba(255, 216, 103, .12);
-}
-
-.perfil-avatar { width: 38px; height: 38px; flex: none; border-radius: 50%; display: grid; place-items: center; font-family: "Cinzel", serif; font-weight: 800; color: #ffe9a8; border: 1.5px solid rgba(255, 216, 103, .45); }
-.perfil-datos { display: flex; flex-direction: column; gap: 1px; }
-.perfil-datos span { font-size: 1rem; color: var(--texto-suave); }
-
-.perfil-borrar {
-  flex: none;
-  width: 36px;
-  height: 36px;
-  border-radius: 50%;
-  border: none;
-  background: rgba(255, 255, 255, .08);
-  color: rgba(253, 251, 255, .6);
-  font-size: 1rem;
-}
-
-#boton-nuevo-perfil, #boton-cerrar-perfiles { width: 100%; margin-top: 4px; }
-
-/* ---------- Elección de dificultad al crear una partida ---------- */
-.dificultad-caja { text-align: center; }
-
-.dificultad-nota { font-size: 1rem; color: var(--texto-suave); margin: 6px 0 12px; }
-
-.dificultad-opcion {
-  width: 100%;
-  display: flex;
-  flex-direction: column;
-  gap: 2px;
-  margin-top: 8px;
-  text-align: center;
-}
-
-.dificultad-opcion span {
-  font-size: 1rem;
-  font-weight: normal;
-  color: var(--texto-suave);
-}
-
-.dificultad-titulo {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 6px;
-  font-size: 1rem;
-  font-weight: 800;
-  color: var(--texto);
-}
-
-#boton-cancelar-dificultad { width: 100%; margin-top: 14px; }
+/* ---------- Perfiles y opciones ---------- */
+.perfil-fila { display: flex; align-items: center; gap: 10px; }
+.perfil-fila .renglon { flex: 1; min-width: 0; }
+.perfil-elegir { grid-template-columns: 42px 1fr auto; }
+.perfil-inicial { display: grid; place-items: center; width: 42px; height: 42px; border-radius: 50%; border: 2px solid transparent; background: radial-gradient(circle at 36% 26%, #6a55b8, #241a5a 72%) padding-box, var(--metal) border-box; box-shadow: 0 2px 7px rgba(0, 0, 0, .5), inset 0 0 0 2px rgba(11, 7, 32, .5); font: 800 1.3rem/1 var(--inscripcion); color: var(--oro-claro); }
+.perfil-elegir.activo .perfil-inicial { background: radial-gradient(circle at 36% 24%, #fff3c4, #f0b93f 48%, #a9701f) padding-box, var(--metal) border-box; color: var(--tinta-oro); }
+.dificultad-nota { margin-bottom: 14px; }

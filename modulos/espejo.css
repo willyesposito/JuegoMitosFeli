@@ -1,394 +1,82 @@
-/* Espejo de los Mundos — estilos propios del módulo.
-   Autocontenido a propósito (no importa estilos.css ni los otros módulos):
-   mismo criterio que Cielo/Mapa/Ordená, para evitar choques de nombres de
-   animación. El estado y los personajes se comparten vía nucleo.js. Paleta
-   propia: plata y azul de espejo, distinta de la noche del Cielo, el verde
-   del Mapa y el ámbar de Ordená. */
+/* Espejo de los Mundos: solo lo propio del módulo. Lo demás está en tema.css.
+   Grecia arriba, el otro mundo abajo y el agua en el medio
+   (modulos/carta3d/mundos.js). */
 
-* { margin: 0; padding: 0; box-sizing: border-box; }
+:root { --luz: #bfe6ff; --tinte: 14, 20, 52; }
 
-@font-face {
-  font-family: "Cinzel";
-  src: url("../fonts/cinzel-700.woff2") format("woff2");
-  font-weight: 700;
-  font-display: swap;
-}
-
-html, body { height: 100%; }
-
-body {
-  background: #0b1119;
-  color: #eef4fb;
-  font-family: ui-rounded, "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
-}
-
-button { font-family: inherit; cursor: pointer; }
-.oculto { display: none !important; }
-
-.espejo-pantalla {
-  position: relative;
-  height: 100dvh;
-  overflow: hidden;
-  display: flex;
-  flex-direction: column;
-}
-/* sin el agua en 3D, los dos cielos quietos y el par al centro */
-body:not(.con-agua) .espejo-categoria { top: 60px; display: flex; flex-direction: column; justify-content: center; }
-body:not(.con-agua) .espejo-pantalla { background: linear-gradient(180deg, #2b1720 0%, #6b3a22 44%, #14304a 56%, #0b1119 100%); }
-
-/* ---------- Encabezado ---------- */
-.espejo-header {
-  position: relative;
-  z-index: 2;
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  padding: 14px 14px 6px;
-}
-
-.espejo-volver {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  border: none;
-  background: rgba(0, 0, 0, .28);
-  color: #fff;
-  font-size: 22px;
-  line-height: 1;
-  font-weight: 800;
-  text-decoration: none;
-  border-radius: 999px;
-  width: 44px;
-  height: 44px;
-  flex: none;
-}
-
-.espejo-titulo-grupo {
-  flex: 1;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 1px;
-  min-width: 0;
-}
-
-.espejo-titulo {
-  font-family: "Cinzel", serif;
-  font-weight: 700;
-  font-size: 17px;
-  letter-spacing: .5px;
-  color: #bfe0ff;
-}
-
-.espejo-subtitulo { display: none; }
-
-.espejo-contador {
-  flex: none;
-  font-size: 13px;
-  font-weight: 700;
-  color: #dceeff;
-  background: rgba(120, 170, 220, .16);
-  border: 1px solid rgba(160, 200, 240, .28);
-  border-radius: 999px;
-  padding: 5px 10px;
-}
-
-.espejo-instruccion {
-  text-align: center;
-  font-size: 16px;
-  color: #fff;
-  text-shadow: 0 1px 6px #000;
-  padding: 2px 16px 8px;
-  min-height: 20px;
-}
-
-/* ---------- Tablero: Grecia arriba, el norte abajo, el agua en el medio ---------- */
-.espejo-lienzo { position: fixed; inset: 0; width: 100%; height: 100%; display: none; }
-.con-agua .espejo-lienzo { display: block; }
-
-.espejo-mundo {
-  --alto: clamp(84px, calc((100dvh - 330px) / 4), 150px); /* alto de cada carta chica */
-  position: relative;
-  z-index: 1;
-  flex: 1;
-  min-height: 0;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  transition: opacity .35s;
-}
+/* ---------- Tablero ---------- */
+.espejo-mundo { --alto: clamp(84px, calc((100dvh - 340px) / 4), 150px); position: relative; flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: center; transition: opacity .35s; }
+.espejo-mundo:has(.espejo-mundos:not(.oculto)) { --alto: clamp(76px, calc((100dvh - 365px) / 4), 150px); }
 body:not([data-fase="apareando"]) .espejo-mundo { opacity: 0; pointer-events: none; }
 
-.espejo-lado {
-  font: 700 16px/1 "Cinzel", serif;
-  letter-spacing: 1px;
-  text-align: center;
-  text-shadow: 0 1px 6px #000;
-  margin-bottom: 7px;
-}
-.espejo-lado--griego { color: #ffd98f; }
-.espejo-lado--nordico { color: #bfe6ff; }
+.espejo-lado { font: 800 1.125rem/1 var(--inscripcion); letter-spacing: 1px; text-align: center; text-shadow: 0 1px 2px var(--noche-0), 0 0 12px var(--noche-0); margin-bottom: 7px; }
+.espejo-lado--griego { color: var(--oro-claro); }
+.espejo-lado--nordico { color: #d9efff; }
+/* con más de un mundo abierto, su nombre es el selector */
+.espejo-mundos { align-self: center; position: relative; z-index: 1; margin: -6px 0 9px; }
+.espejo-mundos button { min-height: 40px; padding: 0 18px; font: 800 1.0625rem/1 var(--inscripcion); letter-spacing: .5px; }
+.espejo-mundos .icono-ui { width: 22px; height: 22px; }
 .espejo-agua { flex: 0 1 34px; min-height: 12px; }
 
-.espejo-fila {
-  display: grid;
-  grid-auto-flow: column;
-  grid-template-rows: repeat(2, auto);
-  grid-auto-columns: calc(var(--alto) * .75);
-  justify-content: safe center;
-  gap: 8px;
-  padding: 11px 14px 6px;
-  margin-top: -8px;
-  overflow-x: auto;
-  scrollbar-width: none;
-  overscroll-behavior-x: contain;
-}
+.espejo-fila { display: grid; grid-auto-flow: column; grid-template-rows: repeat(2, auto); grid-auto-columns: calc(var(--alto) * .75); justify-content: safe center; gap: 8px 9px; padding: 11px 14px 6px; margin-top: -8px; overflow-x: auto; scrollbar-width: none; overscroll-behavior-x: contain; }
 .espejo-fila::-webkit-scrollbar { display: none; }
+#espejo-col-griego, .espejo-cat-par figure:first-child, .espejo-relato:first-child { --halo: 255, 190, 90; }
+[data-mundo="egipcia"] { --luz: #a5f0e2; }
+#espejo-col-nordico, .espejo-cat-par figure:last-child, .espejo-relato { --halo: 130, 210, 255; }
+[data-mundo="egipcia"] :is(#espejo-col-nordico, .espejo-cat-par figure:last-child, .espejo-relato:not(:first-child)) { --halo: 95, 225, 205; }
 
-.espejo-carta {
-  display: flex;
-  flex-direction: column;
-  gap: 3px;
-  padding: 0;
-  border: 0;
-  background: none;
-  color: #fff;
-  transition: transform .25s cubic-bezier(.2, .9, .3, 1.3), opacity .3s;
-}
-.espejo-carta-imagen {
-  position: relative;
-  display: block;
-  width: 100%;
-  height: var(--alto);
-  border-radius: 9px;
-  overflow: hidden;
-  background: #16273c;
-  border: 2px solid var(--metal);
-  box-shadow: 0 0 0 1px #0008, 0 5px 14px #0009;
-  transition: box-shadow .25s, border-color .25s;
-}
-.espejo-carta-imagen img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.espejo-carta { position: relative; display: flex; flex-direction: column; gap: 3px; color: var(--marfil); transition: transform .25s cubic-bezier(.2, .9, .3, 1.3); }
+.espejo-carta-imagen { position: relative; display: block; width: 100%; height: var(--alto); border-radius: 7px; background: var(--noche-1); filter: drop-shadow(0 5px 7px rgba(0, 0, 0, .55)); transition: filter .25s; }
+.espejo-carta-imagen img { position: absolute; inset: 4%; width: 92%; height: 92%; object-fit: cover; }
 .espejo-carta-imagen svg { position: absolute; inset: 18%; width: 64%; height: 64%; }
-#espejo-col-griego, .espejo-cat-par figure:first-child { --metal: #c98f4e; --luz: #ffb648; }
-#espejo-col-nordico, .espejo-cat-par figure:last-child { --metal: #8fb4d6; --luz: #7fd0ff; }
-
-.espejo-carta-nombre {
-  font-size: 15px;
-  font-weight: 700;
-  line-height: 1.2;
-  text-align: center;
-  white-space: nowrap;
-  text-shadow: 0 1px 5px #000, 0 0 2px #000;
-}
-
+.espejo-marco { position: absolute; inset: 0; background: center / 100% 100%; }
+.espejo-carta-nombre { font: 800 1rem/1.2 var(--voz); text-align: center; white-space: nowrap; text-shadow: 0 1px 2px var(--noche-0), 0 0 8px var(--noche-0); }
 .espejo-carta:active { transform: scale(.95); }
-.espejo-carta.seleccionada { transform: translateY(-5px) scale(1.05); z-index: 1; }
-.espejo-carta.seleccionada .espejo-carta-imagen { border-color: #fff; box-shadow: 0 0 0 2px var(--luz), 0 0 24px 5px var(--luz); }
-.espejo-carta.hecha { opacity: .5; }
-.espejo-carta.hecha .espejo-carta-imagen { border-color: #f3cf7a; }
-.espejo-carta.error .espejo-carta-imagen { border-color: #e6a15b; }
-.espejo-carta.error { animation: espejo-temblor .4s ease; }
+.espejo-carta.seleccionada { transform: translateY(-5px) scale(1.06); z-index: 1; }
+.espejo-carta.seleccionada .espejo-carta-imagen { filter: brightness(1.12) drop-shadow(0 0 3px #fff) drop-shadow(0 0 13px rgb(var(--halo))); }
+.espejo-carta.hecha .espejo-carta-imagen { filter: saturate(.35) brightness(.6); }
+.espejo-sello { position: absolute; left: 50%; top: calc(var(--alto) / 2); translate: -50% -50%; width: 38px; height: 38px; padding: 8px; border-radius: 50%; background: var(--metal); color: var(--tinta-oro); box-shadow: 0 2px 9px rgba(0, 0, 0, .6); }
+.espejo-carta.error { animation: espejo-temblor .4s; }
+.espejo-carta.error .espejo-carta-imagen { filter: drop-shadow(0 0 9px #ffa25e); }
+@keyframes espejo-temblor { 0%, 100% { translate: 0; } 20%, 60% { translate: -5px; } 40%, 80% { translate: 5px; } }
 
-@keyframes espejo-temblor {
-  0%, 100% { transform: translateX(0); }
-  20% { transform: translateX(-5px); }
-  40% { transform: translateX(5px); }
-  60% { transform: translateX(-3px); }
-  80% { transform: translateX(3px); }
-}
-
-/* ---------- Paso de categoría (nombrar la idea antes de sellar) ----------
+/* ---------- Nombrar la idea antes de sellar ----------
    Las dos cartas quedan arriba, enfrentadas sobre el agua. Errar acá no
    cierra el paso ni pierde el par. */
-.espejo-categoria {
-  position: absolute;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  z-index: 8;
-  padding: 26px 18px max(20px, env(safe-area-inset-bottom));
-  background: linear-gradient(180deg, transparent, #070c14d9 24%);
-  animation: espejo-subir .45s cubic-bezier(.2, .8, .3, 1);
-}
+.espejo-categoria { position: absolute; left: 0; right: 0; bottom: 0; z-index: 8; padding: 34px 18px calc(16px + env(safe-area-inset-bottom)); text-align: center; background: linear-gradient(180deg, transparent, rgba(8, 7, 30, .9) 26%); animation: espejo-subir .45s cubic-bezier(.2, .8, .3, 1); }
+.espejo-categoria h2 { margin-bottom: 14px; font: 800 1.35rem/1.2 var(--inscripcion); color: var(--oro); text-wrap: balance; text-shadow: 0 1px 2px var(--noche-0), 0 0 12px var(--noche-0); }
+.espejo-cat-opciones { display: grid; gap: 10px; width: 100%; max-width: 420px; margin-inline: auto; }
+.espejo-cat-opcion.mal { opacity: .6; animation: espejo-temblor .4s; }
+.espejo-cat-opcion.bien { background: var(--metal); color: var(--tinta-oro); box-shadow: 0 0 26px rgba(255, 200, 90, .7); }
+.espejo-cat-aviso { min-height: 1.5em; margin-top: 10px; font-size: 1.125rem; color: var(--oro-claro); }
 .espejo-cat-par { display: flex; justify-content: center; gap: 18px; }
-.espejo-cat-par figure { --alto: 190px; width: 142px; text-align: center; font: 700 17px "Cinzel", serif; }
-.espejo-cat-par:not(:empty) { margin-bottom: 16px; }
-.espejo-cat-par figcaption { margin-top: 6px; }
-
-.espejo-cat-pregunta {
-  text-align: center;
-  font-size: 18px;
-  font-weight: 700;
-  margin-bottom: 12px;
-  text-shadow: 0 1px 6px #000;
-}
-.espejo-cat-opciones { display: flex; flex-direction: column; gap: 9px; }
-.espejo-cat-opcion {
-  min-height: 50px;
-  padding: 10px 16px;
-  border: 1.5px solid #bfe0ff66;
-  border-radius: 25px;
-  background: #101d2fe0;
-  color: #fff;
-  font: 700 17px "Cinzel", serif;
-  transition: border-color .15s ease, background .15s ease;
-}
-.espejo-cat-opcion.mal { border-color: #e6a15b; background: #4a3019e0; animation: espejo-temblor .4s ease; }
-.espejo-cat-opcion.bien { border-color: #f3cf7a; background: #f3cf7a; color: #23160a; }
-.espejo-cat-aviso { text-align: center; font-size: 16px; min-height: 22px; margin-top: 8px; color: #ffe0b8; }
+.espejo-cat-par:not(:empty) { margin-bottom: 18px; }
+.espejo-cat-par figure { --alto: clamp(120px, 26dvh, 210px); width: calc(var(--alto) * .75); }
+.espejo-cat-par figcaption { margin-top: 6px; font: 800 1.125rem/1.2 var(--inscripcion); }
+body:not(.con-lienzo) .espejo-categoria { top: 60px; display: flex; flex-direction: column; justify-content: center; }
 
 /* la idea que comparten, grande, cuando los dos mundos se unen */
-.espejo-idea {
-  position: absolute;
-  left: 16px;
-  right: 16px;
-  bottom: 17%;
-  z-index: 9;
-  text-align: center;
-  text-wrap: balance;
-  font: 700 clamp(28px, 8.4vw, 44px)/1.15 "Cinzel", serif;
-  text-shadow: 0 0 22px #ffcf7a, 0 0 46px #7fd0ff, 0 2px 4px #000;
-  animation: espejo-idea .6s cubic-bezier(.2, 1.5, .4, 1) both;
-}
+.espejo-idea { position: absolute; left: 16px; right: 16px; bottom: 17%; z-index: 9; text-align: center; text-wrap: balance; font: 800 clamp(1.8rem, 8.4vw, 2.8rem)/1.12 var(--inscripcion); color: #fff8e4; text-shadow: 0 0 22px #ffcf7a, 0 0 46px #7fd0ff, 0 2px 4px #000; animation: espejo-idea .6s cubic-bezier(.2, 1.5, .4, 1) both; }
 @keyframes espejo-idea { from { opacity: 0; transform: scale(1.8); } }
+@keyframes espejo-subir { from { transform: translateY(100%); } }
 
-/* ---------- Estado vacío / empañado ---------- */
-.espejo-vacio {
-  text-align: center;
-  font-size: 15px;
-  line-height: 1.5;
-  color: rgba(238, 244, 251, .8);
-  padding: 40px 30px;
-  margin: auto;
-}
-
-/* ---------- Hoja de capítulo revelado (bottom sheet) ---------- */
-.espejo-hoja {
-  position: absolute;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  z-index: 5;
-  max-height: 66%;
-  overflow-y: auto;
-  padding: 8px 18px calc(22px + env(safe-area-inset-bottom));
-  background: linear-gradient(180deg, #16273c 0%, #0e1b2b 100%);
-  border-top: 1.5px solid rgba(191, 224, 255, .35);
-  border-radius: 22px 22px 0 0;
-  box-shadow: 0 -12px 40px rgba(0, 0, 0, .5);
-  animation: espejo-subir .35s cubic-bezier(.2, .8, .3, 1);
-}
-
-@keyframes espejo-subir {
-  from { transform: translateY(100%); }
-  to { transform: translateY(0); }
-}
-
-.espejo-hoja-agarre {
-  width: 42px;
-  height: 5px;
-  border-radius: 3px;
-  background: rgba(191, 224, 255, .4);
-  margin: 6px auto 12px;
-}
-
-.espejo-hoja-encabezado {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 3px;
-  text-align: center;
-  margin-bottom: 12px;
-}
-
-.espejo-hoja-badge {
-  font-family: "Cinzel", serif;
-  font-weight: 700;
-  font-size: 19px;
-  color: #bfe0ff;
-}
-
-.espejo-hoja-modulo { display: none; color: rgba(238, 244, 251, .55); }
-
-.espejo-hoja-cuerpo {
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-}
-
-.espejo-hoja-cap {
-  background: rgba(255, 255, 255, .05);
-  border: 1px solid rgba(160, 200, 240, .2);
-  border-radius: 14px;
-  padding: 11px 13px;
-}
-
-.espejo-hoja-cap-titulo {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  font-size: 16px;
-  margin-bottom: 5px;
-  color: #dceeff;
-}
-.espejo-hoja-cap-icono { width: 26px; height: 26px; flex: none; }
-.espejo-hoja-cap-icono svg { width: 100%; height: 100%; display: block; }
-
-.espejo-hoja-cap-texto { font-size: 16px; line-height: 1.5; color: #eef4fb; }
-.espejo-hoja-cap-borrador { color: rgba(238, 244, 251, .68); font-style: italic; }
-
-.espejo-hoja-porque {
-  margin-top: 12px;
-  background: rgba(120, 170, 220, .14);
-  border-left: 3px solid #bfe0ff;
-  border-radius: 0 12px 12px 0;
-  padding: 10px 13px;
-}
-.espejo-hoja-porque strong { display: block; font-size: 17px; color: #bfe0ff; margin-bottom: 3px; }
-.espejo-hoja-porque p { font-size: 16px; line-height: 1.5; color: rgba(238, 244, 251, .92); }
-
-.espejo-hoja-botones {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin-top: 16px;
-}
-
-.espejo-boton-primario {
-  flex: 1 1 40%;
-  text-align: center;
-  text-decoration: none;
-  font-size: 16px;
-  font-weight: 700;
-  color: #0b1119;
-  background: linear-gradient(180deg, #cfe8ff, #9cc7f0);
-  border: none;
-  border-radius: 12px;
-  padding: 11px 12px;
-}
-
-.espejo-boton-secundario {
-  flex: 1 1 100%;
-  text-align: center;
-  font-size: 16px;
-  font-weight: 700;
-  color: #dceeff;
-  background: rgba(255, 255, 255, .08);
-  border: 1px solid rgba(160, 200, 240, .3);
-  border-radius: 12px;
-  padding: 11px 12px;
-}
+/* ---------- La hoja: los dos capítulos, uno debajo del otro ---------- */
+.espejo .hoja { max-height: 68%; }
+.espejo-relato + .espejo-relato { margin-top: 24px; }
+.espejo-relato h3 { --alto: 72px; display: flex; align-items: center; gap: 14px; max-width: 33rem; margin: 8px auto 10px; font: 800 1.2rem/1.2 var(--inscripcion); color: var(--oro); }
+.espejo-relato h3 small { display: block; font: 500 1.0625rem/1.3 var(--voz); color: var(--marfil-suave); }
+.espejo-relato .espejo-carta-imagen { flex: none; width: 54px; }
+.espejo-cartas { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.espejo-cartas .boton { min-height: 52px; padding-inline: 8px; }
 
 /* ---------- Pantallas anchas: las cartas a la izquierda, el texto a la derecha ---------- */
 @media (min-aspect-ratio: 1/1) {
-  .espejo-mundo { --alto: clamp(74px, calc((100dvh - 210px) / 2.3), 170px); }
-  .espejo-fila { grid-template-rows: auto; }
-  .espejo-carta-nombre { font-size: 13px; }
-  .con-agua .espejo-idea { left: 54%; bottom: 40%; }
-  .con-agua .espejo-categoria { left: 54%; top: 0; display: flex; flex-direction: column; justify-content: center; background: linear-gradient(90deg, transparent, #070c14d9 24%); }
-  .espejo-hoja { left: 54%; max-height: 100%; top: 0; border-radius: 22px 0 0 22px; }
+  .espejo { max-width: none; }
+  .espejo-mundo { --alto: clamp(70px, calc((100dvh - 220px) / 2.3), 170px); }
+  .espejo-mundo:has(.espejo-mundos:not(.oculto)) { --alto: clamp(62px, calc((100dvh - 250px) / 2.3), 170px); }
+  .espejo-fila { grid-template-rows: auto; column-gap: 24px; }
+  .con-lienzo .espejo-idea { left: 54%; bottom: 40%; }
+  .con-lienzo .espejo-categoria { left: 54%; top: 0; display: flex; flex-direction: column; justify-content: center; background: linear-gradient(90deg, transparent, rgba(8, 7, 30, .9) 24%); }
+  body:not([data-fase="apareando"]) .espejo :is(.barra-titulo, .barra-cuenta) { visibility: hidden; }
+  .espejo .hoja { left: 54%; top: 0; max-height: 100%; border-radius: 0; }
 }
-
-@media (max-width: 370px) { .espejo-titulo { font-size: 15px; } }
-
-@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }

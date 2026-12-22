@@ -1,10 +1,13 @@
 /* Service worker: deja el juego disponible offline una vez cargado.
    Al cambiar cualquier archivo, subir la versión para que se actualice la caché. */
 
-const VERSION = "feli-mitos-v3.13.1";
+const VERSION = "feli-mitos-v3.14.0";
 const ARCHIVOS = [
   "./",
   "index.html",
+  "tema.css",
+  "pantalla.js",
+  "icono.svg",
   "hub.css",
   "hub.js",
   "coleccion.html",
@@ -40,6 +43,11 @@ const ARCHIVOS = [
   "modulos/espejo.css",
   "modulos/espejo.js",
   "data/espejos.json",
+  "fonts/alegreya-400.woff2",
+  "fonts/alegreya-400-italic.woff2",
+  "fonts/alegreya-700.woff2",
+  "fonts/alegreya-sans-500.woff2",
+  "fonts/alegreya-sans-800.woff2",
   "fonts/cinzel-700.woff2",
   "fonts/cinzel-800.woff2",
   "lib/gsap.min.js",
@@ -56,7 +64,11 @@ const ARCHIVOS = [
   "modulos/carta3d/mundos.js",
   "modulos/carta3d/cuadro.js",
   "modulos/carta3d/formas.js",
-  "modulos/carta3d/portada.js"
+  "modulos/carta3d/portada.js",
+  "modulos/carta3d/cielo.js",
+  "modulos/carta3d/mapa.js",
+  "modulos/carta3d/oraculo.js",
+  "modulos/carta3d/vitrina.js"
 ];
 
 // Ilustraciones de personaje. Van una por una y no por carpeta: el service
@@ -254,6 +266,25 @@ const IMAGENES = [
   "imagenes/mini/valquirias.jpg",
   "imagenes/mini/zeus.jpg",
   "imagenes/carta3d/comun/dorso.webp",
+  "imagenes/carta3d/comun/marco-egipcia.webp",
+  "imagenes/pantallas/dorso.webp",
+  "imagenes/pantallas/cielo.webp",
+  "imagenes/pantallas/coleccion.webp",
+  "imagenes/pantallas/espejo.webp",
+  "imagenes/pantallas/espejo-egipto.webp",
+  "imagenes/pantallas/marco-griega-bronce.webp",
+  "imagenes/pantallas/marco-griega-plata.webp",
+  "imagenes/pantallas/marco-griega-oro.webp",
+  "imagenes/pantallas/marco-nordica-bronce.webp",
+  "imagenes/pantallas/marco-nordica-plata.webp",
+  "imagenes/pantallas/marco-nordica-oro.webp",
+  "imagenes/pantallas/marco-romana-bronce.webp",
+  "imagenes/pantallas/marco-romana-plata.webp",
+  "imagenes/pantallas/marco-romana-oro.webp",
+  "imagenes/pantallas/marco-egipcia-bronce.webp",
+  "imagenes/pantallas/marco-egipcia-plata.webp",
+  "imagenes/pantallas/marco-egipcia-oro.webp",
+  "imagenes/pantallas/oraculo.webp",
   "imagenes/carta3d/comun/humo.jpg",
   "imagenes/carta3d/comun/marco-griega.webp",
   "imagenes/carta3d/comun/marco-nordica.webp",
