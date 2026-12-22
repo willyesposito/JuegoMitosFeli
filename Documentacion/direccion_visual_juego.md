@@ -14,7 +14,8 @@ La primera implementación aprobada es la carta en 3D, probada en dos páginas: 
 
 | Momento | Qué pasa | Regla |
 |---|---|---|
-| Abrir una carta | **Una sola apertura para las 85.** La carta cerrada suelta luz y pistas hasta que se la adivina, y ahí gira y estalla. | Sin entradas especiales por personaje ni por tier. Cambian el color de la luz, el marco y la ilustración. |
+| Abrir una carta | **La apertura común.** La carta cerrada suelta luz y pistas hasta que se la adivina, y ahí gira y estalla. | La usan bronce y plata. Cambian el color de la luz, el marco y la ilustración. |
+| Conseguir una dorada | **Una entrada propia, sacada de su mito.** Al decir quién es en el último hilo, o al recibirla de regalo en un minijuego, la pantalla pasa al mundo de ese personaje y la carta llega desde ahí. | Solo dorados. Dura entre 5 y 6 segundos y un toque la saltea. Detalle en 2 bis. |
 | Convertir a plata u oro | **Una sola conversión.** La carta se apaga, el metal trepa por el marco y estalla. | Se dispara al completar la historia de un plateado o un dorado. |
 | Arcoíris | La misma conversión, con el metal en arcoíris. | Solo en partida Difícil, y solo con la **historia completa y leída**. Es el último escalón. |
 | Leer un capítulo | Marca de leído, sin ceremonia. | La marca y la galería de obras aparecen al leer lo ganado hasta el momento. |
@@ -33,6 +34,44 @@ La primera implementación aprobada es la carta en 3D, probada en dos páginas: 
 
 **Color de la luz por mitología**, en el modo Difícil: dorada para griega, hielo para nórdica, cobre para romana, turquesa para egipcia, rosa de loto para hindú y verde jade para azteca. Al estallar toma el color propio de la carta. Una mitología nueva define su luz y su marco antes de entrar.
 
+## 2 bis. Las entradas de los dorados
+
+Pedido de Willy (2026-12-22): que cada dorado tenga una animación especial, como la de Thor con truenos. Todas terminan igual que la apertura común: estalla la luz, la carta va a su lugar y aparecen el nombre y los botones. **El marco sigue siendo de bronce**: el oro se gana al completar la historia.
+
+| Personaje | Qué se ve |
+|---|---|
+| Zeus | Su águila cruza las nubes y varios rayos caen en el mismo punto. |
+| Atenea | Una grieta de luz se abre, y atrás de la carta aparece un escudo con hojas de olivo. |
+| Teseo | El laberinto en el piso y el hilo que encuentra el camino al centro. |
+| Heracles | Doce fuegos, uno por trabajo, y la carta cae con todo su peso. |
+| Odiseo | Su nave navega de noche hasta que amanece. |
+| Perseo | Los ojos de Medusa, la carta hecha piedra y el escudo que devuelve la luz. |
+| Aquiles | El escudo de cinco anillos que forja Hefesto (Ilíada, canto 18). |
+| Jasón | Las rocas que chocan, la paloma y la carta que pasa justo. |
+| Poseidón | La carta sube del mar entre cintas de agua. |
+| Hades | Un portal del que salen fragmentos que se arman. |
+| Thor | La tormenta: la carta cae con el rayo y parte el piso. |
+| Odín | Sus dos cuervos, las runas y la aurora. |
+| Loki | Cinco cartas iguales que se mezclan; cuatro eran humo. |
+| Ra | La barca solar y el amanecer. |
+| Osiris | Catorce pedazos que se juntan y lotos que se abren. |
+| Isis | Dos alas que cubren la carta y se despliegan. |
+| Horus | El halcón y el ojo que se dibuja en luz. |
+| Vishnu | El disco y el loto que se abre sobre el mar de leche. |
+| Shiva | El Ganges cae sobre la carta y sale en siete corrientes (Ramayana, Bala Kanda). |
+| Krishna | El monte Govárdhana levantado como paraguas contra la lluvia. |
+| Rama | El arco de Shiva que se tensa y se parte. |
+| Quetzalcóatl | La serpiente emplumada sube del agua hacia la estrella de la mañana. |
+| Huitzilopochtli | La bolita de plumas, la serpiente de fuego y los colibríes. |
+| Tezcatlipoca | El espejo de obsidiana que humea. |
+| Sibila de Cumas | Los versos se escriben en las hojas, entra la brisa y las hojas vuelan hasta formar la carta (Eneida, libro III). |
+
+**Las formas de la escena son interpretación; el episodio sale del mito y de los capítulos del personaje.** Que la carta se arme con las hojas de la Sibila, por ejemplo, es nuestro: en la Eneida las hojas quedan desordenadas.
+
+**Sumar un dorado nuevo:** su escena va en `modulos/carta3d/doradas-<mitología>.js`, sobre la clase `Dorada` de `doradas.js`, y se anota en la lista del final del archivo. Las piezas (rayos, rocas, aves, alas, hojas, serpientes, trazos de luz, cielos y pisos) están en `efectos-dorados.js`. Un dorado sin escena usa la apertura común, así que nunca queda sin abrir. Lo mismo pasa si el equipo no tiene 3D, si está activado "reducir movimiento" o si la escena falla.
+
+**Relámpagos:** el cielo se ilumina una vez por rayo y se apaga parejo. Nunca titila.
+
 ## 3. Las pistas son el desafío
 
 En el modo Fácil del Oráculo la carta empieza con **una sola pista**. Cada fallo suelta la siguiente, en este orden (corrección de Willy después de probarlo en el celular, 2026-12-21):
@@ -50,7 +89,7 @@ En el modo Fácil del Oráculo la carta empieza con **una sola pista**. Cada fal
 - Los nombres de relleno salen de personajes sin descubrir. Dos son de otra mitología, para que la tercera pista sirva.
 - Qué sale del sobre es azar. En qué orden adivinarlo lo elige la jugadora.
 
-El modo Difícil del Oráculo conserva su desafío de comparación de cualidades. El último hilo de un tapiz se resuelve igual que una carta: los dos terminan con la misma apertura.
+El modo Difícil del Oráculo conserva su desafío de comparación de cualidades. El último hilo de un tapiz se resuelve igual que una carta. En plata termina con la apertura común y en oro, con la entrada propia del personaje (2 bis).
 
 **Preguntas de los hilos:** ni la pregunta ni sus opciones nombran al personaje de la carta. Se habla de "este héroe", "esta diosa" o "su martillo".
 

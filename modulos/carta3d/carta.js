@@ -155,6 +155,8 @@ function formaRedonda(an, al, r) {
   s.lineTo(-x + r, y); s.absarc(-x + r, y - r, r, Math.PI / 2, Math.PI); s.lineTo(-x, -y + r); s.absarc(-x + r, -y + r, r, Math.PI, Math.PI * 1.5); return s;
 }
 
+export const contorno = () => formaRedonda(AN, AL, RC).getPoints(10);
+
 // solo el nombre, lo más grande que entre: el título va en texto común al pie de la escena
 function rotulo(f) {
   const c = document.createElement('canvas'); c.width = 1072; c.height = 184; const x = c.getContext('2d');

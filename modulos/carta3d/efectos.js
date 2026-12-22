@@ -58,7 +58,7 @@ export class Humo extends T.Mesh {
       vertexShader: RUIDO + RECORRIDO + `uniform float uRota;varying vec2 vQ;varying vec3 vPos;varying float vEsp;void main(){float e;vS=aD.w;vQ=position.xy*.5+.5;if(!vive(e)){gl_Position=vec4(2.);return;}
         vEsp=step(.5,fract(aD.w*7.));vec3 p=(modelMatrix*vec4(donde(e,vL),1.)).xyz;vec4 a=viewMatrix*vec4(p,1.);float g=(aD.w-.5)*uRota+(aD.w-.5)*e*.35;vec2 q=position.xy*vec2(vEsp*2.-1.,1.);q=mat2(cos(g),sin(g),-sin(g),cos(g))*q;a.xy+=q*aD.z;vPos=p;gl_Position=projectionMatrix*a;}`,
       fragmentShader: RUIDO + ARC + LIBRO + `uniform sampler2D tH;uniform vec3 uC0,uC1,uCN,uFoco,uFocoC;uniform float uK,uSoft,uRadio,uVel;varying vec2 vQ;varying vec3 vPos;varying float vL,vS,vEsp;
-        void main(){vec4 h=libro(tH,vQ,uVel>0.?min(vL,.985)*63.:mix(12.,60.,vL));float a=max(h.b-.03,0.)*1.03;a=a*smoothstep(0.,.08,vL)*smoothstep(1.,.6,vL)*uK;if(a<.004)discard;
+        void main(){vec4 h=libro(tH,vQ,uVel>0.?min(vL,.985)*63.:mix(12.,60.,vL));float a=max(h.b-.03,0.)*1.03;vec2 bq=min(vQ,1.-vQ);a=a*smoothstep(0.,.12,min(bq.x,bq.y))*smoothstep(0.,.08,vL)*smoothstep(1.,.6,vL)*uK;if(a<.004)discard;
         float f=1./(1.+pow(distance(vPos,uFoco)/uRadio,2.)*4.);vec3 c=mix(uC0,uC1,h.r)+uFocoC*f*(.35+.65*h.r)+uCN*h.g*h.g*(1.-vL)*(1.-vL);c=mix(c,tine(c,vPos.x*.18+vPos.y*.12+uT*.05),.6);gl_FragColor=vec4(c*a,a*uSoft);}`,
       uniforms: { ...uRec(o), tH: G.tHumo, uRota: { value: o.rota ?? 6.28 }, uC0: { value: col(o.c0) }, uC1: { value: col(o.c1) }, uCN: { value: col(o.cn ?? [0, 0, 0]) }, uFoco: { value: vec(o.foco ?? [0, 0, 0]) }, uFocoC: { value: col(o.focoC ?? [0, 0, 0]) }, uRadio: { value: o.radio ?? 2 }, uK: { value: o.k ?? 1 }, uSoft: { value: o.opaco ?? 1 }, uVel: { value: o.nace === false ? 0 : 1 } },
       ...MEZCLA, depthTest: o.prof ?? false }));
@@ -127,4 +127,4 @@ export class Fondo extends T.Mesh {
 export const sala = c => new Fondo(`uniform float uF;uniform vec3 uCo;uniform vec2 uDes;void main(){vec2 p=(vUv-.5)*vec2(uAsp,1.)*2.-uDes;float r=length(p*vec2(1.,.8)-vec2(0.,.05));float n=fb(p*.22+vec2(uT*.008,-uT*.012)),m=fb(p*.55+n*.4-vec2(uT*.012,0.));
   vec3 c=mix(vec3(.050,.036,.10)+uCo*.035,vec3(.010,.008,.026),smoothstep(0.,1.35,r))*(.45+n*.9*(.5+m));c+=uCo*.16*uF*exp(-r*r*1.4)*(.3+m*.9);
   vec2 o=p-vec2(0.,1.6);float a=atan(o.x,-o.y);float h=fl(vec2(a*.55+uT*.004,.2))*fl(vec2(a*1.1-uT*.006,.7));c+=(uCo*.2+.12)*pow(h*2.2,2.)*.30*smoothstep(3.2,.2,length(o))*smoothstep(1.1,.2,abs(a));gl_FragColor=vec4(c,1.);}`, { uF: { value: 0 }, uCo: { value: col(c) }, uDes: { value: new T.Vector2 } });
-export { LUZ, MEZCLA };
+export { LUZ, MEZCLA, RECORRIDO, llena, base4, uRec, vec, col };

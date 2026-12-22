@@ -1,0 +1,81 @@
+/* Las entradas de los héroes dorados. Cada uno llega con algo de su mito y
+   termina igual que las demás cartas: en su lugar, de frente y quieta.
+   Una entrada nueva es una clase que extiende Dorada: define su mundo, lo que
+   pasa hasta el segundo `T` (cuando aparece la carta) y llama a remate().
+   Qué cuenta cada una: Documentacion/direccion_visual_juego.md, sección 2 bis. */
+import { Base, T, G, azar, mezcla, paso } from './base.js';
+import { METAL } from './carta.js';
+import { Particulas, Humo, Halo, Anillo, Haces } from './efectos.js';
+import { SU, foto } from './efectos-dorados.js';
+import { malla, materialPiedra, plano } from './formas.js';
+
+export { T, G, azar, mezcla, paso, SU };
+export const TAU = Math.PI * 2, por = (a, k) => a.map(x => x * k), mz = (a, b, k) => a.map((x, i) => x + (b[i] - x) * k);
+export const suave = x => { x = Math.min(1, Math.max(0, x)); return x * x * (3 - 2 * x); };
+
+const DE = { griega: () => import('./doradas-griega.js'), nordica: () => import('./doradas-nordica.js'), egipcia: () => import('./doradas-egipcia.js'), hindu: () => import('./doradas-hindu.js'), azteca: () => import('./doradas-azteca.js'), romana: () => import('./doradas-romana.js') };
+// devuelve la escena lista para usar, o null si ese personaje no tiene entrada propia
+export async function entradaDe(p, M, carta) {
+  const m = await DE[p.mitologia]?.(), C = m?.default[p.id]; if (!C) return null;
+  const previo = await C.previo?.(); limpia(carta); if (C.refleja) foto(carta, M); return new C(M, carta, previo);
+}
+function limpia(c) {
+  const u = c.u; for (const [k, v] of Object.entries({ uQuema: 1, uTraza: 1.1, uFundido: 0, uConv: 0, uGris: 0, uVelo: 0, uArco: 0, uBrillo: 0, uLuzG: 1, uCorte: -99, uMojado: 0, uOro: .45, uSombra: 1, uVida: 1 })) u[k].value = v;
+  u.uTinte.value.set(...METAL.bronce); u.uTinte2.value.set(...METAL.bronce); c.visible = true;
+}
+
+export class Dorada extends Base {
+  /* o: { L color de la luz, T segundo en que aparece la carta, fondo, motas, humo,
+     fino: el piso lleva un dibujo que en el modo liviano no puede verse borroso } */
+  constructor(M, c, { L = c.ficha.luz, T: Tc = 3.2, fino, fondo, chispas = 520, motas = 110, humo = true, luzD = [0, .2, .7] }) {
+    super(M); this.carta = c; this.L = L; this.Tc = Tc; this.fondo = fondo; this.zonaF = [.5, .5, 420]; this.an = M.anchoVista; this.al = M.altoVista; const { esc, s } = this;
+    if (fino) fondo.userData.fondo = .8;
+    this.luzC = por(L, .7); this.luzD = luzD; this.flashC = [1, .97, .9]; this.leves = [];
+    this.halo = new Halo(L); c.add(this.halo); this.haces = new Haces(por(L, .55), 10); this.anF = new Anillo(por(L, 1.2), { tam: 4.4, orden: 4 });
+    esc.add(fondo, this.haces, this.anF, c);
+    if (chispas) esc.add(this.sale = new Particulas({ tipo: 'chispa', n: chispas, semilla: 7, orden: 21, gen: r => { const a = r() * TAU, v = .8 + r() * 6; return { p: [Math.cos(a) * .95, Math.sin(a) * 1.3, .05], v: [Math.cos(a) * v, Math.sin(a) * v, (r() - .4) * 4], t0: Tc + r() * .04, vida: .5 + r() * 1.4, tam: .007 + r() * .012 }; }, arr: 2.2, grav: [0, -1.4, 0], turb: .8, estira: .020, c0: mz(por(L, 1.9), [3, 3, 3], .35), c1: L }));
+    if (humo) esc.add(this.humoT = new Humo({ n: 20, semilla: 4, orden: 5, gen: (r, q) => { const a = q * TAU + r(); return { p: [Math.cos(a) * .8, Math.sin(a), -.7], v: [Math.cos(a) * 2.8, Math.sin(a) * 2.8, 0], t0: Tc + r() * .1, vida: 1.8 + r() * 1.2, tam: .8 + r() * .8 }; }, arr: 2.1, c0: por(L, .03).map(x => x + .02), c1: por(L, .08).map(x => x + .13), cn: por(L, .4), focoC: por(L, .3), radio: 1.6, k: .5 }));
+    if (motas) esc.add(this.motas = new Particulas({ tipo: 'polvo', n: motas, semilla: 8, orden: 22, gen: r => ({ p: [(r() - .5) * 5, (r() - .5) * 5, (r() - .5) * 3.5], v: [(r() - .5) * .1, .05 + r() * .12, 0], t0: -r() * 9, vida: 9, tam: .008 + r() * .017 }), arr: .01, bucle: 9, turb: .7, c0: por(L, .8), c1: mz(L, [2, 2, 2], .4) }));
+    // ver: si la carta ya está en escena · zona: 0 en su mundo, 1 en su lugar de la pantalla
+    Object.assign(s, { zona: 0, ver: 1, halo: 0, haces: 0, anf: 0, brilloC: 0, sal: .02, g: .3, r: 0, a: 0, b: 0, vin: .62, camZ: 1.04, miraY: -.14, camY: .35, expo: 1 });
+  }
+  // el final común: la carta sale del marco, estalla la luz y todo se acomoda
+  remate(o = {}) {
+    const { tl, s, Tc: t } = this;
+    tl.set(s, { ver: 1 }, t).to(s, { sal: .16, duration: .6, ease: 'back.out(3)' }, t).fromTo(s, { anf: 0 }, { anf: 1, duration: 1.1, ease: 'none', immediateRender: false }, t).fromTo(s, { brilloC: .3 }, { brilloC: 0, duration: .6, ease: 'power2.out', immediateRender: false }, t)
+      .fromTo(s, { e: 1.08 }, { e: 1, duration: .8, ease: 'elastic.out(1,.45)', immediateRender: false }, t).to(s, { haces: .6, halo: .7, luz: 1.2, duration: .15 }, t).to(s, { haces: .18, halo: .32, luz: .5, duration: 1.6 }, t + .2)
+      .to(s, { ctrl: 1, duration: 1, ease: 'sine.inOut' }, t + .45).to(s, { zona: 1, duration: 1.15, ease: 'power2.inOut' }, t + .3).to(s, { ry: o.ry ?? 0, rx: 0, rz: 0, x: 0, y: 0, z: 0, duration: .9, ease: 'power2.inOut' }, t + .3);
+    this.golpe(t, { flash: .16, temblor: .6, onda: .045, zoom: .2, expo: 1.18, ...o.golpe }); this.final = t + 1.5;
+  }
+  enfoca() {
+    const { M, s } = this, [cx, cy, al] = this.zonaF, k = s.zona, lejos = 2.8 * M.h / al / 2 / Math.tan(M.cam.fov * Math.PI / 360) / M.dist;
+    M.cam.setViewOffset(M.w, M.h, (.5 - cx) * M.w * k, (.5 - cy) * M.h * k, M.w, M.h);
+    return this.v3 = { camX: s.camX, camY: mezcla(s.camY, 0, k), miraY: mezcla(s.miraY, 0, k), camZ: mezcla(s.camZ, lejos, k) };
+  }
+  cada(t) {
+    const s = this.s, c = this.carta, f = this.fondo.u; c.visible = s.ver > .5; this.pose(c); c.u.uBrillo.value = s.brilloC; c.saliente = s.sal;
+    this.halo.u.uK.value = s.halo; this.haces.u.uK.value = s.haces; this.anF.pone(s.anf); this.anF.position.set(s.x, s.y, 0); this.haces.position.set(s.x, s.y, -.6);
+    if (f.uG) { f.uG.value = s.g; f.uR.value = s.r; f.uA.value = s.a; f.uB.value = s.b; } if (this.constructor.refleja) f.uRefK.value = s.ver * .8; this.vive?.(t); this.fondo.prepara(this.M, this.constructor.refleja ? c : null);
+  }
+  alLiviano() { this.leves.forEach(x => { x.visible = false; }); }
+  // al cerrar: la carta queda como nueva y se libera todo lo demás
+  suelta() {
+    const c = this.carta; c.remove(this.halo); this.halo.geometry.dispose(); this.halo.material.dispose(); limpia(c); c.fotoFrente?.dispose(); c.fotoDorso?.dispose(); c.fotoFrente = c.fotoDorso = null; this.esc.remove(c); this.M.cam.clearViewOffset();
+    this.esc.traverse(o => { o.geometry?.dispose(); [o.material].flat().forEach(m => m?.dispose()); }); this.tl.kill();
+  }
+}
+
+/* ---------- Lo que se repite entre entradas ---------- */
+
+// chispas que se juntan en un punto entre t0 y t0+d
+export const junta = (L, t0, d, { n = 420, semilla = 3, meta = [0, 0, 0], radio = 1.5, giro = 3 } = {}) => new Particulas({ tipo: 'chispa', n, semilla, orden: 21, gen: r => { const a = r() * TAU, q = radio + r() * 2.4; return { p: [meta[0] + Math.cos(a) * q, meta[1] + Math.sin(a) * q * 1.15, meta[2] + (r() - .5) * 2.2], t0: t0 + r() * d, vida: .4 + r() * .4, tam: .007 + r() * .011 }; }, meta, atrae: .9, giro, estira: .018, c0: por(L, .9), c1: mz(por(L, 1.8), [3, 3, 3], .3) });
+// salpicón o chispazo desde un punto
+export const salto = (tipo, t0, { p = [0, SU, 0], n = 360, semilla = 6, v = 5, ancho = 1, arriba = 1, grav = -6, c0, c1, tam = .012, vida = 1.2, suelo = SU, dura = .06 }) => new Particulas({ tipo, n, semilla, orden: 21, gen: r => { const a = r() * TAU, k = v * (.2 + r() * .8); return { p: [p[0] + (r() - .5) * ancho, p[1] + .05, p[2] + (r() - .5) * ancho * .4], v: [Math.cos(a) * k * .7, arriba * k * (.4 + r() * .8), Math.sin(a) * k * .5], t0: t0 + r() * dura, vida: vida * (.5 + r() * .8), tam: tam * (.5 + r() * r() * 1.8) }; }, arr: 1.1, grav: [0, grav, 0], suelo, estira: tipo === 'gota' ? .010 : .022, c0, c1 });
+// niebla baja que corre por el piso
+export const bruma = (c, { k = .28, n = 18, semilla = 9, y = SU + .2, orden = 9, z0 = -2.6, z1 = .6, ancho = 6 * Math.max(1, innerWidth / innerHeight * .95) } = {}) => new Humo({ n, semilla, orden, nace: false, prof: false, rota: 1, gen: r => ({ p: [(r() - .5) * ancho, y + r() * .2, z0 + r() * (z1 - z0)], v: [.12 + r() * .12, 0, 0], t0: -r() * 9, vida: 9, tam: .9 + r() * .9 }), arr: .01, bucle: 9, c0: por(c, .72), c1: c, k, foco: [0, -1.5, 0], focoC: por(c, .8), radio: 1.5 });
+export const polvareda = (t0, c, { n = 26, semilla = 3, k = .6, y = SU, v = 3, orden = 9, z = -.4 } = {}) => new Humo({ n, semilla, orden, prof: false, gen: (r, q) => { const a = q * TAU + r() * .3, w = v * (.6 + r() * .8); return { p: [Math.cos(a) * .5, y + .05 + r() * .12, z], v: [Math.cos(a) * w, .5 + r() * .7, z * (.5 + r())], t0: t0 + r() * .08, vida: 1.6 + r() * 1.4, tam: .5 + r() * .75 }; }, arr: 2.3, suelo: y + .1, c0: por(c, .5), c1: c, k, foco: [0, y + .6, .3], focoC: por(c, .7), radio: 1.3 });
+export const vuelta = (a, r, y = 0) => [Math.cos(a) * r, y, Math.sin(a) * r * .62];
+// un dibujo de luz hecho con una fórmula, sobre un cuadrado de lado 2
+export const disco = (frag, u, tam, orden = 3, extra = {}) => { const m = malla(new T.PlaneGeometry(2, 2), plano('uniform float uK;' + frag, u, { depthTest: false, ...extra })); m.scale.setScalar(tam); m.renderOrder = orden; return m; };
+// una forma maciza (roca, barco, montaña)
+export const piedra = (g, o = {}) => { const m = malla(g, materialPiedra({ uLp: { value: new T.Vector3(...(o.lp ?? [0, 1, 1])) }, uLc: { value: new T.Vector3(...(o.lc ?? [1, 1, 1])) }, uK: { value: o.k ?? .6 }, uEsc: { value: o.esc ?? 1 }, uFx: { value: 1 } })); m.material.transparent = true; m.material.blending = T.NoBlending; m.renderOrder = 2; return m; }; // va con las transparentes para que el fondo no la tape

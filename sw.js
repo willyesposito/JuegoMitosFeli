@@ -1,7 +1,7 @@
 /* Service worker: deja el juego disponible offline una vez cargado.
    Al cambiar cualquier archivo, subir la versión para que se actualice la caché. */
 
-const VERSION = "feli-mitos-v3.23.0";
+const VERSION = "feli-mitos-v3.24.0";
 const ARCHIVOS = [
   "./",
   "index.html",
@@ -74,6 +74,14 @@ const ARCHIVOS = [
   "modulos/carta3d/carta3d.js",
   "modulos/carta3d/convierte.js",
   "modulos/carta3d/efectos.js",
+  "modulos/carta3d/efectos-dorados.js",
+  "modulos/carta3d/doradas.js",
+  "modulos/carta3d/doradas-griega.js",
+  "modulos/carta3d/doradas-nordica.js",
+  "modulos/carta3d/doradas-egipcia.js",
+  "modulos/carta3d/doradas-hindu.js",
+  "modulos/carta3d/doradas-azteca.js",
+  "modulos/carta3d/doradas-romana.js",
   "modulos/carta3d/motor.js",
   "modulos/carta3d/mundos.js",
   "modulos/carta3d/cuadro.js",
