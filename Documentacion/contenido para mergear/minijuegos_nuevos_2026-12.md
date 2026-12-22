@@ -12,7 +12,7 @@ Diciembre 2026. Publicado el 22/12/2026. Páginas: `balanza.html`, `puente.html`
 - Verdad y Mentira: papiro Chester Beatty II, dinastía XIX. Leído en resúmenes, no en una edición académica.
 - Los dos entierros: Setna y Si-Osire, papiro del Museo Británico EA 10822. Leído en resumen.
 
-**Interpretación del juego:** que lo reparado deje de pesar, las piedras en el corazón, juzgar a personajes de cuentos y los signos de la pared, que son decorativos y no dicen nada.
+**Interpretación del juego:** que lo reparado deje de pesar, las piedras en el corazón, juzgar a personajes de cuentos, las palabras de los dos hermanos en el tercer caso (los hechos salen del cuento; las frases son del juego) y los signos de la pared, que son decorativos y no dicen nada.
 
 **Nota de suavizado:** no se nombra a la devoradora de corazones. Setna: se omite el episodio de Tabubua y queda como un gran susto. Verdad y Mentira: donde el papiro dice que lo dejan ciego, se cuenta que perdió la luz de los ojos. Los dos entierros: se omite el castigo del hombre rico.
 
@@ -24,7 +24,7 @@ Diciembre 2026. Publicado el 22/12/2026. Páginas: `balanza.html`, `puente.html`
 
 - Valmiki, Ramayana, Yuddha Kanda, canto 22: 14, 20, 21, 22 y 23 yojanas en cinco días, cien de largo por diez de ancho; Nala, hijo de Vishvakarma; las cuerdas y varas de medir; la comparación con la Vía Láctea. Texto en sanskritdocuments.org; en inglés, Griffith, [Gutenberg 24869](https://www.gutenberg.org/ebooks/24869), y Dutt, [Gutenberg 60188](https://www.gutenberg.org/ebooks/60188).
 
-**Interpretación del juego:** las piedras como piezas de encastre, los escollos, que Hanuman traiga la pieza que falta y el aspecto de Lanka.
+**Interpretación del juego:** las piedras como piezas de encastre, los escollos, la puntería, las varas que suman, el recorrido de la ardilla, que Hanuman traiga la pieza que falta y el aspecto de Lanka.
 
 **Tradición posterior, no de Valmiki:** el nombre «Rama» escrito en las piedras para que floten, y la ardilla que ayuda.
 
@@ -42,7 +42,7 @@ Diciembre 2026. Publicado el 22/12/2026. Páginas: `balanza.html`, `puente.html`
 
 Esto respalda en Sahagún varios puntos que `hindu_azteca_2026-12.md` (PR 84) dejó sin confirmar: los papeles, el río, el color del perro y el noveno lugar. Falta cotejar con una edición completa de la *Historia general*.
 
-**Interpretación del juego:** los turnos y los tableros, que la serpiente dé una ronda fija, que la lagartija vigile en línea recta, las piedras con rostro, las flores de cempasúchil que marcan el camino, la puerta y el aspecto de Mictlantecuhtli y su trono.
+**Interpretación del juego:** los turnos y los tableros, que la serpiente dé una ronda fija y se cruce a oscuras, las ráfagas con reparos, las hileras de piedras del río, que la lagartija vigile en línea recta, las piedras con rostro, las flores de cempasúchil que marcan el camino, la puerta y el aspecto de Mictlantecuhtli y su trono.
 
 **Nota de suavizado:** no se cuenta que al perro lo mataban para acompañar a su dueño ni cómo se trataba el cuerpo. El viento «corta» como obsidiana, pero no lastima: hace volver un paso. Mictlantecuhtli aparece solemne y tranquilo, sin sangre ni huesos sueltos.
 

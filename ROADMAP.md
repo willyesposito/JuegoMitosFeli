@@ -101,14 +101,14 @@ Publicados el 22/12/2026 por pedido de Willy. Decisión final de Willy, del mism
 
 ### La Balanza de Maat (egipcia) — `balanza.html`
 
-* **Objetivo:** leer con atención la vida de alguien y descubrir qué frases son verdad.
+* **Objetivo:** leer con atención la vida de alguien y descubrir qué frases son verdad. Cada caso se juega distinto y sortea tres frases.
 * **Disparador:** isla en la portada (`balanza.html`), o el capítulo velado en la carta.
 * **Secuencia:**
 
 | Paso | Sistema/Dato | Acción de la jugadora | Capítulo o resultado |
 |---|---|---|---|
 | 1 | `data/balanza.json`, `vida` | Lee la historia, en tres hojas | Conoce al personaje |
-| 2 | `frases` | Decide si cada frase es verdad o le pesa | Pluma o piedra en la balanza 3D |
+| 2 | `frases`, según `tipo` | Tehutinejt: decide si cada frase es verdad o le pesa. Setna: toca en el cuento la parte que prueba la mentira. Verdad y Mentira: escucha a los dos hermanos y descubre cuál se contradice | Pluma o piedra en la balanza 3D |
 | 3 | `final` | Mira cómo quedó la balanza | Cómo sigue la historia y ¿Por qué? |
 | 4 | `cierre` | Termina los tres casos | «Los dos entierros» |
 
@@ -117,18 +117,18 @@ Publicados el 22/12/2026 por pedido de Willy. Decisión final de Willy, del mism
 
 ### El Puente de Rama (hindú) — `puente.html`
 
-* **Objetivo:** encajar piedras para construir en cinco días el puente a Lanka.
+* **Objetivo:** construir en cinco días el puente a Lanka, cada día con un juego distinto (`modulos/puente-dias.js`) y tableros que cambian.
 * **Disparador:** isla en la portada (`puente.html`), o el capítulo velado en la carta.
 * **Secuencia:**
 
 | Paso | Sistema/Dato | Acción de la jugadora | Capítulo o resultado |
 |---|---|---|---|
 | 1 | `data/puente.json`, `dias` | Lee qué pasó ese día | Tablero de 14, 20, 21, 22 o 23 casillas, como las yojanas del poema |
-| 2 | `piedras`, `escollos` | Gira y arrastra las piedras hasta tapar el agua | El tramo queda firme |
+| 2 | `tipo` | Días 1 y 5: encaja piedras. Día 2: lanza rocas a los huecos. Día 3: elige varas que suman justo 21. Día 4: lleva a la ardilla por todos los huecos de un solo trazo | El tramo queda firme |
 | 3 | `final` | Completa los cinco días | Vuelo sobre el puente, historia y ¿Por qué? |
 
 * **Fuente de capítulos:** `puente:final`, 1 capítulo: `puente` de Rama. Al terminar, un héroe dorado hindú.
-* **Excepciones:** se puede sacar y probar sin límite. Hanuman corrige una sola piedra mal puesta por día y nunca pone una que falta. En Fácil la primera viene puesta; en Difícil sobra una.
+* **Excepciones:** se puede sacar y probar sin límite. Hanuman corrige una sola piedra mal puesta por día y nunca pone una que falta. En Fácil ya vienen piedras puestas; en Difícil sobra una.
 
 ### El Viaje al Mictlán (azteca) — `mictlan.html`
 
@@ -139,11 +139,11 @@ Publicados el 22/12/2026 por pedido de Willy. Decisión final de Willy, del mism
 | Paso | Sistema/Dato | Acción de la jugadora | Capítulo o resultado |
 |---|---|---|---|
 | 1 | `data/mictlan.json`, `etapas` | Lee la etapa y usa un papel | Montañas, serpiente, Xochitónal, viento de obsidiana o río |
-| 2 | `modulos/mictlan-reglas.js` | Avanza o espera, por turnos y sin reloj | Llegan los dos a la puerta |
+| 2 | `modulos/mictlan-reglas.js` | Montañas y Xochitónal, por turnos. Serpiente: mira su ronda y cruza a oscuras. Viento: corre de piedra en piedra entre ráfagas. Río: nada contra la corriente | Llegan los dos a la puerta |
 | 3 | `final` | Completa las cinco etapas | Llegada ante Mictlantecuhtli y ¿Por qué? |
 
 * **Fuente de capítulos:** `mictlan:final`, 1 capítulo: `guardian` de Mictlantecuhtli. Al terminar, un héroe dorado azteca.
-* **Excepciones:** si algo los alcanza, se vuelve un solo paso. "Olfatear" muestra el próximo paso bueno, una vez por tablero. En Fácil hay un tablero por etapa; en Difícil no se marca el peligro del turno siguiente.
+* **Excepciones:** si algo los alcanza, se vuelve un paso, o al último lugar firme en el viento y el río. "Olfatear" ayuda una vez por tablero. Hay un tablero por etapa y cambia cada vez. En Difícil no se marca el peligro del turno siguiente.
 
 ## 5. Checklist antes de publicar algo en vivo
 

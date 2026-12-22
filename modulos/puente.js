@@ -1,15 +1,19 @@
-/* El Puente de Rama — cinco días, cinco tramos de mar. Cada día hay que tapar todas las
-   casillas con las piedras que trajeron los vanaras: tantas casillas como yojanas
-   hicieron ese día en el poema (14, 20, 21, 22 y 23: cien en total).
+/* El Puente de Rama — cinco días, cinco tramos de mar, y cada día se juega distinto
+   (`tipo` en data/puente.json):
 
-   Un toque gira la piedra y arrastrarla la pone. Se puede sacar y volver a probar
-   cuantas veces haga falta. Una vez por día, Hanuman corrige una piedra mal puesta.
-   En Fácil la primera ya viene puesta; en Difícil llega una piedra de más.
-   Datos: data/puente.json. Escena: modulos/carta3d/puente.js. */
+     encastre   días 1 y 5: tapar el agua con las piedras. Un toque gira, arrastrar pone.
+                Una vez por día, Hanuman corrige una piedra mal puesta.
+     lanzar, varas y ardilla   días 2, 3 y 4: modulos/puente-dias.js
+
+   Cada tramo tiene tantas casillas como yojanas hicieron ese día en el poema (14, 20,
+   21, 22 y 23: cien en total). El tablero se arma al azar cada vez.
+   Escena: modulos/carta3d/puente.js. */
 
 const $p = id => document.getElementById("puente-" + id);
 const COLORES_PIEDRA = ["#c79a74", "#b58478", "#cfa972", "#a97a63", "#bd9685", "#b38c6a"];
 let datosPuente = null, dia = 0, piedras = [], mar = null, ocupado = false, mano = null, hanumanListo = true;
+// el tablero de hoy: rocas del mar que no se pisan y casillas que ya venían hechas
+let escollos = [], base = [], juego = null;
 
 const hoy = () => datosPuente.dias[dia];
 const filaDesde = d => datosPuente.dias.slice(0, d).reduce((s, x) => s + x.filas, 0);
@@ -36,7 +40,7 @@ const clave = (x, y) => x + "," + y;
 function libres(sin) {
   const L = new Set();
   for (let y = 0; y < hoy().filas; y++) for (let x = 0; x < 3; x++) L.add(clave(x, y));
-  hoy().escollos.forEach(([x, y]) => L.delete(clave(x, y)));
+  [...escollos, ...base, ...(juego?.puestas() || [])].forEach(([x, y]) => L.delete(clave(x, y)));
   piedras.forEach(p => { if (p !== sin && p.en) p.forma.forEach(([x, y]) => L.delete(clave(x + p.en.x, y + p.en.y))); });
   return L;
 }
@@ -57,6 +61,47 @@ function resolver(L, quedan) {
   return null;
 }
 
+/* ---------- Un tablero al azar ---------- */
+
+const todas = () => Array.from({ length: hoy().filas * 3 }, (_, i) => [i % 3, Math.floor(i / 3)]);
+const vecinasDe = ([x, y], L) => [[x + 1, y], [x - 1, y], [x, y + 1], [x, y - 1]].filter(c => L.has(clave(...c)));
+
+function ponerEscollos() {
+  const adentro = todas().filter(([, y]) => y > 0 && y < hoy().filas - 1);
+  escollos = mezclar(adentro).slice(0, hoy().filas * 3 - hoy().yojanas);
+}
+
+/* Parte las casillas libres en `n` piedras de 3 a 5 casillas. Prueba hasta que cierra. */
+function partir(n) {
+  for (;;) {
+    ponerEscollos();
+    const L = libres(), partes = [];
+    while (L.size && partes.length < n) {
+      // se empieza por la casilla con menos vecinas: las sueltas no quedan para el final
+      const semilla = mezclar([...L].map(c => c.split(",").map(Number))).sort((a, b) => vecinasDe(a, L).length - vecinasDe(b, L).length)[0];
+      const quedan = n - partes.length, meta = Math.min(5, Math.max(3, Math.round(L.size / quedan) + (quedan > 1 ? Math.floor(Math.random() * 3) - 1 : 0)));
+      const parte = [semilla];
+      L.delete(clave(...semilla));
+      while (parte.length < meta) {
+        const borde = mezclar(parte.flatMap(c => vecinasDe(c, L)));
+        if (!borde.length) break;
+        parte.push(borde[0]); L.delete(clave(...borde[0]));
+      }
+      partes.push(parte);
+    }
+    if (!L.size && partes.length === n && partes.every(p => p.length >= 3)) return partes;
+  }
+}
+
+function armarEncastre() {
+  const n = dificultadActual(), partes = partir(hoy().piedras), fijas = hoy().hechas[n];
+  piedras = mezclar(partes).map((c, i) => {
+    const x = Math.min(...c.map(q => q[0])), y = Math.min(...c.map(q => q[1])), forma = acomodar(c);
+    return i < fijas ? { n: i, forma, en: { x, y }, fija: true, vino: true } : { n: i, forma: n === "facil" ? forma : alAzar(giros(forma)), en: null };
+  });
+  if (n === "dificil") piedras.push({ n: 9, forma: alAzar(giros(alAzar([[[0, 0], [0, 1], [0, 2]], [[0, 0], [0, 1], [1, 0], [1, 1]], [[0, 0], [0, 1], [1, 1], [1, 2]]]))), en: null });
+}
+
 /* ---------- Dibujo de la bandeja y del tablero sin 3D ---------- */
 
 function siluetaSVG(forma, clase, dy = 0) {
@@ -72,7 +117,8 @@ function dibujoPiedra(p) {
 }
 
 function dibujarBandeja() {
-  $p("piedras").replaceChildren(...piedras.map(p => {
+  if (juego) return juego.bandeja($p("piedras"));
+  $p("piedras").replaceChildren(...piedras.filter(p => !p.vino).map(p => {
     const b = document.createElement("button");
     b.type = "button";
     b.className = "puente-piedra" + (p.en ? " puesta" : "");
@@ -90,11 +136,13 @@ function dibujarTablero() {
   const F = hoy().filas, Y = y => F - 1 - y;
   let s = "";
   for (const c of libres()) { const [x, y] = c.split(",").map(Number); s += `<rect class="agua" x="${x + .06}" y="${Y(y) + .06}" width=".88" height=".88" rx=".1"/>`; }
-  hoy().escollos.forEach(([x, y]) => { s += `<circle class="escollo" cx="${x + .5}" cy="${Y(y) + .5}" r=".42"/>`; });
+  escollos.forEach(([x, y]) => { s += `<circle class="escollo" cx="${x + .5}" cy="${Y(y) + .5}" r=".42"/>`; });
   const forma = (f, x, y, clase) => `<path class="${clase}" d="${f.map(c => `M${c[0] + x} ${Y(c[1] + y)}h1v1h-1Z`).join("")}"/>`;
+  if (base.length) s += forma(base, 0, 0, "piedra");
   piedras.forEach(p => { if (p.en) s += forma(p.forma, p.en.x, p.en.y, "piedra"); });
+  if (juego) s += juego.dibujo({ forma, Y });
   if (mano?.en) s += forma(mano.p.forma, mano.en.x, mano.en.y, "mano" + (mano.vale ? "" : " no"));
-  $p("svg").setAttribute("viewBox", `-.3 -.3 3.6 ${F + .6}`);
+  $p("svg").setAttribute("viewBox", juego?.costa ? `-.3 -.3 3.6 ${F + 1.8}` : `-.3 -.3 3.6 ${F + .6}`);
   $p("svg").innerHTML = s;
 }
 function casillaEn(px, py) {
@@ -120,6 +168,7 @@ function tomar(e, p, boton) {
   mano = { p, boton, id: e.pointerId, x0: e.clientX, y0: e.clientY, movio: false, sube: e.pointerType === "touch" ? 58 : 0 };
 }
 function moverMano(e) {
+  if (juego) return juego.mueve(e);
   if (!mano || e.pointerId !== mano.id) return;
   if (!mano.movio && Math.hypot(e.clientX - mano.x0, e.clientY - mano.y0) < 9) return;
   if (!mano.movio) { mano.movio = true; mano.boton?.classList.add("en-mano"); }
@@ -136,6 +185,7 @@ function moverMano(e) {
   if (mar) mar.lleva(idPiedra(mano.p), f, mano.en.x, mano.en.y, mano.vale); else dibujarTablero();
 }
 function soltarMano(e) {
+  if (juego) return juego.suelta(e);
   if (!mano || e.pointerId !== mano.id) return;
   const { p, boton, movio, vale, en } = mano;
   mano = null;
@@ -150,6 +200,7 @@ function soltarMano(e) {
 // una piedra ya puesta se vuelve a levantar desde el agua
 function levantar(e) {
   if (ocupado || mano) return;
+  if (juego) return juego.baja(e);
   const c = casillaEn(e.clientX, e.clientY), x = Math.round(c.x), y = Math.round(c.y);
   const p = piedras.find(q => q.en && !q.fija && q.forma.some(f => f[0] + q.en.x === x && f[1] + q.en.y === y));
   if (!p) return;
@@ -177,7 +228,7 @@ function poner(p, en, trae) {
 /* Corrige una sola piedra mal puesta, una vez por día. Nunca trae una que falta
    poner: el puente lo construye la jugadora. */
 async function llamarHanuman() {
-  if (ocupado || mano || !hanumanListo) return;
+  if (ocupado || mano || juego || !hanumanListo) return;
   const puestas = piedras.filter(p => p.en && !p.fija);
   if (!puestas.length) return avisar("Poné algunas piedras primero: Hanuman corrige una que esté mal", "pista");
   const { mal, plan } = piedrasMal(puestas);
@@ -239,35 +290,35 @@ function placaPuente(html) {
 }
 
 function empezarDia(d) {
-  dia = d; ocupado = false; mano = null; hanumanListo = true;
-  $p("ayuda").disabled = false;
+  dia = d; ocupado = true; mano = null; hanumanListo = true;
   cerrarHoja($p("hoja"));
-  const n = dificultadActual();
-  piedras = hoy().piedras.map((f, i) => ({ n: i, forma: giros(f)[(i * 2 + d) % giros(f).length], en: null }));
-  if (n === "dificil") piedras.splice(2, 0, { n: 5, forma: giros(hoy().sobra)[0], en: null, sobra: true });
+  piedras = []; escollos = []; base = [];
+  juego = JUEGOS_DEL_PUENTE[hoy().tipo] || null;
+  if (juego) juego.armar(); else armarEncastre();
+  $p("ayuda").disabled = false;
+  $p("ayuda").classList.toggle("oculto", !!juego);
   if (mar) mostrarDia();
   placaPuente(`<p class="puente-dia">Día ${d + 1} de 5: ${hoy().yojanas} yojanas</p><h2>${hoy().titulo}</h2><p class="relato">${hoy().texto}</p><button class="boton boton--oro" type="button">A construir</button>`)
     .querySelector("button").addEventListener("click", () => {
+      ocupado = false;
       placaPuente(""); dibujarBandeja(); dibujarTablero(); contar();
-      guia(d === 0 ? "Tocá una piedra para girarla. Arrastrala al agua para ponerla." : n === "dificil" ? "Hoy trajeron una piedra de más. Descubrí cuál sobra." : "Tapá toda el agua marcada, sin dejar huecos.");
-      if (n === "facil") {
-        const plan = resolver(libres(), piedras);
-        if (plan) { plan[0].p.forma = plan[0].forma; plan[0].p.fija = true; poner(plan[0].p, plan[0]); }
-      }
+      guia(juego ? juego.guia() : dificultadActual() === "dificil" ? "Tapá toda el agua. Hoy trajeron una piedra de más." : hoy().guia);
     });
   guia(d === 0 ? "El mar separa a Rama de Lanka." : "Amanece y el puente sigue firme.");
-  dibujarTablero(); contar();
+  dibujarBandeja(); dibujarTablero(); contar();
 }
 function guia(texto) { $p("guia").textContent = texto; }
 
 function mostrarDia() {
   mar.dia({
-    desde: filaDesde(dia), filas: hoy().filas, escollos: hoy().escollos,
+    desde: filaDesde(dia), filas: hoy().filas, escollos, base, atras: juego?.costa ? 1.6 : 0,
     hechos: datosPuente.dias.slice(0, dia).map((x, i) => ({
       desde: filaDesde(i), filas: x.filas,
-      casillas: Array.from({ length: x.filas * 3 }, (_, k) => [k % 3, Math.floor(k / 3)]).filter(([a, b]) => !x.escollos.some(e => e[0] === a && e[1] === b))
+      casillas: Array.from({ length: x.filas * 3 }, (_, k) => [k % 3, Math.floor(k / 3)])
     }))
   });
+  piedras.forEach(p => { if (p.en) mar.suelta(idPiedra(p), p.forma, p.en.x, p.en.y); });
+  juego?.escena();
 }
 
 async function terminarDia() {
@@ -315,6 +366,7 @@ async function iniciar() {
   $p("ayuda").addEventListener("click", llamarHanuman);
   $p("reiniciar").addEventListener("click", () => {
     if (ocupado) return;
+    if (juego) { juego.reinicia(); dibujarBandeja(); dibujarTablero(); contar(); return; }
     piedras.forEach(p => { if (p.en && !p.fija) { if (mar) mar.quita(idPiedra(p)); p.en = null; } });
     dibujarBandeja(); dibujarTablero(); contar();
   });
@@ -326,7 +378,6 @@ async function iniciar() {
   mar.zona(caja);
   new ResizeObserver(() => mar && mar.zona(caja)).observe($p("mar"));
   mostrarDia();
-  piedras.forEach(p => { if (p.en) mar.suelta(idPiedra(p), p.forma, p.en.x, p.en.y); });
 }
 
 iniciar();

@@ -93,6 +93,7 @@ const ARCHIVOS = [
   "puente.html",
   "modulos/puente.css",
   "modulos/puente.js",
+  "modulos/puente-dias.js",
   "modulos/carta3d/puente.js",
   "data/puente.json",
   "mictlan.html",

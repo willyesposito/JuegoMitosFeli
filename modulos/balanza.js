@@ -1,6 +1,10 @@
 /* La Balanza de Maat — se lee la vida de alguien de un cuento egipcio y después se
-   escuchan sus frases ante los jueces. Las que son verdad no pesan; las otras caen
-   como piedras en el corazón. Lo que se repara deja de pesar.
+   juzga lo que dice ante los jueces. Cada caso trae tres frases, sorteadas entre las
+   que hay, y se juega distinto según su `tipo`:
+     frases     decidir si cada una es verdad o le pesa
+     pruebas    tocar en el cuento la parte que muestra que miente
+     hermanos   escuchar a los dos y descubrir cuál se contradice
+   Las mentiras caen como piedras en el corazón. Lo que se repara deja de pesar.
 
    Errar no saca nada: la balanza se sacude, el juego dice qué parte releer y la
    frase vuelve más tarde. En partida Difícil no se puede releer hasta errar.
@@ -10,6 +14,8 @@ const $b = id => document.getElementById("balanza-" + id);
 let datosBalanza = null, caso = null, cola = [], piedras = 0, sala = null, ocupada = false, puedeReleer = true;
 
 const esDificil = () => dificultadActual() === "dificil";
+const FRASES = 3;
+const textoVida = v => v.replaceAll("|", " "); // la barra separa los trozos que se pueden tocar
 const pluma = () => iconoUI("pluma"), piedra = () => iconoUI("piedra");
 
 const pesado = c => progresoAventura("balanza").includes(c.id);
@@ -35,10 +41,17 @@ function verCatalogo() {
   $b("cuenta").innerHTML = `${iconoUI("balanza")}${datosBalanza.casos.filter(pesado).length}/${datosBalanza.casos.length}`;
 }
 
+// tres frases; si son de verdad o mentira, que haya de las dos
+function sortear(c) {
+  let r;
+  do r = mezclar([...c.frases]).slice(0, FRASES); while (c.tipo === "frases" && new Set(r.map(f => f.verdad)).size < 2);
+  return r;
+}
+
 /* ---------- La vida, de a una hoja de papiro ---------- */
 
 function empezar(c) {
-  caso = c; cola = [...c.frases]; piedras = 0; puedeReleer = !esDificil();
+  caso = c; cola = sortear(c); piedras = 0; puedeReleer = !esDificil();
   cerrarHoja($b("hoja"));
   if (sala) sala.vacia();
   dibujarBalanza(); verCatalogo(); contar(0);
@@ -47,7 +60,7 @@ function empezar(c) {
 function contar(i) {
   guia(i ? "Prestá atención: después va a hablar ante los jueces." : `Primero, la historia de ${caso.quien}.`);
   const ultima = i === caso.vida.length - 1;
-  const p = placa(`<p class="relato">${caso.vida[i]}</p>
+  const p = placa(`<p class="relato">${textoVida(caso.vida[i])}</p>
     <div class="progreso" aria-hidden="true">${caso.vida.map((_, j) => `<i class="${j <= i ? "lleno" : ""}"></i>`).join("")}</div>
     <button class="boton boton--oro" type="button">${ultima ? "Pesar su corazón" : "Seguir leyendo"}</button>`);
   p.querySelector("button").addEventListener("click", () => ultima ? preguntarFrase() : contar(i + 1));
@@ -55,14 +68,20 @@ function contar(i) {
 
 function releer() {
   abrirVentana(`<h2>${caso.nombre}</h2><i class="greca" aria-hidden="true"></i>
-    <div class="balanza-vida" tabindex="0">${caso.vida.map(v => `<p class="relato">${v}</p>`).join("")}</div>
+    <div class="balanza-vida" tabindex="0">${caso.vida.map(v => `<p class="relato">${textoVida(v)}</p>`).join("")}</div>
     <form method="dialog" class="botones"><button class="boton boton--oro">Volver a la balanza</button></form>`, () => {});
 }
 
 /* ---------- Las frases ---------- */
 
-function preguntarFrase() {
-  const f = cola[0], hechas = caso.frases.length - cola.length;
+const preguntarFrase = () => ({ frases: preguntarVerdad, pruebas: pedirPrueba, hermanos: oirHermanos })[caso.tipo](cola[0]);
+const avanceFrases = () => {
+  const hechas = FRASES - cola.length;
+  return `<div class="progreso" role="img" aria-label="${hechas} de ${FRASES} frases pesadas">${Array.from({ length: FRASES }, (_, i) => `<i class="${i < hechas ? "lleno" : ""}"></i>`).join("")}</div>`;
+};
+const botonReleer = () => puedeReleer ? `<button class="boton boton--llano" type="button" data-releer>Releer su historia</button>` : "";
+
+function preguntarVerdad(f) {
   guia("¿Es verdad, o le pesa en el corazón?");
   const p = placa(`<p class="balanza-quien">${caso.quien} dice:</p>
     <p class="balanza-frase">«${f.dice}»</p>
@@ -70,34 +89,62 @@ function preguntarFrase() {
       <button class="boton" type="button" data-v="1">${pluma()}Es verdad</button>
       <button class="boton" type="button" data-v="0">${piedra()}Le pesa</button>
     </div>
-    ${puedeReleer ? `<button class="boton boton--llano" type="button" data-releer>Releer su historia</button>` : ""}
-    <div class="progreso" role="img" aria-label="${hechas} de ${caso.frases.length} frases pesadas">${caso.frases.map((_, i) => `<i class="${i < hechas ? "lleno" : ""}"></i>`).join("")}</div>`);
-  p.querySelectorAll("[data-v]").forEach(b => b.addEventListener("click", () => contestar(f, b.dataset.v === "1")));
+    ${botonReleer()}${avanceFrases()}`);
+  p.querySelectorAll("[data-v]").forEach(b => b.addEventListener("click", () => contestar(f, (b.dataset.v === "1") === f.verdad)));
   p.querySelector("[data-releer]")?.addEventListener("click", releer);
 }
 
-async function contestar(f, dijoVerdad) {
+// en Fácil se muestra solo la hoja donde está la prueba
+function pedirPrueba(f) {
+  const prueba = t => f.prueba.some(p => t.includes(p));
+  const hojas = dificultadActual() === "facil" ? caso.vida.filter(prueba).slice(0, 1) : caso.vida;
+  guia("Miente. Tocá en su historia la parte que lo prueba.");
+  const p = placa(`<p class="balanza-quien">${caso.quien} dice:</p>
+    <p class="balanza-frase">«${f.dice}»</p>
+    <div class="balanza-trozos">${hojas.map(h => `<p>${h.split("|").map(t => `<button type="button" data-ok="${prueba(t) ? 1 : 0}">${t}</button>`).join(" ")}</p>`).join("")}</div>${avanceFrases()}`);
+  p.querySelectorAll("[data-ok]").forEach(b => b.addEventListener("click", () => contestar(f, b.dataset.ok === "1")));
+}
+
+// hablan sin decir el nombre, y cada vez arranca cualquiera de los dos
+function oirHermanos(f) {
+  guia("Uno de los dos se contradice. ¿Cuál es?");
+  const p = placa(`<p class="balanza-quien">${f.tema}</p>
+    <div class="balanza-hermanos">${mezclar(["mentira", "verdad"]).map((q, i) => `<button class="boton" type="button" data-q="${q}"><b>${i ? "El otro hermano" : "Un hermano"}</b><span>«${f[q]}»</span></button>`).join("")}</div>
+    ${botonReleer()}${avanceFrases()}`);
+  p.querySelectorAll("[data-q]").forEach(b => b.addEventListener("click", () => contestar(f, b.dataset.q === "mentira")));
+  p.querySelector("[data-releer]")?.addEventListener("click", releer);
+}
+
+async function contestar(f, bien) {
   if (ocupada) return;
-  if (dijoVerdad !== f.verdad) return errar(f);
+  if (!bien) return errar(f);
   ocupada = true;
   $b("placa").querySelectorAll("button").forEach(b => { b.disabled = true; });
   cola.shift();
   const alCaer = () => { sonarGolpe(260, .5, .5); vibrar(30); };
-  if (!f.verdad) {
+  const pesa = caso.tipo !== "frases" || !f.verdad;
+  if (pesa) {
     piedras++;
     if (sala) await sala.pesa(alCaer); else alCaer();
-  } else if (f.repara) {
-    piedras = Math.max(0, piedras - 1);
-    if (sala) await sala.alivia();
-    sonar("arpegio");
   } else {
     if (sala) await sala.verdad();
     sonar("correcto");
   }
   dibujarBalanza();
   ocupada = false;
-  mostrarLuego(f.verdad ? (f.repara ? "Verdad, y repara" : "Es verdad") : "Le pesa", f.verdad ? "verdad" : "pesa", f.luego,
-    cola.length ? "Otra frase" : "Mirar la balanza", cola.length ? preguntarFrase : terminar);
+  const sigue = cola.length ? preguntarFrase : caso.repara ? reparar : terminar;
+  mostrarLuego({ frases: pesa ? "Le pesa" : "Es verdad", pruebas: "Esa es la prueba", hermanos: "Se contradice" }[caso.tipo], pesa ? "pesa" : "verdad", f.luego,
+    cola.length ? "Seguir" : caso.repara ? "Escuchar lo que reparó" : "Mirar la balanza", sigue);
+}
+
+// lo que se arregla deja de pesar: dos piedras menos
+async function reparar() {
+  ocupada = true;
+  guia("Lo que se repara deja de pesar.");
+  placa(`<p class="balanza-fallo verdad">${pluma()}Verdad, y repara</p><p class="balanza-luego">${caso.repara}</p><button class="boton boton--oro" type="button">Mirar la balanza</button>`)
+    .querySelector("button").addEventListener("click", () => { if (!ocupada) terminar(); });
+  for (let i = 0; i < 2; i++) { piedras = Math.max(0, piedras - 1); if (sala) await sala.alivia(); sonar("arpegio"); dibujarBalanza(); }
+  ocupada = false;
 }
 
 function errar(f) {

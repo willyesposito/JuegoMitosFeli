@@ -3,6 +3,7 @@
   "casos": [
     {
       "id": "tehutinejt",
+      "tipo": "frases",
       "nombre": "El dueño del sendero",
       "quien": "Tehutinejt",
       "vida": [
@@ -29,21 +30,21 @@
     },
     {
       "id": "setna",
+      "tipo": "pruebas",
       "nombre": "El príncipe y el libro",
       "quien": "Setna",
       "vida": [
-        "Setna era hijo del rey y sabía leer todos los escritos antiguos. Se enteró de que el libro mágico de Thot estaba en una tumba, la abrió y entró. Adentro lo esperaban los espíritus de Nefer-ka-ptah y de Ahura, con el libro entre los dos.",
-        "«No te lo lleves», le pidió Ahura, y le contó todas las desgracias que ese libro les había traído. Setna se lo llevó igual. Cuando salió, una luz iba delante de él y la tumba quedó a oscuras.",
-        "El rey le aconsejó que lo devolviera. Setna no le hizo caso: desenrolló el libro y se lo leyó a todo el mundo. Recién después de un gran susto volvió a la tumba y lo dejó en su lugar. Entonces la tumba se llenó de sol. Y como Ahura y su hijo estaban enterrados lejos, en Koptos, navegó hasta ahí y los trajo para que descansaran junto a Nefer-ka-ptah."
+        "Setna era hijo del rey y sabía leer todos los escritos antiguos.|Se enteró de que el libro mágico de Thot estaba en una tumba, la abrió y entró.|Adentro lo esperaban los espíritus de Nefer-ka-ptah y de Ahura, con el libro entre los dos.",
+        "«No te lo lleves», le pidió Ahura, y le contó todas las desgracias que ese libro les había traído.|Setna se lo llevó igual.|Cuando salió, una luz iba delante de él y la tumba quedó a oscuras.",
+        "El rey le aconsejó que lo devolviera, pero Setna no le hizo caso.|Desenrolló el libro y se lo leyó a todo el mundo.|Recién después de un gran susto volvió a la tumba y lo dejó en su lugar.|Entonces la tumba se llenó de sol.|Y como Ahura y su hijo estaban enterrados lejos, en Koptos, navegó hasta ahí y los trajo para que descansaran junto a Nefer-ka-ptah."
       ],
       "frases": [
-        { "dice": "Nadie me avisó que ese libro traía desgracias.", "verdad": false, "luego": "Se lo avisó Ahura, que las había vivido.", "pista": "Fijate qué le pidió Ahura." },
-        { "dice": "Cuando me llevé el libro, ya sabía de quién era.", "verdad": true, "luego": "Lo sabía, y lo dice. Una verdad que da vergüenza no pesa. Lo que pesa es esconderla." },
-        { "dice": "Lo devolví apenas me lo dijo el rey.", "verdad": false, "luego": "Primero se lo leyó a todo el mundo. Le hizo caso recién después del susto.", "pista": "Fijate qué hizo Setna después de hablar con el rey." },
-        { "dice": "Guardé el secreto de lo que decía el libro.", "verdad": false, "luego": "Al revés: no hacía otra cosa que leerlo en voz alta.", "pista": "Fijate qué hizo cuando desenrolló el libro." },
-        { "dice": "Al final, lo dejé donde estaba.", "verdad": true, "repara": true, "luego": "Volvió y lo devolvió. Mirá la balanza: una de las piedras se deshizo." },
-        { "dice": "Traje a Ahura y a su hijo desde Koptos.", "verdad": true, "repara": true, "luego": "Hizo un viaje entero para reparar algo que ni siquiera había roto él. Otra piedra menos." }
+        { "dice": "Nadie me avisó que ese libro traía desgracias.", "prueba": ["le pidió Ahura"], "luego": "Se lo avisó Ahura, que las había vivido.", "pista": "Buscá qué le pidió Ahura." },
+        { "dice": "No sabía que el libro tenía dueños.", "prueba": ["Adentro lo esperaban", "le pidió Ahura"], "luego": "Los tenía enfrente, con el libro entre los dos.", "pista": "Buscá quiénes estaban en la tumba." },
+        { "dice": "Lo devolví apenas me lo dijo el rey.", "prueba": ["El rey le aconsejó", "Recién después"], "luego": "No le hizo caso al rey. Lo devolvió recién después del susto.", "pista": "Buscá qué hizo Setna cuando el rey le dio su consejo." },
+        { "dice": "Guardé el secreto de lo que decía el libro.", "prueba": ["Desenrolló el libro"], "luego": "Al revés: no hacía otra cosa que leerlo en voz alta.", "pista": "Buscá qué hizo cuando desenrolló el libro." }
       ],
+      "repara": "Pero Setna también dijo dos verdades: que devolvió el libro y que trajo a Ahura y a su hijo desde Koptos. Lo que se repara deja de pesar. Mirá: dos piedras se deshacen.",
       "final": {
         "titulo": "Una luz adelante y la oscuridad detrás",
         "texto": [
@@ -55,6 +56,7 @@
     },
     {
       "id": "mentira",
+      "tipo": "hermanos",
       "nombre": "Verdad y Mentira",
       "quien": "Mentira",
       "vida": [
@@ -63,11 +65,34 @@
         "Años después, el hijo de Verdad dejó un buey muy hermoso con el pastor de Mentira, para que se lo cuidara. Mentira lo vio y se lo quedó. El muchacho lo llevó ante los dioses y contó que su buey era tan grande que apoyaba un cuerno en la montaña del oeste y el otro en la del este. «¡Nunca vimos un buey así!», dijeron los dioses."
       ],
       "frases": [
-        { "dice": "En la hoja de mi cuchillo entraba todo el cobre de una montaña.", "verdad": false, "luego": "Un cuchillo así no lo podría levantar nadie. La mentira era tan grande que nadie se animó a dudar.", "pista": "Imaginate ese cuchillo. ¿Quién podría usarlo?" },
-        { "dice": "Los nueve dioses me creyeron.", "verdad": true, "luego": "Le creyeron. Pero que te crean no vuelve cierto lo que dijiste." },
-        { "dice": "Mientras mi hermano cuidó mi puerta, no le deseé ningún mal.", "verdad": false, "luego": "Mandó que lo dejaran cerca de los leones.", "pista": "Fijate qué orden les dio a los sirvientes." },
-        { "dice": "El buey que me quedé no era mío.", "verdad": true, "luego": "No lo era, y esta vez lo dijo. Es la primera verdad que le cuesta algo." },
-        { "dice": "Un buey con un cuerno en cada montaña no existe.", "verdad": true, "luego": "Claro que no. Y tampoco existe un cuchillo hecho con una montaña de cobre. Con esta frase se descubrió solo." }
+        {
+          "tema": "Sobre el cuchillo",
+          "mentira": "En la hoja de mi cuchillo entraba todo el cobre de una montaña. Yo lo llevaba siempre en el cinturón.",
+          "verdad": "Era un cuchillo como cualquier otro. Se perdió, y eso es todo lo que sé.",
+          "luego": "Un cuchillo hecho con una montaña de cobre no se puede llevar en el cinturón. El que habló así era Mentira.",
+          "pista": "Imaginate el tamaño de ese cuchillo. ¿Dónde lo guardarías?"
+        },
+        {
+          "tema": "Sobre los leones",
+          "mentira": "Me encantaba ver a mi hermano en la puerta todos los días. Por eso mandé que se lo llevaran bien lejos.",
+          "verdad": "Yo cuidaba la puerta. Un día los sirvientes me llevaron cerca de los leones, pero me dejaron escapar.",
+          "luego": "Nadie manda lejos lo que le encanta tener cerca. El que habló así era Mentira.",
+          "pista": "Fijate si lo que hizo cada uno va con lo que dice que sentía."
+        },
+        {
+          "tema": "Sobre el buey",
+          "mentira": "Ese buey siempre fue mío, lo crié desde que nació. La primera vez que lo vi ya era enorme.",
+          "verdad": "El buey era de mi hijo. Lo dejó con el pastor para que se lo cuidara, no para que se lo sacaran.",
+          "luego": "Si lo crió desde que nació, lo tuvo que ver chiquito. El que habló así era Mentira.",
+          "pista": "Fijate cuándo dice cada uno que vio al buey."
+        },
+        {
+          "tema": "Sobre los nueve dioses",
+          "mentira": "Yo nunca acusé a nadie ante los nueve dioses. Por suerte, me creyeron la acusación enseguida.",
+          "verdad": "Los nueve dioses nos escucharon a los dos. Le creyeron a mi hermano y yo perdí la luz de los ojos.",
+          "luego": "Si no acusó a nadie, no había nada que creerle. El que habló así era Mentira.",
+          "pista": "Leé las dos oraciones de cada uno, y fijate si pueden ser ciertas a la vez."
+        }
       ],
       "final": {
         "titulo": "Un buey del tamaño de un país",

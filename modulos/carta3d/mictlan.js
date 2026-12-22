@@ -147,7 +147,7 @@ function trono() {
 class Camino extends Base {
   constructor(M, R) {
     super(M); this.R = R; const { esc, s } = this; Object.assign(s, { vin: .48, brillo: .62, croma: .0010 }); this.luzC = [1.2, .75, .4]; this.luzD = [0, .6, .5]; this.zona = () => null; this.k = 0; this.tv = 0; this.fin = 0; this.finM = 0; this.vivo = 1; this.vivoM = 1;
-    const cor = this.cor = new Array(8).fill(0); this.fondo = new Fondo(F_ABISMO, { uK: { value: 0 }, uRio: { value: 0 }, uFinal: { value: 0 }, uCor: { value: cor } }); Object.assign(this.fondo.material, { transparent: false, depthTest: true }); this.fondo.renderOrder = 1; esc.add(this.fondo);
+    const cor = this.cor = new Array(8).fill(0); this.fondo = new Fondo(F_ABISMO, { uK: { value: 0 }, uRio: { value: 0 }, uFinal: { value: 0 }, uCor: { value: cor } }); Object.assign(this.fondo.material, { transparent: false, depthTest: true }); this.fondo.renderOrder = 1; this.fondo.userData.fondo = true; esc.add(this.fondo);
     const u = this.u = { uFx: { value: 1 }, uLp: { value: new T.Vector3 }, uLc: { value: new T.Vector3(1.9, .92, .36) }, uK: { value: .95 }, uEsc: { value: 1 }, uLuna: { value: .95 } };
     this.mat = (x = {}) => { const m = materialPiedra({ ...u, ...x }); m.fragmentShader = m.fragmentShader.replace(/c=mix\(c,vec3\(\.17,\.12,\.30\)[^;]*;/, `c+=al*vec3(.10,.62,.60)*max(0.,-N.y*.6+.25)*.55;c=mix(c,vec3(.010,.105,.130),smoothstep(-.10,-.75,vW.y)*.92);float le=length(cameraPosition-vW);c=mix(c,vec3(.016,.14,.155),1.-exp(-max(0.,le-17.)*.030));`); return m; };
     this.m0 = this.mat(); this.mV = this.mat({ uLp: { value: new T.Vector3(.35, 1.0, -.5) }, uK: { value: .75 }, uEsc: { value: .35 }, uLuna: { value: 1.15 } });
@@ -156,7 +156,7 @@ class Camino extends Base {
     this.mk = new Float32Array(ANCHO * ALTO * 4); this.mkM = new Float32Array(ANCHO * ALTO * 4); this.mb = new Uint8Array(ANCHO * ALTO * 4); this.tM = new T.DataTexture(this.mb, ANCHO, ALTO); this.tM.minFilter = this.tM.magFilter = T.NearestFilter;
     const pg = new T.PlaneGeometry(ANCHO, ALTO); pg.rotateX(-Math.PI / 2); this.marcas = new T.Mesh(pg, new T.ShaderMaterial({ transparent: true, depthWrite: false, blending: T.CustomBlending, blendSrc: T.OneFactor, blendDst: T.OneMinusSrcAlphaFactor, uniforms: { tM: { value: this.tM }, uT: G.uT, uK: { value: 1 }, uAhora: { value: new T.Vector3 } }, vertexShader: `varying vec2 vC;void main(){vC=vec2(position.x+${ANCHO / 2},${ALTO / 2}.-position.z);gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}`.replace('4.-', '4.0-'), fragmentShader: F_MARCAS })); this.marcas.position.set(0, .035, -(ALTO - 1) / 2); this.marcas.renderOrder = 6; esc.add(this.marcas);
     // los dos viajeros
-    this.pe = perro(this.mV); this.vi = viajero(this.mV); esc.add(this.pe, this.vi); this.P = { a: [2, 1], b: [2, 1], c: null, r: 0, rM: 0 }; this.V = { a: [2, 0], b: [2, 0], r: 0, rM: 0 }; this.f = 1; this.dur = .27;
+    this.pe = perro(this.mV); this.vi = viajero(this.mV); esc.add(this.pe, this.vi); this.P = { a: [2, 1], b: [2, 1], r: 0, rM: 0 }; this.V = { a: [2, 0], b: [2, 0], r: 0, rM: 0 }; this.f = 1; this.dur = .27;
     this.luzP = resplandor([1.7, .8, .3], 2.6); this.luzP.material.uniforms.uK.value = .26; esc.add(this.luzP);
     this.gf = flor(); this.flores = Array.from({ length: 64 }, () => { const m = malla(this.gf, this.m0); m.visible = false; esc.add(m); return m; });
     // aire: brasas y pétalos que suben del abismo
@@ -166,7 +166,9 @@ class Camino extends Base {
     this.fies = new Particulas({ reloj: true, tipo: 'ceniza', n: 150, semilla: 50, orden: 24, grav: [0, -1.5, 0], arr: 1.6, turb: .8, gen: r => { const a = r() * TAU, v = .8 + r() * 2.2; return { p: [0, .3, 0], v: [Math.cos(a) * v, 2.4 + r() * 2.6, Math.sin(a) * v], t0: r() * .15, vida: 1.6 + r() * .9, tam: .035 + r() * .035 }; }, c0: [1.5, .66, .10], c1: [1.0, .34, .05] }); this.fies.visible = false; esc.add(this.fies); this.tFies = -9; this.anillo = new Anillo([1.6, .9, .3], { piso: true, tam: 2.6 }); esc.add(this.anillo);
     this.gota = new Particulas({ reloj: true, tipo: 'gota', n: 60, semilla: 61, orden: 19, grav: [0, -4.5, 0], arr: .5, estira: .03, c0: [.7, 1, .95], c1: [.08, .36, .38], gen: r => { const a = r() * TAU, v = .4 + r() * .9; return { p: [Math.cos(a) * .15, -.08, Math.sin(a) * .15], v: [Math.cos(a) * v, 1.0 + r() * 1.4, Math.sin(a) * v], t0: r() * .06, vida: .4 + r() * .4, tam: .012 + r() * .018 }; } }); this.gota.visible = false; esc.add(this.gota); this.tGota = -9;
   }
-  get activa() { return true; }
+  // con el peligro quieto alcanza con la mitad de los cuadros
+  get activa() { return !!this.n?.peligro.vivo || !!this.viaja || this.k < .97 || (this.tA ?? 0) < (this.hasta ?? 0); }
+  alLiviano() { this.bruma.visible = false; }
   alMedir() { const { M } = this; this.z = this.zona() ?? { x: M.w / 2, y: M.h * .5, ancho: M.w, alto: M.h * .7 }; }
   lugar([x, y]) { return [x - 2, -y]; }
   enAgua([x, y]) { return !!this.n && this.n.peligro.tipo === 'rio' && y > 1 && y < 7; }
@@ -181,13 +183,13 @@ class Camino extends Base {
     if (q.tipo === 'montanas') { this.dien = []; for (const [y, d] of Object.entries(q.filas)) for (const s of [0, 1]) { const m = malla(junta([ladera(+y * 3 + s * 17)]), this.m0); if (s) m.scale.x = -1; m.userData = { y: +y, s, d }; m.position.z = -y; this.peligro.add(m); this.dien.push(m); } }
     if (q.tipo === 'serpiente') this.sierpes = q.serpientes.map(s => { const c = new T.CatmullRomCurve3(s.ronda.map(([x, y]) => new T.Vector3(x - 2, .27, -y)), true, 'catmullrom', .5), N = Math.round((s.largo - 1) * 5.2), ge = ESCAMA.map((k, i) => junta([pieza(bola(.235, 3), { c: k, s: [1, .92, 1] }), pieza(toro(.222, .026, 22), { c: i ? k : ORO, m: i ? 0 : 1, r: [0, 0, 0] }), pieza(new T.ConeGeometry(.05, .14, 6), { c: [.72, .16, .09], p: [0, .25, 0] })])), cu = Array.from({ length: N }, (_, i) => { const m = malla(ge[i % 3], this.mV); this.peligro.add(m); return m; }), ca = malla(cabezaSerpiente(), this.mV); this.peligro.add(ca); return { s, c, cu, ca, N }; });
     if (q.tipo === 'lagartija') this.lagar = q.lagartijas.map(l => { const m = malla(lagartija(), this.mV), g = new T.Group; g.add(m); g.position.set(l.x - 2, .76, -l.y); g.scale.setScalar(1.25); const h = resplandor([1.1, 1.7, .25], 1.3); h.position.set(0, .2, -.2); h.material.uniforms.uK.value = .35; g.add(h); this.peligro.add(g); return { l, g }; });
-    if (q.tipo === 'viento') this.soplos = [1, -1].filter(d => q.ciclo.includes(d)).map(d => { const F = []; for (let y = 1; y < ALTO - 1; y++) { let l = 0; while (l < ANCHO && !n.piedra(d > 0 ? l : ANCHO - 1 - l, y)) l++; F.push([y, l]); } const T0 = F.reduce((s, f) => s + f[1] + 3, 0), gen = (v, an) => r => { let k = r() * T0, y = 0, l = 0; for (const f of F) { y = f[0]; l = f[1]; if ((k -= l + 3) < 0) break; } const ve = v * (.8 + r() * .4), vi = (l + 2.6) / ve; return { p: [d * -5.1, .12 + r() * .75, -y + (r() - .5) * .86], v: [d * ve, 0, 0], t0: -r() * 1.2, vida: vi, tam: an * (.6 + r() * .8) }; }, o = { bucle: 1.2, arr: .01 }; const a = new Particulas({ ...o, tipo: 'chispa', n: 260, semilla: 71, orden: 18, estira: .055, gen: gen(8.5, .011), c0: [.55, 1.0, 1.0], c1: [.25, .60, .70] }), b = new Particulas({ ...o, tipo: 'ceniza', n: 120, semilla: 72, orden: 17, gen: gen(6.5, .085), c0: [.20, .50, .54], c1: [.010, .020, .035] }); this.peligro.add(a, b); return { d, a, b }; });
+    if (q.tipo === 'viento') this.soplos = [1, -1].filter(d => d === q.lado).map(d => { const F = []; for (let y = 1; y < ALTO - 1; y++) { let l = 0; while (l < ANCHO && !n.piedra(d > 0 ? l : ANCHO - 1 - l, y)) l++; F.push([y, l]); } const T0 = F.reduce((s, f) => s + f[1] + 3, 0), gen = (v, an) => r => { let k = r() * T0, y = 0, l = 0; for (const f of F) { y = f[0]; l = f[1]; if ((k -= l + 3) < 0) break; } const ve = v * (.8 + r() * .4), vi = (l + 2.6) / ve; return { p: [d * -5.1, .12 + r() * .75, -y + (r() - .5) * .86], v: [d * ve, 0, 0], t0: -r() * 1.2, vida: vi, tam: an * (.6 + r() * .8) }; }, o = { bucle: 1.2, arr: .01 }; const a = new Particulas({ ...o, tipo: 'chispa', n: 260, semilla: 71, orden: 18, estira: .055, gen: gen(8.5, .011), c0: [.55, 1.0, 1.0], c1: [.25, .60, .70] }), b = new Particulas({ ...o, tipo: 'ceniza', n: 120, semilla: 72, orden: 17, gen: gen(6.5, .085), c0: [.20, .50, .54], c1: [.010, .020, .035] }); this.peligro.add(a, b); return { d, a, b }; });
     if (rio) this.otros = [[-1.75, [.90, .88, .82], .5], [1.8, [.07, .065, .08], -.45]].map(([x, c, r]) => { const g = perro(this.mV, c, 0); g.position.set(x, 0, -.25); g.rotation.y = r; this.peligro.add(g); return g; });
     this.pon(e); this.tv = e.t; this.flo = []; this.flores.forEach(f => { f.visible = false; }); this.florece(e.p, 0); if (e.v) this.florece(e.v, 0); this.vivo = 0; this.vivoM = 1; this.k = Math.min(this.k, .15); this.entra = 1; this.marcas.material.uniforms.uAhora.value.set(...({ montanas: [0, 0, 0], serpiente: [0, 0, 0], lagartija: [.75, 1.25, .15], viento: [.25, .60, .62], rio: [0, 0, 0] }[q.tipo])); this.mk.fill(0); this.mkM.fill(0); this.ahora(e.t);
   }
   // la luz del peligro que está pasando en el turno t
-  ahora(t) { const { n, R } = this; for (let i = 0; i < 40; i++) this.mkM[i * 4 + 3] = 0; if (n.peligro.tipo === 'lagartija' || n.peligro.tipo === 'viento') R.peligros(n, t).forEach(k => { const [x, y] = k.split(',').map(Number); this.mkM[(y * ANCHO + x) * 4 + 3] = 1; }); }
-  pon(e) { Object.assign(this.P, { a: e.p, b: e.p, c: null }); const v = e.v ?? e.p; Object.assign(this.V, { a: v, b: v }); this.monta = !e.v; this.f = 1; this.t0 = this.t1 = e.t; }
+  ahora(t) { const { n, R } = this; for (let i = 0; i < 40; i++) this.mkM[i * 4 + 3] = 0; const S = n.peligro.tipo === 'lagartija' ? R.peligros(n, t) : n.peligro.sopla ? R.expuestas(n) : []; S.forEach(k => { const [x, y] = k.split(',').map(Number); this.mkM[(y * ANCHO + x) * 4 + 3] = 1; }); }
+  pon(e) { Object.assign(this.P, { a: e.p, b: e.p }); const v = e.v ?? e.p; Object.assign(this.V, { a: v, b: v }); this.monta = !e.v; this.f = 1; this.t0 = this.t1 = e.t; }
   florece([x, y], t) { if (this.enAgua([x, y])) return; const f = this.flores[this.flo.length % 64], r = azar(x * 31 + y * 7 + t * 13 + 5), a = r() * TAU; f.position.set(x - 2 + Math.cos(a) * .31, .012, -y + Math.sin(a) * .31); f.rotation.set((r() - .5) * .4, r() * 6, 0); f.userData = { t, e: .95 + r() * .55, n: this.tA ?? 0 }; f.visible = true; this.flo.push(f); }
   camara(t, q) {
     const { M, z } = this, c = M.cam, tg = Math.tan(c.fov * Math.PI / 360), v = this.fin, an = .98, d = Math.max((ANCHO + .55) / (2 * tg) * M.h / z.ancho + 2.4, (ALTO * Math.sin(an) + 1.5) / (2 * tg) * M.h / z.alto + .6) * (1 + this.entra * .10), cen = 3.72;
@@ -202,9 +204,11 @@ class Camino extends Base {
     if (this.f < 1) { this.f = q ? Math.min(1, this.f + dt / this.dur) : 1; }
     const f = this.f, sf = f * f * (3 - 2 * f), tv = this.tv = mezcla(this.t0, this.t1, sf), ta = Math.floor(tv + 1e-6), fr = tv - ta;
     if (this.dien && n.peligro.tipo === 'montanas') for (const m of this.dien) { const { y, s } = m.userData, a = R.dientes(n, y, ta)[s], b = R.dientes(n, y, ta + 1)[s], v = mezcla(a, b, fr), X = -2.5 + v; m.position.x = s ? -X + .02 : X - .02; m.position.y = -.02 + Math.sin(fr * Math.PI) * .03 * q; }
-    if (this.sierpes && n.peligro.tipo === 'serpiente') for (const { s, c, cu, ca, N } of this.sierpes) { const l = s.ronda.length, en = u => c.getPoint((((s.sale + u) / l) % 1 + 1) % 1), on = (o, u) => { const a = en(u), b = en(u + .12); o.position.copy(a); o.rotation.set(0, Math.atan2(a.x - b.x, a.z - b.z), 0); return o; }; on(ca, tv + .12).position.y = .33 + Math.sin(t * 1.7) * .02 * q; ca.rotation.y += Math.sin(t * 1.3) * .10 * q; cu.forEach((m, i) => { const k = (i + 1) / N; on(m, tv - k * (s.largo - 1) - .02).position.y = .23 + Math.sin(t * 2.2 - i * .55) * .018 * q; m.scale.setScalar(1.06 - .62 * k * k * k); }); }
+    this.osc = (this.osc ?? 0) + ((this.oscM ?? 0) - (this.osc ?? 0)) * va(6); const luz = 1 - this.osc;
+    if (this.sierpes && n.peligro.tipo === 'serpiente') this.peligro.visible = luz > .04;
+    if (this.sierpes && n.peligro.tipo === 'serpiente' && this.peligro.visible) for (const { s, c, cu, ca, N } of this.sierpes) { const l = s.ronda.length, en = u => c.getPoint((((s.sale + u) / l) % 1 + 1) % 1), on = (o, u) => { const a = en(u), b = en(u + .12); o.position.copy(a); o.rotation.set(0, Math.atan2(a.x - b.x, a.z - b.z), 0); return o; }; on(ca, tv + .12).position.y = .33 + Math.sin(t * 1.7) * .02 * q; ca.rotation.y += Math.sin(t * 1.3) * .10 * q; cu.forEach((m, i) => { const k = (i + 1) / N; on(m, tv - k * (s.largo - 1) - .02).position.y = .23 + Math.sin(t * 2.2 - i * .55) * .018 * q; m.scale.setScalar((1.06 - .62 * k * k * k) * luz); }); ca.scale.setScalar(luz); }
     if (this.lagar && n.peligro.tipo === 'lagartija') for (const { l, g } of this.lagar) { g.rotation.y = -(l.mira + l.gira * tv) * Math.PI / 2; g.children[0].rotation.y = Math.sin(t * .9 + l.x) * .05 * q; }
-    if (this.soplos && n.peligro.tipo === 'viento') for (const { d, a, b } of this.soplos) { const w = i => R.viento(n, i) === d ? 1 : R.viento(n, i + 1) === d ? .10 : 0, v = mezcla(w(ta), w(ta + 1), fr); a.u.uK.value = v * 1.1; b.u.uK.value = v; a.visible = b.visible = v > .01; }
+    if (this.soplos && n.peligro.tipo === 'viento') for (const { d, a, b } of this.soplos) { const Q = n.peligro, v = this.sopla = (this.sopla ?? 0) + ((Q.sopla === d ? 1 : Q.aviso ? .22 : 0) - (this.sopla ?? 0)) * va(7); a.u.uK.value = v * 1.1; b.u.uK.value = v; a.visible = b.visible = v > .01; }
     if (this.otros && n.peligro.tipo === 'rio') this.otros.forEach((g, i) => { g.userData.co.rotation.z = Math.sin(t * (2 + i)) * .3 * q; g.userData.ca.rotation.y = Math.sin(t * .7 + i * 2) * .4 * q; g.userData.ca.rotation.x = .1 * Math.sin(t * .9 + i); });
     this.anda(t, dt, q, f);
     // marcas suaves
@@ -214,11 +218,11 @@ class Camino extends Base {
     const eP = t - this.tPuff; this.puff.forEach(h => { h.visible = eP < 1.3; h.u.uT.value = eP; }); const eF = t - this.tFies; this.fies.visible = eF < 2.6; this.fies.u.uT.value = eF; this.anillo.pone(Math.min(1, Math.max(0, eF / 1.1))); const eG = t - this.tGota; this.gota.visible = eG < .9; this.gota.u.uT.value = eG;
     this.fin += (this.finM - this.fin) * (this.finM ? va(2.6) : 1); if (this.viaja) { const g = Math.min(1, (t - this.viaja.t) / 7); this.vuelo = g * g * (3 - 2 * g); if (g > .72 && !this.viaja.fi) { this.viaja.fi = 1; this.fies.position.set(0, .5, -32.4); this.fies.scale.setScalar(2.2); this.tFies = t; } if (g >= 1) { const h = this.viaja.f; this.viaja = null; h(); } }
     if (this.espera && t >= this.espera.t) { const h = this.espera.f; this.espera = null; h(); }
-    this.camara(t, q); G.uLuzK.value = .9; this.fondo.u.uK.value = this.k; this.u.uFx.value = this.k; this.fondo.u.uFinal.value = this.fin; this.fondo.prepara(M);
+    this.camara(t, q); G.uLuzK.value = .9; this.fondo.u.uK.value = this.k; this.u.uFx.value = this.k * (1 - .62 * this.osc); this.fondo.u.uFinal.value = this.fin; this.fondo.prepara(M);
   }
   anda(t, dt, q, f) {
     const { P, V } = this, giro = (o, k) => { let d = (o.rM - o.r) % TAU; if (d > Math.PI) d -= TAU; if (d < -Math.PI) d += TAU; o.r += d * k; }, kg = q ? 1 - Math.exp(-dt * 18) : 1, s = f * f * (3 - 2 * f);
-    let p; if (P.c) { const g = f * 2; p = g < 1 ? [mezcla(P.a[0], P.c[0], g), mezcla(P.a[1], P.c[1], g)] : [mezcla(P.c[0], P.b[0], g - 1), mezcla(P.c[1], P.b[1], g - 1)]; } else p = [mezcla(P.a[0], P.b[0], s), mezcla(P.a[1], P.b[1], s)];
+    const p = [mezcla(P.a[0], P.b[0], s), mezcla(P.a[1], P.b[1], s)];
     const { cu, ca, pa, co } = this.pe.userData, an = f < 1 && (P.a !== P.b) ? 1 : 0, nada = this.enAgua(p.map(Math.round)) ? 1 : 0; this.nada = (this.nada ?? 0) + (nada - (this.nada ?? 0)) * (q ? 1 - Math.exp(-dt * 12) : 1); const N = this.nada; giro(P, kg); giro(V, kg);
     let [x, z] = this.lugar(p), y = Math.sin(f * Math.PI) * .13 * an * q * (1 - N) - N * (.30 + .02 * Math.sin(t * 2.4) * q); const fi = this.fin > .02;
     if (fi) { const w = this.vuelo ?? 0, cam = Math.min(1, w * 1.55); x = -.38; z = mezcla(-24.5, -31.6, cam); y = 0; P.r = 0; V.r = 0; }
@@ -232,22 +236,28 @@ class Camino extends Base {
 /* Arranca el mundo en `lienzo`. `R` son las reglas (MICTLAN). */
 export async function abrirMictlan(lienzo, R) {
   const v = await vivir(lienzo, M => new Camino(M, R), { inclina: true }), { M, E } = v, rayoDe = new T.Raycaster; let gTrono = null;
-  const espera = s => new Promise(ok => { E.espera?.f(); E.espera = { t: v.t + (M.reducido ? Math.min(s, .5) : s), f: ok }; }), rumbo = (a, b) => Math.atan2(-(b[0] - a[0]), b[1] - a[1]);
+  const espera = s => new Promise(ok => { E.hasta = v.t + s + 2.5; E.espera?.f(); E.espera = { t: v.t + (M.reducido ? Math.min(s, .5) : s), f: ok }; }), rumbo = (a, b) => Math.atan2(-(b[0] - a[0]), b[1] - a[1]);
   const limpia = () => { E.alegre = E.huele = false; };
+  if (M.liviano) E.alLiviano();
   return {
     alCortarse(f) { v.alCortarse(() => { E.viaja?.f(); E.espera?.f(); f(); }); },
     zona(f) { E.zona = f; E.alMedir(); },
-    nivel(n, e) { limpia(); Object.assign(E, { finM: 0, vuelo: 0 }); E.fin = 0; if (gTrono) gTrono.visible = false; E.piso.visible = E.peligro.visible = true; E.fies.scale.setScalar(1); E.P.r = E.P.rM = E.V.r = E.V.rM = 0; E.arma(n, e); },
+    nivel(n, e) { limpia(); Object.assign(E, { finM: 0, vuelo: 0 }); E.fin = 0; if (gTrono) gTrono.visible = false; E.piso.visible = E.peligro.visible = true; E.fies.scale.setScalar(1); E.P.r = E.P.rM = E.V.r = E.V.rM = 0; E.osc = E.oscM = E.sopla = 0; E.arma(n, e); },
     casilla(px, py) { M.cam.updateMatrixWorld(); rayoDe.setFromCamera(new T.Vector2(px / M.w * 2 - 1, 1 - py / M.h * 2), M.cam); const p = new T.Vector3; return rayoDe.ray.intersectPlane(new T.Plane(new T.Vector3(0, 1, 0), 0), p) ? { x: p.x + 2, y: -p.z } : { x: -9, y: -9 }; },
     marcas({ peligro, vecinas, huella }) { for (let i = 0; i < 40; i++) E.mkM[i * 4] = E.mkM[i * 4 + 1] = E.mkM[i * 4 + 2] = 0; const pone = (x, y, c) => { if (x >= 0 && y >= 0 && x < ANCHO && y < ALTO) E.mkM[(y * ANCHO + x) * 4 + c] = 1; }; peligro.forEach(k => pone(...k.split(',').map(Number), 0)); vecinas.forEach(c => pone(...c, 1)); if (huella) pone(...huella, 2); E.huele = !!huella; if (huella && huella.join() !== E.P.b.join()) E.P.rM = rumbo(E.P.b, huella); },
     avanza(de, r) {
-      limpia(); const { e, pasa } = r, mov = pasa.join() !== de.p.join(); Object.assign(E.P, { a: de.p, b: mov || e.p.join() !== pasa.join() ? e.p : de.p, c: pasa.join() !== e.p.join() ? pasa : null }); if (mov) E.P.rM = rumbo(de.p, pasa); if (de.v) { Object.assign(E.V, { a: de.v, b: e.v.join() === de.v.join() ? de.v : e.v }); if (e.v.join() !== de.v.join()) E.V.rM = rumbo(de.v, e.v); }
-      E.t0 = de.t; E.t1 = e.t; E.f = 0; E.dur = E.P.c ? .46 : .27; E.ahora(e.t); if (mov) E.florece(pasa, e.t); if (E.enAgua(pasa) && mov) { E.gota.position.set(pasa[0] - 2, 0, -pasa[1]); E.tGota = v.t + .12; }
+      limpia(); const { e } = r, mov = e.p.join() !== de.p.join(); Object.assign(E.P, { a: de.p, b: mov ? e.p : de.p }); if (mov && !r.lleva) E.P.rM = rumbo(de.p, e.p); if (de.v) { Object.assign(E.V, { a: de.v, b: e.v.join() === de.v.join() ? de.v : e.v }); if (e.v.join() !== de.v.join()) E.V.rM = rumbo(de.v, e.v); }
+      E.t0 = de.t; E.t1 = e.t; E.f = 0; E.dur = r.dura ?? .27; E.ahora(e.t); if (mov) E.florece(e.p, e.t); if (E.enAgua(e.p) && mov && !r.lleva) { E.gota.position.set(e.p[0] - 2, 0, -e.p[1]); E.tGota = v.t + .12; }
       if (E.n.peligro.tipo === 'montanas' && Object.keys(E.n.peligro.filas).some(y => { const [a, b] = R.dientes(E.n, +y, e.t); return a + b >= ANCHO; })) setTimeout(() => { E.s.temblor = 1.1; }, 200);
       return espera(E.dur + .03);
     },
     golpe() { E.s.temblor = 1.6; E.vivoM = 0; E.puff[0].position.copy(E.pe.position); E.puff[1].position.copy(E.vi.position); E.tPuff = v.t; return espera(.75); },
     vuelve(e) { limpia(); const p = E.P.b, a = E.V.b; E.pon(e); E.t0 = E.tv; E.t1 = e.t; E.f = 0; E.dur = .3; if (E.vivoM) { Object.assign(E.P, { a: p }); if (e.v) Object.assign(E.V, { a }); } E.vivoM = 1; E.flo = E.flo.filter(o => (o.userData.t <= e.t) || (o.visible = false)); E.ahora(e.t); return espera(.34); },
+    // la serpiente da un paso de su ronda y nadie más se mueve
+    ronda(t) { E.t0 = E.t1; E.t1 = t; E.f = 0; E.dur = .32; return espera(.33); },
+    // con la luz apagada quedan los viajeros y el camino, sin la serpiente
+    oscuro(si) { E.oscM = si ? 1 : 0; },
+    turno(t) { E.ahora(t); },
     niega(r) { const [a, b] = R.RUMBOS[r]; E.P.rM = Math.atan2(-a, b); },
     festeja() { E.alegre = true; E.fies.position.copy(E.pe.position); E.tFies = v.t; E.anillo.position.set(E.pe.position.x, .05, E.pe.position.z); return espera(1.35); },
     // la calzada de las ofrendas, hasta el trono

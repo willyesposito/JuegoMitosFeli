@@ -26,6 +26,16 @@ body { background: radial-gradient(ellipse at 50% 34%, #6b3c1c, #2b1522 48%, #0f
 .balanza-opciones { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
 .balanza-opciones .boton { min-height: 60px; padding: 10px 8px; font-size: 1.1875rem; }
 .balanza-opciones .icono-ui { width: 30px; height: 30px; }
+/* Segundo caso: el cuento entero, y cada parte se toca */
+.balanza-trozos { max-height: 35dvh; overflow-y: auto; padding-bottom: 22px; mask-image: linear-gradient(#000 calc(100% - 30px), transparent); text-align: left; display: flex; flex-direction: column; gap: 10px; }
+.balanza-trozos p { margin: 0; line-height: 1.6; }
+.balanza-trozos button { display: inline; padding: 3px 2px; border: 0; border-bottom: 2px dotted rgba(255, 216, 103, .55); background: none; color: var(--marfil); font: 400 1.125rem/1.6 var(--lectura); text-align: left; cursor: pointer; }
+.balanza-trozos button:focus-visible, .balanza-trozos button:active { background: rgba(255, 216, 103, .25); border-radius: 6px; }
+/* Tercer caso: los dos hermanos */
+.balanza-hermanos { display: grid; gap: 10px; }
+.balanza-hermanos .boton { flex-direction: column; align-items: flex-start; gap: 4px; padding: 12px 18px; text-align: left; white-space: normal; }
+.balanza-hermanos b { font: 800 1rem/1.2 var(--voz); color: var(--luz); }
+.balanza-hermanos span { font: 400 1.125rem/1.35 var(--lectura); color: var(--marfil); }
 .balanza-placa .boton--llano { align-self: center; min-height: 44px; padding: 4px 14px; }
 .balanza-vida { max-height: 58dvh; overflow-y: auto; text-align: left; }
 .balanza-vida .relato { font-size: 1.1875rem; }

@@ -113,7 +113,7 @@ function signos() {
 class Sala extends Base {
   constructor(M) {
     super(M); const { esc, s, tl } = this; Object.assign(s, { vin: .46, brillo: .62, croma: .0010 }); this.luzC = [1.7, 1.05, .5]; this.luzD = [0, .4, .7]; this.flashC = [1, .92, .74]; this.zona = () => null; this.k = 0; this.a = 0; this.va = 0; this.peso = 0; this.claro = 0; this.claroM = 0; this.cola = [];
-    this.fondo = new Fondo(F_FONDO, { uK: { value: 0 } }); Object.assign(this.fondo.material, { transparent: false, depthTest: true }); this.fondo.renderOrder = 1; esc.add(this.fondo);
+    this.fondo = new Fondo(F_FONDO, { uK: { value: 0 } }); Object.assign(this.fondo.material, { transparent: false, depthTest: true }); this.fondo.renderOrder = 1; this.fondo.userData.fondo = true; esc.add(this.fondo);
     const g = this.g = new T.Group; esc.add(g); const u = this.u = { uLp: { value: new T.Vector3(0, 1.1, .75) }, uLc: { value: new T.Vector3(1.9, 1.10, .52) }, uK: { value: 0 }, uEsc: { value: 1 }, uFx: { value: 0 }, uLuna: { value: .30 } }, mat = materialPiedra(u), cerca = materialPiedra({ ...u, uLuna: { value: .85 } });
     g.add(malla(sala(), mat), malla(pie(), cerca));
     const w = new T.Mesh(new T.PlaneGeometry(3.0, 2.1), new T.ShaderMaterial({ vertexShader: 'varying vec2 vUv;void main(){vUv=uv;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}', fragmentShader: 'varying vec2 vUv;uniform sampler2D t,uN;uniform float uK,uT;void main(){float a=texture2D(t,vUv).r;float n=texture2D(uN,vUv*.5+vec2(uT*.006,-uT*.012)).r;float o=exp(-pow((vUv.y-fract(uT*.05)*1.6+.3)*5.,2.));gl_FragColor=vec4(vec3(1.5,.86,.32)*a*uK*(.16+.42*n*n+.75*o),0.);}', uniforms: { t: { value: signos() }, uN: G.uN, uT: G.uT, uK: { value: 0 } }, transparent: true, depthWrite: false, blending: T.CustomBlending, blendSrc: T.OneFactor, blendDst: T.OneFactor })); w.position.set(0, 1.15, -3.48); w.renderOrder = 3; g.add(w); this.pared = w.material.uniforms;
@@ -135,7 +135,9 @@ class Sala extends Base {
     this.polvo = golpe('chispa', [.95, .70, .55], [.35, .22, .30], 60, r => { const a = r() * TAU, v = .3 + r() * .7; return { p: [Math.cos(a) * .13, -CADENA + .03, Math.sin(a) * .13], v: [Math.cos(a) * v, .3 + r() * .7, Math.sin(a) * v], t0: 0, vida: .35 + r() * .5, tam: .005 + r() * .009 }; }, { arr: 2.5, grav: [0, -2.2, 0], estira: .02 });
     this.anillo = new Anillo([2.2, 1.5, .6], { piso: true, tam: 1.0 }); this.anillo.position.y = -CADENA + .02; this.platos[0].add(this.anillo); this.aT = -99;
   }
-  get activa() { return true; }
+  // quieta, alcanza con la mitad de los cuadros
+  get activa() { return !!this.viaje || this.k < .97 || (this.tA ?? 0) < (this.hasta ?? 0); }
+  alLiviano() { [this.humo, this.motas].forEach(h => { h.visible = false; }); }
   alMedir() {
     const { M } = this, c = M.cam, z = this.zona() ?? { x: M.w / 2, y: M.h * .4, ancho: M.w, alto: M.h * .6 }, tg = Math.tan(c.fov * Math.PI / 360);
     // entra la balanza completa: 1,95 de ancho por 1,85 de alto
@@ -164,7 +166,7 @@ class Sala extends Base {
 export async function abrirSala(lienzo) {
   const v = await vivir(lienzo, M => new Sala(M), { inclina: true }), { M, E } = v;
   const manda = f => { if (M.reducido) { f(); return Promise.resolve(); } return new Promise(ok => { E.viaje = { t: v.t, f: () => { f(); ok(); } }; }); };
-  return {
+  const manejo = {
     alCortarse(f) { v.alCortarse(() => { const x = E.viaje; f(); x?.f(); }); },
     // dónde entra la balanza: centro (x, y), ancho y alto en píxeles
     zona(f) { E.zona = f; E.alMedir(); },
@@ -182,4 +184,8 @@ export async function abrirSala(lienzo) {
     luz(si) { E.claroM = si ? 1 : 0; },
     prueba: v,
   };
+  // cada orden despierta la escena por unos segundos
+  for (const [k, f] of Object.entries(manejo)) if (typeof f === 'function') manejo[k] = (...a) => { E.hasta = v.t + 3; return f(...a); };
+  if (M.liviano) E.alLiviano();
+  return manejo;
 }

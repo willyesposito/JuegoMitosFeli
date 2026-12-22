@@ -7,6 +7,8 @@ body { background: radial-gradient(ellipse at 50% 20%, #12616a, #0a2c3e 46%, #07
 .mictlan-camino { flex: 1; min-height: 220px; position: relative; touch-action: none; }
 #mictlan-svg { position: absolute; inset: 6px 0; width: 100%; height: calc(100% - 12px); }
 .con-lienzo #mictlan-svg { display: none; }
+#mictlan-svg { transition: opacity .4s; }
+#mictlan-svg.oscuro { opacity: .55; }
 #mictlan-svg .piso { fill: #1d5563; }
 #mictlan-svg .agua { fill: #177b8a; }
 #mictlan-svg .meta { fill: #f0a63c; }
@@ -20,6 +22,9 @@ body { background: radial-gradient(ellipse at 50% 20%, #12616a, #0a2c3e 46%, #07
 
 .mictlan-acciones { flex: none; display: grid; grid-template-columns: 48px 1fr 1fr; align-items: center; gap: 12px; padding: 8px 14px calc(16px + env(safe-area-inset-bottom)); }
 .mictlan-acciones .boton { min-height: 54px; padding: 8px 10px; }
+/* En el viento y en el río no hay turnos: ni esperar ni volver atrás */
+.mictlan-acciones.vivo { grid-template-columns: minmax(0, 280px); justify-content: center; }
+.mictlan-acciones.vivo > :not(#mictlan-olfatear) { display: none; }
 .mictlan-acciones [disabled] { opacity: .45; }
 
 .mictlan-placa { flex: none; margin: 0 14px calc(16px + env(safe-area-inset-bottom)); padding: 18px 20px 20px; display: flex; flex-direction: column; gap: 12px; text-align: center; animation: tema-llega .45s ease-out both; }
