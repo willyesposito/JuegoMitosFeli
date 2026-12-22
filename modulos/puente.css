@@ -1,0 +1,41 @@
+/* El Puente de Rama: solo lo propio del módulo. Lo demás está en tema.css.
+   El mar y las piedras los dibuja modulos/carta3d/puente.js; sin 3D queda el SVG. */
+
+:root { --luz: #ffb66e; --tinte: 34, 20, 52; }
+body { background: linear-gradient(180deg, #2b1a52 0%, #a14a48 16%, #17565f 30%, #0b3540 100%) fixed; overscroll-behavior: none; }
+
+.puente-mar { flex: 1; min-height: 200px; position: relative; touch-action: none; }
+#puente-svg { position: absolute; inset: 8px 0; width: 100%; height: calc(100% - 16px); }
+.con-lienzo #puente-svg { display: none; }
+#puente-svg .agua { fill: rgba(255, 216, 103, .10); stroke: rgba(255, 216, 103, .75); stroke-width: .03; }
+#puente-svg .escollo { fill: #4a5550; }
+#puente-svg .piedra { fill: #a88464; stroke: #a88464; stroke-width: .06; stroke-linejoin: round; }
+#puente-svg .mano { fill: #ffd98f; stroke: #ffd98f; stroke-width: .06; opacity: .85; }
+#puente-svg .mano.no { opacity: .4; }
+
+/* Las piedras que esperan en la costa */
+.puente-bandeja { flex: none; padding: 10px 12px calc(14px + env(safe-area-inset-bottom)); background: linear-gradient(180deg, transparent, rgba(var(--tinte), .82) 26%); }
+.puente-piedras { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 6px; min-height: 172px; }
+.puente-piedra { position: relative; display: grid; place-items: center; width: 82px; height: 82px; touch-action: none; border-radius: 14px; transition: opacity .25s, scale .2s; }
+.puente-piedra svg { width: 74px; height: 74px; overflow: visible; filter: drop-shadow(0 5px 5px rgba(0, 0, 0, .45)); transition: rotate .24s cubic-bezier(.3, 1.5, .5, 1); }
+.puente-piedra .canto { fill: #6f4d3a; }
+.puente-piedra .tapa { fill: var(--c, #b98d68); stroke: var(--c, #b98d68); stroke-width: .10; stroke-linejoin: round; }
+.puente-piedra .brillo { fill: none; stroke: #ffe3b4; stroke-width: .035; opacity: .8; }
+.puente-piedra.puesta { opacity: .16; pointer-events: none; }
+.puente-piedra.en-mano { opacity: .25; }
+.puente-acciones { display: grid; grid-template-columns: 48px 1fr auto; align-items: center; gap: 14px; margin-top: 8px; }
+.puente-acciones .boton { min-height: 48px; padding: 8px 16px; }
+.puente-acciones .progreso i { height: 10px; }
+
+.puente-placa { flex: none; margin: 0 14px calc(16px + env(safe-area-inset-bottom)); padding: 18px 20px 20px; display: flex; flex-direction: column; gap: 12px; text-align: center; animation: tema-llega .45s ease-out both; }
+.puente-placa h2 { font: 800 1.35rem/1.2 var(--inscripcion); color: var(--oro); text-wrap: balance; }
+.puente-placa .relato { font-size: 1.1875rem; line-height: 1.42; }
+.puente-dia { font: 800 1.0625rem/1.2 var(--voz); color: var(--luz); }
+
+@media (max-height: 700px) { .puente-piedra { width: 66px; height: 66px; } .puente-piedra svg { width: 58px; height: 58px; } .puente-piedras { min-height: 138px; gap: 4px; } }
+@media (min-width: 700px) { .puente-piedras { min-height: 96px; } }
+@media (max-height: 480px) and (orientation: landscape) {
+  .pantalla { max-width: none; }
+  .puente-mar { margin-right: 50%; }
+  .puente-bandeja, .puente-placa { position: absolute; right: 8px; top: 62px; width: 49%; margin: 0; }
+}
