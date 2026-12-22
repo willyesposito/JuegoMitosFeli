@@ -81,6 +81,33 @@ Catorce ilustraciones para rehacer. Pan, Esfinge y Eros tenían prohibidos o con
 
 Zeus, Orfeo, Medea y Midas se rehicieron de cero. Las otras siete conservan la carta actual y suman magia y escena (`estilo_visual_aprobado.md` §7, punto 6). Midas: las manos de oro son interpretación.
 
+### Sexta tanda, las 22 restantes con el mismo tono (pedida el 22/12/2026)
+
+| Personaje | Episodio elegido | Fuente |
+|---|---|---|
+| Poseidón | Levanta la tormenta contra la balsa de Ulises | Homero, Odisea 5.282-332 |
+| Loki | Su sombra muestra las formas que puede tomar | Edda en prosa, Gylfaginning (la yegua y el salmón). La sombra es interpretación |
+| Teseo | El Minotauro lo espera a la vuelta del pasillo | Ovidio, Metamorfosis 8.152-182 |
+| Freya | Su collar arde y su capa se vuelve halcón | Edda en prosa: el collar Brísing en Gylfaginning y el traje de halcón en el relato de Idun |
+| Aracne | Atenea mira su tejido y no encuentra ni un error | Ovidio, Metamorfosis 6.1-145 |
+| Cerbero | La Sibila le muestra la torta de miel | Virgilio, Eneida 6.417-425 |
+| Dafne | Apolo está por alcanzarla y ella ya es árbol | Ovidio, Metamorfosis 1.452-567 |
+| Deméter | El campo se congeló desde que le falta su hija | Himno homérico a Deméter 302-313 y 470-482 |
+| Dioniso | Los piratas que lo raptaron se vuelven delfines | Himno homérico a Dioniso 1-59 |
+| Heimdall | Ve llegar a los gigantes por el puente | Edda en prosa, Gylfaginning (Ragnarök) |
+| Hermes | Duerme a Argos, el gigante de cien ojos | Ovidio, Metamorfosis 1.668-721 |
+| Narciso | El reflejo le sonríe y Eco lo mira | Ovidio, Metamorfosis 3.339-510. Que el reflejo actúe solo es interpretación |
+| Pandora | Los males escapan y adentro queda la esperanza | Hesíodo, Trabajos y días 90-105 |
+| Ratatosk | Lleva insultos del águila al dragón | Edda en prosa, Gylfaginning (el fresno Yggdrasil) |
+| Sif | El pelo de oro vivo empieza a crecerle | Edda en prosa, la apuesta de Loki con los enanos |
+| Afrodita | Las Horas la reciben al nacer del mar | Himno homérico a Afrodita (6). La luz del mar es interpretación |
+| Atlas | El peso del cielo parte la roca | Hesíodo, Teogonía 517-520. Las manzanas de oro y la roca partida son interpretación |
+| Nike | Llega a la batalla y elige el bando de Zeus | Hesíodo, Teogonía 383-403. La corona es interpretación |
+| Las Valquirias | Bajan a elegir a los valientes | Edda en prosa, Gylfaginning (las valquirias) |
+| Fénix | Lleva el huevo de mirra al templo del Sol | Heródoto, Historias 2.73. Las llamas y el momento del amanecer son interpretación |
+| Iris | Abre la tormenta para salvar un barco | Apolonio de Rodas, Argonáuticas 4.753-841. Que el arcoíris abra la tormenta es interpretación |
+| Pegaso | De un golpe de casco hace nacer una fuente | Ovidio, Metamorfosis 5.254-263 |
+
 ## Fuentes y límites de la investigación
 
 - Frigg: *Gylfaginning*, capítulos de las diosas y conocimiento del destino: https://www.gutenberg.org/files/18947/18947-h/18947-h.htm y https://www.mythopedia.com/library/prose-edda-brodeur-1916/gylfaginning/ . Sustentan su posición y conocimiento; el vestido y borde tejido son diseño.
