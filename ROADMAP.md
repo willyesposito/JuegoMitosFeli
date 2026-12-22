@@ -92,7 +92,7 @@ Nada de acá se construye sin instrucción explícita.
 
 ## 4 bis. Minijuegos de las mitologías nuevas (publicados)
 
-Publicados el 22/12/2026 por pedido de Willy. Los tres se juegan enteros sin tener ninguna carta. Qué capítulo enciende cada tramo está en `AVENTURAS`, en `nucleo.js`: si el personaje todavía no está publicado, lo jugado queda guardado y el capítulo se enciende solo cuando llegue su carta. Falta medir la fluidez en un celular. Fuentes, interpretaciones y notas de suavizado: `Documentacion/contenido para mergear/minijuegos_nuevos_2026-12.md`. Lo común a los tres (progreso, hoja de cuento, arranque de la escena) está en `modulos/aventura.js`.
+Publicados el 22/12/2026 por pedido de Willy. Corregido el mismo día por Willy: se juegan recién al conseguir la carta, como el resto. Qué carta abre cada uno y qué capítulo enciende está en `AVENTURAS`, en `nucleo.js` (`aventuraAbierta`). Mientras las cartas de Rama y Mictlantecuhtli no estén publicadas, sus islas quedan en construcción y se abren solas al publicarlas. Falta medir la fluidez en un celular. Fuentes, interpretaciones y notas de suavizado: `Documentacion/contenido para mergear/minijuegos_nuevos_2026-12.md`. Lo común a los tres (progreso, hoja de cuento, arranque de la escena) está en `modulos/aventura.js`.
 
 ### La Balanza de Maat (egipcia) — `balanza.html`
 
@@ -107,7 +107,7 @@ Publicados el 22/12/2026 por pedido de Willy. Los tres se juegan enteros sin ten
 | 3 | `final` | Mira cómo quedó la balanza | Cómo sigue la historia y ¿Por qué? |
 | 4 | `cierre` | Termina los tres casos | «Los dos entierros» |
 
-* **Fuente de capítulos:** `balanza:<caso>`, 2 capítulos. `tehutinejt` enciende `cuarenta_y_dos` de Maat y `setna` enciende `juez_difuntos` de Osiris. `mentira` solo suma su propia historia.
+* **Fuente de capítulos:** `balanza:<caso>`, 2 capítulos. `tehutinejt` enciende `cuarenta_y_dos` de Maat y `setna` enciende `juez_difuntos` de Osiris. `mentira` solo suma su propia historia. `tehutinejt` y `mentira` se abren con la carta de Maat; `setna`, con la de Osiris.
 * **Excepciones:** al errar, la frase vuelve más tarde y se dice qué parte releer. En Difícil no se puede releer hasta errar.
 
 ### El Puente de Rama (hindú) — `puente.html`
@@ -122,13 +122,13 @@ Publicados el 22/12/2026 por pedido de Willy. Los tres se juegan enteros sin ten
 | 2 | `piedras`, `escollos` | Gira y arrastra las piedras hasta tapar el agua | El tramo queda firme |
 | 3 | `final` | Completa los cinco días | Vuelo sobre el puente, historia y ¿Por qué? |
 
-* **Fuente de capítulos:** `puente:final`, 1 capítulo: `puente` de Rama.
+* **Fuente de capítulos:** `puente:final`, 1 capítulo: `puente` de Rama. Se abre con la carta de Rama.
 * **Excepciones:** se puede sacar y probar sin límite. Hanuman siempre puede traer una piedra a su lugar. En Fácil la primera viene puesta; en Difícil sobra una.
 
 ### El Viaje al Mictlán (azteca) — `mictlan.html`
 
 * **Objetivo:** pensar por adelantado, moviendo al perro bermejo que guía a quien viaja.
-* **Disparador:** isla en la portada (`mictlan.html`).
+* **Disparador:** isla en la portada (`mictlan.html`), o el capítulo velado en la carta.
 * **Secuencia:**
 
 | Paso | Sistema/Dato | Acción de la jugadora | Capítulo o resultado |
@@ -137,7 +137,7 @@ Publicados el 22/12/2026 por pedido de Willy. Los tres se juegan enteros sin ten
 | 2 | `modulos/mictlan-reglas.js` | Avanza o espera, por turnos y sin reloj | Llegan los dos a la puerta |
 | 3 | `final` | Completa las cinco etapas | Llegada ante Mictlantecuhtli y ¿Por qué? |
 
-* **Fuente de capítulos:** sin prefijo propio. Terminar el viaje descubre a Mictlantecuhtli, cuyo capítulo base cuenta ese mismo camino.
+* **Fuente de capítulos:** `mictlan:final`, 1 capítulo: `guardian` de Mictlantecuhtli. Se abre con la carta de Mictlantecuhtli.
 * **Excepciones:** si algo los alcanza, se vuelve un solo paso. "Olfatear" muestra el próximo paso bueno. En Fácil hay un tablero por etapa; en Difícil no se marca el peligro del turno siguiente.
 
 ## 5. Checklist antes de publicar algo en vivo

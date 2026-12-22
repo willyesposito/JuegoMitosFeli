@@ -288,7 +288,7 @@ async function iniciar() {
     guia("No pude cargar el puente. Probá de nuevo con conexión.");
     return;
   }
-  await prepararAventura();
+  if (!await prepararAventura("puente")) return;
   addEventListener("pointermove", moverMano);
   addEventListener("pointerup", soltarMano);
   addEventListener("pointercancel", soltarMano);

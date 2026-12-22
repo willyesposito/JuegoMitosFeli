@@ -536,14 +536,24 @@ function reconciliarVinculos() {
 }
 
 /* ---------- Aventuras: los minijuegos de las mitologías nuevas ----------
-   `premios`: qué capítulo enciende cada tramo completo. Se cobran al terminar el
-   tramo y también al abrir cualquier módulo: si el personaje todavía no está
-   publicado, lo jugado queda guardado y el capítulo se enciende cuando llegue. */
+   `cartas`: qué carta hay que tener para jugar cada caso; con una sola se abre el
+   juego entero. `premios`: qué capítulo enciende cada tramo completo. Se cobran al
+   terminar el tramo y también al abrir cualquier módulo. Ningún juego regala la
+   carta: si falta, lo jugado queda guardado y el capítulo se enciende al tenerla. */
 const AVENTURAS = {
-  balanza: { nombre: "La Balanza de Maat", premios: { tehutinejt: ["maat", "cuarenta_y_dos"], setna: ["osiris", "juez_difuntos"] } },
-  puente: { nombre: "El Puente de Rama", premios: { final: ["rama", "puente"] } },
-  mictlan: { nombre: "El Viaje al Mictlán", premios: { final: ["mictlantecuhtli", "base"] } }
+  balanza: { nombre: "La Balanza de Maat", cartas: { tehutinejt: "maat", setna: "osiris", mentira: "maat" }, premios: { tehutinejt: ["maat", "cuarenta_y_dos"], setna: ["osiris", "juez_difuntos"] } },
+  puente: { nombre: "El Puente de Rama", cartas: "rama", premios: { final: ["rama", "puente"] } },
+  mictlan: { nombre: "El Viaje al Mictlán", cartas: "mictlantecuhtli", premios: { final: ["mictlantecuhtli", "guardian"] } }
 };
+
+/* Sin `caso`, dice si hay algo para jugar en ese juego. */
+function cartasDeAventura(id, caso) {
+  const { cartas } = AVENTURAS[id];
+  return typeof cartas === "string" ? [cartas] : caso ? [cartas[caso]] : Object.values(cartas);
+}
+const aventuraAbierta = (id, caso) => cartasDeAventura(id, caso).some(estaDesbloqueada);
+// ninguna de sus cartas está publicada: todavía no hay manera de abrirlo
+const aventuraEnConstruccion = id => !cartasDeAventura(id).some(porId);
 
 function cobrarAventuras() {
   const nuevos = [];
@@ -551,9 +561,9 @@ function cobrarAventuras() {
     for (const [tramo, [personajeId, capituloId]] of Object.entries(premios)) {
       if (!estado[id]?.completos?.includes(tramo)) continue;
       const personaje = porId(personajeId);
-      const capitulo = personaje && capitulosDe(personaje).find(c => c.id === capituloId);
+      if (!personaje || !estaDesbloqueada(personajeId)) continue;
+      const capitulo = capitulosDe(personaje).find(c => c.id === capituloId);
       if (!capitulo || capitulo.estado !== "publicado" || capitulosEncendidosDe(personajeId).includes(capituloId)) continue;
-      desbloquear(personajeId);
       encenderCapitulo(personajeId, capituloId);
       nuevos.push({ personaje, capitulo });
     }

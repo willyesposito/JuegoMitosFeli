@@ -9688,7 +9688,7 @@
         "titulo": "El guardián de los huesos",
         "texto": "En las reservas de Mictlantecuhtli había algo que los otros dioses necesitaban: los restos de las generaciones anteriores. Cuando quisieron crear personas, mandaron a Xólotl a pedirlos. El señor del mundo de abajo lo recibió y conversaron, y el mensajero salió con un hueso enorme. Pero Xólotl no se quedó tranquilo: sospechó que podía haber una trampa y echó a correr. El señor de los muertos lo siguió. En la carrera el hueso se cayó y se partió. Aun así los pedazos llegaron arriba, y de ellos nacieron las primeras personas de esta edad.",
         "porque": "El mito muestra un mundo circular: lo que termina abajo sirve para que algo empiece arriba. El señor de los muertos cuida la materia de la vida siguiente.",
-        "fuente": "vinculo:xolotl",
+        "fuente": "mictlan:final",
         "estado": "borrador"
       }
     ],
