@@ -1,0 +1,274 @@
+# La Encrucijada y Las Reliquias: catálogo en borrador (diciembre 2026)
+
+31 capítulos nuevos: 17 de La Encrucijada (13 decisiones) y 14 de Las Reliquias (14 objetos).
+Los textos completos viven en `data/encrucijadas.json` y `data/reliquias.json`, todos con `"estado": "borrador"`.
+Acá está de dónde sale cada uno, qué se suavizó y qué dudas quedan.
+
+## Por qué los capítulos no están en `personajes.json`
+
+Una historia cuenta como completa solo cuando todos sus capítulos están publicados. Si estos entraran ahora como borrador,
+las cartas ya completadas perderían el sello. Se vuelcan recién al publicar, con `python3 herramientas/volcar_ola3.py`.
+
+## Lo que falta antes de publicar
+
+- Versión densa de los 31 capítulos para la partida Difícil (`data/capitulos_dificil.json`).
+- La Colección muestra cada capítulo en un solo párrafo; estos vienen en tres. Al volcarlos hay que sumar `white-space: pre-line` al texto del capítulo.
+- Una pregunta de lectura por capítulo (`data/preguntas_lectura.json`).
+- Decisión de Willy: al sumar capítulos, las cartas que ya estaban completas vuelven a quedar con historia por descubrir.
+- Decisión de Willy: la regla decía que los personajes normales no dependen de la Ola 3, y Ariadna y Fenrir son dueños de una reliquia.
+
+## La Encrucijada
+
+### El camino de los bandidos (`camino_bandidos`)
+
+**Teseo, «El camino que nadie quería»**
+
+- Fuente: Plutarco, Vida de Teseo 6-11
+- Enlace: https://www.gutenberg.org/ebooks/674
+- Nota de suavizado: Los bandidos mueren en Plutarco, con detalle del método. Acá solo se dice que los venció «con la misma trampa que usaban».
+- Dudas: La edad de dieciséis viene de Pausanias 1.27.8, no de Plutarco. No se volvió a abrir esa fuente en esta sesión.
+
+### Los dos caminos (`dos_caminos`)
+
+**Heracles, «Heracles en la encrucijada»**
+
+- Fuente: Jenofonte, Recuerdos de Sócrates 2.1.21-34 (relato de Pródico de Ceos)
+- Enlace: https://www.gutenberg.org/ebooks/1177
+- Nota de suavizado: Se omiten las referencias al placer sexual en el discurso de la primera mujer.
+- Dudas: En griego el apodo de la primera es Kakía, «vicio» o «maldad». Se puso «Pereza», que es lo que ofrece y se entiende mejor. La frase de cierre no está en Jenofonte, que deja la elección implícita.
+
+### El canto que hace olvidar (`sirenas`)
+
+**Odiseo, «Atado al mástil»**
+
+- Fuente: Homero, Odisea 12.39-54 y 12.158-200
+- Enlace: https://www.gutenberg.org/ebooks/1727
+- Nota de suavizado: Se omiten los huesos de la isla.
+
+**Orfeo, «La canción que ganó»**
+
+- Fuente: Apolonio de Rodas, Argonáuticas 4.891-919
+- Enlace: https://www.gutenberg.org/ebooks/830
+- Nota de suavizado: Se omite que las sirenas consumían a los marineros.
+
+### Un segundo antes de la pelea (`frenar_pelea`)
+
+**Atenea, «La mano en el pelo»**
+
+- Fuente: Homero, Ilíada 1.188-222
+- Enlace: https://www.gutenberg.org/ebooks/2199
+- Nota de suavizado: El motivo de la pelea es Briseida, una cautiva. Acá se dice «lo que era suyo», sin explicarlo.
+- Dudas: La omisión de Briseida suaviza un punto duro (una mujer tratada como premio). Si se quiere contar, va en otro capítulo y con cuidado.
+
+### El secreto de las tres hermanas (`ojo_compartido`)
+
+**Perseo, «El ojo de las tres hermanas»**
+
+- Fuente: Apolodoro, Biblioteca 2.4.2
+- Enlace: https://cts.perseids.org/read/greekLit/tlg0548/tlg001/perseus-eng2/2.4.2-2.4.8
+- Nota de suavizado: Ninguno.
+- Dudas: La espera del instante justo es una lectura de la escena: Apolodoro solo dice que Perseo tomó el ojo y el diente. La palabra kairós es comentario, no viene del texto.
+
+### No soltar (`sostener`)
+
+**Thor, «La pesca de la serpiente»**
+
+- Fuente: Snorri, Edda prosaica, Gylfaginning 48; piedra rúnica de Altuna (Suecia, U 1161)
+- Enlace: https://www.gutenberg.org/ebooks/18947
+- Nota de suavizado: Se omite el veneno y el golpe final a Hymir.
+- Dudas: Snorri menciona otra versión en la que Thor sí vence a la serpiente ahí, y dice que no la cree. La piedra de Altuna es dato conocido, no se consultó en esta sesión.
+
+**Heracles, «El día que sostuvo el cielo»**
+
+- Fuente: Apolodoro, Biblioteca 2.5.11; metopa del templo de Zeus en Olimpia
+- Enlace: https://fgh.perseids.org/read/greekLit/tlg0548/tlg001/perseus-eng2/2.5.1-2.5.12
+- Nota de suavizado: Ninguno.
+- Dudas: El consejo de no ir él mismo se lo da Prometeo. La carta de Atlas ya cuenta el episodio desde su lado: revisar que no se repitan.
+
+### El constructor que pidió el sol (`muralla`)
+
+**Loki, «La noche que faltó un caballo»**
+
+- Fuente: Snorri, Edda prosaica, Gylfaginning 42
+- Enlace: https://www.gutenberg.org/ebooks/18947
+- Nota de suavizado: Se omiten la muerte del constructor a manos de Thor, la amenaza a Loki y el modo en que nace Sleipnir (se dice solo que volvió con un potrillo).
+- Dudas: Que Loki sea la yegua es explícito en Snorri. Que Loki es la madre se deja sin aclarar.
+
+### El duelo de preguntas (`duelo_preguntas`)
+
+**Odín, «La pregunta que nadie podía contestar»**
+
+- Fuente: Edda poética, Vafþrúðnismál
+- Enlace: https://www.gutenberg.org/ebooks/73533
+- Nota de suavizado: En el poema el que pierde paga con la cabeza, y la pregunta es qué le dijo Odín a Balder en la pira. Se omiten las dos cosas.
+- Dudas: En las traducciones consultadas el nombre falso es Gagnráth. Se adaptó a Gagnrád.
+
+### El rey que quería hacer trampa (`balanza`)
+
+**Zeus, «La balanza de oro»**
+
+- Fuente: Homero, Ilíada 22.166-213
+- Enlace: https://www.gutenberg.org/ebooks/2199
+- Nota de suavizado: Se dice que bajó el plato de Héctor, sin contar su muerte.
+- Dudas: Los griegos discutían si Zeus puede o no cambiar el destino: el texto deja que podría y elige no hacerlo.
+
+### Salvar a uno del otro lado (`salvar_rival`)
+
+**Poseidón, «El enemigo que valía la pena»**
+
+- Fuente: Homero, Ilíada 20.288-352
+- Enlace: https://www.gutenberg.org/ebooks/2199
+- Nota de suavizado: Ninguno.
+- Dudas: Poseidón también da otra razón: Eneas estaba destinado a sobrevivir y reinar. Está apenas aludida en el porqué.
+
+### Intrusos en la casa (`intrusos`)
+
+**Hades, «La silla del olvido»**
+
+- Fuente: Apolodoro, Epítome 1.23-24 y Biblioteca 2.5.12
+- Enlace: https://fgh.perseids.org/read/greekLit/tlg0548/tlg002/perseus-eng2/1.21-1.24
+- Nota de suavizado: Se omiten las serpientes que los sujetan y el rapto previo de Helena.
+- Dudas: Que olvidaran a qué habían venido es una lectura del nombre de la silla.
+
+**Penélope, «Los regalos de los pretendientes»**
+
+- Fuente: Homero, Odisea 18.250-303
+- Enlace: https://www.gutenberg.org/ebooks/1727
+- Nota de suavizado: Ninguno.
+- Dudas: «Más de cien» sale de Odisea 16.245-253 (ciento ocho). Homero no aclara si Penélope lo planeó o si la inspiró Atenea.
+
+### Una vida larga o un nombre eterno (`dos_destinos`)
+
+**Aquiles, «Los dos futuros de Aquiles»**
+
+- Fuente: Homero, Ilíada 9.400-416 y 18.88-116
+- Enlace: https://www.gutenberg.org/ebooks/2199
+- Nota de suavizado: La muerte de Patroclo se dice como «perdió a su mejor amigo».
+- Dudas: El tema es la muerte de un héroe joven. Es el más pesado de los trece: conviene que Willy lo lea antes de publicar.
+
+### El ejército que salió de la tierra (`ejercito_brota`)
+
+**Jasón, «Una piedra contra un ejército»**
+
+- Fuente: Apolonio de Rodas, Argonáuticas 3.1354-1398
+- Enlace: https://www.gutenberg.org/ebooks/830
+- Nota de suavizado: Se omite la pelea cuerpo a cuerpo de Jasón al final.
+
+**Medea, «El plan de la noche anterior»**
+
+- Fuente: Apolonio de Rodas, Argonáuticas 3.1026-1062
+- Enlace: https://www.gutenberg.org/ebooks/830
+- Nota de suavizado: Ninguno.
+- Dudas: Solo aparece la parte de Medea que ya está aprobada: la mente táctica.
+
+## Las Reliquias
+
+### Mjölnir, de Thor (`mjolnir`)
+
+- Se gana con: `ordena:mjolnir`
+- Fuente: Snorri, Edda prosaica, Skáldskaparmál 35 (43 en algunas ediciones)
+- Enlace: https://www.gutenberg.org/ebooks/18947
+- Nota de suavizado: Se omite la sangre en los ojos de Brokk y el castigo a Loki.
+- Dudas: El original no dice que la mosca sea Loki, lo sugiere. El texto lo cuenta como «se dice».
+
+### Gungnir, de Odín (`gungnir`)
+
+- Se gana con: `ordena:pozo_mimir`
+- Fuente: Snorri, Edda prosaica, Skáldskaparmál 35; Edda poética, Sigrdrífumál 15-17
+- Enlace: https://www.gutenberg.org/ebooks/18947
+- Nota de suavizado: Se omite el uso de la lanza en la guerra y en los sacrificios.
+- Dudas: Las runas de la lista están confirmadas en la traducción de Bellows (https://www.gutenberg.org/ebooks/73533), abreviadas. La idea de que hay que estar seguro antes de lanzarla es comentario, no fuente.
+
+### El hilo de Ariadna, de Ariadna (`hilo_ariadna`)
+
+- Se gana con: `ordena:laberinto`
+- Fuente: Apolodoro, Epítome 1.8-9; Plutarco, Vida de Teseo 19
+- Enlace: https://www.gutenberg.org/ebooks/674
+- Nota de suavizado: Se omite lo que pasa adentro del laberinto.
+- Dudas: Que Ariadna consultó a Dédalo está en Apolodoro. Que se hizo la pregunta sola es interpretación. El origen de «clue» es etimología conocida.
+
+### El tridente, de Poseidón (`tridente`)
+
+- Se gana con: `ordena:atenas_olivo`
+- Fuente: Apolodoro, Biblioteca 1.2.1; Pausanias, Descripción de Grecia 1.26.5
+- Enlace: https://cts.perseids.org/read/greekLit/tlg0525/tlg001/perseus-eng2/1.26.5-1.27.7
+- Nota de suavizado: Ninguno.
+- Dudas: «Más de quinientos años» es la distancia entre el Erecteion (fines del siglo V a. C.) y Pausanias (siglo II d. C.). El agujero del techo es dato arqueológico del pórtico norte, no se consultó en esta sesión.
+
+### El rayo, de Zeus (`rayo`)
+
+- Se gana con: `ordena:titanomaquia`
+- Fuente: Hesíodo, Teogonía 139-146, 501-506 y 617-663; Apolodoro, Biblioteca 1.2.1
+- Enlace: https://www.gutenberg.org/ebooks/348
+- Nota de suavizado: Se omite que Zeus mata a la guardiana para liberarlos (Apolodoro).
+- Dudas: Hesíodo cuenta por separado la liberación de los Cíclopes y la de los gigantes de cien brazos. El consejo de Gea aparece en las dos historias mezclado: Apolodoro la une con los Cíclopes.
+
+### Las sandalias aladas, de Hermes (`sandalias`)
+
+- Se gana con: `ordena:robo_ganado`
+- Fuente: Himno homérico a Hermes 68-86 y 219-226; Homero, Odisea 5.44-46
+- Enlace: https://www.gutenberg.org/ebooks/348
+- Nota de suavizado: Se omite el sacrificio de dos vacas.
+- Dudas: En Homero las sandalias son de oro y lo llevan con el viento, pero no dice que tengan alas: las alas aparecen en el arte y en textos posteriores.
+
+### La égida, de Atenea (`egida`)
+
+- Se gana con: `ordena:areopago`
+- Fuente: Homero, Ilíada 2.446-454, 5.733-742 y 18.203-204; Heródoto, Historias 4.189
+- Enlace: https://www.gutenberg.org/ebooks/2199
+- Nota de suavizado: Se suaviza el efecto de la égida: en Homero infunde terror en plena matanza.
+- Dudas: La relación entre «aigís» y «aix» es la que propone Heródoto; los lingüistas la discuten. El préstamo a Aquiles está en Ilíada 18.
+
+### El arco de Odiseo, de Odiseo (`arco_odiseo`)
+
+- Se gana con: `mapa:odisea`
+- Fuente: Homero, Odisea 21.11-41 y 21.393-423
+- Enlace: https://www.gutenberg.org/ebooks/1727
+- Nota de suavizado: Se corta antes de la matanza de los pretendientes.
+
+### El vellocino de oro, de Jasón (`vellocino`)
+
+- Se gana con: `mapa:argonautas`
+- Fuente: Apolonio de Rodas, Argonáuticas 4.123-189; Estrabón, Geografía 11.2.19
+- Enlace: https://www.gutenberg.org/ebooks/830
+- Nota de suavizado: Ninguno.
+- Dudas: La explicación de Estrabón es una hipótesis antigua. Todavía se discute.
+
+### El escudo espejo, de Perseo (`escudo_espejo`)
+
+- Se gana con: `cielo:perseo`
+- Fuente: Apolodoro, Biblioteca 2.4.2-3
+- Enlace: https://cts.perseids.org/read/greekLit/tlg0548/tlg001/perseus-eng2/2.4.2-2.4.8
+- Nota de suavizado: No se dice que Medusa muere ni cómo.
+- Dudas: Apolodoro dice «un escudo de bronce», sin aclarar de quién era. En Ovidio también es el de Perseo.
+
+### La lira de Orfeo, de Orfeo (`lira`)
+
+- Se gana con: `ordena:inframundo`
+- Fuente: Eratóstenes, Catasterismos 24; Higino, Astronomía 2.7
+- Enlace: https://ogcma.byu.edu/OrpheusEurydiceANCIENT_Hyginus.htm
+- Nota de suavizado: La muerte de Orfeo se dice como «ya no estuvo».
+- Dudas: El número de nueve cuerdas viene de Eratóstenes, que no se abrió en esta sesión (sí Higino). Que las musas se lo piden a Zeus: Higino dice que lo hacen ellas, por voluntad de Apolo y Júpiter. La foto de 1850 (Harvard) es dato conocido.
+
+### El casco de Hades, de Hades (`casco`)
+
+- Se gana con: `ordena:orfeo`
+- Fuente: Apolodoro, Biblioteca 1.2.1, 1.6.2 y 2.4.2-3; Homero, Ilíada 5.844-845
+- Enlace: https://cts.perseids.org/read/greekLit/tlg0548/tlg001/perseus-eng2/1.2.1-1.5.2
+- Nota de suavizado: Ninguno.
+- Dudas: Que Hades lo prestara a propósito no está dicho en las fuentes: solo se cuenta quiénes lo usaron. Al de Perseo lo guardaban las ninfas.
+
+### Gleipnir, de Fenrir (`gleipnir`)
+
+- Se gana con: `ordena:fenrir_paradoja`
+- Fuente: Snorri, Edda prosaica, Gylfaginning 34
+- Enlace: https://www.gutenberg.org/ebooks/18947
+- Nota de suavizado: Se omite la mordida a Tyr y la espada en la boca del lobo.
+- Dudas: Los comentaristas llaman nervios o tendones a lo del oso, según la traducción.
+
+### La piel del león, de Heracles (`piel_leon`)
+
+- Se gana con: `cielo:leo`
+- Fuente: Teócrito, Idilio 25.256-281; Apolodoro, Biblioteca 2.5.1
+- Enlace: https://www.gutenberg.org/ebooks/4775
+- Nota de suavizado: Se dice «vencido» y se omite la escena de la lucha.

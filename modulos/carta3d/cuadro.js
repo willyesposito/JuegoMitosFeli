@@ -29,7 +29,9 @@ void main(){
   vec3 per=texture2D(tArte,k).rgb;float bo=al-min(texture2D(tCapas,k+vec2(.012,.004)).r,texture2D(tCapas,k+vec2(-.012,.004)).r);per+=uLuz2*max(bo,0.)*uRayos*.9;c=mix(c,per,al);
   // la pintura: sube desde lo que asoma detrás de las escenas hasta el rostro, con un filo encendido
   float f=mix(-.35,1.35,pow(uCol,.6))-campo(a);float vivo=smoothstep(0.,.10,f);float l=dot(c,vec3(.3,.59,.11));vec3 viejo=pow(l,.85)*vec3(.62,.52,.44)*.88+vec3(.018,.012,.020);
-  c=mix(viejo,c,vivo);c+=(uLuz2*.5+vec3(.9,.55,.2))*(exp(-abs(f)*34.)*1.5+exp(-max(f,0.)*9.)*step(0.,f)*.30)*uFilo*(.4+l)*step(.001,uCol)*step(uCol,.999);
+  c=mix(viejo,c,vivo);
+  // el filo es fino y de oro: acompaña a la pintura sin tapar la cara
+  c+=(uLuz2*.20+vec3(1.15,.62,.20))*(exp(-abs(f)*80.)*.80+exp(-max(f,0.)*20.)*step(0.,f)*.12)*uFilo*(.35+.5*l)*step(.001,uCol)*step(uCol,.999);
   gl_FragColor=vec4((c+uBrillo*uLuz2*.4)*uK,1.);}
 `;
 

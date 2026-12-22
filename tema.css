@@ -1,0 +1,228 @@
+/* Mundo de Mitos — tema.css: el lenguaje visual de TODAS las pantallas.
+   Se carga primero en cada HTML. Acá viven los colores, las letras y las piezas
+   comunes (botones, barra de arriba, ventanas, hojas, fichas, avisos); el CSS de
+   cada módulo solo agrega lo propio. Guía de uso: Documentacion/lenguaje_visual.md */
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+@font-face { font-family: "Cinzel"; src: url("fonts/cinzel-700.woff2") format("woff2"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "Cinzel"; src: url("fonts/cinzel-800.woff2") format("woff2"); font-weight: 800; font-display: swap; }
+@font-face { font-family: "Alegreya"; src: url("fonts/alegreya-400.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Alegreya"; src: url("fonts/alegreya-400-italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Alegreya"; src: url("fonts/alegreya-700.woff2") format("woff2"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "Alegreya Sans"; src: url("fonts/alegreya-sans-500.woff2") format("woff2"); font-weight: 500; font-display: swap; }
+@font-face { font-family: "Alegreya Sans"; src: url("fonts/alegreya-sans-800.woff2") format("woff2"); font-weight: 800; font-display: swap; }
+
+:root {
+  /* noche: del fondo más hondo al panel más claro */
+  --noche-0: #0b0720;
+  --noche-1: #140d33;
+  --noche-2: #231a55;
+  --noche-3: #3a2d7a;
+  /* metal */
+  --oro: #ffd867;
+  --oro-claro: #ffecb3;
+  --oro-hondo: #a9701f;
+  --tinta-oro: #38200a;
+  /* texto */
+  --marfil: #fbf6ea;
+  --marfil-suave: #d9d0ee;
+  /* estados: un acierto es laurel, un error es arcilla (nunca rojo de alarma) */
+  --laurel: #8fe0a8;
+  --arcilla: #ff9e7a;
+  /* la luz del lugar: cada pantalla la cambia y todo lo demás la sigue */
+  --luz: #ffd867;
+  --tinte: 20, 13, 51;
+
+  --inscripcion: "Cinzel", serif;
+  --lectura: "Alegreya", Georgia, serif;
+  --voz: "Alegreya Sans", "Segoe UI", system-ui, sans-serif;
+
+  --metal: linear-gradient(180deg, #fff3c9 0%, #f6d47a 16%, #dda945 50%, #b97c25 82%, #e8bd62 100%);
+  --metal-canto: linear-gradient(145deg, #ffedb0, #b27a28 32%, #ffe08a 52%, #8f5d1a 74%, #f3cd72);
+  --greca: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='12' viewBox='0 0 20 12'%3E%3Cpath d='M0 11h17V1H5v6.500h7.5V4.5H9' fill='none' stroke='%23000' stroke-width='1.5'/%3E%3Cpath d='M16 11h4' stroke='%23000' stroke-width='1.5'/%3E%3C/svg%3E");
+}
+
+html { height: 100%; -webkit-text-size-adjust: 100%; background: var(--noche-0); }
+body { min-height: 100%; background: var(--noche-0); color: var(--marfil); font: 500 1.125rem/1.35 var(--voz); font-variant-numeric: lining-nums; -webkit-tap-highlight-color: transparent; }
+::selection { background: var(--oro); color: var(--tinta-oro); }
+button, input { font: inherit; color: inherit; }
+button { cursor: pointer; background: none; border: 0; }
+a { color: var(--oro); }
+.oculto { display: none !important; }
+:focus-visible { outline: 3px solid var(--oro-claro); outline-offset: 3px; }
+
+/* De una pantalla a otra se funde en la noche, sin cortes blancos */
+@view-transition { navigation: auto; }
+::view-transition-old(root) { animation: tema-apaga .16s ease-in both; }
+::view-transition-new(root) { animation: tema-prende .34s ease-out .1s both; }
+@keyframes tema-apaga { to { opacity: 0; } }
+@keyframes tema-prende { from { opacity: 0; } }
+
+/* ---------- Íconos: grabado en dos tonos, toman el color del texto ---------- */
+.icono-ui { width: 1.3em; height: 1.3em; flex: none; vertical-align: -.3em; }
+.icono-ui .m { fill: currentColor; fill-opacity: .26; stroke: none; }
+.icono-ui .l { fill: currentColor; stroke: none; }
+.icono-ui--inline { width: 1.15em; height: 1.15em; margin-right: .25em; vertical-align: -.22em; }
+
+/* ---------- La pantalla de un módulo ---------- */
+.pantalla { position: relative; z-index: 1; display: flex; flex-direction: column; width: 100%; max-width: 640px; height: 100dvh; margin: 0 auto; }
+.lienzo, .lamina { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 0; }
+.lamina { object-fit: cover; }
+.lienzo { opacity: 0; transition: opacity .7s; }
+.con-lienzo .lienzo { opacity: 1; }
+
+/* ---------- Barra de arriba ---------- */
+.barra { position: relative; z-index: 3; flex: none; display: grid; grid-template-columns: 48px minmax(0, 1fr) minmax(48px, auto); align-items: center; gap: 10px; padding: calc(12px + env(safe-area-inset-top)) 14px 6px; }
+.barra-titulo { text-align: center; font: 800 clamp(1.18rem, 5.4vw, 1.6rem)/1.12 var(--inscripcion); color: var(--oro); letter-spacing: .3px; text-shadow: 0 1px 2px var(--noche-0), 0 0 18px rgba(var(--tinte), .95), 0 0 6px var(--noche-0); text-wrap: balance; }
+.barra-cuenta { justify-self: end; display: inline-flex; align-items: center; gap: 6px; font: 800 1.0625rem/1 var(--voz); color: var(--marfil); font-variant-numeric: lining-nums tabular-nums; white-space: nowrap; text-shadow: 0 1px 2px var(--noche-0), 0 0 10px var(--noche-0); }
+.barra-cuenta .icono-ui { color: var(--luz); }
+
+/* La voz del juego: qué hacer ahora. Una sola línea o dos, siempre en el mismo lugar */
+.guia { position: relative; z-index: 2; flex: none; min-height: 1.4em; padding: 2px 20px 8px; text-align: center; font: 500 1.1875rem/1.3 var(--voz); color: var(--marfil); text-shadow: 0 1px 2px var(--noche-0), 0 0 12px var(--noche-0), 0 0 4px var(--noche-0); text-wrap: balance; }
+
+/* ---------- Moneda: todo botón redondo (volver, opciones, reiniciar, cerrar) ---------- */
+.moneda {
+  position: relative; display: inline-grid; place-items: center; width: 48px; height: 48px; flex: none; border-radius: 50%; color: var(--oro-claro); text-decoration: none;
+  background: radial-gradient(circle at 50% 28%, rgba(255, 236, 179, .22), transparent 58%) padding-box, linear-gradient(180deg, var(--noche-2), var(--noche-1)) padding-box, var(--metal-canto) border-box;
+  border: 2.5px solid transparent; box-shadow: 0 3px 10px rgba(0, 0, 0, .5), inset 0 0 0 2px rgba(11, 7, 32, .55); transition: scale .14s, filter .2s;
+}
+.moneda .icono-ui { width: 24px; height: 24px; }
+.moneda:active { scale: .92; filter: brightness(1.25); }
+.moneda--letra { font: 800 1.2rem/1 var(--inscripcion); }
+
+/* ---------- Botones ----------
+   .boton            placa de noche con canto de oro (acción secundaria)
+   .boton--oro       tablilla de bronce dorado con asas, como las inscripciones
+                     antiguas: es LA acción de la pantalla, una sola por vez
+   .boton--llano     solo texto, para lo que casi no se usa                    */
+.boton {
+  position: relative; display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 52px; padding: 10px 22px; border: 1.5px solid transparent; border-radius: 12px; corner-shape: scoop;
+  background: linear-gradient(180deg, #33276eF2, #191041F5) padding-box, var(--metal-canto) border-box; color: var(--oro-claro); font: 800 1.125rem/1.2 var(--voz); text-align: center; text-decoration: none;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, .4), inset 0 1px 0 rgba(255, 255, 255, .14); transition: scale .14s, filter .2s; isolation: isolate;
+}
+.boton .icono-ui { width: 24px; height: 24px; }
+.boton:active { scale: .97; filter: brightness(1.2); }
+.boton:disabled { opacity: .5; filter: saturate(.4); cursor: default; }
+.boton--oro {
+  margin: 0 13px; border: 0; border-radius: 3px; corner-shape: round; padding: 12px 24px; background: var(--metal); color: var(--tinta-oro); font: 800 1.1rem/1.2 var(--inscripcion); letter-spacing: .3px; text-shadow: 0 1px 0 rgba(255, 246, 214, .65);
+  box-shadow: 0 5px 16px rgba(0, 0, 0, .45), 0 0 26px rgba(255, 200, 90, .22), inset 0 0 0 3px rgba(255, 240, 190, .28), inset 0 0 0 4px rgba(94, 56, 12, .55);
+}
+.boton--oro::before, .boton--oro::after { content: ""; position: absolute; z-index: -1; top: 4px; bottom: 4px; width: 14px; background: var(--metal); clip-path: polygon(0 0, 100% 32%, 100% 68%, 0 100%); }
+.boton--oro::before { left: -13px; }
+.boton--oro::after { right: -13px; rotate: 180deg; }
+.boton--llano { min-height: 48px; background: none; box-shadow: none; border-color: transparent; color: var(--marfil-suave); text-decoration: underline; text-decoration-color: rgba(255, 216, 103, .5); text-underline-offset: 5px; }
+.boton--peligro { color: #ffd2bf; background: linear-gradient(180deg, #5b2433F2, #2c0f1eF5) padding-box, linear-gradient(145deg, #ffb595, #8f3d2a 45%, #ffa27d) border-box; }
+.boton--ancho { width: 100%; }
+.boton--oro.boton--ancho { width: calc(100% - 26px); }
+.botones { display: flex; flex-direction: column; align-items: stretch; gap: 12px; }
+
+/* ---------- Placa: superficie para leer o agrupar ---------- */
+.placa {
+  position: relative; border: 1.5px solid transparent; border-radius: 16px; corner-shape: scoop; padding: 18px;
+  background: linear-gradient(170deg, rgba(43, 32, 101, .95), rgba(var(--tinte), .97) 65%) padding-box, var(--metal-canto) border-box;
+  box-shadow: 0 10px 34px rgba(0, 0, 0, .5), inset 0 0 0 4px rgba(11, 7, 32, .32), inset 0 0 0 5px rgba(255, 216, 103, .20);
+}
+
+/* Greca: la guarda griega, como corte entre el título y lo que sigue */
+.greca { display: block; width: 120px; height: 12px; margin: 10px auto; background: linear-gradient(90deg, transparent, var(--oro) 22% 78%, transparent); -webkit-mask: var(--greca) repeat-x center / 20px 12px; mask: var(--greca) repeat-x center / 20px 12px; }
+
+/* ---------- Ventanas (preguntas, opciones, perfiles) ---------- */
+.velo { position: fixed; inset: 0; z-index: 20; display: grid; place-items: center; padding: 18px; overflow-y: auto; background: rgba(8, 5, 24, .74); backdrop-filter: blur(7px); animation: tema-prende .2s ease-out; }
+.ventana { width: 100%; max-width: 440px; margin: auto; padding: 26px 22px 24px; text-align: center; color: var(--marfil); animation: tema-llega .34s cubic-bezier(.2, 1.1, .4, 1); }
+dialog.ventana { width: min(440px, 100vw - 36px); max-height: calc(100dvh - 24px); overflow-y: auto; }
+dialog.ventana::backdrop { background: rgba(8, 5, 24, .74); backdrop-filter: blur(7px); }
+.ventana h2 { font: 800 1.45rem/1.2 var(--inscripcion); color: var(--oro); text-wrap: balance; }
+.ventana p { color: var(--marfil-suave); text-wrap: pretty; }
+.ventana .botones { margin-top: 20px; }
+.ventana p + .renglones { margin-top: 14px; }
+.ventana .ventana-aparte { margin: 18px 0 8px; font-size: 1rem; }
+@keyframes tema-llega { from { opacity: 0; transform: translateY(18px) scale(.96); } }
+
+/* Renglón de una lista de opciones: ícono, texto y, si hace falta, estado */
+.renglon { display: grid; grid-template-columns: 30px 1fr auto; align-items: center; gap: 12px; width: 100%; min-height: 56px; padding: 9px 16px; text-align: left; border-radius: 12px; corner-shape: scoop; background: rgba(255, 255, 255, .07); border: 1px solid rgba(255, 216, 103, .26); color: var(--marfil); font: 800 1.125rem/1.2 var(--voz); transition: scale .14s, background .2s; }
+.renglon small { display: block; font: 500 1rem/1.25 var(--voz); color: var(--marfil-suave); }
+.renglon > .icono-ui { width: 28px; height: 28px; color: var(--oro); }
+.renglon:active { scale: .98; background: rgba(255, 216, 103, .16); }
+.renglon.activo { border-color: var(--oro); background: rgba(255, 216, 103, .15); box-shadow: inset 0 0 18px rgba(255, 216, 103, .14); }
+.renglon--peligro, .renglon--peligro > .icono-ui { color: #ffbfa5; }
+.renglones { display: grid; gap: 10px; }
+
+/* Interruptor: una llama que se prende */
+.interruptor { width: 56px; height: 30px; border-radius: 99px; position: relative; background: var(--noche-0); box-shadow: inset 0 0 0 1.5px rgba(255, 216, 103, .4), inset 0 2px 5px rgba(0, 0, 0, .6); }
+.interruptor::after { content: ""; position: absolute; top: 4px; left: 4px; width: 22px; height: 22px; border-radius: 50%; background: radial-gradient(circle at 40% 30%, #8d82b8, #463a78); transition: translate .22s, background .2s, box-shadow .2s; }
+[aria-pressed="true"] > .interruptor::after { translate: 26px 0; background: radial-gradient(circle at 40% 30%, #fff6d8, #ffcf5c 45%, #d98b22); box-shadow: 0 0 14px 3px rgba(255, 200, 90, .55); }
+
+/* ---------- Campo para escribir ---------- */
+.campo { display: flex; align-items: center; gap: 10px; width: 100%; min-height: 52px; padding: 0 16px; border-radius: 12px; corner-shape: scoop; background: rgba(11, 7, 32, .72); border: 1.5px solid rgba(255, 216, 103, .38); box-shadow: inset 0 2px 8px rgba(0, 0, 0, .5); }
+.campo .icono-ui { color: var(--oro); }
+.campo input { flex: 1; min-width: 0; height: 48px; border: 0; outline: 0; background: none; font: 500 1.125rem var(--voz); color: var(--marfil); }
+.campo input::placeholder { color: #b9aedb; opacity: 1; }
+.campo:focus-within { border-color: var(--oro); box-shadow: inset 0 2px 8px rgba(0, 0, 0, .5), 0 0 0 3px rgba(255, 216, 103, .22); }
+
+/* ---------- Dos opciones excluyentes (Fácil / Difícil) ---------- */
+.dilema { display: inline-grid; grid-auto-flow: column; grid-auto-columns: 1fr; padding: 4px; border-radius: 99px; background: rgba(11, 7, 32, .72); box-shadow: inset 0 0 0 1.5px rgba(255, 216, 103, .38); }
+.dilema button { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 0 20px; border-radius: 99px; font: 800 1.0625rem/1 var(--voz); color: var(--marfil-suave); }
+.dilema .activo { background: var(--metal); color: var(--tinta-oro); box-shadow: 0 2px 8px rgba(0, 0, 0, .4); }
+
+/* ---------- Catálogo: la fila de abajo para elegir qué jugar ---------- */
+.catalogo { position: relative; z-index: 3; flex: none; display: flex; gap: 10px; padding: 8px 14px calc(14px + env(safe-area-inset-bottom)); overflow-x: auto; scrollbar-width: none; scroll-padding: 0 60px; }
+.catalogo::-webkit-scrollbar { display: none; }
+.ficha { flex: none; display: inline-flex; align-items: center; gap: 10px; min-height: 52px; padding: 5px 18px 5px 6px; border-radius: 99px; border: 1.5px solid rgba(255, 216, 103, .3); background: rgba(var(--tinte), .86); color: var(--marfil-suave); font: 800 1.0625rem/1.1 var(--voz); white-space: nowrap; transition: scale .14s; }
+.ficha:active { scale: .96; }
+.ficha > img, .ficha > .ficha-dibujo { width: 40px; height: 40px; border-radius: 50%; object-fit: cover; object-position: top; box-shadow: 0 0 0 1.5px rgba(255, 216, 103, .5); background: var(--noche-0); }
+.ficha > .ficha-dibujo { display: grid; place-items: center; color: var(--luz); }
+.ficha > .icono-ui { color: var(--laurel); margin-left: -2px; }
+.ficha.activo { color: var(--oro-claro); border-color: transparent; background: linear-gradient(180deg, #4a3a12F5, #221742F5) padding-box, var(--metal-canto) border-box; box-shadow: 0 0 18px rgba(255, 200, 90, .28); }
+
+/* flechas del catálogo: solo con mouse */
+.deslizador { position: relative; z-index: 3; flex: none; }
+.deslizador-flecha { position: absolute; top: 12px; z-index: 4; display: none; width: 44px; height: 44px; }
+.deslizador-prev { left: 6px; }
+.deslizador-next { right: 6px; }
+@media (hover: hover) and (pointer: fine) { .deslizador-flecha:not(.oculto-flecha) { display: grid; } }
+
+/* ---------- Hoja: el capítulo que se acaba de encender ---------- */
+.hoja { position: absolute; left: 0; right: 0; bottom: 0; z-index: 10; max-height: 84%; display: flex; flex-direction: column; border: 0; border-top: 2px solid var(--oro); border-radius: 26px 26px 0 0; corner-shape: scoop scoop round round; background: linear-gradient(180deg, #2d2268, rgba(var(--tinte), 1) 40%); box-shadow: 0 -14px 50px rgba(0, 0, 0, .6), 0 -2px 34px rgba(255, 200, 90, .2); animation: hoja-sube .55s cubic-bezier(.2, 1, .3, 1); }
+@keyframes hoja-sube { from { transform: translateY(102%); } }
+.hoja-cabeza { flex: none; padding: 20px 30px 4px; text-align: center; }
+.hoja-cabeza small { display: block; font: 500 1.0625rem/1.2 var(--voz); color: var(--marfil-suave); }
+.hoja-cabeza h2 { font: 800 1.4rem/1.2 var(--inscripcion); color: var(--oro); text-wrap: balance; }
+.hoja-cuerpo { flex: 1; min-height: 0; overflow-y: auto; padding: 4px 22px 14px; scrollbar-width: thin; scrollbar-color: rgba(255, 216, 103, .5) transparent; }
+.hoja-pie { flex: none; padding: 14px 18px calc(18px + env(safe-area-inset-bottom)); background: linear-gradient(180deg, transparent, rgba(8, 5, 24, .6)); }
+
+/* Texto de lectura y su "¿Por qué?" */
+.relato { font: 400 1.25rem/1.5 var(--lectura); color: var(--marfil); text-wrap: pretty; max-width: 36em; margin-inline: auto; }
+.relato + .relato { margin-top: .7em; }
+.porque { max-width: 40em; margin: 18px auto 4px; padding: 14px 16px 15px 18px; border-left: 3px solid var(--oro); background: linear-gradient(90deg, rgba(255, 216, 103, .17), rgba(255, 216, 103, .04)); border-radius: 0 14px 14px 0; text-align: left; }
+.porque h3, .porque h4 { display: flex; align-items: center; gap: 8px; margin-bottom: 4px; font: 800 1.125rem/1.2 var(--inscripcion); color: var(--oro); }
+.porque p { font: 400 1.1875rem/1.45 var(--lectura); color: var(--marfil); }
+
+/* ---------- Progreso ---------- */
+.progreso { display: flex; gap: 5px; }
+.progreso i { flex: 1; height: 8px; border-radius: 99px; background: rgba(11, 7, 32, .6); box-shadow: inset 0 0 0 1px rgba(255, 216, 103, .32); }
+.progreso i.lleno { background: linear-gradient(180deg, #fff0bd, #ffcb58 45%, #d48a25); box-shadow: 0 0 10px rgba(255, 200, 90, .5); }
+
+/* ---------- Aviso que pasa ---------- */
+.aviso { position: fixed; z-index: 999; top: calc(14px + env(safe-area-inset-top)); left: 50%; width: max-content; max-width: calc(100vw - 28px); padding: 12px 22px; display: flex; align-items: center; gap: 10px; translate: -50% 0; pointer-events: none; text-align: left; font: 800 1.125rem/1.25 var(--voz); color: var(--oro-claro); animation: aviso-pasa 3.6s ease-out both; }
+.aviso .icono-ui { width: 26px; height: 26px; color: var(--oro); }
+@keyframes aviso-pasa { 0% { opacity: 0; transform: translateY(-24px); } 9% { opacity: 1; transform: none; } 88% { opacity: 1; transform: none; } 100% { opacity: 0; transform: translateY(-10px); } }
+
+.hoja-tambien { max-width: 36em; margin: 16px auto 0; text-align: center; color: var(--marfil-suave); }
+
+/* ---------- Pantalla sin nada para jugar todavía ---------- */
+.vacio { position: relative; z-index: 2; margin: auto; width: calc(100% - 36px); max-width: 420px; text-align: center; }
+.vacio > .icono-ui { width: 60px; height: 60px; color: var(--luz); margin-bottom: 8px; }
+.vacio h2 { font: 800 1.35rem/1.2 var(--inscripcion); color: var(--oro); }
+.vacio p { margin: 8px 0 18px; color: var(--marfil-suave); text-wrap: pretty; }
+
+@media (max-height: 480px) and (orientation: landscape) {
+  .barra { padding-top: 8px; padding-bottom: 2px; }
+  /* poco alto: se desliza la hoja entera, botones incluidos */
+  .hoja { max-height: 94%; overflow-y: auto; }
+  .hoja-cuerpo { flex: none; overflow: visible; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after, ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation-duration: .01ms !important; animation-delay: 0s !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}

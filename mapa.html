@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <meta name="theme-color" content="#e7d7b0">
+  <meta name="theme-color" content="#0b0720">
   <title>El Mapa del Héroe — Mundo de Mitos</title>
   <meta name="description" content="Juego de cartas de héroes y dioses de la mitología griega, nórdica y romana. Coleccioná, respondé y descubrí sus historias.">
   <meta property="og:type" content="website">
@@ -18,95 +18,62 @@
   <meta name="twitter:title" content="El Mapa del Héroe — Mundo de Mitos">
   <meta name="twitter:description" content="Juego de cartas de héroes y dioses de la mitología griega, nórdica y romana. Coleccioná, respondé y descubrí sus historias.">
   <meta name="twitter:image" content="https://willyesposito.github.io/JuegoMitosFeli/og-image.jpg">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🗺️</text></svg>">
+  <link rel="icon" href="icono.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="tema.css">
   <link rel="stylesheet" href="modulos/mapa.css">
 </head>
 <body>
 
-  <div class="mapa-pantalla">
+  <canvas class="lienzo" id="mapa-lienzo" aria-hidden="true"></canvas>
 
-    <header class="mapa-header">
-      <a class="mapa-volver" href="index.html" aria-label="Volver al hub">‹</a>
-      <div class="mapa-titulo-grupo">
-        <span class="mapa-titulo">El Mapa del Héroe</span>
-        <span class="mapa-subtitulo">Seguí el viaje y encendé historias</span>
-      </div>
-      <span class="mapa-contador" id="mapa-contador" aria-live="polite"></span>
+  <div class="pantalla">
+
+    <header class="barra">
+      <a class="moneda" href="index.html" aria-label="Volver al inicio"><i data-icono="volver"></i></a>
+      <h1 class="barra-titulo">El Mapa del Héroe</h1>
+      <span class="barra-cuenta" id="mapa-contador" aria-live="polite"></span>
     </header>
 
-    <p class="mapa-instruccion" id="mapa-instruccion" aria-live="polite"></p>
+    <p class="guia" id="mapa-instruccion" aria-live="polite"></p>
 
-    <div class="mapa-mundo oculto" id="mapa-area">
+    <div class="mapa-area oculto" id="mapa-area">
       <!-- El viewBox lo fija mapa.js en cada medición: 100 unidades = el ancho
-           del mapa, y el alto se calcula con la proporción real de la caja.
-           Así los radios del motor de trazado (pensados para un plano 0-100)
-           siguen valiendo sin tocar motor-trazado.js. -->
-      <svg id="mapa-svg" viewBox="0 0 100 150" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Mapa del Mediterráneo antiguo, con costas reales, para trazar el viaje del héroe">
-
-        <defs>
-          <radialGradient id="mapa-mar" cx="50%" cy="42%" r="75%">
-            <stop offset="0%" stop-color="#f3e8cc"></stop>
-            <stop offset="70%" stop-color="#e7d5ab"></stop>
-            <stop offset="100%" stop-color="#d8c393"></stop>
-          </radialGradient>
-          <pattern id="mapa-olas" width="6" height="6" patternUnits="userSpaceOnUse">
-            <path d="M0 4 Q1.5 2.5 3 4 T6 4" fill="none" stroke="#c9b485" stroke-width="0.18" opacity="0.5"></path>
-          </pattern>
-          <!-- Le saca la perfección de vector a la costa: apenas tiembla, como
-               trazada a pluma. Sin esto el mapa real se ve "de Google". -->
-          <filter id="mapa-tinta" x="-5%" y="-5%" width="110%" height="110%">
-            <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="7" result="ruido"></feTurbulence>
-            <feDisplacementMap in="SourceGraphic" in2="ruido" scale="0.35" xChannelSelector="R" yChannelSelector="G"></feDisplacementMap>
-          </filter>
-        </defs>
-
-        <!-- Mar (pergamino) -->
-        <rect class="mapa-fondo" x="0" y="0" width="100" height="150" fill="url(#mapa-mar)"></rect>
-        <rect class="mapa-fondo" x="0" y="0" width="100" height="150" fill="url(#mapa-olas)"></rect>
-
-        <!-- Tierra y retícula: viven adentro del grupo de cámara, que hace el
-             zoom y el desplazamiento hacia el viaje elegido. Los caminos los
-             arma mapa.js a partir de mapa-geo.js (costas reales). -->
+           del mapa. Con 3D el dibujo lo hace modulos/carta3d/mapa.js y acá solo
+           quedan los nombres y las zonas de toque. -->
+      <svg id="mapa-svg" viewBox="0 0 100 150" preserveAspectRatio="xMidYMid meet" role="group" aria-label="Mapa del Mediterráneo antiguo, con costas reales, para trazar el viaje del héroe">
         <g id="mapa-camara">
-          <path id="mapa-graticula" d="" fill="none" stroke="#b39b6a" stroke-width="0.12" opacity="0.55"></path>
-          <path id="mapa-tierras" d="" fill="#dcc79a" stroke="#6b4f2a" stroke-width="0.5" stroke-linejoin="round" filter="url(#mapa-tinta)"></path>
+          <path id="mapa-graticula" d=""></path>
+          <path id="mapa-tierras" d=""></path>
         </g>
-
         <!-- Rótulos: se reubican por coordenada real pero no cambian de tamaño. -->
         <g id="mapa-rotulos"></g>
-
-        <!-- Rosa de los vientos (la posiciona mapa.js según el alto real) -->
-        <g id="mapa-rosa" opacity="0.7">
-          <path d="M0 -4.2 L1 -0.6 L4.2 0 L1 0.6 L0 4.2 L-1 0.6 L-4.2 0 L-1 -0.6 Z" fill="#6b4f2a"></path>
-          <circle r="0.7" fill="#efe3c6" stroke="#6b4f2a" stroke-width="0.2"></circle>
-          <text x="0" y="-5.2" font-size="1.8" font-family="'Cinzel', serif" font-weight="800" fill="#6b4f2a" text-anchor="middle">N</text>
-        </g>
-
-        <!-- El motor dibuja aquí la ruta y las paradas. DEBE quedar como ultimo hijo. -->
+        <!-- El motor dibuja aquí la ruta y las paradas. DEBE quedar como último hijo. -->
         <g id="mapa-dinamico"></g>
       </svg>
-
-      <div class="mapa-nombre-viaje oculto" id="mapa-nombre-viaje">
-        <span id="mapa-nombre-viaje-texto"></span>
-        <p id="mapa-sub-viaje"></p>
-      </div>
-
-      <button class="mapa-reiniciar" id="boton-reiniciar-mapa" aria-label="Reiniciar recorrido">↺</button>
+      <button class="moneda mapa-reiniciar" id="boton-reiniciar-mapa" aria-label="Empezar el viaje de nuevo"><i data-icono="reiniciar"></i></button>
     </div>
 
-    <p class="mapa-vacio oculto" id="mapa-vacio">
-      Todavía no hay viajes para recorrer acá — Willy está terminando de escribir sus historias.
-      <br><br>
-      <a href="index.html" style="color:#8fd6c4">← Volver al hub</a>
-    </p>
+    <section class="mapa-parada placa oculto" id="mapa-parada" aria-live="polite">
+      <h2 id="mapa-parada-nombre"></h2>
+      <p id="mapa-parada-texto"></p>
+    </section>
 
-    <div class="mapa-catalogo oculto" id="mapa-catalogo"></div>
+    <div class="vacio placa oculto" id="mapa-vacio">
+      <i data-icono="mapa"></i>
+      <h2>El barco espera a su héroe</h2>
+      <p id="mapa-vacio-texto">Los viajes aparecen cuando descubrís a quien los hizo. Abrí cartas en el Oráculo y volvé al puerto.</p>
+      <a class="boton boton--oro" href="oraculo.html">Ir al Oráculo</a>
+    </div>
 
-    <div class="mapa-hoja oculto" id="mapa-hoja"></div>
+    <div class="catalogo oculto" id="mapa-catalogo"></div>
+
+    <div class="oculto" id="mapa-hoja"></div>
 
   </div>
 
   <script src="nucleo.js"></script>
+  <script src="iconos-ui.js"></script>
+  <script src="pantalla.js"></script>
   <script src="modulos/motor-trazado.js"></script>
   <script src="modulos/carrusel.js"></script>
   <script src="modulos/mapa-geo.js"></script>

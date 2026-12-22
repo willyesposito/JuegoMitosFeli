@@ -17,13 +17,14 @@ const mezclar = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { cons
 
 let M, raiz, lienzo, $, ap, cv = {}, actual = null, carta = null, t = 0, antes = 0, corre = 0, cuadros = [], baja = null, juego = null;
 
-/* ---------- Preparación ---------- */
+/* ---------- Preparación ----------
+   Los botones y las letras son los de tema.css; los íconos, de iconos-ui.js. */
 
 function armar() {
   if (M) return;
   raiz = document.createElement('div'); raiz.className = 'c3d'; raiz.hidden = true; raiz.tabIndex = -1; raiz.setAttribute('role', 'dialog'); raiz.setAttribute('aria-modal', 'true');
   raiz.innerHTML = `<canvas class="c3d-lienzo" aria-hidden="true"></canvas>
-    <button class="c3d-volver" type="button">← Volver</button>
+    <button class="moneda c3d-volver" type="button" aria-label="Volver">${iconoUI('volver')}</button>
     <div class="c3d-panel c3d-fuera"><ul class="c3d-pistas" aria-live="polite"></ul><div class="c3d-nombres" role="group" aria-label="¿Quién es?"></div><p class="c3d-ayuda">Si fallás, te da otra pista</p></div>
     <div class="c3d-fin"><p class="c3d-sello" role="status"></p><p class="c3d-texto"></p><div class="c3d-acciones"></div></div>`;
   $ = c => raiz.querySelector('.c3d-' + c); lienzo = $('lienzo');
@@ -72,7 +73,7 @@ export const abrirConPistas = o => entra(o.personaje, 'bronce', c => ({
   ...o, tipo: 'abrir', titulo: 'Adiviná quién es', escena: (ap ??= new Apertura(M)).pon(c, o.personaje.mitologia),
   arma() {
     $('pistas').innerHTML = '<li class="c3d-nueva">¿Quién es? Contestá cuando quieras</li>'; $('ayuda').hidden = false; $('volver').hidden = false;
-    $('nombres').replaceChildren(...o.nombres.map(x => { const b = document.createElement('button'); b.type = 'button'; b.textContent = x.nombre; b.dataset.id = x.id; b.addEventListener('click', () => contesta(x.id, b)); return b; }));
+    $('nombres').replaceChildren(...o.nombres.map(x => { const b = document.createElement('button'); b.type = 'button'; b.className = 'boton'; b.textContent = x.nombre; b.dataset.id = x.id; b.addEventListener('click', () => contesta(x.id, b)); return b; }));
     $('panel').classList.remove('c3d-fuera');
   },
 }));
@@ -119,7 +120,7 @@ function toca() { if (adivinando()) { if (ap.ev.p1 > t) otraPista(); } else if (
 function termina() {
   juego.listo = true; const S = $('sello'), A = $('acciones'), r = juego.alFinal();
   S.innerHTML = ''; const s = document.createElement('span'); s.textContent = r.sello; s.className = juego.tipo === 'abrir' ? '' : 'c3d-m-' + juego.tipo; S.append(s); $('texto').textContent = r.texto ?? '';
-  A.replaceChildren(...r.acciones.map(([que, x], i) => { const b = document.createElement('button'); b.type = 'button'; b.textContent = x; b.className = i ? '' : 'c3d-principal'; b.addEventListener('click', () => cierra(que)); return b; }));
+  A.replaceChildren(...r.acciones.map(([que, x], i) => { const b = document.createElement('button'); b.type = 'button'; b.textContent = x; b.className = i ? 'boton' : 'boton boton--oro'; b.addEventListener('click', () => cierra(que)); return b; }));
   $('fin').classList.add('c3d-ve'); zonas();
 }
 function cuadro(dt) {

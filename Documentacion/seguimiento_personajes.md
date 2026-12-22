@@ -58,8 +58,8 @@ Todas las imágenes de la columna «Imagen integrada» están integradas. La col
 | Afrodita (`afrodita`) | [imagenes/afrodita.jpg](../imagenes/afrodita.jpg) | — | Sin constancia | — | [C] |
 | Agamenón (`agamenon`) | [imagenes/agamenon.jpg](../imagenes/agamenon.jpg) | — | Sin constancia | — | [C] |
 | Andrómeda (`andromeda`) | [imagenes/andromeda.png](../imagenes/andromeda.png) | [Produccion/revision_coherencia_2026-11-05/andromeda/propuesta.png](../Produccion/revision_coherencia_2026-11-05/andromeda/propuesta.png) | Propuesta pendiente de aprobación | — | [R] |
-| Apolo (`apolo`) | [imagenes/apolo.png](../imagenes/apolo.png) | — | Aprobada documentada; mismo blob | 2026-10-02 23:23:45 (UTC−03) | [A] |
-| Aquiles (`aquiles`) | [imagenes/aquiles.png](../imagenes/aquiles.png) | — | Sin constancia | — | [C] |
+| Apolo (`apolo`) | [imagenes/apolo.jpg](../imagenes/apolo.jpg) | — | Rehecha en diciembre de 2026; se aprueba al mergear su PR. Delfos al amanecer, trípode, laurel y cisnes; las cuerdas de luz son interpretación | — | Tanda 2, [episodios y fuentes](criterio_riqueza_narrativa_2026-11-04.md) |
+| Aquiles (`aquiles`) | [imagenes/aquiles.jpg](../imagenes/aquiles.jpg) | — | Rehecha en diciembre de 2026; se aprueba al mergear su PR. Carrera en la playa de Troya con el escudo de Hefesto y naves griegas (Ilíada 18) | — | Tanda 2, [episodios y fuentes](criterio_riqueza_narrativa_2026-11-04.md) |
 | Aracne (`aracne`) | [imagenes/aracne.png](../imagenes/aracne.png) | — | Sin constancia | — | [C] |
 | Ares (`ares`) | [imagenes/ares.jpg](../imagenes/ares.jpg) | — | Rehecha en diciembre de 2026; se aprueba al mergear el PR #75. Fobos y Deimos, sus hijos, lo acompañan (Ilíada 13); forma de humo y brasas: interpretación artística | — | [PR #75](https://github.com/willyesposito/JuegoMitosFeli/pull/75) |
 | Ariadna (`ariadna`) | [imagenes/ariadna.png](../imagenes/ariadna.png) | — | Sin constancia | — | [C] |
@@ -85,8 +85,8 @@ Todas las imágenes de la columna «Imagen integrada» están integradas. La col
 | Eco (`eco`) | [imagenes/eco.png](../imagenes/eco.png) | — | Sin constancia | — | [C] |
 | Edipo (`edipo`) | [imagenes/edipo.png](../imagenes/edipo.png) | — | Sin constancia | — | [C] |
 | Eneas (`eneas`) | [imagenes/eneas.png](../imagenes/eneas.png) | [Produccion/revision_coherencia_2026-11-05/eneas/propuesta.png](../Produccion/revision_coherencia_2026-11-05/eneas/propuesta.png) | Propuesta pendiente de aprobación | — | [R] |
-| Eros (`eros`) | [imagenes/eros.png](../imagenes/eros.png) | — | Sin constancia | — | [C] |
-| Esfinge (`esfinge`) | [imagenes/esfinge.png](../imagenes/esfinge.png) | — | Sin constancia | — | [C] |
+| Eros (`eros`) | [imagenes/eros.jpg](../imagenes/eros.jpg) | — | Rehecha en diciembre de 2026; se aprueba al mergear su PR. Alas doradas y flecha de punta dorada; lámpara y mariposas por Psique | — | Tanda 2, [episodios y fuentes](criterio_riqueza_narrativa_2026-11-04.md) |
+| Esfinge (`esfinge`) | [imagenes/esfinge.jpg](../imagenes/esfinge.jpg) | — | Rehecha en diciembre de 2026; se aprueba al mergear su PR. Cuerpo de león y alas, misma figura que en la carta de Edipo (Apolodoro 3.5.8); el acertijo en luz es interpretación | — | Tanda 2, [episodios y fuentes](criterio_riqueza_narrativa_2026-11-04.md) |
 | Fénix (`fenix`) | [imagenes/fenix.png](../imagenes/fenix.png) | — | Sin constancia | — | [C] |
 | Fenrir (`fenrir`) | [imagenes/fenrir.png](../imagenes/fenrir.png) | — | Sin constancia | — | [C] |
 | Freya (`freya`) | [imagenes/freya.jpg](../imagenes/freya.jpg) | — | Sin constancia | — | [C] |
@@ -97,7 +97,7 @@ Todas las imágenes de la columna «Imagen integrada» están integradas. La col
 | Heimdall (`heimdall`) | [imagenes/heimdall.jpg](../imagenes/heimdall.jpg) | — | Sin constancia | — | [C] |
 | Hel (`hel`) | [imagenes/hel.jpg](../imagenes/hel.jpg) | — | Rehecha en diciembre de 2026; se aprueba al mergear el PR #75. Mitad color piel y mitad azul oscuro (Gylfaginning 34); almas al fondo y brillo: interpretación artística | — | [PR #75](https://github.com/willyesposito/JuegoMitosFeli/pull/75) |
 | Helena (`helena`) | [imagenes/helena.jpg](../imagenes/helena.jpg) | — | Rehecha en diciembre de 2026; se aprueba al mergear el PR #75. En las murallas de Troya (Ilíada 3), con la flota griega; bordados de barcos: interpretación artística | — | [PR #75](https://github.com/willyesposito/JuegoMitosFeli/pull/75) |
-| Helios (`helios`) | [imagenes/helios.png](../imagenes/helios.png) | — | Sin constancia | — | [C] |
+| Helios (`helios`) | [imagenes/helios.jpg](../imagenes/helios.jpg) | — | Rehecha en diciembre de 2026; se aprueba al mergear su PR. Carro con cuatro caballos y corona de rayos (Himno homérico 31) | — | Tanda 2, [episodios y fuentes](criterio_riqueza_narrativa_2026-11-04.md) |
 | Hera (`hera`) | [imagenes/hera.jpg](../imagenes/hera.jpg) | — | Integrada el 2026-12-21 con OK de Willy, que quiere volver a revisarla. Pavo real, en un jardín | — | Archivo `26_hera_TESEO_20261107T1720.png` de Drive |
 | Heracles (`heracles`) | [imagenes/heracles.jpg](../imagenes/heracles.jpg) | — | Sin constancia | — | [C] |
 | Hermes (`hermes`) | [imagenes/hermes.jpg](../imagenes/hermes.jpg) | — | Sin constancia | — | [C] |
@@ -107,37 +107,37 @@ Todas las imágenes de la columna «Imagen integrada» están integradas. La col
 | Las Valquirias (`valquirias`) | [imagenes/valquirias.jpg](../imagenes/valquirias.jpg) | — | Sin constancia | — | [C] |
 | Loki (`loki`) | [imagenes/loki.jpg](../imagenes/loki.jpg) | — | Sin constancia | — | [C] |
 | Medea (`medea`) | [imagenes/medea.png](../imagenes/medea.png) | — | Sin constancia | — | [C] |
-| Medusa (`medusa`) | [imagenes/medusa.png](../imagenes/medusa.png) | — | Sin constancia | — | [C] |
+| Medusa (`medusa`) | [imagenes/medusa.jpg](../imagenes/medusa.jpg) | — | Rehecha en diciembre de 2026; se aprueba al mergear su PR. Animales y plantas de piedra, sin personas (Metamorfosis 4) | — | Tanda 2, [episodios y fuentes](criterio_riqueza_narrativa_2026-11-04.md) |
 | Midas (`midas`) | [imagenes/midas.png](../imagenes/midas.png) | — | Sin constancia | — | [C] |
-| Minotauro (`minotauro`) | [imagenes/minotauro.png](../imagenes/minotauro.png) | — | Sin constancia | — | [C] |
+| Minotauro (`minotauro`) | [imagenes/minotauro.jpg](../imagenes/minotauro.jpg) | — | Rehecha en diciembre de 2026; se aprueba al mergear su PR. Laberinto de noche, hilo rojo y estrellas en el pelaje (interpretación) | — | Tanda 2, [episodios y fuentes](criterio_riqueza_narrativa_2026-11-04.md) |
 | Narciso (`narciso`) | [imagenes/narciso.png](../imagenes/narciso.png) | — | Sin constancia | — | [C] |
 | Nausícaa (`nausicaa`) | [imagenes/nausicaa.png](../imagenes/nausicaa.png) | — | Sin constancia | — | [C] |
 | Nike (`nike`) | [imagenes/nike.png](../imagenes/nike.png) | — | Sin constancia | — | [C] |
 | Njörd (`njord`) | [imagenes/njord.png](../imagenes/njord.png) | — | Sin constancia | — | [C] |
 | Odín (`odin`) | [imagenes/odin.jpg](../imagenes/odin.jpg) | — | Integrada el 2026-12-21 con OK de Willy, que quiere volver a revisarla. Lanza, dos cuervos y nieve | — | Archivo `20_odin_TESEO_20261107T1720.png` de Drive |
-| Odiseo (`odiseo`) | [imagenes/odiseo.png](../imagenes/odiseo.png) | — | Sin constancia | — | [C] |
+| Odiseo (`odiseo`) | [imagenes/odiseo.jpg](../imagenes/odiseo.jpg) | — | Rehecha en diciembre de 2026; se aprueba al mergear su PR. Atado al mástil frente a las sirenas (Odisea 12); el canto como cintas de luz es interpretación. Pecho de las sirenas cubierto con plumas en el repo | — | Tanda 2, [episodios y fuentes](criterio_riqueza_narrativa_2026-11-04.md) |
 | Orfeo (`orfeo`) | [imagenes/orfeo.png](../imagenes/orfeo.png) | — | Sin constancia | — | [C] |
-| Orión (`orion`) | [imagenes/orion.png](../imagenes/orion.png) | — | Sin constancia | — | [C] |
-| Pan (`pan`) | [imagenes/pan.png](../imagenes/pan.png) | — | Sin constancia | — | [C] |
+| Orión (`orion`) | [imagenes/orion.jpg](../imagenes/orion.jpg) | — | Rehecha en diciembre de 2026; se aprueba al mergear su PR. Tres estrellas en el cinturón, maza de bronce, perro y escorpión en el cielo | — | Tanda 2, [episodios y fuentes](criterio_riqueza_narrativa_2026-11-04.md) |
+| Pan (`pan`) | [imagenes/pan.jpg](../imagenes/pan.jpg) | — | Rehecha en diciembre de 2026; se aprueba al mergear su PR. Patas de cabra, cuernos y piel de lince, ninfas (Himno homérico 19) | — | Tanda 2, [episodios y fuentes](criterio_riqueza_narrativa_2026-11-04.md) |
 | Pandora (`pandora`) | [imagenes/pandora.jpg](../imagenes/pandora.jpg) | — | Sin constancia | — | [C] |
 | Paris (`paris`) | [imagenes/paris.jpg](../imagenes/paris.jpg) | — | Rehecha en diciembre de 2026; se aprueba al mergear el PR #75. Juicio de las tres diosas, con sus aves; siluetas de luz: interpretación artística | — | [PR #75](https://github.com/willyesposito/JuegoMitosFeli/pull/75) |
 | Pegaso (`pegaso`) | [imagenes/pegaso.png](../imagenes/pegaso.png) | — | Sin constancia | — | [C] |
 | Penélope (`penelope`) | [imagenes/penelope.jpg](../imagenes/penelope.jpg) | — | Sin constancia | — | [C] |
-| Pentesilea (`pentesilea`) | [imagenes/pentesilea.png](../imagenes/pentesilea.png) | — | Sin constancia | — | [C] |
+| Pentesilea (`pentesilea`) | [imagenes/pentesilea.jpg](../imagenes/pentesilea.jpg) | — | Rehecha en diciembre de 2026; se aprueba al mergear su PR. Escudo de luna creciente, coraza irisada, caballo y compañeras (Posthoméricas 1) | — | Tanda 2, [episodios y fuentes](criterio_riqueza_narrativa_2026-11-04.md) |
 | Perséfone (`persefone`) | [imagenes/persefone.jpg](../imagenes/persefone.jpg) | — | Sin constancia | — | [C] |
 | Perseo (`perseo`) | [imagenes/perseo.jpg](../imagenes/perseo.jpg) | — | Sin constancia | — | [C] |
 | Poseidón (`poseidon`) | [imagenes/poseidon.jpg](../imagenes/poseidon.jpg) | — | Integrada el 2026-12-21 con OK de Willy, que quiere volver a revisarla. Tridente que levanta el mar | — | Archivo `27_poseidon_TESEO_20261107T1720.png` de Drive |
 | Prometeo (`prometeo`) | [imagenes/prometeo.png](../imagenes/prometeo.png) | — | Sin constancia | — | [C] |
 | Psique (`psique`) | [imagenes/psique.jpg](../imagenes/psique.jpg) | — | Sin constancia | — | [C] |
-| Quirón (`quiron`) | [imagenes/quiron.png](../imagenes/quiron.png) | — | Sin constancia | — | [C] |
+| Quirón (`quiron`) | [imagenes/quiron.jpg](../imagenes/quiron.jpg) | — | Rehecha en diciembre de 2026; se aprueba al mergear su PR. Cueva del Pelión con hierbas, mapa de estrellas y Aquiles con la lira (Aquileida) | — | Tanda 2, [episodios y fuentes](criterio_riqueza_narrativa_2026-11-04.md) |
 | Ratatosk (`ratatosk`) | [imagenes/ratatosk.png](../imagenes/ratatosk.png) | — | Sin constancia | — | [C] |
 | Rómulo y Remo (`romulo_remo`) | [imagenes/romulo_remo.jpg](../imagenes/romulo_remo.jpg) | — | Sin constancia | — | [C] |
-| Selene (`selene`) | [imagenes/selene.png](../imagenes/selene.png) | [Produccion/revision_coherencia_2026-11-05/selene/propuesta.png](../Produccion/revision_coherencia_2026-11-05/selene/propuesta.png) | Propuesta pendiente de aprobación | — | [R] |
+| Selene (`selene`) | [imagenes/selene.jpg](../imagenes/selene.jpg) | — | Rehecha en diciembre de 2026; se aprueba al mergear su PR. Carro de plata con dos caballos de luz y corona (Himno homérico 32) | — | Tanda 2, [episodios y fuentes](criterio_riqueza_narrativa_2026-11-04.md) |
 | Sif (`sif`) | [imagenes/sif.jpg](../imagenes/sif.jpg) | — | Sin constancia | — | [C] |
 | Sigurd (`sigurd`) | [imagenes/sigurd.jpg](../imagenes/sigurd.jpg) | — | Sin constancia | — | [C] |
 | Skadi (`skadi`) | [imagenes/skadi.png](../imagenes/skadi.png) | — | Sin constancia | — | [C] |
 | Teseo (`teseo`) | [imagenes/teseo.jpg](../imagenes/teseo.jpg) | — | Mención histórica; sin acta individual | — | [H] |
-| Thor (`thor`) | [imagenes/thor.png](../imagenes/thor.png) | — | Sin constancia | — | [C] |
+| Thor (`thor`) | [imagenes/thor.jpg](../imagenes/thor.jpg) | — | Rehecha en diciembre de 2026; se aprueba al mergear su PR. En su carro tirado por dos cabras, con Mjölnir y rayos (Gylfaginning) | — | Tanda 2, [episodios y fuentes](criterio_riqueza_narrativa_2026-11-04.md) |
 | Tyr (`tyr`) | [imagenes/tyr.png](../imagenes/tyr.png) | — | Sin constancia | — | [C] |
 | Zeus (`zeus`) | [imagenes/zeus.jpg](../imagenes/zeus.jpg) | — | Integrada el 2026-12-21 con OK de Willy, que quiere volver a revisarla. Rayo en la mano y cielo de tormenta | — | Archivo `25_zeus_TESEO_20261107T1720.png` de Drive |
 
