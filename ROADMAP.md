@@ -29,8 +29,8 @@
 | El Mapa del Héroe | `mapa:` | 12 viajes | sí |
 | Ordená el Mito | `ordena:` | 49 de 49 mitos | sí |
 | Espejo de los Mundos | `espejo:` | 12 pares / 24 capítulos | sí |
-| La Encrucijada | `encrucijada:` | 13 decisiones, 17 capítulos | isla en construcción |
-| Las Reliquias | `reliquia:` | 14 objetos, 14 capítulos | isla en construcción |
+| La Encrucijada | `encrucijada:` | 13 decisiones, 17 capítulos | sí |
+| Las Reliquias | `reliquia:` | 14 objetos, 14 capítulos | sí |
 
 Espejo de los Mundos subió su exigencia (agosto 2026, handoff "subir la exigencia"): mezcla las columnas en cada apertura y pide nombrar la idea compartida antes de sellar el par — la pista del capítulo velado ya no nombra al compañero. Cambio de mecánica, no de contenido: sigue con 12 pares / 24 capítulos.
 
@@ -50,7 +50,7 @@ Presupuesto vigente: 85 personajes (13 dorados, 37 plateados, 35 normales), 206 
 |---|---|---|
 | 1 | Oráculo y Colección: apertura con pistas, conversión a plata u oro, arcoíris | Integrado (SW v3.12.0). Willy lo probó en el celular: va fluido. |
 | 2 | Espejo de los Mundos y Ordená el Mito: cartas enfrentadas sobre el agua, e ilustración que toma color con cada escena | Integrado (SW v3.12.0). Falta que se use en el celular de verdad. |
-| 3 | Portada: una isla por módulo sobre un mar de nubes, que se enciende con el progreso | Integrado (SW v3.13.0). |
+| 3 | Portada: una isla por módulo sobre un mar de nubes, que se enciende con el progreso | Integrado (SW v3.13.0). Desde la v3.20.0 son dos grupos, islas cercanas y lejanas: once módulos en total. |
 | 4 | El Cielo de los Mitos y El Mapa del Héroe | Armado (SW v3.14.0). Falta que se use en el celular de verdad. |
 | 5 | Todas las pantallas, botones, ventanas, menús y mensajes con un solo lenguaje (`Documentacion/lenguaje_visual.md`) | Armado (SW v3.14.0). Falta que se use en el celular de verdad. |
 
@@ -80,7 +80,7 @@ Nada de acá se construye sin instrucción explícita.
 
 **En evaluación:**
 
-* **Expansión del roster a nuevas mitologías.** Egipcia (10 personajes completos en borrador, sin publicar: Ra, Osiris, Isis, Horus, Set, Anubis, Bastet, Thot, Hathor, Maat; con textos de Difícil, Ordená, Cielo, Mapa y Espejo), hindú (10 personajes en borrador, sin imágenes ni minijuegos todavía: Vishnu, Shiva, Brahma, Lakshmi, Saraswati, Ganesha, Hanuman, Rama, Krishna, Durga), azteca (10 en borrador, ídem: Quetzalcóatl, Huitzilopochtli, Tezcatlipoca, Tláloc, Coyolxauhqui, Xochiquetzal, Xólotl, Mictlantecuhtli, Conejo de la Luna, Chalchiuhtlicue; falta segunda pasada de fuentes), japonesa (Amaterasu como ancla, Susanoo, Raijin/Fujin, Momotarō), celta/escocesa (Fionn mac Cumhaill, selkies, Cú Chulainn, kelpie). Sin decisión de cuándo ni de cuántas entran.
+* **Expansión del roster a nuevas mitologías.** Egipcia (10 personajes publicados el 22/12/2026: Ra, Osiris, Isis, Horus, Set, Anubis, Bastet, Thot, Hathor, Maat; con textos de Difícil, Ordená, Cielo, Mapa y Espejo), hindú (10 personajes en borrador, sin imágenes ni minijuegos todavía: Vishnu, Shiva, Brahma, Lakshmi, Saraswati, Ganesha, Hanuman, Rama, Krishna, Durga), azteca (10 en borrador, ídem: Quetzalcóatl, Huitzilopochtli, Tezcatlipoca, Tláloc, Coyolxauhqui, Xochiquetzal, Xólotl, Mictlantecuhtli, Conejo de la Luna, Chalchiuhtlicue; falta segunda pasada de fuentes), japonesa (Amaterasu como ancla, Susanoo, Raijin/Fujin, Momotarō), celta/escocesa (Fionn mac Cumhaill, selkies, Cú Chulainn, kelpie). Sin decisión de cuándo ni de cuántas entran.
 * **Modular la exigencia del guardián de la consulta dorada por dificultad.** Hoy funciona igual en las tres. Anotado como fuera de alcance por ahora.
 * **Laboratorio de Mitos en modo lector.** Estaba en Ola 2 y quedó sin construir. Definir si sigue vivo o se descarta.
 * **Expansión de Espejo de los Mundos.** Un personaje que refleje en más de una categoría (Loki con Hermes y con Prometeo — requiere rediseñar el contrato de `espejos.json`); modo difícil del módulo por perfil de dificultad (Ordená, Mapa y Cielo ya lo tienen desde diciembre 2026; Espejo todavía no); tercera columna romana. Anotado como fuera de alcance en la sesión de subida de exigencia (agosto 2026), sin evaluar todavía.

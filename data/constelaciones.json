@@ -465,7 +465,7 @@
     "brillante": 5,
     "personajeId": "isis",
     "capituloId": "estrella_sotis",
-    "estado": "borrador"
+    "estado": "publicado"
   },
   {
     "id": "sah",
@@ -513,7 +513,7 @@
         "capituloTitulo": "El alma en Orión"
       }
     ],
-    "estado": "borrador"
+    "estado": "publicado"
   },
   {
     "id": "osa_set",
@@ -555,6 +555,6 @@
     "brillante": 0,
     "personajeId": "set",
     "capituloId": "alma_en_la_osa",
-    "estado": "borrador"
+    "estado": "publicado"
   }
 ]

@@ -172,6 +172,7 @@ dialog.ventana::backdrop { background: rgba(8, 5, 24, .74); backdrop-filter: blu
 .ficha:active { scale: .96; }
 .ficha > img, .ficha > .ficha-dibujo { width: 40px; height: 40px; border-radius: 50%; object-fit: cover; object-position: top; box-shadow: 0 0 0 1.5px rgba(255, 216, 103, .5); background: var(--noche-0); }
 .ficha > .ficha-dibujo { display: grid; place-items: center; color: var(--luz); }
+.ficha--obra { filter: grayscale(1); opacity: .85; }
 .ficha > .icono-ui { color: var(--laurel); margin-left: -2px; }
 .ficha.activo { color: var(--oro-claro); border-color: transparent; background: linear-gradient(180deg, #4a3a12F5, #221742F5) padding-box, var(--metal-canto) border-box; box-shadow: 0 0 18px rgba(255, 200, 90, .28); }
 

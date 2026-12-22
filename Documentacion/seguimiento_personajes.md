@@ -14,9 +14,9 @@ Además de la ilustración y su miniatura, regenerar las dos capas de la carta e
 
 [Teseo, candidata de Zeus y revisión visual](atlas_visual/README.md). La candidata del Egeo sigue pendiente. El [elenco visual](atlas_visual/elenco.md) identifica las 40 imágenes integradas como aprobadas por el [PR #59](https://github.com/willyesposito/JuegoMitosFeli/pull/59), posterior al inventario individual de abajo. Para esas versiones prevalece el registro de ese PR. Teseo fija el acabado de toda la colección.
 
-## Egipcia en borrador (21/12/2026)
+## Egipcia (cargada el 21/12/2026, publicada el 22/12/2026)
 
-10 imágenes entregadas para cargar junto con los personajes. No se registra aprobación estética. No se ven en el juego hasta que se publiquen.
+10 imágenes entregadas para cargar junto con los personajes. No se registra aprobación estética. Publicadas en el juego el 22/12/2026 con instrucción de Willy.
 
 Isis y Maat se reemplazaron el mismo día por versiones que coinciden con la carta (trono; alas y balanza).
 

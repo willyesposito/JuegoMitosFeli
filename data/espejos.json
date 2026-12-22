@@ -127,7 +127,7 @@
     "capituloGriego": "espejo_ra",
     "capituloEgipcio": "espejo_helios",
     "porque": "Grecia y Egipto miraron el mismo sol y lo imaginaron viajando: uno en carro, el otro en barca. Los dos pueblos necesitaban contar por qué vuelve cada mañana, porque de eso dependía todo lo demás.",
-    "estado": "borrador"
+    "estado": "publicado"
   },
   {
     "id": "musica",
@@ -137,7 +137,7 @@
     "capituloGriego": "espejo_osiris",
     "capituloEgipcio": "espejo_dioniso",
     "porque": "Los griegos vieron en Osiris a su Dioniso porque los dos juntaban a la gente sin usar la fuerza, con palabras, canciones y fiestas. Después cada historia sigue su camino.",
-    "estado": "borrador"
+    "estado": "publicado"
   },
   {
     "id": "busqueda",
@@ -147,7 +147,7 @@
     "capituloGriego": "espejo_isis",
     "capituloEgipcio": "espejo_demeter",
     "porque": "Las dos pierden a alguien y salen a buscarlo sin rendirse, y las dos historias quedan unidas a los campos que dan de comer. Los griegos mismos notaron el parecido.",
-    "estado": "borrador"
+    "estado": "publicado"
   },
   {
     "id": "futuro",
@@ -157,7 +157,7 @@
     "capituloGriego": "espejo_horus",
     "capituloEgipcio": "espejo_apolo",
     "porque": "Los dos tienen un don que todos quieren: mostrar lo que va a pasar. A Apolo se le preguntaba en Delfos, y a Horus se le miraban los ojos.",
-    "estado": "borrador"
+    "estado": "publicado"
   },
   {
     "id": "hermana",
@@ -167,7 +167,7 @@
     "capituloGriego": "espejo_bastet",
     "capituloEgipcio": "espejo_artemisa",
     "porque": "Heródoto reconoció a Artemisa en Bastet, y contó que en Egipto ella y Horus eran hermanos, como Artemisa y Apolo en Grecia. El mismo par de hermanos con otra familia.",
-    "estado": "borrador"
+    "estado": "publicado"
   },
   {
     "id": "ingenio",
@@ -177,7 +177,7 @@
     "capituloGriego": "espejo_thot",
     "capituloEgipcio": "espejo_hermes",
     "porque": "Los dos salen de los problemas pensando y no empujando. Los griegos estaban tan seguros del parecido que a la ciudad de Thot la llamaron Hermópolis, la ciudad de Hermes.",
-    "estado": "borrador"
+    "estado": "publicado"
   },
   {
     "id": "amor_egipto",
@@ -187,6 +187,6 @@
     "capituloGriego": "espejo_hathor",
     "capituloEgipcio": "espejo_afrodita",
     "porque": "Las dos están donde la gente se quiere, se arregla y celebra. Pero Hathor tiene además una cara de leona que la comparación no alcanza a explicar.",
-    "estado": "borrador"
+    "estado": "publicado"
   }
 ]

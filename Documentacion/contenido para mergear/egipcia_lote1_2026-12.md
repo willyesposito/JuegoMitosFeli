@@ -1,6 +1,6 @@
 # Egipcia, lote 1: fuentes, suavizado y dudas
 
-Contenido cargado en `data/` con estado `borrador` (no se ve en el juego). Las fuentes son traducciones al inglés de dominio público; no se consultaron papiros originales.
+Contenido cargado en `data/` y publicado el 22/12/2026. Las fuentes son traducciones al inglés de dominio público; no se consultaron papiros originales.
 
 Los anclajes `vinculo:` de los capítulos no base, el ícono y el color de cada carta son propuestas de carga, no vienen de las fuentes.
 
@@ -270,7 +270,7 @@ Los anclajes `vinculo:` de los capítulos no base, el ícono y el color de cada 
 
 # Egipto en modo Difícil y en los juegos (22/12/2026)
 
-Todo sigue en `borrador`: textos, mitos, constelaciones, viajes, pares y preguntas.
+Textos, mitos, constelaciones, viajes, pares y preguntas se publicaron el 22/12/2026. Los capítulos `cuarenta_y_dos` (Maat) y `juez_difuntos` (Osiris) se encienden jugando La Balanza de Maat.
 
 ## Qué se sumó
 
