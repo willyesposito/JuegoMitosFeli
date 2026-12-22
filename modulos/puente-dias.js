@@ -55,11 +55,17 @@ const lanzar = {
     const d = this.destino(), ve = { facil: 1, normal: .55, dificil: .45 }[dificultadActual()];
     return Array.from({ length: 12 }, (_, i) => { const f = (i + 1) / 12 * ve; return { x: 1 + (d.x - 1) * f, y: -1 + (d.y + 1) * f, alto: Math.sin(f * Math.PI) * 1.7 }; });
   },
-  baja(e) { e.preventDefault(); this.dedo = { id: e.pointerId, x: e.clientX, y: e.clientY }; },
+  // una casilla de dedo es el ancho del tablero en pantalla dividido tres, o menos si
+  // desde donde se apoyó el dedo no alcanza la pantalla para llegar al hueco más lejano
+  baja(e) {
+    e.preventDefault();
+    const r = $p("mar").getBoundingClientRect(), lejos = (hoy().filas + .4) / 3.2;
+    const u = Math.min(r.width / 4.2, r.height / 6, (innerHeight - e.clientY - 28) / lejos);
+    this.dedo = { id: e.pointerId, x: e.clientX, y: e.clientY, u };
+  },
   mueve(e) {
     if (!this.dedo || e.pointerId !== this.dedo.id || ocupado) return;
-    // una casilla de dedo es el ancho del tablero en pantalla dividido tres
-    const r = $p("mar").getBoundingClientRect(), u = Math.min(r.width / 4.2, r.height / 6);
+    const { u } = this.dedo;
     this.pull = { dx: (e.clientX - this.dedo.x) / u, dy: Math.min(3, (e.clientY - this.dedo.y) / u) };
     if (this.pull.dy < .15) this.pull = null;
     if (mar) mar.apunta(this.pull && this.arco(), this.pull); else dibujarTablero();
