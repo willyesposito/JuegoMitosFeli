@@ -20,5 +20,181 @@
     "fuente": "Project Gutenberg, ebook 32242",
     "licencia": "Dominio público",
     "estado": "publicado"
+  },
+  {
+    "personaje": "odin",
+    "archivo": "imagenes/galeria/odin-1.jpg",
+    "titulo": "Odín, el Padre de Todos",
+    "artista": "Firmado H. L. M.",
+    "anio": 1901,
+    "obra": "Ilustración de Asgard Stories, de Mary H. Foster y Mabel H. Cummings",
+    "fuente": "Project Gutenberg, ebook 37488",
+    "licencia": "Dominio público",
+    "estado": "publicado"
+  },
+  {
+    "personaje": "odin",
+    "archivo": "imagenes/galeria/odin-2.jpg",
+    "titulo": "Odín el caminante",
+    "artista": "Willy Pogany",
+    "anio": 1920,
+    "obra": "Ilustración de The Children of Odin, de Padraic Colum",
+    "fuente": "Project Gutenberg, ebook 24737",
+    "licencia": "Dominio público",
+    "estado": "publicado"
+  },
+  {
+    "personaje": "thor",
+    "archivo": "imagenes/galeria/thor-1.jpg",
+    "titulo": "Thor y Loki en el carro",
+    "artista": "Firmado H. L. M.",
+    "anio": 1901,
+    "obra": "Ilustración de Asgard Stories, de Mary H. Foster y Mabel H. Cummings",
+    "fuente": "Project Gutenberg, ebook 37488",
+    "licencia": "Dominio público",
+    "estado": "publicado"
+  },
+  {
+    "personaje": "thor",
+    "archivo": "imagenes/galeria/thor-2.jpg",
+    "titulo": "Thor contra la serpiente",
+    "artista": "Firmado H. L. M.",
+    "anio": 1901,
+    "obra": "Ilustración de Asgard Stories, de Mary H. Foster y Mabel H. Cummings",
+    "fuente": "Project Gutenberg, ebook 37488",
+    "licencia": "Dominio público",
+    "estado": "publicado"
+  },
+  {
+    "personaje": "loki",
+    "archivo": "imagenes/galeria/loki-1.jpg",
+    "titulo": "Loki se lleva a Iduna y sus manzanas",
+    "artista": "E. Boyd Smith",
+    "anio": 1902,
+    "obra": "Ilustración de In the Days of Giants, de Abbie Farwell Brown",
+    "fuente": "Project Gutenberg, ebook 44622",
+    "licencia": "Dominio público",
+    "estado": "publicado"
+  },
+  {
+    "personaje": "freya",
+    "archivo": "imagenes/galeria/freya-1.jpg",
+    "titulo": "Freya",
+    "artista": "Jacques Reich, según Johannes Gehrts",
+    "anio": 1895,
+    "obra": "Ilustración de Myths of Northern Lands, de H. A. Guerber",
+    "fuente": "Project Gutenberg, ebook 73021",
+    "licencia": "Dominio público",
+    "estado": "publicado"
+  },
+  {
+    "personaje": "freya",
+    "archivo": "imagenes/galeria/freya-2.jpg",
+    "titulo": "Freya en la cueva de los enanos",
+    "artista": "Louis Huard",
+    "anio": 1909,
+    "obra": "Ilustración de The Heroes of Asgard, de Annie y Eliza Keary",
+    "fuente": "Project Gutenberg, ebook 41283",
+    "licencia": "Dominio público",
+    "estado": "publicado"
+  },
+  {
+    "personaje": "heimdall",
+    "archivo": "imagenes/galeria/heimdall-1.jpg",
+    "titulo": "Heimdall junto al arcoíris",
+    "artista": "Willy Pogany",
+    "anio": 1920,
+    "obra": "Ilustración de The Children of Odin, de Padraic Colum",
+    "fuente": "Project Gutenberg, ebook 24737",
+    "licencia": "Dominio público",
+    "estado": "publicado"
+  },
+  {
+    "personaje": "tyr",
+    "archivo": "imagenes/galeria/tyr-1.jpg",
+    "titulo": "Tyr alimenta a Fenrir",
+    "artista": "Louis Huard",
+    "anio": 1909,
+    "obra": "Ilustración de The Heroes of Asgard, de Annie y Eliza Keary",
+    "fuente": "Project Gutenberg, ebook 41283",
+    "licencia": "Dominio público",
+    "estado": "publicado"
+  },
+  {
+    "personaje": "balder",
+    "archivo": "imagenes/galeria/balder-1.jpg",
+    "titulo": "Las flechas pasan de largo",
+    "artista": "E. Boyd Smith",
+    "anio": 1902,
+    "obra": "Ilustración de In the Days of Giants, de Abbie Farwell Brown",
+    "fuente": "Project Gutenberg, ebook 44622",
+    "licencia": "Dominio público",
+    "estado": "publicado"
+  },
+  {
+    "personaje": "njord",
+    "archivo": "imagenes/galeria/njord-1.jpg",
+    "titulo": "Skadi elige mirando solo los pies",
+    "artista": "Louis Huard",
+    "anio": 1909,
+    "obra": "Ilustración de The Heroes of Asgard, de Annie y Eliza Keary",
+    "fuente": "Project Gutenberg, ebook 41283",
+    "licencia": "Dominio público",
+    "estado": "publicado"
+  },
+  {
+    "personaje": "skadi",
+    "archivo": "imagenes/galeria/skadi-1.jpg",
+    "titulo": "Skadi caza en las montañas",
+    "artista": "Firmado H. L. M.",
+    "anio": 1901,
+    "obra": "Ilustración de Asgard Stories, de Mary H. Foster y Mabel H. Cummings",
+    "fuente": "Project Gutenberg, ebook 37488",
+    "licencia": "Dominio público",
+    "estado": "publicado"
+  },
+  {
+    "personaje": "sigurd",
+    "archivo": "imagenes/galeria/sigurd-1.jpg",
+    "titulo": "Sigurd y el dragón",
+    "artista": "Konrad Dielitz",
+    "anio": 1895,
+    "obra": "Ilustración de Myths of Northern Lands, de H. A. Guerber",
+    "fuente": "Project Gutenberg, ebook 73021",
+    "licencia": "Dominio público",
+    "estado": "publicado"
+  },
+  {
+    "personaje": "valquirias",
+    "archivo": "imagenes/galeria/valquirias-1.jpg",
+    "titulo": "Las valquirias cabalgan",
+    "artista": "Peter Nicolai Arbo",
+    "anio": 1895,
+    "obra": "Ilustración de Myths of Northern Lands, de H. A. Guerber",
+    "fuente": "Project Gutenberg, ebook 73021",
+    "licencia": "Dominio público",
+    "estado": "publicado"
+  },
+  {
+    "personaje": "fenrir",
+    "archivo": "imagenes/galeria/hijos-de-loki-1.jpg",
+    "titulo": "Los hijos de Loki",
+    "artista": "Willy Pogany",
+    "anio": 1920,
+    "obra": "Ilustración de The Children of Odin, de Padraic Colum",
+    "fuente": "Project Gutenberg, ebook 24737",
+    "licencia": "Dominio público",
+    "estado": "publicado"
+  },
+  {
+    "personaje": "hel",
+    "archivo": "imagenes/galeria/hijos-de-loki-1.jpg",
+    "titulo": "Los hijos de Loki",
+    "artista": "Willy Pogany",
+    "anio": 1920,
+    "obra": "Ilustración de The Children of Odin, de Padraic Colum",
+    "fuente": "Project Gutenberg, ebook 24737",
+    "licencia": "Dominio público",
+    "estado": "publicado"
   }
 ]

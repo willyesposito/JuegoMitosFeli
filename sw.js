@@ -1,7 +1,7 @@
 /* Service worker: deja el juego disponible offline una vez cargado.
    Al cambiar cualquier archivo, subir la versión para que se actualice la caché. */
 
-const VERSION = "feli-mitos-v3.11.0";
+const VERSION = "feli-mitos-v3.11.1";
 const ARCHIVOS = [
   "./",
   "index.html",
@@ -63,6 +63,21 @@ const ARCHIVOS = [
 const IMAGENES = [
   "imagenes/galeria/medusa-1.jpg",
   "imagenes/galeria/medusa-2.jpg",
+  "imagenes/galeria/odin-1.jpg",
+  "imagenes/galeria/odin-2.jpg",
+  "imagenes/galeria/thor-1.jpg",
+  "imagenes/galeria/thor-2.jpg",
+  "imagenes/galeria/loki-1.jpg",
+  "imagenes/galeria/freya-1.jpg",
+  "imagenes/galeria/freya-2.jpg",
+  "imagenes/galeria/heimdall-1.jpg",
+  "imagenes/galeria/tyr-1.jpg",
+  "imagenes/galeria/balder-1.jpg",
+  "imagenes/galeria/njord-1.jpg",
+  "imagenes/galeria/skadi-1.jpg",
+  "imagenes/galeria/sigurd-1.jpg",
+  "imagenes/galeria/valquirias-1.jpg",
+  "imagenes/galeria/hijos-de-loki-1.jpg",
   "imagenes/afrodita.jpg",
   "imagenes/agamenon.jpg",
   "imagenes/andromeda.jpg",
