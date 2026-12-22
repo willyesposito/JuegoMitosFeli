@@ -5,6 +5,8 @@
 
 > **Dirección visual del juego, desde el 21/12/2026.** Para animaciones, efectos, cartas en 3D, pantallas y portada manda `Documentacion/direccion_visual_juego.md`. Leerlo antes de tocar cualquier cosa visual. Las reglas de estilo de abajo gobiernan las ilustraciones de los personajes, no el movimiento ni las pantallas.
 
+> **Magia en las ilustraciones, desde el 22/12/2026.** Más magia, sin llegar a dar miedo y fiel al mito. Detalle en `Documentacion/estilo_visual_aprobado.md` §7.
+
 **Regla vigente — 2026-11-04: riqueza narrativa e identidad mítica.** Priorizar que se entienda quién es el personaje y qué episodio representa. Se permiten prendas de cortes distintos, capas, tejidos, bordados, cierres, equipo, desgaste y objetos narrativos cuando aporten identidad o sentido a la escena; no hay un máximo fijo de prendas ni de detalles. Antes de generar, registrar los detalles elegidos en la ficha o el preflight y distinguir: (a) atributo o episodio respaldado, citando fuente; (b) interpretación artística autorizada, sin presentarla como dato del mito. La autorización general de Willy permite estas decisiones de diseño sin pedir aprobación por cada cierre o material. Para nuevos poderes, animales, símbolos de identidad o hechos narrativos, verificar la fuente y actualizar la ficha antes de dibujarlos. No agregar por rutina ni copiar el mismo kit entre personajes. Mantener rostro, identificador, acción, silueta y jerarquía legibles. Revisar también las omisiones de elementos exigidos; respetar condiciones y alternativas. Esta regla reemplaza las prohibiciones generales de adornos, el inventario cerrado absoluto y la base lisa obligatoria. Las exclusiones específicas contra errores míticos, anacronismos y clones siguen vigentes salvo decisión posterior expresa. La calibración común de acabado se actualizó el 2026-11-07: seguir Documentacion/estilo_visual_aprobado.md.
 
 Detalle y decisiones individuales: `Documentacion/criterio_riqueza_narrativa_2026-11-04.md`. Ante contradicción con restricciones anteriores de detalle, rige esta decisión.
@@ -92,7 +94,8 @@ Campos base: `id`, `nombre`, `mitologia`, `titulo`, `dones`, `historia`, `porque
 - `capitulos`: array de `{ id, titulo, texto, porque, fuente, estado }`. El primero es siempre el base. `fuente` = `"descubrimiento"` o `<modulo>:<condicion>` (`cielo:`, `vinculo:`, `mapa:`, `ordena:`, `espejo:`, `reliquia:`, `encrucijada:`).
 - **Capítulos por tier:** dorado piso 3 sin techo; plateado 2-4; normal 1-3. Un personaje no está terminado hasta cubrir su piso. Los contadores publicados no se recalculan hacia abajo.
 - `tags_secretos`: clasificadores latentes para sets temáticos. Nunca se muestran como texto plano.
-- `pistas_deduccion`: 3 strings, de lo amplio a lo singular. Las usan los dos modos del Oráculo. Nunca nombran al personaje.
+- `pistas_historia`: 2 strings sobre su historia, de lo amplio a lo singular. Las usa el modo Fácil del Oráculo. Nunca nombran al personaje ni su mitología.
+- `pistas_deduccion`: 3 strings, de lo amplio a lo singular. Las usa el modo Difícil del Oráculo. Nunca nombran al personaje.
 - `preguntas`: pregunta guardián de la consulta dorada. La correcta se guarda en `correcta`; el Oráculo mezcla las opciones al mostrarlas. Ni la pregunta ni las opciones nombran al personaje de la carta.
 - Preguntas de lectura (otro archivo, `data/preguntas_lectura.json`): una por capítulo, `{ personaje, capitulo, texto, opciones, correcta, estado }`. Solo partida difícil, en la cara de capítulos de la Colección. Tienen que poder contestarse con el texto del propio capítulo, sin saber nada de afuera.
 - `constelacion`, `espejo`: ids opcionales de vínculo con módulos.

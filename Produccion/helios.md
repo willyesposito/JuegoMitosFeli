@@ -66,7 +66,7 @@ Prueba de silueta: reducida a mancha negra, tiene que seguir distinguiéndose de
 Elementos de base; completar con detalles narrativos trazables según la regla siguiente:
 
 1. **Carro del sol** — identificador principal. ADN.
-2. **Pistas secundarias autorizadas:** sol y líneas de movimiento. ADN. Subordinadas al identificador. Respetar las condiciones y alternativas del texto: «si hace falta» y «cuando corresponda» no exigen presencia incondicional; «o» no exige ambas opciones.
+2. **Pistas secundarias autorizadas:** caballos que tiran del carro, casco dorado con rayos, sol y líneas de movimiento. ADN. Subordinadas al identificador. Respetar las condiciones y alternativas del texto: «si hace falta» y «cuando corresponda» no exigen presencia incondicional; «o» no exige ambas opciones.
 3. **Vestimenta del vocabulario griego:** resolver cortes, capas, tejidos y detalles según identidad y episodio; documentar decisiones artísticas en el preflight.
 4. **Resolución funcional de vestimenta y calzado:** `Documentacion/adn_visual_personajes_v1.md`, sección «Regla común de vestimenta funcional y calzado — lote del 2026-09-28». Decisión de diseño de Willy aprobada el 2026-09-28; no es una atestación histórica.
    - **Vestimenta funcional:** Túnica lisa de corte sencillo, ajustada a la acción y a la silueta.

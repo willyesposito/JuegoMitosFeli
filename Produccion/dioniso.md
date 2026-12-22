@@ -154,7 +154,7 @@ Ejes numéricos que ya los separan: apertura corporal 9 contra 4, densidad visua
 | Piel | oliva media | canela |
 | Ojos | marrón cálido | ámbar |
 
-Silueta de Pan, para no repetirla: flauta de caña horizontal + cuerpo compacto + vegetación de bosque; no agregar patas, cuernos u otros rasgos anatómicos si la ficha visual no los autoriza expresamente.
+Silueta de Pan, para no repetirla: flauta de caña horizontal + cuerpo compacto + vegetación de bosque + patas de cabra y dos cuernos cortos.
 
 Pose de Pan, para no repetirla: sentado o apoyado tocando la flauta.
 
@@ -165,7 +165,7 @@ Ejes numéricos que ya los separan: apertura corporal 9 contra 5, dependencia de
 **Por qué se controla este par:** músicos con contorno orgánico y contexto vegetal.
 **Filtro numérico:** distancia ponderada 1.341; misma morfología y lectura; riesgo numérico bajo. No sustituye la comparación textual.
 
-- **Separador de silueta:** Dioniso: racimos/vides y tela teatral creando contorno orgánico + postura abierta de anfitrión. Cuerpo: adulto joven-maduro; contextura media. Frente a Pan: flauta de caña horizontal + cuerpo compacto + vegetación de bosque; no agregar patas, cuernos u otros rasgos anatómicos si la ficha visual no los autoriza expresamente. Cuerpo: adulto maduro; bajo y compacto. Conservar este contraste anatómico/corporal además del atributo; no resolverlo sólo por color u objeto.
+- **Separador de silueta:** Dioniso: racimos/vides y tela teatral creando contorno orgánico + postura abierta de anfitrión. Cuerpo: adulto joven-maduro; contextura media. Frente a Pan: flauta de caña horizontal + cuerpo compacto + vegetación de bosque + patas de cabra y dos cuernos cortos. Cuerpo: adulto maduro; bajo y compacto. Conservar este contraste anatómico/corporal además del atributo; no resolverlo sólo por color u objeto.
 - **Separador de pose:** Dioniso: una mano invita y otra sostiene máscara teatral o elemento de escena; celebración sin alcohol protagonista. Frente a Pan: sentado o apoyado tocando la flauta. No sustituir la acción del objetivo por la del comparador.
 - **Separador de composición:** Dioniso: formas orgánicas rodean sin cerrar el cuerpo; reservar aire para el gesto de invitación. Frente a Pan: composición baja con bosque lateral; aire alrededor de las cañas para que el instrumento sea legible. Conservar la distribución y el espacio negativo del objetivo, no copiar los del comparador.
 
