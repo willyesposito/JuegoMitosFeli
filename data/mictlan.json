@@ -1,0 +1,312 @@
+{
+  "estado": "borrador",
+  "etapas": [
+    {
+      "id": "montanas",
+      "titulo": "Las dos montañas",
+      "papel": "Primer papel",
+      "texto": "Al que se iba le daban unos papeles, uno para cada parte del camino. El primero es para pasar entre dos montañas que chocan una contra la otra. Vos sos el perro bermejo, del color de la arcilla. El viajero viene atrás, pisando donde vos pisaste.",
+      "guia": "Tocá una casilla de al lado para avanzar. Las montañas se mueven solo cuando vos te movés.",
+      "golpe": "Las montañas se cerraron justo ahí.",
+      "logro": "Del otro lado, las montañas siguen chocando. Ustedes ya pasaron.",
+      "tableros": [
+        {
+          "mapa": [
+            ".M...",
+            ".....",
+            ".....",
+            ".....",
+            ".....",
+            ".....",
+            "..P..",
+            "..V.."
+          ],
+          "peligro": {
+            "tipo": "montanas",
+            "filas": {
+              "3": {
+                "izq": [1, 2, 1, 0],
+                "der": [2, 3, 2, 0]
+              },
+              "4": {
+                "izq": [1, 0, 1, 2],
+                "der": [2, 0, 2, 3]
+              },
+              "5": {
+                "izq": [1, 2, 1, 0],
+                "der": [2, 3, 2, 0]
+              }
+            }
+          }
+        },
+        {
+          "mapa": [
+            "...M.",
+            "....#",
+            ".....",
+            ".....",
+            "..#..",
+            ".....",
+            "..P..",
+            "..V.."
+          ],
+          "peligro": {
+            "tipo": "montanas",
+            "filas": {
+              "2": {
+                "izq": [0, 0, 0, 1, 1, 1],
+                "der": [1, 0, 1, 3, 4, 3]
+              },
+              "3": {
+                "izq": [1, 1, 0, 0, 0, 1],
+                "der": [4, 3, 1, 0, 1, 3]
+              },
+              "4": {
+                "izq": [0, 1, 2, 2, 2, 1],
+                "der": [0, 1, 2, 3, 2, 1]
+              },
+              "5": {
+                "izq": [4, 3, 1, 0, 1, 3],
+                "der": [1, 1, 0, 0, 0, 1]
+              },
+              "6": {
+                "izq": [2, 0, 0, 1, 2, 2],
+                "der": [2, 1, 0, 1, 2, 3]
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "serpiente",
+      "titulo": "La que cuida el camino",
+      "papel": "Segundo papel",
+      "texto": "Una serpiente enorme guarda el camino. No los persigue: da siempre la misma ronda, y eso se puede aprender.",
+      "guia": "La serpiente avanza una casilla por cada paso tuyo. Cuidá también al viajero, que viene un paso atrás.",
+      "golpe": "La serpiente pasó justo por ahí.",
+      "logro": "La serpiente termina otra vuelta. Atrás de ella, el camino queda libre.",
+      "tableros": [
+        {
+          "mapa": [
+            "...M.",
+            "#...#",
+            ".....",
+            ".....",
+            "....#",
+            ".....",
+            "..P..",
+            "..V.."
+          ],
+          "peligro": {
+            "tipo": "serpiente",
+            "serpientes": [
+              {
+                "ronda": [[0, 3], [0, 4], [0, 5], [1, 5], [2, 5], [3, 5], [3, 4], [3, 3], [3, 2], [2, 2], [1, 2], [0, 2]],
+                "sale": 0,
+                "largo": 4
+              }
+            ]
+          }
+        },
+        {
+          "mapa": [
+            "...M.",
+            ".....",
+            "#....",
+            "....#",
+            "....#",
+            "....#",
+            "..P..",
+            "..V.."
+          ],
+          "peligro": {
+            "tipo": "serpiente",
+            "serpientes": [
+              {
+                "ronda": [[0, 2], [1, 2], [2, 2], [3, 2], [3, 3], [3, 4], [2, 4], [1, 4], [0, 4], [0, 3]],
+                "sale": 0,
+                "largo": 5
+              },
+              {
+                "ronda": [[2, 5], [3, 5], [4, 5], [4, 6], [3, 6], [2, 6]],
+                "sale": 4,
+                "largo": 4
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "lagartija",
+      "titulo": "Xochitónal",
+      "papel": "Tercer papel",
+      "texto": "Xochitónal, la lagartija verde, mira desde su piedra. Gira despacio y ve todo lo que hay en línea recta, hasta que otra piedra le tapa la vista.",
+      "guia": "No pisen donde llega su mirada. Las piedras la tapan.",
+      "golpe": "Xochitónal los vio pasar.",
+      "logro": "Xochitónal parpadea. Mira el papel, mira al perro y los deja seguir.",
+      "tableros": [
+        {
+          "mapa": [
+            "...M.",
+            "..#..",
+            ".....",
+            "#....",
+            "...#.",
+            "...#.",
+            "..P..",
+            "..V.."
+          ],
+          "peligro": {
+            "tipo": "lagartija",
+            "lagartijas": [
+              {
+                "x": 3,
+                "y": 3,
+                "mira": 0,
+                "gira": 1
+              },
+              {
+                "x": 2,
+                "y": 6,
+                "mira": 0,
+                "gira": 1
+              }
+            ]
+          }
+        },
+        {
+          "mapa": [
+            "...M.",
+            ".#...",
+            "....#",
+            ".#.#.",
+            ".....",
+            ".#..#",
+            "..P..",
+            "..V.."
+          ],
+          "peligro": {
+            "tipo": "lagartija",
+            "lagartijas": [
+              {
+                "x": 1,
+                "y": 6,
+                "mira": 0,
+                "gira": 1
+              },
+              {
+                "x": 3,
+                "y": 4,
+                "mira": 1,
+                "gira": 1
+              },
+              {
+                "x": 1,
+                "y": 4,
+                "mira": 1,
+                "gira": -1
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "viento",
+      "titulo": "El viento de obsidiana",
+      "papel": "Cuarto papel",
+      "texto": "Después de ocho llanuras y ocho cerros empieza el viento. Es tan frío y tan filoso que parece hecho de obsidiana, el vidrio negro de los volcanes. Para abrigarse de ese viento, la familia le había dado al viajero ropa y mantas.",
+      "guia": "Cuando sople, los dos tienen que estar detrás de una piedra.",
+      "golpe": "El viento los hizo volver atrás.",
+      "logro": "El viento queda atrás. Adelante se oye agua.",
+      "tableros": [
+        {
+          "mapa": [
+            ".M...",
+            "..#..",
+            "..#..",
+            ".....",
+            "#..#.",
+            "#.#..",
+            "..P..",
+            "..V.."
+          ],
+          "peligro": {
+            "tipo": "viento",
+            "ciclo": [0, 0, 0, 1]
+          }
+        },
+        {
+          "mapa": [
+            ".M...",
+            "...#.",
+            "...#.",
+            "##...",
+            "....#",
+            ".##..",
+            "..P..",
+            "..V.."
+          ],
+          "peligro": {
+            "tipo": "viento",
+            "ciclo": [0, 0, 1, 0, 0, -1]
+          }
+        }
+      ]
+    },
+    {
+      "id": "rio",
+      "titulo": "Chiconahuapan, los nueve ríos",
+      "papel": "Quinto papel",
+      "texto": "En la orilla esperan muchos perros. El blanco no cruza: dice que recién se lavó. El negro tampoco: dice que está manchado. Solo el bermejo se tira al agua cuando reconoce a su dueño. Entonces el viajero se sube a tu lomo.",
+      "guia": "El viajero va sobre tu lomo. Al final de cada paso, la corriente los lleva una casilla.",
+      "golpe": "La corriente los llevó de vuelta.",
+      "logro": "Cuatro años duró el viaje, y no lo hizo solo ni un día.",
+      "tableros": [
+        {
+          "mapa": [
+            "..M..",
+            ".....",
+            "#..#.",
+            "#....",
+            ".....",
+            "....#",
+            "..P..",
+            "....."
+          ],
+          "peligro": {
+            "tipo": "rio",
+            "corrientes": [0, 0, 1, 1, 0, 0, 1, 0]
+          }
+        },
+        {
+          "mapa": [
+            "M....",
+            ".##..",
+            ".....",
+            "...##",
+            "....#",
+            "#....",
+            "..P..",
+            "....."
+          ],
+          "peligro": {
+            "tipo": "rio",
+            "corrientes": [0, 0, -1, -1, -1, 1, 1, 0]
+          }
+        }
+      ]
+    }
+  ],
+  "final": {
+    "titulo": "El señor del Mictlán",
+    "texto": [
+      "Al final del camino, sentado en su trono, espera Mictlantecuhtli. El viajero le entrega los últimos papeles y los regalos que le dio su familia. El señor del Mictlán los recibe, y el viaje termina: el noveno lugar es un lugar de descanso.",
+      "Allá no se llegaba por haber sido bueno o malo. Casi todos hacían ese camino, los señores y los que trabajaban la tierra. Por eso importaba tanto lo que cada uno llevaba: los papeles, el abrigo y un perro que lo quisiera."
+    ],
+    "porque": "Los mexicas pensaban la muerte como un viaje largo, y a un viaje largo se va preparado. La familia no podía acompañar a quien se iba, pero sí podía ayudarlo: le daba papeles, ropa y un perro que supiera nadar. Cada regalo era una manera de seguir cuidándolo desde lejos.",
+    "nota": "Lo contaron ancianos mexicas a fray Bernardino de Sahagún, en el siglo XVI. Los tableros y los turnos los inventó este juego."
+  }
+}

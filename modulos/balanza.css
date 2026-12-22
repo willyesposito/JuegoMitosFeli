@@ -1,0 +1,38 @@
+/* La Balanza de Maat: solo lo propio del módulo. Lo demás está en tema.css.
+   La sala la dibuja modulos/carta3d/balanza.js; sin 3D queda la balanza en SVG. */
+
+:root { --luz: #ffbe6b; --tinte: 34, 18, 26; }
+body { background: radial-gradient(ellipse at 50% 34%, #6b3c1c, #2b1522 48%, #0f0818 90%) fixed; }
+
+.balanza-sala { flex: 1; min-height: 170px; position: relative; }
+#balanza-svg { position: absolute; inset: 0; width: 100%; height: 100%; fill: #e2ac4c; }
+#balanza-svg .hilo { fill: none; stroke: #e2ac4c; stroke-width: 1.2; }
+#balanza-svg .corazon { fill: #d8452a; }
+#balanza-svg .pluma { fill: #fff6e4; }
+#balanza-svg #balanza-piedras { fill: #3d333f; stroke: #8b7a86; }
+#balanza-cruz, #balanza-izq, #balanza-der { transition: transform .9s cubic-bezier(.3, 1.6, .5, 1); }
+.con-lienzo #balanza-svg { display: none; }
+
+/* La placa mantiene su alto para que la balanza no salte entre una frase y otra */
+.balanza-placa { flex: none; margin: 0 14px 4px; min-height: 252px; padding: 18px 20px 16px; display: flex; flex-direction: column; justify-content: center; gap: 12px; text-align: center; }
+.balanza-placa > * { animation: tema-llega .42s ease-out both; }
+.balanza-placa .relato { font-size: 1.1875rem; line-height: 1.42; text-align: left; margin: 0; max-width: none; }
+.balanza-quien { font: 800 1.0625rem/1.2 var(--voz); color: var(--luz); }
+.balanza-frase { font: 700 1.4375rem/1.3 var(--lectura); color: var(--marfil); text-wrap: balance; }
+.balanza-luego { font: 400 1.1875rem/1.4 var(--lectura); color: var(--marfil); text-wrap: pretty; }
+.balanza-fallo { display: inline-flex; align-items: center; justify-content: center; gap: 8px; font: 800 1.1875rem/1.2 var(--inscripcion); }
+.balanza-fallo.verdad { color: var(--laurel); }
+.balanza-fallo.pesa, .balanza-fallo.no { color: var(--arcilla); }
+.balanza-opciones { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.balanza-opciones .boton { min-height: 60px; padding: 10px 8px; font-size: 1.1875rem; }
+.balanza-opciones .icono-ui { width: 30px; height: 30px; }
+.balanza-placa .boton--llano { align-self: center; min-height: 44px; padding: 4px 14px; }
+.balanza-vida { max-height: 58dvh; overflow-y: auto; text-align: left; }
+.balanza-vida .relato { font-size: 1.1875rem; }
+
+@media (max-height: 700px) { .balanza-placa { min-height: 226px; padding: 14px 18px 12px; gap: 9px; } .balanza-frase { font-size: 1.25rem; } }
+@media (max-height: 480px) and (orientation: landscape) {
+  .pantalla { max-width: none; }
+  .balanza-sala, .guia { margin-right: 52%; }
+  .balanza-placa { position: absolute; z-index: 4; right: 10px; top: 64px; width: 50%; margin: 0; }
+}

@@ -233,6 +233,8 @@ function normalizarPerfil(p) {
   if (p.espejo && Array.isArray(p.espejo.completados)) base.espejo = p.espejo;
   if (p.reliquias && Array.isArray(p.reliquias.completados)) base.reliquias = p.reliquias;
   if (p.encrucijada && Array.isArray(p.encrucijada.completados)) base.encrucijada = p.encrucijada;
+  // Minijuegos de las mitologías nuevas (modulos/aventura.js, progresoAventura()).
+  for (const id of ["balanza", "puente", "mictlan"]) if (p[id] && Array.isArray(p[id].completos)) base[id] = p[id];
   // Preguntas de lectura de la partida difícil (app.js, estadoLectura()).
   if (p.lectura && Array.isArray(p.lectura.leidos)) base.lectura = p.lectura;
   for (const id of base.global.descubiertos) {

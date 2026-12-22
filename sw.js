@@ -1,7 +1,7 @@
 /* Service worker: deja el juego disponible offline una vez cargado.
    Al cambiar cualquier archivo, subir la versión para que se actualice la caché. */
 
-const VERSION = "feli-mitos-v3.17.0";
+const VERSION = "feli-mitos-v3.18.0";
 const ARCHIVOS = [
   "./",
   "index.html",
@@ -80,7 +80,24 @@ const ARCHIVOS = [
   "modulos/carta3d/cielo.js",
   "modulos/carta3d/mapa.js",
   "modulos/carta3d/oraculo.js",
-  "modulos/carta3d/vitrina.js"
+  "modulos/carta3d/vitrina.js",
+  "modulos/aventura.js",
+  "balanza.html",
+  "modulos/balanza.css",
+  "modulos/balanza.js",
+  "modulos/carta3d/balanza.js",
+  "data/balanza.json",
+  "puente.html",
+  "modulos/puente.css",
+  "modulos/puente.js",
+  "modulos/carta3d/puente.js",
+  "data/puente.json",
+  "mictlan.html",
+  "modulos/mictlan.css",
+  "modulos/mictlan.js",
+  "modulos/carta3d/mictlan.js",
+  "data/mictlan.json",
+  "modulos/mictlan-reglas.js"
 ];
 
 // Ilustraciones de personaje. Van una por una y no por carpeta: el service

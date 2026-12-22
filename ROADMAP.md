@@ -88,6 +88,56 @@ Nada de acá se construye sin instrucción explícita.
 * Dos sets temáticos quedaron sin sentido tras cambios de roster: "Tejedoras del Destino" y "Los Más Valientes".
 * **Pares de Espejo de los Mundos, a confirmar con Willy.** `espejos.json` tiene `zeus↔odin` y `heracles↔thor`. `MEMORY.md` §2 registra como decididos `Zeus↔Thor` y `Atenea↔Odín` (Atenea no aparece en ningún par del catálogo). Uno de los dos está desactualizado — no se tocó `espejos.json` en la sesión de subida de exigencia (agosto 2026) a la espera de esa confirmación.
 
+## 4 bis. Minijuegos de las mitologías nuevas (páginas de prueba, sin publicar)
+
+Construidos el 22/12/2026 para probar. No están en la portada, no encienden capítulos y sus textos están en borrador. Fuentes, interpretaciones y notas de suavizado: `Documentacion/contenido para mergear/minijuegos_nuevos_2026-12.md`. Lo común a los tres (progreso, hoja de cuento, arranque de la escena) está en `modulos/aventura.js`.
+
+### La Balanza de Maat (egipcia) — `balanza.html`
+
+* **Objetivo:** leer con atención la vida de alguien y descubrir qué frases son verdad.
+* **Disparador:** hoy, abrir `balanza.html`. Entrada en el hub: a definir por Willy.
+* **Secuencia:**
+
+| Paso | Sistema/Dato | Acción de la jugadora | Capítulo o resultado |
+|---|---|---|---|
+| 1 | `data/balanza.json`, `vida` | Lee la historia, en tres hojas | Conoce al personaje |
+| 2 | `frases` | Decide si cada frase es verdad o le pesa | Pluma o piedra en la balanza 3D |
+| 3 | `final` | Mira cómo quedó la balanza | Cómo sigue la historia y ¿Por qué? |
+| 4 | `cierre` | Termina los tres casos | «Los dos entierros» |
+
+* **Fuente de capítulos:** `balanza:<caso>` (propuesta). Presupuesto a definir: hasta 3.
+* **Excepciones:** al errar, la frase vuelve más tarde y se dice qué parte releer. En Difícil no se puede releer hasta errar.
+
+### El Puente de Rama (hindú) — `puente.html`
+
+* **Objetivo:** encajar piedras para construir en cinco días el puente a Lanka.
+* **Disparador:** hoy, abrir `puente.html`. Entrada en el hub: a definir por Willy.
+* **Secuencia:**
+
+| Paso | Sistema/Dato | Acción de la jugadora | Capítulo o resultado |
+|---|---|---|---|
+| 1 | `data/puente.json`, `dias` | Lee qué pasó ese día | Tablero de 14, 20, 21, 22 o 23 casillas, como las yojanas del poema |
+| 2 | `piedras`, `escollos` | Gira y arrastra las piedras hasta tapar el agua | El tramo queda firme |
+| 3 | `final` | Completa los cinco días | Vuelo sobre el puente, historia y ¿Por qué? |
+
+* **Fuente de capítulos:** `puente:<dia>` o `puente:final` (propuesta). Presupuesto a definir.
+* **Excepciones:** se puede sacar y probar sin límite. Hanuman siempre puede traer una piedra a su lugar. En Fácil la primera viene puesta; en Difícil sobra una.
+
+### El Viaje al Mictlán (azteca) — `mictlan.html`
+
+* **Objetivo:** pensar por adelantado, moviendo al perro bermejo que guía a quien viaja.
+* **Disparador:** hoy, abrir `mictlan.html`. Entrada en el hub: a definir por Willy.
+* **Secuencia:**
+
+| Paso | Sistema/Dato | Acción de la jugadora | Capítulo o resultado |
+|---|---|---|---|
+| 1 | `data/mictlan.json`, `etapas` | Lee la etapa y usa un papel | Montañas, serpiente, Xochitónal, viento de obsidiana o río |
+| 2 | `modulos/mictlan-reglas.js` | Avanza o espera, por turnos y sin reloj | Llegan los dos a la puerta |
+| 3 | `final` | Completa las cinco etapas | Llegada ante Mictlantecuhtli y ¿Por qué? |
+
+* **Fuente de capítulos:** `mictlan:<etapa>` (propuesta). Presupuesto a definir.
+* **Excepciones:** si algo los alcanza, se vuelve un solo paso. "Olfatear" muestra el próximo paso bueno. En Fácil hay un tablero por etapa; en Difícil no se marca el peligro del turno siguiente.
+
 ## 5. Checklist antes de publicar algo en vivo
 
 1. El contenido pasó de `"borrador"` a `"publicado"` **solo con instrucción textual de Willy**.

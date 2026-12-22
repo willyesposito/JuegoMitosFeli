@@ -1,0 +1,93 @@
+{
+  "estado": "borrador",
+  "dias": [
+    {
+      "titulo": "El arquitecto",
+      "texto": "Rama tiene que cruzar el mar para rescatar a Sita, y le pide paso al Océano. Espera tres días y no le contestan. Cuando tensa el arco, el Océano sale del agua y le da una idea: «Nala es hijo del constructor de los dioses. Que haga un puente, y yo lo voy a sostener».",
+      "logro": "Catorce yojanas en un solo día. Nala marca el camino y los vanaras, el pueblo mono, corren a buscar más piedra.",
+      "filas": 5,
+      "escollos": [[1, 2]],
+      "yojanas": 14,
+      "piedras": [
+        [[0, 0], [0, 1], [0, 2]],
+        [[0, 0], [0, 1], [0, 2], [1, 0]],
+        [[0, 0], [0, 1], [0, 2], [1, 2]],
+        [[0, 0], [0, 1], [1, 0]]
+      ],
+      "sobra": [[0, 0], [0, 1], [1, 0], [1, 1]]
+    },
+    {
+      "titulo": "Un bosque al hombro",
+      "texto": "Los vanaras traen los árboles enteros, algunos con las raíces y todo: palmeras, mangos, bambúes, granados en flor.",
+      "logro": "Treinta y cuatro yojanas. Cada roca que cae levanta el agua hasta el cielo.",
+      "filas": 7,
+      "escollos": [[0, 4]],
+      "yojanas": 20,
+      "piedras": [
+        [[0, 0], [0, 1], [0, 2], [1, 0]],
+        [[0, 0], [0, 1], [0, 2], [1, 0], [1, 2]],
+        [[0, 0], [0, 1], [1, 0]],
+        [[0, 0], [0, 1], [1, 1], [1, 2]],
+        [[0, 0], [1, 0], [1, 1], [2, 1]]
+      ],
+      "sobra": [[0, 0], [0, 1], [0, 2], [1, 2]]
+    },
+    {
+      "titulo": "Las cuerdas y las varas",
+      "texto": "Para que el puente no se tuerza, unos vanaras tienden cuerdas larguísimas. Otros sostienen varas para medir.",
+      "logro": "Cincuenta y cinco yojanas. El puente va derecho como la raya de un peinado: así lo cuenta el poema.",
+      "filas": 7,
+      "escollos": [],
+      "yojanas": 21,
+      "piedras": [
+        [[0, 0], [0, 1], [0, 2], [0, 3]],
+        [[0, 0], [0, 1], [0, 2], [1, 0]],
+        [[0, 0], [0, 1], [0, 2], [1, 1], [1, 2]],
+        [[0, 0], [0, 1], [1, 0]],
+        [[0, 0], [0, 1], [1, 1], [1, 2], [2, 1]]
+      ],
+      "sobra": [[0, 0], [0, 1], [1, 0], [1, 1]]
+    },
+    {
+      "titulo": "La ardilla",
+      "texto": "Cuentan en la India que una ardilla también quiso ayudar. Se mojaba, se revolcaba en la arena y la sacudía entre las piedras, para rellenar los huecos. Rama le acarició el lomo, y por eso las ardillas de allá tienen tres rayas.",
+      "logro": "Setenta y siete yojanas. Ninguna ayuda es demasiado chica.",
+      "filas": 8,
+      "escollos": [[2, 2], [0, 5]],
+      "yojanas": 22,
+      "piedras": [
+        [[0, 0], [0, 1], [0, 2]],
+        [[0, 0], [0, 1], [0, 2], [1, 0], [1, 2]],
+        [[0, 0], [0, 1], [0, 2], [1, 0], [2, 0]],
+        [[0, 0], [0, 1], [0, 2], [1, 2]],
+        [[0, 0], [0, 1], [1, 1], [1, 2], [2, 1]]
+      ],
+      "sobra": [[0, 0], [0, 1], [0, 2], [1, 0], [1, 1]]
+    },
+    {
+      "titulo": "La otra orilla",
+      "texto": "Ya se ven las torres de Lanka. Faltan veintitrés yojanas, el tramo más largo de todos.",
+      "logro": "¡Cien yojanas en cinco días! Los dioses se asoman para mirar.",
+      "filas": 8,
+      "escollos": [[1, 4]],
+      "yojanas": 23,
+      "piedras": [
+        [[0, 0], [0, 1], [0, 2], [0, 3]],
+        [[0, 0], [0, 1], [0, 2], [0, 3], [1, 3]],
+        [[0, 0], [0, 1], [0, 2], [1, 0], [1, 1]],
+        [[0, 0], [0, 1], [0, 2], [1, 0], [2, 0]],
+        [[0, 0], [0, 1], [0, 2], [1, 2]]
+      ],
+      "sobra": [[0, 1], [1, 0], [1, 1], [1, 2], [2, 1]]
+    }
+  ],
+  "final": {
+    "titulo": "Como la Vía Láctea en el cielo",
+    "texto": [
+      "Desde arriba, el puente se veía como la Vía Láctea cruzando la noche. Los dioses salieron a mirarlo. El ejército entero pasó saltando y gritando de alegría, tan fuerte que tapaba el ruido del mar.",
+      "Hanuman podía cruzar de un salto: ya lo había hecho antes, él solo, para encontrar a Sita y llevarle el anillo de Rama. Esta vez cruzó con Rama sentado sobre sus hombros. Del otro lado lo esperaba Rávana, el rey de Lanka, que se la había llevado."
+    ],
+    "porque": "Rama es un príncipe con un arco que hace temblar al mar, y aun así no cruza solo. El poema cuenta quién puso las piedras, quién sostuvo la cuerda y cuántas yojanas hizo cada día. La hazaña no es la fuerza de uno: es que miles se pongan de acuerdo. Entre la India y Sri Lanka hay de verdad una hilera de bancos de arena, y mucha gente la llama el puente de Rama.",
+    "nota": "Una yojana es una medida antigua de la India. Nadie sabe con exactitud cuánto mide: varios kilómetros."
+  }
+}

@@ -1,0 +1,34 @@
+/* El Viaje al Mictlán: solo lo propio del módulo. Lo demás está en tema.css.
+   El camino lo dibuja modulos/carta3d/mictlan.js; sin 3D queda el SVG. */
+
+:root { --luz: #ffab52; --tinte: 9, 34, 46; }
+body { background: radial-gradient(ellipse at 50% 20%, #12616a, #0a2c3e 46%, #070d1c 92%) fixed; overscroll-behavior: none; }
+
+.mictlan-camino { flex: 1; min-height: 220px; position: relative; touch-action: none; }
+#mictlan-svg { position: absolute; inset: 6px 0; width: 100%; height: calc(100% - 12px); }
+.con-lienzo #mictlan-svg { display: none; }
+#mictlan-svg .piso { fill: #1d5563; }
+#mictlan-svg .agua { fill: #177b8a; }
+#mictlan-svg .meta { fill: #f0a63c; }
+#mictlan-svg .piedra { fill: #35434d; stroke: #6d8791; stroke-width: .04; }
+#mictlan-svg .dano { fill: #c0452f; }
+#mictlan-svg .avisa { fill: none; stroke: #ff7a52; stroke-width: .07; stroke-dasharray: .16 .1; }
+#mictlan-svg .huella { fill: none; stroke: #ffd867; stroke-width: .07; }
+#mictlan-svg .perro { fill: #d9683a; stroke: #ffe9c4; stroke-width: .05; }
+#mictlan-svg .viajero { fill: #f6efdc; stroke: #22717c; stroke-width: .06; }
+#mictlan-svg .flecha { fill: none; stroke: #bff3ee; stroke-width: .06; stroke-linecap: round; stroke-linejoin: round; opacity: .75; }
+
+.mictlan-acciones { flex: none; display: grid; grid-template-columns: 48px 1fr 1fr; align-items: center; gap: 12px; padding: 8px 14px calc(16px + env(safe-area-inset-bottom)); }
+.mictlan-acciones .boton { min-height: 54px; padding: 8px 10px; }
+.mictlan-acciones [disabled] { opacity: .45; }
+
+.mictlan-placa { flex: none; margin: 0 14px calc(16px + env(safe-area-inset-bottom)); padding: 18px 20px 20px; display: flex; flex-direction: column; gap: 12px; text-align: center; animation: tema-llega .45s ease-out both; }
+.mictlan-placa h2 { font: 800 1.35rem/1.2 var(--inscripcion); color: var(--oro); text-wrap: balance; }
+.mictlan-placa .relato { font-size: 1.1875rem; line-height: 1.42; }
+.mictlan-papel { font: 800 1.0625rem/1.2 var(--voz); color: var(--luz); }
+
+@media (max-height: 480px) and (orientation: landscape) {
+  .pantalla { max-width: none; }
+  .mictlan-camino, .guia { margin-right: 46%; }
+  .mictlan-acciones, .mictlan-placa { position: absolute; right: 8px; top: 62px; width: 45%; margin: 0; }
+}
