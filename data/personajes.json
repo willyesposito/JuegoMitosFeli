@@ -1881,7 +1881,7 @@
         "texto": "Cuando Heródoto escribe sobre Egipto, dice que Isis, en griego, es Deméter. Las dos salen a buscar a alguien que les fue quitado: Deméter a su hija Perséfone, Isis a su esposo Osiris. Y en el camino las dos cuidan al hijo de una casa de reyes e intentan volverlo inmortal con el fuego.",
         "porque": "Son historias sobre no rendirse. Que las dos diosas se detengan a cuidar a un chico en plena búsqueda muestra que la tristeza no les quitó las ganas de dar.",
         "fuente": "espejo:isis",
-        "estado": "borrador"
+        "estado": "publicado"
       }
     ],
     "preguntas": [
@@ -2130,7 +2130,7 @@
         "texto": "Heródoto cuenta que a Horus, en griego, se lo llama Apolo. Tienen en común algo más que el nombre: a Apolo la gente iba a preguntarle por el futuro en su templo de Delfos, y un relato egipcio dice que quien mira los ojos azules de Horus ve reflejado en ellos lo que va a pasar. Por eso lo buscaban los dioses y las personas.",
         "porque": "Saber lo que viene da tranquilidad, y los dos pueblos pusieron ese don en un dios joven y brillante.",
         "fuente": "espejo:horus",
-        "estado": "borrador"
+        "estado": "publicado"
       }
     ],
     "preguntas": [
@@ -2228,7 +2228,7 @@
         "texto": "Heródoto escribió que la diosa de la ciudad de Bubastis, a quien conocemos como Bastet, es en griego Artemisa. Contó además algo curioso: según los egipcios, Apolo y Artemisa eran hijos de Dioniso y de Isis, o sea de Osiris e Isis, y Leto no era su madre sino quien los crió y protegió.",
         "porque": "El mismo par de hermanos, con otra familia. Los mitos viajan, y cada pueblo acomoda los parentescos a su manera.",
         "fuente": "espejo:bastet",
-        "estado": "borrador"
+        "estado": "publicado"
       }
     ],
     "preguntas": [
@@ -2414,7 +2414,7 @@
         "texto": "En un relato egipcio, Hathor aparece presentada como la diosa del amor, «a la que los griegos llaman Afrodita». Afrodita despierta el amor con solo proponérselo y hace más bello todo lo que la rodea. A Hathor se la celebraba con música y con una cerveza especial.",
         "porque": "El amor, la belleza y la fiesta van juntos en los dos pueblos: son cosas que hacen que la gente quiera reunirse.",
         "fuente": "espejo:hathor",
-        "estado": "borrador"
+        "estado": "publicado"
       }
     ],
     "preguntas": [
@@ -2600,7 +2600,7 @@
         "texto": "Cuando Plutarco cuenta los mitos de Egipto, llama Hermes al dios Thot. Los dos resuelven con ingenio lo que no se puede resolver a la fuerza: Hermes inventó la lira con el caparazón de una tortuga e hizo las paces con Apolo, y Thot ganó cinco días nuevos jugando a los dados con la luna.",
         "porque": "Para griegos y egipcios, ser listo también servía para arreglar problemas de otros, no solo para salirse con la suya.",
         "fuente": "espejo:thot",
-        "estado": "borrador"
+        "estado": "publicado"
       }
     ],
     "preguntas": [
@@ -2687,7 +2687,7 @@
         "texto": "Plutarco cuenta que Osiris, un dios de Egipto, recorrió el mundo casi sin armas, convenciendo a la gente con la palabra, la poesía y la música. Por eso, dice, los griegos lo tenían por el mismo dios que Dioniso. Heródoto lo había escrito siglos antes: Osiris, en griego, es Dioniso.",
         "porque": "Al encontrar en Egipto un dios que reunía a la gente con música, los griegos reconocieron a uno de los suyos. Así entendían lo desconocido: buscando a quién se parecía.",
         "fuente": "espejo:osiris",
-        "estado": "borrador"
+        "estado": "publicado"
       }
     ],
     "preguntas": [
@@ -2910,7 +2910,7 @@
         "texto": "Helios cruza el cielo en un carro. En Egipto, Ra lo cruza en una barca. Cuando el griego Heródoto viajó por Egipto, contó que en la ciudad de Heliópolis, que en griego quiere decir «ciudad del Sol», se hacía una gran fiesta. Él llamaba al sol Helios; los egipcios de esa ciudad lo conocían como Ra. Los dos hacen cada día el mismo camino: salen por el este y se esconden por el oeste.",
         "porque": "Cada pueblo imaginó el viaje del sol con lo que mejor conocía: los griegos, con caballos y un carro; los egipcios, que vivían junto a un gran río, con una barca.",
         "fuente": "espejo:ra",
-        "estado": "borrador"
+        "estado": "publicado"
       }
     ],
     "preguntas": [
@@ -7120,7 +7120,7 @@
         "texto": "Antes de que existiera el cielo o la tierra, solo había un océano oscuro e inmóvil llamado Nun, donde todo lo que iba a nacer dormía sin poder moverse. De ese océano se levantó Jepri, el que se hace a sí mismo, a quien después se conoció como Ra. Al salir no encontró nada firme donde apoyar los pies, así que pronunció el nombre del lugar donde quería pararse, y ese lugar apareció. Para los egipcios crear era pensar algo en el corazón y decirlo en voz alta. Desde entonces Ra reina sobre dioses y personas. Cada mañana sale por el horizonte del este al frente de su cortejo, cruza el cielo y, al atardecer, se hunde en el oeste para iluminar la oscuridad espesa del Duat, el mundo de la noche. Allí lo espera Apofis, un monstruo que quiere tragarse el disco del sol, y cada amanecer Ra lo vence con un conjuro y vuelve a salir.",
         "porque": "Los egipcios vivían de un sol que sale todos los días y de un río que crece todos los años, y este mito explica que nada de eso es automático. El orden del mundo nace de un acto creador y se renueva cada mañana frente a un enemigo que quiere deshacerlo. Es una forma de pensar la naturaleza como un equilibrio que hay que sostener.",
         "fuente": "descubrimiento",
-        "estado": "borrador"
+        "estado": "publicado"
       },
       {
         "id": "ojo_cerveza",
@@ -7128,7 +7128,7 @@
         "texto": "Ra había reinado tanto tiempo que las personas empezaron a murmurar: decían que estaba viejo, que sus huesos eran de plata, su carne de oro y su pelo de lapislázuli. Ra reunió en secreto a los dioses en la Gran Casa de Heliópolis y, por consejo de ellos, mandó a su Ojo, en forma de la diosa Hathor, a castigar a los rebeldes. El Ojo se lanzó con tanta furia que después ni Ra pudo detenerla. Entonces ideó un plan: mandó traer del sur un fruto que da sueño, y las mujeres de Heliópolis prepararon siete mil jarras de cerveza de cebada teñida de rojo. Al amanecer la derramaron sobre los campos. La diosa la vio, creyó que era lo que había venido a buscar, bebió hasta quedar dormida y se olvidó de su furia. Ra le dijo: «Ven en paz, dulce». Poco después, cansado, subió al lomo de Nut convertida en vaca y se fue al cielo. Allí creó los Campos de Juncos y las estrellas.",
         "porque": "El mito cuenta que un poder desatado no siempre se frena con otro poder: Ra detiene a su Ojo con astucia, sin pelear. También explica por qué el dios del sol vive en el cielo y no entre las personas, y por qué en las fiestas de Hathor se tomaba una cerveza especial para recordarlo.",
         "fuente": "ordena:cerveza_roja",
-        "estado": "borrador"
+        "estado": "publicado"
       },
       {
         "id": "nombre_secreto",
@@ -7136,7 +7136,7 @@
         "texto": "Ra gobernaba por el poder de su nombre secreto, que nadie conocía: ni los dioses, ni las personas. Isis lo quería, para tener más poder que los dioses. Ra ya era muy viejo y su saliva caía a la tierra. Isis la mezcló con barro y moldeó una serpiente, y la dejó en el camino por donde Ra cruzaba el cielo. Al pasar, la serpiente lo mordió, y el veneno le corrió por el cuerpo como el Nilo cuando desborda. Los dioses no pudieron curarlo. Isis se acercó y le dijo que solo vive el que es llamado por su nombre. Ra le dio los nombres que todos conocen: «Jepri en la mañana, Ra al mediodía, Atum al atardecer». Isis esperó, porque el verdadero faltaba. El dolor creció, y Ra aceptó que su nombre pasara de su pecho al de ella. Antes, Isis le hizo jurar que sus dos ojos, el sol y la luna, serían de Horus. Dijo la Palabra de Poder y el veneno se fue.",
         "porque": "Para los egipcios, saber el nombre verdadero de alguien era tener poder sobre su esencia. Isis, la sanadora, no gana el nombre por la fuerza sino por saber esperar y por ofrecer ayuda a cambio. Y de paso el mito explica por qué los ojos de Ra, el sol y la luna, son los ojos de Horus.",
         "fuente": "vinculo:isis",
-        "estado": "borrador"
+        "estado": "publicado"
       },
       {
         "id": "espejo_helios",
@@ -7144,7 +7144,7 @@
         "texto": "En Grecia el sol también tiene quien lo lleve: Helios, que conduce un carro que nadie más puede manejar sin quemarse. Ra, en cambio, navega en su barca. Y cuando se esconde por el oeste su viaje no termina: baja al Duat, el mundo de la noche, donde tiene que vencer a Apofis, el monstruo que quiere tragarse el disco del sol, para poder salir otra vez.",
         "porque": "Los dos pueblos se preguntaron qué hace falta para que el sol salga de nuevo. Los egipcios contestaron con una pelea que se gana cada noche, y por eso el amanecer era para ellos un triunfo.",
         "fuente": "espejo:helios",
-        "estado": "borrador"
+        "estado": "publicado"
       }
     ],
     "pistas_deduccion": [
@@ -7154,7 +7154,7 @@
     ],
     "preguntas": [
       {
-        "texto": "¿Qué hace Ra cada mañana frente al monstruo Apofis?",
+        "texto": "¿Qué hace este dios cada mañana frente al monstruo Apofis?",
         "opciones": [
           "Lo frena con un conjuro y vuelve a salir",
           "Lo atrapa y lo encierra para siempre en su barca",
@@ -7163,7 +7163,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Dónde se hunde Ra al atardecer?",
+        "texto": "¿Dónde se hunde este dios al atardecer?",
         "opciones": [
           "En el oeste, hacia el mundo de la noche",
           "En el este, junto al río sagrado",
@@ -7172,7 +7172,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Qué detalle hace especial al nombre de Ra?",
+        "texto": "¿Qué detalle hace especial al nombre de este dios?",
         "opciones": [
           "Es secreto y de él depende su poder",
           "Es el único nombre que se escribe en piedra",
@@ -7180,6 +7180,10 @@
         ],
         "correcta": 0
       }
+    ],
+    "pistas_historia": [
+      "Cada día cruza el cielo y cada noche sigue su viaje por el mundo de la oscuridad.",
+      "Navega en una barca y tiene que frenar a un monstruo que quiere tragarse su luz."
     ]
   },
   {
@@ -7213,7 +7217,7 @@
         "texto": "Osiris fue rey de Egipto y sacó a su pueblo de una vida salvaje: les enseñó a usar el grano, les dio leyes y les enseñó a honrar a los dioses. Después recorrió el mundo entero, pero casi sin armas: convencía con la palabra, la poesía y la música. Mientras estuvo de viaje, su hermano Set no se animó a hacer nada, porque Isis cuidaba muy bien el trono. Cuando Osiris volvió, Set preparó un plan junto a setenta y dos cómplices y a una reina de Etiopía llamada Aso. En secreto tomó la medida del cuerpo de Osiris y mandó a fabricar un cofre muy hermoso, justo de ese tamaño. Lo llevó a un banquete y prometió regalarlo a quien entrara perfecto. Uno tras otro lo probaron y a nadie le quedaba bien. Cuando Osiris se acostó, calzaba justo, y los conspiradores cerraron la tapa. Después arrojaron el cofre al río y la corriente lo llevó hasta el mar.",
         "porque": "Egipto contaba el origen de la civilización como el regalo de un rey bueno: el grano, las leyes y el culto. Y contaba también que ese orden no era seguro, porque la envidia de un hermano alcanzaba para romperlo. El mito deja una idea clara: la bondad sin desconfianza queda expuesta. A la vez es el comienzo de la historia que más tarde explica el ciclo del Nilo.",
         "fuente": "descubrimiento",
-        "estado": "borrador"
+        "estado": "publicado"
       },
       {
         "id": "catorce_lugares",
@@ -7221,7 +7225,7 @@
         "texto": "Isis recuperó el cofre en Biblos y lo escondió, pero una noche Set, que cazaba a la luz de la luna, lo encontró. Reconoció el cuerpo de su hermano y, fuera de sí, lo dividió en catorce partes y las tiró por todo el país. Isis salió a buscarlas en una barca de papiro por los pantanos, y cuentan que por eso los cocodrilos no tocan a quien navega en una barca de papiro. Donde encontraba un trozo, hacía un funeral, y por eso en Egipto había muchos lugares donde se decía que descansaba Osiris. Otros cuentan que hizo muchas imágenes y las mandó a cada ciudad, para que Set no supiera cuál era el verdadero cuerpo. Osiris, desde el otro mundo, volvió a entrenar a su hijo Horus para el combate, y se quedó como rey de los muertos. Abidos y Menfis se disputaban el honor de guardarlo, y muchos egipcios querían ser enterrados cerca de él.",
         "porque": "El mito explica por qué Osiris tiene tantos santuarios, y también por qué los egipcios querían ser enterrados cerca de él. Convierte una pérdida en una presencia que se reparte por todo el país. A diferencia de otras historias de inmortalidad, Osiris no vuelve a reinar entre los vivos: reina entre los muertos y, desde allí, cuida a los suyos.",
         "fuente": "mapa:busqueda_isis",
-        "estado": "borrador"
+        "estado": "publicado"
       },
       {
         "id": "juez_difuntos",
@@ -7229,7 +7233,7 @@
         "texto": "Al fondo de la Sala de la Doble Verdad, Osiris está sentado en un trono dentro de un santuario con forma de cofre, y detrás de él están Isis y Neftis. Los difuntos llegaban hasta él después de pasar por una balanza donde se pesaba su corazón, mientras Thot, el escriba de los dioses, anotaba el resultado. Si el corazón no pesaba más que la pluma de la verdad, Thot decía ante los dioses: «No se encontró maldad en él». Los dioses repetían que su nombre no olía mal y que le correspondía una casa para siempre en el Campo de las Ofrendas. A ese difunto se lo llamaba «Osiris», con su propio nombre detrás, porque en su pureza se parecía al dios que había vuelto de la muerte. Por eso en los papiros funerarios el difunto aparece siempre como «el Osiris Ani».",
         "porque": "El Libro de los Muertos presenta a Osiris como un modelo y no solo como un juez: quien vive con verdad se vuelve igual a él. Esa idea hacía de la justicia una promesa para cada persona y no un privilegio del faraón. Es una forma de decirle a quien leía el papiro: tu vida sirve de prueba.",
         "fuente": "vinculo:thot",
-        "estado": "borrador"
+        "estado": "publicado"
       },
       {
         "id": "estrellas_sah",
@@ -7237,7 +7241,7 @@
         "texto": "Los egipcios veían en las estrellas de Orión a una figura que llamaban Sah. En el Libro de los Muertos, quien habla dice que es Osiris, y también que es Sah, que recorre sus dominios delante de las estrellas del cielo. Otro texto, que se presenta como escrito por Isis para su hermano, pide que el cuerpo de él brille en las estrellas de Orión, en el pecho de Nut, la diosa del cielo.",
         "porque": "Si Osiris volvió de la muerte, ponerlo en el cielo era decir que sigue presente: cada noche que Orión aparece, ahí está. Y los egipcios querían lo mismo para los suyos: brillar junto a él.",
         "fuente": "cielo:sah",
-        "estado": "borrador"
+        "estado": "publicado"
       },
       {
         "id": "espejo_dioniso",
@@ -7245,7 +7249,7 @@
         "texto": "En Grecia, Dioniso es el dios del teatro y de las fiestas: le gusta reunir a la gente para celebrar y contar historias. Osiris también reunía: enseñó a usar el grano, dio leyes y recorrió el mundo convenciendo con música. Pero su historia toma después otro camino, porque vuelve de la muerte y se queda como rey de los muertos.",
         "porque": "Que dos dioses se parezcan en algo no los hace iguales. Los griegos veían en Osiris a su Dioniso; los egipcios veían además al juez que recibe a cada persona al final.",
         "fuente": "espejo:dioniso",
-        "estado": "borrador"
+        "estado": "publicado"
       }
     ],
     "pistas_deduccion": [
@@ -7255,7 +7259,7 @@
     ],
     "preguntas": [
       {
-        "texto": "¿Qué enseñó Osiris al pueblo cuando fue rey?",
+        "texto": "¿Qué enseñó este dios al pueblo cuando fue rey?",
         "opciones": [
           "El uso del grano, las leyes y el culto a los dioses",
           "La forma de construir barcas, fortalezas y caminos",
@@ -7273,7 +7277,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Qué papel tiene Osiris en el otro mundo?",
+        "texto": "¿Qué papel tiene este dios en el otro mundo?",
         "opciones": [
           "Es el señor de los muertos y su modelo",
           "Es el guardián que cuida las puertas de entrada",
@@ -7281,6 +7285,10 @@
         ],
         "correcta": 0
       }
+    ],
+    "pistas_historia": [
+      "Fue un rey que enseñó a sembrar y a hacer leyes, hasta que su hermano le tendió una trampa.",
+      "Quedó encerrado en un cofre y terminó siendo el rey de quienes mueren."
     ]
   },
   {
@@ -7314,7 +7322,7 @@
         "texto": "Cuando Isis supo lo que había pasado, se cortó un mechón de pelo, se puso ropa de luto y salió a buscar el cofre de Osiris. Unos niños que habían visto todo le dijeron por qué boca del Nilo lo habían tirado al mar, y por eso los egipcios creyeron siempre que los niños saben adivinar el futuro. El cofre había llegado a Biblos, donde había quedado atrapado dentro de un árbol que creció a su alrededor. El rey de la ciudad, Malcander, había cortado ese árbol para usarlo como columna de su palacio. Isis llegó a Biblos, se sentó junto a un pozo, y trató con tanta amabilidad a las sirvientas de la reina Astarté que su pelo y su cuerpo quedaron perfumados. La reina la hizo llamar y la puso a cuidar a su hijo. Isis lo alimentaba con un dedo y, de noche, quemaba con fuego lo que tenía de mortal. La reina la descubrió y gritó. Entonces la diosa se dio a conocer y pidió la columna.",
         "porque": "La historia junta dos ideas: el amor de una esposa que no se rinde y una diosa que, por un momento, quiere dar la inmortalidad a un niño ajeno. Los griegos veían en ella un parecido con otra madre que busca a su hija y quiere hacer inmortal a un niño. Para los egipcios, era una prueba de que Isis protegía al que la trataba con amabilidad.",
         "fuente": "descubrimiento",
-        "estado": "borrador"
+        "estado": "publicado"
       },
       {
         "id": "siete_escorpiones",
@@ -7322,7 +7330,7 @@
         "texto": "Un atardecer, Thot llamó a Isis para que saliera de su casa, y ella salió con siete escorpiones que la escoltaban y le abrían camino, y les ordenó que no miraran a ningún niño ni a ningún ser pequeño. Llegaron a las marismas del norte, y allí una mujer llamada Gloria vio a Isis cansada y le cerró la puerta, por miedo a los escorpiones. Otra mujer de las marismas la dejó entrar. Los escorpiones, enojados, juntaron el veneno de todos y se lo dieron a uno de ellos, Tefen, que se coló por una rendija y picó al hijo de Gloria. El niño enfermó gravemente y Gloria pidió ayuda, pero nadie la escuchó. Isis oyó el llanto, volvió y dijo: «El niño vivirá y el veneno morirá». Con sus palabras de poder sacó el veneno, y el niño se curó. Gloria, arrepentida, llevó todas sus joyas a la casa de la mujer que había recibido a Isis.",
         "porque": "La historia dice que cerrarle la puerta a alguien que llega cansado tiene consecuencias, y que la magia de Isis cura incluso a quien la rechazó. Los egipcios la recitaban sobre las picaduras de escorpión, y este era el relato que respaldaba el conjuro. Por eso Isis aparece como sanadora de gente común y no solo de reyes.",
         "fuente": "ordena:escorpiones_isis",
-        "estado": "borrador"
+        "estado": "publicado"
       },
       {
         "id": "corona_cabeza_vaca",
@@ -7330,7 +7338,7 @@
         "texto": "Cuando Horus creció, la guerra contra Set duró varios días y terminó con Horus como ganador. Isis recibió a Set atado, pero en lugar de castigarlo lo soltó y lo dejó ir. Horus no lo pudo soportar y, enojado, le arrancó de la cabeza la corona real. Entonces intervino Thot, el escriba de los dioses, y puso en su lugar una cabeza de vaca a modo de casco. Cuando Set acusó a Horus de no ser hijo legítimo de Osiris, Thot actuó como su defensor y los dioses declararon que sí lo era. Después, Set perdió otras dos batallas. En este relato Isis es la protectora de Horus y también la que quiere frenar la venganza.",
         "porque": "Es de los pocos momentos donde madre e hijo no coinciden: ella perdona a Set, él no. Plutarco lo cuenta como parte de una guerra que Horus gana y de un juicio donde un dios sabio lo defiende. El mito deja ver que incluso los dioses discuten qué es la justicia y cuándo vale perdonar.",
         "fuente": "vinculo:horus",
-        "estado": "borrador"
+        "estado": "publicado"
       },
       {
         "id": "estrella_sotis",
@@ -7338,7 +7346,7 @@
         "texto": "Plutarco cuenta lo que decían los sacerdotes egipcios: los cuerpos de los dioses descansan en la tierra, pero sus almas brillan en el cielo como estrellas. La de Isis es la que ellos llamaban Sotis y los griegos, la estrella del Perro: Sirio, la que más brilla en la noche. Entre todas, era la de Isis porque traía la crecida del Nilo. Cada año el río subía, cubría los campos y dejaba la tierra lista para sembrar.",
         "porque": "Para un pueblo que vivía de la crecida, la estrella de Isis anunciaba que el agua volvía. El mito une lo que pasa arriba con lo que pasa abajo: la diosa que en las historias busca y repara es también la que avisa que la tierra va a revivir.",
         "fuente": "cielo:sotis",
-        "estado": "borrador"
+        "estado": "publicado"
       },
       {
         "id": "espejo_demeter",
@@ -7346,7 +7354,7 @@
         "texto": "En Grecia hay otra diosa que busca sin parar: Deméter. Cuando su hija Perséfone no está con ella, se entristece y los campos descansan; cuando vuelve, la tierra florece. Isis busca a Osiris por el río y los pantanos. Las dos historias están unidas a la tierra que da de comer: la de Deméter explica las estaciones, y la de Isis se contaba junto a la crecida del Nilo.",
         "porque": "Los dos pueblos ataron una gran pérdida al ritmo de los campos: lo que se va, vuelve. Contarlo así ayudaba a esperar.",
         "fuente": "espejo:demeter",
-        "estado": "borrador"
+        "estado": "publicado"
       }
     ],
     "pistas_deduccion": [
@@ -7356,7 +7364,7 @@
     ],
     "preguntas": [
       {
-        "texto": "¿Quién le dijo a Isis por dónde había salido el cofre?",
+        "texto": "¿Quién le dijo a esta diosa por dónde había salido el cofre?",
         "opciones": [
           "Unos niños que habían visto todo",
           "Un pescador que vivía en la costa",
@@ -7365,7 +7373,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Qué hizo Isis para que no la reconocieran en el palacio de Biblos?",
+        "texto": "¿Qué hizo esta diosa para que no la reconocieran en el palacio de Biblos?",
         "opciones": [
           "Se sentó junto a un pozo y trató bien a las sirvientas",
           "Se disfrazó de reina y entró por la puerta principal",
@@ -7374,7 +7382,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Con qué recitaba Isis los conjuros que curaban?",
+        "texto": "¿Con qué recitaba esta diosa los conjuros que curaban?",
         "opciones": [
           "Con palabras de poder",
           "Con hierbas del desierto",
@@ -7382,6 +7390,10 @@
         ],
         "correcta": 0
       }
+    ],
+    "pistas_historia": [
+      "Cuando perdió a quien amaba, salió a buscarlo y no paró hasta encontrarlo.",
+      "Conoce palabras mágicas que curan, y una vez la escoltaron siete escorpiones."
     ]
   },
   {
@@ -7415,7 +7427,7 @@
         "texto": "Osiris, ya en el mundo de los muertos, volvió a ayudar a su hijo Horus y lo entrenó para el combate. Un día le preguntó qué le parecía lo más noble que podía hacer un hombre. Horus contestó que vengar a su padre y a su madre cuando los lastiman. Después le preguntó qué animal le parecía más útil para ir a la batalla. Horus dijo que el caballo. Osiris se sorprendió: ¿por qué no un león? Horus explicó que el león sirve a quien necesita ayuda, pero que el caballo sirve para perseguir al enemigo que escapa. Osiris quedó muy conforme, porque vio que su hijo ya estaba listo para ser soldado. Muchos se pasaron al bando de Horus. Después de varios días de combate, Horus venció a Set. Cuando Set lo acusó de no ser hijo legítimo de Osiris, el dios Thot lo defendió ante el tribunal, y todos los dioses lo declararon legítimo.",
         "porque": "El mito explica cómo un hijo recibe el trono de un padre que ya no está: no lo hereda por la fuerza sino por un entrenamiento y por un tribunal que lo reconoce. Los reyes egipcios se llamaban «Horus» al asumir el trono, y esta historia les daba un modelo: quien reina es quien sabe pensar la batalla y además es reconocido como legítimo.",
         "fuente": "descubrimiento",
-        "estado": "borrador"
+        "estado": "publicado"
       },
       {
         "id": "infancia_isla",
@@ -7423,7 +7435,7 @@
         "texto": "Cuando Osiris murió, Isis tomó a su pequeño hijo Horus y escapó con él hacia los pantanos del delta. Temía que Set destruyera al hijo como había destruido al padre. Lo llevó a la ciudad de Pé, una isla antigua donde vivía la diosa Uazet, la guardiana del norte. Uazet recibió al niño y lo cuidó. Isis, con su poder divino, soltó la isla de sus amarras y la hizo flotar sobre las aguas, de modo que nadie podía saber dónde encontrarla. Un himno antiguo cuenta que Isis hizo luz con sus plumas y viento con sus alas, y que crió al niño en soledad, sin que nadie supiera dónde estaba. Así creció en fuerza hasta que llegó el día en que los dioses se alegraron de su llegada y le dieron el lugar que le correspondía.",
         "porque": "El mito presenta al futuro rey como un niño protegido que crece en secreto, lejos de la mirada de quienes lo quieren dañar. La isla flotante es una forma de decir que el lugar más seguro es el que nadie sabe dónde está.",
         "fuente": "vinculo:isis",
-        "estado": "borrador"
+        "estado": "publicado"
       },
       {
         "id": "disco_alado",
@@ -7431,7 +7443,7 @@
         "texto": "Se cuenta que en el año trescientos sesenta y tres del reinado de Ra estalló una gran guerra entre Horus y Set. Ra navegaba con su ejército por el Nilo, hasta que desembarcó en el sur. Allí lo encontró Horus de Edfu, que llevaba mucho tiempo buscando a Set, quien siempre se le escapaba. Horus entró en la presencia de Thot, el dios de la magia, y Thot le dio el poder de transformarse en un gran disco alado, brillante como una bola de fuego, con alas como el cielo al atardecer. Así, Horus se sentó en la proa de la barca de Ra y su luz cayó sobre los enemigos escondidos. Con su maldición, los enemigos dejaron de reconocerse unos a otros y huyeron confundidos. Ra lo abrazó y le dio una copa de vino mezclado con agua. Desde entonces, en el templo, se hacen ofrendas de vino con agua para Horus. Y el disco alado quedó tallado sobre las puertas de los templos.",
         "porque": "Murray cuenta que, hasta hoy, el disco alado se talla sobre las puertas de los templos y se hace en joyas de oro con turquesa, cornalina y lapislázuli. El mito le da una historia a esa imagen: un dios que, con ayuda de Thot, cambia de forma para defender el orden.",
         "fuente": "mapa:batallas_horus",
-        "estado": "borrador"
+        "estado": "publicado"
       },
       {
         "id": "alma_en_orion",
@@ -7439,7 +7451,7 @@
         "texto": "Según lo que Plutarco escuchó de los sacerdotes, los dioses tienen el cuerpo en la tierra y el alma en las estrellas, y la de Horus brilla en Orión. Otros textos egipcios ponen en esas mismas estrellas a Osiris, con el nombre de Sah. El mismo dibujo del cielo servía para hablar del padre y del hijo.",
         "porque": "En Egipto no había un solo mapa del cielo: distintos textos, de distintas épocas, ponían a distintos dioses en las mismas estrellas. Que padre e hijo compartan Orión tiene sentido en una historia donde Horus hereda el lugar de Osiris.",
         "fuente": "cielo:sah",
-        "estado": "borrador"
+        "estado": "publicado"
       },
       {
         "id": "espejo_apolo",
@@ -7447,7 +7459,7 @@
         "texto": "En Grecia, Apolo es el dios del sol, la música y la poesía, y en Delfos respondía preguntas sobre el futuro. Los griegos lo reconocieron en Horus. Un relato egipcio cuenta que el mismo Ra se asomó a los ojos de Horus para saber lo que venía, y que justo entonces Set, disfrazado de cerdo negro, aprovechó la distracción para lastimarle un ojo.",
         "porque": "Hasta quien ve lejos puede descuidarse de lo que tiene al lado. El relato explicaba además por qué en Egipto el cerdo no era un animal bien visto.",
         "fuente": "espejo:apolo",
-        "estado": "borrador"
+        "estado": "publicado"
       }
     ],
     "pistas_deduccion": [
@@ -7457,7 +7469,7 @@
     ],
     "preguntas": [
       {
-        "texto": "¿Dónde creció escondido Horus de niño?",
+        "texto": "¿Dónde creció escondido este dios de niño?",
         "opciones": [
           "En una isla flotante de los pantanos",
           "En un templo secreto bajo la arena",
@@ -7475,7 +7487,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿En qué se convirtió Horus en Edfu?",
+        "texto": "¿En qué se convirtió este dios en Edfu?",
         "opciones": [
           "En un gran disco alado de fuego",
           "En un halcón de plumas doradas",
@@ -7483,6 +7495,10 @@
         ],
         "correcta": 0
       }
+    ],
+    "pistas_historia": [
+      "Creció con su madre en los pantanos y, de grande, peleó por el trono de su padre.",
+      "Se transformó en un gran disco con alas para vencer a su rival."
     ]
   },
   {
@@ -7516,7 +7532,7 @@
         "texto": "Los egipcios contaban que cinco días no pertenecían a ningún mes. Según Plutarco, en el primero nació Osiris, en el segundo el Horus mayor, en el tercero Set, en el cuarto Isis y en el quinto Neftis. A Set, que los griegos llamaban Tifón, lo contaban como el que no nació a tiempo ni por el camino natural, sino abriéndose paso por su cuenta. Neftis se casó con él. Los reyes egipcios consideraban el tercer día un día de mala suerte: no hacían ningún negocio ni se ocupaban de sí mismos hasta que caía la tarde. A Set se lo imaginaba de piel y pelo rojizos, y Plutarco lo vincula con la sequía y con los vientos secos del sur. Cuenta además que en algunas ciudades egipcias lo rebajaban en ciertas fiestas, y que el asno, por parecerse a él, se consideraba un animal impuro.",
         "porque": "Plutarco usa a Set para explicar algo que los egipcios veían todos los años: el río baja, el campo queda seco y todo parece detenerse. En esa lectura, Set no es solo un hermano envidioso, sino la fuerza de la sequía que vuelve cada año antes de que la crecida recupere la tierra. Así el mito conecta una historia de familia con el calendario del Nilo.",
         "fuente": "descubrimiento",
-        "estado": "borrador"
+        "estado": "publicado"
       },
       {
         "id": "trampa_banquete",
@@ -7524,7 +7540,7 @@
         "texto": "Cuando Osiris volvió de recorrer el mundo, Set decidió quitarle el trono. Reunió a setenta y dos cómplices y se alió con una reina de Etiopía llamada Aso. En secreto, tomó la medida del cuerpo de Osiris y mandó a fabricar un cofre magnífico, exactamente de ese tamaño. Lo llevó a un banquete y todos lo admiraron. Entonces Set, en tono de broma, prometió que se lo regalaría a quien entrara en él justo. Uno por uno los invitados lo probaron, y a ninguno le quedó bien. Al final, Osiris se acostó y calzó perfecto. Murray cuenta que Set se mostraba siempre amable y que Isis desconfiaba de sus palabras, pero que Osiris no creía que su hermano fuera capaz de hacer algo malo.",
         "porque": "Desde el lado de Set, la trampa muestra a un personaje paciente que usa un regalo y una broma como arma. Los egipcios la contaban para explicar el origen de la muerte de Osiris y del primer funeral, pero también como una advertencia sobre las trampas que se esconden en lo que parece una fiesta.",
         "fuente": "ordena:cofre_set",
-        "estado": "borrador"
+        "estado": "publicado"
       },
       {
         "id": "hipopotamo_rojo",
@@ -7532,7 +7548,7 @@
         "texto": "En el relato del templo de Edfu, Set se rebeló contra Ra y se convirtió en un enorme hipopótamo rojo. Viajó desde el sur con sus aliados para encontrarse con Horus de Edfu. En Elefantina se paró y lanzó una maldición contra Horus y contra Isis: pidió un viento furioso y una tormenta feroz. Su voz sonó como un trueno en el cielo del este. De pronto se levantó una tormenta sobre los barcos de Horus: el viento rugía y las olas sacudían las barcas como briznas de paja. Pero Horus siguió adelante, y a través de la oscuridad y la espuma brillaba la proa dorada de su barca, como los rayos del sol. Horus tomó la forma de un joven de ocho codos de altura y lanzó un arpón enorme. Así, en esta versión, Horus venció a Set. En otras versiones lo deja con vida y solo lo expulsa.",
         "porque": "La tormenta y el hipopótamo del Nilo asustaban a los egipcios, y Set era su rostro. El mito dice que incluso el viento más fuerte puede ser enfrentado con un plan, un barco y unos aliados. Por eso, en los templos, las fiestas de Horus recordaban esta victoria con cantos y tambores.",
         "fuente": "vinculo:horus",
-        "estado": "borrador"
+        "estado": "publicado"
       },
       {
         "id": "alma_en_la_osa",
@@ -7540,7 +7556,7 @@
         "texto": "Plutarco cuenta que, según los sacerdotes egipcios, las almas de los dioses brillan en el cielo como estrellas: la de Isis en Sirio, la de Horus en Orión y la de Set, a quien él llama Tifón, en la Osa. El dios de las tormentas no desaparece después de pelear con Horus: queda allá arriba, en el cielo del norte, dando vueltas toda la noche.",
         "porque": "El mito no borra a Set aunque pierda. Se puede leer así: el desorden sigue existiendo, pero tiene un lugar, a la vista de todos, y no se sale de su vuelta.",
         "fuente": "cielo:osa_set",
-        "estado": "borrador"
+        "estado": "publicado"
       }
     ],
     "pistas_deduccion": [
@@ -7550,7 +7566,7 @@
     ],
     "preguntas": [
       {
-        "texto": "¿Cuántos cómplices tenía Set en el banquete, según Plutarco?",
+        "texto": "¿Cuántos cómplices tenía este dios en el banquete, según Plutarco?",
         "opciones": [
           "Setenta y dos",
           "Doce",
@@ -7568,7 +7584,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Qué forma tomó Set en la batalla de Edfu?",
+        "texto": "¿Qué forma tomó este dios en la batalla de Edfu?",
         "opciones": [
           "La de un hipopótamo rojo",
           "La de un gran león de desierto",
@@ -7576,6 +7592,10 @@
         ],
         "correcta": 0
       }
+    ],
+    "pistas_historia": [
+      "Manda sobre las tormentas y el desierto, y quiso quedarse con el trono de su hermano.",
+      "En un banquete presentó un cofre hecho a la medida de una sola persona."
     ]
   },
   {
@@ -7609,7 +7629,7 @@
         "texto": "Neftis, la hermana de Isis, tuvo un hijo, y por miedo a su marido Set lo abandonó apenas nació. Isis se enteró y salió a buscarlo. Le costó mucho encontrarlo, pero la ayudaron unos perros que la guiaron hasta el niño. Lo crió como a un hijo, y con el tiempo se convirtió en su guardián y su compañero. Lo llamaron Anubis, y se decía de él que cuida a los dioses igual que los perros cuidan a las personas. En el juicio de los muertos tiene un papel de confianza: al pie de la gran balanza, la aguja que marca el resultado está a su cargo. Detrás de él, el escriba Thot anota lo que ve. Por eso se lo dibuja con cabeza de chacal y siempre cerca de la balanza, como el que vigila que cada corazón pese lo que tiene que pesar.",
         "porque": "Anubis une dos ideas: un niño abandonado que encuentra familia y un guardián que acompaña a los difuntos. Plutarco explica que a ciertos dioses se los asocia con el perro por su vigilancia y por saber distinguir al amigo del enemigo. Anubis tiene esas dos cualidades: vigila el camino y comprueba quién puede pasar.",
         "fuente": "descubrimiento",
-        "estado": "borrador"
+        "estado": "publicado"
       },
       {
         "id": "puertas_nombres",
@@ -7617,7 +7637,7 @@
         "texto": "En el Libro de los Muertos, el difunto cuenta cómo llegó a la Sala de la Doble Verdad. Habla de lugares donde no crece ninguna acacia ni hierba, entra en el templo de Osiris, ve los secretos que guarda y sigue adelante. Allí lo recibe Anubis y le hace una pregunta: «¿Conoces el nombre de esta puerta, para decírmelo?». El difunto, el escriba Ani, responde que la puerta se llama «Destructora de Shu». Anubis sigue: «¿Conoces el nombre de la hoja de arriba y de la hoja de abajo?». Ani contesta que la de arriba se llama «Señor de la Verdad sobre sus dos pies» y la de abajo «Señor de doble fuerza, el que somete al ganado». Entonces Anubis le dice: «Ya que lo sabes, pasa».",
         "porque": "Para los egipcios, saber el nombre de algo era conocerlo de verdad. Las puertas del otro mundo no se abren con fuerza sino con conocimiento: el difunto tiene que haber aprendido en vida los nombres, y Anubis comprueba que los sepa. Es una manera de decir que prepararse importa más que llegar primero.",
         "fuente": "vinculo:osiris",
-        "estado": "borrador"
+        "estado": "publicado"
       }
     ],
     "pistas_deduccion": [
@@ -7627,7 +7647,7 @@
     ],
     "preguntas": [
       {
-        "texto": "¿A quién cuida Anubis, según Plutarco?",
+        "texto": "¿A quién cuida este dios, según Plutarco?",
         "opciones": [
           "A los dioses, como los perros cuidan a las personas",
           "A los faraones, como un halcón cuida su nido y sus crías",
@@ -7636,7 +7656,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Qué parte de la balanza está a cargo de Anubis?",
+        "texto": "¿Qué parte de la balanza está a cargo de este dios?",
         "opciones": [
           "La aguja que marca el resultado",
           "El plato donde se pone la pluma",
@@ -7653,6 +7673,10 @@
         ],
         "correcta": 0
       }
+    ],
+    "pistas_historia": [
+      "De bebé quedó abandonado, unos perros ayudaron a encontrarlo y creció como guardián.",
+      "Cuida la aguja de la balanza donde se pesan los corazones."
     ]
   },
   {
@@ -7686,7 +7710,7 @@
         "texto": "Los egipcios tenían grandes fiestas en distintas ciudades, y la de Bubastis, para la diosa Bastet, era una de las más importantes. Heródoto, un viajero griego, la describe así: la gente viajaba en barcos llenos, hombres y mujeres juntos, y algunas mujeres tocaban sonajas mientras los hombres tocaban la flauta; todos cantaban y aplaudían durante el viaje. Cada vez que pasaban frente a una ciudad, acercaban el barco a la orilla para saludar, y seguían la música. Al llegar a Bubastis hacían grandes sacrificios y se consumía más vino que durante el resto del año. Los egipcios le contaron que cada año llegaban hasta setecientas mil personas, sin contar a los niños. Para los griegos, Bastet era Artemis, y según una tradición era hija de Osiris y de Isis.",
         "porque": "La fiesta de Bubastis muestra que el culto egipcio no era solo cosa de sacerdotes: según Heródoto, la gente común viajaba en barco, cantaba, tocaba música y compartía el vino. Y el templo, rodeado de agua y de árboles altos, era uno de los más hermosos que él vio en Egipto.",
         "fuente": "descubrimiento",
-        "estado": "borrador"
+        "estado": "publicado"
       },
       {
         "id": "gatos_sagrados",
@@ -7694,7 +7718,7 @@
         "texto": "Heródoto cuenta que en Egipto los gatos eran tan queridos que, cuando se declaraba un incendio, los egipcios se paraban a cuidarlos en lugar de apagar el fuego: los gatos parecían poseídos por algo divino, se escurrían entre la gente o saltaban por encima y se metían en las llamas, y entonces los egipcios hacían gran duelo. En la casa donde moría un gato por causas naturales, todos los que vivían allí se afeitaban solo las cejas en señal de pena. Si moría un perro, en cambio, se afeitaban todo el cuerpo y la cabeza. Los gatos muertos se llevaban a edificios sagrados de la ciudad de Bubastis, donde se los embalsamaba y se los enterraba. Los perros se enterraban en tumbas sagradas de su propia ciudad, y los ibis se llevaban a Hermópolis.",
         "porque": "Heródoto muestra que los egipcios trataban a ciertos animales con ritos de duelo y de entierro, como si fueran de la familia. El texto abierto no dice por qué, y tampoco vincula a los gatos con una diosa de la protección del hogar: esa idea queda para verificar.",
         "fuente": "vinculo:ra",
-        "estado": "borrador"
+        "estado": "publicado"
       },
       {
         "id": "espejo_artemisa",
@@ -7702,7 +7726,7 @@
         "texto": "En Grecia, Artemisa es la diosa de la caza y de la luna, protege a los animales salvajes y es hermana melliza de Apolo. Cuando Heródoto vio el templo de Bubastis, llamó Artemisa a su diosa. En esa ciudad se enterraba con cuidado a los gatos que morían en todo Egipto.",
         "porque": "Las dos diosas quedan unidas a animales que merecen respeto: una los protege en el bosque, y en la ciudad de la otra descansan los gatos.",
         "fuente": "espejo:artemisa",
-        "estado": "borrador"
+        "estado": "publicado"
       }
     ],
     "pistas_deduccion": [
@@ -7712,7 +7736,7 @@
     ],
     "preguntas": [
       {
-        "texto": "¿Qué diosa griega se parecía a Bastet, según Heródoto?",
+        "texto": "¿Qué diosa griega se parecía a esta diosa, según Heródoto?",
         "opciones": [
           "Artemis",
           "Atenea",
@@ -7738,6 +7762,10 @@
         ],
         "correcta": 0
       }
+    ],
+    "pistas_historia": [
+      "En su honor la gente viajaba en barcos, cantando y haciendo sonar instrumentos.",
+      "En su ciudad enterraban con mucho cuidado a los gatos."
     ]
   },
   {
@@ -7771,7 +7799,7 @@
         "texto": "Thot es el escriba de los dioses y vive en la ciudad de Khemenu, que los griegos llamaron Hermópolis. Los egipcios creían que los difuntos tenían que atravesar un camino lleno de peligros, y que ni siquiera los grandes dioses podían ayudarlos sin conjuros. Esos conjuros y esos nombres mágicos los había escrito Thot. Cada mañana, el sol naciente estaba amenazado por Apofis, el monstruo que esperaba debajo del lugar del amanecer, y Ra lo detenía recitando un conjuro que Thot le había dado. En el juicio de los muertos, Thot está de pie junto a la balanza, anota el resultado y, si el corazón pasó la prueba, se lo dice a los dioses: «No se encontró maldad en él».",
         "porque": "Para los egipcios, escribir bien era un poder: un conjuro correcto protegía al sol y al difunto. Thot hace de la escritura una herramienta de justicia, porque nadie puede mentirle a quien anota lo que realmente pasó. Es el patrón de los escribas y de todo lo que se aprende estudiando.",
         "fuente": "descubrimiento",
-        "estado": "borrador"
+        "estado": "publicado"
       },
       {
         "id": "cinco_dias",
@@ -7779,7 +7807,7 @@
         "texto": "Cuenta Plutarco que el Sol descubrió que Rea (Nut) y Cronos (Geb) se habían encontrado en secreto, y la maldijo: no podría dar a luz en ningún mes ni en ningún año. Pero Hermes, que los egipcios llaman Thot, se hizo amigo de la diosa y, para ayudarla, fue a jugar a los dados con la luna. Le ganó la setentava parte de cada día, y con todas esas partes juntó cinco días nuevos que agregó a los trescientos sesenta del año. Los egipcios todavía los llaman los días añadidos y los celebran como los cumpleaños de sus dioses: en el primero nació Osiris, en el segundo el Horus mayor, en el tercero Set, en el cuarto Isis y en el quinto Neftis. Así los hijos de la diosa pudieron nacer, porque ese tiempo no pertenecía a ningún mes ni a ningún año.",
         "porque": "El mito explica de dónde salen los cinco días extra de un calendario de trescientos sesenta días, y lo hace con una apuesta: la astucia de Thot consigue tiempo de la luna sin pelear. Para quien mira el cielo, la luna cambia y el calendario necesita ajustes; este relato le da a ese ajuste un origen en un juego de dados.",
         "fuente": "ordena:dados_thot",
-        "estado": "borrador"
+        "estado": "publicado"
       },
       {
         "id": "libro_de_thot",
@@ -7787,7 +7815,7 @@
         "texto": "Se cuenta que Thot escribió con su propia mano un libro con toda la magia del mundo. Quien leyera la primera página encantaría el cielo, la tierra, el abismo, las montañas y el mar, y entendería el idioma de los pájaros y de los animales. Quien leyera la segunda vería el sol, la luna y las estrellas, y las formas de los dioses. Un sacerdote le dijo a un príncipe curioso llamado Nefer-ka-ptah dónde estaba: en Koptos, dentro de una caja de oro, dentro de una de plata, de marfil y ébano, de madera, de bronce y de hierro, rodeada de serpientes y escorpiones. Nefer-ka-ptah lo encontró, pero Thot descubrió lo que había pasado y se lo contó a Ra, y el libro le trajo grandes desgracias. Muchos años después, el príncipe Setna lo quiso. El rey le advirtió que lo devolviera a la tumba, y Setna tardó en escucharlo.",
         "porque": "El cuento advierte que el saber poderoso es un regalo peligroso: Nefer-ka-ptah lo consigue, pero paga por haberlo tomado, y el libro vuelve a su dueño. Es una historia sobre la curiosidad que no mide las consecuencias. Para los egipcios, un conocimiento tan grande tenía un dueño: Thot, y no se podía llevar por la fuerza.",
         "fuente": "ordena:libro_thot",
-        "estado": "borrador"
+        "estado": "publicado"
       },
       {
         "id": "espejo_hermes",
@@ -7795,7 +7823,7 @@
         "texto": "En Grecia, Hermes es el mensajero de los dioses, rápido con sus sandalias aladas, y se las arregla con ingenio desde que era un bebé. Thot es el escriba: anota, calcula y sabe los nombres mágicos. Los griegos los juntaron, tanto que a la ciudad de Thot la llamaron Hermópolis, la ciudad de Hermes.",
         "porque": "Llevar mensajes y escribirlos son dos formas de unir a quienes están lejos. No extraña que los griegos vieran a su mensajero en el dios de la escritura.",
         "fuente": "espejo:hermes",
-        "estado": "borrador"
+        "estado": "publicado"
       }
     ],
     "pistas_deduccion": [
@@ -7805,7 +7833,7 @@
     ],
     "preguntas": [
       {
-        "texto": "¿Qué anota Thot en el juicio de los muertos?",
+        "texto": "¿Qué anota este dios en el juicio de los muertos?",
         "opciones": [
           "El resultado de pesar el corazón",
           "El nombre de cada dios presente",
@@ -7814,7 +7842,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Qué le entregó Thot a Ra para enfrentar a Apofis?",
+        "texto": "¿Qué le entregó este dios a Ra para enfrentar a Apofis?",
         "opciones": [
           "Un conjuro que lo paraliza",
           "Una lanza hecha de luz de luna",
@@ -7823,7 +7851,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Dónde vive Thot?",
+        "texto": "¿Dónde vive este dios?",
         "opciones": [
           "En Khemenu, que los griegos llamaron Hermópolis",
           "En Menfis, junto a la gran pirámide de piedra",
@@ -7831,6 +7859,10 @@
         ],
         "correcta": 0
       }
+    ],
+    "pistas_historia": [
+      "Sabe escribir, contar y recordar los nombres mágicos que otros necesitan.",
+      "Jugó a los dados con la luna y ganó cinco días que no estaban en el calendario."
     ]
   },
   {
@@ -7864,7 +7896,7 @@
         "texto": "Ra la mandó a castigar a los rebeldes y Hathor, como Ojo de Ra, salió a cumplir la orden. Recorrió el país con tanta furia que, cuando Ra le preguntó si había hecho lo que le habían encargado, ella se rió como una leona y le contestó que había cumplido su voluntad. Pero Ra se compadeció de los hombres, y ni siquiera él podía detenerla. Entonces ideó una artimaña: mandó traer del sur un fruto que da sueño y hizo que las mujeres de Heliópolis prepararan siete mil jarras de cerveza de cebada teñida de rojo. Al amanecer la derramaron sobre los campos. Cuando Hathor llegó, vio una capa de líquido rojo que cubría la tierra, creyó que era lo que había venido a buscar, se agachó a beber y bebió y bebió hasta que el fruto que da sueño le nubló la vista. Ra le dijo: «Ven en paz, dulce». Desde entonces, en la fiesta de Hathor se prepara una cerveza especial, en memoria de cómo se protegió a los hombres.",
         "porque": "El mito cuenta que la furia más grande puede frenarse con una fiesta, y que los dioses también necesitan aprender a parar. Para los egipcios, Hathor era a la vez la leona temible y la dama dulce de la música y la cerveza: dos caras de una misma fuerza que había que saber calmar.",
         "fuente": "descubrimiento",
-        "estado": "borrador"
+        "estado": "publicado"
       },
       {
         "id": "siete_hathors",
@@ -7872,7 +7904,7 @@
         "texto": "Había un rey que no tenía hijos, y rezó a los dioses para que le dieran uno. Los dioses se lo concedieron. Cuando el niño nació, llegaron las Hathors para fijar su destino y dijeron que correría tres peligros: un cocodrilo, una serpiente y un perro. El rey, asustado, mandó construir una casa en el desierto para que el niño no saliera nunca. Un día, ya grande, el príncipe vio desde el techo a un perro que seguía a un hombre, y pidió uno igual. Su padre le dio un cachorro. Entonces el príncipe pidió salir a vivir lo que le tocara, y se fue con su perro. Conoció a la hija de un jefe de Naharaina, que vivía en una torre con setenta ventanas, y llegó hasta su ventana. Después su esposa lo salvó de la serpiente. El texto se corta cuando el cocodrilo le dice: «Yo soy tu destino». El papiro está dañado y no se sabe cómo termina.",
         "porque": "Aquí las Hathors aparecen cuando nace un niño y fijan su destino. El cuento muestra que anunciar los peligros no basta para esquivarlos: el príncipe prefiere salir al mundo antes que vivir encerrado, y en el camino lo ayudan su perro, su esposa y su ingenio. Como el final se perdió, nadie sabe si el destino se cumplió.",
         "fuente": "ordena:principe_destino",
-        "estado": "borrador"
+        "estado": "publicado"
       },
       {
         "id": "espejo_afrodita",
@@ -7880,7 +7912,7 @@
         "texto": "En Grecia, Afrodita es la diosa del amor y la belleza, y se contaba que nació de la espuma del mar. Hathor tenía dos caras para los egipcios: la dama dulce de la música y la leona furiosa que ni Ra podía frenar. La que se parece a Afrodita es la primera.",
         "porque": "Comparar dos diosas muestra también lo que no coincide: Hathor podía ser temible, y esa parte es solo suya.",
         "fuente": "espejo:afrodita",
-        "estado": "borrador"
+        "estado": "publicado"
       }
     ],
     "pistas_deduccion": [
@@ -7890,7 +7922,7 @@
     ],
     "preguntas": [
       {
-        "texto": "¿Qué hizo Ra para que Hathor dejara de castigar?",
+        "texto": "¿Qué hizo Ra para que esta diosa dejara de castigar?",
         "opciones": [
           "Mandó derramar cerveza roja en los campos",
           "Le pidió ayuda a Thot con un conjuro de escriba",
@@ -7908,7 +7940,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Qué hacen las Hathors cuando nace un niño?",
+        "texto": "En el cuento del príncipe, ¿qué hacen las diosas que llegan cuando nace?",
         "opciones": [
           "Fijan su destino",
           "Le dan su nombre",
@@ -7916,6 +7948,10 @@
         ],
         "correcta": 0
       }
+    ],
+    "pistas_historia": [
+      "Tiene dos caras: la de la música y las fiestas, y la de una leona que nadie podía frenar.",
+      "La calmaron con un campo cubierto de cerveza teñida de rojo."
     ]
   },
   {
@@ -7949,7 +7985,7 @@
         "texto": "En el juicio de los muertos del papiro de Ani, hay una gran balanza. En un plato se pone el corazón del difunto, porque los egipcios creían que ahí vivían la voluntad, los sentimientos y la inteligencia. En el otro plato está la pluma de la verdad, que representa a Maat. Mientras se pesa, el difunto le habla a su corazón: «Corazón mío, no me contradigas cuando dé testimonio, no me empujes hacia atrás ante los jueces». Anubis cuida la aguja, y Thot anota. Si el corazón pasa la prueba, Thot dice que el difunto dijo la verdad, y los dioses confirman que no hay mancha en su nombre. Entonces se le dan ofrendas de comida y un hogar para siempre en el Campo de las Ofrendas.",
         "porque": "La pluma de Maat es la forma egipcia de decir que la verdad se puede medir. Un corazón que pasa la prueba de la pluma es el de alguien que vivió con verdad. Para quien miraba el papiro, el juicio no era un castigo que viene de afuera sino una pregunta: ¿con qué corazón querés llegar?",
         "fuente": "descubrimiento",
-        "estado": "borrador"
+        "estado": "publicado"
       },
       {
         "id": "cuarenta_y_dos",
@@ -7957,7 +7993,7 @@
         "texto": "Hay una parte del Libro de los Muertos que se recita al entrar en la Sala de la Doble Verdad. El difunto saluda a Osiris, que gobierna el oeste, y dice: «He venido hasta ti, te conozco, conozco tu nombre y conozco los nombres de los cuarenta y dos dioses que viven contigo en esta sala. Te he traído la verdad y he destruido por ti la maldad». Entonces recita, una por una, lo que no hizo: no maltrató a su familia, no puso el mal en lugar de la verdad, no obligó a hacer un trabajo excesivo, no maltrató a los sirvientes, no despreció a los dioses, no quitó los bienes a quien estaba oprimido, no hizo sufrir a nadie. El difunto dice conocer los nombres de esos cuarenta y dos dioses.",
         "porque": "Los egipcios no pedían ser perfectos: pedían haber traído a Maat, es decir, haber vivido sin dañar a la familia, a los que trabajaban para uno ni a los más débiles. La lista habla de cómo tratar a los demás.",
         "fuente": "vinculo:osiris",
-        "estado": "borrador"
+        "estado": "publicado"
       }
     ],
     "pistas_deduccion": [
@@ -7993,6 +8029,10 @@
         ],
         "correcta": 0
       }
+    ],
+    "pistas_historia": [
+      "Su nombre quiere decir verdad y orden.",
+      "Su pluma se pone en un plato de la balanza, frente a un corazón."
     ]
   },
   {
