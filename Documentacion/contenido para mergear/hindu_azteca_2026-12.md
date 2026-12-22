@@ -6,6 +6,29 @@ Los anclajes `vinculo:`, el ícono, el color, el tier y los atributos de cada ca
 
 La azteca se apoya sobre todo en estudios de Lewis Spence (1913 y 1923) y H. H. Bancroft (siglo XIX), que citan las crónicas coloniales (Sahagún, Mendieta, Torquemada). Son fuentes viejas y secundarias: conviene una segunda pasada contra el Códice Florentino antes de publicar.
 
+## Segunda pasada (22/12/2026)
+
+No se pudo abrir el Códice Florentino (texto náhuatl ni la traducción inglesa). Se contrastó con la Historia general de Sahagún en español, que es obra hermana pero no el mismo texto, y con otras fuentes coloniales. Las páginas se consultaron a través de resúmenes, no leídas enteras.
+
+### Azteca
+
+| Relato | Resultado | Contrastado con |
+|---|---|---|
+| Nacimiento en Coatépec (Huitzilopochtli, Coyolxauhqui) | Coincide | [Florentino, libro 3, lectura de D. K. Jordan](https://pages.ucsd.edu/~dkjordan/nahuatl/ReadingCoatlicue.html) |
+| Sol, luna y conejo; escondites de Xólotl | Coincide. Corregido: a Xólotl se le hinchan los ojos, no se le salen. Sahagún dice que ahí lo mataron; la carta solo dice que lo alcanzaron | [Sahagún, libro 7](https://www.biblioteca-antologica.org/es/wp-content/uploads/2018/05/SAHAG%C3%9AN-Historia-General-de-la-Nueva-Espa%C3%B1a-II.pdf) |
+| Gigantes y primer sol (Tezcatlipoca) | **Corregido**: es Quetzalcóatl quien golpea a Tezcatlipoca y lo tira al agua, no al revés | [Historia de los mexicanos por sus pinturas](https://cdigital.cabu.uanl.mx/ffdr/2/1020001018/1020001018_020.pdf) |
+| Sol de agua, cielo levantado, cuatro tinas de Tláloc | Coincide | La misma |
+| Maíz en el cerro | Coincide la hormiga. Corregido el texto Difícil: quien abre el cerro es Nanáhuatl; que sea una forma de Xólotl no está en este relato | [Leyenda de los Soles](https://historicas.unam.mx/publicaciones/publicadigital/libros/000/000_04_03_LeyendaSoles.pdf) |
+| Baño del recién nacido (Chalchiuhtlicue) | Coincide | [J. García Quintana, El baño ritual entre los nahuas](https://nahuatl.historicas.unam.mx/index.php/ecn/article/download/78544/69489/231597) |
+| Himno de Xochiquetzal | Coincide | Brinton y Spence |
+| Tlalocan y destinos (Tláloc) | Coincide | [Florentino, apéndice del libro 3](https://pages.ucsd.edu/~dkjordan/nahuatl/ReadingMictlan.html) |
+
+Sin confirmar en fuente primaria (siguen apoyados solo en Spence o Bancroft): los nueve niveles, los papeles, el río y el color del perro en el viaje al Mictlán; la balsa de serpientes, las manos en la piedra y el remedio del anciano (Quetzalcóatl; los Anales de Cuauhtitlán cuentan otra versión, sin esos detalles); el águila en el nopal; el nombre según Torquemada; el puente de la ballena, la sirena y la tortuga. El hueso de Xólotl sigue la versión de Mendieta. En la Leyenda de los Soles la luna es Nahuitécpatl, no Tecciztécatl.
+
+### Hindú
+
+No hay acceso al texto completo de las traducciones usadas. Se chequeó afirmación por afirmación contra las páginas de Shiva Purana (Ganesha) y Devi Mahatmya (Durga) en wisdomlib: coincide todo lo consultado. Se ajustaron tres detalles en Difícil (Durga toma un trago sin copa, el ejército no huye sino que cae, a Ganesha lo cubren de flores).
+
 ## Hindú
 
 ### Vishnu (dorado, 3 capítulos)
@@ -334,7 +357,7 @@ La azteca se apoya sobre todo en estudios de Lewis Spence (1913 y 1923) y H. H. 
 - Fuente: Lewis Spence, The Gods of Mexico (1923), sobre Mendieta y Olmos
 - Enlace: https://www.gutenberg.org/ebooks/71503
 - Nota de suavizado: La sangre de los dioses se menciona como un regalo de vida, sin detalle.
-- Dudas: Otra versión muy difundida (Leyenda de los Soles) da el viaje a Quetzalcóatl; no se abrió.
+- Dudas: La Leyenda de los Soles (abierta en la segunda pasada) le da el viaje a Quetzalcóatl, no a Xólotl.
 
 **Los tres escondites** (`escondites`)
 

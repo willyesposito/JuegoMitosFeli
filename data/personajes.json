@@ -9045,7 +9045,7 @@
       "Jaguar",
       "Lanzadardos"
     ],
-    "historia": "Antes de este mundo hubo otros, cada uno con su propio sol. En una de esas primeras edades, el que llevaba el sol era Tezcatlipoca, el señor del espejo que humea. La tierra estaba habitada por gigantes enormes y fuertes, que comían y no les faltaba nada. Pasó muchísimo tiempo, hasta que Quetzalcóatl tomó su lugar como sol. Entonces Tezcatlipoca golpeó el agua con un gran bastón, se convirtió en un jaguar y salió a perseguir a los gigantes. Después apareció en el cielo: dicen que la Osa Mayor, que a veces parece hundirse en el mar, es él.",
+    "historia": "Antes de este mundo hubo otros, cada uno con su propio sol. En una de esas primeras edades, el que llevaba el sol era Tezcatlipoca, el señor del espejo que humea. La tierra estaba habitada por gigantes enormes y fuertes, que comían y no les faltaba nada. Pasó muchísimo tiempo, hasta que Quetzalcóatl lo derribó al agua con un gran bastón y tomó su lugar como sol. Allí, en el agua, Tezcatlipoca se convirtió en un jaguar y salió a perseguir a los gigantes. Después apareció en el cielo: dicen que la Osa Mayor, que a veces parece hundirse en el mar, es él.",
     "porque": "Para quienes lo contaban, el tiempo es una sucesión de mundos que empiezan y terminan. Y el cielo conserva la memoria: una constelación recuerda un combate entre dioses.",
     "atributos": {
       "fuerza": 9,
@@ -9062,7 +9062,7 @@
       {
         "id": "base",
         "titulo": "El sol de los gigantes",
-        "texto": "Antes de este mundo hubo otros, cada uno con su propio sol. En una de esas primeras edades, el que llevaba el sol era Tezcatlipoca, el señor del espejo que humea. La tierra estaba habitada por gigantes enormes y fuertes, que comían y no les faltaba nada. Pasó muchísimo tiempo, hasta que Quetzalcóatl tomó su lugar como sol. Entonces Tezcatlipoca golpeó el agua con un gran bastón, se convirtió en un jaguar y salió a perseguir a los gigantes. Después apareció en el cielo: dicen que la Osa Mayor, que a veces parece hundirse en el mar, es él.",
+        "texto": "Antes de este mundo hubo otros, cada uno con su propio sol. En una de esas primeras edades, el que llevaba el sol era Tezcatlipoca, el señor del espejo que humea. La tierra estaba habitada por gigantes enormes y fuertes, que comían y no les faltaba nada. Pasó muchísimo tiempo, hasta que Quetzalcóatl lo derribó al agua con un gran bastón y tomó su lugar como sol. Allí, en el agua, Tezcatlipoca se convirtió en un jaguar y salió a perseguir a los gigantes. Después apareció en el cielo: dicen que la Osa Mayor, que a veces parece hundirse en el mar, es él.",
         "porque": "Para quienes lo contaban, el tiempo es una sucesión de mundos que empiezan y terminan. Y el cielo conserva la memoria: una constelación recuerda un combate entre dioses.",
         "fuente": "descubrimiento",
         "estado": "borrador"
@@ -9318,7 +9318,7 @@
       {
         "id": "escondites",
         "titulo": "Los tres escondites",
-        "texto": "Cuando nació el sol, se quedó quieto en el cielo, y los dioses tenían que entregarse para que pudiera moverse. Xólotl no quería. Lloró tanto que se le salieron los ojos, y cuando fueron a buscarlo se escapó. Primero se metió en un maizal y se volvió una planta de maíz con dos raíces. Lo descubrieron. Corrió entre los magueyes y se transformó en un maguey doble. Lo descubrieron otra vez. Entonces se tiró al agua y se hizo un pez muy raro, el ajolote. Allí lo alcanzaron. Todavía hoy esas plantas y ese animal llevan su nombre en la lengua náhuatl.",
+        "texto": "Cuando nació el sol, se quedó quieto en el cielo, y los dioses tenían que entregarse para que pudiera moverse. Xólotl no quería. Lloró tanto que se le hincharon los ojos, y cuando fueron a buscarlo se escapó. Primero se metió en un maizal y se volvió una planta de maíz con dos raíces. Lo descubrieron. Corrió entre los magueyes y se transformó en un maguey doble. Lo descubrieron otra vez. Entonces se tiró al agua y se hizo un pez muy raro, el ajolote. Allí lo alcanzaron. Todavía hoy esas plantas y ese animal llevan su nombre en la lengua náhuatl.",
         "porque": "Explica el nombre de plantas y animales cercanos y deja una imagen de ingenio: cambiar de forma para resistir. El ajolote, con su aspecto raro, quedó como símbolo de México.",
         "fuente": "vinculo:conejo_luna",
         "estado": "borrador"
