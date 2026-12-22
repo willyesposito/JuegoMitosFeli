@@ -3,8 +3,6 @@
    (modulos/carta3d/mundos.js). */
 
 :root { --luz: #bfe6ff; --tinte: 14, 20, 52; }
-/* sin el agua en 3D, los dos cielos quietos */
-body:not(.con-lienzo) { background: linear-gradient(180deg, #2b1720 0%, #7a4022 44%, #1a3f5e 56%, #0b1026 100%) fixed; }
 
 /* ---------- Tablero ---------- */
 .espejo-mundo { --alto: clamp(84px, calc((100dvh - 340px) / 4), 150px); position: relative; flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: center; transition: opacity .35s; }
@@ -13,12 +11,18 @@ body:not([data-fase="apareando"]) .espejo-mundo { opacity: 0; pointer-events: no
 .espejo-lado { font: 800 1.125rem/1 var(--inscripcion); letter-spacing: 1px; text-align: center; text-shadow: 0 1px 2px var(--noche-0), 0 0 12px var(--noche-0); margin-bottom: 7px; }
 .espejo-lado--griego { color: var(--oro-claro); }
 .espejo-lado--nordico { color: #d9efff; }
+/* con más de un mundo abierto, su nombre es el selector */
+.espejo-mundos { align-self: center; position: relative; z-index: 1; margin: -6px 0 9px; }
+.espejo-mundos button { min-height: 40px; padding: 0 18px; font: 800 1.0625rem/1 var(--inscripcion); letter-spacing: .5px; }
+.espejo-mundos .icono-ui { width: 22px; height: 22px; }
 .espejo-agua { flex: 0 1 34px; min-height: 12px; }
 
 .espejo-fila { display: grid; grid-auto-flow: column; grid-template-rows: repeat(2, auto); grid-auto-columns: calc(var(--alto) * .75); justify-content: safe center; gap: 8px 9px; padding: 11px 14px 6px; margin-top: -8px; overflow-x: auto; scrollbar-width: none; overscroll-behavior-x: contain; }
 .espejo-fila::-webkit-scrollbar { display: none; }
 #espejo-col-griego, .espejo-cat-par figure:first-child, .espejo-relato:first-child { --halo: 255, 190, 90; }
+[data-mundo="egipcia"] { --luz: #a5f0e2; }
 #espejo-col-nordico, .espejo-cat-par figure:last-child, .espejo-relato { --halo: 130, 210, 255; }
+[data-mundo="egipcia"] :is(#espejo-col-nordico, .espejo-cat-par figure:last-child, .espejo-relato:not(:first-child)) { --halo: 95, 225, 205; }
 
 .espejo-carta { position: relative; display: flex; flex-direction: column; gap: 3px; color: var(--marfil); transition: transform .25s cubic-bezier(.2, .9, .3, 1.3); }
 .espejo-carta-imagen { position: relative; display: block; width: 100%; height: var(--alto); border-radius: 7px; background: var(--noche-1); filter: drop-shadow(0 5px 7px rgba(0, 0, 0, .55)); transition: filter .25s; }

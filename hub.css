@@ -28,7 +28,7 @@
 @keyframes hub-drift { 0% { transform: translate(-12px, 7px); } 100% { transform: translate(14px, -9px); } }
 
 /* ----- La escena 3D: aparece cuando está lista ----- */
-.hub-lienzo { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 0; opacity: 0; }
+.hub-lienzo { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 0; opacity: 0; transition: opacity .5s; }
 .con-portada .hub-lienzo { opacity: 1; }
 .con-portada .hub-cielo { display: none; }
 
@@ -80,5 +80,7 @@
 /* ---------- Perfiles y opciones ---------- */
 .perfil-fila { display: flex; align-items: center; gap: 10px; }
 .perfil-fila .renglon { flex: 1; min-width: 0; }
-.perfil-inicial { width: 30px; text-align: center; font: 800 1.4rem/1 var(--inscripcion); color: var(--oro); }
+.perfil-elegir { grid-template-columns: 42px 1fr auto; }
+.perfil-inicial { display: grid; place-items: center; width: 42px; height: 42px; border-radius: 50%; border: 2px solid transparent; background: radial-gradient(circle at 36% 26%, #6a55b8, #241a5a 72%) padding-box, var(--metal) border-box; box-shadow: 0 2px 7px rgba(0, 0, 0, .5), inset 0 0 0 2px rgba(11, 7, 32, .5); font: 800 1.3rem/1 var(--inscripcion); color: var(--oro-claro); }
+.perfil-elegir.activo .perfil-inicial { background: radial-gradient(circle at 36% 24%, #fff3c4, #f0b93f 48%, #a9701f) padding-box, var(--metal) border-box; color: var(--tinta-oro); }
 .dificultad-nota { margin-bottom: 14px; }

@@ -45,6 +45,7 @@
 
 html { height: 100%; -webkit-text-size-adjust: 100%; background: var(--noche-0); }
 body { min-height: 100%; background: var(--noche-0); color: var(--marfil); font: 500 1.125rem/1.35 var(--voz); font-variant-numeric: lining-nums; -webkit-tap-highlight-color: transparent; }
+::selection { background: var(--oro); color: var(--tinta-oro); }
 button, input { font: inherit; color: inherit; }
 button { cursor: pointer; background: none; border: 0; }
 a { color: var(--oro); }

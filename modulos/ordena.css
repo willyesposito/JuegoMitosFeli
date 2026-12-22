@@ -12,6 +12,10 @@
 }
 .con-lienzo .ordena-lamina, .ordena-lamina:not([src]) { display: none; }
 
+/* el salón de fondo es solo para cuando todavía no hay mitos */
+body:not(:has(#ordena-area.oculto)) .ordena-fondo { display: none; }
+body:has(#ordena-area.oculto) .lienzo { display: none; }
+
 /* la noche sube desde abajo para que se lean las escenas */
 .ordena::before { content: ""; position: fixed; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(12, 7, 26, .72) 0, rgba(12, 7, 26, 0) 130px, rgba(12, 7, 26, 0) 26%, rgba(12, 7, 26, .88) 60%); transition: opacity .5s; }
 [data-fase="ceremonia"] .ordena::before { opacity: 0; }
