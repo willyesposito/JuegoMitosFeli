@@ -448,7 +448,27 @@ const IMAGENES = [
   "imagenes/carta3d/valquirias-capas.webp",
   "imagenes/carta3d/valquirias-fondo.webp",
   "imagenes/carta3d/zeus-capas.webp",
-  "imagenes/carta3d/zeus-fondo.webp"
+  "imagenes/carta3d/zeus-fondo.webp",
+  "imagenes/carta3d/ra-capas.webp",
+  "imagenes/carta3d/ra-fondo.webp",
+  "imagenes/carta3d/osiris-capas.webp",
+  "imagenes/carta3d/osiris-fondo.webp",
+  "imagenes/carta3d/isis-capas.webp",
+  "imagenes/carta3d/isis-fondo.webp",
+  "imagenes/carta3d/horus-capas.webp",
+  "imagenes/carta3d/horus-fondo.webp",
+  "imagenes/carta3d/set-capas.webp",
+  "imagenes/carta3d/set-fondo.webp",
+  "imagenes/carta3d/anubis-capas.webp",
+  "imagenes/carta3d/anubis-fondo.webp",
+  "imagenes/carta3d/bastet-capas.webp",
+  "imagenes/carta3d/bastet-fondo.webp",
+  "imagenes/carta3d/thot-capas.webp",
+  "imagenes/carta3d/thot-fondo.webp",
+  "imagenes/carta3d/hathor-capas.webp",
+  "imagenes/carta3d/hathor-fondo.webp",
+  "imagenes/carta3d/maat-capas.webp",
+  "imagenes/carta3d/maat-fondo.webp"
 ];
 
 function guardar(cache, url) {
