@@ -128,7 +128,7 @@ Ejes numéricos que ya los separan: edad visual 4 contra 6, contorno superior 4 
 | Piel | oliva media | clara neutra |
 | Ojos | verde gris | azul claro |
 
-Silueta de Eros, para no repetirla: arco curvo + flecha diagonal + cuerpo ligero; alas sólo si ya están autorizadas por la implementación visual del personaje.
+Silueta de Eros, para no repetirla: arco curvo + flecha diagonal + cuerpo ligero + alas doradas.
 
 Pose de Eros, para no repetirla: apunta sin tensión bélica; gesto travieso-amable.
 
@@ -139,7 +139,7 @@ Ejes numéricos que ya los separan: protagonismo de fondo 7 contra 2, dinamismo 
 **Por qué se controla este par:** varones jóvenes ligeros con gesto dirigido.
 **Filtro numérico:** distancia ponderada 1.587; misma morfología y lectura; riesgo numérico bajo. No sustituye la comparación textual.
 
-- **Separador de silueta:** Paris: manzana dorada separada de la mano + cuerpo girado entre dos direcciones, visualizando una elección. Cuerpo: adulto joven; contextura media. Frente a Eros: arco curvo + flecha diagonal + cuerpo ligero; alas sólo si ya están autorizadas por la implementación visual del personaje. Cuerpo: adulto joven de aspecto claramente juvenil pero no infantil; delgado. Conservar este contraste anatómico/corporal además del atributo; no resolverlo sólo por color u objeto.
+- **Separador de silueta:** Paris: manzana dorada separada de la mano + cuerpo girado entre dos direcciones, visualizando una elección. Cuerpo: adulto joven; contextura media. Frente a Eros: arco curvo + flecha diagonal + cuerpo ligero + alas doradas. Cuerpo: adulto joven de aspecto claramente juvenil pero no infantil; delgado. Conservar este contraste anatómico/corporal además del atributo; no resolverlo sólo por color u objeto.
 - **Separador de pose:** Paris: sostiene la manzana baja y mira lateralmente; gesto de elección, no victoria. Frente a Eros: apunta sin tensión bélica; gesto travieso-amable. No sustituir la acción del objetivo por la del comparador.
 - **Separador de composición:** Paris: la manzana queda aislada del torso; si aparecen las tres diosas, deben permanecer subordinadas y no convertirse en coprotagonistas. Frente a Eros: dejar aire delante de la flecha; evitar que arco y cuerpo formen una masa cerrada. Conservar la distribución y el espacio negativo del objetivo, no copiar los del comparador.
 

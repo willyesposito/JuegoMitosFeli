@@ -27,6 +27,27 @@ Ocho ilustraciones rehechas y aprobadas por Willy (PR #75), con el criterio de `
 | Paris | Las tres diosas como siluetas de luz con sus aves; un hilo de luz va de cada una a la manzana. | Nada: las diosas siguen subordinadas. |
 | Cástor y Pólux | Cástor con su caballo, Pólux con las vendas de boxeador; una luz los une. | Dos estrellas como única pista. |
 
+### Segunda tanda: episodios autorizados el 2026-12-22
+
+Catorce ilustraciones para rehacer. Pan, Esfinge y Eros tenían prohibidos o condicionados rasgos que la tradición antigua sí les da: se corrigieron sus fichas. Lo que no figura como fuente es interpretación artística.
+
+| Personaje | Qué se autoriza | Fuente |
+|---|---|---|
+| Pan | Patas de cabra, dos cuernos, barba, piel de lince; ninfas al atardecer | Himno homérico 19 |
+| Esfinge | Cuerpo de león y alas de ave; misma figura que en la carta de Edipo | Apolodoro 3.5.8 |
+| Eros | Alas doradas y flecha de punta dorada | Smith, *Dictionary*, voz Eros; Ovidio, *Metamorfosis* 1.468 |
+| Helios | Caballos, casco dorado con rayos | Himno homérico 31 |
+| Selene | Dos caballos de luz, corona dorada | Himno homérico 32 |
+| Medusa | Animales de piedra en su isla. Las personas petrificadas, que también están en Ovidio, no se muestran | Ovidio, *Metamorfosis* 4 |
+| Apolo | Sol, laurel, trípode de Delfos y cisnes | Eliano, *Sobre los animales* 11.1 (cisnes); los demás, ficha y capítulo |
+| Orión | Maza de bronce, perro de caza, escorpión en el cielo opuesto | *Odisea* 11.572; *Ilíada* 22.26; Hesíodo, *Astronomía* fr. 4 |
+| Pentesilea | Escudo como luna creciente, coraza con brillo de arcoíris, grebas doradas, caballo y doce compañeras | Quinto de Esmirna, *Posthoméricas* 1 |
+| Aquiles | Escudo de Hefesto con cielo, ciudades, campos y danza | *Ilíada* 18 |
+| Odiseo | Atado al mástil al pasar por las sirenas, con la tripulación remando | *Odisea* 12 |
+| Minotauro | Nombre Asterión y motivo de estrellas | Apolodoro 3.1.4; las estrellas son interpretación |
+| Quirón | Cueva del Pelión, hierbas y lira, con Aquiles de alumno | Estacio, *Aquileida* 1 y 2; *Ilíada* 11.832 |
+| Thor | Carro tirado por sus dos cabras | *Gylfaginning* 21 |
+
 ## Fuentes y límites de la investigación
 
 - Frigg: *Gylfaginning*, capítulos de las diosas y conocimiento del destino: https://www.gutenberg.org/files/18947/18947-h/18947-h.htm y https://www.mythopedia.com/library/prose-edda-brodeur-1916/gylfaginning/ . Sustentan su posición y conocimiento; el vestido y borde tejido son diseño.
