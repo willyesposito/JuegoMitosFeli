@@ -68,7 +68,7 @@ Catorce ilustraciones para rehacer. Pan, Esfinge y Eros tenían prohibidos o con
 | Personaje | Episodio elegido | Fuente |
 |---|---|---|
 | Zeus | Frente a Tifón y sus cabezas de serpiente | Hesíodo, *Teogonía* 820 |
-| Artemisa | Con la cierva de cuernos de oro; Heracles se detiene a lo lejos | Apolodoro, *Biblioteca* 2.5.3 |
+| Artemisa | Cuida a la cierva de cuernos de oro | Apolodoro, *Biblioteca* 2.5.3 |
 | Orfeo | Canta ante Hades y Perséfone; Eurídice en la música es interpretación | Ovidio, *Metamorfosis* 10.1 |
 | Penélope | Desteje de noche y la espían; el barco en la tela es interpretación | *Odisea* 2.85 |
 | Medea | Duerme con su canto y enebro al dragón del vellocino | Apolonio de Rodas, *Argonáuticas* 4 |
