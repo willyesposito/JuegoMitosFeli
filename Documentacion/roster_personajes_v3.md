@@ -1,5 +1,7 @@
 # Roster de personajes v3 — Master de tiers y estado
 
+**22/12/2026, reparto de tiers (decisión de Willy):** pasan de plateado a normal (bronce) Héctor, Agamenón, Edipo, Helena, Casandra, Circe, Medea, Belerofonte, Atlas, Orión, Heimdall, Sif, Njord, Skadi, Sigurd, Anubis, Hathor, Hanuman, Lakshmi, Chalchiuhtlicue y Xólotl. Conservan sus capítulos. Las tablas de abajo muestran el tier anterior de estos personajes: manda `data/personajes.json`.
+
 **Reemplaza a:** `roster_personajes_v2.md` y a la sección de clasificación de `Especificación de Implementación de Tiers`. Las **fichas individuales** (dones, historia, ¿por qué?, atributos, notas de suavizado) de los personajes heredados siguen vigentes tal como están en `roster_personajes.md` (v1); este documento gobierna composición del roster, tiers y qué falta producir.
 
 **Roadmap de módulos y fuentes de capítulo:** ver `olas_y_fuentes_de_capitulos.md` — ese documento manda sobre el roadmap por olas donde haya conflicto. Este archivo sigue siendo la fuente de verdad de **composición del roster** (quién está, tier, ficha) y del **estado de producción de capítulos** (qué está escrito, mergeado y publicado).
@@ -175,3 +177,7 @@ El mergeo de contenido escrito quedó cerrado, y desde el PR #31 (27 de julio de
 ## Regla de crecimiento del roster
 
 Cuando Feli pida un personaje nuevo, se agrega al JSON siguiendo la misma ficha: dones, historia suavizada, sección "¿Por qué?", atributos, tier asignado según densidad de historia (regla 6), y nota de suavizado si el mito original lo necesita. Registrar qué personajes pidió ella (dato de interés para el documento de contexto del proyecto padre).
+
+## Romana: segunda tanda (diciembre 2026, en borrador)
+
+Sibila de Cumas (dorado, 3 capítulos), Camila (plateado, 3) y Numa Pompilio (normal, 2). Sin ilustración todavía. Fuentes en `contenido para mergear/romanos_2026-12.md`; el resto de la propuesta, en `ROADMAP.md`.
