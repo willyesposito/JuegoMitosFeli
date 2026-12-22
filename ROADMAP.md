@@ -57,6 +57,8 @@ Presupuesto vigente: 85 personajes (13 dorados, 37 plateados, 35 normales), 206 
 | 5 | Todas las pantallas, botones, ventanas, menús y mensajes con un solo lenguaje (`Documentacion/lenguaje_visual.md`) | Armado (SW v3.14.0). Falta que se use en el celular de verdad. |
 | 6 | Ícono propio para instalar el juego, Espejo en rondas de hasta 6 pares y pantallas que aprovechan la tablet | Integrado (SW v3.20.4). Falta que se use en una tablet y un iPhone de verdad. |
 
+**Sobres e hilos del destino (diciembre 2026).** Nueva forma de conseguir las cartas en el Oráculo (`spec_funcional.md` §3). Armado (SW v3.21.0), falta que se use en el celular de verdad. Con las 95 cartas publicadas son unos 47 sobres y 230 desafíos.
+
 Ya corregido: las preguntas del guardián no nombran al personaje, y el arcoíris sale recién con la historia completa y leída. Ordená el Mito ya no muestra íconos en emoji.
 
 ## 3. Deuda de contenido (no bloquea, se salda en lotes)
@@ -84,7 +86,7 @@ Nada de acá se construye sin instrucción explícita.
 **En evaluación:**
 
 * **Expansión del roster a nuevas mitologías.** Egipcia (10 personajes publicados el 22/12/2026: Ra, Osiris, Isis, Horus, Set, Anubis, Bastet, Thot, Hathor, Maat; con textos de Difícil, Ordená, Cielo, Mapa y Espejo), hindú (10 personajes en borrador, sin imágenes ni minijuegos todavía: Vishnu, Shiva, Brahma, Lakshmi, Saraswati, Ganesha, Hanuman, Rama, Krishna, Durga), azteca (10 en borrador, ídem: Quetzalcóatl, Huitzilopochtli, Tezcatlipoca, Tláloc, Coyolxauhqui, Xochiquetzal, Xólotl, Mictlantecuhtli, Conejo de la Luna, Chalchiuhtlicue; falta segunda pasada de fuentes), japonesa (Amaterasu como ancla, Susanoo, Raijin/Fujin, Momotarō), celta/escocesa (Fionn mac Cumhaill, selkies, Cú Chulainn, kelpie). Sin decisión de cuándo ni de cuántas entran.
-* **Modular la exigencia del guardián de la consulta dorada por dificultad.** Hoy funciona igual en las tres. Anotado como fuera de alcance por ahora.
+* **Modular las preguntas de los hilos por dificultad.** Hoy son iguales en las tres. Anotado como fuera de alcance por ahora.
 * **Laboratorio de Mitos en modo lector.** Estaba en Ola 2 y quedó sin construir. Definir si sigue vivo o se descarta.
 * **Expansión de Espejo de los Mundos.** Un personaje que refleje en más de una categoría (Loki con Hermes y con Prometeo — requiere rediseñar el contrato de `espejos.json`); modo difícil del módulo por perfil de dificultad (Ordená, Mapa y Cielo ya lo tienen desde diciembre 2026; Espejo todavía no); tercera columna romana. Anotado como fuera de alcance en la sesión de subida de exigencia (agosto 2026), sin evaluar todavía.
 
@@ -95,7 +97,7 @@ Nada de acá se construye sin instrucción explícita.
 
 ## 4 bis. Minijuegos de las mitologías nuevas (publicados)
 
-Publicados el 22/12/2026 por pedido de Willy. Corregido el mismo día por Willy: se juegan recién al conseguir la carta, como el resto. Qué carta abre cada uno y qué capítulo enciende está en `AVENTURAS`, en `nucleo.js` (`aventuraAbierta`). Mientras las cartas de Rama y Mictlantecuhtli no estén publicadas, sus islas quedan en construcción y se abren solas al publicarlas. Falta medir la fluidez en un celular. Fuentes, interpretaciones y notas de suavizado: `Documentacion/contenido para mergear/minijuegos_nuevos_2026-12.md`. Lo común a los tres (progreso, hoja de cuento, arranque de la escena) está en `modulos/aventura.js`.
+Publicados el 22/12/2026 por pedido de Willy. Decisión final de Willy, del mismo día: se juegan desde el principio, sin ninguna carta, y al terminar cada uno regala un héroe dorado al azar de su cultura, que se descubre en el Oráculo sin adivinar. Qué capítulo enciende cada uno está en `AVENTURAS`, en `nucleo.js`; si falta la carta, el capítulo queda guardado. Mientras no haya dorados hindúes o aztecas publicados, el regalo también queda guardado y aparece solo al publicarlos. Falta medir la fluidez en un celular. Fuentes, interpretaciones y notas de suavizado: `Documentacion/contenido para mergear/minijuegos_nuevos_2026-12.md`. Lo común a los tres (progreso, hoja de cuento, arranque de la escena) está en `modulos/aventura.js`.
 
 ### La Balanza de Maat (egipcia) — `balanza.html`
 
@@ -110,7 +112,7 @@ Publicados el 22/12/2026 por pedido de Willy. Corregido el mismo día por Willy:
 | 3 | `final` | Mira cómo quedó la balanza | Cómo sigue la historia y ¿Por qué? |
 | 4 | `cierre` | Termina los tres casos | «Los dos entierros» |
 
-* **Fuente de capítulos:** `balanza:<caso>`, 2 capítulos. `tehutinejt` enciende `cuarenta_y_dos` de Maat y `setna` enciende `juez_difuntos` de Osiris. `mentira` solo suma su propia historia. `tehutinejt` y `mentira` se abren con la carta de Maat; `setna`, con la de Osiris.
+* **Fuente de capítulos:** `balanza:<caso>`, 2 capítulos. `tehutinejt` enciende `cuarenta_y_dos` de Maat y `setna` enciende `juez_difuntos` de Osiris. `mentira` solo suma su propia historia. Al terminar los tres casos, un héroe dorado egipcio.
 * **Excepciones:** al errar, la frase vuelve más tarde y se dice qué parte releer. En Difícil no se puede releer hasta errar.
 
 ### El Puente de Rama (hindú) — `puente.html`
@@ -125,7 +127,7 @@ Publicados el 22/12/2026 por pedido de Willy. Corregido el mismo día por Willy:
 | 2 | `piedras`, `escollos` | Gira y arrastra las piedras hasta tapar el agua | El tramo queda firme |
 | 3 | `final` | Completa los cinco días | Vuelo sobre el puente, historia y ¿Por qué? |
 
-* **Fuente de capítulos:** `puente:final`, 1 capítulo: `puente` de Rama. Se abre con la carta de Rama.
+* **Fuente de capítulos:** `puente:final`, 1 capítulo: `puente` de Rama. Al terminar, un héroe dorado hindú.
 * **Excepciones:** se puede sacar y probar sin límite. Hanuman siempre puede traer una piedra a su lugar. En Fácil la primera viene puesta; en Difícil sobra una.
 
 ### El Viaje al Mictlán (azteca) — `mictlan.html`
@@ -140,7 +142,7 @@ Publicados el 22/12/2026 por pedido de Willy. Corregido el mismo día por Willy:
 | 2 | `modulos/mictlan-reglas.js` | Avanza o espera, por turnos y sin reloj | Llegan los dos a la puerta |
 | 3 | `final` | Completa las cinco etapas | Llegada ante Mictlantecuhtli y ¿Por qué? |
 
-* **Fuente de capítulos:** `mictlan:final`, 1 capítulo: `guardian` de Mictlantecuhtli. Se abre con la carta de Mictlantecuhtli.
+* **Fuente de capítulos:** `mictlan:final`, 1 capítulo: `guardian` de Mictlantecuhtli. Al terminar, un héroe dorado azteca.
 * **Excepciones:** si algo los alcanza, se vuelve un solo paso. "Olfatear" muestra el próximo paso bueno. En Fácil hay un tablero por etapa; en Difícil no se marca el peligro del turno siguiente.
 
 ## 5. Checklist antes de publicar algo en vivo

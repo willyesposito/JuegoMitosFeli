@@ -92,6 +92,7 @@ function hojaCapitulo(hoja, { personaje, capitulo, clave = null, tambien = "", s
     </div>
     <div class="hoja-pie botones">
       <a class="boton boton--oro" href="coleccion.html?ver=${encodeURIComponent(personaje.id)}">Ver la carta de ${personaje.nombre}</a>
+      ${sobreRecienGanado ? `<a class="boton" href="oraculo.html">${iconoUI("sobre")}Abrir el sobre que ganaste</a>` : ""}
       <button class="boton" type="button">${seguir}</button>
     </div>`;
   hoja.classList.remove("oculto");

@@ -161,12 +161,13 @@ async function viaje(p, bien) {
 }
 
 function acierto(d, p, respuesta) {
-  const e = estadoCruce(), nueva = !yaFue(d, p.id);
+  const e = estadoCruce(), nueva = !yaFue(d, p.id), primera = !estaResuelto(d);
   if (nueva) e.completados.push(clave(d, p.id));
   const deUna = fallidas.length === 0;
   if (nueva && deUna && !e.estrellas.includes(d.id)) e.estrellas.push(d.id);
   encenderCapitulo(p.id, respuesta.capitulo.id);
   guardarEstado();
+  ganarSobre(primera);
 
   fase = "capitulo";
   const queda = respuestasPendientes(d).length > 0;
@@ -272,6 +273,7 @@ function mostrarVacio() {
 (async function iniciar() {
   const [datosCruce] = await Promise.all([fetch("data/encrucijadas.json").then(r => r.json()), cargarPersonajes()]);
   if (esEnsayo) prepararEnsayo(); else cargarEstado();
+  cargarAventuras();
   catalogo = datosCruce.filter(d => seMuestra(d) && sePuedeJugar(d));
   if (!catalogo.length) { mostrarVacio(); return; }
   el("cruce").classList.remove("oculto");

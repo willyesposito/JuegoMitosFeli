@@ -64,7 +64,8 @@ function encenderConSuBase(personajeId, capituloId) {
 
 function completarConstelacion(constelacion) {
   const cielo = estadoCielo();
-  if (!cielo.completadas.includes(constelacion.id)) cielo.completadas.push(constelacion.id);
+  const nueva = !cielo.completadas.includes(constelacion.id);
+  if (nueva) cielo.completadas.push(constelacion.id);
 
   encenderConSuBase(constelacion.personajeId, constelacion.capituloId);
 
@@ -78,6 +79,7 @@ function completarConstelacion(constelacion) {
   }
 
   guardarEstado();
+  ganarSobre(nueva);
 }
 
 /* ---------- Interacción ---------- */
@@ -311,6 +313,7 @@ async function iniciar() {
   }
 
   cargarEstado();
+  cargarAventuras();
   if (esDificil()) motor = crearMotorTrazado({ pistaPorDefecto: false, umbralErroresParaPista: 5, alCambiar: () => render() });
 
   // Solo se ofrecen constelaciones de cartas que ya están en la colección:

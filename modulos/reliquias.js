@@ -94,6 +94,7 @@ async function rescatar() {
   estadoReliquias().completados.push(r.id);
   encenderCapitulo(r.personaje, r.capitulo.id);
   guardarEstado();
+  ganarSobre(true);
   if (camara) await camara.rescata();
   else await pausaConToque(900);
   ocupada = false;
@@ -228,6 +229,7 @@ function completadosDeEnsayo(reliquias) {
 (async function iniciar() {
   const [datosReliquias] = await Promise.all([fetch("data/reliquias.json").then(r => r.json()), cargarPersonajes()]);
   if (esEnsayo) prepararEnsayo(completadosDeEnsayo(datosReliquias)); else cargarEstado();
+  cargarAventuras();
   await cargarCatalogosDestino();
   catalogo = datosReliquias.filter(r => seMuestra(r) && porId(r.personaje));
   if (!catalogo.length) { el("reliquias-vacio").classList.remove("oculto"); return; }

@@ -18,7 +18,9 @@ La primera implementación aprobada es la carta en 3D, probada en dos páginas: 
 | Convertir a plata u oro | **Una sola conversión.** La carta se apaga, el metal trepa por el marco y estalla. | Se dispara al completar la historia de un plateado o un dorado. |
 | Arcoíris | La misma conversión, con el metal en arcoíris. | Solo en partida Difícil, y solo con la **historia completa y leída**. Es el último escalón. |
 | Leer un capítulo | Marca de leído, sin ceremonia. | La marca y la galería de obras aparecen al leer lo ganado hasta el momento. |
-| Elegir una carta en el Oráculo | Tres cartas cerradas flotan alrededor del fuego sagrado. La elegida va al centro y las otras se apagan. | Siempre muestran el dorso: nada delata al personaje. |
+| Abrir un sobre en el Oráculo | El sobre flota delante del fuego, se rasga de lado a lado con luz y chispas, y lo de adentro sale volando a su lugar. | Dura unos 2 segundos. Lo que salió ya quedó guardado antes de empezar. |
+| Elegir una carta en el Oráculo | Las cartas cerradas y los hilos flotan alrededor del fuego sagrado. La carta elegida va al centro y lo demás se apaga. | Siempre muestran el dorso: nada delata al personaje. |
+| Ganar un hilo | El tapiz crece en el telar, con una línea de luz en el borde que se teje. | Antes del último hilo nunca se ve la cara. La tela va teñida de su metal. |
 | Mirar una carta en la Colección | La carta flota en una vitrina, sigue al dedo y se da vuelta. | Lleva el metal que ganó. |
 | Trazar en El Cielo | Las estrellas se unen con luz y, al terminar, aparece la figura sobre el cielo. | El cielo está vivo desde el principio. |
 | Recorrer un viaje en El Mapa | El Mediterráneo en relieve, con el mar en movimiento. Un haz de luz marca la próxima parada. | La geografía es real: la forma de las costas no se inventa. |
@@ -29,7 +31,7 @@ La primera implementación aprobada es la carta en 3D, probada en dos páginas: 
 
 **Orden de los marcos.** Bronce al descubrirla, plata u oro al completar la historia según su tier, arcoíris al completarla y leerla. Un personaje normal completo lleva su sello y pasa de bronce a arcoíris.
 
-**Color de la luz por mitología**, en el modo Difícil y la consulta dorada: dorada para griega, hielo para nórdica, cobre para romana, turquesa para egipcia, rosa de loto para hindú y verde jade para azteca. Al estallar toma el color propio de la carta. Una mitología nueva define su luz y su marco antes de entrar.
+**Color de la luz por mitología**, en el modo Difícil: dorada para griega, hielo para nórdica, cobre para romana, turquesa para egipcia, rosa de loto para hindú y verde jade para azteca. Al estallar toma el color propio de la carta. Una mitología nueva define su luz y su marco antes de entrar.
 
 ## 3. Las pistas son el desafío
 
@@ -46,11 +48,11 @@ En el modo Fácil del Oráculo la carta empieza con **una sola pista**. Cada fal
 - No hay cuenta regresiva ni apuro: la carta espera.
 - Errar apaga ese nombre. Nunca bloquea ni saca la carta.
 - Los nombres de relleno salen de personajes sin descubrir. Dos son de otra mitología, para que la tercera pista sirva.
-- La jugadora sigue eligiendo qué carta perseguir en el abanico.
+- Qué sale del sobre es azar. En qué orden adivinarlo lo elige la jugadora.
 
-El modo Difícil del Oráculo conserva su desafío de comparación de cualidades y la consulta dorada conserva su guardián. Los dos terminan con la misma apertura.
+El modo Difícil del Oráculo conserva su desafío de comparación de cualidades. El último hilo de un tapiz se resuelve igual que una carta: los dos terminan con la misma apertura.
 
-**Preguntas del guardián:** ni la pregunta ni sus opciones nombran al personaje de la carta. Se habla de "este héroe", "esta diosa" o "su martillo".
+**Preguntas de los hilos:** ni la pregunta ni sus opciones nombran al personaje de la carta. Se habla de "este héroe", "esta diosa" o "su martillo".
 
 **Textos que se lean.** En la placa de la carta va solo el nombre, claro sobre fondo oscuro y lo más grande que entre. El título del personaje y las pistas van como texto común de la pantalla, nunca dibujados dentro de la carta. Mínimo 16 px.
 

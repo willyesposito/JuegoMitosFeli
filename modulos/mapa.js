@@ -285,11 +285,13 @@ function encenderConSuBase(personajeId, capituloId) {
 function completarViaje(viaje) {
   const mapa = estado.mapa || (estado.mapa = { completados: [] });
   if (!Array.isArray(mapa.completados)) mapa.completados = [];
-  if (!mapa.completados.includes(viaje.id)) mapa.completados.push(viaje.id);
+  const nueva = !mapa.completados.includes(viaje.id);
+  if (nueva) mapa.completados.push(viaje.id);
 
   encenderConSuBase(viaje.personajeAsociado, viaje.capituloQueEnciende);
 
   guardarEstado();
+  ganarSobre(nueva);
 }
 
 function completados() {
@@ -581,6 +583,7 @@ async function iniciar() {
   }
 
   cargarEstado();
+  cargarAventuras();
   if (esDificil()) motor = crearMotorTrazado({ pistaPorDefecto: false, umbralErroresParaPista: 3, alCambiar: () => render() });
 
   // Igual que El Cielo: solo se ofrecen viajes de héroes que ya están en

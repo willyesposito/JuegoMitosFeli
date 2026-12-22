@@ -22,7 +22,7 @@ El producto no es una app de cartas: es un mundo modular donde cada juego compar
 1. **Descubrir cartas es el enganche inicial.** Barato y rápido. Es la puerta, no la casa. Si descubrir cuesta, el juego se agota.
 2. **Enriquecer historias es lo que retiene.** Cada carta se cuenta en capítulos que se encienden jugando otros módulos. El premio de jugar es más historia para leer.
 
-**Regla de oro derivada:** jugar cualquier módulo siempre suma historia y fallar nunca bloquea. Cada mito, viaje o minijuego se abre al conseguir la carta de su personaje (Willy, 2026-12-22), y ningún juego regala una carta. El progreso es acumulativo y siempre hacia adelante.
+**Regla de oro derivada:** jugar cualquier módulo siempre suma historia y fallar nunca bloquea. Cada mito o viaje se abre al conseguir la carta de su personaje. Los minijuegos de otras mitologías (Balanza, Puente y Mictlán) se juegan desde el principio y, al terminarlos, cada uno regala un héroe dorado al azar de su cultura (Willy, 2026-12-22). El progreso es acumulativo y siempre hacia adelante.
 
 **Criterio de terminado:** una ola está terminada cuando la jugadora la usó sola, entendió las reglas sin que se las expliquen dos veces, y volvió por decisión propia. No cuando compila.
 
@@ -96,7 +96,7 @@ Campos base: `id`, `nombre`, `mitologia`, `titulo`, `dones`, `historia`, `porque
 - `tags_secretos`: clasificadores latentes para sets temáticos. Nunca se muestran como texto plano.
 - `pistas_historia`: 2 strings sobre su historia, de lo amplio a lo singular. Las usa el modo Fácil del Oráculo. Nunca nombran al personaje ni su mitología.
 - `pistas_deduccion`: 3 strings, de lo amplio a lo singular. Las usa el modo Difícil del Oráculo. Nunca nombran al personaje.
-- `preguntas`: pregunta guardián de la consulta dorada. La correcta se guarda en `correcta`; el Oráculo mezcla las opciones al mostrarlas. Ni la pregunta ni las opciones nombran al personaje de la carta.
+- `preguntas`: los desafíos de los hilos en plateados y dorados. Cada hilo, salvo el último, hace una: mínimo 2 en plateados y 3 en dorados; si sobra una, es la del segundo intento. La correcta se guarda en `correcta`; el Oráculo mezcla las opciones al mostrarlas. Ni la pregunta ni las opciones nombran al personaje de la carta.
 - Preguntas de lectura (otro archivo, `data/preguntas_lectura.json`): una por capítulo, `{ personaje, capitulo, texto, opciones, correcta, estado }`. Solo partida difícil, en la cara de capítulos de la Colección. Tienen que poder contestarse con el texto del propio capítulo, sin saber nada de afuera.
 - `constelacion`, `espejo`: ids opcionales de vínculo con módulos.
 
@@ -120,7 +120,7 @@ Cuando diseñes o documentes un módulo nuevo, usá esta estructura en `ROADMAP.
 
 **Minijuegos de las mitologías nuevas (diciembre 2026):** `balanza.html`, `puente.html` y `mictlan.html`, con sus archivos del mismo nombre en `modulos/`, `modulos/carta3d/` y `data/`. Comparten `modulos/aventura.js`. Ver `ROADMAP.md` §4 bis.
 
-**En `modulos/`:** `cielo.*`, `mapa.*`, `mapa-geo.js`, `ordena.*`, `espejo.*`, `oraculo.*`, `carrusel.js` y `motor-trazado.js` (motor SVG desacoplado, lo usan Cielo y Mapa). En `modulos/carta3d/`, todo lo que va en 3D: la apertura y la conversión de cartas, el templo del Oráculo (`oraculo.js`), la vitrina de la Colección (`vitrina.js`), el agua de Espejo (`mundos.js`), la ilustración de Ordená (`cuadro.js`), el cielo (`cielo.js`), el mapa (`mapa.js`), las islas de la portada (`portada.js`, `islas-lejanas.js` y `formas.js`), el cruce de caminos (`encrucijada.js`) y la cámara de las reliquias (`reliquias.js` y `reliquias-formas.js`); las capas por personaje están en `imagenes/carta3d/` y los fondos y marcos de las pantallas en `imagenes/pantallas/`.
+**En `modulos/`:** `cielo.*`, `mapa.*`, `mapa-geo.js`, `ordena.*`, `espejo.*`, `oraculo.*`, `carrusel.js` y `motor-trazado.js` (motor SVG desacoplado, lo usan Cielo y Mapa). En `modulos/carta3d/`, todo lo que va en 3D: la apertura y la conversión de cartas, el templo del Oráculo (`oraculo.js`) con el sobre, los hilos y el telar (`sobre.js`), la vitrina de la Colección (`vitrina.js`), el agua de Espejo (`mundos.js`), la ilustración de Ordená (`cuadro.js`), el cielo (`cielo.js`), el mapa (`mapa.js`), las islas de la portada (`portada.js`, `islas-lejanas.js` y `formas.js`), el cruce de caminos (`encrucijada.js`) y la cámara de las reliquias (`reliquias.js` y `reliquias-formas.js`); las capas por personaje están en `imagenes/carta3d/` y los fondos y marcos de las pantallas en `imagenes/pantallas/`.
 
 **En `data/`:** `personajes.json`, `capitulos_dificil.json` (textos densos, solo partida Difícil), `preguntas_lectura.json`, `galeria_obras.json`, `constelaciones.json`, `espejos.json`, `viajes.json`, `mitos_ordena.json`, `datos_ola1.json`.
 
