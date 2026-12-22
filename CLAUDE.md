@@ -113,9 +113,9 @@ Cuando diseñes o documentes un módulo nuevo, usá esta estructura en `ROADMAP.
 
 ## 6. Mapa de Archivos
 
-**En la raíz:** los HTML de entrada (`index.html`, `coleccion.html`, `oraculo.html`, `cielo.html`, `mapa.html`, `ordena.html`, `espejo.html`), `nucleo.js` (estado y persistencia compartidos, key `feli-mitos-v2`, 5 perfiles), `app.js` y `estilos.css` (Colección), `hub.js` y `hub.css` (portada), `iconos.js`, `iconos-ui.js`, `sw.js` y `fonts/`.
+**En la raíz:** los HTML de entrada (`index.html`, `coleccion.html`, `oraculo.html`, `cielo.html`, `mapa.html`, `ordena.html`, `espejo.html`), `nucleo.js` (estado y persistencia compartidos, key `feli-mitos-v2`, 5 perfiles), `app.js` y `estilos.css` (Colección), `hub.js` y `hub.css` (portada), `iconos.js`, `iconos-ui.js`, `sw.js` y `fonts/`. Las librerías (Three.js y GSAP) viven en `lib/`.
 
-**En `modulos/`:** `cielo.*`, `mapa.*`, `mapa-geo.js`, `ordena.*`, `espejo.*`, `oraculo.*`, `carrusel.js` y `motor-trazado.js` (motor SVG desacoplado, lo usan Cielo y Mapa).
+**En `modulos/`:** `cielo.*`, `mapa.*`, `mapa-geo.js`, `ordena.*`, `espejo.*`, `oraculo.*`, `carrusel.js` y `motor-trazado.js` (motor SVG desacoplado, lo usan Cielo y Mapa). En `modulos/carta3d/`, la apertura y la conversión de cartas en 3D, que usan el Oráculo y la Colección; sus capas por personaje están en `imagenes/carta3d/`.
 
 **En `data/`:** `personajes.json`, `capitulos_dificil.json` (textos densos, solo partida Difícil), `preguntas_lectura.json`, `galeria_obras.json`, `constelaciones.json`, `espejos.json`, `viajes.json`, `mitos_ordena.json`, `datos_ola1.json`.
 
@@ -134,6 +134,7 @@ Cuando diseñes o documentes un módulo nuevo, usá esta estructura en `ROADMAP.
 | `Documentacion/estilo_visual_aprobado.md` | Acabado de las ilustraciones de personajes. |
 | `Documentacion/mockups visuales/` | Historial de referencias. En animaciones lo reemplaza la dirección visual. |
 | `skills/nuevo-personaje-mitos/SKILL.md` | Skill de producción visual controlada para generar una única imagen desde el ADN del repo y con preflight anti-clonación. |
+| `herramientas/capas_carta3d.py` | Regenera las capas 3D de un personaje. Correrla siempre que cambie su ilustración. |
 | `herramientas/capturar-pantallas.js` | No es parte del juego. Herramienta de Claude Code para sembrar un perfil de prueba y sacar capturas de las pantallas principales, así una revisión visual arranca viendo el juego real en vez de leer CSS. |
 | `Archivos anteriores/` | Superado. **No partir de estos archivos.** |
 

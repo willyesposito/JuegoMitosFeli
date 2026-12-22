@@ -28,14 +28,14 @@ El roster vigente tiene **85 personajes** (66 griega, 16 nórdica, 3 romana — 
 | Módulo | Archivos principales | Datos | Función |
 |---|---|---|---|
 | **Hub** | `index.html`, `hub.css`, `hub.js` | `data/personajes.json`, `nucleo.js` | Portada, constelación de módulos, perfiles y opciones |
-| **Colección** | `coleccion.html`, `estilos.css`, `app.js` | `data/personajes.json`, `data/datos_ola1.json`, `data/capitulos_dificil.json`, `data/preguntas_lectura.json`, `data/galeria_obras.json` | Galería por tier, carta de 3 caras (frente, dorso, capítulos), sets latentes y galería de obras |
-| **Oráculo** | `oraculo.html`, `modulos/oraculo.css`, `modulos/oraculo.js` | `data/personajes.json` | Descubrimiento de cartas (fácil y difícil; 85 capítulos base) |
+| **Colección** | `coleccion.html`, `estilos.css`, `app.js`, `modulos/carta3d/` | `data/personajes.json`, `data/datos_ola1.json`, `data/capitulos_dificil.json`, `data/preguntas_lectura.json`, `data/galeria_obras.json` | Galería por tier, carta de 3 caras (frente, dorso, capítulos), sets latentes y galería de obras |
+| **Oráculo** | `oraculo.html`, `modulos/oraculo.css`, `modulos/oraculo.js`, `modulos/carta3d/` | `data/personajes.json` | Descubrimiento de cartas (fácil y difícil; 85 capítulos base) |
 | **El Cielo de los Mitos** | `cielo.html`, `modulos/cielo.css`, `modulos/cielo.js`, `modulos/motor-trazado.js`, `modulos/carrusel.js` | `data/constelaciones.json` | 10 constelaciones que encienden capítulos `cielo:` |
 | **El Mapa del Héroe** | `mapa.html`, `modulos/mapa.css`, `modulos/mapa.js`, `modulos/mapa-geo.js`, `modulos/motor-trazado.js`, `modulos/carrusel.js` | `data/viajes.json` | 12 viajes geográficos reales que encienden capítulos `mapa:` |
 | **Ordená el Mito** | `ordena.html`, `modulos/ordena.css`, `modulos/ordena.js` | `data/mitos_ordena.json` | 49 mitos secuenciables que encienden capítulos `ordena:` |
 | **Espejo de los Mundos** | `espejo.html`, `modulos/espejo.css`, `modulos/espejo.js` | `data/espejos.json` | 12 pares comparativos que encienden 24 capítulos `espejo:` |
 
-**Estructura principal:** puntos de entrada HTML y núcleo compartido en raíz (`nucleo.js`, `iconos.js`, `iconos-ui.js`, `sw.js`, `fonts/`); datos JSON en `data/`; CSS y JS de cada módulo en `modulos/`; ilustraciones en `imagenes/` y miniaturas en `imagenes/mini/`.
+**Estructura principal:** puntos de entrada HTML y núcleo compartido en raíz (`nucleo.js`, `iconos.js`, `iconos-ui.js`, `sw.js`, `fonts/`); datos JSON en `data/`; CSS y JS de cada módulo en `modulos/`; ilustraciones en `imagenes/`, miniaturas en `imagenes/mini/` y capas para la carta en 3D en `imagenes/carta3d/`; librerías en `lib/`.
 
 ## Ilustraciones y respaldo visual
 
@@ -44,7 +44,7 @@ Regla única de imagen y proporción:
 - **Frente de carta abierta:** si el personaje tiene `imagen` en `personajes.json`, se muestra la ilustración raster `imagenes/<id>.jpg` en proporción **3:4** (entera, sin recorte agresivo). Si no tiene imagen, se muestra el respaldo SVG de `iconos.js` con el tratamiento de su mitología.
 - **Grilla de colección:** usa las miniaturas livianas `imagenes/mini/<id>.jpg` (~11 KB c/u) dentro del medallón; si una miniatura falla, cae automáticamente al SVG de `iconos.js`.
 - **Glifos de UI:** `iconos-ui.js` se reserva para íconos chicos repetidos (hub, atributos, mitologías, tiers, dificultad).
-- **Peso y formato:** las 85 ilustraciones y sus 85 miniaturas están en JPG (~23 MB en total) y se precargan en una lista aparte dentro de `sw.js` para funcionar offline sin bloquear el shell si una imagen falla. Para cambiar una imagen existente o aprobar una variante, consultar primero `Documentacion/seguimiento_personajes.md`.
+- **Peso y formato:** las 85 ilustraciones y sus 85 miniaturas están en JPG (~23 MB en total) y se precargan en una lista aparte dentro de `sw.js` para funcionar offline sin bloquear el shell si una imagen falla. Para cambiar una imagen existente o aprobar una variante, consultar primero `Documentacion/seguimiento_personajes.md`. Al cambiar una ilustración, regenerar también sus capas con `herramientas/capas_carta3d.py`.
 
 ## Validación antes de hacer push
 

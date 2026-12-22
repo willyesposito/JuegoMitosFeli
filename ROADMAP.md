@@ -46,7 +46,7 @@ Presupuesto vigente: 85 personajes (13 dorados, 37 plateados, 35 normales), 206 
 
 | Paso | Alcance | Estado |
 |---|---|---|
-| 1 | Oráculo y Colección: apertura con pistas, conversión a plata u oro, arcoíris | Probado en página aparte. En integración. |
+| 1 | Oráculo y Colección: apertura con pistas, conversión a plata u oro, arcoíris | Integrado (SW v3.11.0). Falta que se use en el celular de verdad. |
 | 2 | Espejo de los Mundos y Ordená el Mito | Sin empezar |
 | 3 | Portada | Sin empezar |
 | 4 | El Cielo de los Mitos y El Mapa del Héroe | Sin empezar |

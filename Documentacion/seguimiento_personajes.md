@@ -6,6 +6,10 @@ Inventario contrastado con el árbol y `personajes.json` del commit [`bc4d3e4`](
 
 Este es el punto de entrada para retomar la producción visual en un chat nuevo. Reúne la imagen integrada, la última propuesta localizada y la aprobación registrada de cada personaje. Las rutas son relativas a la raíz del repo; los enlaces se pueden abrir desde este documento.
 
+## Al integrar una imagen nueva (desde el 22/12/2026)
+
+Además de la ilustración y su miniatura, regenerar las dos capas de la carta en 3D con `herramientas/capas_carta3d.py` y mirar el recorte. Si no, el juego anima la ilustración anterior.
+
 ## Actualización del 27/11/2026
 
 [Teseo, candidata de Zeus y revisión visual](atlas_visual/README.md). La candidata del Egeo sigue pendiente. El [elenco visual](atlas_visual/elenco.md) identifica las 40 imágenes integradas como aprobadas por el [PR #59](https://github.com/willyesposito/JuegoMitosFeli/pull/59), posterior al inventario individual de abajo. Para esas versiones prevalece el registro de ese PR. Teseo fija el acabado de toda la colección.
