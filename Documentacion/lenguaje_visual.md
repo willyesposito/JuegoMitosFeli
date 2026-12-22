@@ -66,6 +66,17 @@ Salen todos de `iconos-ui.js`, con `iconoUI("clave")`. Dos tonos: línea y zona 
 - Todo respeta "reducir movimiento".
 - Lo espectacular se guarda para los momentos ganados: abrir una carta, convertirla, encender un capítulo.
 
+## Tablet y pantallas grandes
+
+- Desde 600 px de ancho y de alto, `tema.css` agranda las letras y los espacios y deja que la pantalla use todo el ancho.
+- Tablet acostada (desde 900 px de ancho): la escena va de un lado y el texto del otro, igual que en un celular acostado. Cada módulo lo resuelve en su CSS con la condición `(min-width: 900px) and (min-height: 600px) and (orientation: landscape)`.
+- Toda pantalla nueva se mira en 390x844, 844x390, 820x1180 y 1180x820. Ningún botón puede quedar fuera de la pantalla.
+
+## Ícono para instalar el juego
+
+- El templo dorado con el fuego del Oráculo, en `imagenes/icono/`: 180 para iPhone y iPad, 192 y 512 para Android, y uno "recortable" con aire alrededor porque Android lo recorta en círculo. El nombre y los colores están en `manifest.webmanifest`.
+- Todo HTML nuevo lleva las mismas seis líneas que siguen a `icono.svg` en los demás.
+
 ## Lo que todavía no está
 
 Decisión de Willy (2026-12-22): lo que no está disponible se ve en gris o en construcción, no se esconde. Sale solo de los datos, no hay nada que prender a mano:

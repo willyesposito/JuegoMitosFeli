@@ -38,8 +38,9 @@ body { background: linear-gradient(180deg, #150e33 0%, #10314e 26%, #0d2a48 74%,
 /* Mientras la cámara viaja, el dibujo se rehace en cada cuadro: sin animaciones que se reinicien. */
 #mapa-svg.moviendo * { animation: none !important; }
 
-@media (max-height: 480px) and (orientation: landscape) {
+@media (max-height: 480px) and (orientation: landscape), (min-width: 900px) and (min-height: 600px) and (orientation: landscape) {
   .pantalla { max-width: none; }
   .mapa-area { margin-left: calc(34% + 20px); }
   .mapa-parada { position: absolute; z-index: 3; left: 14px; bottom: 84px; width: 34%; min-height: 0; margin: 0; }
 }
+@media (min-width: 900px) and (min-height: 600px) and (orientation: landscape) { .mapa-parada { left: 24px; bottom: 38%; padding: 24px 26px; } }

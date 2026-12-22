@@ -85,3 +85,10 @@ body:not(.con-lienzo) .ordena-nombre { animation-delay: .35s; }
   .ordena-tarjetas { gap: 5px; }
   .ordena-tarjeta { min-height: 48px; padding-block: 4px; font-size: 1rem; line-height: 1.2; }
 }
+
+@media (min-width: 600px) and (min-height: 600px) {
+  .ordena-tarjetas { gap: 12px; padding-inline: 24px; }
+  .ordena-tarjeta { min-height: 70px; padding: 12px 22px 12px 14px; }
+  .ordena-tarjeta-numero { width: 44px; height: 44px; }
+}
+@media (min-width: 600px) and (min-height: 600px) and (min-aspect-ratio: 1/1) { .ordena .hoja { width: 54%; margin: 0; } }

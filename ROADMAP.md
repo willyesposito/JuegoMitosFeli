@@ -40,6 +40,8 @@ Espejo de los Mundos subió su exigencia (agosto 2026, handoff "subir la exigenc
 
 **Textos densos en Difícil (diciembre 2026).** Los 206 capítulos se reescribieron con más contexto (mediana de ~940 caracteres contra ~330), con fuentes de autor y obra, notas de suavizado y dudas registradas en `Documentacion/contenido para mergear/capitulos_dificil_2026-12.md`. Viven en `capitulos_dificil.json` y `nucleo.js` los aplica solo si la partida es Difícil (`aplicarTextosDificil`). Las preguntas de lectura se revisaron contra estos textos (12 ajustadas); se publicaron el 2026-12-20 por indicación de Willy.
 
+Desde diciembre de 2026 Espejo se juega en rondas de hasta 6 pares, así todo el tablero entra en la pantalla sin deslizar (aprobado por Willy). Los que faltan se reparten parejo entre las rondas y, con todos encontrados, se ven todos juntos.
+
 Los señuelos que había sumado esa misma sesión se sacaron (septiembre 2026, corrección de Willy): un personaje sin su reflejo descubierto llenaba el tablero de cartas intocables y el módulo se jugaba a prueba y error. Ahora todo lo que se ve en el tablero aparea, y el capítulo velado `espejo:` de una carta cuya contraparte todavía está velada manda al Oráculo en vez de abrir el módulo.
 
 Presupuesto vigente: 85 personajes (13 dorados, 37 plateados, 35 normales), 206 capítulos publicados (verificado contra `personajes.json`, agosto 2026), de los cuales 85 son el capítulo base del descubrimiento. **Cero capítulos en `"borrador"` y cero anclas rotas**: las 85 cartas cumplen hoy el piso de su tier con contenido jugable.
@@ -53,6 +55,7 @@ Presupuesto vigente: 85 personajes (13 dorados, 37 plateados, 35 normales), 206 
 | 3 | Portada: una isla por módulo sobre un mar de nubes, que se enciende con el progreso | Integrado (SW v3.13.0). Desde la v3.20.0 son dos grupos, islas cercanas y lejanas: once módulos en total. |
 | 4 | El Cielo de los Mitos y El Mapa del Héroe | Armado (SW v3.14.0). Falta que se use en el celular de verdad. |
 | 5 | Todas las pantallas, botones, ventanas, menús y mensajes con un solo lenguaje (`Documentacion/lenguaje_visual.md`) | Armado (SW v3.14.0). Falta que se use en el celular de verdad. |
+| 6 | Ícono propio para instalar el juego, Espejo en rondas de hasta 6 pares y pantallas que aprovechan la tablet | Integrado (SW v3.20.4). Falta que se use en una tablet y un iPhone de verdad. |
 
 Ya corregido: las preguntas del guardián no nombran al personaje, y el arcoíris sale recién con la historia completa y leída. Ordená el Mito ya no muestra íconos en emoji.
 

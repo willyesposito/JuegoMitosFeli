@@ -1,13 +1,14 @@
 /* Service worker: deja el juego disponible offline una vez cargado.
    Al cambiar cualquier archivo, subir la versión para que se actualice la caché. */
 
-const VERSION = "feli-mitos-v3.20.3";
+const VERSION = "feli-mitos-v3.20.4";
 const ARCHIVOS = [
   "./",
   "index.html",
   "tema.css",
   "pantalla.js",
   "icono.svg",
+  "manifest.webmanifest",
   "hub.css",
   "hub.js",
   "coleccion.html",
@@ -107,6 +108,10 @@ const ARCHIVOS = [
 // igual queda disponible sin conexión y esa carta se reintenta en la próxima
 // apertura con internet.
 const IMAGENES = [
+  "imagenes/icono/icono-180.png",
+  "imagenes/icono/icono-192.png",
+  "imagenes/icono/icono-512.png",
+  "imagenes/icono/icono-512-recortable.png",
   "imagenes/pantallas/encrucijada.webp",
   "imagenes/pantallas/reliquias.webp",
   "imagenes/reliquias/mjolnir.webp",

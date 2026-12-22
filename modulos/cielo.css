@@ -31,7 +31,7 @@ body { background: radial-gradient(circle at 78% 20%, #4a3478 0%, transparent 42
 @keyframes sacudir-suave { 0%, 100% { transform: translateX(0); } 30% { transform: translateX(-4px); } 70% { transform: translateX(4px); } }
 @keyframes brillo-estrella { 0%, 100% { opacity: .55; } 50% { opacity: 1; } }
 
-@media (max-height: 480px) and (orientation: landscape) {
+@media (max-height: 480px) and (orientation: landscape), (min-width: 900px) and (min-height: 600px) and (orientation: landscape) {
   .pantalla { max-width: none; }
   .cielo-nombre { left: 14px; right: auto; bottom: 10px; max-width: 34%; text-align: left; }
 }
