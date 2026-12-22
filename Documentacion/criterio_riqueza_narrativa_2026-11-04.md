@@ -6,11 +6,26 @@
 
 | Personaje | Decisión aprobada | Diseño concreto para el próximo intento | Control pendiente |
 |---|---|---|---|
-| Frigg | Imagen actual bien valorada; acabado fotográfico aceptable. Más aspecto de reina y vestido de tejido grueso. | Vestido de tejido grueso, manto de caída asimétrica sobre un hombro y borde tejido discreto; porte regio, mirada lateral y manos juntas. Sin imponer una corona ni objetos adivinatorios. | Revisar que el tejido y el porte aporten identidad; no regenerar sólo por fotografía. Nueva variante aún no aprobada. |
+| Frigg (superada, ver diciembre) | Imagen actual bien valorada; acabado fotográfico aceptable. Más aspecto de reina y vestido de tejido grueso. | Vestido de tejido grueso, manto de caída asimétrica sobre un hombro y borde tejido discreto; porte regio, mirada lateral y manos juntas. Sin imponer una corona ni objetos adivinatorios. | Revisar que el tejido y el porte aporten identidad; no regenerar sólo por fotografía. Nueva variante aún no aprobada. |
 | Casiopea | La W es obligatoria; mejorar trono. Peinado actual bien valorado, ajustes menores a criterio del diseño. | Trono de asiento, brazos y respaldo coherentes, con cinco puntos que formen una W inequívoca y cinco estrellas que repitan esa geometría. Vestido regio de pliegues amplios y borde geométrico. Conservar peinado alto sin rediseño innecesario. | W visible en miniatura; asiento creíble, figura y trono completos, sin galaxias añadidas. No atribuir la forma exacta del mueble a una fuente antigua. |
 | Andrómeda | Momento posterior a la liberación, con más fuerza fantástica. Silueta marina lejana sólo si corresponde al mito. | Joven adulta erguida y aliviada sobre roca costera; cadenas abiertas depositadas en roca, vestido y sobrecapa ligera al viento; estrellas y reflejos marinos intensos como recurso poético. | No dar poderes nuevos a Andrómeda. Cetus puede aparecer como evocación celeste lejana, no como criatura viva amenazando tras su derrota; sin restos ni violencia. |
 | Selene | Versión más fantástica; corregir ruedas y carro, aplicar detalles de vestido propuestos. | Carro lunar suspendido, creciente desplazado, barandas curvas; dos ruedas enteras en un mismo eje transversal con perspectiva coherente, manos guiando. Vestido de mangas amplias, estola al viento y pequeños bordados plateados en puños. | Conservar edad madura de la ficha; carro, ruedas, manos y telas completos. Luz lunar localizada ilumina superficies. No agregar animales de tiro en este intento. |
 | Eneas | Viajero resistente marcado por el recorrido, con bolsa y detalles narrativos significativos. | Torso protegido con bronce/cuero de diseño inspirado en Edad del Bronce; escudo gastado, manto corto usado, bolsa de viaje y pequeño bulto de provisiones sujeto a ella. Avanza desde la costa con barco atrás, rostro cansado y firme. | Bolsa, provisiones y corte de armadura son diseño artístico, no inventario textual de Virgilio. Sin mapa moderno, uniforme imperial ni amuletos inventados. |
+
+## Decisiones de diciembre de 2026
+
+Ocho ilustraciones rehechas y aprobadas por Willy (PR #75), con el criterio de `estilo_visual_aprobado.md` §7. **Para estos ocho manda la imagen aprobada:** donde su ficha del ADN o su orden en `Produccion/` diga otra cosa, quedó vieja. Las fuentes y lo que es interpretación artística están en `seguimiento_personajes.md`.
+
+| Personaje | Episodio y magia de la imagen aprobada | Qué queda sin efecto de la ficha anterior |
+|---|---|---|
+| Ares | Fobos y Deimos, sus hijos, detrás de él en humo y brasas; escudo con una escena de carro en relieve. | Casco, escudo y armadura lisos; prohibición de fuego y de emisión; fondo mínimo. |
+| Cronos | Hoz en reposo y la piedra envuelta en pañales que se tragó en lugar de Zeus, con luz propia; titanes en las nubes. | Nada: suma la piedra. Siguen prohibidos relojes y arena. |
+| Hel | Mitad color piel y mitad azul oscuro, en el rostro y en la ropa; salón de madera con almas tranquilas al fondo. | "No siniestra": ahora vale un tono apenas siniestro. |
+| Frigg | Hilos de luz que salen de sus manos hacia lo que juró no dañar a Balder; el muérdago queda sin hilo. | Acabado fotográfico; ausencia de objetos y de magia. |
+| Balder | Luz propia y, alrededor, cosas que juraron no dañarlo; Breidablik detrás. | Fondo claro y limpio. |
+| Helena | En las murallas de Troya, mirando llegar la flota; barcos bordados en el manto. | Figura austera casi sin contexto. |
+| Paris | Las tres diosas como siluetas de luz con sus aves; un hilo de luz va de cada una a la manzana. | Nada: las diosas siguen subordinadas. |
+| Cástor y Pólux | Cástor con su caballo, Pólux con las vendas de boxeador; una luz los une. | Dos estrellas como única pista. |
 
 ## Fuentes y límites de la investigación
 

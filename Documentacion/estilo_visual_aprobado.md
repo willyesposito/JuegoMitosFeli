@@ -42,6 +42,17 @@ Después: mirar la imagen y comparar rostro, anatomía, materiales y luz con Tes
 
 Separar **revisión técnica/visual del agente** de **aprobación estética de Willy**. Registrar incertidumbres. Todo rediseño queda pendiente de aprobación hasta decisión explícita. Guardar cada nueva versión en una carpeta fechada distinta, conservar fuentes y anteriores y no reemplazar imágenes del juego durante una revisión.
 
-## 7. Historial
+## 7. Magia visible, sin miedo y fiel al mito
+
+Decisión de Willy del 22 de diciembre de 2026, después de aprobar ocho ilustraciones rehechas. Vale para todo el elenco y completa la §4.
+
+1. **Más magia.** La carta tiene que mostrar algo que no existe en la vida real y que se entienda de un vistazo. Un personaje parado sobre un fondo vacío, con ropa lisa y sin episodio, se rehace.
+2. **Que no llegue a dar miedo.** Un tono apenas siniestro vale si el personaje lo pide, como en Hel. Sin calaveras, heridas ni amenaza hacia quien mira.
+3. **Fiel al mito.** La magia sale de un episodio con fuente. Primero se elige el episodio, después el efecto. Si el efecto contradice la historia, se saca aunque quede lindo: en Frigg, el muérdago es lo único sin hilo de luz, porque no juró.
+4. **En mortales, la magia viene de afuera.** De los dioses, de un objeto o del entorno, nunca de un poder propio. En Paris son las tres diosas; en Helena, la flota y la tormenta que se arma.
+
+Las ocho aprobadas con este criterio, con su episodio: `criterio_riqueza_narrativa_2026-11-04.md`, sección de diciembre.
+
+## 8. Historial
 
 [Guía y lote del 5 de noviembre, bajo el criterio anterior](https://github.com/willyesposito/JuegoMitosFeli/blob/020e843b2991bc277aa0eacfe90f54c66689c516/Documentacion/estilo_visual_aprobado.md). [Elenco y fichas visuales](atlas_visual/elenco.md).
