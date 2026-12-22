@@ -837,6 +837,17 @@ function tomarRegalo(id) {
 
 function cobrarAventuras() {
   const nuevos = [];
+  // Una constelación trazada no regala cartas: el capítulo de una carta que
+  // todavía no se tiene queda guardado y se enciende al conseguirla.
+  const trazadas = estado.cielo?.completadas || [];
+  for (const personaje of personajes.filter(p => estaDesbloqueada(p.id))) {
+    for (const capitulo of capitulosDe(personaje)) {
+      const [modulo, id] = (capitulo.fuente || "").split(":");
+      if (modulo !== "cielo" || !trazadas.includes(id) || capitulosEncendidosDe(personaje.id).includes(capitulo.id)) continue;
+      encenderCapitulo(personaje.id, capitulo.id);
+      nuevos.push({ personaje, capitulo });
+    }
+  }
   for (const [id, { premios }] of Object.entries(AVENTURAS)) {
     for (const [tramo, [personajeId, capituloId]] of Object.entries(premios)) {
       if (!estado[id]?.completos?.includes(tramo)) continue;

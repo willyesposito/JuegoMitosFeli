@@ -69,14 +69,7 @@ function completarConstelacion(constelacion) {
 
   encenderConSuBase(constelacion.personajeId, constelacion.capituloId);
 
-  if (Array.isArray(constelacion.tambienEnciende)) {
-    for (const t of constelacion.tambienEnciende) {
-      const p = porId(t.personajeId);
-      if (!p) continue;
-      const cap = capitulosDe(p).find(c => c.fuente === "cielo:" + constelacion.id);
-      if (cap) encenderConSuBase(t.personajeId, cap.id);
-    }
-  }
+  cobrarAventuras(); // los capítulos de otras cartas que ya se tengan
 
   guardarEstado();
   ganarSobre(nueva);
@@ -254,8 +247,11 @@ function renderHoja() {
   const capitulo = personaje && capitulosDe(personaje).find(x => x.id === c.capituloId);
   if (!personaje || !capitulo) { hoja.classList.add("oculto"); return; }
 
-  const tambien = (c.tambienEnciende || [])
-    .map(t => `También se encendió en la carta de ${porId(t.personajeId) ? porId(t.personajeId).nombre : t.personajeId}: «${t.capituloTitulo}»`).join(". ");
+  // de una carta que no se tiene no se dice el nombre: hay que adivinarla
+  const tambien = (c.tambienEnciende || []).filter(t => porId(t.personajeId))
+    .map(t => estaDesbloqueada(t.personajeId)
+      ? `También se encendió en la carta de ${porId(t.personajeId).nombre}: «${t.capituloTitulo}»`
+      : "Quedó guardado un capítulo para una carta que todavía no tenés").join(". ");
   hojaCapitulo(hoja, {
     personaje, tambien,
     capitulo: capituloListoParaMostrar(capitulo, true) ? capitulo : null,

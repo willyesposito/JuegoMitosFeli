@@ -2,7 +2,7 @@
 
 Cómo funciona Mundo de Mitos hoy: qué desbloquea qué, cuándo hay premio, qué pasa al fallar y qué cambia con la dificultad.
 
-Al día con la versión **3.22.8** (22/12/2026). Describe lo que está publicado. Lo que está en borrador figura aparte, al final.
+Al día con la versión **3.22.9** (22/12/2026). Describe lo que está publicado. Lo que está en borrador figura aparte, al final.
 
 ## 1. El juego en un minuto
 
@@ -16,6 +16,8 @@ El círculo es: adivinar una carta → se abren juegos de ese personaje → term
 ## 2. Partidas y dificultad
 
 Puede haber hasta 5 partidas (perfiles) en cada aparato, cada una con su progreso. La dificultad (Fácil, Normal o Difícil) se elige al crearla y **no se puede cambiar**. Reiniciar la borra pero conserva la dificultad.
+
+**Por ahora no se pueden crear partidas en Difícil**, porque esa modalidad no está terminada. Las que ya existan, o las que se recuperen de una copia, siguen funcionando. En Normal se sigue pudiendo elegir el modo difícil del Oráculo carta por carta.
 
 Cambia cuánto exige cada juego, no a qué se puede acceder.
 
@@ -115,6 +117,8 @@ Errar una pregunta de lectura no muestra la respuesta: vuelve la próxima vez qu
 | La Encrucijada (13 desafíos) | Cada desafío aparece con una carta que lo resuelva y al menos otras 3 para ofrecer | Capítulo de la carta elegida y sobre | La carta vuelve con una explicación y después una pista |
 | Las Reliquias (14) | La reliquia se gana jugando otro juego, y hace falta la carta de su dueño | Capítulo y sobre | No se puede fallar: se frota la piedra o se limpia sola |
 
+Algunas constelaciones encienden además un capítulo de una segunda carta. Si todavía no se tiene, queda guardado y se enciende al conseguirla: la constelación no regala cartas.
+
 En La Encrucijada, 4 desafíos tienen dos respuestas: la segunda enciende otro capítulo.
 
 ### Los que están abiertos desde el principio
@@ -162,7 +166,6 @@ El progreso vive en cada aparato: el celular y la tablet no comparten partida sa
 
 ## 8. Cosas para revisar
 
-Aparecieron al escribir la guía, leyendo el código. No están cambiadas.
+Aparecieron al escribir la guía. No están cambiadas.
 
-1. **Seis constelaciones regalan una carta sin adivinar.** Al trazarlas también se enciende un capítulo de un segundo personaje y, si no se tenía, se lo entrega: Atenea (Andrómeda), Perseo (Casiopea), Poseidón (Pegaso) y Horus (Sah), los cuatro de oro; Artemisa (Osa Mayor), de plata; y Ariadna (Corona Boreal), de bronce.
-2. **"Sin fallar ni una vez" no da nada extra.** El juego está preparado para encender un capítulo especial al acertar en modo difícil sin errores, pero hoy ningún personaje tiene ese capítulo escrito.
+1. **"Sin fallar ni una vez" no da nada extra.** El juego está preparado para encender un capítulo especial al acertar en modo difícil sin errores, pero hoy ningún personaje tiene ese capítulo escrito.
