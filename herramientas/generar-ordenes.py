@@ -82,6 +82,9 @@ POP = {
 KIT_NORDICO = ('nudo celta, cuello o ribete de piel, broche redondo, medallón, botas '
  'envueltas con tiras, cinturón de hebilla decorada, trenzas con anillos de metal')
 
+# El juego muestra estos nombres; las fichas y la matriz visual conservan el griego.
+NOMBRE_EN_FICHAS = {'Hércules': 'Heracles', 'Ulises': 'Odiseo'}
+
 def slug(s):
     s = unicodedata.normalize('NFD', s).encode('ascii','ignore').decode()
     return re.sub(r'[^a-z0-9]+','_', s.lower()).strip('_')
@@ -110,7 +113,7 @@ def cargar():
         except ValueError: continue
         mat[c[0]] = {'tier':c[1],'mit':c[2],'morf':c[3],'lect':c[4], **dict(zip(EJES, nums))}
     with open(r('data/personajes.json'), encoding='utf-8') as archivo:
-        pj = {c['nombre']: c for c in json.load(archivo)}
+        pj = {NOMBRE_EN_FICHAS.get(c['nombre'], c['nombre']): c for c in json.load(archivo)}
     regla = leer_regla_vestimenta(txt)
     if regla:
         for nombre, ficha in adn.items():

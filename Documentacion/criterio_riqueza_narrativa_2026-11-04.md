@@ -68,16 +68,18 @@ Catorce ilustraciones para rehacer. Pan, Esfinge y Eros tenían prohibidos o con
 | Personaje | Episodio elegido | Fuente |
 |---|---|---|
 | Zeus | Frente a Tifón y sus cabezas de serpiente | Hesíodo, *Teogonía* 820 |
-| Artemisa | Defiende a la cierva de cuernos de oro frente a Heracles | Apolodoro, *Biblioteca* 2.5.3 |
+| Artemisa | Con la cierva de cuernos de oro; Heracles se detiene a lo lejos | Apolodoro, *Biblioteca* 2.5.3 |
 | Orfeo | Canta ante Hades y Perséfone; Eurídice en la música es interpretación | Ovidio, *Metamorfosis* 10.1 |
-| Penélope | La descubren destejiendo; el barco en la tela es interpretación | *Odisea* 2.85 |
+| Penélope | Desteje de noche y la espían; el barco en la tela es interpretación | *Odisea* 2.85 |
 | Medea | Duerme con su canto y enebro al dragón del vellocino | Apolonio de Rodas, *Argonáuticas* 4 |
 | Psique | El agua negra guardada por dragones; la mariposa es interpretación | Apuleyo, *El asno de oro* 6 |
-| Atalanta | La primera flecha contra el jabalí de Calidón | Ovidio, *Metamorfosis* 8 |
+| Atalanta | La carrera contra Hipómenes y las manzanas de Afrodita; el brillo es interpretación | Ovidio, *Metamorfosis* 10.560 |
 | Ariadna | Sostiene el hilo en la puerta del laberinto; el hilo de luz es interpretación | Ovidio, *Metamorfosis* 8.152 |
 | Midas | El banquete se vuelve oro; Dioniso mirando es interpretación | Ovidio, *Metamorfosis* 11 |
-| Calipso | Reclama a los dioses ante Hermes; el mar que responde es interpretación | *Odisea* 5 |
+| Calipso | Ve llegar a Hermes con la orden de Zeus; el mar que responde es interpretación | *Odisea* 5 |
 | Eco | Hera le quita la voz; volverse de aire se adelanta como interpretación | Ovidio, *Metamorfosis* 3.356 |
+
+Zeus, Orfeo, Medea y Midas se rehicieron de cero. Las otras siete conservan la carta actual y suman magia y escena (`estilo_visual_aprobado.md` §7, punto 6). Midas: las manos de oro son interpretación.
 
 ## Fuentes y límites de la investigación
 
