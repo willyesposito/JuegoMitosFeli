@@ -1,6 +1,6 @@
-# Segundos capítulos (y el tercero de Tláloc), en borrador
+# Segundos capítulos (y el tercero de Tláloc), publicados
 
-22/12/2026. 29 capítulos. Ninguno se ve en el juego hasta que Willy pida publicarlos. Cada uno se enciende solo al tener la otra carta.
+22/12/2026. 29 capítulos. Publicados el 22/12/2026 por pedido de Willy. Cada uno se enciende solo al tener la otra carta.
 
 ## Hestia: El juramento que la dejó en el centro
 
