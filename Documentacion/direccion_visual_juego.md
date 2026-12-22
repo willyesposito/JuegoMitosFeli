@@ -16,7 +16,7 @@ La primera implementación aprobada es la carta en 3D, probada en dos páginas: 
 |---|---|---|
 | Abrir una carta | **La apertura común.** La carta cerrada suelta luz y pistas hasta que se la adivina, y ahí gira y estalla. | La usan bronce y plata. Cambian el color de la luz, el marco y la ilustración. |
 | Conseguir una dorada | **Una entrada propia, sacada de su mito.** Al decir quién es en el último hilo, o al recibirla de regalo en un minijuego, la pantalla pasa al mundo de ese personaje y la carta llega desde ahí. | Solo dorados. La carta llega tapada y se descubre recién al final. Dura entre 7 y 8 segundos y un toque la saltea. Detalle en 2 bis. |
-| Convertir a plata u oro | **Una sola conversión.** La carta se apaga, el metal trepa por el marco y estalla. | Se dispara al completar la historia de un plateado o un dorado. |
+| Convertir a plata u oro | **Una sola conversión.** La carta se apaga, el metal trepa por el marco y estalla. | Se dispara al completar la historia de un plateado o un dorado, en el momento y en el mismo juego que encendió el último capítulo (`festejo.js`, Willy 2026-12-22). El metal ganado no se pierde si la carta suma capítulos. |
 | Arcoíris | La misma conversión, con el metal en arcoíris. | Solo en partida Difícil, y solo con la **historia completa y leída**. Es el último escalón. |
 | Leer un capítulo | Marca de leído, sin ceremonia. | La marca y la galería de obras aparecen al leer lo ganado hasta el momento. |
 | Abrir un sobre en el Oráculo | El sobre flota delante del fuego, se rasga de lado a lado con luz y chispas, y lo de adentro sale volando a su lugar. | Dura unos 2 segundos. Lo que salió ya quedó guardado antes de empezar. |

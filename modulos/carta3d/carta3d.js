@@ -34,7 +34,7 @@ function armar() {
   lienzo.addEventListener('pointermove', e => { if (e.pointerType === 'mouse') M.puntero.activo = true; mueve(e); });
   for (const n of ['pointerup', 'pointercancel']) lienzo.addEventListener(n, e => { if (baja && n === 'pointerup' && Math.hypot(e.clientX - baja[0], e.clientY - baja[1]) < 10 && performance.now() - baja[2] < 350) toca(); baja = null; if (e.pointerType !== 'mouse') M.puntero.activo = false; });
   lienzo.addEventListener('pointerleave', () => { M.puntero.activo = false; });
-  lienzo.addEventListener('webglcontextlost', e => { e.preventDefault(); const j = juego; reinicia(); j?.falla(new Error('El dispositivo cortó el 3D')); });
+  lienzo.addEventListener('webglcontextlost', e => { e.preventDefault(); if (e.target !== lienzo) return; const j = juego; reinicia(); j?.falla(new Error('El dispositivo cortó el 3D')); });
   $('volver').addEventListener('click', () => cierra('volver'));
   raiz.addEventListener('keydown', e => { if (e.key === 'Escape' && !$('volver').hidden) cierra('volver'); });
   addEventListener('resize', () => { if (juego) medir(); });
@@ -87,6 +87,8 @@ function pasaADorada() { juego.cambia = null; juego.nombres = null; actual = dor
 export { puede };
 // deja listas las texturas comunes para que la primera carta abra enseguida
 export const calentar = () => cargarComun().catch(() => { });
+// en un juego que ya tiene su escena, la de la carta devuelve la memoria apenas termina
+export function soltar() { if (!M || juego) return; const r = M.r; reinicia(); r.dispose(); r.forceContextLoss(); }
 
 /* `pistas` son dos, de la historia; `descarta` recibe los ids que siguen en juego y
    devuelve el texto de la tercera. alAcertar guarda el descubrimiento apenas se adivina; alPista, alErrar y alEstallar son para el sonido. */

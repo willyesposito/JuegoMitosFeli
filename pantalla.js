@@ -106,6 +106,7 @@ function hojaCapitulo(hoja, { personaje, capitulo, clave = null, tambien = "", s
       ${capitulo ? `
         <p class="relato">${capitulo.texto}</p>
         <div class="porque"><h3>${iconoUI("porque")}¿Por qué?</h3><p>${capitulo.porque}</p></div>
+        ${fraseCompleta(personaje.id)}
         ${tambien ? `<p class="hoja-tambien">${iconoUI("capitulo", "icono-ui--inline")}${tambien}</p>` : ""}` : `
         <p class="relato">Esta historia todavía se está terminando de escribir. En cuanto esté lista, la vas a poder leer completa en tu colección.</p>`}
       ${clave ? `<div class="porque"><h3>${iconoUI(clave.icono)}${clave.titulo}</h3><p>${clave.texto}</p></div>` : ""}
@@ -116,7 +117,7 @@ function hojaCapitulo(hoja, { personaje, capitulo, clave = null, tambien = "", s
       <button class="boton" type="button">${seguir}</button>
     </div>`;
   hoja.classList.remove("oculto");
-  hoja.querySelector("button").addEventListener("click", alSeguir);
+  hoja.querySelector("button").addEventListener("click", trasFestejar(alSeguir));
 }
 
 /* Una opción del catálogo. `personaje` pone su cara; `dibujo` (un SVG) la reemplaza. */

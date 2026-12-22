@@ -209,6 +209,8 @@ dialog.ventana::backdrop { background: rgba(8, 5, 24, .74); backdrop-filter: blu
 .aviso .icono-ui { width: 26px; height: 26px; color: var(--oro); }
 @keyframes aviso-pasa { 0% { opacity: 0; transform: translateY(-24px); } 9% { opacity: 1; transform: none; } 88% { opacity: 1; transform: none; } 100% { opacity: 0; transform: translateY(-10px); } }
 
+.hoja-completa .icono-ui { width: 1.5em; height: 1.5em; vertical-align: -.35em; margin-right: .35em; }
+.hoja-completa { margin: 18px auto 0; text-align: center; text-wrap: balance; font: 800 1.2rem/1.3 var(--inscripcion); color: var(--oro); }
 .hoja-tambien { max-width: 36em; margin: 16px auto 0; text-align: center; color: var(--marfil-suave); }
 
 /* ---------- Pantalla sin nada para jugar todavía ---------- */

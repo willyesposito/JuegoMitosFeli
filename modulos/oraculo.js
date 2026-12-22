@@ -36,9 +36,7 @@ let ultimoResultado = null; // { id, sinFallar } — usado por la pantalla de re
 /* ---------- Carta en 3D (modulos/carta3d) ----------
    Queda en null si el dispositivo no puede: ahí todo sigue con la grilla de
    nombres y el giro en CSS de siempre. */
-const carta3d = import("./carta3d/carta3d.js")
-  .then(m => { if (!m.puede()) return null; m.calentar(); return m; })
-  .catch(() => null);
+const carta3d = traerCarta3d();
 let abriendo = false;
 
 /* La sala del Oráculo (modulos/carta3d/oraculo.js): el fondo vivo y las cartas
@@ -91,7 +89,9 @@ function finalDeApertura(p, sinFallar, resultado) {
   };
 }
 
-function despuesDeApertura(que, id) {
+async function despuesDeApertura(que, id) {
+  // la carta nueva pudo completar la historia de otra, o la suya
+  if (que === "otra") await conSalaEnPausa(festejarCompletas());
   if (que === "ver") location.href = `coleccion.html?ver=${encodeURIComponent(id)}`;
   else if (que === "otra") iniciarConsulta();
 }

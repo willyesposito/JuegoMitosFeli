@@ -404,6 +404,7 @@ function renderHoja() {
     <div class="hoja-cuerpo" tabindex="0">
       ${bloqueCapituloHoja(par.griego, par.capituloGriego)}
       ${bloqueCapituloHoja(par.nordico, par.capituloNordico)}
+      ${fraseCompleta(par.griego, par.nordico)}
       <div class="porque"><h3>${iconoUI("espejo")}Lo que comparten</h3><p>${par.porque}</p></div>
     </div>
     <div class="hoja-pie botones">
@@ -414,7 +415,7 @@ function renderHoja() {
         <a class="boton" href="coleccion.html?ver=${encodeURIComponent(par.nordico)}">Ver a ${nombre(par.nordico)}</a>
       </div>
     </div>`;
-  hoja.querySelector("button").addEventListener("click", cerrarHoja);
+  hoja.querySelector("button").addEventListener("click", trasFestejar(cerrarHoja));
 }
 
 /* ---------- Elegir mundo ---------- */
