@@ -1,0 +1,211 @@
+/* El Viaje al Mictlán — cinco etapas, un papel para cada una. Se maneja al perro
+   bermejo; quien viaja con él pisa donde él pisó. Todo va por turnos y nada corre:
+   si algo los alcanza, se vuelve un paso atrás y se prueba de nuevo.
+
+   Tocar una casilla de al lado, deslizar el dedo o usar las flechas mueve al perro.
+   Tocarlo a él, o el botón, es esperar. "Olfatear" muestra el próximo paso bueno.
+   En Fácil hay un tablero por etapa; en Normal, dos; en Difícil, además, no se marca
+   dónde va a haber peligro en el turno que viene.
+   Reglas: modulos/mictlan-reglas.js. Datos: data/mictlan.json. */
+
+const $m = id => document.getElementById("mictlan-" + id);
+let datosMictlan = null, etapa = 0, tablero = 0, nivel = null, ahora = null, historia = [], mundo = null, quieto = true, sigueA = null, tactoCamino = null;
+
+const laEtapa = () => datosMictlan.etapas[etapa];
+const tablerosDe = e => dificultadActual() === "facil" ? e.tableros.slice(0, 1) : e.tableros;
+const avisaPeligro = () => dificultadActual() !== "dificil";
+
+/* ---------- Dibujo del camino sin 3D ---------- */
+
+function dibujarCamino() {
+  if (mundo || !nivel) return;
+  const Y = y => nivel.alto - 1 - y, t = ahora.t, dano = MICTLAN.peligros(nivel, t), luego = avisaPeligro() ? MICTLAN.peligros(nivel, t + 1) : new Set();
+  let s = "";
+  for (let y = 0; y < nivel.alto; y++) for (let x = 0; x < nivel.ancho; x++) {
+    const c = [x, y].join(), lleva = MICTLAN.corriente(nivel, y);
+    if (nivel.piedra(x, y)) { s += `<path class="piedra" d="M${x + .1} ${Y(y) + .9}L${x + .2} ${Y(y) + .25}L${x + .6} ${Y(y) + .08}L${x + .9} ${Y(y) + .9}Z"/>`; continue; }
+    const tipo = dano.has(c) ? "dano" : c === nivel.meta.join() ? "meta" : lleva ? "agua" : "piso";
+    s += `<rect class="${tipo}" x="${x + .04}" y="${Y(y) + .04}" width=".92" height=".92" rx=".12"/>`;
+    if (luego.has(c)) s += `<rect class="avisa" x="${x + .13}" y="${Y(y) + .13}" width=".74" height=".74" rx=".1"/>`;
+    if (lleva) s += `<path class="flecha" d="M${x + .5 - lleva * .16} ${Y(y) + .3}l${lleva * .3} .2l${-lleva * .3} .2"/>`;
+  }
+  if (sigueA) s += `<rect class="huella" x="${sigueA[0] + .06}" y="${Y(sigueA[1]) + .06}" width=".88" height=".88" rx=".12"/>`;
+  if (ahora.v) s += `<circle class="viajero" cx="${ahora.v[0] + .5}" cy="${Y(ahora.v[1]) + .5}" r=".27"/>`;
+  const [x, y] = [ahora.p[0], Y(ahora.p[1])];
+  s += `<path class="perro" d="M${x + .24} ${y + .2}L${x + .4} ${y + .34}H${x + .6}L${x + .76} ${y + .2}L${x + .78} ${y + .5}Q${x + .72} ${y + .74} ${x + .5} ${y + .84}Q${x + .28} ${y + .74} ${x + .22} ${y + .5}Z"/>`;
+  $m("svg").setAttribute("viewBox", `-.1 -.1 ${nivel.ancho + .2} ${nivel.alto + .2}`);
+  $m("svg").innerHTML = s;
+}
+function casillaDelToque(px, py) {
+  if (mundo) return mundo.casilla(px, py);
+  const q = new DOMPoint(px, py).matrixTransform($m("svg").getScreenCTM().inverse());
+  return { x: q.x - .5, y: nivel.alto - .5 - q.y };
+}
+
+/* ---------- Un turno ---------- */
+
+function mostrarTurno() {
+  if (mundo) mundo.marcas({
+    peligro: avisaPeligro() ? MICTLAN.peligros(nivel, ahora.t + 1) : new Set(),
+    vecinas: MICTLAN.RUMBOS.map(([dx, dy]) => [ahora.p[0] + dx, ahora.p[1] + dy]).filter(c => nivel.pisable(...c)),
+    huella: sigueA
+  });
+  dibujarCamino();
+  $m("deshacer").disabled = !historia.length;
+}
+
+async function mover(rumbo) {
+  if (quieto) return;
+  const r = MICTLAN.paso(nivel, ahora, rumbo);
+  if (!r) { if (mundo) mundo.niega(rumbo); vibrar(15); return; }
+  quieto = true; sigueA = null;
+  const antes = ahora;
+  historia.push(antes);
+  ahora = r.e;
+  sonarGolpe(rumbo === null ? 300 : 620, .12, .16);
+  if (mundo) await mundo.avanza(antes, r); else mostrarTurno();
+  if (r.choque) {
+    sonarGolpe({ montanas: 170, serpiente: 420, lagartija: 700, viento: 1500, rio: 520 }[nivel.peligro.tipo], .7, .5);
+    vibrar(50);
+    guia(laEtapa().golpe + " Se vuelve un paso atrás.");
+    if (mundo) await mundo.golpe(r); else await pausaConToque(900);
+    ahora = historia.pop();
+    if (mundo) await mundo.vuelve(ahora);
+    quieto = false;
+    mostrarTurno();
+    return;
+  }
+  if (r.llego) return llegar();
+  quieto = false;
+  mostrarTurno();
+}
+
+async function deshacer() {
+  if (quieto || !historia.length) return;
+  quieto = true; sigueA = null;
+  ahora = historia.pop();
+  if (mundo) await mundo.vuelve(ahora);
+  quieto = false;
+  mostrarTurno();
+}
+
+async function olfatear() {
+  if (quieto) return;
+  let c = MICTLAN.camino(nivel, ahora), pasos = 0;
+  // si desde acá ya no hay salida, retrocede hasta donde la hubo
+  while (!c && historia.length) { ahora = historia.pop(); pasos++; c = MICTLAN.camino(nivel, ahora); }
+  if (pasos) { quieto = true; avisar("El perro volvió sobre sus pasos: por ahí no había salida", "perro"); if (mundo) await mundo.vuelve(ahora); quieto = false; }
+  sonar("dosNotas");
+  const m = c[0];
+  sigueA = m === null ? ahora.p : [ahora.p[0] + MICTLAN.RUMBOS[m][0], ahora.p[1] + MICTLAN.RUMBOS[m][1]];
+  guia(m === null ? "El perro se queda quieto: conviene esperar." : "El perro olfatea y señala el camino.");
+  mostrarTurno();
+}
+
+/* ---------- Etapas ---------- */
+
+function guia(texto) { $m("guia").textContent = texto; }
+
+function contar() {
+  const n = datosMictlan.etapas.length;
+  $m("cuenta").innerHTML = `${iconoUI("mictlan")}${etapa + 1}/${n}`;
+  $m("cuenta").setAttribute("aria-label", `Etapa ${etapa + 1} de ${n}`);
+}
+function placaMictlan(html, alTocar) {
+  $m("placa").classList.toggle("oculto", !html);
+  $m("acciones").classList.toggle("oculto", !!html);
+  if (!html) return;
+  $m("placa").innerHTML = html;
+  $m("placa").style.animation = "none"; $m("placa").getBoundingClientRect(); $m("placa").style.animation = "";
+  $m("placa").querySelector("button").addEventListener("click", alTocar, { once: true });
+}
+
+function armarTablero() {
+  nivel = MICTLAN.preparar(tablerosDe(laEtapa())[tablero]);
+  ahora = MICTLAN.inicio(nivel); historia = []; sigueA = null;
+  if (mundo) mundo.nivel(nivel, ahora);
+  mostrarTurno();
+}
+
+function empezarEtapa(i) {
+  etapa = i; tablero = 0; quieto = true;
+  cerrarHoja($m("hoja"));
+  contar(); armarTablero();
+  guia(`Etapa ${i + 1} de ${datosMictlan.etapas.length}`);
+  placaMictlan(`<p class="mictlan-papel">${laEtapa().papel}</p><h2>${laEtapa().titulo}</h2><p class="relato">${laEtapa().texto}</p><button class="boton boton--oro" type="button">Seguir el camino</button>`, () => { placaMictlan(""); jugar(); });
+}
+function jugar() { quieto = false; guia(laEtapa().guia); mostrarTurno(); }
+
+async function llegar() {
+  sonar("fanfarria");
+  const quedan = tablero + 1 < tablerosDe(laEtapa()).length;
+  guia(quedan ? "¡Pasaron! El camino sigue un poco más." : "¡Pasaron los dos!");
+  if (mundo) { mundo.marcas({ peligro: new Set(), vecinas: [], huella: null }); await mundo.festeja(); } else { dibujarCamino(); await pausaConToque(1000); }
+  if (quedan) { tablero++; armarTablero(); jugar(); return; }
+  completarAventura("mictlan", laEtapa().id);
+  const ultima = etapa === datosMictlan.etapas.length - 1;
+  placaMictlan(`<p class="mictlan-papel">Etapa ${etapa + 1} cumplida</p><p class="relato">${laEtapa().logro}</p><button class="boton boton--oro" type="button">${ultima ? "Llegar al final" : "Usar el próximo papel"}</button>`, ultima ? terminar : () => empezarEtapa(etapa + 1));
+}
+
+async function terminar() {
+  $m("placa").classList.add("oculto");
+  guia("Mictlantecuhtli los estaba esperando.");
+  sonar("fanfarria");
+  if (mundo) {
+    const saltar = () => mundo?.salta();
+    setTimeout(() => addEventListener("pointerdown", saltar, { once: true }), 400);
+    await mundo.final();
+    removeEventListener("pointerdown", saltar);
+  }
+  completarAventura("mictlan", "final");
+  hojaCuento($m("hoja"), {
+    previo: "El noveno lugar", ...datosMictlan.final,
+    botones: [{ texto: "Hacer el viaje otra vez", alTocar: () => { estado.mictlan.completos = ["final"]; guardarEstado(); empezarEtapa(0); } }]
+  });
+}
+
+/* ---------- Toques ---------- */
+
+function bajaDedo(e) { if (!quieto) tactoCamino = { id: e.pointerId, x: e.clientX, y: e.clientY }; }
+function subeDedo(e) {
+  const d = tactoCamino;
+  if (!d || e.pointerId !== d.id) return;
+  tactoCamino = null;
+  const dx = e.clientX - d.x, dy = e.clientY - d.y;
+  if (Math.hypot(dx, dy) > 26) return mover(Math.abs(dx) > Math.abs(dy) ? (dx > 0 ? 1 : 3) : (dy > 0 ? 2 : 0));
+  const c = casillaDelToque(e.clientX, e.clientY), x = Math.round(c.x) - ahora.p[0], y = Math.round(c.y) - ahora.p[1];
+  if (!x && !y) return mover(null);
+  // un toque lejos del perro es un paso en esa dirección, si no hay dudas de cuál
+  if (Math.abs(x) !== Math.abs(y)) mover(Math.abs(x) > Math.abs(y) ? (x > 0 ? 1 : 3) : (y > 0 ? 0 : 2));
+}
+
+async function iniciar() {
+  try {
+    datosMictlan = await (await fetch("data/mictlan.json")).json();
+  } catch (e) {
+    guia("No pude cargar el camino. Probá de nuevo con conexión.");
+    return;
+  }
+  cargarEstado();
+  $m("camino").addEventListener("pointerdown", bajaDedo);
+  addEventListener("pointerup", subeDedo);
+  addEventListener("pointercancel", () => { tactoCamino = null; });
+  addEventListener("keydown", e => {
+    const m = { ArrowUp: 0, ArrowRight: 1, ArrowDown: 2, ArrowLeft: 3 }[e.key];
+    if (m !== undefined && !quieto) { e.preventDefault(); mover(m); }
+  });
+  $m("esperar").addEventListener("click", () => mover(null));
+  $m("olfatear").addEventListener("click", olfatear);
+  $m("deshacer").addEventListener("click", deshacer);
+  const hechas = progresoAventura("mictlan"), sigue = datosMictlan.etapas.findIndex(e => !hechas.includes(e.id));
+  empezarEtapa(Math.max(0, sigue));
+  mundo = await abrirEscena($m("lienzo"), async l => (await import("./carta3d/mictlan.js")).abrirMictlan(l, MICTLAN), () => { mundo = null; dibujarCamino(); });
+  if (!mundo) return;
+  const caja = () => { const r = $m("camino").getBoundingClientRect(); return { x: r.left + r.width / 2, y: r.top + r.height / 2, ancho: r.width, alto: r.height }; };
+  mundo.zona(caja);
+  new ResizeObserver(() => mundo && mundo.zona(caja)).observe($m("camino"));
+  mundo.nivel(nivel, ahora);
+  mostrarTurno();
+}
+
+iniciar();
