@@ -62,6 +62,13 @@ button.carta:active { scale: .965; }
 @keyframes carta-late { from { opacity: .12; } to { opacity: .9; } }
 
 .carta--velada .naipe-caja { background: url("imagenes/pantallas/dorso.webp") center / 100% 100%; opacity: .72; filter: brightness(.6) saturate(.85); box-shadow: none; }
+/* Todavía en construcción: el marco de su mitología, en gris y vacío */
+.estante--obra h2 { margin-bottom: 14px; }
+.estante--obra .estante-cartas { grid-template-columns: repeat(auto-fill, minmax(98px, 1fr)); gap: 16px 10px; }
+.carta--obra { cursor: default; }
+.carta--obra .naipe-caja { display: grid; place-items: center; color: #8f8ca3; background: repeating-linear-gradient(135deg, #232036 0 14px, #1c1a2d 14px 28px); filter: grayscale(1) brightness(.78); }
+.carta--obra .naipe-caja > .icono-ui { width: 38%; height: auto; aspect-ratio: 1; }
+.carta--obra .carta-nombre, .estante--obra h2, .estante--obra h2 small { color: #b9b6c8; }
 
 /* La acción de la pantalla, siempre a mano */
 .abrir-otra { position: absolute; z-index: 4; left: 50%; bottom: calc(16px + env(safe-area-inset-bottom)); margin: 0; translate: -50% 0; white-space: nowrap; }
