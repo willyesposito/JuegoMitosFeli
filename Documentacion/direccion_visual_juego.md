@@ -17,8 +17,11 @@ La primera implementación aprobada es la carta en 3D, probada en dos páginas: 
 | Abrir una carta | **Una sola apertura para las 85.** La carta cerrada suelta luz y pistas hasta que se la adivina, y ahí gira y estalla. | Sin entradas especiales por personaje ni por tier. Cambian el color de la luz, el marco y la ilustración. |
 | Convertir a plata u oro | **Una sola conversión.** La carta se apaga, el metal trepa por el marco y estalla. | Se dispara al completar la historia de un plateado o un dorado. |
 | Arcoíris | La misma conversión, con el metal en arcoíris. | Solo en partida Difícil, y solo con la **historia completa y leída**. Es el último escalón. |
-| Leer un capítulo | Marca de leído, sin ceremonia. | El 📖 y la galería de obras aparecen al leer lo ganado hasta el momento. |
-
+| Leer un capítulo | Marca de leído, sin ceremonia. | La marca y la galería de obras aparecen al leer lo ganado hasta el momento. |
+| Elegir una carta en el Oráculo | Tres cartas cerradas flotan alrededor del fuego sagrado. La elegida va al centro y las otras se apagan. | Siempre muestran el dorso: nada delata al personaje. |
+| Mirar una carta en la Colección | La carta flota en una vitrina, sigue al dedo y se da vuelta. | Lleva el metal que ganó. |
+| Trazar en El Cielo | Las estrellas se unen con luz y, al terminar, aparece la figura sobre el cielo. | El cielo está vivo desde el principio. |
+| Recorrer un viaje en El Mapa | El Mediterráneo en relieve, con el mar en movimiento. Un haz de luz marca la próxima parada. | La geografía es real: la forma de las costas no se inventa. |
 | Encontrar un par en Espejo de los Mundos | Las dos cartas bajan y quedan enfrentadas sobre el agua que separa Grecia del norte. Al nombrar la idea que comparten, se cierran como un libro, estallan y se abren unidas. | El agua está viva detrás del tablero. Un par equivocado solo la agita. |
 | Poner una escena en su lugar en Ordená el Mito | La ilustración del protagonista está detrás, apagada, y la pintura la recorre un poco más. | En Difícil solo cambia al confirmar, para no delatar qué escena quedó bien. |
 | Completar un mito en Ordená | La luz recorre las escenas en el orden de la historia, la ilustración estalla en color y el personaje se adelanta. | El nombre del capítulo aparece grande antes del texto. |
@@ -73,14 +76,14 @@ El modo Difícil del Oráculo conserva su desafío de comparación de cualidades
 
 ## 6. Cómo sigue el resto del juego
 
-Orden acordado. Cada paso se prueba en el celular antes de pasar al siguiente.
+Los cuatro pasos están hechos. Los botones, las ventanas y los textos de todas las pantallas siguen `lenguaje_visual.md`.
 
 1. Oráculo y Colección: apertura con pistas, conversión y arcoíris.
 2. Espejo de los Mundos y Ordená el Mito.
 3. Portada.
 4. El Cielo de los Mitos y El Mapa del Héroe.
 
-El detalle por pantalla se define al llegar a cada una. Mientras tanto, los módulos que no se tocaron conservan su aspecto actual.
+Un módulo nuevo nace con las dos cosas: su escena viva detrás y las piezas de `lenguaje_visual.md` adelante.
 
 ## 7. Quién hace qué
 
