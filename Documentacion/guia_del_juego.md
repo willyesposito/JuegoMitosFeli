@@ -2,7 +2,7 @@
 
 Cómo funciona Mundo de Mitos hoy: qué desbloquea qué, cuándo hay premio, qué pasa al fallar y qué cambia con la dificultad.
 
-Al día con la versión **3.22.11** (22/12/2026). Describe lo que está publicado. Lo que está en borrador figura aparte, al final.
+Al día con la versión **3.22.12** (22/12/2026). Describe lo que está publicado. Lo que está en borrador figura aparte, al final.
 
 ## 1. El juego en un minuto
 
@@ -83,7 +83,7 @@ Cada capítulo se enciende de una manera fija, y la carta dice cuál:
 | La Encrucijada | 17 |
 | El Cielo de los Mitos | 15 |
 | El Mapa del Héroe | 14 |
-| Las Reliquias | 14 |
+| Las Reliquias | 26 |
 | Balanza, Puente y Mictlán | 4 |
 
 Los premios que se ven en la carta:
@@ -115,7 +115,7 @@ Errar una pregunta de lectura no muestra la respuesta: vuelve la próxima vez qu
 | El Mapa del Héroe (14 viajes) | Con la carta del héroe | Capítulo y sobre | No avanza; en Difícil marca la parada a los 3 errores |
 | Espejo de los Mundos (19 pares) | Con 6 pares completos (las dos cartas) de un mismo mundo: nórdico o egipcio | Capítulo en las dos cartas y sobre | Las cartas vuelven, o se elige de nuevo qué idea comparten |
 | La Encrucijada (13 desafíos) | Cada desafío aparece con una carta que lo resuelva y al menos otras 3 para ofrecer | Capítulo de la carta elegida y sobre | La carta vuelve con una explicación y después una pista |
-| Las Reliquias (14) | La reliquia se gana jugando otro juego, y hace falta la carta de su dueño | Capítulo y sobre | No se puede fallar: se frota la piedra o se limpia sola |
+| Las Reliquias (26) | La reliquia se gana jugando otro juego, y hace falta la carta de su dueño | Capítulo y sobre | No se puede fallar: se frota la piedra o se limpia sola |
 
 Algunas constelaciones encienden además un capítulo de una segunda carta. Si todavía no se tiene, queda guardado y se enciende al conseguirla: la constelación no regala cartas.
 
@@ -161,7 +161,6 @@ El progreso vive en cada aparato: el celular y la tablet no comparten partida sa
 
 ## 7. Cargado pero todavía no publicado
 
-- 12 reliquias nuevas, de Egipto, India y México.
 - 3 personajes romanos: la Sibila de Cumas, Camila y Numa.
 
 ## 8. Cosas para revisar
