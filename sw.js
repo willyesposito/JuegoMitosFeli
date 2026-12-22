@@ -1,10 +1,13 @@
 /* Service worker: deja el juego disponible offline una vez cargado.
    Al cambiar cualquier archivo, subir la versión para que se actualice la caché. */
 
-const VERSION = "feli-mitos-v3.13.0";
+const VERSION = "feli-mitos-v3.14.0";
 const ARCHIVOS = [
   "./",
   "index.html",
+  "tema.css",
+  "pantalla.js",
+  "icono.svg",
   "hub.css",
   "hub.js",
   "coleccion.html",
@@ -40,6 +43,11 @@ const ARCHIVOS = [
   "modulos/espejo.css",
   "modulos/espejo.js",
   "data/espejos.json",
+  "fonts/alegreya-400.woff2",
+  "fonts/alegreya-400-italic.woff2",
+  "fonts/alegreya-700.woff2",
+  "fonts/alegreya-sans-500.woff2",
+  "fonts/alegreya-sans-800.woff2",
   "fonts/cinzel-700.woff2",
   "fonts/cinzel-800.woff2",
   "lib/gsap.min.js",
