@@ -155,3 +155,19 @@ Publicados el 22/12/2026 por pedido de Willy. Decisión final de Willy, del mism
 5. Sección 1, 2 y 3 de este archivo actualizadas.
 6. Sección 4 repasada: marcar lo que este cambio resolvió o invalidó.
 7. Toda corrección de Willy de esta sesión, registrada en `MEMORY.md`.
+
+## Romanos: propuesta guardada para más adelante
+
+Willy la consideró válida (2026-12-22) y eligió sumar de a poco: primero Sibila de Cumas, Camila y Numa Pompilio (en borrador). Quedan anotados, con fuentes citadas de memoria y sin verificar:
+
+| Personaje | Tier propuesto | Fuente a verificar |
+|---|---|---|
+| Jano | dorado | Ovidio, Fastos 1 |
+| Horacio Cocles | plateado | Tito Livio 2.10 |
+| Clelia | bronce | Tito Livio 2.13 |
+| Mucio Escévola (suavizar) | bronce | Tito Livio 2.12 |
+| Los gansos del Capitolio | bronce | Tito Livio 5.47 |
+| Cincinato | bronce | Tito Livio 3.26 |
+| Pomona y Vertumno | bronce | Ovidio, Metamorfosis 14 |
+
+Júpiter, Marte, Minerva, Vesta y Saturno quedan afuera porque se sentirían repetidos con Zeus, Ares, Atenea, Hestia y Cronos.
