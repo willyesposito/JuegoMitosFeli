@@ -91,12 +91,12 @@ Campos base: `id`, `nombre`, `mitologia`, `titulo`, `dones`, `historia`, `porque
 - `imagen`: ruta opcional a la ilustración del personaje (`imagenes/<id>.jpg`), en 3:4. Si está, el frente de la carta la muestra entera; si no está, el frente muestra el nombre con el tratamiento de su mitología. Ningún personaje la necesita para funcionar: es enriquecimiento visual, no un requisito.
 
 - `tier`: `"dorado"` | `"plateado"` | `"normal"`. Estático. Define el tratamiento visual máximo al completar todos los capítulos: dorado (marco dorado + holográfico), plateado (marco plateado), normal (solo sello). El sello **"Historia completa"** aparece en toda carta completada, sin importar el tier. En partida Difícil, una carta con la historia completa **y leída** pasa a arcoíris, en los tres tiers.
-- `capitulos`: array de `{ id, titulo, texto, porque, fuente, estado }`. El primero es siempre el base. `fuente` = `"descubrimiento"` o `<modulo>:<condicion>` (`cielo:`, `vinculo:`, `mapa:`, `ordena:`, `espejo:`, `reliquia:`, `encrucijada:`).
+- `capitulos`: array de `{ id, titulo, texto, porque, fuente, estado }`. El primero es siempre el base. `fuente` = `"descubrimiento"` o `<modulo>:<condicion>` (`cielo:`, `vinculo:`, `mapa:`, `ordena:`, `espejo:`, `reliquia:`, `encrucijada:`, `balanza:`, `puente:`).
 - **Capítulos por tier:** dorado piso 3 sin techo; plateado 2-4; normal 1-3. Un personaje no está terminado hasta cubrir su piso. Los contadores publicados no se recalculan hacia abajo.
 - `tags_secretos`: clasificadores latentes para sets temáticos. Nunca se muestran como texto plano.
 - `pistas_historia`: 2 strings sobre su historia, de lo amplio a lo singular. Las usa el modo Fácil del Oráculo. Nunca nombran al personaje ni su mitología.
 - `pistas_deduccion`: 3 strings, de lo amplio a lo singular. Las usa el modo Difícil del Oráculo. Nunca nombran al personaje.
-- `preguntas`: pregunta guardián de la consulta dorada. La correcta se guarda en `correcta`; el Oráculo mezcla las opciones al mostrarlas. Ni la pregunta ni las opciones nombran al personaje de la carta.
+- `preguntas`: los desafíos de los hilos en plateados y dorados. Cada hilo, salvo el último, hace una: mínimo 2 en plateados y 3 en dorados; si sobra una, es la del segundo intento. La correcta se guarda en `correcta`; el Oráculo mezcla las opciones al mostrarlas. Ni la pregunta ni las opciones nombran al personaje de la carta.
 - Preguntas de lectura (otro archivo, `data/preguntas_lectura.json`): una por capítulo, `{ personaje, capitulo, texto, opciones, correcta, estado }`. Solo partida difícil, en la cara de capítulos de la Colección. Tienen que poder contestarse con el texto del propio capítulo, sin saber nada de afuera.
 - `constelacion`, `espejo`: ids opcionales de vínculo con módulos.
 
@@ -116,11 +116,11 @@ Cuando diseñes o documentes un módulo nuevo, usá esta estructura en `ROADMAP.
 
 ## 6. Mapa de Archivos
 
-**En la raíz:** los HTML de entrada (`index.html`, `coleccion.html`, `oraculo.html`, `cielo.html`, `mapa.html`, `ordena.html`, `espejo.html`), `nucleo.js` (estado y persistencia compartidos, key `feli-mitos-v2`, 5 perfiles), `app.js` y `estilos.css` (Colección), `hub.js` y `hub.css` (portada), `tema.css` y `pantalla.js` (lenguaje visual común de todas las pantallas), `iconos.js`, `iconos-ui.js`, `sw.js` y `fonts/`. Las librerías (Three.js y GSAP) viven en `lib/`.
+**En la raíz:** los HTML de entrada (`index.html`, `coleccion.html`, `oraculo.html`, `cielo.html`, `mapa.html`, `ordena.html`, `espejo.html`, `encrucijada.html`, `reliquias.html`), `nucleo.js` (estado y persistencia compartidos, key `feli-mitos-v2`, 5 perfiles), `app.js` y `estilos.css` (Colección), `hub.js` y `hub.css` (portada), `tema.css` y `pantalla.js` (lenguaje visual común de todas las pantallas), `iconos.js`, `iconos-ui.js`, `sw.js` y `fonts/`. Las librerías (Three.js y GSAP) viven en `lib/`.
 
-**Páginas de prueba, sin enlazar ni publicar (diciembre 2026):** `balanza.html`, `puente.html` y `mictlan.html`, con sus archivos del mismo nombre en `modulos/`, `modulos/carta3d/` y `data/`. Comparten `modulos/aventura.js`. Ver `ROADMAP.md` §4 bis.
+**Minijuegos de las mitologías nuevas (diciembre 2026):** `balanza.html`, `puente.html` y `mictlan.html`, con sus archivos del mismo nombre en `modulos/`, `modulos/carta3d/` y `data/`. Comparten `modulos/aventura.js`. Ver `ROADMAP.md` §4 bis.
 
-**En `modulos/`:** `cielo.*`, `mapa.*`, `mapa-geo.js`, `ordena.*`, `espejo.*`, `oraculo.*`, `carrusel.js` y `motor-trazado.js` (motor SVG desacoplado, lo usan Cielo y Mapa). En `modulos/carta3d/`, todo lo que va en 3D: la apertura y la conversión de cartas, el templo del Oráculo (`oraculo.js`), la vitrina de la Colección (`vitrina.js`), el agua de Espejo (`mundos.js`), la ilustración de Ordená (`cuadro.js`), el cielo (`cielo.js`), el mapa (`mapa.js`), las islas de la portada (`portada.js` y `formas.js`), el cruce de caminos (`encrucijada.js`) y la cámara de las reliquias (`reliquias.js` y `reliquias-formas.js`); las capas por personaje están en `imagenes/carta3d/` y los fondos y marcos de las pantallas en `imagenes/pantallas/`.
+**En `modulos/`:** `cielo.*`, `mapa.*`, `mapa-geo.js`, `ordena.*`, `espejo.*`, `oraculo.*`, `carrusel.js` y `motor-trazado.js` (motor SVG desacoplado, lo usan Cielo y Mapa). En `modulos/carta3d/`, todo lo que va en 3D: la apertura y la conversión de cartas, el templo del Oráculo (`oraculo.js`) con el sobre, los hilos y el telar (`sobre.js`), la vitrina de la Colección (`vitrina.js`), el agua de Espejo (`mundos.js`), la ilustración de Ordená (`cuadro.js`), el cielo (`cielo.js`), el mapa (`mapa.js`), las islas de la portada (`portada.js`, `islas-lejanas.js` y `formas.js`), el cruce de caminos (`encrucijada.js`) y la cámara de las reliquias (`reliquias.js` y `reliquias-formas.js`); las capas por personaje están en `imagenes/carta3d/` y los fondos y marcos de las pantallas en `imagenes/pantallas/`.
 
 **En `data/`:** `personajes.json`, `capitulos_dificil.json` (textos densos, solo partida Difícil), `preguntas_lectura.json`, `galeria_obras.json`, `constelaciones.json`, `espejos.json`, `viajes.json`, `mitos_ordena.json`, `datos_ola1.json`.
 
@@ -142,7 +142,7 @@ Cuando diseñes o documentes un módulo nuevo, usá esta estructura en `ROADMAP.
 | `skills/nuevo-personaje-mitos/SKILL.md` | Skill de producción visual controlada para generar una única imagen desde el ADN del repo y con preflight anti-clonación. |
 | `herramientas/capas_carta3d.py` | Regenera las capas 3D de un personaje. Correrla siempre que cambie su ilustración. |
 | `herramientas/capturar-pantallas.js` | No es parte del juego. Herramienta de Claude Code para sembrar un perfil de prueba y sacar capturas de las pantallas principales, así una revisión visual arranca viendo el juego real en vez de leer CSS. |
-| `herramientas/volcar_ola3.py` | Pasa los capítulos de La Encrucijada y Las Reliquias a `personajes.json`. Solo al publicar. |
+| `herramientas/volcar_ola3.py` | Pasa los capítulos nuevos de La Encrucijada y Las Reliquias a `personajes.json`. Solo al publicar. |
 | `modulos/ensayo.js` | Prueba de módulos en borrador con `?borrador` en la dirección, sin tocar ninguna partida. |
 | `Archivos anteriores/` | Superado. **No partir de estos archivos.** |
 

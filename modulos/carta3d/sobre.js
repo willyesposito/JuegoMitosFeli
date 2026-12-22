@@ -103,7 +103,7 @@ void main(){
     float re=mix(par>.5?.50+.62*hz*(.55+.45*vt):.34+.50*vt*(.5+.5*hz),.80,lejos);
     vec2 b=min(ct,1.-ct)*vec2(.75,1.);float d=min(b.x,b.y);
     vec2 q=(ct-.5)/.86+.5;vec3 a=texture2D(tArte,vec2(q.x,q.y),0.).rgb;float gr=dot(a,vec3(.3,.59,.11));
-    c=mix(uM*(.10+1.25*pow(gr,.85)),a,.30+.70*step(1.,uHasta));c=mix(uM*.25,c,uHay);
+    c=mix(uM*(.12+1.45*pow(gr,.66)),a,.30+.70*step(1.,uHasta));c=mix(uM*.25,c,uHay);
     // la guarda del borde, en hilo de metal
     float gu=step(d,.052);float e=ct.x*.75<ct.y&&ct.x>.05&&ct.x<.95?ct.x*N.x:ct.y*N.y;float di=step(.5,fract((ce.x+ce.y)/8.))*.5+step(.5,fract((ce.x-ce.y)/8.))*.5;
     if(d<.052)c=mix(vec3(.10,.05,.17),uM*1.05,step(.25,di)*step(di,.75)*step(.010,d)*step(d,.044)+step(.044,d)*.8);

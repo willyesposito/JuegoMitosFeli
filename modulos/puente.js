@@ -274,9 +274,9 @@ async function cruzar() {
     await mar.cruza();
     removeEventListener("pointerdown", saltar);
   }
-  completarAventura("puente", "final");
+  const encendidos = completarAventura("puente", "final");
   hojaCuento($p("hoja"), {
-    previo: "Cien yojanas en cinco días", ...datosPuente.final,
+    previo: "Cien yojanas en cinco días", ...datosPuente.final, encendidos,
     botones: [{ texto: "Construir otro puente", alTocar: () => { estado.puente.completos = ["final"]; guardarEstado(); empezarDia(0); } }]
   });
 }
@@ -288,7 +288,7 @@ async function iniciar() {
     guia("No pude cargar el puente. Probá de nuevo con conexión.");
     return;
   }
-  cargarEstado();
+  await prepararAventura();
   addEventListener("pointermove", moverMano);
   addEventListener("pointerup", soltarMano);
   addEventListener("pointercancel", soltarMano);

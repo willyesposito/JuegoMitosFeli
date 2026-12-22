@@ -71,10 +71,10 @@ const MITOLOGIAS = [
     nombre: "Hindú",
     corto: "HINDÚ",
     gentilicio: "hindú",
-    acento: "#ff9a4d",
+    acento: "#ff8fc0",
     suave: "rgba(255, 154, 77, .92)",
     linea: "rgba(255, 154, 77, .45)",
-    estallido: { acc: "#ff9a4d", acc2: "#ff5fa2" },
+    estallido: { acc: "#ff8fc0", acc2: "#ffb060" },
     ornamento: "laurel"
   },
   {
@@ -386,10 +386,16 @@ function guardarEstado() {
    "publicado" (ver regla de despliegue de CLAUDE.md). Mientras tanto puede
    vivir tranquilo en personajes.json, listo para cuando Willy lo publique. */
 
+/* Los que todavía no salieron: la Colección muestra su lugar en gris. No entran
+   al Oráculo ni a ninguna cuenta, y no se guarda quiénes son. */
+let personajesEnCamino = [];
+
 async function cargarPersonajes() {
   const respuesta = await fetch("data/personajes.json");
   const todos = await respuesta.json();
-  personajes = todos.filter(p => (p.capitulos || []).some(c => c.estado === "publicado"));
+  const publicado = p => (p.capitulos || []).some(c => c.estado === "publicado");
+  personajes = todos.filter(publicado);
+  personajesEnCamino = todos.filter(p => !publicado(p)).map(p => ({ mitologia: p.mitologia, tier: p.tier }));
   // Un capítulo en borrador no existe para el juego: si quedara, la carta mostraría
   // un casillero velado que no se puede abrir y nunca llegaría a "Historia completa".
   personajes.forEach(p => { p.capitulos = p.capitulos.filter(c => c.estado === "publicado"); });
@@ -534,6 +540,7 @@ function reconciliarVinculos() {
       }
     }
   }
+  encendidos.push(...cobrarAventuras().map(a => ({ personajeId: a.personaje.id, capituloId: a.capitulo.id })));
   const setsNuevos = revisarSets();
   if (encendidos.length || setsNuevos.length) guardarEstado();
   return { vinculos: encendidos, setsNuevos };
@@ -656,35 +663,57 @@ const MODULOS_AVENTURA = {
   cielo:  { nombre: "El Cielo de los Mitos", href: id => `cielo.html?const=${id}` },
   ordena: { nombre: "Ordená el Mito",        href: id => `ordena.html?mito=${id}` },
   mapa:   { nombre: "El Mapa del Héroe",     href: id => `mapa.html?viaje=${id}` },
-  espejo: { nombre: "Espejo de los Mundos",  href: () => "espejo.html" }
+  espejo: { nombre: "Espejo de los Mundos",  href: () => "espejo.html" },
+  encrucijada: { nombre: "La Encrucijada",      href: () => "encrucijada.html" },
+  reliquias:   { nombre: "Las Reliquias",       href: () => "reliquias.html" },
+  balanza:     { nombre: "La Balanza de Maat",  href: () => "balanza.html" },
+  puente:      { nombre: "El Puente de Rama",   href: () => "puente.html" },
+  mictlan:     { nombre: "El Viaje al Mictlán", href: () => "mictlan.html" }
 };
 let aventuras = null;
 let sobreRecienGanado = false; // lo lee la hoja del capítulo (pantalla.js)
 
 async function cargarAventuras() {
   if (aventuras) return aventuras;
-  const leer = async archivo => (await (await fetch(archivo)).json()).filter(x => x.estado === "publicado");
+  const leer = async archivo => [await (await fetch(archivo)).json()].flat().filter(x => x.estado === "publicado");
   try {
-    const [cielo, ordena, mapa, espejo] = await Promise.all([leer("data/constelaciones.json"), leer("data/mitos_ordena.json"), leer("data/viajes.json"), cargarParesEspejo()]);
+    const [cielo, ordena, mapa, encrucijada, reliquias, balanza, puente, mictlan, espejo] = await Promise.all([
+      ...["constelaciones", "mitos_ordena", "viajes", "encrucijadas", "reliquias", "balanza", "puente", "mictlan"].map(a => leer(`data/${a}.json`)), cargarParesEspejo()]);
     aventuras = [
       ...cielo.map(c => ({ modulo: "cielo", id: c.id, heroes: [c.personajeId] })),
       ...ordena.map(m => ({ modulo: "ordena", id: m.id, heroes: [m.personaje] })),
       ...mapa.map(v => ({ modulo: "mapa", id: v.id, heroes: [v.personajeAsociado] })),
-      ...(espejo || []).map(e => ({ modulo: "espejo", id: e.id, mundo: e.mundo, heroes: [e.griego, e.nordico] }))
+      ...(espejo || []).map(e => ({ modulo: "espejo", id: e.id, mundo: e.mundo, heroes: [e.griego, e.nordico] })),
+      ...encrucijada.map(d => ({ modulo: "encrucijada", id: d.id, heroes: [], alguno: d.respuestas.map(r => r.personaje) })),
+      ...reliquias.map(r => ({ modulo: "reliquias", id: r.id, heroes: [r.personaje], pide: r.condicion })),
+      // en estos tres no hacen falta cartas: se juegan desde el primer día
+      ...balanza.flatMap(b => b.casos.map(c => ({ modulo: "balanza", id: c.id, heroes: [] }))),
+      ...puente.map(() => ({ modulo: "puente", id: "final", heroes: [] })),
+      ...mictlan.map(() => ({ modulo: "mictlan", id: "final", heroes: [] }))
     ];
   } catch (e) { aventuras = null; }
   return aventuras;
 }
 
-function aventuraHecha(a) {
-  const m = estado[a.modulo];
-  return ((m && (m.completadas || m.completados)) || []).includes(a.id);
+function aventuraHecha({ modulo, id }) {
+  const hechas = estado[modulo]?.completadas || estado[modulo]?.completados || estado[modulo]?.completos || [];
+  // en La Encrucijada se guarda también a quién se mandó
+  return modulo === "encrucijada" ? hechas.some(h => h.startsWith(`${id}:`)) : hechas.includes(id);
 }
 
-const aventurasAbiertas = () => (aventuras || []).filter(a => a.heroes.every(estaDesbloqueada) && (a.modulo !== "espejo" || espejoAbierto(a.mundo)));
-const aventurasNuevas = () => aventurasAbiertas().filter(a => !aventuraHecha(a));
-// los pares del Espejo quedan unidos: no se vuelven a jugar
-const aventurasParaRepetir = () => aventurasAbiertas().filter(a => aventuraHecha(a) && a.modulo !== "espejo");
+const CARTAS_PARA_ENCRUCIJADA = 8; // con menos puede no alcanzar para armar la mano
+
+function aventuraAbierta(a) {
+  if (!a.heroes.every(estaDesbloqueada)) return false;
+  if (a.modulo === "espejo") return espejoAbierto(a.mundo);
+  if (a.alguno) return estado.global.descubiertos.length >= CARTAS_PARA_ENCRUCIJADA && a.alguno.some(estaDesbloqueada);
+  if (a.pide) { const [modulo, id] = a.pide.split(":"); return aventuraHecha({ modulo, id }); }
+  return true;
+}
+
+const aventurasNuevas = () => (aventuras || []).filter(a => aventuraAbierta(a) && !aventuraHecha(a));
+// los pares del Espejo quedan unidos y las reliquias, rescatadas: no se vuelven a jugar
+const aventurasParaRepetir = () => (aventuras || []).filter(a => aventuraAbierta(a) && aventuraHecha(a) && !["espejo", "reliquias"].includes(a.modulo));
 
 /* La llama cada módulo al terminar una aventura, ya guardada. `nueva`: si era la
    primera vez. Devuelve si hubo sobre. */
@@ -702,6 +731,32 @@ function regaloSiHaceFalta() {
   estado.sobres.tengo++;
   guardarEstado();
   return true;
+}
+
+/* ---------- Aventuras: los minijuegos de las mitologías nuevas ----------
+   `premios`: qué capítulo enciende cada tramo completo. Se cobran al terminar el
+   tramo y también al abrir cualquier módulo: si el personaje todavía no está
+   publicado, lo jugado queda guardado y el capítulo se enciende cuando llegue. */
+const AVENTURAS = {
+  balanza: { nombre: "La Balanza de Maat", premios: { tehutinejt: ["maat", "cuarenta_y_dos"], setna: ["osiris", "juez_difuntos"] } },
+  puente: { nombre: "El Puente de Rama", premios: { final: ["rama", "puente"] } },
+  mictlan: { nombre: "El Viaje al Mictlán", premios: { final: ["mictlantecuhtli", "base"] } }
+};
+
+function cobrarAventuras() {
+  const nuevos = [];
+  for (const [id, { premios }] of Object.entries(AVENTURAS)) {
+    for (const [tramo, [personajeId, capituloId]] of Object.entries(premios)) {
+      if (!estado[id]?.completos?.includes(tramo)) continue;
+      const personaje = porId(personajeId);
+      const capitulo = personaje && capitulosDe(personaje).find(c => c.id === capituloId);
+      if (!capitulo || capitulo.estado !== "publicado" || capitulosEncendidosDe(personajeId).includes(capituloId)) continue;
+      desbloquear(personajeId);
+      encenderCapitulo(personajeId, capituloId);
+      nuevos.push({ personaje, capitulo });
+    }
+  }
+  return nuevos;
 }
 
 /* ---------- Sets temáticos ---------- */
@@ -814,6 +869,7 @@ function pistaCapituloVelado(capitulo, encendido, nombresConstelaciones, persona
       ? `Trazá ${nombre} en El Cielo de los Mitos para encender este capítulo.`
       : "Se enciende trazando una constelación en El Cielo de los Mitos.";
   }
+  if (AVENTURAS[modulo]) return `Jugá ${AVENTURAS[modulo].nombre} para encender este capítulo.`;
   if (modulo === "oraculo") {
     return "Resolvé el desafío del Oráculo en modo difícil, sin fallar ni una vez.";
   }
@@ -846,6 +902,13 @@ function pistaCapituloVelado(capitulo, encendido, nombresConstelaciones, persona
       return `Alguien ${zona} cuenta la misma idea que ${pronombre}. El Espejo de los Mundos se abre cuando descubras más héroes de los dos mundos. Consultá al Oráculo.`;
     }
     return `Alguien ${zona} cuenta la misma idea que ${pronombre}. ${busca} en Espejo de los Mundos.`;
+  }
+  if (modulo === "reliquia") {
+    return `Rescatá en Las Reliquias el objeto que ${personaje ? `cuenta la historia de ${personaje.nombre}` : "falta"} para encender este capítulo.`;
+  }
+  if (modulo === "encrucijada") {
+    // No dice cuál es el desafío: saberlo de antemano regala la respuesta.
+    return `En La Encrucijada hay un problema que ${personaje ? personaje.nombre : "este personaje"} sabe resolver. Encontralo para encender este capítulo.`;
   }
   const nombre = NOMBRE_MODULO_FUENTE[modulo];
   return nombre
@@ -919,10 +982,11 @@ async function cargarCatalogosDestino() {
       return mapa;
     } catch (e) { return null; }
   };
-  const [cielo, ordena, mapa] = await Promise.all([
-    leerCielo(), leer("data/mitos_ordena.json"), leer("data/viajes.json"), cargarParesEspejo()
+  const [cielo, ordena, mapa, reliquia, encrucijada] = await Promise.all([
+    leerCielo(), leer("data/mitos_ordena.json"), leer("data/viajes.json"),
+    leer("data/reliquias.json"), leer("data/encrucijadas.json"), cargarParesEspejo()
   ]);
-  catalogosDestino = { cielo, ordena, mapa };
+  catalogosDestino = { cielo, ordena, mapa, reliquia, encrucijada };
   return catalogosDestino;
 }
 
@@ -945,9 +1009,12 @@ function destinoCapituloVelado(capitulo) {
     if (ancla && !estaDesbloqueada(ancla)) return "oraculo.html";
     return `cielo.html?const=${encodeURIComponent(condicion || "")}`;
   }
+  if (AVENTURAS[modulo]) return `${modulo}.html`;
   if (modulo === "oraculo") return "oraculo.html?modo=dificil";
   if (modulo === "ordena") return existe("ordena") ? `ordena.html?mito=${encodeURIComponent(condicion || "")}` : null;
   if (modulo === "mapa") return existe("mapa") ? `mapa.html?viaje=${encodeURIComponent(condicion || "")}` : null;
+  if (modulo === "reliquia") return existe("reliquia") ? `reliquias.html?reliquia=${encodeURIComponent(condicion || "")}` : null;
+  if (modulo === "encrucijada") return existe("encrucijada") ? "encrucijada.html" : null;
   // El Espejo solo aparea pares con los DOS personajes descubiertos. Si el
   // reflejo todavía está velado, la carta no abre el módulo (no habría a
   // quién aparear): manda al Oráculo, igual que "vinculo".

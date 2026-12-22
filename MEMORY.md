@@ -110,6 +110,7 @@
 * [2026-12] **El arcoíris pide historia completa y leída.** Antes saltaba al leer los capítulos ganados hasta el momento, y una carta a medio descubrir ya mostraba el premio máximo.
 * [2026-12] **Una pregunta nunca nombra la respuesta que está tapada.** Casi todas las del guardián decían el nombre del personaje de la carta que protegían. Vale para cualquier pista, pregunta o etiqueta que se muestre antes de revelar una carta.
 * [2026-12] **Todo el juego comparte un solo lenguaje visual.** Pedido de Willy: rediseñar cada pantalla, cada opción y cada botón. Un módulo nuevo no inventa sus propios botones, ventanas ni encabezados: usa los de `tema.css` y `pantalla.js`, documentados en `Documentacion/lenguaje_visual.md`.
+* [2026-12] **Lo que todavía no está disponible se muestra en gris o en construcción, no se esconde.** Pedido de Willy al publicar todo junto. El criterio y cómo se enciende: `Documentacion/lenguaje_visual.md`, "Lo que todavía no está".
 
 ## Corrección vigente — 2026-11-04
 
@@ -118,3 +119,5 @@
 Decisiones individuales en `Documentacion/criterio_riqueza_narrativa_2026-11-04.md`. Las restricciones históricas de inventario absoluto, prendas lisas y adornos prohibidos quedan superadas en lo que contradigan esta decisión. No declarar rechazo estético de Frigg: Willy valora la imagen y acepta su acabado. La W de Casiopea es obligatoria; Andrómeda después de liberación; Selene fantástica; Eneas viajero resistente con equipo narrativo. Reconstruir de a uno y distinguir propuesta aprobada de imagen aprobada.
 
 * [2026-12] **Toda ilustración suma magia, sin llegar a dar miedo, y representa fielmente el mito.** Un tono apenas siniestro vale si el personaje lo pide (Hel). La magia sale del episodio: en mortales como Paris o Helena viene de los dioses o del entorno, nunca de un poder propio. Revisar que el efecto no contradiga la historia: en Frigg, el muérdago es lo único que no lleva hilo de luz, porque no juró.
+
+* [2026-12] **Las cartas salen de sobres al azar y todo se adivina.** Willy cambió la elección entre tres cartas por sobres: bronce entero, plata y oro de a hilos del destino. Cada carta y cada hilo se ganan adivinando, no solo el héroe completo. Prefiere que el recorrido sea largo. Reemplaza la regla del abanico de 3 cartas. Reglas en `Documentacion/spec_funcional.md` §3.

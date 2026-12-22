@@ -14,7 +14,7 @@
 |---|---|---|
 | **1** | Hub · Perfiles (5 slots) · Colección · Oráculo (fácil + difícil) · El Cielo de los Mitos · Sets latentes · Vínculos | **Cerrada** |
 | **2** | Mapa del Héroe · Ordená el Mito · Espejo de los Mundos · Laboratorio de Mitos (modo lector) | **Cerrada en lo mecánico.** Laboratorio sin construir. Falta contenido incremental. |
-| **3** | Las Reliquias · La Encrucijada | **Construida, en borrador (2026-12-22).** 13 encrucijadas, 14 reliquias y 31 capítulos sin publicar ni registrar en el hub. Se prueban con `encrucijada.html?borrador` y `reliquias.html?borrador`. |
+| **3** | Las Reliquias · La Encrucijada | **Publicada (2026-12-22, SW v3.19.0).** 13 encrucijadas, 14 reliquias y 31 capítulos, con versión densa y pregunta de lectura. Falta que la jugadora la use. |
 | **4** | Escritura propia de capítulos · Taller de creación de personajes | **No empezada.** Sin decisión de si entra. |
 
 ## 2. Módulos en vivo
@@ -29,6 +29,8 @@
 | El Mapa del Héroe | `mapa:` | 12 viajes | sí |
 | Ordená el Mito | `ordena:` | 49 de 49 mitos | sí |
 | Espejo de los Mundos | `espejo:` | 12 pares / 24 capítulos | sí |
+| La Encrucijada | `encrucijada:` | 13 decisiones, 17 capítulos | sí |
+| Las Reliquias | `reliquia:` | 14 objetos, 14 capítulos | sí |
 
 Espejo de los Mundos subió su exigencia (agosto 2026, handoff "subir la exigencia"): mezcla las columnas en cada apertura y pide nombrar la idea compartida antes de sellar el par — la pista del capítulo velado ya no nombra al compañero. Cambio de mecánica, no de contenido: sigue con 12 pares / 24 capítulos.
 
@@ -48,9 +50,11 @@ Presupuesto vigente: 85 personajes (13 dorados, 37 plateados, 35 normales), 206 
 |---|---|---|
 | 1 | Oráculo y Colección: apertura con pistas, conversión a plata u oro, arcoíris | Integrado (SW v3.12.0). Willy lo probó en el celular: va fluido. |
 | 2 | Espejo de los Mundos y Ordená el Mito: cartas enfrentadas sobre el agua, e ilustración que toma color con cada escena | Integrado (SW v3.12.0). Falta que se use en el celular de verdad. |
-| 3 | Portada: una isla por módulo sobre un mar de nubes, que se enciende con el progreso | Integrado (SW v3.13.0). |
+| 3 | Portada: una isla por módulo sobre un mar de nubes, que se enciende con el progreso | Integrado (SW v3.13.0). Desde la v3.20.0 son dos grupos, islas cercanas y lejanas: once módulos en total. |
 | 4 | El Cielo de los Mitos y El Mapa del Héroe | Armado (SW v3.14.0). Falta que se use en el celular de verdad. |
 | 5 | Todas las pantallas, botones, ventanas, menús y mensajes con un solo lenguaje (`Documentacion/lenguaje_visual.md`) | Armado (SW v3.14.0). Falta que se use en el celular de verdad. |
+
+**Sobres e hilos del destino (diciembre 2026).** Nueva forma de conseguir las cartas en el Oráculo (`spec_funcional.md` §3). Armado (SW v3.21.0), falta que se use en el celular de verdad. Con las 95 cartas publicadas son unos 47 sobres y 230 desafíos.
 
 Ya corregido: las preguntas del guardián no nombran al personaje, y el arcoíris sale recién con la historia completa y leída. Ordená el Mito ya no muestra íconos en emoji.
 
@@ -58,7 +62,7 @@ Ya corregido: las preguntas del guardián no nombran al personaje, y el arcoíri
 
 * **Vínculos:** 25 escritos contra el presupuesto de ~35. Faltan para dar segundo capítulo a los 25 personajes normales que hoy solo tienen el capítulo base (cumplen el piso igual; es enriquecimiento, no falta).
 * **Nota de contenido anotada, sin implementar a propósito:** reemplazar `ordena:forja_enana` de Freya por el robo del Brisingamen. Hoy juega con la versión publicada (la forja del collar).
-* **Ola 3:** falta que Willy la pruebe y la publique. Pasos al publicar: `python3 herramientas/volcar_ola3.py --publicar`, versión densa de los 31 capítulos para Difícil, sus preguntas de lectura, isla en la portada, pista y destino de `reliquia:` y `encrucijada:` en `nucleo.js`, y subir `VERSION`. Fuentes, suavizado y dudas: `Documentacion/contenido para mergear/reliquias_encrucijadas_2026-12.md`.
+* **Ola 3:** publicada. Falta verla en un celular de verdad. Fuentes, suavizado y dudas: `Documentacion/contenido para mergear/reliquias_encrucijadas_2026-12.md`.
 
 * **Íconos propios de Ordená el Mito: ya no hacen falta.** Las escenas se muestran sin ícono y la ilustración del protagonista cuenta el avance. Los ~250 campos `icono` siguen en `mitos_ordena.json`, sin uso.
 
@@ -78,8 +82,8 @@ Nada de acá se construye sin instrucción explícita.
 
 **En evaluación:**
 
-* **Expansión del roster a nuevas mitologías.** Egipcia (10 personajes completos en borrador, sin publicar: Ra, Osiris, Isis, Horus, Set, Anubis, Bastet, Thot, Hathor, Maat; con textos de Difícil, Ordená, Cielo, Mapa y Espejo), hindú (10 personajes en borrador, sin imágenes ni minijuegos todavía: Vishnu, Shiva, Brahma, Lakshmi, Saraswati, Ganesha, Hanuman, Rama, Krishna, Durga), azteca (10 en borrador, ídem: Quetzalcóatl, Huitzilopochtli, Tezcatlipoca, Tláloc, Coyolxauhqui, Xochiquetzal, Xólotl, Mictlantecuhtli, Conejo de la Luna, Chalchiuhtlicue; falta segunda pasada de fuentes), japonesa (Amaterasu como ancla, Susanoo, Raijin/Fujin, Momotarō), celta/escocesa (Fionn mac Cumhaill, selkies, Cú Chulainn, kelpie). Sin decisión de cuándo ni de cuántas entran.
-* **Modular la exigencia del guardián de la consulta dorada por dificultad.** Hoy funciona igual en las tres. Anotado como fuera de alcance por ahora.
+* **Expansión del roster a nuevas mitologías.** Egipcia (10 personajes publicados el 22/12/2026: Ra, Osiris, Isis, Horus, Set, Anubis, Bastet, Thot, Hathor, Maat; con textos de Difícil, Ordená, Cielo, Mapa y Espejo), hindú (10 personajes en borrador, sin imágenes ni minijuegos todavía: Vishnu, Shiva, Brahma, Lakshmi, Saraswati, Ganesha, Hanuman, Rama, Krishna, Durga), azteca (10 en borrador, ídem: Quetzalcóatl, Huitzilopochtli, Tezcatlipoca, Tláloc, Coyolxauhqui, Xochiquetzal, Xólotl, Mictlantecuhtli, Conejo de la Luna, Chalchiuhtlicue; falta segunda pasada de fuentes), japonesa (Amaterasu como ancla, Susanoo, Raijin/Fujin, Momotarō), celta/escocesa (Fionn mac Cumhaill, selkies, Cú Chulainn, kelpie). Sin decisión de cuándo ni de cuántas entran.
+* **Modular las preguntas de los hilos por dificultad.** Hoy son iguales en las tres. Anotado como fuera de alcance por ahora.
 * **Laboratorio de Mitos en modo lector.** Estaba en Ola 2 y quedó sin construir. Definir si sigue vivo o se descarta.
 * **Expansión de Espejo de los Mundos.** Un personaje que refleje en más de una categoría (Loki con Hermes y con Prometeo — requiere rediseñar el contrato de `espejos.json`); modo difícil del módulo por perfil de dificultad (Ordená, Mapa y Cielo ya lo tienen desde diciembre 2026; Espejo todavía no); tercera columna romana. Anotado como fuera de alcance en la sesión de subida de exigencia (agosto 2026), sin evaluar todavía.
 
@@ -88,14 +92,14 @@ Nada de acá se construye sin instrucción explícita.
 * Dos sets temáticos quedaron sin sentido tras cambios de roster: "Tejedoras del Destino" y "Los Más Valientes".
 * **Pares de Espejo de los Mundos, a confirmar con Willy.** `espejos.json` tiene `zeus↔odin` y `heracles↔thor`. `MEMORY.md` §2 registra como decididos `Zeus↔Thor` y `Atenea↔Odín` (Atenea no aparece en ningún par del catálogo). Uno de los dos está desactualizado — no se tocó `espejos.json` en la sesión de subida de exigencia (agosto 2026) a la espera de esa confirmación.
 
-## 4 bis. Minijuegos de las mitologías nuevas (páginas de prueba, sin publicar)
+## 4 bis. Minijuegos de las mitologías nuevas (publicados)
 
-Construidos el 22/12/2026 para probar. No están en la portada, no encienden capítulos y sus textos están en borrador. Fuentes, interpretaciones y notas de suavizado: `Documentacion/contenido para mergear/minijuegos_nuevos_2026-12.md`. Lo común a los tres (progreso, hoja de cuento, arranque de la escena) está en `modulos/aventura.js`.
+Publicados el 22/12/2026 por pedido de Willy. Los tres se juegan enteros sin tener ninguna carta. Qué capítulo enciende cada tramo está en `AVENTURAS`, en `nucleo.js`: si el personaje todavía no está publicado, lo jugado queda guardado y el capítulo se enciende solo cuando llegue su carta. Falta medir la fluidez en un celular. Fuentes, interpretaciones y notas de suavizado: `Documentacion/contenido para mergear/minijuegos_nuevos_2026-12.md`. Lo común a los tres (progreso, hoja de cuento, arranque de la escena) está en `modulos/aventura.js`.
 
 ### La Balanza de Maat (egipcia) — `balanza.html`
 
 * **Objetivo:** leer con atención la vida de alguien y descubrir qué frases son verdad.
-* **Disparador:** hoy, abrir `balanza.html`. Entrada en el hub: a definir por Willy.
+* **Disparador:** isla en la portada (`balanza.html`), o el capítulo velado en la carta.
 * **Secuencia:**
 
 | Paso | Sistema/Dato | Acción de la jugadora | Capítulo o resultado |
@@ -105,13 +109,13 @@ Construidos el 22/12/2026 para probar. No están en la portada, no encienden cap
 | 3 | `final` | Mira cómo quedó la balanza | Cómo sigue la historia y ¿Por qué? |
 | 4 | `cierre` | Termina los tres casos | «Los dos entierros» |
 
-* **Fuente de capítulos:** `balanza:<caso>` (propuesta). Presupuesto a definir: hasta 3.
+* **Fuente de capítulos:** `balanza:<caso>`, 2 capítulos. `tehutinejt` enciende `cuarenta_y_dos` de Maat y `setna` enciende `juez_difuntos` de Osiris. `mentira` solo suma su propia historia.
 * **Excepciones:** al errar, la frase vuelve más tarde y se dice qué parte releer. En Difícil no se puede releer hasta errar.
 
 ### El Puente de Rama (hindú) — `puente.html`
 
 * **Objetivo:** encajar piedras para construir en cinco días el puente a Lanka.
-* **Disparador:** hoy, abrir `puente.html`. Entrada en el hub: a definir por Willy.
+* **Disparador:** isla en la portada (`puente.html`), o el capítulo velado en la carta.
 * **Secuencia:**
 
 | Paso | Sistema/Dato | Acción de la jugadora | Capítulo o resultado |
@@ -120,13 +124,13 @@ Construidos el 22/12/2026 para probar. No están en la portada, no encienden cap
 | 2 | `piedras`, `escollos` | Gira y arrastra las piedras hasta tapar el agua | El tramo queda firme |
 | 3 | `final` | Completa los cinco días | Vuelo sobre el puente, historia y ¿Por qué? |
 
-* **Fuente de capítulos:** `puente:<dia>` o `puente:final` (propuesta). Presupuesto a definir.
+* **Fuente de capítulos:** `puente:final`, 1 capítulo: `puente` de Rama.
 * **Excepciones:** se puede sacar y probar sin límite. Hanuman siempre puede traer una piedra a su lugar. En Fácil la primera viene puesta; en Difícil sobra una.
 
 ### El Viaje al Mictlán (azteca) — `mictlan.html`
 
 * **Objetivo:** pensar por adelantado, moviendo al perro bermejo que guía a quien viaja.
-* **Disparador:** hoy, abrir `mictlan.html`. Entrada en el hub: a definir por Willy.
+* **Disparador:** isla en la portada (`mictlan.html`).
 * **Secuencia:**
 
 | Paso | Sistema/Dato | Acción de la jugadora | Capítulo o resultado |
@@ -135,7 +139,7 @@ Construidos el 22/12/2026 para probar. No están en la portada, no encienden cap
 | 2 | `modulos/mictlan-reglas.js` | Avanza o espera, por turnos y sin reloj | Llegan los dos a la puerta |
 | 3 | `final` | Completa las cinco etapas | Llegada ante Mictlantecuhtli y ¿Por qué? |
 
-* **Fuente de capítulos:** `mictlan:<etapa>` (propuesta). Presupuesto a definir.
+* **Fuente de capítulos:** sin prefijo propio. Terminar el viaje descubre a Mictlantecuhtli, cuyo capítulo base cuenta ese mismo camino.
 * **Excepciones:** si algo los alcanza, se vuelve un solo paso. "Olfatear" muestra el próximo paso bueno. En Fácil hay un tablero por etapa; en Difícil no se marca el peligro del turno siguiente.
 
 ## 5. Checklist antes de publicar algo en vivo

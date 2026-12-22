@@ -67,6 +67,7 @@ async function encenderSala() {
 function pintar(html, { calma = false, nuevas = true, delSobre = false } = {}) {
   const main = document.getElementById("oraculo-main");
   main.innerHTML = html;
+  main.scrollTop = 0;
   document.getElementById("oraculo-cuenta").innerHTML = `${iconoUI("coleccion")}${personajes.length - candidatosSinDescubrir().length} de ${personajes.length}`;
   if (sala) { sala.calma(calma); vestirTelar(); if (nuevas) sala.reparte(delSobre); else sala.mide(); }
   return main;
@@ -267,7 +268,7 @@ function pantallaMesa(delSobre = false) {
   };
   const main = pintar(`
     <p class="guia">${delSobre ? "¡Mirá lo que salió!" : "Tocá algo para adivinarlo"}</p>
-    <div class="oraculo-mesa-sobre">
+    <div class="oraculo-mesa-sobre"${delSobre ? " data-del-sobre" : ""}>
       ${mesa.map((cosa, i) => `
         <button class="oraculo-cosa" data-i="${i}"${sePuedeIntentar(cosa) ? "" : " disabled"}>
           ${esHilo(cosa) ? dibujoHilo(metalDeHilo(cosa), cosa.enredado) : dibujoCarta()}

@@ -34,8 +34,8 @@ export function ruido(x, y, z) {
 const capas = (x, y, z) => ruido(x, y, z) * .6 + ruido(x * 2.1, y * 2.1, z * 2.1) * .28 + ruido(x * 4.3, y * 4.3, z * 4.3) * .14;
 
 /* Isla flotante de radio 1: arriba plana y con musgo, abajo una raíz de roca. */
-export function isla({ semilla = 1, hondo = 1.5, pasto = [.13, .20, .12], piedra = [.30, .27, .35], hoyo = 0 } = {}) {
-  const g = new T.IcosahedronGeometry(1, 15), P = g.attributes.position, n = P.count, N = new Float32Array(n * 3), C = new Float32Array(n * 3), S = semilla * 17.3, suma = new Map, clave = [];
+export function isla({ semilla = 1, hondo = 1.5, pasto = [.13, .20, .12], piedra = [.30, .27, .35], hoyo = 0, detalle = 15 } = {}) {
+  const g = new T.IcosahedronGeometry(1, detalle), P = g.attributes.position, n = P.count, N = new Float32Array(n * 3), C = new Float32Array(n * 3), S = semilla * 17.3, suma = new Map, clave = [];
   for (let i = 0; i < n; i++) {
     let x = P.getX(i), y = P.getY(i), z = P.getZ(i); clave[i] = `${Math.round(x * 1e4)},${Math.round(y * 1e4)},${Math.round(z * 1e4)}`;
     const h = Math.hypot(x, z) || 1e-5, dx = x / h, dz = z / h, orilla = 1 + .17 * capas(dx * 1.4 + S, 0, dz * 1.4);
@@ -82,7 +82,7 @@ export function nave() {
 /* ---------- El material: piedra, pasto, metal, agua y luz propia en uno solo ---------- */
 const V_PIEDRA = `attribute vec3 aC;attribute vec2 aX;varying vec3 vL,vN,vW,vNw,vC;varying vec2 vX;void main(){vL=position;vN=normal;vC=aC;vX=aX;vec4 w=modelMatrix*vec4(position,1.);vW=w.xyz;vNw=mat3(modelMatrix)*normal;gl_Position=projectionMatrix*viewMatrix*w;}`;
 const F_PIEDRA = RUIDO + AMBIENTE + /* glsl */`
-varying vec3 vL,vN,vW,vNw,vC;varying vec2 vX;uniform vec3 uLp,uLc;uniform float uK,uEsc,uFx,uLuna;
+varying vec3 vL,vN,vW,vNw,vC;varying vec2 vX;uniform vec3 uLp,uLc;uniform float uK,uEsc,uFx,uLuna,uGris;
 float tri(vec3 p,vec3 w){return fb(p.zy)*w.x+fb(p.xz)*w.y+fb(p.xy)*w.z;}
 void main(){
   vec3 N=normalize(vNw),V=normalize(cameraPosition-vW),w=abs(normalize(vN));w=w*w;w/=w.x+w.y+w.z;
@@ -102,12 +102,13 @@ void main(){
   c+=vC*vX.y*(.22+uK*1.5);
   // la bruma de abajo se come la raíz de la isla
   c=mix(c,vec3(.17,.12,.30),smoothstep(-.35,-1.55,vL.y)*.72);
+  c=mix(c,vec3(dot(c,vec3(.30,.59,.11)))*vec3(1.85,1.88,2.15)+.022,uGris);
   gl_FragColor=vec4(c*uFx,1.);}
 `;
 const V_PLANO = `varying vec2 vP;void main(){vP=position.xy;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}`;
 const V_CARTEL = `varying vec2 vP;uniform vec2 uTa;void main(){vP=position.xy;vec4 c=modelViewMatrix*vec4(0.,0.,0.,1.);float e=length(modelMatrix[1].xyz);c.xy+=vec2(position.x,position.y)*uTa*e;gl_Position=projectionMatrix*c;}`;
-// `uniforms` propios: uLp y uLc (dónde está la luz del lugar y de qué color), uK (cuánta), uEsc (tamaño), uFx (fundido) y uLuna (la luz de afuera)
-export const materialPiedra = u => new T.ShaderMaterial({ vertexShader: V_PIEDRA, fragmentShader: F_PIEDRA, uniforms: { uT: G.uT, uN: G.uN, uLuz: G.uLuz, uLuzDir: G.uLuzDir, uLuzK: G.uLuzK, uLuna: { value: 1 }, ...u } });
+// `uniforms` propios: uLp y uLc (dónde está la luz del lugar y de qué color), uK (cuánta), uEsc (tamaño), uFx (fundido) uLuna (la luz de afuera) y uGris (1: todavía en construcción)
+export const materialPiedra = u => new T.ShaderMaterial({ vertexShader: V_PIEDRA, fragmentShader: F_PIEDRA, uniforms: { uT: G.uT, uN: G.uN, uLuz: G.uLuz, uLuzDir: G.uLuzDir, uLuzK: G.uLuzK, uLuna: { value: 1 }, uGris: { value: 0 }, ...u } });
 export const malla = (g, m) => { const q = new T.Mesh(g, m); q.frustumCulled = false; return q; };
 
 /* ---------- Luces: siempre de frente a la cámara, paradas sobre su base ---------- */

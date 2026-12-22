@@ -16,6 +16,8 @@
 const OPCIONES = { facil: 5, normal: 6, dificil: 9 };
 const MINIMO_OPCIONES = 4;
 // Son varios en una sola carta: las respuestas están escritas para uno.
+// los desafíos se revisaron contra estos personajes: otro mundo podría tener una respuesta que no está anotada
+const MUNDOS = ["griega", "nordica", "romana"];
 const VAN_DE_A_VARIOS = ["castor_polux", "romulo_remo", "valquirias"];
 
 const ROMANOS = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI", "XII", "XIII", "XIV", "XV", "XVI", "XVII", "XVIII", "XIX", "XX"];
@@ -75,7 +77,7 @@ const estaResuelto = d => d.respuestas.some(r => yaFue(d, r.personaje));
 
 function señuelosDe(d) {
   const sirven = d.respuestas.map(r => r.personaje);
-  return personajes.filter(p => estaDesbloqueada(p.id) && !sirven.includes(p.id) && !d.noMostrar.includes(p.id) && !VAN_DE_A_VARIOS.includes(p.id));
+  return personajes.filter(p => estaDesbloqueada(p.id) && !sirven.includes(p.id) && !d.noMostrar.includes(p.id) && !VAN_DE_A_VARIOS.includes(p.id) && MUNDOS.includes(p.mitologia));
 }
 
 function sePuedeJugar(d) {
@@ -159,19 +161,20 @@ async function viaje(p, bien) {
 }
 
 function acierto(d, p, respuesta) {
-  const e = estadoCruce(), nueva = !yaFue(d, p.id);
+  const e = estadoCruce(), nueva = !yaFue(d, p.id), primera = !estaResuelto(d);
   if (nueva) e.completados.push(clave(d, p.id));
   const deUna = fallidas.length === 0;
   if (nueva && deUna && !e.estrellas.includes(d.id)) e.estrellas.push(d.id);
   encenderCapitulo(p.id, respuesta.capitulo.id);
   guardarEstado();
+  ganarSobre(primera);
 
   fase = "capitulo";
   const queda = respuestasPendientes(d).length > 0;
   const tambien = queda ? "Este desafío tiene otra respuesta, de otro mito. Volvé a jugarlo para encontrarla." : "";
   hojaCapitulo(el("cruce-hoja"), {
     personaje: p,
-    capitulo: seMuestra(respuesta.capitulo) ? respuesta.capitulo : null,
+    capitulo: capituloParaLeer(p, respuesta.capitulo),
     tambien,
     seguir: queda ? "Buscar la otra respuesta" : siguiente() ? "Otra encrucijada" : "Volver al cruce",
     alSeguir: () => abrir(queda ? d : siguiente() || d)
@@ -270,6 +273,7 @@ function mostrarVacio() {
 (async function iniciar() {
   const [datosCruce] = await Promise.all([fetch("data/encrucijadas.json").then(r => r.json()), cargarPersonajes()]);
   if (esEnsayo) prepararEnsayo(); else cargarEstado();
+  cargarAventuras();
   catalogo = datosCruce.filter(d => seMuestra(d) && sePuedeJugar(d));
   if (!catalogo.length) { mostrarVacio(); return; }
   el("cruce").classList.remove("oculto");

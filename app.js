@@ -78,9 +78,10 @@ function renderMitos() {
   const cuenta = lista => `${lista.filter(p => estaDesbloqueada(p.id)).length}/${lista.length}`;
   const fichas = [{ id: "todas", nombre: "Todas", icono: "coleccion", lista: personajes },
     ...MITOLOGIAS.map(m => ({ id: m.id, nombre: m.nombre, icono: m.id, lista: personajes.filter(p => p.mitologia === m.id) }))];
-  document.getElementById("mitos").innerHTML = fichas.filter(f => f.lista.length).map(f => `
-    <button class="ficha${filtroActivo === f.id ? " activo" : ""}" data-filtro="${f.id}" aria-pressed="${filtroActivo === f.id}">
-      <span class="ficha-dibujo">${iconoUI(f.icono)}</span><span>${f.nombre}<small>${cuenta(f.lista)}</small></span>
+  const enCamino = f => personajesEnCamino.some(p => p.mitologia === f.id);
+  document.getElementById("mitos").innerHTML = fichas.filter(f => f.lista.length || enCamino(f)).map(f => `
+    <button class="ficha${filtroActivo === f.id ? " activo" : ""}${f.lista.length ? "" : " ficha--obra"}" data-filtro="${f.id}" aria-pressed="${filtroActivo === f.id}">
+      <span class="ficha-dibujo">${iconoUI(f.icono)}</span><span>${f.nombre}<small>${f.lista.length ? cuenta(f.lista) : "en construcción"}</small></span>
     </button>`).join("");
   document.getElementById("contador").innerHTML = `${iconoUI("coleccion")}${personajes.filter(p => estaDesbloqueada(p.id)).length} de ${personajes.length}`;
 }
@@ -129,6 +130,19 @@ function crearCartaVelada() {
   return carta;
 }
 
+/* El lugar de una carta que todavía se está haciendo: el marco de su mitología,
+   en gris. No dice quién va a ser. */
+function crearCartaEnCamino({ mitologia }) {
+  const carta = document.createElement("div");
+  carta.className = "carta carta--obra";
+  carta.innerHTML = `
+    <span class="naipe-caja" style="--marco:url(imagenes/pantallas/marco-${mitologia}-plata.webp)">
+      ${iconoUI(mitologia)}<i class="naipe-marco" aria-hidden="true"></i>
+    </span>
+    <span class="carta-nombre">${NOMBRE_MITO[mitologia]}</span>`;
+  return carta;
+}
+
 /* Las cartas descubiertas y, al lado, el dorso de cada una que falta (del mismo
    tier y la mitología elegida). Buscando por nombre no se muestran las que
    faltan: no hay nombre que puedan tener. */
@@ -171,6 +185,15 @@ function renderGaleria() {
     delTier.forEach(p => grilla.appendChild(crearCartaGaleria(p)));
     for (let i = 0; i < veladas; i++) grilla.appendChild(crearCartaVelada());
     seccion.appendChild(grilla);
+    galeria.appendChild(seccion);
+  }
+
+  const enCamino = busqueda ? [] : personajesEnCamino.filter(p => filtroActivo === "todas" || p.mitologia === filtroActivo);
+  if (enCamino.length) {
+    const seccion = document.createElement("section");
+    seccion.className = "estante estante--obra";
+    seccion.innerHTML = `<h2>${iconoUI("piedra")}En construcción<small>${enCamino.length} cartas</small></h2><div class="estante-cartas"></div>`;
+    enCamino.forEach(p => seccion.lastElementChild.appendChild(crearCartaEnCamino(p)));
     galeria.appendChild(seccion);
   }
 
@@ -295,7 +318,7 @@ function caraDorsoHTML(p) {
 function iconoCapituloVelado(capitulo, destino) {
   if (!destino) return "candado";
   const modulo = (capitulo.fuente || "").split(":")[0];
-  return ["ordena", "cielo", "espejo", "mapa"].includes(modulo) ? modulo : "oraculo";
+  return ["ordena", "cielo", "espejo", "mapa", "reliquia", "encrucijada", ...Object.keys(AVENTURAS)].includes(modulo) ? modulo : "oraculo";
 }
 
 /* Un capítulo velado con destino conocido es un botón que lleva al módulo que lo

@@ -3,7 +3,7 @@ import { Base, T, G, paso, mezcla, encuadra } from './base.js';
 import { METAL } from './carta.js';
 import { Particulas, Humo, Halo, Anillo, Haces, sala } from './efectos.js';
 const C = .95, HIERRO = [.30, .29, .37], VIOLETA = [.95, .62, 1.9];
-export const LUZ_MITO = { griega: [2.2, 1.35, .42], nordica: [.55, 1.25, 2.3], romana: [2.2, .72, .34], egipcia: [.42, 1.75, 1.55] };
+export const LUZ_MITO = { griega: [2.2, 1.35, .42], nordica: [.55, 1.25, 2.3], romana: [2.2, .72, .34], egipcia: [.42, 1.75, 1.55], hindu: [2.1, .62, 1.35], azteca: [.5, 1.95, .5] };
 const suave = x => { x = Math.min(1, Math.max(0, x)); return x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; }, late = (d, k = 3.2) => d < 0 ? 0 : Math.exp(-d * k) * Math.min(1, d * 14);
 const mz = (a, b, k) => a.map((x, i) => x + (b[i] - x) * k), por = (a, k) => a.map(x => x * k);
 export default class Apertura extends Base {

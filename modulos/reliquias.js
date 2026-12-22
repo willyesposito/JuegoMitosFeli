@@ -94,6 +94,7 @@ async function rescatar() {
   estadoReliquias().completados.push(r.id);
   encenderCapitulo(r.personaje, r.capitulo.id);
   guardarEstado();
+  ganarSobre(true);
   if (camara) await camara.rescata();
   else await pausaConToque(900);
   ocupada = false;
@@ -107,7 +108,7 @@ function leer() {
   const otra = siguiente();
   hojaCapitulo(el("reliquias-hoja"), {
     personaje: porId(r.personaje),
-    capitulo: seMuestra(r.capitulo) ? r.capitulo : null,
+    capitulo: capituloParaLeer(porId(r.personaje), r.capitulo),
     seguir: otra ? "Rescatar otra reliquia" : "Volver a la cámara",
     alSeguir: () => abrir(otra || r)
   });
@@ -228,11 +229,13 @@ function completadosDeEnsayo(reliquias) {
 (async function iniciar() {
   const [datosReliquias] = await Promise.all([fetch("data/reliquias.json").then(r => r.json()), cargarPersonajes()]);
   if (esEnsayo) prepararEnsayo(completadosDeEnsayo(datosReliquias)); else cargarEstado();
+  cargarAventuras();
   await cargarCatalogosDestino();
   catalogo = datosReliquias.filter(r => seMuestra(r) && porId(r.personaje));
   if (!catalogo.length) { el("reliquias-vacio").classList.remove("oculto"); return; }
   for (const id of ["reliquia-escena", "reliquia-placa", "reliquias-catalogo"]) el(id).classList.remove("oculto");
   montarDeslizador(el("reliquias-catalogo"));
   conectarDedo();
-  abrir(catalogo.find(r => situacion(r) === "piedra") || catalogo.find(r => situacion(r) === "entera") || catalogo[0]);
+  const pedida = new URLSearchParams(location.search).get("reliquia");
+  abrir(catalogo.find(r => r.id === pedida) || catalogo.find(r => situacion(r) === "piedra") || catalogo.find(r => situacion(r) === "entera") || catalogo[0]);
 })();

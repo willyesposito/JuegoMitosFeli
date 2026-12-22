@@ -18,6 +18,7 @@ from __future__ import annotations
 import json
 import re
 import sys
+import unicodedata
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
@@ -139,6 +140,23 @@ def validar() -> tuple[list[str], list[str]]:
             cid = cap.get("id")
             if cid:
                 capitulos_por_clave.add(f"{pid}|{cid}")
+
+    # 2 bis. Preguntas de los hilos: que alcancen y que no digan quién es
+    def plano(texto):
+        return unicodedata.normalize("NFD", texto.lower()).encode("ascii", "ignore").decode()
+
+    for p in personajes:
+        minimo = {"plateado": 2, "dorado": 3}.get(p.get("tier")) if isinstance(p, dict) else None
+        if not minimo:
+            continue
+        preguntas = p.get("preguntas", [])
+        if len(preguntas) < minimo:
+            errores.append(f"{p['id']}: tiene {len(preguntas)} preguntas y sus hilos piden {minimo}")
+        nombres = [n for n in re.findall(r"[a-z]+", plano(p["nombre"])) if n not in {"de", "del", "el", "la", "las", "los", "y"}]
+        for q in preguntas:
+            texto = plano(" ".join([q["texto"], *q["opciones"]]))
+            if any(re.search(rf"\b{n}\b", texto) for n in nombres):
+                errores.append(f"{p['id']}: una pregunta nombra al personaje (`{q['texto']}`)")
 
     # 3. Validar anclas de capítulos
     for p in personajes:

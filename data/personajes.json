@@ -62,6 +62,14 @@
         "porque": "Los griegos tenían un mar enorme entre ellos y Asia, y quisieron explicar su nombre con una historia que no se olvida. Por eso el mar Egeo guarda el nombre de un rey. Así, cada vez que alguien miraba ese mar, el mapa le contaba un mito: la geografía y las historias eran la misma cosa.",
         "fuente": "mapa:teseo",
         "estado": "publicado"
+      },
+      {
+        "id": "encrucijada_camino",
+        "titulo": "El camino que nadie quería",
+        "texto": "A los dieciséis años, Teseo levantó la roca donde su padre había escondido una espada y unas sandalias. Era la señal: ya podía ir a buscarlo a Atenas. Su mamá y su abuelo le rogaron que fuera en barco. Por tierra había un bandido en cada tramo, y su abuelo se los nombró uno por uno.\n\nTeseo pensó en Heracles, su héroe preferido, que limpiaba los caminos de gente así. Le dio vergüenza la idea de esquivar por mar lo que Heracles hubiera ido a buscar. Eligió la tierra. Se prometió no atacar a nadie que no lo atacara primero, y enfrentó a los bandidos de a uno. A cada uno lo venció con la misma trampa que ese bandido usaba contra los viajeros.\n\nCuando llegó a Atenas todavía no conocía a su padre. Pero la ciudad ya conocía su nombre, porque por primera vez en años la gente podía viajar tranquila.",
+        "porque": "Los atenienses contaban esta historia para explicar cómo se hace un héroe: no alcanza con ser hijo de un rey, hay que elegir algo difícil que les sirva a otros. También hablaban de su propia época. Un camino seguro cambia un país entero, porque permite comerciar, visitar y aprender. Para ellos, abrir una ruta era una hazaña tan grande como vencer a un monstruo.",
+        "fuente": "encrucijada:camino_bandidos",
+        "estado": "publicado"
       }
     ],
     "preguntas": [
@@ -174,6 +182,30 @@
         "porque": "Comparar a Heracles con Thor muestra que las dos culturas quisieron un héroe de fuerza enorme que usara ese poder para proteger, no para abusar. La fuerza, en las dos historias, sirve para cuidar a los que no pueden defenderse solos.",
         "fuente": "espejo:thor",
         "estado": "publicado"
+      },
+      {
+        "id": "encrucijada_caminos",
+        "titulo": "Heracles en la encrucijada",
+        "texto": "Antes de ser famoso, cuando recién dejaba de ser un chico, Heracles se fue a un lugar tranquilo a pensar qué iba a hacer con su vida. Se le acercaron dos mujeres. La primera llegó corriendo para hablar antes: le prometió comida rica, siestas largas y que otros trabajarían por él. Heracles le preguntó cómo se llamaba. «Mis amigos me dicen Felicidad», contestó, «y los que no me quieren me llaman Pereza».\n\nLa segunda no lo apuró. Le dijo que no lo iba a engañar: nada que valga la pena llega sin esfuerzo. Si quería amigos, tenía que ayudar a sus amigos. Si quería cosechar, tenía que cuidar la tierra. Y si quería un cuerpo fuerte, tenía que entrenarlo con la cabeza al mando. Se llamaba Virtud.\n\nHeracles tomó el segundo camino. Los doce trabajos vinieron después.",
+        "porque": "Esta historia no la inventó un poeta sino un maestro, Pródico, para sus alumnos. Usó al héroe más fuerte de todos para mostrar una decisión donde la fuerza no servía de nada. De acá viene la idea de «estar en una encrucijada» cuando hay que elegir algo importante. Los griegos creían que el carácter no viene de nacimiento: se arma eligiendo.",
+        "fuente": "encrucijada:dos_caminos",
+        "estado": "publicado"
+      },
+      {
+        "id": "encrucijada_cielo",
+        "titulo": "El día que sostuvo el cielo",
+        "texto": "Para su trabajo de las manzanas de oro, Heracles llegó al borde del mundo, donde el titán Atlas cargaba el cielo sobre los hombros. Le habían dado un consejo: que no fuera él a buscar las manzanas, que se las pidiera a Atlas. El titán aceptó feliz. Solo alguien tenía que reemplazarlo un rato.\n\nHeracles se puso debajo y el cielo entero le cayó encima. Aguantó. Cuando Atlas volvió con tres manzanas, había descubierto lo lindo que era caminar sin peso, y le dijo que las llevaba él mismo, que Heracles se quedara ahí.\n\nCon la fuerza no podía salir de esa. Heracles le dijo que sí, claro, pero que le tuviera el cielo un momentito mientras se acomodaba un almohadón en los hombros. Atlas dejó las manzanas en el piso y agarró el cielo. Heracles levantó las manzanas, saludó y se fue.",
+        "porque": "A los griegos les gustaba tanto este momento que lo tallaron en el templo de Zeus en Olimpia. La fuerza le sirvió para aguantar, pero lo que lo salvó fue un truco simpático y sin violencia. El mito le da al más fuerte una lección: cargar algo no quiere decir que tengas que cargarlo para siempre.",
+        "fuente": "encrucijada:sostener",
+        "estado": "publicado"
+      },
+      {
+        "id": "reliquia_piel",
+        "titulo": "La única herramienta que servía",
+        "texto": "Heracles ya había vencido al león de Nemea y tenía un problema que nadie había previsto. Quería llevarse la piel, y la piel no se podía cortar. Probó con el cuchillo de hierro. Probó con piedras afiladas. Nada le hacía ni un rasguño, y era lógico: por eso el león había sido invencible.\n\nEntonces algún dios, cuenta él mismo, le puso la idea en la cabeza. ¿Qué cosa en el mundo era tan dura como esa piel? Miró las patas del león. Las garras.\n\nCon ellas cortó lo que ningún metal había podido cortar, y se la puso encima, con la cabeza del león como casco. Cuando volvió con el león vencido, el rey Euristeo se asustó tanto que mandó hacer una vasija enorme de bronce para esconderse adentro, y desde ese día le mandó los trabajos por mensajero.",
+        "porque": "Todos recuerdan a Heracles por la fuerza, y el primer trabajo termina con una idea. La solución estaba adentro del problema. Los artistas griegos lo dibujaban siempre con esa piel, y por eso lo reconocemos en miles de vasijas: contaba quién era sin escribir su nombre. Es quizá el primer héroe con un traje propio.",
+        "fuente": "reliquia:piel_leon",
+        "estado": "publicado"
       }
     ],
     "preguntas": [
@@ -254,6 +286,14 @@
         "texto": "Después de veinte años, un mendigo llegó al palacio de Ítaca contando historias de un rey perdido. Penélope, que había esperado sin rendirse ni un solo día, no se dejó engañar por lo fácil: antes de creer que era Odiseo, le pidió a una sirvienta que moviera la cama de su cuarto fuera de la habitación. Solo Odiseo sabía que esa cama era imposible de mover: él mismo la había tallado, siglos atrás, en el tronco vivo de un olivo que todavía tenía raíces en la tierra. Cuando el mendigo respondió furioso que nadie podía mover esa cama sin destruirla, Penélope supo, por fin, que había vuelto.",
         "porque": "Los griegos admiraban a Penélope tanto como a Odiseo, y este es el motivo exacto: ella no lo reconoció por amor ciego, lo reconoció con la misma inteligencia con la que él resolvía sus propios desafíos. Veinte años de espera terminan con una prueba, no con un abrazo automático — porque la astucia de los dos era, desde siempre, pareja.",
         "fuente": "vinculo:odiseo",
+        "estado": "publicado"
+      },
+      {
+        "id": "encrucijada_regalos",
+        "titulo": "Los regalos de los pretendientes",
+        "texto": "Más de cien pretendientes vivían en el palacio de Ítaca, comiéndose los animales y el vino de Odiseo. El truco del telar ya lo habían descubierto. Penélope no tenía ejército, pero conocía las costumbres mejor que ellos.\n\nUna tarde bajó al salón y habló con voz tranquila. Qué raro, les dijo. En su tierra, cuando alguien pretende a una mujer, le trae regalos y su propia comida. No se come la de ella.\n\nLos pretendientes no se fueron, pero cada uno mandó a buscar un regalo: un vestido bordado con doce broches de oro, un collar de oro y ámbar que brillaba como el sol, aros con tres piedras brillantes, gargantillas. En un rincón, un mendigo sonreía sin que nadie lo notara. Era Odiseo, disfrazado, orgulloso de ver que su esposa pensaba igual que él.",
+        "porque": "Homero usa para Penélope las mismas palabras que para Odiseo: prudente, de mente rápida. Acá se ve por qué. Tenía poquísimo poder en un mundo donde mandaban los hombres, y encontró la herramienta que sí tenía a mano: conocer las reglas mejor que quienes las rompían. En una sola tarde recuperó parte de lo que le habían sacado en años.",
+        "fuente": "encrucijada:intrusos",
         "estado": "publicado"
       }
     ],
@@ -447,6 +487,22 @@
         "porque": "Para los griegos, el Mediterráneo era su patio y su misterio a la vez. Con la Odisea le pusieron nombre y relato a cada rincón: así una isla lejana dejaba de dar miedo cuando tenía una historia. El viaje de Odiseo era su manera de ordenar el mapa.",
         "fuente": "mapa:odisea",
         "estado": "publicado"
+      },
+      {
+        "id": "encrucijada_sirenas",
+        "titulo": "Atado al mástil",
+        "texto": "Circe le había avisado a Odiseo: nadie que escuche a las sirenas vuelve a su casa. Él podía taparse los oídos como todos y pasar de largo. Pero quería escuchar. Entonces pensó un plan para dos personas distintas: el Odiseo de ahora, que podía decidir, y el Odiseo de después, que iba a perder la cabeza.\n\nAblandó cera al sol y les tapó los oídos a sus compañeros. Después les pidió que lo ataran al mástil con nudos bien firmes y les dio una orden rara: «Si les ruego que me suelten, atenme más fuerte».\n\nLas sirenas cantaron que sabían todo lo que pasaba en la tierra, y Odiseo suplicó con señas que lo soltaran. Dos compañeros se levantaron y le agregaron vueltas a la soga. Recién cuando el canto se perdió en el mar lo desataron. Fue el único que lo escuchó y pudo contarlo.",
+        "porque": "Lo más astuto de Odiseo acá no es vencer a las sirenas, es conocerse. Sabía que en un rato iba a querer algo malo para él, y dejó la decisión tomada antes. Todavía hoy se usa «atarse al mástil» para hablar de eso: poner tus propias reglas mientras pensás con claridad, para cuando no puedas.",
+        "fuente": "encrucijada:sirenas",
+        "estado": "publicado"
+      },
+      {
+        "id": "reliquia_arco",
+        "titulo": "El arco que cantó",
+        "texto": "Era un regalo de un amigo. Odiseo lo quería tanto que no se lo llevó a Troya: lo dejó en Ítaca, guardado en su estuche, colgado de un clavo. Ahí esperó veinte años.\n\nPenélope lo bajó cuando ya no pudo demorar más a los pretendientes. Propuso una prueba: se casaría con quien tensara ese arco y pasara una flecha por el hueco de doce hachas en fila. Uno por uno lo intentaron. Lo calentaron al fuego, le pusieron grasa. No se dobló.\n\nUn mendigo pidió probar, y se rieron. Él lo dio vuelta despacio, mirando si las polillas lo habían comido. Después le puso la cuerda con la misma facilidad con que un músico cambia la cuerda de su lira. La probó con un dedo, y el arco cantó como una golondrina. La flecha pasó por las doce hachas. Odiseo había vuelto a casa.",
+        "porque": "El arco funciona como una cerradura, y las manos de Odiseo son la llave. Podía cambiarse la ropa y la cara, pero no lo que sabía hacer. Homero compara al arquero con un músico a propósito: hay cosas que se aprenden con tanta paciencia que pasan a ser parte de uno, y nadie te las puede sacar ni copiar.",
+        "fuente": "reliquia:arco_odiseo",
+        "estado": "publicado"
       }
     ],
     "preguntas": [
@@ -534,6 +590,22 @@
         "texto": "Establece el Areópago, un consejo donde los ciudadanos deben presentar pruebas y argumentos para resolver disputas, prohibiendo la venganza personal.",
         "porque": "Fundamentos del sistema judicial. Enseña que la evolución de una sociedad depende de reemplazar la violencia física con el debate estructurado y la argumentación lógica.",
         "fuente": "ordena:areopago",
+        "estado": "publicado"
+      },
+      {
+        "id": "encrucijada_freno",
+        "titulo": "La mano en el pelo",
+        "texto": "En Troya, el rey Agamenón amenazó a Aquiles delante de todos con sacarle lo que era suyo. Aquiles sintió que el pecho se le partía en dos: una mitad quería sacar la espada, la otra quería calmarse. La espada ya estaba saliendo de la vaina.\n\nEntonces alguien le tiró del pelo desde atrás. Era Atenea, y solo él podía verla. No le dijo que no tenía razón. Le dijo que guardara la espada y usara las palabras: podía contestarle a Agamenón todo lo que quisiera. Y le prometió que un día, por ese insulto, le iban a ofrecer regalos tres veces más valiosos.\n\nAquiles contestó que, por más enojo que uno tenga, conviene escuchar a los dioses. Empujó la espada adentro. Siguió gritando, y mucho, pero no lastimó a nadie. Atenea volvió al Olimpo sin que el ejército supiera que había estado ahí.",
+        "porque": "Para los griegos, Atenea era esa voz que llega justo antes de hacer algo irreparable. Fijate que no le pide a Aquiles que deje de estar enojado: le muestra otra manera de estarlo. El mito distingue dos cosas que suelen confundirse, lo que sentís y lo que hacés con eso.",
+        "fuente": "encrucijada:frenar_pelea",
+        "estado": "publicado"
+      },
+      {
+        "id": "reliquia_egida",
+        "titulo": "La prenda de los cien flecos",
+        "texto": "Cuando Atenea se prepara para una batalla deja en el piso el vestido que ella misma bordó y se pone la égida sobre los hombros. Homero la describe como si la hubiera visto. Tiene cien flecos de oro trenzado, y cada uno vale lo que cien bueyes. En el centro lleva la cara de la Gorgona, para que cualquiera que quiera atacar lo piense dos veces.\n\nLo curioso es que no es un arma. No corta ni golpea. Atenea la sacude, y los que venían corriendo a pelear sienten de golpe que tienen algo que hacer en otro lado. A los que están de su lado, en cambio, les da coraje.\n\nTambién la prestó una vez. Cuando Aquiles se quedó sin armadura, le puso la égida encima de los hombros, como quien abriga a un amigo.",
+        "porque": "El historiador Heródoto cuenta que en el norte de África las mujeres usaban capas de cuero de cabra, teñidas de rojo y llenas de flecos. Le parecieron iguales a la égida, y hasta el nombre se parecía: «aix» quiere decir cabra. Pensó que los griegos la habían copiado. Todavía hoy decimos que algo está «bajo la égida» de alguien cuando está bajo su protección.",
+        "fuente": "reliquia:egida",
         "estado": "publicado"
       }
     ],
@@ -639,6 +711,22 @@
         "texto": "Perseo salió de Sérifos, una isla chiquita del mar Egeo, y llegó más lejos que casi cualquier héroe. Fue al oeste del todo, donde vivían las Gorgonas, en el borde del mundo conocido. Después voló al este, hasta la roca de Andrómeda, en una costa que hoy se puede visitar: Jaffa, al lado de Tel Aviv. Y volvió para fundar Micenas, una ciudad de piedra cuyas ruinas siguen en pie en el Peloponeso. Perseo tocó los dos extremos del mapa y dejó, al final, algo que todavía se puede tocar.",
         "porque": "La roca de Andrómeda no es solo un cuento: los griegos señalaban una roca de verdad en la costa de Jope. Y Micenas existió. El viaje de Perseo muestra que muchos mitos empezaban en lugares reales, y que una historia servía para acordarse de un sitio lejano al que alguna vez llegó un barco.",
         "fuente": "mapa:perseo",
+        "estado": "publicado"
+      },
+      {
+        "id": "encrucijada_grayas",
+        "titulo": "El ojo de las tres hermanas",
+        "texto": "Perseo sabía a quién buscaba, pero no dónde. Hermes y Atenea lo llevaron hasta las Grayas, tres hermanas de las Gorgonas que habían nacido ya viejas. Tenían un solo ojo y un solo diente para las tres, y se los iban pasando por turno.\n\nPedirles ayuda no tenía sentido: jamás iban a traicionar a sus hermanas. Perseo miró las manos. Una se sacaba el ojo, la otra estiraba el brazo, y durante un instante el ojo no era de nadie. En ese instante lo agarró.\n\nLas Grayas lo reclamaron a los gritos. Perseo propuso un trato: se los devolvía si le mostraban el camino hacia las ninfas. Ellas eran las que guardaban las sandalias con alas, la bolsa mágica y el casco de invisibilidad. Las hermanas hablaron, y Perseo cumplió: les devolvió el ojo y el diente antes de seguir viaje.",
+        "porque": "El arma de Perseo no es la espada, es la atención. Antes de vencer a Medusa sin mirarla, tuvo que aprender a mirar lo que nadie miraba. Y el detalle del final importa: quien hace un trato y lo cumple puede seguir su camino sin dejar enemigos atrás. A los griegos les gustaba un héroe que supiera esperar el momento justo, y para ese momento tenían una palabra: kairós.",
+        "fuente": "encrucijada:ojo_compartido",
+        "estado": "publicado"
+      },
+      {
+        "id": "reliquia_escudo",
+        "titulo": "Mirar de costado",
+        "texto": "Las Gorgonas dormían. Perseo se acercó caminando para atrás, con los ojos clavados en su escudo. Era de bronce, tan pulido que mostraba el mundo entero dado vuelta: las rocas, el cielo, y ahí en el medio, chiquita, la cara que nadie podía ver.\n\nEn el metal, Medusa no era peligrosa. Era un reflejo. Perseo guió cada paso con esa imagen, mientras Atenea le guiaba la mano. En ningún momento giró la cabeza, y así cumplió la misión que parecía imposible.\n\nDespués hizo algo que pocos héroes hacen: devolvió todo. Las sandalias, la bolsa y el casco no eran suyos, y se los entregó a Hermes para que los llevara de vuelta a sus dueñas. Lo que se quedó fue lo que había aprendido: hay cosas que se enfrentan mejor de costado.",
+        "porque": "Los espejos griegos eran así, de bronce pulido, y había que frotarlos seguido porque se opacaban. El mito usa ese objeto de todos los días para una idea muy fina: cuando algo te paraliza, a veces hace falta un reflejo para poder mirarlo. Los cuentos hacen exactamente eso. Nos dejan ver el miedo en un escudo, a una distancia segura.",
+        "fuente": "reliquia:escudo_espejo",
         "estado": "publicado"
       }
     ],
@@ -840,6 +928,22 @@
         "porque": "Ver a Thor junto a Heracles enseña que el héroe fortísimo que enfrenta monstruos existía en los dos mundos. Que los dos usen su fuerza para proteger, y no para dominar, cuenta qué esperaban esos pueblos de un verdadero héroe.",
         "fuente": "espejo:heracles",
         "estado": "publicado"
+      },
+      {
+        "id": "encrucijada_serpiente",
+        "titulo": "La pesca de la serpiente",
+        "texto": "Thor salió a pescar con el gigante Hymir. El gigante quería quedarse cerca de la costa, donde siempre sacaba peces planos. Thor remó más lejos, y más lejos todavía, hasta que Hymir se puso pálido: ahí abajo vivía la serpiente de Midgard, tan larga que rodea el mundo entero.\n\nEra justo a quien Thor buscaba. Enganchó una cabeza de buey en un anzuelo enorme y la tiró al fondo. La serpiente mordió. El tirón fue tan fuerte que los puños de Thor golpearon contra el borde del barco. Entonces hizo toda la fuerza que tenía, y sus pies atravesaron la madera hasta apoyarse en el fondo del mar. Así, parado en el suelo del océano, la subió hasta que se miraron a los ojos.\n\nThor levantó el martillo. Pero Hymir, muerto de miedo, cortó la línea, y la serpiente volvió a hundirse en el agua.",
+        "porque": "Los vikingos grababan esta escena en piedra: hay una en Suecia donde se ve el pie de Thor saliendo por debajo del barco. Les gustaba porque muestra el mundo en equilibrio, el protector de un lado, el peligro del otro, y una soga en el medio. La serpiente se escapa porque la pelea no se termina ese día. En el norte, el orden no se gana una vez: se sostiene siempre.",
+        "fuente": "encrucijada:sostener",
+        "estado": "publicado"
+      },
+      {
+        "id": "reliquia_mjolnir",
+        "titulo": "El martillo del mango corto",
+        "texto": "El enano Sindri trabajaba en la fragua y su hermano Brokk movía el fuelle. «No pares ni un segundo», le había dicho, «o se arruina todo». Loki, que había apostado en contra de ellos, no pensaba perder: se dice que la mosca que entró al taller era él.\n\nLa mosca le picó la mano, y Brokk siguió. Le picó el cuello, y siguió. Entonces le picó el párpado, y Brokk soltó el fuelle un instante para espantarla. Un instante nada más.\n\nDe la fragua salió Mjölnir. No se rompe nunca, no falla, vuelve siempre a la mano y se achica hasta entrar adentro de la ropa. Pero el mango quedó corto. Los dioses lo compararon con los otros tesoros y decidieron que era el mejor de todos los tesoros, con defecto y todo.",
+        "porque": "A los nórdicos les gustaba que el objeto más poderoso de Asgard tuviera una falla con historia. La gente usaba martillitos como ese colgados del cuello, de plata, de hierro y hasta de ámbar. El mango corto no le quitaba valor: era la prueba de que alguien siguió trabajando aunque le picaran los ojos.",
+        "fuente": "reliquia:mjolnir",
+        "estado": "publicado"
       }
     ],
     "preguntas": [
@@ -937,6 +1041,14 @@
         "porque": "Poner a Loki frente a Hermes enseña que el personaje ingenioso aparece en toda mitología. Es el que recuerda que ser vivo y rápido también mueve el mundo.",
         "fuente": "espejo:hermes",
         "estado": "publicado"
+      },
+      {
+        "id": "encrucijada_muralla",
+        "titulo": "La noche que faltó un caballo",
+        "texto": "Un constructor les ofreció a los dioses una muralla imposible de atravesar. Como pago quería a Freya, el sol y la luna. Los dioses aceptaron con una condición: tenía que terminarla en un solo invierno y sin ayuda de nadie. Él pidió permiso para usar su caballo, y Loki dijo que no había problema.\n\nEl problema era el caballo. Svadilfari arrastraba de noche piedras del tamaño de una casa. Tres días antes del verano faltaba solo la puerta, y todos los dioses se dieron vuelta para mirar a Loki.\n\nEsa noche salió del bosque una yegua que relinchó bajito. Svadilfari rompió las riendas y salió corriendo atrás de ella, y el constructor atrás de los dos, hasta que amaneció. La puerta quedó sin hacer. La yegua era Loki, transformado. Mucho tiempo después volvió a Asgard con un potrillo gris de ocho patas: Sleipnir, el caballo más rápido de todos, que desde entonces lleva a Odín.",
+        "porque": "Loki casi pierde el sol por un consejo apurado, y lo recupera con una idea que a nadie más se le hubiera ocurrido. Así funciona en casi todos sus mitos: el lío y la solución salen de la misma cabeza. Para los nórdicos la creatividad era valiosa y peligrosa a la vez, y por eso Loki nunca es del todo bueno ni del todo malo.",
+        "fuente": "encrucijada:muralla",
+        "estado": "publicado"
       }
     ],
     "preguntas": [
@@ -1033,6 +1145,22 @@
         "texto": "Lejos del norte, los griegos también tenían a su rey de los dioses: Zeus, señor del Olimpo, que gobierna con el rayo y pone orden entre dioses y mortales. Odín reina parecido, pero su corona pesa distinto: entrega un ojo por saber más y carga con lo que el futuro le muestra. Dos padres de dioses, dos maneras de llevar la corona.",
         "porque": "Poner a Odín frente a Zeus revela que la figura del rey de los dioses aparece en las dos mitologías. Comparar cómo reina cada uno —Zeus con poder, Odín con conocimiento— enseña que 'ser el que manda' se puede imaginar de más de una forma.",
         "fuente": "espejo:zeus",
+        "estado": "publicado"
+      },
+      {
+        "id": "encrucijada_duelo",
+        "titulo": "La pregunta que nadie podía contestar",
+        "texto": "Odín oyó hablar de Vafthrúdnir, el gigante más sabio, y quiso medirse con él. Frigg le pidió que no fuera. Fue igual, disfrazado de viajero y con un nombre falso, Gagnrád.\n\nEl gigante le ofreció un asiento, pero Odín se quedó de pie, y así le tomaron examen: cómo se llama el caballo que trae el día, cuál es el río que separa a los gigantes de los dioses. Odín contestó todo, y recién ahí se sentó. Entonces preguntó él. De dónde vino la tierra. De dónde el viento, que nadie ve. Quiénes van a quedar cuando termine el mundo. El gigante no falló ni una sola vez.\n\nOdín hizo la última: «¿Qué le dijo Odín al oído a su hijo Balder?». Hubo un silencio largo. El gigante lo miró y por fin entendió con quién estaba hablando. «Eso no lo sabe nadie más que vos», respondió. «Me medí con Odín, y siempre vas a ser el más sabio.»",
+        "porque": "Este poema servía para dos cosas a la vez: era un cuento con suspenso y una manera de memorizar cómo creían que era el universo, pregunta por pregunta. Y el final deja una idea para pensar. Hay cosas que se aprenden estudiando y otras que solo sabe quien las vivió. Nunca nadie contó qué le dijo Odín a Balder. El secreto sigue guardado.",
+        "fuente": "encrucijada:duelo_preguntas",
+        "estado": "publicado"
+      },
+      {
+        "id": "reliquia_gungnir",
+        "titulo": "La lanza que no sabe errar",
+        "texto": "Gungnir la hicieron unos enanos, los hijos de Ivaldi, los mismos que tejieron el pelo de oro de Sif. Loki se la llevó a Odín como regalo y le explicó cómo funcionaba con una sola frase: esta lanza no erra nunca.\n\nPara un rey que se pasó la vida buscando saberlo todo, era un regalo raro. Con Gungnir no hacía falta puntería, ni fuerza, ni práctica. Había que estar completamente seguro antes de lanzarla, porque después no había manera de equivocarse, ni de arrepentirse.\n\nEn la punta tenía runas grabadas, las letras secretas del norte. Un poema antiguo cuenta los lugares donde se tallaban runas poderosas: en el escudo del sol, en la oreja de un caballo, en la garra del lobo, en el pico del águila. Y ahí, en la lista, está la punta de Gungnir.",
+        "porque": "Los pueblos del norte usaban runas para escribir nombres en lanzas y espadas de verdad, y algunas todavía se leen. Creían que una palabra grabada le daba fuerza al objeto. Por eso el arma del dios más sabio no es la más grande ni la más pesada: es la que lleva algo escrito.",
+        "fuente": "reliquia:gungnir",
         "estado": "publicado"
       }
     ],
@@ -1485,6 +1613,22 @@
         "porque": "Comparar a Zeus con Odín muestra que las dos culturas necesitaron imaginar a alguien en la cima que ordenara todo lo demás. Que uno reine con fuerza y el otro con sabiduría dice qué valoraba cada pueblo en un buen rey.",
         "fuente": "espejo:odin",
         "estado": "publicado"
+      },
+      {
+        "id": "encrucijada_balanza",
+        "titulo": "La balanza de oro",
+        "texto": "Héctor corría alrededor de las murallas de Troya y Aquiles lo perseguía. Desde el Olimpo, Zeus los miraba con el corazón apretado. Héctor nunca se había olvidado de él: le había hecho ofrendas toda la vida. Zeus les preguntó a los dioses si lo salvaban.\n\nAtenea le contestó con respeto y sin rodeos: hacelo, si querés, pero no esperes que estemos de acuerdo. Ese final estaba decidido desde hacía mucho. Zeus era el rey, nadie podía impedírselo. Y sin embargo no lo hizo.\n\nCuando los dos corredores pasaron por cuarta vez junto a los manantiales, sacó su balanza de oro. Puso en un plato el destino de Aquiles y en el otro el de Héctor, la agarró del medio y la levantó. Bajó el lado de Héctor. Zeus sintió pena, y respetó lo que marcaba.",
+        "porque": "Los griegos imaginaron un rey de los dioses que lo puede casi todo, y le pusieron un límite: ni siquiera él cambia las reglas para favorecer a quien quiere. Es una idea muy moderna. Hoy la justicia se dibuja con una balanza por lo mismo, porque una regla solo es justa si vale también para el que manda, incluso el día que le duele.",
+        "fuente": "encrucijada:balanza",
+        "estado": "publicado"
+      },
+      {
+        "id": "reliquia_rayo",
+        "titulo": "Un regalo de agradecimiento",
+        "texto": "Antes de Zeus, el rayo existía, pero estaba escondido adentro de la tierra. Los que sabían sacarlo eran tres hermanos Cíclopes, y sus nombres ya cuentan qué hacían: Brontes, el trueno; Estéropes, el relámpago; Arges, el resplandor. Nadie los escuchaba. Cronos les tenía miedo y los mantenía encerrados en el lugar más profundo que hay.\n\nLa guerra contra los titanes llevaba diez años empatada. Gea, la Tierra, le dio a Zeus un consejo: buscá aliados entre los que están encerrados. Zeus bajó y los soltó. No les pidió nada.\n\nEllos se acordaron del favor. Le dieron el trueno, el relámpago y el rayo, las tres cosas juntas. Con eso terminó la guerra. El arma más poderosa del mundo no la conquistó ni la robó: se la regalaron por haber sido justo con quienes todos habían olvidado.",
+        "porque": "Un griego que veía una tormenta sabía qué estaba mirando: primero Estéropes, después Brontes. Ponerles nombre a las partes de un rayo era una forma de observarlo con cuidado. Y Hesíodo agrega una idea política: Zeus llega a rey porque suma a los que Cronos había dejado afuera. Gobernar, para él, empieza por saber agradecer y saber incluir.",
+        "fuente": "reliquia:rayo",
+        "estado": "publicado"
       }
     ],
     "preguntas": [
@@ -1672,6 +1816,22 @@
         "porque": "Comparar a Poseidón con Njörd muestra cómo cada pueblo vio el mar según cómo lo vivía: los griegos, temibles tormentas; los nórdicos, la costa que alimenta. El mismo mar, dos caras.",
         "fuente": "espejo:njord",
         "estado": "publicado"
+      },
+      {
+        "id": "encrucijada_rival",
+        "titulo": "El enemigo que valía la pena",
+        "texto": "En la guerra de Troya, Poseidón estaba con los griegos y no quería saber nada con los troyanos. Pero un día vio a Eneas, un troyano, frente a Aquiles, y se dio cuenta de cómo iba a terminar. A Eneas lo había convencido Apolo de pelear, y ahora Apolo no aparecía por ningún lado.\n\nPoseidón se enojó. «¿Por qué tiene que sufrir él, que no hizo nada, por una pelea que es de otros?», les dijo a los dioses. Hera le contestó que ella jamás ayudaría a un troyano, que hiciera lo que quisiera.\n\nPoseidón bajó al campo. Echó niebla sobre los ojos de Aquiles, desclavó la lanza del escudo de Eneas y la dejó, prolija, a los pies de su dueño. Después levantó a Eneas y lo hizo volar por encima de los soldados y los caballos hasta la otra punta de la batalla. Cuando la niebla se fue, Aquiles encontró la lanza en el suelo y a nadie adelante.",
+        "porque": "Homero cuenta la guerra desde el lado griego, y aun así hace que un dios de ese lado salve a un troyano. Quería que se entendiera que del otro lado también hay gente que no eligió pelear. Y sin este rescate no habría Eneida: Eneas sobrevive, viaja, y los romanos lo van a contar como el comienzo de su propia historia.",
+        "fuente": "encrucijada:salvar_rival",
+        "estado": "publicado"
+      },
+      {
+        "id": "reliquia_tridente",
+        "titulo": "La marca en la roca",
+        "texto": "El tridente nació bajo tierra, lejos del agua. Lo hicieron los Cíclopes, los primeros herreros, cuando Zeus los sacó del pozo donde estaban encerrados. Agradecidos, les regalaron a los tres hermanos lo mejor que sabían hacer: a Zeus el rayo, a Hades el casco, a Poseidón el tridente.\n\nCon él abría la tierra, hacía brotar manantiales y calmaba tormentas. Cuando compitió con Atenea por una ciudad, lo clavó en lo alto de la Acrópolis, y de la piedra salió agua de mar.\n\nPerdió el concurso, pero la marca quedó, y alrededor construyeron un templo. Más de quinientos años después, un viajero llamado Pausanias lo fue a ver y anotó dos cosas en su libro. Que en la roca estaba el dibujo de un tridente. Y que adentro había un pozo de agua salada donde, cuando soplaba el viento del sur, se escuchaban olas.",
+        "porque": "Los atenienses eligieron a Atenea, y sin embargo no taparon la marca de Poseidón: le construyeron un templo alrededor. Vivían del mar y sabían que no convenía olvidarse del que perdió. Muchos estudiosos creen además que el tridente era una herramienta real, una lanza para pescar.",
+        "fuente": "reliquia:tridente",
+        "estado": "publicado"
       }
     ],
     "preguntas": [
@@ -1777,6 +1937,22 @@
         "porque": "Comparar a Hades con Hel muestra que griegos y nórdicos no veían ese reino como algo terrorífico, sino como una parte ordenada del mundo. Encargarse de él era una responsabilidad, no una maldad.",
         "fuente": "espejo:hel",
         "estado": "publicado"
+      },
+      {
+        "id": "encrucijada_silla",
+        "titulo": "La silla del olvido",
+        "texto": "Teseo y su amigo Pirítoo hicieron una vez la peor promesa de sus vidas: ayudarse a conseguir por esposa a una hija de Zeus. Pirítoo eligió a Perséfone, que ya estaba casada, y con Hades. Los dos bajaron al mundo subterráneo a llevársela.\n\nHades los recibió en su palacio. No gritó ni llamó a Cerbero. Escuchó todo con educación y les señaló dos asientos de piedra: que se sentaran, que ya les traían algo.\n\nSe sentaron. Era la silla del olvido. Quisieron levantarse y no pudieron: se habían quedado pegados al asiento. Así pasaron muchísimo tiempo, hasta que Heracles bajó por otro motivo y vio a su amigo. Tiró con todas sus fuerzas y logró soltar a Teseo. Cuando quiso soltar a Pirítoo, la tierra tembló, y entendió que ahí no debía insistir.",
+        "porque": "Los griegos cuidaban mucho una regla: al que llega a tu casa se lo recibe bien, y el que llega respeta la casa. Hades cumple su parte, son los visitantes los que la rompen. Por eso no necesita pelear: su castigo tiene la forma de un gesto amable. El mito también frena a Teseo, el gran héroe, y le recuerda que ser valiente no te da permiso para todo.",
+        "fuente": "encrucijada:intrusos",
+        "estado": "publicado"
+      },
+      {
+        "id": "reliquia_casco",
+        "titulo": "El casco que usaron otros",
+        "texto": "Los Cíclopes le dieron a Zeus un arma que se ve desde todos lados. A Hades le dieron lo contrario: un casco que hace que no te vea nadie. Quien se lo pone queda envuelto en una oscuridad como la de la noche.\n\nEn las historias que quedaron, los que lo usan son otros, y ahí está lo interesante. Hermes lo llevó puesto en la batalla contra los gigantes. Atenea se lo puso para subirse a un carro en Troya, y así ni Ares, el dios de la guerra, supo de dónde venía el golpe. Perseo lo usó para escapar cuando las hermanas de Medusa salieron a perseguirlo.\n\nTodos volvieron contando sus hazañas. El casco aparece ahí apenas como un detalle, y casi nadie recuerda de quién era.",
+        "porque": "Los griegos escuchaban en el nombre de Hades la palabra «invisible», así que el casco es casi su nombre convertido en objeto. Y le queda bien: es el hermano que no se ve, el que no está en las fiestas del Olimpo ni en los grandes desfiles. El mito muestra que se puede ser importantísimo para una historia sin aparecer en la foto.",
+        "fuente": "reliquia:casco",
+        "estado": "publicado"
       }
     ],
     "preguntas": [
@@ -1881,7 +2057,7 @@
         "texto": "Cuando Heródoto escribe sobre Egipto, dice que Isis, en griego, es Deméter. Las dos salen a buscar a alguien que les fue quitado: Deméter a su hija Perséfone, Isis a su esposo Osiris. Y en el camino las dos cuidan al hijo de una casa de reyes e intentan volverlo inmortal con el fuego.",
         "porque": "Son historias sobre no rendirse. Que las dos diosas se detengan a cuidar a un chico en plena búsqueda muestra que la tristeza no les quitó las ganas de dar.",
         "fuente": "espejo:isis",
-        "estado": "borrador"
+        "estado": "publicado"
       }
     ],
     "preguntas": [
@@ -2130,7 +2306,7 @@
         "texto": "Heródoto cuenta que a Horus, en griego, se lo llama Apolo. Tienen en común algo más que el nombre: a Apolo la gente iba a preguntarle por el futuro en su templo de Delfos, y un relato egipcio dice que quien mira los ojos azules de Horus ve reflejado en ellos lo que va a pasar. Por eso lo buscaban los dioses y las personas.",
         "porque": "Saber lo que viene da tranquilidad, y los dos pueblos pusieron ese don en un dios joven y brillante.",
         "fuente": "espejo:horus",
-        "estado": "borrador"
+        "estado": "publicado"
       }
     ],
     "preguntas": [
@@ -2228,7 +2404,7 @@
         "texto": "Heródoto escribió que la diosa de la ciudad de Bubastis, a quien conocemos como Bastet, es en griego Artemisa. Contó además algo curioso: según los egipcios, Apolo y Artemisa eran hijos de Dioniso y de Isis, o sea de Osiris e Isis, y Leto no era su madre sino quien los crió y protegió.",
         "porque": "El mismo par de hermanos, con otra familia. Los mitos viajan, y cada pueblo acomoda los parentescos a su manera.",
         "fuente": "espejo:bastet",
-        "estado": "borrador"
+        "estado": "publicado"
       }
     ],
     "preguntas": [
@@ -2414,7 +2590,7 @@
         "texto": "En un relato egipcio, Hathor aparece presentada como la diosa del amor, «a la que los griegos llaman Afrodita». Afrodita despierta el amor con solo proponérselo y hace más bello todo lo que la rodea. A Hathor se la celebraba con música y con una cerveza especial.",
         "porque": "El amor, la belleza y la fiesta van juntos en los dos pueblos: son cosas que hacen que la gente quiera reunirse.",
         "fuente": "espejo:hathor",
-        "estado": "borrador"
+        "estado": "publicado"
       }
     ],
     "preguntas": [
@@ -2600,7 +2776,15 @@
         "texto": "Cuando Plutarco cuenta los mitos de Egipto, llama Hermes al dios Thot. Los dos resuelven con ingenio lo que no se puede resolver a la fuerza: Hermes inventó la lira con el caparazón de una tortuga e hizo las paces con Apolo, y Thot ganó cinco días nuevos jugando a los dados con la luna.",
         "porque": "Para griegos y egipcios, ser listo también servía para arreglar problemas de otros, no solo para salirse con la suya.",
         "fuente": "espejo:thot",
-        "estado": "borrador"
+        "estado": "publicado"
+      },
+      {
+        "id": "reliquia_sandalias",
+        "titulo": "El primer par de sandalias",
+        "texto": "Hermes nació a la mañana y a la noche ya estaba robando vacas. Eran de su hermano Apolo, cincuenta, y las huellas iban a delatarlo. Entonces, con un día de vida, inventó dos trucos. A las vacas las hizo caminar para atrás, así las marcas apuntaban al lado contrario. Y para él trenzó unas sandalias con ramas de mirto y de tamarisco, con hojas y todo.\n\nCuando Apolo vio el suelo, no entendió nada. Las vacas parecían haber salido de donde tendrían que haber entrado. Y al lado había unas marcas que no eran de hombre, ni de mujer, ni de lobo, ni de oso.\n\nCuando los hermanos hicieron las paces, Hermes pasó a ser el mensajero de los dioses, y cambió las ramas por oro. Las sandalias nuevas lo llevan sobre el mar y la tierra a la velocidad del viento. Ya no necesita borrar sus huellas: no pisa el suelo.",
+        "porque": "Hermes es el dios de los viajeros, los comerciantes y también de los pícaros, y sus sandalias cuentan cómo un mismo talento puede usarse distinto. La cabeza que inventó un truco para esconderse es la misma que después lleva los mensajes de todos. A los griegos no les daba vergüenza que un dios hubiera empezado mal: les interesaba en qué se había convertido.",
+        "fuente": "reliquia:sandalias",
+        "estado": "publicado"
       }
     ],
     "preguntas": [
@@ -2687,7 +2871,7 @@
         "texto": "Plutarco cuenta que Osiris, un dios de Egipto, recorrió el mundo casi sin armas, convenciendo a la gente con la palabra, la poesía y la música. Por eso, dice, los griegos lo tenían por el mismo dios que Dioniso. Heródoto lo había escrito siglos antes: Osiris, en griego, es Dioniso.",
         "porque": "Al encontrar en Egipto un dios que reunía a la gente con música, los griegos reconocieron a uno de los suyos. Así entendían lo desconocido: buscando a quién se parecía.",
         "fuente": "espejo:osiris",
-        "estado": "borrador"
+        "estado": "publicado"
       }
     ],
     "preguntas": [
@@ -2910,7 +3094,7 @@
         "texto": "Helios cruza el cielo en un carro. En Egipto, Ra lo cruza en una barca. Cuando el griego Heródoto viajó por Egipto, contó que en la ciudad de Heliópolis, que en griego quiere decir «ciudad del Sol», se hacía una gran fiesta. Él llamaba al sol Helios; los egipcios de esa ciudad lo conocían como Ra. Los dos hacen cada día el mismo camino: salen por el este y se esconden por el oeste.",
         "porque": "Cada pueblo imaginó el viaje del sol con lo que mejor conocía: los griegos, con caballos y un carro; los egipcios, que vivían junto a un gran río, con una barca.",
         "fuente": "espejo:ra",
-        "estado": "borrador"
+        "estado": "publicado"
       }
     ],
     "preguntas": [
@@ -3254,6 +3438,14 @@
         "porque": "Comparar a Aquiles con Sigurd muestra que las dos culturas llegaron a la misma idea: ni el más fuerte es perfecto. El punto débil no es un error del héroe, es lo que lo vuelve humano.",
         "fuente": "espejo:sigurd",
         "estado": "publicado"
+      },
+      {
+        "id": "encrucijada_destinos",
+        "titulo": "Los dos futuros de Aquiles",
+        "texto": "La mamá de Aquiles, la diosa Tetis, sabía el futuro de su hijo y se lo había contado. Tenía dos. Si se quedaba en Troya, no iba a volver, pero su nombre no se iba a olvidar nunca. Si volvía a su casa, nadie iba a cantar sobre él, pero iba a vivir muchos años.\n\nCuando se peleó con Agamenón, los griegos le mandaron a Odiseo con una montaña de regalos para que regresara a la batalla. Aquiles los sorprendió a todos. Dijo que los bueyes y los caballos se pueden conseguir de nuevo, pero que una vida, cuando se va, no se consigue en ningún lado. Dijo que pensaba irse a la mañana siguiente.\n\nNo se fue. Más tarde perdió a su mejor amigo, y lo que más le dolió fue no haber estado ahí para ayudarlo. Se quedó por él.",
+        "porque": "La Ilíada es un poema de guerra, y su guerrero más grande se anima a decir que ninguna gloria vale lo que vale una vida. Homero podría haberlo sacado, y lo dejó. Muchos siglos después lo seguimos leyendo, así que el segundo futuro se cumplió: su nombre no se olvidó. Lo que el poema no contesta es si valió la pena. Eso te lo deja a vos.",
+        "fuente": "encrucijada:dos_destinos",
+        "estado": "publicado"
       }
     ],
     "preguntas": [
@@ -3439,6 +3631,22 @@
         "porque": "El mar Negro era el límite del mundo conocido para Grecia: más allá empezaba lo que nadie había visto. Contar que los mejores héroes llegaron hasta ahí era una forma de decir hasta dónde alcanzaba su mundo, y de animarse a mirar del otro lado de la última puerta.",
         "fuente": "mapa:argonautas",
         "estado": "publicado"
+      },
+      {
+        "id": "encrucijada_dientes",
+        "titulo": "Una piedra contra un ejército",
+        "texto": "El rey Eetes le puso a Jasón una última prueba: arar un campo con dos toros de fuego, sembrar dientes de dragón y vencer a lo que creciera. Lo que creció fueron guerreros. Primero asomaron las puntas de las lanzas, después los cascos, y al rato todo el campo brillaba como un cielo lleno de estrellas.\n\nJasón se acordó de lo que Medea le había explicado. Levantó una piedra redonda, tan grande que cuatro muchachos no la hubieran movido, y la tiró bien lejos, en el medio de todos. Después se agachó atrás del escudo y esperó.\n\nLos guerreros recién nacidos no vieron quién la había tirado, y empezaron a pelear entre ellos. El rey se quedó mudo. Un solo hombre estaba ganando una batalla con una piedra, y ni siquiera se la había tirado a nadie.",
+        "porque": "El mito compara a los guerreros con una cosecha: nacen de semillas, todos juntos y sin historia. Son muchos, pero no son un equipo, porque nadie confía en nadie. Los Argonautas eran pocos y se conocían. Los griegos, que vivían en ciudades chicas frente a imperios enormes, pensaban seguido en esa diferencia entre ser muchos y estar unidos.",
+        "fuente": "encrucijada:ejercito_brota",
+        "estado": "publicado"
+      },
+      {
+        "id": "reliquia_vellocino",
+        "titulo": "Una nube colgada de un árbol",
+        "texto": "Después de los toros, los guerreros y el dragón que nunca dormía, Jasón por fin lo vio. Colgaba de un roble enorme, y en la oscuridad del bosque parecía una nube cuando el sol recién sale y la tiñe de rojo.\n\nMientras Medea mantenía dormido al dragón, lo descolgó. Era grande como el cuero de un buey y pesaba, cargado de lana de oro. A cada paso, la luz del vellocino iba iluminando el suelo delante de sus pies. El poeta dice que Jasón estaba contento como una chica que juega a atrapar la luz de la luna en su vestido. Se lo ponía en un hombro, lo juntaba entre las manos: tenía miedo de que alguien se lo sacara.\n\nAl amanecer llegó al Argo. Todos se quedaron mirando, y todos quisieron tocarlo. Jasón les dijo que no, lo tapó con una manta nueva y les pidió que remaran.",
+        "porque": "El geógrafo Estrabón averiguó algo sobre la Cólquide, que hoy es Georgia. Los ríos de esas montañas arrastraban polvo de oro, y la gente ponía cueros de oveja en el agua para juntarlo: las pepitas se enganchaban en la lana. Él creía que de ahí salía el mito. Un cuero lleno de oro existió de verdad, y alguien que lo vio brillar empezó a contar.",
+        "fuente": "reliquia:vellocino",
+        "estado": "publicado"
       }
     ],
     "preguntas": [
@@ -3517,6 +3725,22 @@
         "texto": "Debe ajustar su melodía para resonar con las condiciones emocionales de Hades, logrando una respuesta favorable mediante la adaptación del tono.",
         "porque": "Teoría de la resonancia. El éxito en una negociación depende de identificar la frecuencia de interés de la otra parte y adaptar el mensaje para establecer conexión.",
         "fuente": "ordena:inframundo",
+        "estado": "publicado"
+      },
+      {
+        "id": "encrucijada_sirenas",
+        "titulo": "La canción que ganó",
+        "texto": "Mucho antes que Odiseo, el Argo pasó junto a la isla de las sirenas. Los mejores héroes de Grecia iban a bordo y ninguno de sus talentos servía: ni la fuerza, ni la velocidad, ni la puntería. El canto llegó por el agua, suave como un lirio, y los Argonautas ya estaban preparando las sogas para bajar a tierra.\n\nOrfeo no gritó ni tapó oídos. Agarró la lira y tocó una melodía rápida, alegre, llena de vueltas, para que las orejas de todos se llenaran de ese ritmo. Las dos músicas chocaron en el aire, y la lira ganó. El viento empujó el barco y las sirenas quedaron atrás, cantando para nadie.\n\nSolo uno saltó al agua, Butes, que ya se había enamorado del canto. Afrodita se apiadó de él y lo salvó antes de que llegara a la isla.",
+        "porque": "Hay dos historias con el mismo peligro y dos respuestas distintas. Odiseo resiste con sogas; Orfeo le gana a una cosa hermosa con otra más hermosa. Los griegos creían que la música podía ordenar lo que uno siente por dentro, y por eso la enseñaban a los chicos junto con las letras y la gimnasia.",
+        "fuente": "encrucijada:sirenas",
+        "estado": "publicado"
+      },
+      {
+        "id": "reliquia_lira",
+        "titulo": "La lira que cambió de manos",
+        "texto": "La primera lira la hizo Hermes con el caparazón de una tortuga. Se la dio a Apolo para que lo perdonara. Y Apolo, que era el mejor músico de los dioses, un día escuchó tocar a un hombre y se la regaló. Era Orfeo.\n\nCuentan que él le agregó cuerdas hasta llegar a nueve, una por cada musa, porque su mamá era una de ellas. Con esa lira caminaban los árboles, se quedaban quietos los ríos y hasta el rey del mundo subterráneo dijo que sí.\n\nCuando Orfeo ya no estuvo, las musas, con permiso de Apolo y de Zeus, la pusieron en el cielo. Es una constelación chiquita, y tiene una de las estrellas más brillantes de todas: Vega.",
+        "porque": "Los griegos ponían en el cielo lo que no querían olvidar. Eligieron la lira, el instrumento, y no a Orfeo: el músico se va, la música queda. Vega está tan cerca y brilla tanto que fue una de las primeras estrellas a las que se les sacó una foto, en 1850. Desde Argentina se la busca en invierno, bien bajita, mirando hacia el norte.",
+        "fuente": "reliquia:lira",
         "estado": "publicado"
       }
     ],
@@ -3597,6 +3821,14 @@
         "texto": "Después de ayudar a Teseo, la historia de Ariadna no terminó ahí: el dios Dioniso le regaló una corona brillante. Cuando esa corona subió al cielo, se transformó en las siete estrellas que hoy se conocen como la Corona Boreal.",
         "porque": "La Corona Boreal lleva el nombre real de su corona en varias culturas. Los griegos guardaban en el cielo a los personajes que más querían — y a Ariadna la recordaron dos veces: por el hilo, y por la corona.",
         "fuente": "cielo:corona_boreal",
+        "estado": "publicado"
+      },
+      {
+        "id": "reliquia_hilo",
+        "titulo": "El ovillo en la mano",
+        "texto": "Todos en Creta conocían el laberinto por afuera. Ariadna había crecido al lado, y se hizo una pregunta que nadie se hacía. Los demás pensaban cómo vencer al Minotauro. Ella pensó cómo se sale.\n\nFue a preguntarle a Dédalo, que lo había construido. La respuesta era tan simple que daba risa: un ovillo de hilo. Atás una punta en la puerta, caminás, y el hilo se va desenrollando solo. No te dice por dónde ir. Te dice por dónde viniste, y con eso alcanza.\n\nAriadna le puso el ovillo en la mano a Teseo. Pesaba menos que una manzana. No era un arma ni un mapa, y ningún guardia lo hubiera mirado dos veces. Con eso, el lugar más difícil del mundo se convirtió en un camino de ida y vuelta.",
+        "porque": "En inglés antiguo, a un ovillo le decían «clew». De esa palabra viene «clue», que quiere decir pista: cada vez que un detective sigue una, está agarrando el hilo de Ariadna. En español también decimos «perder el hilo» cuando nos perdemos en lo que veníamos pensando. Los griegos encontraron la mejor imagen para una idea: los problemas grandes se resuelven dejando marcas del camino.",
+        "fuente": "reliquia:hilo_ariadna",
         "estado": "publicado"
       }
     ],
@@ -5191,6 +5423,14 @@
         "porque": "Los nórdicos contaban esta historia desde el lado del miedo que Fenrir despertaba, pero también deja lugar para otra lectura: la de alguien que creció tanto que el mundo dejó de tolerarlo, sin que él hubiera hecho algo todavía. Tyr es el único que lo trata con justicia real, y esa diferencia importa tanto como la cadena misma.",
         "fuente": "vinculo:tyr",
         "estado": "publicado"
+      },
+      {
+        "id": "reliquia_gleipnir",
+        "titulo": "Seis cosas que no existen",
+        "texto": "Dos veces los dioses trajeron cadenas de hierro, cada una más gruesa que la anterior, y dos veces Fenrir las hizo volar en pedazos. Entonces mandaron un mensajero a los enanos del mundo subterráneo. Los enanos no usaron hierro. Pidieron seis ingredientes.\n\nEl ruido de los pasos de un gato. La barba de una mujer. Las raíces de una montaña. Los tendones de un oso. El aliento de un pez. La saliva de un pájaro.\n\nEl resultado parecía un moño. Fenrir lo miró con desconfianza, y tenía razón: si algo tan finito hacía falta con él, era porque tenía trampa. Cuanto más tiraba, más dura se ponía. El que cuenta la historia agrega, muy serio, la prueba de que es verdad: fijate que los gatos no hacen ruido al caminar, y que las montañas no tienen raíces. Se gastaron todas en la cinta.",
+        "porque": "Es una broma y es una idea profunda a la vez. Lo que una cadena no puede, lo puede algo que no se entiende. Los nórdicos sabían que las cosas más fuertes suelen no verse: una promesa, una regla, la confianza. Por eso la historia duele un poco. A Fenrir no lo venció el hierro, lo venció algo hecho con un engaño.",
+        "fuente": "reliquia:gleipnir",
+        "estado": "publicado"
       }
     ],
     "preguntas": [
@@ -5350,6 +5590,14 @@
         "texto": "El vellocino de oro colgaba de un árbol custodiado por un dragón que jamás cerraba los ojos. Ningún guerrero podía vencerlo peleando. Medea, que conocía las hierbas y sus efectos desde niña, preparó una pócima especial y se la dio a beber al dragón hasta dormirlo por primera vez en su vida. Mientras dormía, Jasón pudo acercarse y tomar el vellocino sin que nadie tuviera que pelear.",
         "porque": "La solución de Medea no fue la fuerza, fue el conocimiento: entender cómo funciona algo —una planta, un veneno, un cuerpo— puede resolver un problema que ninguna espada resolvería. Los griegos admiraban esa clase de inteligencia tanto como el coraje en batalla.",
         "fuente": "ordena:dragon_dormido",
+        "estado": "publicado"
+      },
+      {
+        "id": "encrucijada_dientes",
+        "titulo": "El plan escondido",
+        "texto": "Antes de la prueba, Medea se encontró con Jasón a escondidas en el templo de Hécate, la diosa de las encrucijadas. Ella era la hija del rey que quería verlo fracasar, y sabía exactamente qué iba a pasar en ese campo.\n\nLe dio un ungüento para que el fuego de los toros no lo quemara. Y le explicó lo más importante, lo que nadie más en el mundo le podía explicar: de los dientes van a brotar guerreros, y van a venir todos contra vos. No los enfrentes. Tirá una piedra grande entre ellos sin que te vean, y van a pelearse por ella como perros por la comida.\n\nCuando terminó de hablar, se quedó mirando el piso. Ayudar a Jasón era traicionar a su padre y tener que irse para siempre. Cuando llegó la prueba, todos aplaudieron a Jasón. El plan entero había sido de ella.",
+        "porque": "Apolonio, el poeta que cuenta esta parte, le dedica muchos más versos a lo que Medea piensa esa noche que a la batalla. Le interesaba más la decisión que la pelea. El mito muestra algo que pasa seguido: detrás de una hazaña famosa suele haber alguien que tuvo la idea y no salió en la foto.",
+        "fuente": "encrucijada:ejercito_brota",
         "estado": "publicado"
       }
     ],
@@ -7138,7 +7386,7 @@
         "texto": "Antes de que existiera el cielo o la tierra, solo había un océano oscuro e inmóvil llamado Nun, donde todo lo que iba a nacer dormía sin poder moverse. De ese océano se levantó Jepri, el que se hace a sí mismo, a quien después se conoció como Ra. Al salir no encontró nada firme donde apoyar los pies, así que pronunció el nombre del lugar donde quería pararse, y ese lugar apareció. Para los egipcios crear era pensar algo en el corazón y decirlo en voz alta. Desde entonces Ra reina sobre dioses y personas. Cada mañana sale por el horizonte del este al frente de su cortejo, cruza el cielo y, al atardecer, se hunde en el oeste para iluminar la oscuridad espesa del Duat, el mundo de la noche. Allí lo espera Apofis, un monstruo que quiere tragarse el disco del sol, y cada amanecer Ra lo vence con un conjuro y vuelve a salir.",
         "porque": "Los egipcios vivían de un sol que sale todos los días y de un río que crece todos los años, y este mito explica que nada de eso es automático. El orden del mundo nace de un acto creador y se renueva cada mañana frente a un enemigo que quiere deshacerlo. Es una forma de pensar la naturaleza como un equilibrio que hay que sostener.",
         "fuente": "descubrimiento",
-        "estado": "borrador"
+        "estado": "publicado"
       },
       {
         "id": "ojo_cerveza",
@@ -7146,7 +7394,7 @@
         "texto": "Ra había reinado tanto tiempo que las personas empezaron a murmurar: decían que estaba viejo, que sus huesos eran de plata, su carne de oro y su pelo de lapislázuli. Ra reunió en secreto a los dioses en la Gran Casa de Heliópolis y, por consejo de ellos, mandó a su Ojo, en forma de la diosa Hathor, a castigar a los rebeldes. El Ojo se lanzó con tanta furia que después ni Ra pudo detenerla. Entonces ideó un plan: mandó traer del sur un fruto que da sueño, y las mujeres de Heliópolis prepararon siete mil jarras de cerveza de cebada teñida de rojo. Al amanecer la derramaron sobre los campos. La diosa la vio, creyó que era lo que había venido a buscar, bebió hasta quedar dormida y se olvidó de su furia. Ra le dijo: «Ven en paz, dulce». Poco después, cansado, subió al lomo de Nut convertida en vaca y se fue al cielo. Allí creó los Campos de Juncos y las estrellas.",
         "porque": "El mito cuenta que un poder desatado no siempre se frena con otro poder: Ra detiene a su Ojo con astucia, sin pelear. También explica por qué el dios del sol vive en el cielo y no entre las personas, y por qué en las fiestas de Hathor se tomaba una cerveza especial para recordarlo.",
         "fuente": "ordena:cerveza_roja",
-        "estado": "borrador"
+        "estado": "publicado"
       },
       {
         "id": "nombre_secreto",
@@ -7154,7 +7402,7 @@
         "texto": "Ra gobernaba por el poder de su nombre secreto, que nadie conocía: ni los dioses, ni las personas. Isis lo quería, para tener más poder que los dioses. Ra ya era muy viejo y su saliva caía a la tierra. Isis la mezcló con barro y moldeó una serpiente, y la dejó en el camino por donde Ra cruzaba el cielo. Al pasar, la serpiente lo mordió, y el veneno le corrió por el cuerpo como el Nilo cuando desborda. Los dioses no pudieron curarlo. Isis se acercó y le dijo que solo vive el que es llamado por su nombre. Ra le dio los nombres que todos conocen: «Jepri en la mañana, Ra al mediodía, Atum al atardecer». Isis esperó, porque el verdadero faltaba. El dolor creció, y Ra aceptó que su nombre pasara de su pecho al de ella. Antes, Isis le hizo jurar que sus dos ojos, el sol y la luna, serían de Horus. Dijo la Palabra de Poder y el veneno se fue.",
         "porque": "Para los egipcios, saber el nombre verdadero de alguien era tener poder sobre su esencia. Isis, la sanadora, no gana el nombre por la fuerza sino por saber esperar y por ofrecer ayuda a cambio. Y de paso el mito explica por qué los ojos de Ra, el sol y la luna, son los ojos de Horus.",
         "fuente": "vinculo:isis",
-        "estado": "borrador"
+        "estado": "publicado"
       },
       {
         "id": "espejo_helios",
@@ -7162,7 +7410,7 @@
         "texto": "En Grecia el sol también tiene quien lo lleve: Helios, que conduce un carro que nadie más puede manejar sin quemarse. Ra, en cambio, navega en su barca. Y cuando se esconde por el oeste su viaje no termina: baja al Duat, el mundo de la noche, donde tiene que vencer a Apofis, el monstruo que quiere tragarse el disco del sol, para poder salir otra vez.",
         "porque": "Los dos pueblos se preguntaron qué hace falta para que el sol salga de nuevo. Los egipcios contestaron con una pelea que se gana cada noche, y por eso el amanecer era para ellos un triunfo.",
         "fuente": "espejo:helios",
-        "estado": "borrador"
+        "estado": "publicado"
       }
     ],
     "pistas_deduccion": [
@@ -7198,6 +7446,10 @@
         ],
         "correcta": 0
       }
+    ],
+    "pistas_historia": [
+      "Cada día cruza el cielo y cada noche sigue su viaje por el mundo de la oscuridad.",
+      "Navega en una barca y tiene que frenar a un monstruo que quiere tragarse su luz."
     ]
   },
   {
@@ -7231,7 +7483,7 @@
         "texto": "Osiris fue rey de Egipto y sacó a su pueblo de una vida salvaje: les enseñó a usar el grano, les dio leyes y les enseñó a honrar a los dioses. Después recorrió el mundo entero, pero casi sin armas: convencía con la palabra, la poesía y la música. Mientras estuvo de viaje, su hermano Set no se animó a hacer nada, porque Isis cuidaba muy bien el trono. Cuando Osiris volvió, Set preparó un plan junto a setenta y dos cómplices y a una reina de Etiopía llamada Aso. En secreto tomó la medida del cuerpo de Osiris y mandó a fabricar un cofre muy hermoso, justo de ese tamaño. Lo llevó a un banquete y prometió regalarlo a quien entrara perfecto. Uno tras otro lo probaron y a nadie le quedaba bien. Cuando Osiris se acostó, calzaba justo, y los conspiradores cerraron la tapa. Después arrojaron el cofre al río y la corriente lo llevó hasta el mar.",
         "porque": "Egipto contaba el origen de la civilización como el regalo de un rey bueno: el grano, las leyes y el culto. Y contaba también que ese orden no era seguro, porque la envidia de un hermano alcanzaba para romperlo. El mito deja una idea clara: la bondad sin desconfianza queda expuesta. A la vez es el comienzo de la historia que más tarde explica el ciclo del Nilo.",
         "fuente": "descubrimiento",
-        "estado": "borrador"
+        "estado": "publicado"
       },
       {
         "id": "catorce_lugares",
@@ -7239,15 +7491,15 @@
         "texto": "Isis recuperó el cofre en Biblos y lo escondió, pero una noche Set, que cazaba a la luz de la luna, lo encontró. Reconoció el cuerpo de su hermano y, fuera de sí, lo dividió en catorce partes y las tiró por todo el país. Isis salió a buscarlas en una barca de papiro por los pantanos, y cuentan que por eso los cocodrilos no tocan a quien navega en una barca de papiro. Donde encontraba un trozo, hacía un funeral, y por eso en Egipto había muchos lugares donde se decía que descansaba Osiris. Otros cuentan que hizo muchas imágenes y las mandó a cada ciudad, para que Set no supiera cuál era el verdadero cuerpo. Osiris, desde el otro mundo, volvió a entrenar a su hijo Horus para el combate, y se quedó como rey de los muertos. Abidos y Menfis se disputaban el honor de guardarlo, y muchos egipcios querían ser enterrados cerca de él.",
         "porque": "El mito explica por qué Osiris tiene tantos santuarios, y también por qué los egipcios querían ser enterrados cerca de él. Convierte una pérdida en una presencia que se reparte por todo el país. A diferencia de otras historias de inmortalidad, Osiris no vuelve a reinar entre los vivos: reina entre los muertos y, desde allí, cuida a los suyos.",
         "fuente": "mapa:busqueda_isis",
-        "estado": "borrador"
+        "estado": "publicado"
       },
       {
         "id": "juez_difuntos",
         "titulo": "El señor que juzga a los difuntos",
         "texto": "Al fondo de la Sala de la Doble Verdad, Osiris está sentado en un trono dentro de un santuario con forma de cofre, y detrás de él están Isis y Neftis. Los difuntos llegaban hasta él después de pasar por una balanza donde se pesaba su corazón, mientras Thot, el escriba de los dioses, anotaba el resultado. Si el corazón no pesaba más que la pluma de la verdad, Thot decía ante los dioses: «No se encontró maldad en él». Los dioses repetían que su nombre no olía mal y que le correspondía una casa para siempre en el Campo de las Ofrendas. A ese difunto se lo llamaba «Osiris», con su propio nombre detrás, porque en su pureza se parecía al dios que había vuelto de la muerte. Por eso en los papiros funerarios el difunto aparece siempre como «el Osiris Ani».",
         "porque": "El Libro de los Muertos presenta a Osiris como un modelo y no solo como un juez: quien vive con verdad se vuelve igual a él. Esa idea hacía de la justicia una promesa para cada persona y no un privilegio del faraón. Es una forma de decirle a quien leía el papiro: tu vida sirve de prueba.",
-        "fuente": "vinculo:thot",
-        "estado": "borrador"
+        "fuente": "balanza:setna",
+        "estado": "publicado"
       },
       {
         "id": "estrellas_sah",
@@ -7255,7 +7507,7 @@
         "texto": "Los egipcios veían en las estrellas de Orión a una figura que llamaban Sah. En el Libro de los Muertos, quien habla dice que es Osiris, y también que es Sah, que recorre sus dominios delante de las estrellas del cielo. Otro texto, que se presenta como escrito por Isis para su hermano, pide que el cuerpo de él brille en las estrellas de Orión, en el pecho de Nut, la diosa del cielo.",
         "porque": "Si Osiris volvió de la muerte, ponerlo en el cielo era decir que sigue presente: cada noche que Orión aparece, ahí está. Y los egipcios querían lo mismo para los suyos: brillar junto a él.",
         "fuente": "cielo:sah",
-        "estado": "borrador"
+        "estado": "publicado"
       },
       {
         "id": "espejo_dioniso",
@@ -7263,7 +7515,7 @@
         "texto": "En Grecia, Dioniso es el dios del teatro y de las fiestas: le gusta reunir a la gente para celebrar y contar historias. Osiris también reunía: enseñó a usar el grano, dio leyes y recorrió el mundo convenciendo con música. Pero su historia toma después otro camino, porque vuelve de la muerte y se queda como rey de los muertos.",
         "porque": "Que dos dioses se parezcan en algo no los hace iguales. Los griegos veían en Osiris a su Dioniso; los egipcios veían además al juez que recibe a cada persona al final.",
         "fuente": "espejo:dioniso",
-        "estado": "borrador"
+        "estado": "publicado"
       }
     ],
     "pistas_deduccion": [
@@ -7299,6 +7551,10 @@
         ],
         "correcta": 0
       }
+    ],
+    "pistas_historia": [
+      "Fue un rey que enseñó a sembrar y a hacer leyes, hasta que su hermano le tendió una trampa.",
+      "Quedó encerrado en un cofre y terminó siendo el rey de quienes mueren."
     ]
   },
   {
@@ -7332,7 +7588,7 @@
         "texto": "Cuando Isis supo lo que había pasado, se cortó un mechón de pelo, se puso ropa de luto y salió a buscar el cofre de Osiris. Unos niños que habían visto todo le dijeron por qué boca del Nilo lo habían tirado al mar, y por eso los egipcios creyeron siempre que los niños saben adivinar el futuro. El cofre había llegado a Biblos, donde había quedado atrapado dentro de un árbol que creció a su alrededor. El rey de la ciudad, Malcander, había cortado ese árbol para usarlo como columna de su palacio. Isis llegó a Biblos, se sentó junto a un pozo, y trató con tanta amabilidad a las sirvientas de la reina Astarté que su pelo y su cuerpo quedaron perfumados. La reina la hizo llamar y la puso a cuidar a su hijo. Isis lo alimentaba con un dedo y, de noche, quemaba con fuego lo que tenía de mortal. La reina la descubrió y gritó. Entonces la diosa se dio a conocer y pidió la columna.",
         "porque": "La historia junta dos ideas: el amor de una esposa que no se rinde y una diosa que, por un momento, quiere dar la inmortalidad a un niño ajeno. Los griegos veían en ella un parecido con otra madre que busca a su hija y quiere hacer inmortal a un niño. Para los egipcios, era una prueba de que Isis protegía al que la trataba con amabilidad.",
         "fuente": "descubrimiento",
-        "estado": "borrador"
+        "estado": "publicado"
       },
       {
         "id": "siete_escorpiones",
@@ -7340,7 +7596,7 @@
         "texto": "Un atardecer, Thot llamó a Isis para que saliera de su casa, y ella salió con siete escorpiones que la escoltaban y le abrían camino, y les ordenó que no miraran a ningún niño ni a ningún ser pequeño. Llegaron a las marismas del norte, y allí una mujer llamada Gloria vio a Isis cansada y le cerró la puerta, por miedo a los escorpiones. Otra mujer de las marismas la dejó entrar. Los escorpiones, enojados, juntaron el veneno de todos y se lo dieron a uno de ellos, Tefen, que se coló por una rendija y picó al hijo de Gloria. El niño enfermó gravemente y Gloria pidió ayuda, pero nadie la escuchó. Isis oyó el llanto, volvió y dijo: «El niño vivirá y el veneno morirá». Con sus palabras de poder sacó el veneno, y el niño se curó. Gloria, arrepentida, llevó todas sus joyas a la casa de la mujer que había recibido a Isis.",
         "porque": "La historia dice que cerrarle la puerta a alguien que llega cansado tiene consecuencias, y que la magia de Isis cura incluso a quien la rechazó. Los egipcios la recitaban sobre las picaduras de escorpión, y este era el relato que respaldaba el conjuro. Por eso Isis aparece como sanadora de gente común y no solo de reyes.",
         "fuente": "ordena:escorpiones_isis",
-        "estado": "borrador"
+        "estado": "publicado"
       },
       {
         "id": "corona_cabeza_vaca",
@@ -7348,7 +7604,7 @@
         "texto": "Cuando Horus creció, la guerra contra Set duró varios días y terminó con Horus como ganador. Isis recibió a Set atado, pero en lugar de castigarlo lo soltó y lo dejó ir. Horus no lo pudo soportar y, enojado, le arrancó de la cabeza la corona real. Entonces intervino Thot, el escriba de los dioses, y puso en su lugar una cabeza de vaca a modo de casco. Cuando Set acusó a Horus de no ser hijo legítimo de Osiris, Thot actuó como su defensor y los dioses declararon que sí lo era. Después, Set perdió otras dos batallas. En este relato Isis es la protectora de Horus y también la que quiere frenar la venganza.",
         "porque": "Es de los pocos momentos donde madre e hijo no coinciden: ella perdona a Set, él no. Plutarco lo cuenta como parte de una guerra que Horus gana y de un juicio donde un dios sabio lo defiende. El mito deja ver que incluso los dioses discuten qué es la justicia y cuándo vale perdonar.",
         "fuente": "vinculo:horus",
-        "estado": "borrador"
+        "estado": "publicado"
       },
       {
         "id": "estrella_sotis",
@@ -7356,7 +7612,7 @@
         "texto": "Plutarco cuenta lo que decían los sacerdotes egipcios: los cuerpos de los dioses descansan en la tierra, pero sus almas brillan en el cielo como estrellas. La de Isis es la que ellos llamaban Sotis y los griegos, la estrella del Perro: Sirio, la que más brilla en la noche. Entre todas, era la de Isis porque traía la crecida del Nilo. Cada año el río subía, cubría los campos y dejaba la tierra lista para sembrar.",
         "porque": "Para un pueblo que vivía de la crecida, la estrella de Isis anunciaba que el agua volvía. El mito une lo que pasa arriba con lo que pasa abajo: la diosa que en las historias busca y repara es también la que avisa que la tierra va a revivir.",
         "fuente": "cielo:sotis",
-        "estado": "borrador"
+        "estado": "publicado"
       },
       {
         "id": "espejo_demeter",
@@ -7364,7 +7620,7 @@
         "texto": "En Grecia hay otra diosa que busca sin parar: Deméter. Cuando su hija Perséfone no está con ella, se entristece y los campos descansan; cuando vuelve, la tierra florece. Isis busca a Osiris por el río y los pantanos. Las dos historias están unidas a la tierra que da de comer: la de Deméter explica las estaciones, y la de Isis se contaba junto a la crecida del Nilo.",
         "porque": "Los dos pueblos ataron una gran pérdida al ritmo de los campos: lo que se va, vuelve. Contarlo así ayudaba a esperar.",
         "fuente": "espejo:demeter",
-        "estado": "borrador"
+        "estado": "publicado"
       }
     ],
     "pistas_deduccion": [
@@ -7400,6 +7656,10 @@
         ],
         "correcta": 0
       }
+    ],
+    "pistas_historia": [
+      "Cuando perdió a quien amaba, salió a buscarlo y no paró hasta encontrarlo.",
+      "Conoce palabras mágicas que curan, y una vez la escoltaron siete escorpiones."
     ]
   },
   {
@@ -7433,7 +7693,7 @@
         "texto": "Osiris, ya en el mundo de los muertos, volvió a ayudar a su hijo Horus y lo entrenó para el combate. Un día le preguntó qué le parecía lo más noble que podía hacer un hombre. Horus contestó que vengar a su padre y a su madre cuando los lastiman. Después le preguntó qué animal le parecía más útil para ir a la batalla. Horus dijo que el caballo. Osiris se sorprendió: ¿por qué no un león? Horus explicó que el león sirve a quien necesita ayuda, pero que el caballo sirve para perseguir al enemigo que escapa. Osiris quedó muy conforme, porque vio que su hijo ya estaba listo para ser soldado. Muchos se pasaron al bando de Horus. Después de varios días de combate, Horus venció a Set. Cuando Set lo acusó de no ser hijo legítimo de Osiris, el dios Thot lo defendió ante el tribunal, y todos los dioses lo declararon legítimo.",
         "porque": "El mito explica cómo un hijo recibe el trono de un padre que ya no está: no lo hereda por la fuerza sino por un entrenamiento y por un tribunal que lo reconoce. Los reyes egipcios se llamaban «Horus» al asumir el trono, y esta historia les daba un modelo: quien reina es quien sabe pensar la batalla y además es reconocido como legítimo.",
         "fuente": "descubrimiento",
-        "estado": "borrador"
+        "estado": "publicado"
       },
       {
         "id": "infancia_isla",
@@ -7441,7 +7701,7 @@
         "texto": "Cuando Osiris murió, Isis tomó a su pequeño hijo Horus y escapó con él hacia los pantanos del delta. Temía que Set destruyera al hijo como había destruido al padre. Lo llevó a la ciudad de Pé, una isla antigua donde vivía la diosa Uazet, la guardiana del norte. Uazet recibió al niño y lo cuidó. Isis, con su poder divino, soltó la isla de sus amarras y la hizo flotar sobre las aguas, de modo que nadie podía saber dónde encontrarla. Un himno antiguo cuenta que Isis hizo luz con sus plumas y viento con sus alas, y que crió al niño en soledad, sin que nadie supiera dónde estaba. Así creció en fuerza hasta que llegó el día en que los dioses se alegraron de su llegada y le dieron el lugar que le correspondía.",
         "porque": "El mito presenta al futuro rey como un niño protegido que crece en secreto, lejos de la mirada de quienes lo quieren dañar. La isla flotante es una forma de decir que el lugar más seguro es el que nadie sabe dónde está.",
         "fuente": "vinculo:isis",
-        "estado": "borrador"
+        "estado": "publicado"
       },
       {
         "id": "disco_alado",
@@ -7449,7 +7709,7 @@
         "texto": "Se cuenta que en el año trescientos sesenta y tres del reinado de Ra estalló una gran guerra entre Horus y Set. Ra navegaba con su ejército por el Nilo, hasta que desembarcó en el sur. Allí lo encontró Horus de Edfu, que llevaba mucho tiempo buscando a Set, quien siempre se le escapaba. Horus entró en la presencia de Thot, el dios de la magia, y Thot le dio el poder de transformarse en un gran disco alado, brillante como una bola de fuego, con alas como el cielo al atardecer. Así, Horus se sentó en la proa de la barca de Ra y su luz cayó sobre los enemigos escondidos. Con su maldición, los enemigos dejaron de reconocerse unos a otros y huyeron confundidos. Ra lo abrazó y le dio una copa de vino mezclado con agua. Desde entonces, en el templo, se hacen ofrendas de vino con agua para Horus. Y el disco alado quedó tallado sobre las puertas de los templos.",
         "porque": "Murray cuenta que, hasta hoy, el disco alado se talla sobre las puertas de los templos y se hace en joyas de oro con turquesa, cornalina y lapislázuli. El mito le da una historia a esa imagen: un dios que, con ayuda de Thot, cambia de forma para defender el orden.",
         "fuente": "mapa:batallas_horus",
-        "estado": "borrador"
+        "estado": "publicado"
       },
       {
         "id": "alma_en_orion",
@@ -7457,7 +7717,7 @@
         "texto": "Según lo que Plutarco escuchó de los sacerdotes, los dioses tienen el cuerpo en la tierra y el alma en las estrellas, y la de Horus brilla en Orión. Otros textos egipcios ponen en esas mismas estrellas a Osiris, con el nombre de Sah. El mismo dibujo del cielo servía para hablar del padre y del hijo.",
         "porque": "En Egipto no había un solo mapa del cielo: distintos textos, de distintas épocas, ponían a distintos dioses en las mismas estrellas. Que padre e hijo compartan Orión tiene sentido en una historia donde Horus hereda el lugar de Osiris.",
         "fuente": "cielo:sah",
-        "estado": "borrador"
+        "estado": "publicado"
       },
       {
         "id": "espejo_apolo",
@@ -7465,7 +7725,7 @@
         "texto": "En Grecia, Apolo es el dios del sol, la música y la poesía, y en Delfos respondía preguntas sobre el futuro. Los griegos lo reconocieron en Horus. Un relato egipcio cuenta que el mismo Ra se asomó a los ojos de Horus para saber lo que venía, y que justo entonces Set, disfrazado de cerdo negro, aprovechó la distracción para lastimarle un ojo.",
         "porque": "Hasta quien ve lejos puede descuidarse de lo que tiene al lado. El relato explicaba además por qué en Egipto el cerdo no era un animal bien visto.",
         "fuente": "espejo:apolo",
-        "estado": "borrador"
+        "estado": "publicado"
       }
     ],
     "pistas_deduccion": [
@@ -7501,6 +7761,10 @@
         ],
         "correcta": 0
       }
+    ],
+    "pistas_historia": [
+      "Creció con su madre en los pantanos y, de grande, peleó por el trono de su padre.",
+      "Se transformó en un gran disco con alas para vencer a su rival."
     ]
   },
   {
@@ -7534,7 +7798,7 @@
         "texto": "Los egipcios contaban que cinco días no pertenecían a ningún mes. Según Plutarco, en el primero nació Osiris, en el segundo el Horus mayor, en el tercero Set, en el cuarto Isis y en el quinto Neftis. A Set, que los griegos llamaban Tifón, lo contaban como el que no nació a tiempo ni por el camino natural, sino abriéndose paso por su cuenta. Neftis se casó con él. Los reyes egipcios consideraban el tercer día un día de mala suerte: no hacían ningún negocio ni se ocupaban de sí mismos hasta que caía la tarde. A Set se lo imaginaba de piel y pelo rojizos, y Plutarco lo vincula con la sequía y con los vientos secos del sur. Cuenta además que en algunas ciudades egipcias lo rebajaban en ciertas fiestas, y que el asno, por parecerse a él, se consideraba un animal impuro.",
         "porque": "Plutarco usa a Set para explicar algo que los egipcios veían todos los años: el río baja, el campo queda seco y todo parece detenerse. En esa lectura, Set no es solo un hermano envidioso, sino la fuerza de la sequía que vuelve cada año antes de que la crecida recupere la tierra. Así el mito conecta una historia de familia con el calendario del Nilo.",
         "fuente": "descubrimiento",
-        "estado": "borrador"
+        "estado": "publicado"
       },
       {
         "id": "trampa_banquete",
@@ -7542,7 +7806,7 @@
         "texto": "Cuando Osiris volvió de recorrer el mundo, Set decidió quitarle el trono. Reunió a setenta y dos cómplices y se alió con una reina de Etiopía llamada Aso. En secreto, tomó la medida del cuerpo de Osiris y mandó a fabricar un cofre magnífico, exactamente de ese tamaño. Lo llevó a un banquete y todos lo admiraron. Entonces Set, en tono de broma, prometió que se lo regalaría a quien entrara en él justo. Uno por uno los invitados lo probaron, y a ninguno le quedó bien. Al final, Osiris se acostó y calzó perfecto. Murray cuenta que Set se mostraba siempre amable y que Isis desconfiaba de sus palabras, pero que Osiris no creía que su hermano fuera capaz de hacer algo malo.",
         "porque": "Desde el lado de Set, la trampa muestra a un personaje paciente que usa un regalo y una broma como arma. Los egipcios la contaban para explicar el origen de la muerte de Osiris y del primer funeral, pero también como una advertencia sobre las trampas que se esconden en lo que parece una fiesta.",
         "fuente": "ordena:cofre_set",
-        "estado": "borrador"
+        "estado": "publicado"
       },
       {
         "id": "hipopotamo_rojo",
@@ -7550,7 +7814,7 @@
         "texto": "En el relato del templo de Edfu, Set se rebeló contra Ra y se convirtió en un enorme hipopótamo rojo. Viajó desde el sur con sus aliados para encontrarse con Horus de Edfu. En Elefantina se paró y lanzó una maldición contra Horus y contra Isis: pidió un viento furioso y una tormenta feroz. Su voz sonó como un trueno en el cielo del este. De pronto se levantó una tormenta sobre los barcos de Horus: el viento rugía y las olas sacudían las barcas como briznas de paja. Pero Horus siguió adelante, y a través de la oscuridad y la espuma brillaba la proa dorada de su barca, como los rayos del sol. Horus tomó la forma de un joven de ocho codos de altura y lanzó un arpón enorme. Así, en esta versión, Horus venció a Set. En otras versiones lo deja con vida y solo lo expulsa.",
         "porque": "La tormenta y el hipopótamo del Nilo asustaban a los egipcios, y Set era su rostro. El mito dice que incluso el viento más fuerte puede ser enfrentado con un plan, un barco y unos aliados. Por eso, en los templos, las fiestas de Horus recordaban esta victoria con cantos y tambores.",
         "fuente": "vinculo:horus",
-        "estado": "borrador"
+        "estado": "publicado"
       },
       {
         "id": "alma_en_la_osa",
@@ -7558,7 +7822,7 @@
         "texto": "Plutarco cuenta que, según los sacerdotes egipcios, las almas de los dioses brillan en el cielo como estrellas: la de Isis en Sirio, la de Horus en Orión y la de Set, a quien él llama Tifón, en la Osa. El dios de las tormentas no desaparece después de pelear con Horus: queda allá arriba, en el cielo del norte, dando vueltas toda la noche.",
         "porque": "El mito no borra a Set aunque pierda. Se puede leer así: el desorden sigue existiendo, pero tiene un lugar, a la vista de todos, y no se sale de su vuelta.",
         "fuente": "cielo:osa_set",
-        "estado": "borrador"
+        "estado": "publicado"
       }
     ],
     "pistas_deduccion": [
@@ -7594,6 +7858,10 @@
         ],
         "correcta": 0
       }
+    ],
+    "pistas_historia": [
+      "Manda sobre las tormentas y el desierto, y quiso quedarse con el trono de su hermano.",
+      "En un banquete presentó un cofre hecho a la medida de una sola persona."
     ]
   },
   {
@@ -7627,7 +7895,7 @@
         "texto": "Neftis, la hermana de Isis, tuvo un hijo, y por miedo a su marido Set lo abandonó apenas nació. Isis se enteró y salió a buscarlo. Le costó mucho encontrarlo, pero la ayudaron unos perros que la guiaron hasta el niño. Lo crió como a un hijo, y con el tiempo se convirtió en su guardián y su compañero. Lo llamaron Anubis, y se decía de él que cuida a los dioses igual que los perros cuidan a las personas. En el juicio de los muertos tiene un papel de confianza: al pie de la gran balanza, la aguja que marca el resultado está a su cargo. Detrás de él, el escriba Thot anota lo que ve. Por eso se lo dibuja con cabeza de chacal y siempre cerca de la balanza, como el que vigila que cada corazón pese lo que tiene que pesar.",
         "porque": "Anubis une dos ideas: un niño abandonado que encuentra familia y un guardián que acompaña a los difuntos. Plutarco explica que a ciertos dioses se los asocia con el perro por su vigilancia y por saber distinguir al amigo del enemigo. Anubis tiene esas dos cualidades: vigila el camino y comprueba quién puede pasar.",
         "fuente": "descubrimiento",
-        "estado": "borrador"
+        "estado": "publicado"
       },
       {
         "id": "puertas_nombres",
@@ -7635,7 +7903,7 @@
         "texto": "En el Libro de los Muertos, el difunto cuenta cómo llegó a la Sala de la Doble Verdad. Habla de lugares donde no crece ninguna acacia ni hierba, entra en el templo de Osiris, ve los secretos que guarda y sigue adelante. Allí lo recibe Anubis y le hace una pregunta: «¿Conoces el nombre de esta puerta, para decírmelo?». El difunto, el escriba Ani, responde que la puerta se llama «Destructora de Shu». Anubis sigue: «¿Conoces el nombre de la hoja de arriba y de la hoja de abajo?». Ani contesta que la de arriba se llama «Señor de la Verdad sobre sus dos pies» y la de abajo «Señor de doble fuerza, el que somete al ganado». Entonces Anubis le dice: «Ya que lo sabes, pasa».",
         "porque": "Para los egipcios, saber el nombre de algo era conocerlo de verdad. Las puertas del otro mundo no se abren con fuerza sino con conocimiento: el difunto tiene que haber aprendido en vida los nombres, y Anubis comprueba que los sepa. Es una manera de decir que prepararse importa más que llegar primero.",
         "fuente": "vinculo:osiris",
-        "estado": "borrador"
+        "estado": "publicado"
       }
     ],
     "pistas_deduccion": [
@@ -7671,6 +7939,10 @@
         ],
         "correcta": 0
       }
+    ],
+    "pistas_historia": [
+      "De bebé quedó abandonado, unos perros ayudaron a encontrarlo y creció como guardián.",
+      "Cuida la aguja de la balanza donde se pesan los corazones."
     ]
   },
   {
@@ -7704,7 +7976,7 @@
         "texto": "Los egipcios tenían grandes fiestas en distintas ciudades, y la de Bubastis, para la diosa Bastet, era una de las más importantes. Heródoto, un viajero griego, la describe así: la gente viajaba en barcos llenos, hombres y mujeres juntos, y algunas mujeres tocaban sonajas mientras los hombres tocaban la flauta; todos cantaban y aplaudían durante el viaje. Cada vez que pasaban frente a una ciudad, acercaban el barco a la orilla para saludar, y seguían la música. Al llegar a Bubastis hacían grandes sacrificios y se consumía más vino que durante el resto del año. Los egipcios le contaron que cada año llegaban hasta setecientas mil personas, sin contar a los niños. Para los griegos, Bastet era Artemis, y según una tradición era hija de Osiris y de Isis.",
         "porque": "La fiesta de Bubastis muestra que el culto egipcio no era solo cosa de sacerdotes: según Heródoto, la gente común viajaba en barco, cantaba, tocaba música y compartía el vino. Y el templo, rodeado de agua y de árboles altos, era uno de los más hermosos que él vio en Egipto.",
         "fuente": "descubrimiento",
-        "estado": "borrador"
+        "estado": "publicado"
       },
       {
         "id": "gatos_sagrados",
@@ -7712,7 +7984,7 @@
         "texto": "Heródoto cuenta que en Egipto los gatos eran tan queridos que, cuando se declaraba un incendio, los egipcios se paraban a cuidarlos en lugar de apagar el fuego: los gatos parecían poseídos por algo divino, se escurrían entre la gente o saltaban por encima y se metían en las llamas, y entonces los egipcios hacían gran duelo. En la casa donde moría un gato por causas naturales, todos los que vivían allí se afeitaban solo las cejas en señal de pena. Si moría un perro, en cambio, se afeitaban todo el cuerpo y la cabeza. Los gatos muertos se llevaban a edificios sagrados de la ciudad de Bubastis, donde se los embalsamaba y se los enterraba. Los perros se enterraban en tumbas sagradas de su propia ciudad, y los ibis se llevaban a Hermópolis.",
         "porque": "Heródoto muestra que los egipcios trataban a ciertos animales con ritos de duelo y de entierro, como si fueran de la familia. El texto abierto no dice por qué, y tampoco vincula a los gatos con una diosa de la protección del hogar: esa idea queda para verificar.",
         "fuente": "vinculo:ra",
-        "estado": "borrador"
+        "estado": "publicado"
       },
       {
         "id": "espejo_artemisa",
@@ -7720,7 +7992,7 @@
         "texto": "En Grecia, Artemisa es la diosa de la caza y de la luna, protege a los animales salvajes y es hermana melliza de Apolo. Cuando Heródoto vio el templo de Bubastis, llamó Artemisa a su diosa. En esa ciudad se enterraba con cuidado a los gatos que morían en todo Egipto.",
         "porque": "Las dos diosas quedan unidas a animales que merecen respeto: una los protege en el bosque, y en la ciudad de la otra descansan los gatos.",
         "fuente": "espejo:artemisa",
-        "estado": "borrador"
+        "estado": "publicado"
       }
     ],
     "pistas_deduccion": [
@@ -7756,6 +8028,10 @@
         ],
         "correcta": 0
       }
+    ],
+    "pistas_historia": [
+      "En su honor la gente viajaba en barcos, cantando y haciendo sonar instrumentos.",
+      "En su ciudad enterraban con mucho cuidado a los gatos."
     ]
   },
   {
@@ -7789,7 +8065,7 @@
         "texto": "Thot es el escriba de los dioses y vive en la ciudad de Khemenu, que los griegos llamaron Hermópolis. Los egipcios creían que los difuntos tenían que atravesar un camino lleno de peligros, y que ni siquiera los grandes dioses podían ayudarlos sin conjuros. Esos conjuros y esos nombres mágicos los había escrito Thot. Cada mañana, el sol naciente estaba amenazado por Apofis, el monstruo que esperaba debajo del lugar del amanecer, y Ra lo detenía recitando un conjuro que Thot le había dado. En el juicio de los muertos, Thot está de pie junto a la balanza, anota el resultado y, si el corazón pasó la prueba, se lo dice a los dioses: «No se encontró maldad en él».",
         "porque": "Para los egipcios, escribir bien era un poder: un conjuro correcto protegía al sol y al difunto. Thot hace de la escritura una herramienta de justicia, porque nadie puede mentirle a quien anota lo que realmente pasó. Es el patrón de los escribas y de todo lo que se aprende estudiando.",
         "fuente": "descubrimiento",
-        "estado": "borrador"
+        "estado": "publicado"
       },
       {
         "id": "cinco_dias",
@@ -7797,7 +8073,7 @@
         "texto": "Cuenta Plutarco que el Sol descubrió que Rea (Nut) y Cronos (Geb) se habían encontrado en secreto, y la maldijo: no podría dar a luz en ningún mes ni en ningún año. Pero Hermes, que los egipcios llaman Thot, se hizo amigo de la diosa y, para ayudarla, fue a jugar a los dados con la luna. Le ganó la setentava parte de cada día, y con todas esas partes juntó cinco días nuevos que agregó a los trescientos sesenta del año. Los egipcios todavía los llaman los días añadidos y los celebran como los cumpleaños de sus dioses: en el primero nació Osiris, en el segundo el Horus mayor, en el tercero Set, en el cuarto Isis y en el quinto Neftis. Así los hijos de la diosa pudieron nacer, porque ese tiempo no pertenecía a ningún mes ni a ningún año.",
         "porque": "El mito explica de dónde salen los cinco días extra de un calendario de trescientos sesenta días, y lo hace con una apuesta: la astucia de Thot consigue tiempo de la luna sin pelear. Para quien mira el cielo, la luna cambia y el calendario necesita ajustes; este relato le da a ese ajuste un origen en un juego de dados.",
         "fuente": "ordena:dados_thot",
-        "estado": "borrador"
+        "estado": "publicado"
       },
       {
         "id": "libro_de_thot",
@@ -7805,7 +8081,7 @@
         "texto": "Se cuenta que Thot escribió con su propia mano un libro con toda la magia del mundo. Quien leyera la primera página encantaría el cielo, la tierra, el abismo, las montañas y el mar, y entendería el idioma de los pájaros y de los animales. Quien leyera la segunda vería el sol, la luna y las estrellas, y las formas de los dioses. Un sacerdote le dijo a un príncipe curioso llamado Nefer-ka-ptah dónde estaba: en Koptos, dentro de una caja de oro, dentro de una de plata, de marfil y ébano, de madera, de bronce y de hierro, rodeada de serpientes y escorpiones. Nefer-ka-ptah lo encontró, pero Thot descubrió lo que había pasado y se lo contó a Ra, y el libro le trajo grandes desgracias. Muchos años después, el príncipe Setna lo quiso. El rey le advirtió que lo devolviera a la tumba, y Setna tardó en escucharlo.",
         "porque": "El cuento advierte que el saber poderoso es un regalo peligroso: Nefer-ka-ptah lo consigue, pero paga por haberlo tomado, y el libro vuelve a su dueño. Es una historia sobre la curiosidad que no mide las consecuencias. Para los egipcios, un conocimiento tan grande tenía un dueño: Thot, y no se podía llevar por la fuerza.",
         "fuente": "ordena:libro_thot",
-        "estado": "borrador"
+        "estado": "publicado"
       },
       {
         "id": "espejo_hermes",
@@ -7813,7 +8089,7 @@
         "texto": "En Grecia, Hermes es el mensajero de los dioses, rápido con sus sandalias aladas, y se las arregla con ingenio desde que era un bebé. Thot es el escriba: anota, calcula y sabe los nombres mágicos. Los griegos los juntaron, tanto que a la ciudad de Thot la llamaron Hermópolis, la ciudad de Hermes.",
         "porque": "Llevar mensajes y escribirlos son dos formas de unir a quienes están lejos. No extraña que los griegos vieran a su mensajero en el dios de la escritura.",
         "fuente": "espejo:hermes",
-        "estado": "borrador"
+        "estado": "publicado"
       }
     ],
     "pistas_deduccion": [
@@ -7849,6 +8125,10 @@
         ],
         "correcta": 0
       }
+    ],
+    "pistas_historia": [
+      "Sabe escribir, contar y recordar los nombres mágicos que otros necesitan.",
+      "Jugó a los dados con la luna y ganó cinco días que no estaban en el calendario."
     ]
   },
   {
@@ -7882,7 +8162,7 @@
         "texto": "Ra la mandó a castigar a los rebeldes y Hathor, como Ojo de Ra, salió a cumplir la orden. Recorrió el país con tanta furia que, cuando Ra le preguntó si había hecho lo que le habían encargado, ella se rió como una leona y le contestó que había cumplido su voluntad. Pero Ra se compadeció de los hombres, y ni siquiera él podía detenerla. Entonces ideó una artimaña: mandó traer del sur un fruto que da sueño y hizo que las mujeres de Heliópolis prepararan siete mil jarras de cerveza de cebada teñida de rojo. Al amanecer la derramaron sobre los campos. Cuando Hathor llegó, vio una capa de líquido rojo que cubría la tierra, creyó que era lo que había venido a buscar, se agachó a beber y bebió y bebió hasta que el fruto que da sueño le nubló la vista. Ra le dijo: «Ven en paz, dulce». Desde entonces, en la fiesta de Hathor se prepara una cerveza especial, en memoria de cómo se protegió a los hombres.",
         "porque": "El mito cuenta que la furia más grande puede frenarse con una fiesta, y que los dioses también necesitan aprender a parar. Para los egipcios, Hathor era a la vez la leona temible y la dama dulce de la música y la cerveza: dos caras de una misma fuerza que había que saber calmar.",
         "fuente": "descubrimiento",
-        "estado": "borrador"
+        "estado": "publicado"
       },
       {
         "id": "siete_hathors",
@@ -7890,7 +8170,7 @@
         "texto": "Había un rey que no tenía hijos, y rezó a los dioses para que le dieran uno. Los dioses se lo concedieron. Cuando el niño nació, llegaron las Hathors para fijar su destino y dijeron que correría tres peligros: un cocodrilo, una serpiente y un perro. El rey, asustado, mandó construir una casa en el desierto para que el niño no saliera nunca. Un día, ya grande, el príncipe vio desde el techo a un perro que seguía a un hombre, y pidió uno igual. Su padre le dio un cachorro. Entonces el príncipe pidió salir a vivir lo que le tocara, y se fue con su perro. Conoció a la hija de un jefe de Naharaina, que vivía en una torre con setenta ventanas, y llegó hasta su ventana. Después su esposa lo salvó de la serpiente. El texto se corta cuando el cocodrilo le dice: «Yo soy tu destino». El papiro está dañado y no se sabe cómo termina.",
         "porque": "Aquí las Hathors aparecen cuando nace un niño y fijan su destino. El cuento muestra que anunciar los peligros no basta para esquivarlos: el príncipe prefiere salir al mundo antes que vivir encerrado, y en el camino lo ayudan su perro, su esposa y su ingenio. Como el final se perdió, nadie sabe si el destino se cumplió.",
         "fuente": "ordena:principe_destino",
-        "estado": "borrador"
+        "estado": "publicado"
       },
       {
         "id": "espejo_afrodita",
@@ -7898,7 +8178,7 @@
         "texto": "En Grecia, Afrodita es la diosa del amor y la belleza, y se contaba que nació de la espuma del mar. Hathor tenía dos caras para los egipcios: la dama dulce de la música y la leona furiosa que ni Ra podía frenar. La que se parece a Afrodita es la primera.",
         "porque": "Comparar dos diosas muestra también lo que no coincide: Hathor podía ser temible, y esa parte es solo suya.",
         "fuente": "espejo:afrodita",
-        "estado": "borrador"
+        "estado": "publicado"
       }
     ],
     "pistas_deduccion": [
@@ -7926,7 +8206,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Qué hacen las siete diosas que llevan su nombre cuando nace un niño?",
+        "texto": "En el cuento del príncipe, ¿qué hacen las diosas que llegan cuando nace?",
         "opciones": [
           "Fijan su destino",
           "Le dan su nombre",
@@ -7934,6 +8214,10 @@
         ],
         "correcta": 0
       }
+    ],
+    "pistas_historia": [
+      "Tiene dos caras: la de la música y las fiestas, y la de una leona que nadie podía frenar.",
+      "La calmaron con un campo cubierto de cerveza teñida de rojo."
     ]
   },
   {
@@ -7967,15 +8251,15 @@
         "texto": "En el juicio de los muertos del papiro de Ani, hay una gran balanza. En un plato se pone el corazón del difunto, porque los egipcios creían que ahí vivían la voluntad, los sentimientos y la inteligencia. En el otro plato está la pluma de la verdad, que representa a Maat. Mientras se pesa, el difunto le habla a su corazón: «Corazón mío, no me contradigas cuando dé testimonio, no me empujes hacia atrás ante los jueces». Anubis cuida la aguja, y Thot anota. Si el corazón pasa la prueba, Thot dice que el difunto dijo la verdad, y los dioses confirman que no hay mancha en su nombre. Entonces se le dan ofrendas de comida y un hogar para siempre en el Campo de las Ofrendas.",
         "porque": "La pluma de Maat es la forma egipcia de decir que la verdad se puede medir. Un corazón que pasa la prueba de la pluma es el de alguien que vivió con verdad. Para quien miraba el papiro, el juicio no era un castigo que viene de afuera sino una pregunta: ¿con qué corazón querés llegar?",
         "fuente": "descubrimiento",
-        "estado": "borrador"
+        "estado": "publicado"
       },
       {
         "id": "cuarenta_y_dos",
         "titulo": "Ante los cuarenta y dos jueces",
         "texto": "Hay una parte del Libro de los Muertos que se recita al entrar en la Sala de la Doble Verdad. El difunto saluda a Osiris, que gobierna el oeste, y dice: «He venido hasta ti, te conozco, conozco tu nombre y conozco los nombres de los cuarenta y dos dioses que viven contigo en esta sala. Te he traído la verdad y he destruido por ti la maldad». Entonces recita, una por una, lo que no hizo: no maltrató a su familia, no puso el mal en lugar de la verdad, no obligó a hacer un trabajo excesivo, no maltrató a los sirvientes, no despreció a los dioses, no quitó los bienes a quien estaba oprimido, no hizo sufrir a nadie. El difunto dice conocer los nombres de esos cuarenta y dos dioses.",
         "porque": "Los egipcios no pedían ser perfectos: pedían haber traído a Maat, es decir, haber vivido sin dañar a la familia, a los que trabajaban para uno ni a los más débiles. La lista habla de cómo tratar a los demás.",
-        "fuente": "vinculo:osiris",
-        "estado": "borrador"
+        "fuente": "balanza:tehutinejt",
+        "estado": "publicado"
       }
     ],
     "pistas_deduccion": [
@@ -8011,6 +8295,10 @@
         ],
         "correcta": 0
       }
+    ],
+    "pistas_historia": [
+      "Su nombre quiere decir verdad y orden.",
+      "Su pluma se pone en un plato de la balanza, frente a un corazón."
     ]
   },
   {
@@ -8330,7 +8618,7 @@
         "titulo": "El puente sobre el mar",
         "texto": "Rama ya sabía dónde estaba Sita: en la isla de Lanka, al otro lado del mar. Lo ayudaba un ejército de monos y osos, pero ninguno de ellos podía marchar sobre las olas. Rama hizo ofrendas al dios del océano y, como no había respuesta, tomó su arco y el agua se agitó. Entonces el rey del océano salió entre las olas, lo saludó con respeto y le explicó que el mar no puede dejar de ser hondo, pero que había alguien capaz de cruzarlo: Nala, un mono hijo del artesano de los dioses. Nala dirigió la obra, los demás lo ayudaron y en cinco días quedó tendido un camino de islas de roca hasta Lanka. El ejército avanzó cantando victoria.",
         "porque": "El mito une un paisaje real, una cadena de bancos entre la India y Sri Lanka, con una obra colectiva. Ni el héroe más poderoso cruza solo: hace falta quien sepa construir y muchos que carguen piedras.",
-        "fuente": "vinculo:vishnu",
+        "fuente": "puente:final",
         "estado": "borrador"
       }
     ],
