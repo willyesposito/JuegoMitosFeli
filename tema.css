@@ -227,3 +227,21 @@ dialog.ventana::backdrop { background: rgba(8, 5, 24, .74); backdrop-filter: blu
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after, ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation-duration: .01ms !important; animation-delay: 0s !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
+
+/* ---------- Tablet y pantallas grandes ----------
+   Todo crece junto (las letras y los espacios van en rem) y la pantalla usa el
+   ancho que hay. Acostada, cada módulo pone la escena de un lado y el texto del
+   otro, igual que en un celular acostado: está en el CSS de cada uno. */
+@media (min-width: 600px) and (min-height: 600px) {
+  html { font-size: clamp(112.5%, 2.3vmin, 137.5%); }
+  .pantalla { max-width: 1400px; }
+  .barra { grid-template-columns: 60px minmax(0, 1fr) minmax(60px, auto); padding-inline: 22px; }
+  .barra-titulo { font-size: 1.7rem; }
+  .moneda { width: 58px; height: 58px; }
+  .moneda .icono-ui { width: 28px; height: 28px; }
+  .boton { min-height: 60px; }
+  .ventana, dialog.ventana, .vacio { max-width: 32rem; }
+  dialog.ventana { width: min(32rem, 100vw - 36px); }
+  .hoja { width: min(100%, 52rem); margin-inline: auto; }
+  .hoja-pie { width: 100%; max-width: 34rem; margin-inline: auto; background: none; }
+}
