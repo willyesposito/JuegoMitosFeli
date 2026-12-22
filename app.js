@@ -202,7 +202,7 @@ async function mostrarEnVitrina(p, desdeDorso = false) {
   detalle.classList.add("con-vitrina");
   if (!p.imagen) return;
   try {
-    const llego = await vitrina.muestra(p, { metal: metalDe(p), arco: cartaArcoiris(p), viva: metalGanado(p), desdeDorso });
+    const llego = await vitrina.muestra(p, { metal: metalDe(p), arco: cartaArcoiris(p), viva: historiaCompleta(p), desdeDorso });
     if (!llego || detalle.dataset.personajeId !== p.id) return;
     detalle.classList.toggle("con-mundo", vitrina.viva);
     if (caraDetalle === "frente") detalle.classList.add("con-carta3d");
