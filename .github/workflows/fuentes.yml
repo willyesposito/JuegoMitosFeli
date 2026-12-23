@@ -11,3 +11,5 @@ jobs:
         run: python3 herramientas/validar_repo.py
       - name: Las frases citadas están en las obras
         run: python3 herramientas/fuentes.py --citas
+      - name: Todos los juegos se pueden resolver
+        run: node herramientas/validar_juegos.js 100

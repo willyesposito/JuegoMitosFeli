@@ -1,0 +1,211 @@
+#!/usr/bin/env node
+/* Comprueba que todos los juegos se puedan resolver. No es parte del juego.
+
+   Uso: node herramientas/validar_juegos.js [vueltas]
+
+   Carga el mismo código que corre en la pantalla, arma cada tablero muchas veces
+   en las tres dificultades y lo resuelve. En los juegos sin azar revisa los datos:
+   que ningún nivel pida algo que no se puede tocar o completar.
+
+   Juego nuevo: cada página .html de la raíz tiene que tener su control en JUEGOS
+   (o estar en SIN_TABLERO). Si falta, este archivo da error. */
+
+const fs = require("fs");
+const path = require("path");
+const vm = require("vm");
+
+const RAIZ = path.join(__dirname, "..");
+const VUELTAS = Number(process.argv[2]) || 300;
+const NIVELES = ["facil", "normal", "dificil"];
+const leer = a => fs.readFileSync(path.join(RAIZ, a), "utf8");
+const datos = a => JSON.parse(leer("data/" + a + ".json"));
+const personajes = (d => Array.isArray(d) ? d : d.personajes)(datos("personajes"));
+const ids = new Set(personajes.map(p => p.id));
+
+let errores = [];
+const pide = (ok, mensaje) => { if (!ok && !errores.includes(mensaje)) errores.push(mensaje); };
+
+/* Corre los archivos de un juego sin pantalla: el navegador es un muñeco que
+   acepta cualquier cosa, y los datos nunca llegan, así que no arranca solo. */
+function cargar(...archivos) {
+  const nada = () => new Proxy(function () {}, {
+    get: (_, k) => k === Symbol.toPrimitive ? () => "" : k === "then" ? undefined : nada(),
+    set: () => true, apply: () => nada(), construct: () => nada()
+  });
+  const contexto = vm.createContext({
+    document: nada(), window: nada(), localStorage: nada(), navigator: nada(), location: nada(), matchMedia: nada(),
+    addEventListener() {}, removeEventListener() {}, setTimeout() {}, clearTimeout() {},
+    fetch: () => new Promise(() => {}), console
+  });
+  for (const a of archivos) vm.runInContext(leer(a), contexto, { filename: a });
+  return codigo => vm.runInContext(codigo, contexto);
+}
+
+/* ---------- El Puente de Rama: cinco días, cada uno se arma al azar ---------- */
+
+function puente() {
+  const j = cargar("nucleo.js", "modulos/puente-dias.js", "modulos/puente.js");
+  j(`var NIVEL; dificultadActual = () => NIVEL; datosPuente = ${JSON.stringify(datos("puente"))};`);
+  for (const nivel of NIVELES) {
+    j(`NIVEL = "${nivel}"`);
+    datos("puente").dias.forEach((d, i) => {
+      const donde = `Puente, día ${i + 1} (${nivel})`;
+      for (let v = 0; v < VUELTAS; v++) {
+        j(`dia = ${i}; piedras = []; escollos = []; base = []; juego = JUEGOS_DEL_PUENTE[hoy().tipo] || null; juego ? juego.armar() : armarEncastre();`);
+        if (d.tipo === "encastre") {
+          pide(j(`!!resolver(libres(), piedras.filter(p => !p.en))`), `${donde}: las piedras no tapan el agua`);
+        } else if (d.tipo === "lanzar") {
+          // cada hueco se alcanza tirando: con la fuerza justa y corrigiendo el viento
+          pide(j(`[...libres()].every(c => [-1, 0, 1].every(viento => {
+            const [x, y] = c.split(",").map(Number), dx = (1 - (x - viento * .9)) / 1.5, dy = (y + 1) / 3.2;
+            lanzar.pull = { dx, dy }; const q = lanzar.destino(); lanzar.pull = null;
+            return dy >= .15 && dy <= 3 && Math.hypot(q.x + viento * .9 - x, q.y - y) < lanzar.CERCA[NIVEL];
+          }))`), `${donde}: hay un hueco al que no se llega tirando`);
+        } else if (d.tipo === "varas") {
+          pide(j(`(() => {
+            const sirve = (desde, suma, n) => suma === hoy().yojanas && (NIVEL === "facil" || n === varas.usar)
+              || varas.varas.slice(desde).some((v, k) => suma + v.largo <= hoy().yojanas && sirve(desde + k + 1, suma + v.largo, n + 1));
+            return sirve(0, 0, 0);
+          })()`), `${donde}: ninguna combinación de varas mide el tramo`);
+        } else if (d.tipo === "ardilla") {
+          pide(j(`(() => {
+            const L = libres();
+            const sigue = c => !L.size || vecinasDe(c, L).some(v => { L.delete(clave(...v)); const bien = sigue(v); L.add(clave(...v)); return bien; });
+            return sigue(ardilla.camino[0]);
+          })()`), `${donde}: la ardilla no puede pasar por todos los huecos`);
+        } else pide(false, `${donde}: el tipo «${d.tipo}» no tiene control`);
+      }
+    });
+  }
+}
+
+/* ---------- El Viaje al Mictlán ---------- */
+
+function mictlan() {
+  const M = cargar("modulos/mictlan-reglas.js")("MICTLAN");
+  const pasosViento = cargar("nucleo.js", "modulos/mictlan.js")("VIENTO.pasos");
+  datos("mictlan").etapas.forEach(etapa => NIVELES.forEach((nivel, n) => {
+    const donde = `Mictlán, ${etapa.id} (${nivel})`;
+    for (let v = 0; v < VUELTAS; v++) {
+      const t = M.sortear(etapa, [0, v % 2, 1][n], pasosViento[n]), e = M.inicio(t);
+      if (etapa.id === "viento") {
+        // desde cualquier reparo en el que se pueda quedar tiene que seguir habiendo camino
+        const k = s => `${s.p}|${s.v}`, S = M.expuestas(t), borde = [e], vistos = new Set([k(e)]);
+        while (borde.length) {
+          const s = borde.pop();
+          if (M.aSalvo(t, s, S)) pide(M.reparos(t, s, pasosViento[n]), `${donde}: hay un reparo sin salida`);
+          for (let m = 0; m < 4; m++) {
+            const q = M.paso(t, s, m);
+            if (q && !q.llego && !vistos.has(k(q.e))) { vistos.add(k(q.e)); borde.push(q.e); }
+          }
+        }
+      } else if (etapa.id === "rio") {
+        const vistos = new Set([String(t.perro)]), borde = [t.perro];
+        while (borde.length) {
+          const [x, y] = borde.pop();
+          for (const [dx, dy] of M.RUMBOS) {
+            const p = [x + dx, y + dy];
+            if (t.pisable(...p) && !vistos.has(String(p))) { vistos.add(String(p)); borde.push(p); }
+          }
+        }
+        pide(vistos.has(String(t.meta)), `${donde}: las piedras cortan el río`);
+      } else pide(M.camino(t, e), `${donde}: no hay camino hasta la llegada`);
+    }
+  }));
+}
+
+/* ---------- La Balanza de Maat ---------- */
+
+function balanza() {
+  datos("balanza").casos.forEach(c => {
+    const donde = `Balanza, ${c.id}`;
+    pide(c.frases.length >= 3, `${donde}: tiene menos de tres frases`);
+    if (c.tipo === "frases") pide(new Set(c.frases.map(f => f.verdad)).size === 2, `${donde}: faltan frases verdaderas o falsas`);
+    // la prueba tiene que caer entera dentro de un trozo que se pueda tocar
+    else if (c.tipo === "pruebas") c.frases.forEach(f => pide(c.vida.some(h => h.split("|").some(t => f.prueba.some(p => t.includes(p)))), `${donde}: la prueba de «${f.dice}» no está en ningún trozo del cuento`));
+    else if (c.tipo === "hermanos") c.frases.forEach(f => pide(f.mentira && f.verdad && f.mentira !== f.verdad, `${donde}: a «${f.tema}» le falta una de las dos versiones`));
+    else pide(false, `${donde}: el tipo «${c.tipo}» no tiene control`);
+  });
+}
+
+/* ---------- Ordená, Cielo, Mapa, Espejo ---------- */
+
+function ordena() {
+  datos("mitos_ordena").forEach(m => {
+    const n = m.escenas.length;
+    pide(m.ordenCorrecto.length === n && m.escenas.every((_, i) => m.ordenCorrecto.includes(i)), `Ordená, ${m.id}: el orden correcto no usa cada escena una vez`);
+    pide(new Set(m.escenas.map(e => e.texto)).size > 1, `Ordená, ${m.id}: no hay nada que ordenar`);
+  });
+}
+
+function cielo() {
+  datos("constelaciones").forEach(c => {
+    const donde = `Cielo, ${c.id}`, E = c.estrellas;
+    pide(!c.estrellaInicio, `${donde}: se traza desde la primera estrella, estrellaInicio tiene que ser 0`);
+    pide(E.every(p => p.every(n => n >= 0 && n <= 100)), `${donde}: hay una estrella fuera del cielo`);
+    pide(E.every((p, i) => E.every((q, k) => i === k || Math.hypot(p[0] - q[0], p[1] - q[1]) >= 2)), `${donde}: hay dos estrellas encimadas`);
+    pide(ids.has(c.personajeId), `${donde}: el personaje no existe`);
+  });
+}
+
+function mapa() {
+  datos("viajes").forEach(v => {
+    const donde = `Mapa, ${v.id}`;
+    pide(v.paradas.length > 0, `${donde}: no tiene paradas`);
+    pide(v.paradas.every(p => p.lon >= -14 && p.lon <= 47 && p.lat >= 15 && p.lat <= 55), `${donde}: hay una parada fuera del mapa`);
+    pide(v.paradas.every(p => p.ubicacionReferencia), `${donde}: falta la pista de una parada (Difícil)`);
+    pide(ids.has(v.personajeAsociado), `${donde}: el personaje no existe`);
+  });
+}
+
+function espejo() {
+  const pares = datos("espejos");
+  pares.forEach(p => pide(ids.has(p.griego) && ids.has(p.nordico || p.egipcio), `Espejo, ${p.id}: un personaje no existe`));
+  pide(new Set(pares.map(p => p.griego + "|" + (p.nordico || p.egipcio))).size === pares.length, "Espejo: hay un par repetido");
+}
+
+/* ---------- La Encrucijada, Las Reliquias, El Oráculo ---------- */
+
+function encrucijada() {
+  datos("encrucijadas").forEach(d => {
+    const donde = `Encrucijada, ${d.id}`;
+    pide(d.respuestas.length > 0 && d.respuestas.every(r => ids.has(r.personaje)), `${donde}: no hay respuesta posible`);
+    pide(["fuerza", "astucia", "magia", "bondad"].every(k => d.errores[k]) && d.pista, `${donde}: falta un texto de error o la pista`);
+  });
+}
+
+function reliquias() {
+  const recorridos = cargar("modulos/reliquias-gestos.js")("Object.keys(RECORRIDOS)");
+  const metas = {
+    ordena: datos("mitos_ordena").map(m => m.id), mapa: datos("viajes").map(v => v.id), cielo: datos("constelaciones").map(c => c.id),
+    balanza: datos("balanza").casos.map(c => c.id), puente: datos("puente").dias.map((_, i) => "dia" + (i + 1)), mictlan: datos("mictlan").etapas.map(e => e.id)
+  };
+  datos("reliquias").forEach(r => {
+    const donde = `Reliquias, ${r.id}`, [tipo, nombre] = r.gesto.split(":"), [modulo, id] = r.condicion.split(":");
+    pide(tipo === "acorde" || ["seguir", "juntas", "ancla"].includes(tipo) && recorridos.includes(nombre), `${donde}: el gesto «${r.gesto}» no existe`);
+    pide(metas[modulo]?.includes(id), `${donde}: pide «${r.condicion}», que no se puede jugar`);
+    pide(ids.has(r.personaje), `${donde}: el personaje no existe`);
+  });
+}
+
+function oraculo() {
+  personajes.forEach(p => (p.preguntas || []).forEach(q => pide(q.opciones[q.correcta] !== undefined, `Oráculo, ${p.id}: una pregunta no tiene respuesta correcta`)));
+  datos("preguntas_lectura").preguntas?.forEach(q => pide(q.opciones[q.correcta] !== undefined, `Colección, ${q.personaje}: una pregunta de lectura no tiene respuesta correcta`));
+}
+
+/* ---------- Ningún juego sin control ---------- */
+
+const JUEGOS = { balanza, cielo, encrucijada, espejo, mapa, mictlan, ordena, oraculo, puente, reliquias };
+const SIN_TABLERO = ["index", "coleccion"];
+
+for (const a of fs.readdirSync(RAIZ).filter(a => a.endsWith(".html"))) {
+  const nombre = a.slice(0, -5);
+  pide(JUEGOS[nombre] || SIN_TABLERO.includes(nombre), `${a}: es un juego sin control. Sumalo a JUEGOS en herramientas/validar_juegos.js`);
+}
+for (const [nombre, control] of Object.entries(JUEGOS)) {
+  const antes = errores.length;
+  try { control(); } catch (e) { pide(false, `${nombre}: el control se rompió (${e.message})`); }
+  console.log(`${errores.length === antes ? "bien " : "MAL  "} ${nombre}`);
+}
+if (errores.length) { console.log("\n" + errores.join("\n")); process.exit(1); }
+console.log("Todos los juegos se pueden resolver.");

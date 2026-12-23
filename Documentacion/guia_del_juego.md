@@ -2,7 +2,7 @@
 
 Cómo funciona Mundo de Mitos hoy: qué desbloquea qué, cuándo hay premio, qué pasa al fallar y qué cambia con la dificultad.
 
-Al día con la versión **3.40.4** (23/12/2026). Describe lo que está publicado. Lo que está en borrador figura aparte, al final.
+Al día con la versión **3.40.5** (23/12/2026). Describe lo que está publicado. Lo que está en borrador figura aparte, al final.
 
 ## 1. El juego en un minuto
 
@@ -167,7 +167,7 @@ El héroe de regalo se abre en el Oráculo **sin adivinar**, es al azar entre lo
 **Si se falla:**
 
 - **Balanza:** no se pierde nada; la frase vuelve más tarde y el juego dice qué releer.
-- **Puente:** días 1 y 5, se mueven las piedras sin límite, y Hanuman corrige una mal puesta una vez por día. Días 2 a 4, se vuelve a tirar, cambiar varas o desandar el camino.
+- **Puente:** días 1 y 5, se mueven las piedras sin límite (un toque en una piedra del agua la saca, y si ya no entra ninguna de las que faltan el juego lo avisa), y Hanuman corrige una mal puesta una vez por día. Días 2 a 4, se vuelve a tirar, cambiar varas o desandar el camino.
 - **Mictlán:** en montañas, serpiente y lagartija se vuelve un paso atrás; en viento y río, al último lugar seguro. "Olfatear" muestra el próximo paso una vez por tablero.
 
 **Dificultad en el Puente:**

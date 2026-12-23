@@ -141,6 +141,20 @@ const MICTLAN = (() => {
     return null;
   }
 
+  // desde cualquier reparo en el que se pueda quedar, tiene que seguir habiendo camino
+  function sinTrampas(n, pasos) {
+    const S = expuestas(n), k = s => `${s.p}|${s.v}`, e = inicio(n), vistos = new Set([k(e)]), borde = [e];
+    while (borde.length) {
+      const s = borde.pop();
+      if (aSalvo(n, s, S) && !reparos(n, s, pasos)) return false;
+      for (let m = 0; m < 4; m++) {
+        const q = paso(n, s, m);
+        if (q && !q.llego && !vistos.has(k(q.e))) { vistos.add(k(q.e)); borde.push(q.e); }
+      }
+    }
+    return true;
+  }
+
   /* ---------- Un camino distinto cada vez ---------- */
 
   const entre = (a, b) => a + Math.floor(Math.random() * (b - a + 1)), cara = () => Math.random() < .5;
@@ -183,7 +197,7 @@ const MICTLAN = (() => {
       for (let i = 0; i < 6;) { const x = entre(1, 3), y = entre(2, 6); if (g[y][x] === ".") { g[y][x] = "#"; i++; } }
       g[7][entre(0, 4)] = "M"; g[1][2] = "P"; g[0][2] = "V";
       const n = armar(g, { tipo: "viento", vivo: true, lado, sopla: 0, aviso: false }), r = reparos(n, inicio(n), pasos);
-      if (r && r.length >= 3 && r.length <= 5) return n;
+      if (r && r.length >= 3 && r.length <= 5 && sinTrampas(n, pasos)) return n;
     }
   }
   // tres brazos de agua y, entre ellos, dos hileras de piedras con un solo paso; el agua empuja para el otro lado

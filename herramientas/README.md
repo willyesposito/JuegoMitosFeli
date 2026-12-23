@@ -62,3 +62,13 @@ python3 herramientas/capas_carta3d.py <carpeta-de-modelos> teseo ares
 Los dos modelos que necesita no están en el repo por su peso. El encabezado
 del script dice de dónde bajarlos. Después de correrlo hay que mirar la carta:
 el recorte es automático y puede dejar afuera un objeto fino.
+
+## `validar_juegos.js`
+
+Arma y resuelve muchas veces cada juego, en las tres dificultades, con el mismo
+código que corre en la pantalla. Se corre antes de mergear (CLAUDE.md §2.9) y
+solo en GitHub en cada PR. Una página `.html` nueva sin control da error.
+
+```
+node herramientas/validar_juegos.js
+```
