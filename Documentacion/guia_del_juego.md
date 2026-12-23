@@ -2,7 +2,7 @@
 
 Cómo funciona Mundo de Mitos hoy: qué desbloquea qué, cuándo hay premio, qué pasa al fallar y qué cambia con la dificultad.
 
-Al día con la versión **3.41.1** (23/12/2026). Describe lo que está publicado. Lo que está en borrador figura aparte, al final.
+Al día con la versión **3.42.0** (23/12/2026). Describe lo que está publicado. Lo que está en borrador figura aparte, al final.
 
 ## 1. El juego en un minuto
 
@@ -196,7 +196,25 @@ El progreso vive en cada aparato: el celular y la tablet no comparten partida sa
 
 ## 7. Cargado pero todavía no publicado
 
-Nada por ahora.
+**La Lira de Orfeo.** Un juego de coordinar los dedos con la mirada. No está en la portada ni guarda nada: se prueba agregando `lira.html?borrador` a la dirección del juego (`?borrador=facil` y `?borrador=dificil` para las otras dificultades).
+
+Son cuatro canciones, cada una de un momento del viaje de Orfeo con los argonautas, y cada una se toca distinto. La melodía cambia cada vez.
+
+- **Los robles:** seguir la luz, de cuerda en cuerda.
+- **La pelea:** tocar dos cuerdas a la vez y sostenerlas.
+- **Los remos:** deslizar el dedo por todas las cuerdas, de un lado al otro.
+- **Las sirenas:** todo mezclado. En Normal y Difícil, además, un dedo sostiene una cuerda mientras la otra mano toca.
+
+| | Fácil | Normal | Difícil |
+|---|---|---|---|
+| Cuerdas | 5 | 6 | 7 |
+| Canciones | más cortas | medianas | más largas |
+| Hay que tocar | en cualquier parte de la cuerda | cerca de la luz | más cerca de la luz |
+| Se ven venir | las dos notas que siguen | la que sigue | ninguna |
+
+No hay reloj ni forma de perder: una cuerda equivocada suena apagada y la canción espera. Con mouse, lo que va junto se toca de a uno. El botón de empezar de cero vuelve al principio de la canción.
+
+Falta decidir antes de publicarlo: si se abre desde el principio o al conseguir la carta de Orfeo, y qué premio da.
 
 ## 8. Cosas para revisar
 

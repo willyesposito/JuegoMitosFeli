@@ -1,0 +1,81 @@
+{
+  "estado": "borrador",
+  "partes": [
+    {
+      "id": "robles",
+      "nombre": "Los robles",
+      "antes": "Dicen que Orfeo, el hijo de Calíope, encantaba con sus canciones a las piedras de las montañas y a los ríos. En Pieria había robles salvajes. Esta es la canción que tocó para ellos.",
+      "como": "Tocá cada cuerda donde está la luz.",
+      "estrofas": [
+        "Los robles de Pieria escuchan la lira.",
+        "Los robles bajan detrás de la música.",
+        "Ya están cerca de la costa. Los árboles se ponen en fila."
+      ],
+      "final": {
+        "titulo": "El bosque que siguió a la música",
+        "texto": [
+          "Los robles bajaron desde Pieria detrás de la lira y llegaron a Zone, en la costa de Tracia. Ahí se quedaron, bien juntos y en filas ordenadas. El poeta Apolonio de Rodas cuenta que, mucho después, los árboles seguían en ese lugar como recuerdo de aquella música mágica.",
+          "Un día, Jasón necesitó compañeros para un viaje enorme. Quirón le aconsejó llevar a Orfeo, y Jasón lo recibió en el grupo. Cuando Apolonio hace la lista de los héroes, el primero que nombra es Orfeo."
+        ],
+        "porque": "Unos árboles salvajes en filas ordenadas llaman la atención. El relato les da una explicación: no crecieron así, llegaron así, caminando detrás de una canción."
+      }
+    },
+    {
+      "id": "pelea",
+      "nombre": "La pelea",
+      "antes": "Al día siguiente empezaba el viaje, y los héroes comían en la playa. Idas vio a Jasón preocupado y se burló de él. Dijo que su lanza lo ayudaba más que Zeus. El adivino Idmón lo retó, e Idas lo amenazó. Entonces Orfeo levantó la lira.",
+      "como": "Tocá las dos luces a la vez y sostenelas hasta que se llenen los aros.",
+      "estrofas": [
+        "Orfeo canta cómo se separaron la tierra, el cielo y el mar.",
+        "Ahora canta las estrellas, la luna y los caminos del sol.",
+        "Ahora canta cómo se levantaron las montañas y nacieron los ríos."
+      ],
+      "final": {
+        "titulo": "Lo que quedó después de la canción",
+        "texto": [
+          "Los compañeros y Jasón frenaron la pelea, y Orfeo cantó el comienzo del mundo. La tierra, el cielo y el mar estaban mezclados, y se separaron después de una pelea terrible. Desde entonces, las estrellas, la luna y el sol tienen su lugar en el cielo.",
+          "Cuando la lira se calló, todos siguieron inclinados hacia Orfeo, en silencio, como si la música todavía sonara. Un rato después le ofrecieron vino a Zeus y se fueron a dormir."
+        ],
+        "porque": "Orfeo no dijo quién tenía razón. Cantó una pelea mucho más grande, que terminó con cada cosa en su lugar. Es una forma de leer la escena: mientras escuchaban, los que discutían quedaron del mismo lado, el de los que escuchan."
+      }
+    },
+    {
+      "id": "remos",
+      "nombre": "Los remos",
+      "antes": "Al amanecer, el Argo pidió salir. Los héroes se sentaron a remar, cada uno en su banco. Jasón lloraba y no quería mirar la tierra que dejaba. Orfeo tocó para marcar el ritmo de los remos.",
+      "como": "Deslizá el dedo por todas las cuerdas, siguiendo la luz.",
+      "estrofas": [
+        "Los remos golpean el mar al ritmo de la lira.",
+        "El agua se llena de espuma, y la estela del Argo brilla blanca.",
+        "Con la vela abierta, los peces, grandes y chicos, siguen al barco entre saltos."
+      ],
+      "final": {
+        "titulo": "Los peces detrás del barco",
+        "texto": [
+          "El Argo salió del puerto con todos los remos al compás. Después los héroes abrieron la vela, y Orfeo le cantó a Ártemis, la que protege los barcos.",
+          "Los peces vinieron a toda velocidad por el mar profundo, los grandes mezclados con los chicos. Siguieron al Argo entre saltos, igual que las ovejas siguen al pastor cuando vuelve tocando la flauta."
+        ],
+        "porque": "Apolonio compara a los que reman con jóvenes que bailan alrededor de un altar: todos pisan el suelo juntos porque escuchan la misma lira. En el Argo la música hace lo mismo. Convierte la fuerza de muchos en un solo movimiento."
+      }
+    },
+    {
+      "id": "sirenas",
+      "nombre": "Las sirenas",
+      "antes": "El Argo llegó cerca de Antemoesa, la isla de las sirenas. Eran en parte pájaros y en parte muchachas. A muchos viajeros su canto les había quitado la vuelta a casa. Los héroes ya iban a tirar las sogas para bajar cuando Orfeo preparó la lira.",
+      "como": "Esta canción lo mezcla todo. Mirá la luz: te dice cómo tocar.",
+      "estrofas": [
+        "Las sirenas cantan. Que se escuche la lira.",
+        "La lira empieza a tapar las voces.",
+        "El viento del oeste empuja al Argo."
+      ],
+      "final": {
+        "titulo": "Más fuerte que las sirenas",
+        "texto": [
+          "Orfeo tocó una melodía rápida para llenar los oídos de sus compañeros, y la lira les ganó a las voces. El viento del oeste y las olas se llevaron el barco, mientras las sirenas seguían cantando.",
+          "Uno solo no resistió. Butes saltó al mar y nadó hacia la playa. Afrodita tuvo pena de él: lo sacó del agua antes de que llegara y lo llevó a vivir a otro lugar, en lo alto de Lilibeo."
+        ],
+        "porque": "Orfeo no hizo callar a las sirenas: ellas nunca pararon de cantar. Lo que cambió fue lo que escuchaban los héroes. A una música que los llamaba, Orfeo le puso otra encima."
+      }
+    }
+  ]
+}

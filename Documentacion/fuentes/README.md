@@ -24,7 +24,7 @@ Anotar la huella sin haber revisado anula el control.
 
 ## Claves
 
-`ficha:<personaje>` (datos de la carta, pistas y preguntas), `cap:<personaje>|<capítulo>` (versión corta, difícil y pregunta de lectura), y una por cada pieza de los juegos (`ordena:`, `reliquia:`, `encrucijada:`, `viaje:`, `constelacion:`, `espejo:`, `balanza:`, `puente:`, `mictlan:`, `superporque:`, `galeria:`).
+`ficha:<personaje>` (datos de la carta, pistas y preguntas), `cap:<personaje>|<capítulo>` (versión corta, difícil y pregunta de lectura), y una por cada pieza de los juegos (`ordena:`, `reliquia:`, `encrucijada:`, `viaje:`, `constelacion:`, `espejo:`, `balanza:`, `puente:`, `mictlan:`, `lira:`, `superporque:`, `galeria:`).
 
 ## Entrada
 
