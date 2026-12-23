@@ -2,7 +2,7 @@
 
 Cómo funciona Mundo de Mitos hoy: qué desbloquea qué, cuándo hay premio, qué pasa al fallar y qué cambia con la dificultad.
 
-Al día con la versión **3.40.6** (23/12/2026). Describe lo que está publicado. Lo que está en borrador figura aparte, al final.
+Al día con la versión **3.41.0** (23/12/2026). Describe lo que está publicado. Lo que está en borrador figura aparte, al final.
 
 ## 1. El juego en un minuto
 
@@ -58,6 +58,8 @@ Cambia cuánto exige cada juego, no a qué se puede acceder.
 ### Qué trae un sobre
 
 2 cartas de bronce, 2 hilos de plata y 1 hilo de oro. No hay repetidas. Si un metal se acabó, su lugar lo ocupa otro.
+
+El número de héroes descubiertos, en la portada y arriba en el Oráculo, es un botón que lleva a Héroes y Dioses.
 
 **Cuánto hay para usar** se ve arriba en todas las pantallas: los sobres sin abrir y los hilos que se pueden responder en ese momento. Al tocarlo se va al Oráculo. No cuenta los hilos enredados, ni el último de un tapiz si todavía faltan los anteriores, ni las cartas de bronce que esperan en la mesa. Desaparece cuando ya no queda nada por conseguir.
 
