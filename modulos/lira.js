@@ -11,12 +11,15 @@ let datosLira = null, parte = null, estrofas = [], estrofa = 0, canto = null, so
 const terminadas = new Set();
 const NIVEL = () => dificultadActual();
 const QUIETO = matchMedia("(prefers-reduced-motion: reduce)").matches;
+// en la compu, una mano sostiene con el teclado (cada cuerda tiene su número) y la otra toca con el mouse
+const COMPU = matchMedia("(pointer: fine)").matches;
+const conTecla = l => COMPU && l.forma === "sosten" && (l.ancla || l.cuerda === canto.paso.cuerdas[0]);
 const COMO = {
   toca: () => "Tocá la luz",
-  juntas: c => c.unDedo ? "Mantené apretada cada luz" : "Las dos a la vez, y sostené",
+  juntas: c => COMPU ? `Mantené la tecla ${c.paso.cuerdas[0] + 1} y apretá la dorada con el mouse` : c.unDedo ? "Mantené apretada cada luz" : "Las dos a la vez, y sostené",
   remo: c => c.paso.derecha ? "Deslizá hacia la derecha" : "Deslizá hacia la izquierda",
-  abre: c => c.unDedo ? "Deslizá del medio hacia cada lado" : "Dos dedos, del medio hacia afuera",
-  ancla: c => c.unDedo ? "Tocá la azul y después las doradas" : "Sostené la azul y tocá las doradas",
+  abre: c => COMPU || c.unDedo ? "Deslizá del medio hacia cada lado" : "Dos dedos, del medio hacia afuera",
+  ancla: c => COMPU ? `Mantené la tecla ${c.paso.cuerda + 1} y tocá las doradas con el mouse` : c.unDedo ? "Tocá la azul y después las doradas" : "Sostené la azul y tocá las doradas",
 };
 
 /* ---------- El sonido: una cuerda pulsada, sin archivos ---------- */
@@ -109,7 +112,7 @@ function dibujar(dt) {
   if (canto && luces.length) canto.anuncios().forEach((a, i) => { pinta(DORADA.brillo, xDe(a.cuerda), yDe(a.alto), R * 1.1, .34 - i * .12); aro(xDe(a.cuerda), yDe(a.alto), R * .5, `rgba(255,224,150,${.4 - i * .14})`, 1.5); });
   if (luces[0]?.forma === "sosten" && luces.length === 2 && !luces[0].ancla) { p.strokeStyle = "rgba(255,224,150,.4)"; p.lineWidth = 2; p.setLineDash([3, 9]); p.beginPath(); p.moveTo(xDe(luces[0].cuerda), yDe(luces[0].alto)); p.lineTo(xDe(luces[1].cuerda), yDe(luces[1].alto)); p.stroke(); p.setLineDash([]); }
   for (const l of luces) {
-    const T = l.ancla ? AZUL : DORADA, x = xDe(l.cuerda), y = yDe(l.alto), a = l.espera ? .3 : 1;
+    const tecla = conTecla(l), T = l.ancla || tecla ? AZUL : DORADA, x = xDe(l.cuerda), y = yDe(l.alto), a = l.espera ? .3 : 1;
     if (l.forma === "pasa") {
       pinta(T.brillo, x, y, l.primera ? R * 2.3 * late : R * 1.2, l.primera ? 1 : Math.max(.35, .8 - l.orden * .1));
       if (l.primera) aro(x, y, R * .82 * late, `rgba(${T.linea},.95)`, 2.5);
@@ -118,6 +121,7 @@ function dibujar(dt) {
     }
     pinta(T.brillo, x, y, R * 2.4 * late, a); aro(x, y, R * .82 * (l.forma === "toca" ? late : 1), `rgba(${T.linea},${.9 * a})`, 2.5);
     if (l.forma === "sosten") { aro(x, y, R * 1.12, `rgba(${T.linea},${.3 * a})`, 6); if (l.lleno) aro(x, y, R * 1.12, `rgba(255,255,255,.95)`, 6, 0, l.lleno); }
+    if (tecla) { p.globalCompositeOperation = "source-over"; p.fillStyle = "rgba(11,7,32,.82)"; p.beginPath(); p.arc(x, y, R * .72, 0, 7); p.fill(); p.fillStyle = "#fff"; p.font = `800 ${R}px "Alegreya Sans", sans-serif`; p.textAlign = "center"; p.textBaseline = "middle"; p.fillText(l.cuerda + 1, x, y + 1); p.globalCompositeOperation = "lighter"; }
   }
   chispas = chispas.filter(c => (c.t += dt) < c.vida);
   for (const c of chispas) { const k = c.t / c.vida; if (c.aro) { aro(c.x, c.y, c.aro * (.4 + k * 1.5), `rgba(255,232,170,${.8 * (1 - k)})`, 3 * (1 - k) + .5); continue; } pinta(c.color, c.x + c.vx * c.t, c.y + c.vy * c.t + 160 * c.t * c.t, c.r * (1 - k * .6), 1 - k); }
@@ -145,7 +149,7 @@ function tocarCon(e, cuerda, alto, primera) {
     sonadas.push({ cuerda, ligada: l.forma === "pasa" });
   } else if (primera) {
     mover(cuerda, true); pulsar(cuerda, .5, true);
-    if (quien === "falta") $l("como").textContent = "Primero apoyá un dedo en la azul y no lo sueltes";
+    if (quien === "falta") $l("como").textContent = COMPU ? `Primero mantené apretada la tecla ${canto.paso.cuerda + 1}` : "Primero apoyá un dedo en la azul y no lo sueltes";
   }
   if (canto.i !== antes) avanzo();
 }
@@ -165,6 +169,15 @@ lienzo.addEventListener("pointermove", e => {
 });
 for (const x of ["pointerup", "pointercancel", "lostpointercapture"]) lienzo.addEventListener(x, e => { dedos.delete(e.pointerId); canto?.sube(e.pointerId); });
 lienzo.addEventListener("contextmenu", e => e.preventDefault());
+
+// las teclas solo sostienen: la melodía se toca apuntando
+addEventListener("keydown", e => {
+  const cuerda = Number(e.key) - 1; if (!COMPU || e.repeat || e.ctrlKey || e.metaKey || e.altKey || !enJuego() || !(cuerda >= 0 && cuerda < cuantas())) return;
+  const l = canto.luces().find(l => l.forma === "sosten" && l.cuerda === cuerda);
+  if (l) tocarCon({ pointerId: "tecla" + cuerda }, cuerda, l.alto, true); else { mover(cuerda, true); pulsar(cuerda, .5, true); }
+});
+addEventListener("keyup", e => canto?.sube("tecla" + (Number(e.key) - 1)));
+addEventListener("blur", () => { if (canto) for (let c = 0; c < 7; c++) canto.sube("tecla" + c); });
 
 /* ---------- La canción ---------- */
 
@@ -189,7 +202,7 @@ function presentar(p) {
   turno++; parte = p; canto = null; estrofa = 0; dedos.clear(); cantarSirenas(false); cerrarHoja($l("hoja")); document.body.classList.remove("tocando");
   $l("guia").textContent = ""; $l("verso").classList.add("oculto"); $l("pie").classList.add("oculto"); $l("catalogo").classList.remove("oculto"); verCatalogo();
   const c = $l("placa"); c.className = "lira-placa placa";
-  c.innerHTML = `<h2>${p.nombre}</h2><p class="relato">${p.antes}</p><p class="lira-modo">${p.como}</p><button class="boton boton--oro" type="button">Tocar la lira</button>`;
+  c.innerHTML = `<h2>${p.nombre}</h2><p class="relato">${p.antes}</p><p class="lira-modo">${p.como}${COMPU && ["pelea", "sirenas"].includes(p.id) ? " La azul se sostiene con su número en el teclado, y las doradas van con el mouse." : ""}</p><button class="boton boton--oro" type="button">Tocar la lira</button>`;
   c.querySelector("button").addEventListener("click", tocar); c.scrollTop = 0;
   escena?.lugar(p.id); escena?.avance(0);
 }
@@ -203,8 +216,8 @@ function tocar() {
 
 async function empezarEstrofa() {
   const mio = ++turno; dedos.clear();
-  // con mouse, o si la pantalla lee un solo toque, lo que va junto se toca de a uno
-  canto = new Canto(estrofas[estrofa], NIVEL(), matchMedia("(pointer: fine)").matches || navigator.maxTouchPoints < 2);
+  // si la pantalla lee un solo toque, lo que va junto se toca de a uno
+  canto = new Canto(estrofas[estrofa], NIVEL(), !COMPU && navigator.maxTouchPoints < 2);
   $l("guia").textContent = parte.estrofas[estrofa]; mostrarPie(); medir();
   const v = $l("verso"); v.textContent = parte.estrofas[estrofa]; v.classList.remove("oculto");
   await pausaConToque(2600); if (mio !== turno) return;

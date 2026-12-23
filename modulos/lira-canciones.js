@@ -10,8 +10,8 @@
      remo      deslizar un dedo por todas las cuerdas, de un lado al otro
      abre      dos dedos que salen del medio, cada uno hacia su lado
      ancla     una mano sostiene una cuerda y la otra toca la melodía
-   Nada vence ni se pierde: la canción espera. Con `unDedo` (mouse o pantalla de un
-   solo toque) las cuerdas que van juntas se tocan de a una. */
+   Nada vence ni se pierde: la canción espera. Con `unDedo` (pantalla de un solo
+   toque) las cuerdas que van juntas se tocan de a una. */
 
 const LIRA = {
   // `largo`: cuánto dura cada estrofa · `sosten`: segundos · `punteria`: qué tan cerca de la luz, en partes del alto (1: en cualquier lado)
