@@ -246,7 +246,7 @@
       "id": "reliquia_piel",
       "titulo": "La única herramienta que servía",
       "texto": "Hércules ya había vencido al león de Nemea y tenía un problema que nadie había previsto. Quería llevarse la piel, y la piel no se podía cortar. Probó con el cuchillo de hierro. Probó con piedras afiladas. Nada le hacía ni un rasguño, y era lógico: por eso el león había sido invencible.\n\nEntonces algún dios, cuenta él mismo, le puso la idea en la cabeza. ¿Qué cosa en el mundo era tan dura como esa piel? Miró las patas del león. Las garras.\n\nCon ellas cortó lo que ningún metal había podido cortar, y se la puso encima. Cuando volvió con el león vencido, el rey Euristeo se asustó tanto que mandó hacer una vasija enorme de bronce para esconderse adentro, y desde ese día le mandó los trabajos por mensajero.",
-      "porque": "Todos recuerdan a Hércules por la fuerza, y el primer trabajo termina con una idea. La solución estaba adentro del problema. La piel es una de sus señas más conocidas: los artistas griegos lo mostraban con ella, y así contaban quién era sin escribir su nombre.",
+      "porque": "Todos recuerdan a Hércules por la fuerza, y el primer trabajo termina con una idea. La solución estaba adentro del problema. Esa piel es una de las señas más conocidas de Hércules: los artistas griegos lo mostraban con ella, y así contaban quién era sin escribir su nombre.",
       "fuente": "reliquia:piel_leon",
       "estado": "publicado"
     }
@@ -317,7 +317,7 @@
     "capitulo": {
       "id": "reliquia_nudo",
       "titulo": "Un nudo para cuidar",
-      "texto": "El nudo de Isis se llama tyet. Es un lazo, como el de una faja atada con un moño largo adelante. Se parece al anj, el signo de la vida, que también es una especie de faja.\n\nLos egipcios lo tallaban en piedra roja, y lo ponían en el cuello de quien empezaba el viaje al otro mundo. Había un conjuro para eso en el Libro de los Muertos. Con él se buscaba que el poder de Isis cuidara ese cuerpo y lo protegiera de todo mal.\n\nEra lo que Isis había hecho con Osiris: buscarlo, juntarlo y no dejarlo solo.",
+      "texto": "El nudo de Isis se llama tyet. Es un lazo, como el de una faja atada con un moño largo adelante. Se parece al anj, el signo de la vida.\n\nLos egipcios lo tallaban en piedra roja, y lo ponían en el cuello de quien empezaba el viaje al otro mundo. Había un conjuro para eso en el Libro de los Muertos. Con él se buscaba que el poder de Isis cuidara ese cuerpo y lo protegiera de todo mal.\n\nEra lo que Isis había hecho con Osiris: buscarlo, juntarlo y no dejarlo solo.",
       "porque": "Un nudo une dos cosas que estaban sueltas, y eso es lo que hace Isis en casi todos sus mitos: junta, ata, repara. No necesita una espada. Su símbolo es algo que cualquiera sabe hacer con una tira de tela.",
       "fuente": "reliquia:nudo_isis",
       "estado": "publicado"
@@ -461,7 +461,7 @@
     "capitulo": {
       "id": "reliquia_piedra",
       "titulo": "Un corazón para el camino",
-      "texto": "El viaje hasta la casa de Mictlantecuhtli era largo, y nadie salía con las manos vacías. A cada persona que partía le ponían en la boca una piedra. Decían que esa piedra iba a ser su corazón.\n\nLa de los reyes y los nobles era de jade, una piedra verde muy valiosa. La de los demás era una piedra de poco valor. Pero todos llevaban una.\n\nNi siquiera los dioses se quedaban sin la suya. Se contaba que, cuando los dioses antiguos se fueron, sus servidores envolvieron sus mantos en un palo y pusieron adentro una piedrita verde, para que tuviera corazón.",
+      "texto": "El viaje hasta la casa de Mictlantecuhtli era largo, y nadie salía con las manos vacías. A cada persona que partía le ponían en la boca una piedra. Decían que esa piedra iba a ser su corazón.\n\nLa de los reyes y los nobles era de jade, una piedra verde muy valiosa. La de los demás era una piedra verde más sencilla, o un pedazo de obsidiana. Pero todos llevaban una.\n\nNi siquiera los dioses se quedaban sin la suya. Se contaba que, cuando los dioses antiguos se fueron, sus servidores envolvieron sus mantos en un palo y pusieron adentro una piedrita verde, para que tuviera corazón.",
       "porque": "El jade era tan apreciado que solo podían usarlo las personas de alto rango. Su verde hace pensar en el agua y en el maíz que brota: en lo que está vivo. Una piedra no se gasta ni se enferma, así que era un buen corazón para un viaje tan largo.",
       "fuente": "reliquia:piedra_verde",
       "estado": "publicado"

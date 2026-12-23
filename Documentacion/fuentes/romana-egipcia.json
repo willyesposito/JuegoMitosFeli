@@ -1489,7 +1489,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "d20e4e0e85dfc158"
+  "huella": "dfc77f25afd05efa"
  },
  "cap:osiris|espejo_dioniso": {
   "estado": "verificado",
@@ -1614,6 +1614,24 @@
     "url": "https://www.gutenberg.org/cache/epub/79588/pg79588.txt",
     "cita": "The sistrum, or timbrel, used at the feasts of Isis",
     "respalda": "el sistro de Isis"
+   },
+   {
+    "obra": "Heródoto 2.59",
+    "url": "https://www.gutenberg.org/cache/epub/2707/pg2707.txt",
+    "cita": "now Isis is in the tongue of the Hellenes Demeter",
+    "respalda": "los griegos la igualaban con Deméter"
+   },
+   {
+    "obra": "Budge, Legends of the Gods",
+    "url": "https://www.gutenberg.org/cache/epub/9411/pg9411.txt",
+    "cita": "came forth the Seven Scorpions which were to accompany me",
+    "respalda": "la escoltaron siete escorpiones"
+   },
+   {
+    "obra": "Plutarco, Isis y Osiris",
+    "url": "https://www.gutenberg.org/cache/epub/79588/pg79588.txt",
+    "cita": "she went to look for them again in a certain barge made of papyrus",
+    "respalda": "la barca de papiro"
    }
   ],
   "sin_confirmar": [],
@@ -1937,11 +1955,11 @@
     "obra": "Petrie, Egyptian Decorative Art",
     "url": "https://www.gutenberg.org/cache/epub/70049/pg70049.txt",
     "cita": "the _ankh_, a girdle, or symbol of life; the _thet_, another form of girdle, with longer bow-tie in front, which, as always identified with Isis, may have been a primitive feminine girdle",
-    "respalda": "nombre thet/tyet, moño largo, parecido con el anj, origen incierto"
+    "respalda": "nombre thet/tyet, moño largo adelante, parecido con el anj, origen incierto"
    }
   ],
   "sin_confirmar": [],
-  "huella": "c51415476be9453e"
+  "huella": "3885946e813bcf82"
  },
  "ficha:horus": {
   "estado": "verificado",
@@ -1999,6 +2017,12 @@
     "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Horus",
     "cita": "To all forms of Horus the falcon was sacred",
     "respalda": "el halcón de Horus"
+   },
+   {
+    "obra": "Plutarco, Isis y Osiris",
+    "url": "https://www.gutenberg.org/cache/epub/79588/pg79588.txt",
+    "cita": "what animal he esteemed most useful to such as would go to battle. Horus told him, a horse",
+    "respalda": "eligió el caballo antes que el león"
    }
   ],
   "sin_confirmar": [],
@@ -2989,7 +3013,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "3d76e09c7b22b758"
+  "huella": "8b9cad99af39fe5e"
  },
  "cap:bastet|base": {
   "estado": "verificado",
@@ -3062,7 +3086,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "311abd09fbee134d"
+  "huella": "8bb0f3f16c1a7405"
  },
  "cap:bastet|gatos_sagrados": {
   "estado": "verificado",
@@ -3924,6 +3948,18 @@
     "url": "https://www.gutenberg.org/cache/epub/7145/pg7145.txt",
     "cita": "who live with thee in the Hall of Maati",
     "respalda": "Sala de la Doble Verdad"
+   },
+   {
+    "obra": "Budge, The Book of the Dead",
+    "url": "https://www.gutenberg.org/cache/epub/7145/pg7145.txt",
+    "cita": "Since the heart was considered to be the seat of all will, emotion, feeling, reason and intelligence",
+    "respalda": "el corazón como sede de la voluntad, los sentimientos y la inteligencia"
+   },
+   {
+    "obra": "Budge, The Book of the Dead",
+    "url": "https://www.gutenberg.org/cache/epub/7145/pg7145.txt",
+    "cita": "in the other is the feather, symbolic of truth and righteousness",
+    "respalda": "la pluma es la verdad"
    }
   ],
   "sin_confirmar": [],

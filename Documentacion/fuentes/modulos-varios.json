@@ -677,7 +677,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "ac3ce9dfef2642b7"
+  "huella": "0de0cd208b04aa43"
  },
  "reliquia:ojo_horus": {
   "estado": "verificado",
@@ -813,7 +813,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "e0319b1bb527cafa"
+  "huella": "4067136e898c0c81"
  },
  "reliquia:anillo_rama": {
   "estado": "verificado",
@@ -1093,7 +1093,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "b5cce2d8cca0ea2c"
+  "huella": "97ebef1b6c5c5ef1"
  },
  "encrucijada:camino_bandidos": {
   "estado": "verificado",
@@ -1324,6 +1324,12 @@
     "url": "https://www.gutenberg.org/cache/epub/56168/pg56168.txt",
     "cita": "Thór fishing the serpent (Midgardsorm); the everlasting fight between Högni and Hédin",
     "respalda": "el escudo muestra a Thor pescando la serpiente"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca 2.5.11",
+    "url": "https://www.theoi.com/Text/Apollodorus2.html",
+    "cita": "when Atlas had received three apples from the Hesperides",
+    "respalda": "las tres manzanas"
    }
   ],
   "sin_confirmar": [],
@@ -1509,6 +1515,24 @@
     "url": "https://www.theoi.com/Text/Apollodorus2.html",
     "cita": "but when he would have brought up Pirithous, the earth quaked and he let go.",
     "respalda": "la tierra tiembla y suelta a Pirítoo"
+   },
+   {
+    "obra": "Apolodoro, Epítome 1.23",
+    "url": "https://www.theoi.com/Text/ApollodorusE.html",
+    "cita": "Having made a compact with Pirithous that they would marry daughters of Zeus",
+    "respalda": "promesa de Teseo y Pirítoo de casarse con hijas de Zeus"
+   },
+   {
+    "obra": "Apolodoro, Epítome 1.23",
+    "url": "https://www.theoi.com/Text/ApollodorusE.html",
+    "cita": "in the endeavor to win Persephone as a bride for Pirithous he went down to Hades",
+    "respalda": "Pirítoo elige a Perséfone y bajan"
+   },
+   {
+    "obra": "Homero, Odisea 18 (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/1727/pg1727.txt",
+    "cita": "they usually bring oxen and sheep to feast the friends of the lady, and they make her magnificent presents",
+    "respalda": "el discurso de Penélope sobre los regalos y la comida"
    }
   ],
   "sin_confirmar": [],
@@ -1763,7 +1787,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "9bb64058a04289c5"
+  "huella": "748ab6bc10e8480f"
  },
  "viaje:teseo": {
   "estado": "verificado",
@@ -1846,10 +1870,16 @@
     "url": "https://www.gutenberg.org/cache/epub/39250/pg39250.txt",
     "cita": "took his bride to Seriphus. There, hearing that Polydectes had dared to ill treat his mother because she still refused to accede to his wishes and become his wife, he changed the importunate king into a rock by showing him his Medusa trophy, gave the kingdom",
     "respalda": "regreso y liberación de su madre"
+   },
+   {
+    "obra": "Encyclopaedia Britannica 1911, Mycenae",
+    "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Mycenae",
+    "cita": "It was within this circle that Dr H. Schliemann found the five graves",
+    "respalda": "arqueólogos excavaron Micenas"
    }
   ],
   "sin_confirmar": [],
-  "huella": "e2007738e6dc50e9"
+  "huella": "ce661518b6ae2518"
  },
  "viaje:eneas": {
   "estado": "verificado",
@@ -2070,7 +2100,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "37f9c77905b34f32"
+  "huella": "3573ce99429c5ca8"
  },
  "viaje:atlas": {
   "estado": "verificado",
@@ -2728,7 +2758,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "cdf69c34f1145af6"
+  "huella": "414bef98bd9f6845"
  },
  "espejo:invencible": {
   "estado": "verificado",

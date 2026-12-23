@@ -165,7 +165,7 @@
         "x": 60,
         "y": 25,
         "contexto": "Acá, en el norte, dominó a las yeguas de Diomedes, unos caballos feroces acostumbrados a comer carne.",
-        "ubicacionReferencia": "Tracia, al noreste de Grecia, en la actual frontera entre Grecia, Bulgaria y Turquía.",
+        "ubicacionReferencia": "Tracia, al noreste de Grecia.",
         "lat": 40.94,
         "lon": 24.97
       },
@@ -302,7 +302,7 @@
         "x": 51,
         "y": 57,
         "contexto": "Acá, ya en el continente, Perseo fundó su propia ciudad.",
-        "ubicacionReferencia": "Micenas, en la Argólide, en el Peloponeso; una ciudad real cuyas ruinas todavía se visitan.",
+        "ubicacionReferencia": "Micenas, en la Argólide, en el Peloponeso; una ciudad real, cuyos restos desenterraron los arqueólogos.",
         "lat": 37.73,
         "lon": 22.76
       }
@@ -537,7 +537,7 @@
         "lon": 44.52
       }
     ],
-    "porque": "La historia de Prometeo une el punto más alto de Grecia, el Olimpo, con el borde más lejano del este, el Cáucaso: los dos extremos del mundo que los griegos podían imaginar hacia arriba y hacia afuera.",
+    "porque": "La historia de Prometeo une el monte Olimpo, la casa de los dioses, con un borde lejano del este, el Cáucaso: dos extremos del mundo que los griegos podían imaginar, uno hacia arriba y otro hacia afuera.",
     "estado": "publicado"
   },
   {

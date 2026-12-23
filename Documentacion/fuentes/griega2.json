@@ -632,7 +632,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "e38efec5b11d8393"
+  "huella": "e3ad839e53116f52"
  },
  "ficha:hades": {
   "estado": "verificado",
@@ -1529,7 +1529,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "aa9e5b75b01ab150"
+  "huella": "ef7667391a21eba0"
  },
  "cap:hestia|base": {
   "estado": "verificado",
@@ -1751,6 +1751,12 @@
     "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
     "cita": "And Theia was subject in love to Hyperion and bare great Helius (Sun)",
     "respalda": "el sol de los relatos viejos es Helios"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "Selene-Artemis, and in order fully to comprehend the worship of this divinity, we must consider her under each aspect. A",
+    "respalda": "con el tiempo a Artemisa se la unió con la luna (Selene-Artemisa)"
    }
   ],
   "sin_confirmar": [],
@@ -2317,7 +2323,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "3c3defc0d678e489"
+  "huella": "13b55f953d88d7a5"
  },
  "cap:afrodita|base": {
   "estado": "verificado",
@@ -2378,7 +2384,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "cdc205575596674a"
+  "huella": "35d01ee20d0e0e57"
  },
  "cap:afrodita|manzana_dorada": {
   "estado": "verificado",

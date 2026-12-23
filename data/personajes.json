@@ -120,7 +120,7 @@
       "Fuerza sobrehumana",
       "Resistencia infinita"
     ],
-    "historia": "Hércules fue el héroe griego más famoso, y le encargaron doce trabajos que parecían imposibles. Venció a la Hidra, una serpiente de muchas cabezas que se volvía más difícil con cada intento. Capturó al enorme león de Nemea, cuya piel nada podía atravesar. Y limpió en un solo día los establos de Augías desviando un río entero para que el agua hiciera el trabajo. Uno por uno, completó los doce desafíos que nadie creía posibles.",
+    "historia": "Hércules fue el héroe griego más famoso, y le encargaron doce trabajos que parecían imposibles. Venció a la Hidra, una serpiente de muchas cabezas que se volvía más difícil con cada intento. También venció al enorme león de Nemea, cuya piel nada podía atravesar. Y limpió en un solo día los establos de Augías desviando un río entero para que el agua hiciera el trabajo. Uno por uno, completó los doce desafíos que nadie creía posibles.",
     "porque": "Cada trabajo era «imposible» y Hércules siempre encontró la manera: a veces con fuerza, a veces con ingenio. El mito enseña a perseverar cuando la tarea parece más grande que uno.",
     "atributos": {
       "fuerza": 10,
@@ -138,7 +138,7 @@
       {
         "id": "base",
         "titulo": "El héroe de los doce trabajos",
-        "texto": "Hércules fue el héroe griego más famoso, y le encargaron doce trabajos que parecían imposibles. Venció a la Hidra, una serpiente de muchas cabezas que se volvía más difícil con cada intento. Capturó al enorme león de Nemea, cuya piel nada podía atravesar. Y limpió en un solo día los establos de Augías desviando un río entero para que el agua hiciera el trabajo. Uno por uno, completó los doce desafíos que nadie creía posibles.",
+        "texto": "Hércules fue el héroe griego más famoso, y le encargaron doce trabajos que parecían imposibles. Venció a la Hidra, una serpiente de muchas cabezas que se volvía más difícil con cada intento. También venció al enorme león de Nemea, cuya piel nada podía atravesar. Y limpió en un solo día los establos de Augías desviando un río entero para que el agua hiciera el trabajo. Uno por uno, completó los doce desafíos que nadie creía posibles.",
         "porque": "Cada trabajo era «imposible» y Hércules siempre encontró la manera: a veces con fuerza, a veces con ingenio. El mito enseña a perseverar cuando la tarea parece más grande que uno.",
         "fuente": "descubrimiento",
         "estado": "publicado"
@@ -203,7 +203,7 @@
         "id": "reliquia_piel",
         "titulo": "La única herramienta que servía",
         "texto": "Hércules ya había vencido al león de Nemea y tenía un problema que nadie había previsto. Quería llevarse la piel, y la piel no se podía cortar. Probó con el cuchillo de hierro. Probó con piedras afiladas. Nada le hacía ni un rasguño, y era lógico: por eso el león había sido invencible.\n\nEntonces algún dios, cuenta él mismo, le puso la idea en la cabeza. ¿Qué cosa en el mundo era tan dura como esa piel? Miró las patas del león. Las garras.\n\nCon ellas cortó lo que ningún metal había podido cortar, y se la puso encima. Cuando volvió con el león vencido, el rey Euristeo se asustó tanto que mandó hacer una vasija enorme de bronce para esconderse adentro, y desde ese día le mandó los trabajos por mensajero.",
-        "porque": "Todos recuerdan a Hércules por la fuerza, y el primer trabajo termina con una idea. La solución estaba adentro del problema. La piel es una de sus señas más conocidas: los artistas griegos lo mostraban con ella, y así contaban quién era sin escribir su nombre.",
+        "porque": "Todos recuerdan a Hércules por la fuerza, y el primer trabajo termina con una idea. La solución estaba adentro del problema. Esa piel es una de las señas más conocidas de Hércules: los artistas griegos lo mostraban con ella, y así contaban quién era sin escribir su nombre.",
         "fuente": "reliquia:piel_leon",
         "estado": "publicado"
       }
@@ -708,8 +708,8 @@
       {
         "id": "mapa_perseo",
         "titulo": "De una isla chica a los dos extremos del mundo",
-        "texto": "Perseo salió de Sérifos, una isla chiquita del mar Egeo, y llegó más lejos que casi cualquier héroe. Fue al oeste del todo, donde vivían las Gorgonas, en el borde del mundo conocido. Después voló al este, hasta la roca de Andrómeda, en la costa de Jaffa. Y volvió para fundar Micenas, una ciudad de piedra en el Peloponeso de la que todavía hay restos. Perseo tocó los dos extremos del mapa y dejó, al final, una ciudad de piedra.",
-        "porque": "La roca de Andrómeda no es solo un cuento: los griegos señalaban una roca de verdad en la costa de Jope. Y Micenas existió. El viaje de Perseo muestra que muchos mitos empezaban en lugares reales, y que una historia servía para acordarse de un sitio lejano al que alguna vez llegó un barco.",
+        "texto": "Perseo salió de Sérifos, una isla chiquita del mar Egeo, y llegó más lejos que casi cualquier héroe. Fue al oeste del todo, donde vivían las Gorgonas, en el borde del mundo conocido. Después voló al este, hasta la roca de Andrómeda, en la costa de Jaffa. Y volvió para fundar Micenas, una ciudad de piedra en el Peloponeso de la que todavía hay restos. Perseo tocó los dos extremos del mapa y dejó, al final, su marca en él.",
+        "porque": "La roca de Andrómeda no es solo un cuento: en la antigüedad se señalaba una roca de verdad en la costa de Jope. Y Micenas existió. El viaje de Perseo muestra que muchos mitos empezaban en lugares reales, y que una historia servía para acordarse de un sitio lejano al que alguna vez llegó un barco.",
         "fuente": "mapa:perseo",
         "estado": "publicado"
       },
@@ -2252,7 +2252,7 @@
     "pistas_deduccion": [
       "Los artistas solían mostrarla de pie, con un rostro serio y sereno.",
       "Su bondad es máxima, y su astucia iguala exactamente a su valentía.",
-      "Cada casa griega guardaba, solo para ella, un fuego que nunca debía apagarse."
+      "Cada casa griega mantenía encendido un fuego sagrado para ella."
     ],
     "pistas_historia": [
       "Dos grandes dioses quisieron casarse con ella, y dijo que no.",
@@ -2554,7 +2554,7 @@
       "Diosa del amor y la belleza",
       "Nació de la espuma del mar"
     ],
-    "historia": "Afrodita es la diosa griega del amor y la belleza. Los mitos cuentan que nació de la espuma del mar; mucho después se la imaginó llegando a la orilla sobre una concha. Es capaz de despertar el amor entre dioses y mortales con solo proponérselo, y cuando pisó la orilla, la hierba creció bajo sus pies.",
+    "historia": "Afrodita es la diosa griega del amor y la belleza. Los mitos cuentan que nació de la espuma del mar; cuando pisó la orilla, la hierba creció bajo sus pies. Mucho después se la imaginó llegando sobre una concha. Es capaz de despertar el amor entre dioses y mortales con solo proponérselo.",
     "porque": "Para los griegos, el amor era una fuerza tan poderosa e imposible de controlar que necesitaba tener su propia diosa. Afrodita mostraba que ese sentimiento merecía tanto respeto como la guerra o la sabiduría.",
     "atributos": {
       "fuerza": 3,
@@ -2571,7 +2571,7 @@
       {
         "id": "base",
         "titulo": "La diosa del amor y la belleza",
-        "texto": "Afrodita es la diosa griega del amor y la belleza. Los mitos cuentan que nació de la espuma del mar; mucho después se la imaginó llegando a la orilla sobre una concha. Es capaz de despertar el amor entre dioses y mortales con solo proponérselo, y cuando pisó la orilla, la hierba creció bajo sus pies.",
+        "texto": "Afrodita es la diosa griega del amor y la belleza. Los mitos cuentan que nació de la espuma del mar; cuando pisó la orilla, la hierba creció bajo sus pies. Mucho después se la imaginó llegando sobre una concha. Es capaz de despertar el amor entre dioses y mortales con solo proponérselo.",
         "porque": "Para los griegos, el amor era una fuerza tan poderosa e imposible de controlar que necesitaba tener su propia diosa. Afrodita mostraba que ese sentimiento merecía tanto respeto como la guerra o la sabiduría.",
         "fuente": "descubrimiento",
         "estado": "publicado"
@@ -7825,7 +7825,7 @@
       {
         "id": "reliquia_nudo",
         "titulo": "Un nudo para cuidar",
-        "texto": "El nudo de Isis se llama tyet. Es un lazo, como el de una faja atada con un moño largo adelante. Se parece al anj, el signo de la vida, que también es una especie de faja.\n\nLos egipcios lo tallaban en piedra roja, y lo ponían en el cuello de quien empezaba el viaje al otro mundo. Había un conjuro para eso en el Libro de los Muertos. Con él se buscaba que el poder de Isis cuidara ese cuerpo y lo protegiera de todo mal.\n\nEra lo que Isis había hecho con Osiris: buscarlo, juntarlo y no dejarlo solo.",
+        "texto": "El nudo de Isis se llama tyet. Es un lazo, como el de una faja atada con un moño largo adelante. Se parece al anj, el signo de la vida.\n\nLos egipcios lo tallaban en piedra roja, y lo ponían en el cuello de quien empezaba el viaje al otro mundo. Había un conjuro para eso en el Libro de los Muertos. Con él se buscaba que el poder de Isis cuidara ese cuerpo y lo protegiera de todo mal.\n\nEra lo que Isis había hecho con Osiris: buscarlo, juntarlo y no dejarlo solo.",
         "porque": "Un nudo une dos cosas que estaban sueltas, y eso es lo que hace Isis en casi todos sus mitos: junta, ata, repara. No necesita una espada. Su símbolo es algo que cualquiera sabe hacer con una tira de tela.",
         "fuente": "reliquia:nudo_isis",
         "estado": "publicado"
@@ -8171,7 +8171,7 @@
       "Sonajas de su fiesta",
       "Templo rodeado de agua"
     ],
-    "historia": "Los egipcios tenían grandes fiestas en distintas ciudades, y la de Bubastis, para la diosa Bastet, era una de las más importantes. Heródoto, un viajero griego, la describe así: la gente viajaba en barcos llenos, hombres y mujeres juntos, y algunas mujeres tocaban sonajas mientras los hombres tocaban la flauta; todos cantaban y aplaudían durante el viaje. Cada vez que pasaban frente a una ciudad, acercaban el barco a la orilla para saludar, y seguían la música. Al llegar a Bubastis hacían grandes sacrificios y se consumía más vino que durante el resto del año. Los egipcios le contaron que cada año llegaban hasta setecientas mil personas, sin contar a los niños. Para los griegos, Bastet era Artemis, y según una tradición era hija de Osiris y de Isis.",
+    "historia": "Los egipcios tenían grandes fiestas en distintas ciudades, y la de Bubastis, para la diosa Bastet, era una de las más importantes. Heródoto, un viajero griego, la describe así: la gente viajaba en barcos llenos, hombres y mujeres juntos, y algunas mujeres tocaban sonajas mientras los hombres tocaban la flauta; todos cantaban y aplaudían durante el viaje. Cada vez que pasaban frente a una ciudad, acercaban el barco a la orilla para saludar, y seguían la música. Al llegar a Bubastis hacían grandes sacrificios y se consumía más vino que durante el resto del año. Los egipcios le contaron que cada año llegaban hasta setecientas mil personas, sin contar a los niños. Para los griegos, Bastet era Artemisa, y según una tradición era hija de Osiris y de Isis.",
     "porque": "La fiesta de Bubastis muestra que el culto egipcio no era solo cosa de sacerdotes: según Heródoto, la gente común viajaba en barco, cantaba, tocaba música y compartía el vino. Y el templo, rodeado de agua y de árboles altos, era uno de los más hermosos que él vio en Egipto.",
     "atributos": {
       "fuerza": 7,
@@ -8189,7 +8189,7 @@
       {
         "id": "base",
         "titulo": "El festival de Bubastis",
-        "texto": "Los egipcios tenían grandes fiestas en distintas ciudades, y la de Bubastis, para la diosa Bastet, era una de las más importantes. Heródoto, un viajero griego, la describe así: la gente viajaba en barcos llenos, hombres y mujeres juntos, y algunas mujeres tocaban sonajas mientras los hombres tocaban la flauta; todos cantaban y aplaudían durante el viaje. Cada vez que pasaban frente a una ciudad, acercaban el barco a la orilla para saludar, y seguían la música. Al llegar a Bubastis hacían grandes sacrificios y se consumía más vino que durante el resto del año. Los egipcios le contaron que cada año llegaban hasta setecientas mil personas, sin contar a los niños. Para los griegos, Bastet era Artemis, y según una tradición era hija de Osiris y de Isis.",
+        "texto": "Los egipcios tenían grandes fiestas en distintas ciudades, y la de Bubastis, para la diosa Bastet, era una de las más importantes. Heródoto, un viajero griego, la describe así: la gente viajaba en barcos llenos, hombres y mujeres juntos, y algunas mujeres tocaban sonajas mientras los hombres tocaban la flauta; todos cantaban y aplaudían durante el viaje. Cada vez que pasaban frente a una ciudad, acercaban el barco a la orilla para saludar, y seguían la música. Al llegar a Bubastis hacían grandes sacrificios y se consumía más vino que durante el resto del año. Los egipcios le contaron que cada año llegaban hasta setecientas mil personas, sin contar a los niños. Para los griegos, Bastet era Artemisa, y según una tradición era hija de Osiris y de Isis.",
         "porque": "La fiesta de Bubastis muestra que el culto egipcio no era solo cosa de sacerdotes: según Heródoto, la gente común viajaba en barco, cantaba, tocaba música y compartía el vino. Y el templo, rodeado de agua y de árboles altos, era uno de los más hermosos que él vio en Egipto.",
         "fuente": "descubrimiento",
         "estado": "publicado"
@@ -8228,7 +8228,7 @@
       {
         "texto": "¿Qué diosa griega se parecía a esta diosa, según Heródoto?",
         "opciones": [
-          "Artemis",
+          "Artemisa",
           "Atenea",
           "Deméter"
         ],
@@ -10024,7 +10024,7 @@
       {
         "id": "reliquia_piedra",
         "titulo": "Un corazón para el camino",
-        "texto": "El viaje hasta la casa de Mictlantecuhtli era largo, y nadie salía con las manos vacías. A cada persona que partía le ponían en la boca una piedra. Decían que esa piedra iba a ser su corazón.\n\nLa de los reyes y los nobles era de jade, una piedra verde muy valiosa. La de los demás era una piedra de poco valor. Pero todos llevaban una.\n\nNi siquiera los dioses se quedaban sin la suya. Se contaba que, cuando los dioses antiguos se fueron, sus servidores envolvieron sus mantos en un palo y pusieron adentro una piedrita verde, para que tuviera corazón.",
+        "texto": "El viaje hasta la casa de Mictlantecuhtli era largo, y nadie salía con las manos vacías. A cada persona que partía le ponían en la boca una piedra. Decían que esa piedra iba a ser su corazón.\n\nLa de los reyes y los nobles era de jade, una piedra verde muy valiosa. La de los demás era una piedra verde más sencilla, o un pedazo de obsidiana. Pero todos llevaban una.\n\nNi siquiera los dioses se quedaban sin la suya. Se contaba que, cuando los dioses antiguos se fueron, sus servidores envolvieron sus mantos en un palo y pusieron adentro una piedrita verde, para que tuviera corazón.",
         "porque": "El jade era tan apreciado que solo podían usarlo las personas de alto rango. Su verde hace pensar en el agua y en el maíz que brota: en lo que está vivo. Una piedra no se gasta ni se enferma, así que era un buen corazón para un viaje tan largo.",
         "fuente": "reliquia:piedra_verde",
         "estado": "publicado"

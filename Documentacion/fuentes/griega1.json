@@ -394,10 +394,22 @@
     "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
     "cita": "Near the palace were the two rivers Peneus and Alpheus, the streams of which Heracles conducted into the stables by means of a trench which he dug for this purpose,",
     "respalda": "desvió los ríos Alfeo y Peneo con una zanja"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca 2.5.1",
+    "url": "https://www.theoi.com/Text/Apollodorus2.html",
+    "cita": "putting his arm round its neck held it tight till he had choked it",
+    "respalda": "venció al león con sus brazos"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca 2.4.12",
+    "url": "https://www.theoi.com/Text/Apollodorus2.html",
+    "cita": "wherefore he condemned himself to exile, and was purified by Thespius, and repairing to Delphi",
+    "respalda": "los trabajos vienen después de una falta que quiso reparar"
    }
   ],
   "sin_confirmar": [],
-  "huella": "611cd35ee71bad02"
+  "huella": "b6145e98e347035f"
  },
  "cap:heracles|base": {
   "estado": "verificado",
@@ -452,7 +464,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "e4ac15224099d6e9"
+  "huella": "4927089a1bda91b5"
  },
  "cap:heracles|leon_nemea": {
   "estado": "verificado",
@@ -891,7 +903,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "cc287fd360e292a3"
+  "huella": "d7f5c403a88a23a4"
  },
  "ficha:penelope": {
   "estado": "verificado",
@@ -1861,7 +1873,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "45f6df5b392478b3"
+  "huella": "a4b184beb0f6f901"
  },
  "cap:atenea|red_soporte": {
   "estado": "verificado",
@@ -2334,10 +2346,22 @@
     "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
     "cita": "=Iōpe= and =Joppa=, now _Jafa_, a famous town",
     "respalda": "la antigua Jope es la actual Jaffa"
+   },
+   {
+    "obra": "Encyclopædia Britannica 1911, «Mycenae»",
+    "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Mycenae",
+    "cita": "The extant remains of the town of Mycenae are spread over the hill",
+    "respalda": "de Micenas todavía hay restos"
+   },
+   {
+    "obra": "Encyclopædia Britannica 1911, «Mycenae»",
+    "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Mycenae",
+    "cita": "It was within this circle that Dr H. Schliemann found the five graves",
+    "respalda": "los arqueólogos excavaron Micenas"
    }
   ],
   "sin_confirmar": [],
-  "huella": "8ffb381eed084625"
+  "huella": "f9b943153d23b257"
  },
  "cap:perseo|encrucijada_grayas": {
   "estado": "verificado",
