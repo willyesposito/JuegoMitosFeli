@@ -2,7 +2,7 @@
 
 Cómo funciona Mundo de Mitos hoy: qué desbloquea qué, cuándo hay premio, qué pasa al fallar y qué cambia con la dificultad.
 
-Al día con la versión **3.39.2** (23/12/2026). Describe lo que está publicado. Lo que está en borrador figura aparte, al final.
+Al día con la versión **3.40.0** (23/12/2026). Describe lo que está publicado. Lo que está en borrador figura aparte, al final.
 
 ## 1. El juego en un minuto
 
@@ -83,6 +83,8 @@ Son **de oro** los dioses que gobiernan cada mitología y sus héroes o fundador
 **Modo fácil:** cinco nombres y una pista. Cada error apaga ese nombre y suma ayuda, en este orden: otra pista de su historia, una mitología de la que no es, y la silueta. En equipos sin 3D hay una sola pista y cada error solo apaga el nombre.
 
 **Modo difícil:** se busca el nombre en la lista completa de los que faltan. Hay 3 pistas que aparecen de a una con cada error (en plata y oro arranca con 2). Cada intento fallido muestra si es de la misma mitología y si el personaje secreto tiene más o menos de cada cualidad. No hay límite de intentos. Acertar sin errores muestra "Sin fallar ni una vez" (ver "Cosas para revisar").
+
+**Los atributos.** Todas las cartas se miden con la misma vara: el 10 lo tienen como mucho tres por mitología en cada atributo, anotados con nombre, y la suma no pasa de 48 en las doradas, 45 en las plateadas y 42 en las normales. La tabla completa está en `Documentacion/reglas_atributos.md`.
 
 ## 4. Capítulos, historia completa y arcoíris
 

@@ -51,6 +51,39 @@ def extraer_mitologias_nucleo(ruta: Path) -> set[str]:
     return set(re.findall(r'\bid\s*:\s*"([^"]+)"', m.group(1)))
 
 
+ATRIBUTOS = ("fuerza", "astucia", "valentia", "magia", "liderazgo", "bondad")
+
+
+def validar_atributos(personajes: list) -> list[str]:
+    """La regla de Documentacion/reglas_atributos.md."""
+    reglas = json.loads((RAIZ / "herramientas" / "reglas_atributos.json").read_text(encoding="utf-8"))
+    errores: list[str] = []
+    mitos = {p["id"]: p.get("mitologia") for p in personajes}
+    for p in personajes:
+        pid, a = p["id"], p.get("atributos") or {}
+        if set(a) != set(ATRIBUTOS) or not all(type(v) is int and 1 <= v <= 10 for v in a.values()):
+            errores.append(f"{pid}: tiene que tener los seis atributos, con números enteros de 1 a 10")
+            continue
+        tope = reglas["topes_suma"].get(p.get("tier"))
+        if tope and sum(a.values()) > tope:
+            errores.append(f"{pid}: sus atributos suman {sum(a.values())} y el tope de su nivel es {tope}")
+        for k in ATRIBUTOS:
+            techo, piso = reglas["techo"][k], reglas["piso"][k]
+            if a[k] == 10 and pid not in techo:
+                errores.append(f"{pid}: tiene 10 en {k} y no está en la lista de techo")
+            if pid in techo and a[k] != 10:
+                errores.append(f"{pid}: está en el techo de {k} y tiene {a[k]}")
+            if a[k] <= piso["valor"] and pid not in piso["quienes"]:
+                errores.append(f"{pid}: tiene {a[k]} en {k} y ese piso está reservado")
+            if pid in piso["quienes"] and a[k] != piso["valor"]:
+                errores.append(f"{pid}: está en el piso de {k} y tiene {a[k]}")
+    for k in ATRIBUTOS:
+        usadas = [mitos.get(pid) for pid in reglas["techo"][k]]
+        for m in {m for m in usadas if usadas.count(m) > 3}:
+            errores.append(f"reglas_atributos.json: más de tres personajes de mitología {m} en el techo de {k}")
+    return errores
+
+
 def validar() -> tuple[list[str], list[str]]:
     errores: list[str] = []
     avisos: list[str] = []
@@ -157,6 +190,8 @@ def validar() -> tuple[list[str], list[str]]:
             texto = plano(" ".join([q["texto"], *q["opciones"]]))
             if any(re.search(rf"\b{n}\b", texto) for n in nombres):
                 errores.append(f"{p['id']}: una pregunta nombra al personaje (`{q['texto']}`)")
+
+    errores += validar_atributos([p for p in personajes if isinstance(p, dict) and p.get("id")])
 
     # 3. Validar anclas de capítulos
     for p in personajes:

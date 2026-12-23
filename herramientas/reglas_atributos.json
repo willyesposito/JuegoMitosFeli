@@ -1,0 +1,19 @@
+{
+ "topes_suma": {"dorado": 48, "plateado": 45, "normal": 42},
+ "techo": {
+  "fuerza": ["heracles", "atlas", "aquiles", "thor", "fenrir", "set", "hanuman", "shiva", "durga", "huitzilopochtli"],
+  "astucia": ["odiseo", "atenea", "dedalo", "loki", "odin", "isis", "thot", "ganesha", "tezcatlipoca"],
+  "valentia": ["heracles", "aquiles", "hector", "thor", "tyr", "sigurd", "camila", "horus", "rama", "durga", "huitzilopochtli"],
+  "magia": ["zeus", "circe", "fenix", "odin", "freya", "sibila_cumas", "ra", "isis", "thot", "vishnu", "shiva", "durga", "quetzalcoatl", "tezcatlipoca", "tlaloc"],
+  "liderazgo": ["zeus", "odin", "ra", "osiris", "vishnu", "huitzilopochtli"],
+  "bondad": ["hestia", "balder", "osiris", "maat", "hanuman"]
+ },
+ "piso": {
+  "fuerza": {"valor": 1, "quienes": ["helena", "ratatosk", "eco"]},
+  "astucia": {"valor": 3, "quienes": ["minotauro"]},
+  "valentia": {"valor": 3, "quienes": ["narciso"]},
+  "magia": {"valor": 1, "quienes": ["teseo", "penelope", "odiseo", "hector", "atalanta", "edipo", "romulo_remo", "agamenon", "nausicaa", "pentesilea", "paris"]},
+  "liderazgo": {"valor": 1, "quienes": ["minotauro"]},
+  "bondad": {"valor": 2, "quienes": ["narciso"]}
+ }
+}

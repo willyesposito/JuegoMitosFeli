@@ -98,6 +98,7 @@ Campos base: `id`, `nombre`, `mitologia`, `titulo`, `dones`, `historia`, `porque
 
 - `imagen`: ruta opcional a la ilustración del personaje (`imagenes/<id>.jpg`), en 3:4. Si está, el frente de la carta la muestra entera; si no está, el frente muestra el nombre con el tratamiento de su mitología. Ningún personaje la necesita para funcionar: es enriquecimiento visual, no un requisito.
 
+- `atributos`: los seis, de 1 a 10, según `Documentacion/reglas_atributos.md` (techo, piso y tope de suma por nivel). Leerla antes de crear o cambiar una carta; `validar_repo.py` la comprueba.
 - `tier`: `"dorado"` | `"plateado"` | `"normal"`. Estático. Define el tratamiento visual máximo al completar todos los capítulos: dorado (marco dorado + holográfico), plateado (marco plateado), normal (solo sello). El sello **"Historia completa"** aparece en toda carta completada, sin importar el tier. En partida Difícil, una carta con la historia completa **y leída** pasa a arcoíris, en los tres tiers.
 - `capitulos`: array de `{ id, titulo, texto, porque, fuente, estado }`. El primero es siempre el base. `fuente` = `"descubrimiento"` o `<modulo>:<condicion>` (`cielo:`, `vinculo:`, `mapa:`, `ordena:`, `espejo:`, `reliquia:`, `encrucijada:`, `balanza:`, `puente:`, `mictlan:`).
 - **Capítulos por tier:** dorado piso 3 sin techo; plateado 2-4; normal 1-3. Un personaje no está terminado hasta cubrir su piso. Los contadores publicados no se recalculan hacia abajo.
