@@ -122,6 +122,18 @@
     "url": "https://www.gutenberg.org/cache/epub/29765/pg29765.txt",
     "cita": "Thor, the god of thunder, is akin to AS.",
     "respalda": "el nombre Thor está emparentado con la palabra «trueno»"
+   },
+   {
+    "obra": "Edda poética (Bellows)",
+    "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+    "cita": "In anger smites | the warder of earth",
+    "respalda": "protector de los humanos"
+   },
+   {
+    "obra": "Snorri, Edda menor",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "the greatest protection against the frost-giants",
+    "respalda": "protector de los dioses"
    }
   ],
   "sin_confirmar": [],
@@ -216,7 +228,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "db34c2a95602f6b6"
+  "huella": "924ec16a96d2b444"
  },
  "cap:thor|jotunheim": {
   "estado": "verificado",
@@ -298,10 +310,16 @@
     "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
     "cita": "but when he was about to strike he saw Utgard-Loke nowhere; and when he turned back to the burg and was going to dash that to pieces",
     "respalda": "el castillo desaparece"
+   },
+   {
+    "obra": "Snorri, Edda menor",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Then there sprang forth on the floor a gray cat",
+    "respalda": "el gato gris"
    }
   ],
   "sin_confirmar": [],
-  "huella": "ebb78185c8954189"
+  "huella": "4adf69cf9245ce29"
  },
  "cap:thor|companero_viajes": {
   "estado": "verificado",
@@ -362,7 +380,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "560a6afb6a0f2eb7"
+  "huella": "1249fc5c5c34e0d4"
  },
  "cap:thor|espejo_heracles": {
   "estado": "verificado",
@@ -423,7 +441,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "300ca7e57dbc1198"
+  "huella": "93a3f4f78dbbfe60"
  },
  "cap:thor|encrucijada_serpiente": {
   "estado": "verificado",
@@ -602,6 +620,12 @@
     "url": "https://www.gutenberg.org/cache/epub/46118/pg46118.txt",
     "cita": "small figures of it were apparently used as amulets, of which a number have been found in Denmark and Sweden",
     "respalda": "martillitos usados como amuleto en Dinamarca y Suecia"
+   },
+   {
+    "obra": "Snorri, Edda menor",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "then came the fly and lighted on his neck and stung him still worse",
+    "respalda": "picadura en el cuello"
    }
   ],
   "sin_confirmar": [],
@@ -770,7 +794,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "29bc414a9a195549"
+  "huella": "a731a6f6583e1981"
  },
  "cap:loki|atar_fenrir": {
   "estado": "verificado",
@@ -904,7 +928,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "95be7dec3d13c4b4"
+  "huella": "d47e98cdcc31ae3a"
  },
  "cap:loki|encrucijada_muralla": {
   "estado": "verificado",
@@ -1084,10 +1108,16 @@
     "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
     "cita": "The owner of the well hight Mimer. He is full of wisdom, for he drinks from the well with the Gjallar-horn",
     "respalda": "Mimir"
+   },
+   {
+    "obra": "Guerber, Myths of the Norsemen",
+    "url": "https://www.gutenberg.org/cache/epub/28497/pg28497.txt",
+    "cita": "he was already the wisest of gods",
+    "respalda": "el más sabio de los dioses"
    }
   ],
   "sin_confirmar": [],
-  "huella": "d6b610a70a239908"
+  "huella": "18c215c1a5890024"
  },
  "cap:odin|ojo_pozo": {
   "estado": "verificado",
@@ -1124,7 +1154,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "9b42df8d39ba7721"
+  "huella": "c4fd412135050449"
  },
  "cap:odin|vinculo_frigg": {
   "estado": "verificado",
@@ -1170,10 +1200,16 @@
     "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
     "cita": "The fate of all | does Frigg know well, Though herself she says it not",
     "respalda": "Freya: Frigg conoce el destino y no lo dice"
+   },
+   {
+    "obra": "Guerber, Myths of the Norsemen",
+    "url": "https://www.gutenberg.org/cache/epub/28497/pg28497.txt",
+    "cita": "might neither question nor influence their decrees",
+    "respalda": "ni los dioses podían cambiar el destino"
    }
   ],
   "sin_confirmar": [],
-  "huella": "a926e691764dc45d"
+  "huella": "9298784667866196"
  },
  "cap:odin|espejo_zeus": {
   "estado": "verificado",
@@ -1313,7 +1349,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "943b632e38331767"
+  "huella": "06f6655d9db8ab56"
  },
  "cap:odin|reliquia_gungnir": {
   "estado": "verificado",
@@ -1374,7 +1410,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "e86244b27512bc6a"
+  "huella": "9e0fe77de0373c3a"
  },
  "ficha:freya": {
   "estado": "verificado",
@@ -1490,7 +1526,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "3f4f2e5c68361a10"
+  "huella": "84ad0441f86041ed"
  },
  "cap:freya|forja_enana": {
   "estado": "verificado",
@@ -1618,7 +1654,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "eff67659544926e8"
+  "huella": "9ac7a23159c82549"
  },
  "ficha:heimdall": {
   "estado": "verificado",
