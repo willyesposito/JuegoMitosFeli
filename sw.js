@@ -12,6 +12,7 @@ const ARCHIVOS = [
   "manifest.webmanifest",
   "hub.css",
   "hub.js",
+  "tutorial.js",
   "coleccion.html",
   "estilos.css",
   "app.js",

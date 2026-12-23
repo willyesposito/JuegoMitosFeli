@@ -201,7 +201,8 @@ function perfilNuevo(nombre, dificultad) {
     oraculo: { fecha: "", modo: "facil", resueltas: [], deseo: null, abanicosSinDeseo: 0 },
     cielo: { completadas: [] },
     sets: { revelados: [] },
-    sobres: { tengo: SOBRES_DE_REGALO, mesa: [], telar: {} }
+    sobres: { tengo: SOBRES_DE_REGALO, mesa: [], telar: {} },
+    tutorial: "pendiente" // hasta que termina o saltea el recorrido de la portada (tutorial.js)
   };
 }
 
@@ -213,6 +214,8 @@ function normalizarPerfil(p) {
   if (!p || typeof p !== "object") return base;
   const g = p.global && typeof p.global === "object" ? p.global : {};
   if (typeof p.creado === "string") base.creado = p.creado;
+  // Las partidas de antes del recorrido no lo tienen: no se les abre solo.
+  if (p.tutorial !== "pendiente") delete base.tutorial;
   if (Array.isArray(g.descubiertos)) base.global.descubiertos = g.descubiertos;
   base.global.capitulos = g.capitulos && typeof g.capitulos === "object" ? g.capitulos : {};
   // "completas" reemplaza al viejo "doradas" (spec §0.1): personajes con
