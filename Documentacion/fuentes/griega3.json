@@ -492,7 +492,7 @@
     "respalda": "Antes vivían a oscuras, sin prever el frío"
    }
   ],
-  "huella": "8ca6074c2cee8d90"
+  "huella": "fc77029c89c40ca4"
  },
  "cap:prometeo|base": {
   "estado": "verificado",
@@ -789,7 +789,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "eba07db6e48eacaa"
+  "huella": "12b0ab24e8301aa8"
  },
  "cap:aquiles|base": {
   "estado": "verificado",
@@ -1169,7 +1169,7 @@
     "respalda": "Héctor teme la vergüenza si no pelea"
    }
   ],
-  "huella": "f0809c48ff9a9ed4"
+  "huella": "a55c9fbf75d6449f"
  },
  "cap:hector|base": {
   "estado": "verificado",
@@ -2016,7 +2016,7 @@
     "respalda": "El Minotauro, mitad toro, en el laberinto"
    }
   ],
-  "huella": "cfe71ea31b37484d"
+  "huella": "b79a8cb46e18b470"
  },
  "cap:ariadna|base": {
   "estado": "verificado",
@@ -3213,7 +3213,7 @@
     "respalda": "Crianza de cazador"
    }
   ],
-  "huella": "fd8b8b957fd0bccf"
+  "huella": "79fe048ad29919c9"
  },
  "cap:quiron|base": {
   "estado": "verificado",
@@ -3387,7 +3387,7 @@
     "respalda": "Se renueva siempre"
    }
   ],
-  "huella": "884384a52bd0ba9f"
+  "huella": "82d5bc6831c65f09"
  },
  "cap:fenix|base": {
   "estado": "verificado",

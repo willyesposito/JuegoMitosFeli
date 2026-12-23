@@ -262,7 +262,7 @@
     "porque": "Penélope es la heroína que gana sin pelear: sus poderes son la constancia y la inteligencia. El mito muestra que la paciencia bien usada puede ser más fuerte que cualquier ejército.",
     "atributos": {
       "fuerza": 2,
-      "astucia": 10,
+      "astucia": 9,
       "valentia": 8,
       "magia": 1,
       "liderazgo": 6,
@@ -328,7 +328,7 @@
     ],
     "pistas_deduccion": [
       "La figura oculta jamás cruzó el puente Bifröst.",
-      "Su astucia es cinco veces su fuerza.",
+      "Su astucia y su bondad empatan en lo más alto, y su magia es la más baja posible.",
       "Su mayor victoria fue tejida de día y destejida de noche."
     ],
     "pistas_historia": [
@@ -349,7 +349,7 @@
     "historia": "Atlas era un titán que participó en la gran guerra entre los titanes y los dioses del Olimpo. Cuando la guerra terminó, recibió una tarea única en el mundo: sostener la bóveda celeste sobre sus hombros para siempre. Desde entonces carga el cielo entero, con sus estrellas, sus nubes y sus atardeceres, sin soltarlo jamás. Por eso, cuando los griegos miraban hacia arriba, sabían quién estaba haciendo el trabajo más pesado del universo.",
     "porque": "Los griegos usaban este mito para explicar por qué el cielo no se cae: alguien tenía que estar sosteniéndolo. Los mitos eran su manera de entender el mundo antes de que existiera la ciencia.",
     "atributos": {
-      "fuerza": 10,
+      "fuerza": 9,
       "astucia": 4,
       "valentia": 7,
       "magia": 3,
@@ -416,7 +416,7 @@
     ],
     "pistas_deduccion": [
       "Un titán perdió la guerra contra los dioses del Olimpo y quedó condenado para siempre.",
-      "Su fuerza es más del triple de su liderazgo, aunque su valentía no se queda atrás.",
+      "Su fuerza es exactamente el triple de su liderazgo, aunque su valentía no se queda atrás.",
       "Sostiene sobre los hombros el peso del cielo entero, sin poder soltarlo nunca."
     ],
     "pistas_historia": [
@@ -558,10 +558,10 @@
     "porque": "Para los griegos, la sabiduría era uno de los poderes más grandes del Olimpo. Su ciudad más famosa eligió llamarse como la diosa que pensaba antes de actuar.",
     "atributos": {
       "fuerza": 7,
-      "astucia": 10,
+      "astucia": 9,
       "valentia": 9,
-      "magia": 9,
-      "liderazgo": 8,
+      "magia": 8,
+      "liderazgo": 7,
       "bondad": 8
     },
     "colorCarta": "#7A8B3D",
@@ -640,7 +640,7 @@
     ],
     "pistas_deduccion": [
       "Esta diosa griega vela sobre los héroes más valientes en el fragor de la batalla.",
-      "Su astucia toca el máximo de la escala, y su magia casi la alcanza.",
+      "Su astucia y su valentía son sus puntos más altos, y empatan.",
       "Nació de la cabeza de un dios, ya vestida con su armadura."
     ],
     "pistas_historia": [
@@ -782,7 +782,7 @@
     "porque": "El mito habla de escuchar los consejos de quien sabe, y del equilibrio entre volar alto y volar seguro. Inventar es un poder enorme... y usarlo bien, todavía más.",
     "atributos": {
       "fuerza": 3,
-      "astucia": 10,
+      "astucia": 9,
       "valentia": 6,
       "magia": 4,
       "liderazgo": 4,
@@ -856,7 +856,7 @@
     ],
     "pistas_deduccion": [
       "Un inventor griego fue encerrado en una isla y buscó una manera de escapar por el aire.",
-      "Su astucia toca el máximo de la escala; su fuerza es de las más bajas.",
+      "Su astucia es el triple de su fuerza.",
       "Construyó con sus propias manos el laberinto que un héroe después logró atravesar."
     ],
     "pistas_historia": [
@@ -880,7 +880,7 @@
     "atributos": {
       "fuerza": 10,
       "astucia": 4,
-      "valentia": 10,
+      "valentia": 9,
       "magia": 6,
       "liderazgo": 7,
       "bondad": 7
@@ -1105,9 +1105,9 @@
     "porque": "El conocimiento tiene un precio: tiempo, esfuerzo, a veces algo que nos importa mucho. Para los nórdicos la sabiduría valía más que cualquier tesoro, y Odín lo demostró.",
     "atributos": {
       "fuerza": 7,
-      "astucia": 10,
-      "valentia": 9,
-      "magia": 10,
+      "astucia": 9,
+      "valentia": 8,
+      "magia": 9,
       "liderazgo": 10,
       "bondad": 5
     },
@@ -1565,7 +1565,7 @@
       "fuerza": 8,
       "astucia": 7,
       "valentia": 8,
-      "magia": 10,
+      "magia": 9,
       "liderazgo": 10,
       "bondad": 5
     },
@@ -1662,7 +1662,7 @@
     ],
     "pistas_deduccion": [
       "El Bifröst nunca lo vio cruzar.",
-      "Su magia y su liderazgo son máximos, y su bondad es apenas la mitad de esos dos.",
+      "Su liderazgo es máximo, el doble de su bondad, y su magia queda apenas por debajo.",
       "Solo a él le tocó liderar a los dioses en la guerra contra los titanes."
     ],
     "pistas_historia": [
@@ -2744,7 +2744,7 @@
     "porque": "Hermes representa la rapidez de mente y de pies a la vez. Los griegos lo imaginaban como el dios que conecta todos los mundos: el de los dioses, el de los humanos y hasta el de los viajeros en el camino.",
     "atributos": {
       "fuerza": 5,
-      "astucia": 10,
+      "astucia": 9,
       "valentia": 7,
       "magia": 8,
       "liderazgo": 5,
@@ -2826,7 +2826,7 @@
     ],
     "pistas_deduccion": [
       "Nunca lo verás quieto: su tarea es ir y venir entre el Olimpo y los caminos mortales.",
-      "Su astucia es máxima, y duplica exactamente a su liderazgo.",
+      "Su astucia casi toca el máximo, y su magia le sigue de cerca.",
       "De bebé, inventó un instrumento musical con el caparazón de una tortuga."
     ],
     "pistas_historia": [
@@ -3332,8 +3332,8 @@
     "historia": "Prometeo es un titán conocido por su ingenio y, sobre todo, por un regalo enorme: le llevó el fuego a los humanos, que hasta entonces vivían a oscuras y con frío. Lo robó del Olimpo escondido dentro de una caña hueca y se lo entregó a las personas sin pedir nada a cambio. Zeus se enojó muchísimo por esa decisión y lo castigó con dureza, hasta que mucho tiempo después Hércules lo liberó.",
     "porque": "Prometeo representa a quien se sacrifica para que otros progresen. Con el fuego llegaron la cocina, la luz para las noches y las herramientas: un regalo que cambió la vida de la humanidad entera.",
     "atributos": {
-      "fuerza": 7,
-      "astucia": 10,
+      "fuerza": 6,
+      "astucia": 9,
       "valentia": 9,
       "magia": 6,
       "liderazgo": 6,
@@ -3407,7 +3407,7 @@
     ],
     "pistas_deduccion": [
       "Es un titán, no un dios del Olimpo, y le cambió la vida a la humanidad entera.",
-      "Su astucia es máxima, y su bondad iguala exactamente a su valentía.",
+      "Su astucia, su valentía y su bondad empatan casi en lo más alto.",
       "Escondió el fuego robado dentro de una caña hueca para entregárselo a los humanos."
     ],
     "pistas_historia": [
@@ -3428,9 +3428,9 @@
     "historia": "Aquiles fue el guerrero más veloz y fuerte que peleó en la guerra de Troya. De bebé, su madre lo sumergió en unas aguas mágicas que volvían invulnerable cualquier parte del cuerpo que tocaran. Pero lo sostuvo del talón para no soltarlo, y ese fue el único lugar que quedó sin protección. Por eso, hoy en día, cuando hablamos del punto débil de alguien, decimos que es «su talón de Aquiles».",
     "porque": "El mito enseña que hasta el más fuerte tiene un punto débil. Esa idea quedó tan marcada que la usamos todavía hoy como una expresión de la vida diaria.",
     "atributos": {
-      "fuerza": 10,
+      "fuerza": 9,
       "astucia": 5,
-      "valentia": 10,
+      "valentia": 9,
       "magia": 2,
       "liderazgo": 7,
       "bondad": 5
@@ -3519,7 +3519,7 @@
     ],
     "pistas_deduccion": [
       "Peleó en una guerra legendaria, y muy pocas armas podían siquiera rozarlo.",
-      "Su fuerza y su valentía son máximas por igual, pero su magia es de las más bajas.",
+      "Su fuerza y su valentía son casi máximas por igual, pero su magia es de las más bajas.",
       "Su madre lo volvió invulnerable en aguas mágicas, menos en el único lugar que sostuvo con la mano."
     ],
     "pistas_historia": [
@@ -3543,7 +3543,7 @@
     "atributos": {
       "fuerza": 9,
       "astucia": 7,
-      "valentia": 10,
+      "valentia": 9,
       "magia": 1,
       "liderazgo": 8,
       "bondad": 8
@@ -3600,7 +3600,7 @@
     ],
     "pistas_deduccion": [
       "No es un dios del Olimpo: peleó como mortal en la guerra griega más recordada.",
-      "Su valentía es máxima, pero su magia es mínima.",
+      "Su fuerza y su valentía son casi máximas, pero su magia es mínima.",
       "Fue el gran rival del mejor guerrero griego."
     ],
     "pistas_historia": [
@@ -3837,7 +3837,7 @@
     "porque": "La salida del laberinto fue cosa de Ariadna: sin ella no existe la hazaña de Teseo. Su historia conecta directo con esa carta y muestra que detrás de cada gran hazaña suele haber alguien que ayudó a pensarlo.",
     "atributos": {
       "fuerza": 3,
-      "astucia": 10,
+      "astucia": 9,
       "valentia": 8,
       "magia": 2,
       "liderazgo": 4,
@@ -3903,7 +3903,7 @@
     ],
     "pistas_deduccion": [
       "No empuña ninguna arma: su plan salvó a un héroe mucho más fuerte que ella.",
-      "Su astucia es máxima, pero su fuerza es de las más bajas.",
+      "Su astucia es el triple de su fuerza.",
       "Le entregó un ovillo de hilo a un héroe para que encontrara la salida de un laberinto."
     ],
     "pistas_historia": [
@@ -4409,10 +4409,10 @@
     "historia": "Quirón era un centauro muy distinto a los demás: paciente, culto y sabio, cuando la mayoría de los centauros eran conocidos por su carácter salvaje. Se convirtió en maestro de medicina, música, arquería y caza, y entrenó a algunos de los héroes más importantes de Grecia, como Aquiles y Jasón. Muchos grandes héroes griegos habían pasado, en algún momento, por sus enseñanzas.",
     "porque": "La historia de Quirón recuerda que detrás de cada héroe suele haber un maestro. Saber enseñar lo que uno sabe es, para los griegos, una forma de poder tan valiosa como cualquier otra.",
     "atributos": {
-      "fuerza": 7,
-      "astucia": 10,
+      "fuerza": 6,
+      "astucia": 9,
       "valentia": 7,
-      "magia": 7,
+      "magia": 6,
       "liderazgo": 5,
       "bondad": 9
     },
@@ -4468,7 +4468,7 @@
     ],
     "pistas_deduccion": [
       "No conoció el frío de los nueve mundos: enseña sabiduría en los mitos griegos.",
-      "Su astucia llega al máximo posible, y es el doble de su liderazgo.",
+      "Su astucia y su bondad empatan en lo más alto, casi en el máximo.",
       "Fue quien entrenó a Aquiles en su cueva de la montaña, antes de que se transformara en héroe."
     ],
     "pistas_historia": [
@@ -4490,7 +4490,7 @@
       "fuerza": 4,
       "astucia": 6,
       "valentia": 7,
-      "magia": 10,
+      "magia": 9,
       "liderazgo": 2,
       "bondad": 7
     },
@@ -4546,7 +4546,7 @@
     ],
     "pistas_deduccion": [
       "No cruzó jamás el arcoíris de Asgard: vive entre las llamas de los mitos griegos.",
-      "Su magia es máxima, cinco veces mayor que su liderazgo.",
+      "Su magia es casi máxima, más de cuatro veces su liderazgo.",
       "Cuando su vida termina, vuelve a nacer de sus propias cenizas, con plumas otra vez brillantes."
     ],
     "pistas_historia": [
@@ -4728,7 +4728,7 @@
     "porque": "La Esfinge muestra el poder de las preguntas: a veces un buen acertijo puede ser un desafío tan grande como cualquier batalla.",
     "atributos": {
       "fuerza": 7,
-      "astucia": 10,
+      "astucia": 9,
       "valentia": 6,
       "magia": 7,
       "liderazgo": 3,
@@ -4786,7 +4786,7 @@
     ],
     "pistas_deduccion": [
       "No llegó desde los hielos del norte: desafía con ingenio en los mitos griegos.",
-      "Su astucia es máxima, y su valentía es exactamente el doble de su liderazgo.",
+      "Su astucia es el triple de su liderazgo, y su valentía es el doble.",
       "Solo dejaba pasar a quien resolviera su acertijo sobre las tres edades del ser humano."
     ],
     "pistas_historia": [
@@ -5246,7 +5246,7 @@
     "atributos": {
       "fuerza": 9,
       "astucia": 7,
-      "valentia": 10,
+      "valentia": 9,
       "magia": 4,
       "liderazgo": 6,
       "bondad": 7
@@ -5311,7 +5311,7 @@
     ],
     "pistas_deduccion": [
       "No es un héroe griego: su leyenda nació en las tierras heladas del norte.",
-      "Su valentía es máxima, y su magia es una de las más bajas.",
+      "Su fuerza y su valentía son casi máximas, y su magia es la más baja de sus dones.",
       "Después de su gran hazaña, entendió el idioma de las aves, y eso le salvó la vida."
     ],
     "pistas_historia": [
@@ -5333,11 +5333,11 @@
     "historia": "Las Valquirias son jinetes del cielo con armaduras brillantes que cabalgan sobre las batallas, eligiendo a los guerreros más valientes. A quienes eligen, los llevan al Valhalla, el gran salón de Odín reservado para los héroes.",
     "porque": "Se cuenta que las auroras boreales eran el brillo de las armaduras de las Valquirias cruzando el cielo.",
     "atributos": {
-      "fuerza": 8,
+      "fuerza": 7,
       "astucia": 7,
       "valentia": 9,
       "magia": 8,
-      "liderazgo": 6,
+      "liderazgo": 5,
       "bondad": 6
     },
     "colorCarta": "#4A6B9E",
@@ -5392,7 +5392,7 @@
     ],
     "pistas_deduccion": [
       "No son diosas griegas: cabalgan el cielo del norte sobre los campos de batalla.",
-      "Su liderazgo iguala a su bondad, y ambos son sus valores más bajos.",
+      "Su valentía es su punto más alto, y su liderazgo, el más bajo.",
       "Son las únicas que eligen quién entra al gran salón de los héroes caídos."
     ],
     "pistas_historia": [
@@ -5493,7 +5493,7 @@
     "historia": "Fenrir es un lobo gigante tan fuerte que ninguna cadena común lograba sujetarlo. Los dioses, preocupados por su tamaño y su fuerza, le pidieron a los enanos que fabricaran una cinta mágica hecha de cosas imposibles: el sonido de los pasos de un gato, la barba de una mujer, las raíces de una montaña. Solo Tyr se animó a acercarse lo suficiente para que pudieran atarlo con ella.",
     "porque": "Fenrir enseña que lo aparentemente frágil —una cinta hecha de cosas invisibles— puede terminar siendo lo más fuerte de todo. Su historia cierra junto con la carta de Tyr.",
     "atributos": {
-      "fuerza": 10,
+      "fuerza": 9,
       "astucia": 6,
       "valentia": 8,
       "magia": 5,
@@ -5560,7 +5560,7 @@
     ],
     "pistas_deduccion": [
       "No es un dios: es una bestia legendaria del norte helado, temida por su tamaño.",
-      "Su fuerza es máxima, y su liderazgo es de los más bajos.",
+      "Su fuerza es casi máxima, y su liderazgo es de los más bajos.",
       "Solo una cinta hecha de cosas imposibles logró atarlo, y solo un dios se animó a acercarse."
     ],
     "pistas_historia": [
@@ -5662,7 +5662,7 @@
     "porque": "Medea muestra que las grandes hazañas de los mitos rara vez dependen de una sola persona: detrás de Jasón, la verdadera estratega era ella. Su inteligencia salta a la vista, aunque su historia después se vuelve más compleja.",
     "atributos": {
       "fuerza": 2,
-      "astucia": 10,
+      "astucia": 9,
       "valentia": 7,
       "magia": 9,
       "liderazgo": 5,
@@ -5728,7 +5728,7 @@
     ],
     "pistas_deduccion": [
       "El hielo del norte nunca fue su hogar: su magia viene de los mitos griegos.",
-      "Su astucia es máxima, y su fuerza es una de las más bajas.",
+      "Su astucia y su magia casi tocan el máximo, y su fuerza es de las más bajas.",
       "Sin su ingenio, la búsqueda de un objeto dorado jamás habría tenido éxito."
     ],
     "pistas_historia": [
@@ -5927,7 +5927,7 @@
     "porque": "La historia de Edipo, en esta parte del mito, celebra el poder de una mente que no se rinde ante un problema difícil. Los griegos lo recordaban como el hombre cuyo ingenio abrió las puertas de una ciudad entera.",
     "atributos": {
       "fuerza": 5,
-      "astucia": 10,
+      "astucia": 9,
       "valentia": 7,
       "magia": 1,
       "liderazgo": 6,
@@ -5985,7 +5985,7 @@
     ],
     "pistas_deduccion": [
       "No es hijo de dioses nórdicos: toda su leyenda transcurre bajo el cielo griego.",
-      "Su astucia es diez veces su magia.",
+      "Su astucia es nueve veces su magia.",
       "Fue el único que respondió bien al acertijo que bloqueaba el camino a una ciudad."
     ],
     "pistas_historia": [
@@ -7136,7 +7136,7 @@
     "atributos": {
       "fuerza": 9,
       "astucia": 6,
-      "valentia": 10,
+      "valentia": 9,
       "magia": 1,
       "liderazgo": 8,
       "bondad": 6
@@ -7193,7 +7193,7 @@
     ],
     "pistas_deduccion": [
       "Entre las guerreras del mito griego, una reina lideró a un pueblo legendario de mujeres en combate.",
-      "Su valentía toca el techo de la escala, y su magia, el piso.",
+      "Su fuerza y su valentía son casi máximas, y su magia toca el piso.",
       "Cruzó el mar al mando de guerreras para pelear en Troya del lado troyano."
     ],
     "pistas_historia": [
@@ -7560,12 +7560,12 @@
     "historia": "Antes de que existiera el cielo o la tierra, solo había un océano oscuro e inmóvil llamado Nun, donde todo lo que iba a nacer dormía sin poder moverse. De ese océano se levantó Jepri, el que se hace a sí mismo, a quien después se conoció como Ra. Al salir no encontró nada firme donde apoyar los pies, así que pronunció el nombre del lugar donde quería pararse, y ese lugar apareció. Para los egipcios crear era pensar algo en el corazón y decirlo en voz alta. Desde entonces Ra reina sobre dioses y personas. Cada mañana sale por el horizonte del este al frente de su cortejo, cruza el cielo y, al atardecer, se hunde en el oeste para iluminar la oscuridad espesa del Duat, el mundo de la noche. Allí lo espera Apofis, un monstruo que quiere tragarse el disco del sol, y cada amanecer Ra lo vence con un conjuro y vuelve a salir.",
     "porque": "Los egipcios vivían de un sol que sale todos los días y de un río que crece todos los años, y este mito explica que nada de eso es automático. El orden del mundo nace de un acto creador y se renueva cada mañana frente a un enemigo que quiere deshacerlo. Es una forma de pensar la naturaleza como un equilibrio que hay que sostener.",
     "atributos": {
-      "fuerza": 9,
+      "fuerza": 7,
       "astucia": 8,
-      "valentia": 9,
-      "magia": 10,
+      "valentia": 8,
+      "magia": 9,
       "liderazgo": 10,
-      "bondad": 7
+      "bondad": 6
     },
     "colorCarta": "#B5781A",
     "icono": "sol",
@@ -7615,7 +7615,7 @@
     ],
     "pistas_deduccion": [
       "Su mundo empieza en un océano oscuro, antes de que hubiera cielo o tierra, y sigue cada día en un camino de ida y vuelta entre dos horizontes.",
-      "Tiene 10 en magia y en liderazgo, 9 en fuerza y en valentía, y 7 en bondad: no siempre fue paciente con quienes se burlaron de él.",
+      "Tiene 10 en liderazgo, 9 en magia, 8 en astucia y valentía, 7 en fuerza, y 6 en bondad: no siempre fue paciente con quienes se burlaron de él.",
       "Un monstruo del mundo de la noche intenta cada madrugada tragarse su luz, y una hechicera le robó un nombre que nadie conocía."
     ],
     "preguntas": [
@@ -7669,7 +7669,7 @@
       "astucia": 5,
       "valentia": 7,
       "magia": 8,
-      "liderazgo": 10,
+      "liderazgo": 9,
       "bondad": 10
     },
     "colorCarta": "#3E7B4F",
@@ -7720,7 +7720,7 @@
     ],
     "pistas_deduccion": [
       "Su mundo gira entre las crecidas del río sagrado y el horizonte del oeste, donde los difuntos esperan un juicio.",
-      "Tiene 10 en liderazgo y en bondad, y solo 5 en astucia: no sospechó de un regalo que había sido fabricado exactamente a su medida.",
+      "Tiene 10 en bondad, 9 en liderazgo, 8 en magia, 7 en fuerza y valentía, y 5 en astucia: no sospechó de un regalo que había sido fabricado exactamente a su medida.",
       "Enseñó a sembrar y a hacer leyes antes de un banquete y un cofre; en Egipto, a cada difunto aprobado se lo llamaba igual que a él."
     ],
     "preguntas": [
@@ -7770,11 +7770,11 @@
     "historia": "Cuando Isis supo lo que había pasado, se cortó un mechón de pelo, se puso ropa de luto y salió a buscar el cofre de Osiris. Unos niños que habían visto todo le dijeron por qué boca del Nilo lo habían tirado al mar, y por eso los egipcios creyeron siempre que los niños saben adivinar el futuro. El cofre había llegado a Biblos, donde había quedado atrapado dentro de un árbol que creció a su alrededor. El rey de la ciudad, Malcander, había cortado ese árbol para usarlo como columna de su palacio. Isis llegó a Biblos, se sentó junto a un pozo, y trató con tanta amabilidad a las sirvientas de la reina Astarté que su pelo y su cuerpo quedaron perfumados. La reina la hizo llamar y la puso a cuidar a su hijo. Isis lo alimentaba con un dedo y, de noche, quemaba con fuego lo que tenía de mortal. La reina la descubrió y gritó. Entonces la diosa se dio a conocer y pidió la columna.",
     "porque": "La historia junta dos ideas: el amor de una esposa que no se rinde y una diosa que, por un momento, quiere dar la inmortalidad a un niño ajeno. Los griegos veían en ella un parecido con otra madre que busca a su hija y quiere hacer inmortal a un niño. Y muestra cómo Isis se gana la entrada al palacio: tratando con amabilidad a quienes trabajaban ahí.",
     "atributos": {
-      "fuerza": 6,
-      "astucia": 10,
-      "valentia": 9,
+      "fuerza": 4,
+      "astucia": 9,
+      "valentia": 8,
       "magia": 10,
-      "liderazgo": 9,
+      "liderazgo": 8,
       "bondad": 9
     },
     "colorCarta": "#5B4E8E",
@@ -7833,7 +7833,7 @@
     ],
     "pistas_deduccion": [
       "Su mundo une las marismas del delta, un viaje lejano por mar hasta una ciudad extranjera y los secretos que protegen a reyes y a gente común.",
-      "Tiene 10 en astucia y en magia, 9 en valentía, liderazgo y bondad, y 6 en fuerza: resuelve los nudos con ingenio.",
+      "Tiene 10 en magia, 9 en astucia y bondad, 8 en valentía y liderazgo, y 4 en fuerza: resuelve los nudos con ingenio.",
       "Se cortó un mechón de pelo para empezar una búsqueda y usó una barca de papiro; con la saliva de un dios hizo una serpiente de barro."
     ],
     "preguntas": [
@@ -7883,11 +7883,11 @@
     "historia": "Osiris, ya en el mundo de los muertos, volvió a ayudar a su hijo Horus y lo entrenó para el combate. Un día le preguntó qué le parecía lo más noble que podía hacer un hombre. Horus contestó que vengar a su padre y a su madre cuando los lastiman. Después le preguntó qué animal le parecía más útil para ir a la batalla. Horus dijo que el caballo. Osiris se sorprendió: ¿por qué no un león? Horus explicó que el león sirve a quien necesita ayuda, pero que el caballo sirve para perseguir al enemigo que escapa. Osiris quedó muy conforme, porque vio que su hijo ya estaba listo para ser soldado. Muchos se pasaron al bando de Horus. Después de varios días de combate, Horus venció a Set. Cuando Set lo acusó de no ser hijo legítimo de Osiris, el dios Thot lo defendió ante el tribunal, y todos los dioses lo declararon legítimo.",
     "porque": "El mito explica cómo un hijo recibe el trono de un padre que ya no está: no lo hereda por la fuerza sino por un entrenamiento y por un tribunal que lo reconoce. Los reyes egipcios se llamaban «Horus» al asumir el trono, y esta historia les daba un modelo: quien reina es quien sabe pensar la batalla y además es reconocido como legítimo.",
     "atributos": {
-      "fuerza": 9,
-      "astucia": 8,
+      "fuerza": 8,
+      "astucia": 7,
       "valentia": 10,
       "magia": 7,
-      "liderazgo": 9,
+      "liderazgo": 8,
       "bondad": 8
     },
     "colorCarta": "#2B5C9E",
@@ -7946,7 +7946,7 @@
     ],
     "pistas_deduccion": [
       "En el valle de las Dos Tierras, su figura une el cielo luminoso con la corona que lleva cada rey vivo.",
-      "Tiene 10 en valentía, 9 en fuerza y en liderazgo, 8 en astucia y en bondad, y 7 en magia.",
+      "Tiene 10 en valentía, 8 en fuerza, liderazgo y bondad, y 7 en astucia y magia.",
       "Su padre lo entrenó desde el otro mundo, eligió un caballo antes que un león y un dios escriba lo defendió ante el tribunal."
     ],
     "preguntas": [
@@ -8095,7 +8095,7 @@
     "atributos": {
       "fuerza": 8,
       "astucia": 7,
-      "valentia": 8,
+      "valentia": 7,
       "magia": 8,
       "liderazgo": 7,
       "bondad": 8
@@ -8124,7 +8124,7 @@
     ],
     "pistas_deduccion": [
       "Comparte con otro dios el gobierno de la montaña funeraria.",
-      "Tiene 8 en fuerza, valentía, magia y bondad, y 7 en astucia y liderazgo: prefiere el deber solemne antes que buscar fama.",
+      "Tiene 8 en fuerza, magia y bondad, y 7 en astucia, valentía y liderazgo: prefiere el deber solemne antes que buscar fama.",
       "Lo encontró una diosa gracias a unos perros cuando era un niño abandonado y creció guardando a los dioses como un perro guarda a las personas."
     ],
     "preguntas": [
@@ -8271,10 +8271,10 @@
     "historia": "Thot es el escriba de los dioses y vive en la ciudad de Khemenu, que los griegos llamaron Hermópolis. Los egipcios creían que los difuntos tenían que atravesar un camino lleno de peligros, y que ni siquiera los grandes dioses podían ayudarlos sin conjuros. Esos conjuros y esos nombres mágicos los había escrito Thot. Cada mañana, el sol naciente estaba amenazado por Apofis, el monstruo que esperaba debajo del lugar del amanecer, y Ra lo detenía recitando un conjuro que Thot le había dado. En el juicio de los muertos, Thot está de pie junto a la balanza, anota el resultado y, si el corazón pasó la prueba, se lo dice a los dioses: «No se encontró maldad en él».",
     "porque": "Para los egipcios, escribir bien era un poder: un conjuro correcto protegía al sol y al difunto. Thot hace de la escritura una herramienta de justicia, porque nadie puede mentirle a quien anota lo que realmente pasó. Es el patrón de los escribas y de todo lo que se aprende estudiando.",
     "atributos": {
-      "fuerza": 5,
+      "fuerza": 4,
       "astucia": 10,
-      "valentia": 7,
-      "magia": 10,
+      "valentia": 6,
+      "magia": 9,
       "liderazgo": 8,
       "bondad": 8
     },
@@ -8318,7 +8318,7 @@
     ],
     "pistas_deduccion": [
       "Su mundo se escribe en papiros, se mide en fases lunares y se resuelve con ingenio antes que con lanzas.",
-      "Tiene 10 en astucia y en magia, 8 en liderazgo y en bondad, 7 en valentía y solo 5 en fuerza.",
+      "Tiene 10 en astucia, 9 en magia, 8 en liderazgo y bondad, 6 en valentía, y 4 en fuerza.",
       "Con cabeza de ibis o forma de mono con cara de perro, ganó cinco días que no estaban en el calendario y escribió un libro que todos quieren leer."
     ],
     "preguntas": [
@@ -8368,9 +8368,9 @@
     "historia": "Ra la mandó a castigar a los rebeldes y Hathor, como Ojo de Ra, salió a cumplir la orden. Recorrió el país con tanta furia que, cuando Ra le preguntó si había hecho lo que le habían encargado, ella se rió como una leona y le contestó que había cumplido su voluntad. Pero Ra se compadeció de los hombres, y ni siquiera él podía detenerla. Entonces ideó una artimaña: mandó traer del sur un fruto que da sueño y hizo que las mujeres de Heliópolis prepararan siete mil jarras de cerveza de cebada teñida de rojo. Al amanecer la derramaron sobre los campos. Cuando Hathor llegó, vio una capa de líquido rojo que cubría la tierra, creyó que era lo que había venido a buscar, se agachó a beber y bebió y bebió hasta que el fruto que da sueño le nubló la vista. Ra le dijo: «Ven en paz, dulce». Desde entonces, en la fiesta de Hathor se prepara una cerveza especial, en memoria de cómo se protegió a los hombres.",
     "porque": "El mito cuenta que la furia más grande puede frenarse con una fiesta, y que los dioses también necesitan aprender a parar. Para los egipcios, Hathor era a la vez la leona temible y la dama dulce de la música y la cerveza: dos caras de una misma fuerza que había que saber calmar.",
     "atributos": {
-      "fuerza": 8,
-      "astucia": 7,
-      "valentia": 8,
+      "fuerza": 6,
+      "astucia": 6,
+      "valentia": 7,
       "magia": 9,
       "liderazgo": 8,
       "bondad": 9
@@ -8407,7 +8407,7 @@
     ],
     "pistas_deduccion": [
       "Su mundo se mueve entre fiestas, música y una cerveza que no era una cerveza cualquiera.",
-      "Tiene 9 en magia y en bondad, 8 en fuerza, valentía y liderazgo, y 7 en astucia.",
+      "Tiene 9 en magia y bondad, 8 en liderazgo, 7 en valentía, y 6 en fuerza y astucia.",
       "Fue la leona que no se podía detener, hasta que un campo teñido de rojo la hizo dormir; lleva un disco solar entre cuernos de vaca."
     ],
     "preguntas": [
@@ -8457,12 +8457,12 @@
     "historia": "En el juicio de los muertos del papiro de Ani, hay una gran balanza. En un plato se pone el corazón del difunto, porque los egipcios creían que ahí vivían la voluntad, los sentimientos y la inteligencia. En el otro plato está la pluma de la verdad, que representa a Maat. Mientras se pesa, el difunto le habla a su corazón: «Corazón mío, no me contradigas cuando dé testimonio, no me empujes hacia atrás ante los jueces». Anubis cuida la aguja, y Thot anota. Si el corazón pasa la prueba, Thot dice que el difunto dijo la verdad, y los dioses confirman que no hay mancha en su nombre. Entonces se le dan ofrendas de comida y un hogar para siempre en el Campo de las Ofrendas.",
     "porque": "La pluma de Maat es la forma egipcia de decir que la verdad se puede medir. Un corazón que pasa la prueba de la pluma es el de alguien que vivió con verdad. Para quien miraba el papiro, el juicio no era un castigo que viene de afuera sino una pregunta: ¿con qué corazón querés llegar?",
     "atributos": {
-      "fuerza": 5,
-      "astucia": 8,
-      "valentia": 7,
+      "fuerza": 4,
+      "astucia": 7,
+      "valentia": 6,
       "magia": 8,
-      "liderazgo": 9,
-      "bondad": 10
+      "liderazgo": 8,
+      "bondad": 9
     },
     "colorCarta": "#4A7590",
     "icono": "cetro",
@@ -8488,7 +8488,7 @@
     ],
     "pistas_deduccion": [
       "Su nombre significa verdad y orden, y ninguna sala de juicio está completa sin ella.",
-      "Tiene 10 en bondad, 9 en liderazgo, 8 en astucia y en magia, 7 en valentía y 5 en fuerza.",
+      "Tiene 9 en bondad, 8 en magia y liderazgo, 7 en astucia, 6 en valentía, y 4 en fuerza.",
       "Una pluma de avestruz en un plato de la balanza decide el destino de cada corazón."
     ],
     "preguntas": [
@@ -8538,12 +8538,12 @@
     "historia": "Los dioses habían perdido su fuerza y su buena fortuna, y los demonios les ganaban cada batalla. Fueron a pedirle ayuda a Vishnu, el que sostiene el mundo. Él les propuso algo inesperado: batir el océano de leche hasta que diera el néctar de la inmortalidad. Como palo para batir usarían la montaña Mandara, y como cuerda, la serpiente gigante Vasuki. Y había que hacerlo junto con los demonios, porque solos no alcanzaban. Dioses de un lado y demonios del otro tiraron de la serpiente. Pero una montaña no se sostiene sola en medio del mar, así que Vishnu tomó la forma de una tortuga inmensa, se metió debajo y la apoyó sobre su caparazón. Del océano fueron saliendo maravillas, entre ellas la diosa de la fortuna y el néctar.",
     "porque": "El mito muestra un orden que se recupera trabajando, incluso con el adversario, y un dios que no hace todo desde arriba: se pone abajo y sostiene. Para quienes lo contaban, Vishnu es justamente eso, lo que mantiene las cosas en pie mientras el mundo se mueve.",
     "atributos": {
-      "fuerza": 9,
-      "astucia": 9,
-      "valentia": 9,
+      "fuerza": 7,
+      "astucia": 7,
+      "valentia": 7,
       "magia": 10,
       "liderazgo": 10,
-      "bondad": 9
+      "bondad": 7
     },
     "colorCarta": "#2456A6",
     "icono": "concha",
@@ -8584,7 +8584,7 @@
     ],
     "pistas_deduccion": [
       "Su mundo empieza con un océano de leche y atraviesa eras enteras, en las que el orden se pierde y vuelve a recuperarse.",
-      "Tiene 10 en magia y en liderazgo, y 9 en fuerza, astucia, valentía y bondad.",
+      "Tiene 10 en magia y liderazgo, y 7 en fuerza, astucia, valentía y bondad.",
       "Sostuvo una montaña sobre la espalda con forma de tortuga y ganó los mundos con tres pasos."
     ],
     "pistas_historia": [
@@ -8635,12 +8635,12 @@
     "historia": "Ganga, el gran río, corría solo por el cielo. En la tierra, un rey muy querido necesitaba que bajara para que sus antepasados pudieran descansar en paz. Después de grandes esfuerzos, consiguió que Brahma diera permiso. Pero había un problema: el agua caía desde tan alto y con tanta fuerza que podía destrozar el suelo. Entonces Shiva, el dios que vive en el monte Kailasa, se paró debajo. Dejó que el río entero cayera sobre su cabeza y corriera entre su pelo enmarañado, que frenó el golpe. De allí salió mansa, repartida en siete corrientes, y siguió su camino. Cuando el agua llegó donde estaban las cenizas de los príncipes, sus espíritus subieron al cielo. Desde entonces se dice que el Ganges limpia y da vida.",
     "porque": "Explica por qué un río real es sagrado: es agua del cielo que llegó sin destruir porque un dios amortiguó el golpe. La fuerza de Shiva no solo destruye; también contiene lo que sería demasiado para el mundo.",
     "atributos": {
-      "fuerza": 10,
+      "fuerza": 9,
       "astucia": 8,
-      "valentia": 10,
-      "magia": 10,
-      "liderazgo": 8,
-      "bondad": 8
+      "valentia": 9,
+      "magia": 9,
+      "liderazgo": 6,
+      "bondad": 7
     },
     "colorCarta": "#4B5A9A",
     "icono": "tridente",
@@ -8681,7 +8681,7 @@
     ],
     "pistas_deduccion": [
       "Su mundo está en las cumbres nevadas, donde los dioses, los ríos y los demonios se cruzan.",
-      "Tiene 10 en fuerza, valentía y magia, y 8 en astucia, liderazgo y bondad.",
+      "Tiene 9 en fuerza, valentía y magia, 8 en astucia, 7 en bondad, y 6 en liderazgo.",
       "Recibió un río entero sobre la cabeza y guardó un veneno en la garganta."
     ],
     "pistas_historia": [
@@ -8732,12 +8732,12 @@
     "historia": "Krishna creció entre pastores. Un día les propuso cambiar una costumbre: en vez de hacer la fiesta para Indra, el dios de la lluvia, agradecer al monte Govardhana, donde pastaban sus vacas. Todos aceptaron. Indra se ofendió y mandó una tormenta terrible: llovió sin parar, el campo se oscureció y los terneros temblaban junto a sus madres. Entonces Krishna levantó el monte entero con una sola mano, como si fuera un juego, y lo sostuvo en alto como un enorme paraguas. Debajo se refugiaron los pastores con sus vacas y sus carros. Así pasaron siete días y siete noches. Al final Indra hizo cesar las nubes, y Krishna volvió a poner la montaña en su sitio.",
     "porque": "El relato pone en el centro a la tierra cercana: el cerro que da pasto merece gratitud tanto como el dios lejano de la lluvia. Y muestra un héroe que protege a toda la comunidad, animales incluidos, sin pelear contra nadie.",
     "atributos": {
-      "fuerza": 9,
+      "fuerza": 7,
       "astucia": 9,
-      "valentia": 10,
-      "magia": 10,
-      "liderazgo": 9,
-      "bondad": 9
+      "valentia": 8,
+      "magia": 9,
+      "liderazgo": 7,
+      "bondad": 8
     },
     "colorCarta": "#1F5FA8",
     "icono": "flauta",
@@ -8786,7 +8786,7 @@
     ],
     "pistas_deduccion": [
       "De chico se hacía guirnaldas con flores del bosque e instrumentos de música con cañas.",
-      "Tiene 10 en valentía y magia, y 9 en fuerza, astucia, liderazgo y bondad.",
+      "Tiene 9 en astucia y magia, 8 en valentía y bondad, y 7 en fuerza y liderazgo.",
       "Bailó sobre las cabezas de una serpiente y usó un monte como paraguas."
     ],
     "pistas_historia": [
@@ -8837,11 +8837,11 @@
     "historia": "El rey Janaka guardaba un arco del cielo tan pesado que venía dentro de un cofre de hierro con ocho ruedas, arrastrado por una multitud de jóvenes fuertes. Había hecho una promesa: su hija Sita se casaría con quien lograra tensarlo. Reyes, héroes y hasta seres del cielo habían fracasado. Un día llegó el joven príncipe Rama, acompañado por su hermano Lakshmana y un sabio. El sabio le dijo que mirara el arco. Rama abrió el cofre, lo tomó por el medio como si fuera un juego y tiró de la cuerda con tanta firmeza que el arco se partió en dos. El estruendo fue como el de una tormenta y la tierra tembló. Janaka cumplió: Sita sería su esposa.",
     "porque": "La prueba del arco muestra que Sita no se entrega al más rico sino al que puede con lo que nadie pudo. Abre el Ramayana presentando a un héroe cuya fuerza va siempre acompañada de obediencia a sus maestros.",
     "atributos": {
-      "fuerza": 9,
-      "astucia": 8,
+      "fuerza": 8,
+      "astucia": 7,
       "valentia": 10,
-      "magia": 7,
-      "liderazgo": 9,
+      "magia": 6,
+      "liderazgo": 8,
       "bondad": 9
     },
     "colorCarta": "#2F7D5B",
@@ -8883,7 +8883,7 @@
     ],
     "pistas_deduccion": [
       "Su historia cruza un reino, un bosque de exilio y una isla al otro lado del mar.",
-      "Tiene 10 en valentía, 9 en fuerza, liderazgo y bondad, 8 en astucia y 7 en magia.",
+      "Tiene 10 en valentía, 9 en bondad, 8 en fuerza y liderazgo, 7 en astucia, y 6 en magia.",
       "Partió un arco que nadie podía levantar y cruzó el océano por un camino de piedras."
     ],
     "pistas_historia": [
@@ -8935,11 +8935,11 @@
     "porque": "Hanuman es el modelo del servicio fiel: la fuerza más grande puesta al cuidado de otro. Y su primer triunfo en el viaje es de astucia, porque saber hacerse pequeño también es poder.",
     "atributos": {
       "fuerza": 10,
-      "astucia": 8,
-      "valentia": 10,
-      "magia": 9,
-      "liderazgo": 7,
-      "bondad": 10
+      "astucia": 7,
+      "valentia": 9,
+      "magia": 7,
+      "liderazgo": 4,
+      "bondad": 8
     },
     "colorCarta": "#C0571F",
     "icono": "padre_hombros",
@@ -8972,7 +8972,7 @@
     ],
     "pistas_deduccion": [
       "Formó parte de un ejército que llegó hasta el mar y no sabía cómo cruzarlo.",
-      "Tiene 10 en fuerza, valentía y bondad, 9 en magia, 8 en astucia y 7 en liderazgo.",
+      "Tiene 10 en fuerza, 9 en valentía, 8 en bondad, 7 en astucia y magia, y 4 en liderazgo.",
       "De chico saltó para agarrar el sol creyendo que era una fruta."
     ],
     "pistas_historia": [
@@ -9023,10 +9023,10 @@
     "historia": "Parvati quería alguien que fuera de verdad suyo, que cuidara su puerta y le hiciera caso a ella. Entonces formó un chico con su propio cuerpo, lo vistió, lo bendijo y le encargó que no dejara pasar a nadie sin su permiso. Mientras ella se bañaba, llegó Shiva, su esposo. El chico no lo conocía y no lo dejó entrar. Hubo discusión, después pelea, y Shiva terminó cortándole la cabeza. Parvati se puso furiosa y el mundo entero tembló. Para calmarla, Shiva mandó traer la cabeza del primer ser que encontraran yendo al norte: fue un elefante de un solo colmillo. Con ella el chico volvió a la vida. Shiva lo reconoció como hijo y lo puso al frente de su gente.",
     "porque": "La historia explica su aspecto y su oficio: quien fue guardián de una puerta es hoy a quien se saluda antes de empezar algo, porque abre o cierra caminos. También muestra una pelea de familia que se repara reconociendo al otro.",
     "atributos": {
-      "fuerza": 8,
+      "fuerza": 7,
       "astucia": 10,
-      "valentia": 9,
-      "magia": 8,
+      "valentia": 8,
+      "magia": 7,
       "liderazgo": 7,
       "bondad": 9
     },
@@ -9069,7 +9069,7 @@
     ],
     "pistas_deduccion": [
       "Su historia empieza en una casa de montaña, con una puerta que alguien tenía que cuidar.",
-      "Tiene 10 en astucia, 9 en valentía y bondad, 8 en fuerza y magia, y 7 en liderazgo.",
+      "Tiene 10 en astucia, 9 en bondad, 8 en valentía, y 7 en fuerza, magia y liderazgo.",
       "Ganó una vuelta al mundo sin salir de su casa y escribió un poema larguísimo sin detener la pluma."
     ],
     "pistas_historia": [
@@ -9120,7 +9120,7 @@
     "historia": "Todo empezó con una guirnalda. Un sabio de muy mal genio le regaló al rey de los dioses, Indra, un collar de flores que era la casa de la buena fortuna. Indra lo puso sin ganas sobre la cabeza de su elefante, que lo tiró al suelo. El sabio se enfureció y dijo que la prosperidad se iría de los tres mundos. Y se fue: las plantas se debilitaron y los dioses perdieron la fuerza. Para recuperarla hubo que batir el océano de leche. Del agua salió al fin Lakshmi, sentada sobre un loto abierto y con otro en la mano. Los ríos fueron a bañarla, un elefante le echó agua de cántaros de oro y ella eligió quedarse junto a Vishnu.",
     "porque": "La fortuna, en este relato, no es algo que se posee: se queda donde la reciben con respeto y se va donde la desprecian. Por eso se la honra en las casas y en la fiesta de las lámparas.",
     "atributos": {
-      "fuerza": 5,
+      "fuerza": 4,
       "astucia": 8,
       "valentia": 7,
       "magia": 9,
@@ -9150,7 +9150,7 @@
     ],
     "pistas_deduccion": [
       "Su presencia se nota en las cosechas, en las casas y en el ánimo de los dioses.",
-      "Tiene 9 en magia y bondad, 8 en astucia y liderazgo, 7 en valentía y 5 en fuerza.",
+      "Tiene 9 en magia y bondad, 8 en astucia y liderazgo, 7 en valentía, y 4 en fuerza.",
       "Salió de un mar de leche sentada sobre una flor, y fue Sita en otra vida."
     ],
     "pistas_historia": [
@@ -9285,7 +9285,7 @@
       "fuerza": 6,
       "astucia": 8,
       "valentia": 6,
-      "magia": 10,
+      "magia": 9,
       "liderazgo": 8,
       "bondad": 8
     },
@@ -9312,7 +9312,7 @@
     ],
     "pistas_deduccion": [
       "Su historia se remonta a las aguas del comienzo, cuando todavía no había nada que pisar.",
-      "Tiene 10 en magia, 8 en astucia, liderazgo y bondad, y 6 en fuerza y valentía.",
+      "Tiene 9 en magia, 8 en astucia, liderazgo y bondad, y 6 en fuerza y valentía.",
       "Se escondió en un pez diminuto que pidió ayuda y terminó remolcando un barco."
     ],
     "pistas_historia": [
@@ -9363,12 +9363,12 @@
     "historia": "Un demonio con forma de búfalo, Mahisha, venció a los dioses y los echó del cielo. Ninguno podía con él. Cuando lo contaron ante Shiva y Vishnu, de todos ellos empezó a salir un resplandor. Las luces se juntaron y tomaron forma de mujer. Cada dios había puesto una parte, y después cada uno le hizo un regalo: Shiva un tridente, Vishnu un disco, Vayu un arco con flechas, Indra un rayo, el océano flores de loto que no se apagaban. Himavat, la montaña, le dio un león para montar. Armada con la fuerza de todos, la diosa lanzó una carcajada que sacudió el mundo. Los dioses gritaron: ¡vencé!",
     "porque": "Cuando ningún poder alcanza por separado, el mito los reúne en una sola figura, y esa figura es una diosa. Es una forma de decir que la fuerza que protege al mundo está hecha de muchas.",
     "atributos": {
-      "fuerza": 10,
-      "astucia": 8,
-      "valentia": 10,
-      "magia": 10,
-      "liderazgo": 9,
-      "bondad": 8
+      "fuerza": 9,
+      "astucia": 7,
+      "valentia": 9,
+      "magia": 9,
+      "liderazgo": 7,
+      "bondad": 7
     },
     "colorCarta": "#A8342C",
     "icono": "leon",
@@ -9401,7 +9401,7 @@
     ],
     "pistas_deduccion": [
       "Su historia comienza cuando los dioses se quedan sin cielo y sin soluciones por separado.",
-      "Tiene 10 en fuerza, valentía y magia, 9 en liderazgo, y 8 en astucia y bondad.",
+      "Tiene 9 en fuerza, valentía y magia, y 7 en astucia, liderazgo y bondad.",
       "Venció a un enemigo que fue búfalo, león, hombre y elefante."
     ],
     "pistas_historia": [
@@ -9452,11 +9452,11 @@
     "historia": "El maíz existía, pero nadie podía comerlo: estaba escondido dentro de un cerro, el Tonacatépetl. Muchos dioses lo buscaron. Quetzalcóatl, la serpiente emplumada, hizo algo distinto: se convirtió en una hormiga negra y se dejó guiar por una hormiga roja, que conocía el camino. Así llegó hasta el grano. Pero sacarlo era otra historia, porque él no podía levantar la montaña. Hizo falta la magia de otro dios, que la abrió en dos, y el maíz quedó a la vista. Quetzalcóatl se hizo cargo del tesoro, aunque después Tláloc, el señor de la lluvia, se lo llevó. Para los pueblos de México el maíz era la base de todo, y este relato cuenta quién salió a buscarlo.",
     "porque": "Para un pueblo que vivía del maíz, explicar de dónde salió era explicar de dónde salía la vida. El héroe no gana peleando: observa a un animal pequeño, pide ayuda y comparte la tarea.",
     "atributos": {
-      "fuerza": 8,
-      "astucia": 9,
-      "valentia": 8,
+      "fuerza": 6,
+      "astucia": 8,
+      "valentia": 7,
       "magia": 10,
-      "liderazgo": 9,
+      "liderazgo": 8,
       "bondad": 9
     },
     "colorCarta": "#1F8A6B",
@@ -9498,7 +9498,7 @@
     ],
     "pistas_deduccion": [
       "Su historia tiene que ver con un alimento sagrado, un cielo que se cae y una ciudad de abundancia.",
-      "Tiene 10 en magia, 9 en astucia, liderazgo y bondad, y 8 en fuerza y valentía.",
+      "Tiene 10 en magia, 9 en bondad, 8 en astucia y liderazgo, 7 en valentía, y 6 en fuerza.",
       "Siguió a una hormiga roja y se marchó por el mar sobre serpientes."
     ],
     "pistas_historia": [
@@ -9550,9 +9550,9 @@
     "porque": "Muchos ven en el mito el amanecer: el sol nace de la tierra y ahuyenta a la luna y a las estrellas. Para los mexicas, además, era la historia del dios que los protegía.",
     "atributos": {
       "fuerza": 10,
-      "astucia": 7,
+      "astucia": 5,
       "valentia": 10,
-      "magia": 9,
+      "magia": 7,
       "liderazgo": 10,
       "bondad": 6
     },
@@ -9595,7 +9595,7 @@
     ],
     "pistas_deduccion": [
       "Su historia une un cerro de serpientes, un pueblo que caminaba y una ciudad en medio de un lago.",
-      "Tiene 10 en fuerza, valentía y liderazgo, 9 en magia, 7 en astucia y 6 en bondad.",
+      "Tiene 10 en fuerza, valentía y liderazgo, 7 en magia, 6 en bondad, y 5 en astucia.",
       "Nació ya vestido de guerrero y su señal fue un águila sobre una planta con espinas."
     ],
     "pistas_historia": [
@@ -9646,11 +9646,11 @@
     "historia": "Antes de este mundo hubo otros, cada uno con su propio sol. En una de esas primeras edades, el que llevaba el sol era Tezcatlipoca, el señor del espejo que humea. La tierra estaba habitada por gigantes enormes y fuertes, que comían y no les faltaba nada. Pasó muchísimo tiempo, hasta que Quetzalcóatl lo derribó al agua con un gran bastón y tomó su lugar como sol. Allí, en el agua, Tezcatlipoca se convirtió en un jaguar y salió a perseguir a los gigantes. Después apareció en el cielo: dicen que la Osa Mayor, que a veces parece hundirse en el mar, es él.",
     "porque": "Para quienes lo contaban, el tiempo es una sucesión de mundos que empiezan y terminan. Y el cielo conserva la memoria: una constelación recuerda un combate entre dioses.",
     "atributos": {
-      "fuerza": 9,
+      "fuerza": 8,
       "astucia": 10,
-      "valentia": 9,
-      "magia": 10,
-      "liderazgo": 8,
+      "valentia": 8,
+      "magia": 9,
+      "liderazgo": 9,
       "bondad": 4
     },
     "colorCarta": "#4A3F63",
@@ -9692,7 +9692,7 @@
     ],
     "pistas_deduccion": [
       "Su historia habla de mundos anteriores, de gigantes y de un espejo oscuro.",
-      "Tiene 10 en astucia y magia, 9 en fuerza y valentía, 8 en liderazgo y 4 en bondad.",
+      "Tiene 10 en astucia, 9 en magia y liderazgo, 8 en fuerza y valentía, y 4 en bondad.",
       "Fue sol, se volvió jaguar y engañó a un rey disfrazado de viejo."
     ],
     "pistas_historia": [
@@ -9746,7 +9746,7 @@
       "fuerza": 8,
       "astucia": 8,
       "valentia": 7,
-      "magia": 10,
+      "magia": 9,
       "liderazgo": 9,
       "bondad": 6
     },
@@ -9781,7 +9781,7 @@
     ],
     "pistas_deduccion": [
       "Su historia tiene que ver con los sembrados, las nubes y las cumbres.",
-      "Tiene 10 en magia, 9 en liderazgo, 8 en fuerza y astucia, 7 en valentía y 6 en bondad.",
+      "Tiene 9 en magia y liderazgo, 8 en fuerza y astucia, 7 en valentía, y 6 en bondad.",
       "En su casa hay cuatro recipientes y ayudantes que rompen cántaros para hacer truenos."
     ],
     "pistas_historia": [
@@ -9832,11 +9832,11 @@
     "historia": "Chalchiuhtlicue es la diosa del agua que corre: ríos, lagos y manantiales. Su nombre quiere decir la de la falda de jade, porque el agua limpia tiene ese verde. Cuando nacía un bebé, la partera lo lavaba y le hablaba con ternura. Le decía algo muy lindo: que Chalchiuhtlicue, la diosa del agua, era su madre. Con ese baño, al mismo tiempo, se le daba nombre. El agua no solo sacaba la suciedad: limpiaba de todo lo que pudiera pesar sobre la criatura al empezar su vida. Por eso la diosa estaba presente desde el primer día.",
     "porque": "El agua acompaña el principio y el final de la vida, y por eso tiene figura de madre. El mito vuelve ceremonia algo que todos necesitan.",
     "atributos": {
-      "fuerza": 7,
-      "astucia": 7,
-      "valentia": 7,
+      "fuerza": 6,
+      "astucia": 6,
+      "valentia": 6,
       "magia": 9,
-      "liderazgo": 8,
+      "liderazgo": 7,
       "bondad": 8
     },
     "colorCarta": "#2A9C9A",
@@ -9862,7 +9862,7 @@
     ],
     "pistas_deduccion": [
       "Su historia corre por ríos y lagunas, y empieza el día en que alguien nace.",
-      "Tiene 9 en magia, 8 en liderazgo y bondad, y 7 en fuerza, astucia y valentía.",
+      "Tiene 9 en magia, 8 en bondad, 7 en liderazgo, y 6 en fuerza, astucia y valentía.",
       "Fue el sol de una edad que terminó con una lluvia tan grande que la gente se volvió peces."
     ],
     "pistas_historia": [
@@ -9913,11 +9913,11 @@
     "historia": "Los dioses de la tierra querían crear personas. Para eso necesitaban algo de las generaciones antiguas, que guardaba Mictlantecuhtli, el señor de los muertos. Eligieron como mensajero a Xólotl. Él bajó, habló con el temible señor y consiguió un hueso enorme. Temiendo una trampa, salió corriendo. En la huida tropezó y el hueso se rompió en pedazos. Los juntó a las apuradas y logró escapar. Los dioses pusieron los trozos en una vasija con gotas de su propia vida, y a los cuatro días salió un niño; después, una niña. A Xólotl le tocó cuidarlos y los alimentó con el jugo del maguey.",
     "porque": "El mito dice que la humanidad nueva se hace con la memoria de la anterior, y que hasta un accidente, el hueso roto, explica por qué no somos todos iguales.",
     "atributos": {
-      "fuerza": 6,
+      "fuerza": 5,
       "astucia": 9,
-      "valentia": 8,
+      "valentia": 7,
       "magia": 9,
-      "liderazgo": 5,
+      "liderazgo": 4,
       "bondad": 8
     },
     "colorCarta": "#7A5130",
@@ -9943,7 +9943,7 @@
     ],
     "pistas_deduccion": [
       "Su historia baja al mundo de los muertos y vuelve con un tesoro frágil.",
-      "Tiene 9 en astucia y magia, 8 en valentía y bondad, 6 en fuerza y 5 en liderazgo.",
+      "Tiene 9 en astucia y magia, 8 en bondad, 7 en valentía, 5 en fuerza, y 4 en liderazgo.",
       "Fue caña de maíz, maguey doble y un pez que todavía vive en los lagos."
     ],
     "pistas_historia": [
@@ -9995,10 +9995,10 @@
     "porque": "Para quienes contaban esto, partir no era desaparecer sino emprender un viaje que necesitaba preparación y compañía. El perro fiel ayuda hasta del otro lado.",
     "atributos": {
       "fuerza": 8,
-      "astucia": 8,
+      "astucia": 7,
       "valentia": 8,
       "magia": 9,
-      "liderazgo": 9,
+      "liderazgo": 8,
       "bondad": 5
     },
     "colorCarta": "#4E4A45",
@@ -10032,7 +10032,7 @@
     ],
     "pistas_deduccion": [
       "Su historia está en un lugar sin luz ni ventanas, al final de un viaje largo.",
-      "Tiene 9 en magia y liderazgo, 8 en fuerza, astucia y valentía, y 5 en bondad.",
+      "Tiene 9 en magia, 8 en fuerza, valentía y liderazgo, 7 en astucia, y 5 en bondad.",
       "Guardaba los restos de la humanidad anterior cuando un mensajero con nombre de perro fue a buscarlos."
     ],
     "pistas_historia": [
@@ -10165,7 +10165,7 @@
     "porque": "Une el arte con la fertilidad: tejer, pintar y florecer son formas de crear. Y su ida y vuelta explica por qué las flores desaparecen y regresan.",
     "atributos": {
       "fuerza": 5,
-      "astucia": 7,
+      "astucia": 6,
       "valentia": 7,
       "magia": 9,
       "liderazgo": 6,
@@ -10194,7 +10194,7 @@
     ],
     "pistas_deduccion": [
       "Su historia huele a jardín y tiene colores de taller.",
-      "Tiene 9 en magia y bondad, 7 en astucia y valentía, 6 en liderazgo y 5 en fuerza.",
+      "Tiene 9 en magia y bondad, 7 en valentía, 6 en astucia y liderazgo, y 5 en fuerza.",
       "En un himno cuenta que viene de la tierra de la niebla y que un dios la busca llorando."
     ],
     "pistas_historia": [
@@ -10416,10 +10416,10 @@
     "porque": "Camila empieza su vida cruzando un río por el aire, sostenida por un arma y por una promesa. El mito anuncia desde el principio cómo va a ser: veloz, valiente y dedicada a Diana.",
     "atributos": {
       "fuerza": 7,
-      "astucia": 7,
+      "astucia": 6,
       "valentia": 10,
       "magia": 4,
-      "liderazgo": 9,
+      "liderazgo": 8,
       "bondad": 7
     },
     "colorCarta": "#8A3B5C",
@@ -10453,7 +10453,7 @@
     ],
     "pistas_deduccion": [
       "Su historia empieza con un padre que huye y un río que no se puede cruzar.",
-      "Tiene 10 en valentía, 9 en liderazgo, 7 en fuerza, astucia y bondad, y 4 en magia.",
+      "Tiene 10 en valentía, 8 en liderazgo, 7 en fuerza y bondad, 6 en astucia, y 4 en magia.",
       "Cruzó un río atada a una lanza y después comandó una caballería."
     ],
     "pistas_historia": [
