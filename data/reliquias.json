@@ -47,8 +47,8 @@
     "capitulo": {
       "id": "reliquia_hilo",
       "titulo": "El ovillo en la mano",
-      "texto": "Todos en Creta conocían el laberinto por afuera. Ariadna había crecido al lado, y se hizo una pregunta que nadie se hacía. Los demás pensaban cómo vencer al Minotauro. Ella pensó cómo se sale.\n\nFue a preguntarle a Dédalo, que lo había construido. La respuesta era tan simple que daba risa: un ovillo de hilo. Atás una punta en la puerta, caminás, y el hilo se va desenrollando solo. No te dice por dónde ir. Te dice por dónde viniste, y con eso alcanza.\n\nAriadna le puso el ovillo en la mano a Teseo. Pesaba menos que una manzana. No era un arma ni un mapa, y ningún guardia lo hubiera mirado dos veces. Con eso, el lugar más difícil del mundo se convirtió en un camino de ida y vuelta.",
-      "porque": "En inglés antiguo, a un ovillo le decían «clew». De esa palabra viene «clue», que quiere decir pista: cada vez que un detective sigue una, está agarrando el hilo de Ariadna. En español también decimos «perder el hilo» cuando nos perdemos en lo que veníamos pensando. Los griegos encontraron la mejor imagen para una idea: los problemas grandes se resuelven dejando marcas del camino.",
+      "texto": "En Creta estaba el laberinto del que nadie lograba salir. Ariadna, la hija del rey, se hizo una pregunta que nadie se hacía. Los demás pensaban cómo vencer al Minotauro. Ella pensó cómo se sale.\n\nFue a preguntarle a Dédalo, que lo había construido. La respuesta era tan simple que daba risa: un ovillo de hilo. Atás una punta en la puerta, caminás, y el hilo se va desenrollando solo. No te dice por dónde ir. Te dice por dónde viniste, y con eso alcanza.\n\nAriadna le puso el ovillo en la mano a Teseo. Pesaba menos que una manzana. No era un arma ni un mapa, y ningún guardia lo hubiera mirado dos veces. Con eso, el lugar más difícil del mundo se convirtió en un camino de ida y vuelta.",
+      "porque": "En inglés antiguo, a un ovillo le decían «clew». De esa palabra viene «clue», que quiere decir pista: cada vez que un detective sigue una, está agarrando el hilo de Ariadna. En español también hablamos del «hilo» de una historia: lo que une cada parte con la siguiente. Los griegos encontraron la mejor imagen para una idea: los problemas grandes se resuelven dejando marcas del camino.",
       "fuente": "reliquia:hilo_ariadna",
       "estado": "publicado"
     }
@@ -65,8 +65,8 @@
     "capitulo": {
       "id": "reliquia_tridente",
       "titulo": "La marca en la roca",
-      "texto": "El tridente no salió del agua. Lo hicieron los Cíclopes, gigantes de un solo ojo, cuando Zeus los sacó del pozo donde estaban encerrados. Agradecidos, les regalaron a los tres hermanos lo mejor que sabían hacer: a Zeus el rayo, a Hades el casco, a Poseidón el tridente.\n\nCon él abría la tierra, hacía brotar manantiales y calmaba tormentas. Cuando compitió con Atenea por una ciudad, lo clavó en lo alto de la Acrópolis, y de la piedra salió agua de mar.\n\nPerdió el concurso, pero la marca quedó, y alrededor construyeron un templo. Siglos después, un viajero llamado Pausanias lo fue a ver y anotó dos cosas en su libro. Que en la roca estaba el dibujo de un tridente. Y que adentro había un pozo de agua salada donde, cuando soplaba el viento del sur, se escuchaban olas.",
-      "porque": "Los atenienses eligieron a Atenea, y sin embargo no taparon la marca de Poseidón: le construyeron un templo alrededor. Vivían del mar y sabían que no convenía olvidarse del que perdió. Además, el tridente se parece a una herramienta real, el arpón de los pescadores.",
+      "texto": "El tridente no salió del agua. Lo hicieron los Cíclopes, gigantes de un solo ojo, cuando Zeus los sacó del pozo donde estaban encerrados. Agradecidos, les regalaron a los tres hermanos lo mejor que sabían hacer: a Zeus el rayo, a Hades el casco, a Poseidón el tridente.\n\nCon él abría la tierra, hacía brotar manantiales y calmaba tormentas. Cuando compitió con Atenea por una ciudad, lo clavó en lo alto de la Acrópolis, y de la piedra salió agua de mar.\n\nPerdió el concurso, pero la marca quedó, dentro de un edificio sagrado llamado Erecteón. Siglos después, un viajero llamado Pausanias lo fue a ver y anotó dos cosas en su libro. Que en la roca estaba el dibujo de un tridente. Y que adentro había un pozo de agua salada donde, cuando soplaba el viento del sur, se escuchaban olas.",
+      "porque": "Los atenienses eligieron a Atenea, y sin embargo la marca de Poseidón siguió a la vista, dentro de un edificio sagrado. Vivían del mar y sabían que no convenía olvidarse del que perdió. Además, el tridente se parece a una herramienta real, el arpón de los pescadores.",
       "fuente": "reliquia:tridente",
       "estado": "publicado"
     }
@@ -120,7 +120,7 @@
       "id": "reliquia_egida",
       "titulo": "La prenda de los cien flecos",
       "texto": "Cuando Atenea se prepara para una batalla deja en el piso el vestido que ella misma bordó y se pone la égida sobre los hombros. Homero la describe como si la hubiera visto. Tiene cien flecos de oro trenzado, y cada uno vale lo que cien bueyes. En el centro lleva la cara de la Gorgona, para que cualquiera que quiera atacar lo piense dos veces.\n\nLo curioso es que no es un arma. No corta ni golpea. Atenea la sacude, y los que venían corriendo a pelear sienten de golpe que tienen algo que hacer en otro lado. A los que están de su lado, en cambio, les da coraje.\n\nTambién la prestó una vez. Cuando Aquiles se quedó sin armadura, le puso la égida encima de los hombros, como quien abriga a un amigo.",
-      "porque": "El historiador Heródoto cuenta que en el norte de África las mujeres usaban capas de cuero de cabra, teñidas de rojo y llenas de flecos. Le parecieron iguales a la égida, y hasta el nombre se parecía: «aix» quiere decir cabra. Pensó que los griegos la habían copiado. Todavía hoy decimos que algo está «bajo la égida» de alguien cuando está bajo su protección.",
+      "porque": "El historiador Heródoto cuenta que en el norte de África las mujeres usaban capas de cuero de cabra, teñidas de rojo y llenas de flecos. Le parecieron iguales a la égida, y hasta el nombre se parecía: «aix» quiere decir cabra. Pensó que los griegos la habían copiado.",
       "fuente": "reliquia:egida",
       "estado": "publicado"
     }
@@ -137,7 +137,7 @@
     "capitulo": {
       "id": "reliquia_arco",
       "titulo": "El arco que cantó",
-      "texto": "Era un regalo de un amigo. Ulises lo quería tanto que no se lo llevó a Troya: lo dejó en Ítaca, guardado en su estuche, colgado de un clavo. Ahí esperó veinte años.\n\nPenélope lo bajó cuando ya no pudo demorar más a los pretendientes. Propuso una prueba: se casaría con quien tensara ese arco y pasara una flecha por el hueco de doce hachas en fila. Uno por uno lo intentaron. Lo calentaron al fuego, le pusieron grasa. No se dobló.\n\nUn mendigo pidió probar, y se rieron. Él lo dio vuelta despacio, mirando si los bichos lo habían comido. Después le puso la cuerda con la misma facilidad con que un músico cambia la cuerda de su lira. La probó con un dedo, y el arco cantó como una golondrina. La flecha pasó por las doce hachas. Ulises había vuelto a casa.",
+      "texto": "Era un regalo de un amigo. Como era un recuerdo querido, Ulises no se lo llevó a Troya: lo dejó en Ítaca, guardado en su estuche, colgado de un clavo. Ahí esperó veinte años.\n\nPenélope lo bajó cuando ya no pudo demorar más a los pretendientes. Propuso una prueba: se casaría con quien tensara ese arco y pasara una flecha por el hueco de doce hachas en fila. Uno por uno lo intentaron. Lo calentaron al fuego, le pusieron grasa. No se dobló.\n\nUn mendigo pidió probar, y se rieron. Él lo dio vuelta despacio, mirando si los bichos lo habían comido. Después le puso la cuerda con la misma facilidad con que un músico cambia la cuerda de su lira. La probó con un dedo, y el arco cantó como una golondrina. La flecha pasó por las doce hachas. Ulises había vuelto a casa.",
       "porque": "El arco funciona como una cerradura, y las manos de Ulises son la llave. Podía cambiarse la ropa y la cara, pero no lo que sabía hacer. Homero compara al arquero con un músico a propósito: hay cosas que se aprenden con tanta paciencia que pasan a ser parte de uno, y nadie te las puede sacar ni copiar.",
       "fuente": "reliquia:arco_odiseo",
       "estado": "publicado"
@@ -156,7 +156,7 @@
       "id": "reliquia_vellocino",
       "titulo": "Una nube colgada de un árbol",
       "texto": "Después de los toros, los guerreros y el dragón que nunca dormía, Jasón por fin lo vio. Colgaba de un roble enorme, y en la oscuridad del bosque parecía una nube cuando el sol recién sale y la tiñe de rojo.\n\nMientras Medea mantenía dormido al dragón, lo descolgó. Era grande como el cuero de un buey joven y pesaba, cargado de lana de oro. A cada paso, la luz del vellocino iba iluminando el suelo delante de sus pies. El poeta dice que Jasón estaba contento como una chica que juega a atrapar la luz de la luna en su vestido. Se lo ponía en un hombro, lo juntaba entre las manos: tenía miedo de que alguien se lo sacara.\n\nAl amanecer llegó al Argo. Todos se quedaron mirando, y todos quisieron tocarlo. Jasón les dijo que no, lo tapó con una manta nueva y les pidió que remaran.",
-      "porque": "El geógrafo Estrabón contó algo sobre la Cólquide, que hoy es Georgia. Los ríos de esas montañas arrastraban polvo de oro, y la gente ponía cueros de oveja en el agua para juntarlo: las pepitas se enganchaban en la lana. Él creía que de ahí salía el mito. Si tenía razón, atrás de ese tesoro hubo un cuero mojado, y alguien que lo vio brillar empezó a contar.",
+      "porque": "El geógrafo Estrabón contó algo sobre la Cólquide, en la costa este del mar Negro. Los ríos de esas montañas arrastraban polvo de oro, y la gente ponía cueros de oveja en el agua para juntarlo: las pepitas se enganchaban en la lana. Él creía que de ahí salía el mito. Si tenía razón, atrás de ese tesoro hubo un cuero mojado, y alguien que lo vio brillar empezó a contar.",
       "fuente": "reliquia:vellocino",
       "estado": "publicado"
     }
@@ -192,7 +192,7 @@
       "id": "reliquia_lira",
       "titulo": "La lira que cambió de manos",
       "texto": "La primera lira la hizo Hermes con el caparazón de una tortuga. Se la dio a Apolo para que lo perdonara. Y Apolo, que era el mejor músico de los dioses, se la regaló a un hombre: era Orfeo.\n\nCuentan que la lira tenía nueve cuerdas, una por cada musa, y que la mamá de Orfeo era una de ellas. Con esa lira caminaban los árboles, se quedaban quietos los ríos y hasta el rey del mundo subterráneo dijo que sí.\n\nCuando Orfeo ya no estuvo, la lira subió al cielo. Es una constelación que tiene una de las estrellas más brillantes de todas: Vega.",
-      "porque": "Los griegos ponían en el cielo lo que no querían olvidar. Eligieron la lira, el instrumento, y no a Orfeo: el músico se va, la música queda. Vega brilla tanto que fue una de las primeras estrellas a las que se les sacó una foto, en 1850. Desde Argentina se la busca en invierno, bien bajita, mirando hacia el norte.",
+      "porque": "Los griegos ponían en el cielo lo que no querían olvidar. Eligieron la lira, el instrumento, y no a Orfeo: el músico se va, la música queda. Vega brilla tanto que fue una de las primeras estrellas a las que se les sacó una foto, en 1850.",
       "fuente": "reliquia:lira",
       "estado": "publicado"
     }
@@ -245,8 +245,8 @@
     "capitulo": {
       "id": "reliquia_piel",
       "titulo": "La única herramienta que servía",
-      "texto": "Hércules ya había vencido al león de Nemea y tenía un problema que nadie había previsto. Quería llevarse la piel, y la piel no se podía cortar. Probó con el cuchillo de hierro. Probó con piedras afiladas. Nada le hacía ni un rasguño, y era lógico: por eso el león había sido invencible.\n\nEntonces algún dios, cuenta él mismo, le puso la idea en la cabeza. ¿Qué cosa en el mundo era tan dura como esa piel? Miró las patas del león. Las garras.\n\nCon ellas cortó lo que ningún metal había podido cortar, y se la puso encima, con la cabeza del león como casco. Cuando volvió con el león vencido, el rey Euristeo se asustó tanto que mandó hacer una vasija enorme de bronce para esconderse adentro, y desde ese día le mandó los trabajos por mensajero.",
-      "porque": "Todos recuerdan a Hércules por la fuerza, y el primer trabajo termina con una idea. La solución estaba adentro del problema. Los artistas griegos solían dibujarlo con esa piel, y por eso lo reconocemos en miles de vasijas: contaba quién era sin escribir su nombre.",
+      "texto": "Hércules ya había vencido al león de Nemea y tenía un problema que nadie había previsto. Quería llevarse la piel, y la piel no se podía cortar. Probó con el cuchillo de hierro. Probó con piedras afiladas. Nada le hacía ni un rasguño, y era lógico: por eso el león había sido invencible.\n\nEntonces algún dios, cuenta él mismo, le puso la idea en la cabeza. ¿Qué cosa en el mundo era tan dura como esa piel? Miró las patas del león. Las garras.\n\nCon ellas cortó lo que ningún metal había podido cortar, y se la puso encima. Cuando volvió con el león vencido, el rey Euristeo se asustó tanto que mandó hacer una vasija enorme de bronce para esconderse adentro, y desde ese día le mandó los trabajos por mensajero.",
+      "porque": "Todos recuerdan a Hércules por la fuerza, y el primer trabajo termina con una idea. La solución estaba adentro del problema. La piel es una de sus señas más conocidas: los artistas griegos lo mostraban con ella, y así contaban quién era sin escribir su nombre.",
       "fuente": "reliquia:piel_leon",
       "estado": "publicado"
     }
@@ -258,12 +258,12 @@
     "personaje": "horus",
     "condicion": "mapa:batallas_horus",
     "gesto": "seguir:circulo",
-    "enigma": "Se rompió y se curó, y por eso protege. Su nombre quiere decir «el que está sano otra vez».",
+    "enigma": "Se rompió y se curó, y por eso protege. Su nombre quiere decir «sano».",
     "estado": "publicado",
     "capitulo": {
       "id": "reliquia_ojo",
       "titulo": "El ojo que se curó",
-      "texto": "Los ojos de Horus eran azules como el mar en verano, y en ellos se podía ver el futuro. Un día Ra le pidió que lo dejara mirar. Mientras miraba, pasó por ahí un cerdo negro, enorme. «¡Fijate qué animal!», dijo Ra, y Horus se distrajo un instante.\n\nEl cerdo era Set disfrazado. Le lanzó un golpe de fuego a los ojos y desapareció.\n\nHorus gritó de dolor y de furia. Pero el ojo no se perdió: Thot, el dios sabio, lo curó y lo dejó entero. Desde entonces los egipcios lo llamaron udyat, que quiere decir «el que está sano otra vez», y lo llevaban colgado para que los cuidara.",
+      "texto": "Los ojos de Horus eran azules como el mar en verano, y en ellos se podía ver el futuro. Un día Ra le pidió que lo dejara mirar. Mientras miraba, pasó por ahí un cerdo negro, enorme. «¡Fijate qué animal!», dijo Ra, y Horus se distrajo un instante.\n\nEl cerdo era Set disfrazado. Le lanzó un golpe de fuego a los ojos y desapareció.\n\nHorus gritó de dolor y de furia. Pero el ojo no se perdió: Thot, el dios sabio, lo curó y lo dejó entero. Desde entonces los egipcios lo llamaron udyat, que quiere decir «sano», y lo llevaban atado al brazo o a la muñeca para que los cuidara.",
       "porque": "Podrían haber elegido como amuleto un ojo que nunca se hubiera lastimado. Eligieron este, porque sabía curarse. Los egipcios creían que esa fuerza para volver a estar bien se le pasaba a quien lo llevaba puesto.",
       "fuente": "reliquia:ojo_horus",
       "estado": "publicado"
@@ -300,7 +300,7 @@
       "id": "reliquia_barca",
       "titulo": "El día que se detuvo el sol",
       "texto": "Ra cruzaba el cielo en una barca con remeros. La llamaban la Barca de los Millones de Años.\n\nUn día, en los pantanos, un escorpión picó al pequeño Horus. Su mamá, Isis, lo encontró sin respirar. Sabía muchísima magia, pero esa vez no le alcanzaba, y gritó hacia el cielo con todas sus fuerzas. Los remeros la oyeron y soltaron los remos. El sol se quedó quieto.\n\nDe la barca bajó Thot, con las palabras más poderosas que existían. «No tengas miedo», le dijo a Isis. «Vine del cielo a curar a tu hijo.» Habló, el veneno salió y Horus volvió a respirar. Recién entonces los remeros agarraron los remos, y el día siguió.",
-      "porque": "Los egipcios contaban el tiempo mirando el sol, así que detener la barca era detener todo. El cuento dice que la vida de un solo chico valía eso. Cerca de la gran pirámide de Keops se encontró una barca de verdad, de cedro, enterrada hace más de cuatro mil años.",
+      "porque": "Los egipcios contaban el tiempo mirando el sol, así que detener la barca era detener todo. El cuento dice que la vida de un solo chico valía eso.",
       "fuente": "reliquia:barca_ra",
       "estado": "publicado"
     }
@@ -312,12 +312,12 @@
     "personaje": "isis",
     "condicion": "mapa:busqueda_isis",
     "gesto": "seguir:ocho",
-    "enigma": "Se parece a la cruz de la vida, pero con los brazos bajos. No está atado para sujetar: está atado para cuidar.",
+    "enigma": "Se parece a la cruz de la vida, pero es un lazo. No está atado para sujetar: está atado para cuidar.",
     "estado": "publicado",
     "capitulo": {
       "id": "reliquia_nudo",
       "titulo": "Un nudo para cuidar",
-      "texto": "El nudo de Isis se llama tyet. Es una tira de tela atada con una vuelta arriba y las puntas colgando a los costados. Se parece mucho al anj, el signo de la vida, solo que con los brazos hacia abajo, como quien descansa.\n\nLos egipcios lo tallaban en piedra roja, y lo ponían en el cuello de quien empezaba el viaje al otro mundo. Había un conjuro para eso en el Libro de los Muertos. Con él se buscaba que el poder de Isis cuidara ese cuerpo y lo protegiera de todo mal.\n\nEra lo que Isis había hecho con Osiris: buscarlo, juntarlo y no dejarlo solo.",
+      "texto": "El nudo de Isis se llama tyet. Es un lazo, como el de una faja atada con un moño largo adelante. Se parece al anj, el signo de la vida, que también es una especie de faja.\n\nLos egipcios lo tallaban en piedra roja, y lo ponían en el cuello de quien empezaba el viaje al otro mundo. Había un conjuro para eso en el Libro de los Muertos. Con él se buscaba que el poder de Isis cuidara ese cuerpo y lo protegiera de todo mal.\n\nEra lo que Isis había hecho con Osiris: buscarlo, juntarlo y no dejarlo solo.",
       "porque": "Un nudo une dos cosas que estaban sueltas, y eso es lo que hace Isis en casi todos sus mitos: junta, ata, repara. No necesita una espada. Su símbolo es algo que cualquiera sabe hacer con una tira de tela.",
       "fuente": "reliquia:nudo_isis",
       "estado": "publicado"
@@ -407,7 +407,7 @@
     "capitulo": {
       "id": "reliquia_espejo",
       "titulo": "El rey que se vio la cara",
-      "texto": "El nombre de Tezcatlipoca quiere decir «espejo que humea». Llevaba un espejo negro y brillante, y miraba ahí todo lo que hacían las personas.\n\nUna vez lo usó de otra manera. Quetzalcóatl, el rey de Tollan, vivía encerrado en su casa. Tezcatlipoca envolvió el espejo y fue a verlo. Los guardias quisieron ver qué traía, pero se negó: «Solo se lo voy a mostrar al rey».\n\nCuando por fin entró, le puso el espejo delante. Quetzalcóatl se vio los ojos hundidos y la cara llena de marcas, y se asustó muchísimo. «Si mi pueblo me ve», dijo, «va a salir corriendo». No se animó a salir hasta que un artista le hizo un traje de plumas y una máscara de turquesa.",
+      "texto": "El nombre de Tezcatlipoca quiere decir «espejo que humea». Llevaba un espejo negro y brillante, y miraba ahí todo lo que hacían las personas.\n\nUna vez lo usó de otra manera. Quetzalcóatl, el rey de Tollan, vivía muy resguardado en su casa. Tezcatlipoca envolvió el espejo y fue a verlo. Los guardias quisieron ver qué traía, pero se negó: «Solo se lo voy a mostrar al rey».\n\nCuando por fin entró, le puso el espejo delante. Quetzalcóatl se vio los ojos hundidos y la cara llena de marcas, y se asustó muchísimo. «Si mi pueblo me ve», dijo, «va a salir corriendo». No se animó a salir hasta que un artista le hizo un traje de plumas y una máscara de turquesa.",
       "porque": "El espejo no mintió, pero tampoco dijo toda la verdad: mostró una cara, no a un buen rey. A veces la trampa no está en lo que te muestran, sino en hacerte creer que eso es todo lo que sos.",
       "fuente": "reliquia:espejo_humeante",
       "estado": "publicado"
@@ -461,7 +461,7 @@
     "capitulo": {
       "id": "reliquia_piedra",
       "titulo": "Un corazón para el camino",
-      "texto": "El viaje hasta la casa de Mictlantecuhtli era largo, y nadie salía con las manos vacías. A cada persona que partía le ponían en la boca una piedra verde. Decían que esa piedra iba a ser su corazón.\n\nLa de los reyes y los nobles era de jade, una piedra muy valiosa. La de los demás era una piedra verde más sencilla, o de obsidiana, la piedra negra de los volcanes. Pero todos llevaban una.\n\nNi siquiera los dioses se quedaban sin la suya. Se contaba que, cuando los dioses antiguos se fueron, sus servidores envolvieron sus mantos en un palo y pusieron adentro una piedrita verde, para que tuviera corazón.",
+      "texto": "El viaje hasta la casa de Mictlantecuhtli era largo, y nadie salía con las manos vacías. A cada persona que partía le ponían en la boca una piedra. Decían que esa piedra iba a ser su corazón.\n\nLa de los reyes y los nobles era de jade, una piedra verde muy valiosa. La de los demás era una piedra de poco valor. Pero todos llevaban una.\n\nNi siquiera los dioses se quedaban sin la suya. Se contaba que, cuando los dioses antiguos se fueron, sus servidores envolvieron sus mantos en un palo y pusieron adentro una piedrita verde, para que tuviera corazón.",
       "porque": "El jade era tan apreciado que solo podían usarlo las personas de alto rango. Su verde hace pensar en el agua y en el maíz que brota: en lo que está vivo. Una piedra no se gasta ni se enferma, así que era un buen corazón para un viaje tan largo.",
       "fuente": "reliquia:piedra_verde",
       "estado": "publicado"

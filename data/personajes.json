@@ -66,7 +66,7 @@
       {
         "id": "encrucijada_camino",
         "titulo": "El camino que nadie quería",
-        "texto": "Cuando tuvo fuerza suficiente, Teseo levantó la roca donde su padre había escondido una espada y unas sandalias. Era la señal: ya podía ir a buscarlo a Atenas. Su mamá y su abuelo le rogaron que fuera en barco. Por tierra había un bandido en cada tramo, y su abuelo se los nombró uno por uno.\n\nTeseo pensó en Hércules, su héroe preferido, que limpiaba los caminos de gente así. Le dio vergüenza la idea de esquivar por mar lo que Hércules hubiera ido a buscar. Eligió la tierra. Se prometió no atacar a nadie que no lo atacara primero, y enfrentó a los bandidos de a uno. A cada uno lo venció con la misma trampa que ese bandido usaba contra los viajeros.\n\nCuando llegó a Atenas todavía no conocía a su padre. Pero la ciudad ya conocía su nombre, porque por primera vez en años la gente podía viajar tranquila.",
+        "texto": "Cuando tuvo fuerza suficiente, Teseo levantó la roca donde su padre había escondido una espada y unas sandalias. Era la señal: ya podía ir a buscarlo a Atenas. Su mamá y su abuelo le rogaron que fuera en barco. Por tierra había un bandido en cada tramo, y su abuelo se los nombró uno por uno.\n\nTeseo pensó en Hércules, su héroe preferido, que limpiaba los caminos de gente así. Le dio vergüenza la idea de esquivar por mar lo que Hércules hubiera ido a buscar. Eligió la tierra. Se prometió no atacar a nadie que no lo atacara primero, y enfrentó a los bandidos de a uno. A cada uno lo venció con la misma trampa que ese bandido usaba contra los viajeros.\n\nCuando llegó a Atenas todavía no conocía a su padre. Pero la ciudad ya conocía su nombre, porque había vencido a los bandidos del camino.",
         "porque": "Los atenienses contaban esta historia para explicar cómo se hace un héroe: no alcanza con ser hijo de un rey, hay que elegir algo difícil que les sirva a otros. También hablaban de su propia época. Un camino seguro cambia un país entero, porque permite comerciar, visitar y aprender. Para ellos, abrir una ruta era una hazaña tan grande como vencer a un monstruo.",
         "fuente": "encrucijada:camino_bandidos",
         "estado": "publicado"
@@ -120,7 +120,7 @@
       "Fuerza sobrehumana",
       "Resistencia infinita"
     ],
-    "historia": "Hércules fue el héroe más fuerte de toda Grecia, y le encargaron doce trabajos que parecían imposibles. Venció a la Hidra, una serpiente de muchas cabezas que se volvía más difícil con cada intento. Capturó al enorme león de Nemea, cuya piel nada podía atravesar. Y limpió en un solo día los establos de Augías desviando un río entero para que el agua hiciera el trabajo. Uno por uno, completó los doce desafíos que nadie creía posibles.",
+    "historia": "Hércules fue el héroe griego más famoso, y le encargaron doce trabajos que parecían imposibles. Venció a la Hidra, una serpiente de muchas cabezas que se volvía más difícil con cada intento. Capturó al enorme león de Nemea, cuya piel nada podía atravesar. Y limpió en un solo día los establos de Augías desviando un río entero para que el agua hiciera el trabajo. Uno por uno, completó los doce desafíos que nadie creía posibles.",
     "porque": "Cada trabajo era «imposible» y Hércules siempre encontró la manera: a veces con fuerza, a veces con ingenio. El mito enseña a perseverar cuando la tarea parece más grande que uno.",
     "atributos": {
       "fuerza": 10,
@@ -138,7 +138,7 @@
       {
         "id": "base",
         "titulo": "El héroe de los doce trabajos",
-        "texto": "Hércules fue el héroe más fuerte de toda Grecia, y le encargaron doce trabajos que parecían imposibles. Venció a la Hidra, una serpiente de muchas cabezas que se volvía más difícil con cada intento. Capturó al enorme león de Nemea, cuya piel nada podía atravesar. Y limpió en un solo día los establos de Augías desviando un río entero para que el agua hiciera el trabajo. Uno por uno, completó los doce desafíos que nadie creía posibles.",
+        "texto": "Hércules fue el héroe griego más famoso, y le encargaron doce trabajos que parecían imposibles. Venció a la Hidra, una serpiente de muchas cabezas que se volvía más difícil con cada intento. Capturó al enorme león de Nemea, cuya piel nada podía atravesar. Y limpió en un solo día los establos de Augías desviando un río entero para que el agua hiciera el trabajo. Uno por uno, completó los doce desafíos que nadie creía posibles.",
         "porque": "Cada trabajo era «imposible» y Hércules siempre encontró la manera: a veces con fuerza, a veces con ingenio. El mito enseña a perseverar cuando la tarea parece más grande que uno.",
         "fuente": "descubrimiento",
         "estado": "publicado"
@@ -154,7 +154,7 @@
       {
         "id": "establos_augias",
         "titulo": "Los establos de Augías",
-        "texto": "El rey Augías tenía tres mil animales, y sus establos no se limpiaban hacía muchísimos años. A Hércules le dieron un solo día para dejarlos impecables: era una trampa, porque nadie podía lograrlo ni con mil palas. Hércules no agarró ninguna. Caminó el terreno, miró cómo bajaba el agua desde las montañas y se puso a cavar una zanja enorme. Después rompió una pared de los establos de cada lado y desvió el río Alfeo entero: el agua entró rugiendo por una punta, arrasó años de mugre y se la llevó por la otra. Cuentan que también sumó las aguas del río Peneo, por si una corriente no alcanzaba. Antes del atardecer, el trabajo imposible estaba terminado — y Hércules casi no se ensució las manos.",
+        "texto": "El rey Augías tenía tres mil animales, y sus establos no se limpiaban hacía muchísimos años. A Hércules le dieron un solo día para dejarlos impecables: era una trampa, porque nadie podía lograrlo ni con mil palas. Hércules no agarró ninguna. Caminó el terreno, miró cómo bajaba el agua desde las montañas y se puso a cavar una zanja enorme. Después abrió un boquete en los cimientos de los establos, dejó otra salida y desvió el río Alfeo entero: el agua entró rugiendo por una punta, arrasó años de mugre y se la llevó por la otra. Cuentan que también sumó las aguas del río Peneo, por si una corriente no alcanzaba. Ese mismo día, el trabajo imposible estaba terminado — y Hércules casi no se ensució las manos.",
         "porque": "Los griegos, que construían canales y desviaban agua para regar sus campos, admiraban a quien ponía a la naturaleza a trabajar a su favor. Por eso su héroe más fuerte gana este trabajo sin usar la fuerza contra nadie: la usa para cavar, que es fuerza al servicio de una idea. El mito guarda una lección de ingeniería: antes de empujar más fuerte, conviene preguntarse si el agua puede empujar por vos.",
         "fuente": "ordena:establos_augias",
         "estado": "publicado"
@@ -202,8 +202,8 @@
       {
         "id": "reliquia_piel",
         "titulo": "La única herramienta que servía",
-        "texto": "Hércules ya había vencido al león de Nemea y tenía un problema que nadie había previsto. Quería llevarse la piel, y la piel no se podía cortar. Probó con el cuchillo de hierro. Probó con piedras afiladas. Nada le hacía ni un rasguño, y era lógico: por eso el león había sido invencible.\n\nEntonces algún dios, cuenta él mismo, le puso la idea en la cabeza. ¿Qué cosa en el mundo era tan dura como esa piel? Miró las patas del león. Las garras.\n\nCon ellas cortó lo que ningún metal había podido cortar, y se la puso encima, con la cabeza del león como casco. Cuando volvió con el león vencido, el rey Euristeo se asustó tanto que mandó hacer una vasija enorme de bronce para esconderse adentro, y desde ese día le mandó los trabajos por mensajero.",
-        "porque": "Todos recuerdan a Hércules por la fuerza, y el primer trabajo termina con una idea. La solución estaba adentro del problema. Los artistas griegos solían dibujarlo con esa piel, y por eso lo reconocemos en miles de vasijas: contaba quién era sin escribir su nombre.",
+        "texto": "Hércules ya había vencido al león de Nemea y tenía un problema que nadie había previsto. Quería llevarse la piel, y la piel no se podía cortar. Probó con el cuchillo de hierro. Probó con piedras afiladas. Nada le hacía ni un rasguño, y era lógico: por eso el león había sido invencible.\n\nEntonces algún dios, cuenta él mismo, le puso la idea en la cabeza. ¿Qué cosa en el mundo era tan dura como esa piel? Miró las patas del león. Las garras.\n\nCon ellas cortó lo que ningún metal había podido cortar, y se la puso encima. Cuando volvió con el león vencido, el rey Euristeo se asustó tanto que mandó hacer una vasija enorme de bronce para esconderse adentro, y desde ese día le mandó los trabajos por mensajero.",
+        "porque": "Todos recuerdan a Hércules por la fuerza, y el primer trabajo termina con una idea. La solución estaba adentro del problema. La piel es una de sus señas más conocidas: los artistas griegos lo mostraban con ella, y así contaban quién era sin escribir su nombre.",
         "fuente": "reliquia:piel_leon",
         "estado": "publicado"
       }
@@ -492,14 +492,14 @@
         "id": "encrucijada_sirenas",
         "titulo": "Atado al mástil",
         "texto": "Circe le había avisado a Ulises: nadie que escuche a las sirenas vuelve a su casa. Él podía taparse los oídos como todos y pasar de largo. Pero quería escuchar. Entonces pensó un plan para dos personas distintas: el Ulises de ahora, que podía decidir, y el Ulises de después, que iba a perder la cabeza.\n\nAblandó cera al sol y les tapó los oídos a sus compañeros. Después les pidió que lo ataran al mástil con nudos bien firmes y les dio una orden rara: «Si les ruego que me suelten, atenme más fuerte».\n\nLas sirenas cantaron que sabían todo lo que pasaba en la tierra, y Ulises suplicó con señas que lo soltaran. Dos compañeros se levantaron y le agregaron vueltas a la soga. Recién cuando el canto se perdió en el mar lo desataron. Fue el único de su barco que lo escuchó.",
-        "porque": "Lo más astuto de Ulises acá no es vencer a las sirenas, es conocerse. Sabía que en un rato iba a querer algo malo para él, y dejó la decisión tomada antes. Todavía hoy se usa «atarse al mástil» para hablar de eso: poner tus propias reglas mientras pensás con claridad, para cuando no puedas.",
+        "porque": "Lo más astuto de Ulises acá no es vencer a las sirenas, es conocerse. Sabía que en un rato iba a querer algo malo para él, y dejó la decisión tomada antes. Eso es atarse al mástil: poner tus propias reglas mientras pensás con claridad, para cuando no puedas.",
         "fuente": "encrucijada:sirenas",
         "estado": "publicado"
       },
       {
         "id": "reliquia_arco",
         "titulo": "El arco que cantó",
-        "texto": "Era un regalo de un amigo. Ulises lo quería tanto que no se lo llevó a Troya: lo dejó en Ítaca, guardado en su estuche, colgado de un clavo. Ahí esperó veinte años.\n\nPenélope lo bajó cuando ya no pudo demorar más a los pretendientes. Propuso una prueba: se casaría con quien tensara ese arco y pasara una flecha por el hueco de doce hachas en fila. Uno por uno lo intentaron. Lo calentaron al fuego, le pusieron grasa. No se dobló.\n\nUn mendigo pidió probar, y se rieron. Él lo dio vuelta despacio, mirando si los bichos lo habían comido. Después le puso la cuerda con la misma facilidad con que un músico cambia la cuerda de su lira. La probó con un dedo, y el arco cantó como una golondrina. La flecha pasó por las doce hachas. Ulises había vuelto a casa.",
+        "texto": "Era un regalo de un amigo. Como era un recuerdo querido, Ulises no se lo llevó a Troya: lo dejó en Ítaca, guardado en su estuche, colgado de un clavo. Ahí esperó veinte años.\n\nPenélope lo bajó cuando ya no pudo demorar más a los pretendientes. Propuso una prueba: se casaría con quien tensara ese arco y pasara una flecha por el hueco de doce hachas en fila. Uno por uno lo intentaron. Lo calentaron al fuego, le pusieron grasa. No se dobló.\n\nUn mendigo pidió probar, y se rieron. Él lo dio vuelta despacio, mirando si los bichos lo habían comido. Después le puso la cuerda con la misma facilidad con que un músico cambia la cuerda de su lira. La probó con un dedo, y el arco cantó como una golondrina. La flecha pasó por las doce hachas. Ulises había vuelto a casa.",
         "porque": "El arco funciona como una cerradura, y las manos de Ulises son la llave. Podía cambiarse la ropa y la cara, pero no lo que sabía hacer. Homero compara al arquero con un músico a propósito: hay cosas que se aprenden con tanta paciencia que pasan a ser parte de uno, y nadie te las puede sacar ni copiar.",
         "fuente": "reliquia:arco_odiseo",
         "estado": "publicado"
@@ -604,7 +604,7 @@
         "id": "reliquia_egida",
         "titulo": "La prenda de los cien flecos",
         "texto": "Cuando Atenea se prepara para una batalla deja en el piso el vestido que ella misma bordó y se pone la égida sobre los hombros. Homero la describe como si la hubiera visto. Tiene cien flecos de oro trenzado, y cada uno vale lo que cien bueyes. En el centro lleva la cara de la Gorgona, para que cualquiera que quiera atacar lo piense dos veces.\n\nLo curioso es que no es un arma. No corta ni golpea. Atenea la sacude, y los que venían corriendo a pelear sienten de golpe que tienen algo que hacer en otro lado. A los que están de su lado, en cambio, les da coraje.\n\nTambién la prestó una vez. Cuando Aquiles se quedó sin armadura, le puso la égida encima de los hombros, como quien abriga a un amigo.",
-        "porque": "El historiador Heródoto cuenta que en el norte de África las mujeres usaban capas de cuero de cabra, teñidas de rojo y llenas de flecos. Le parecieron iguales a la égida, y hasta el nombre se parecía: «aix» quiere decir cabra. Pensó que los griegos la habían copiado. Todavía hoy decimos que algo está «bajo la égida» de alguien cuando está bajo su protección.",
+        "porque": "El historiador Heródoto cuenta que en el norte de África las mujeres usaban capas de cuero de cabra, teñidas de rojo y llenas de flecos. Le parecieron iguales a la égida, y hasta el nombre se parecía: «aix» quiere decir cabra. Pensó que los griegos la habían copiado.",
         "fuente": "reliquia:egida",
         "estado": "publicado"
       }
@@ -708,7 +708,7 @@
       {
         "id": "mapa_perseo",
         "titulo": "De una isla chica a los dos extremos del mundo",
-        "texto": "Perseo salió de Sérifos, una isla chiquita del mar Egeo, y llegó más lejos que casi cualquier héroe. Fue al oeste del todo, donde vivían las Gorgonas, en el borde del mundo conocido. Después voló al este, hasta la roca de Andrómeda, en una costa que hoy se puede visitar: Jaffa, al lado de Tel Aviv. Y volvió para fundar Micenas, una ciudad de piedra cuyas ruinas siguen en pie en el Peloponeso. Perseo tocó los dos extremos del mapa y dejó, al final, algo que todavía se puede tocar.",
+        "texto": "Perseo salió de Sérifos, una isla chiquita del mar Egeo, y llegó más lejos que casi cualquier héroe. Fue al oeste del todo, donde vivían las Gorgonas, en el borde del mundo conocido. Después voló al este, hasta la roca de Andrómeda, en la costa de Jaffa. Y volvió para fundar Micenas, una ciudad de piedra en el Peloponeso de la que todavía hay restos. Perseo tocó los dos extremos del mapa y dejó, al final, una ciudad de piedra.",
         "porque": "La roca de Andrómeda no es solo un cuento: los griegos señalaban una roca de verdad en la costa de Jope. Y Micenas existió. El viaje de Perseo muestra que muchos mitos empezaban en lugares reales, y que una historia servía para acordarse de un sitio lejano al que alguna vez llegó un barco.",
         "fuente": "mapa:perseo",
         "estado": "publicado"
@@ -717,7 +717,7 @@
         "id": "encrucijada_grayas",
         "titulo": "El ojo de las tres hermanas",
         "texto": "Perseo sabía a quién buscaba, pero no dónde. Hermes y Atenea lo llevaron hasta las Grayas, tres hermanas de las Gorgonas que habían nacido ya viejas. Tenían un solo ojo y un solo diente para las tres, y se los iban pasando por turno.\n\nPedirles ayuda no tenía sentido: jamás iban a traicionar a sus hermanas. Perseo miró las manos. Una se sacaba el ojo, la otra estiraba el brazo, y durante un instante el ojo no era de nadie. En ese instante lo agarró.\n\nLas Grayas lo reclamaron a los gritos. Perseo propuso un trato: se los devolvía si le mostraban el camino hacia las ninfas. Ellas eran las que guardaban las sandalias con alas, la bolsa mágica y el casco de invisibilidad. Las hermanas hablaron, y Perseo cumplió: les devolvió el ojo y el diente antes de seguir viaje.",
-        "porque": "El arma de Perseo no es la espada, es la atención. Antes de vencer a Medusa sin mirarla, tuvo que aprender a mirar lo que nadie miraba. Y el detalle del final importa: quien hace un trato y lo cumple puede seguir su camino sin dejar enemigos atrás. A los griegos les gustaba un héroe que supiera esperar el momento justo, y para ese momento tenían una palabra: kairós.",
+        "porque": "El arma de Perseo no es la espada, es la atención. Antes de vencer a Medusa sin mirarla, tuvo que aprender a mirar lo que nadie miraba. Y el detalle del final importa: quien hace un trato y lo cumple puede seguir su camino sin dejar enemigos atrás. A veces todo depende de saber esperar el momento justo.",
         "fuente": "encrucijada:ojo_compartido",
         "estado": "publicado"
       },
@@ -1214,7 +1214,7 @@
       "Diosa del amor y la magia seidr",
       "Capa de halcón para volar"
     ],
-    "historia": "Freya es la diosa nórdica del amor y de la magia seidr, la más poderosa de todas las magias. Viaja en un carro tirado por dos gatos y tiene una capa de plumas de halcón que le permite volar como un pájaro. Fue ella quien les enseñó magia a los propios dioses: hasta Odín, el más sabio, aprendió de ella.",
+    "historia": "Freya es la diosa nórdica del amor y de la magia seidr, la más poderosa de todas las magias. Viaja en un carro tirado por dos gatos y tiene una capa de plumas de halcón que le permite volar como un pájaro. Fue ella quien les enseñó magia a los propios dioses, y hasta Odín, el más sabio, la practicaba.",
     "porque": "En los mitos nórdicos, la magia más poderosa la maneja una diosa. Y Freya muestra algo más: enseñar lo que uno sabe también es una forma de poder.",
     "atributos": {
       "fuerza": 5,
@@ -1231,7 +1231,7 @@
       {
         "id": "base",
         "titulo": "La diosa de la magia",
-        "texto": "Freya es la diosa nórdica del amor y de la magia seidr, la más poderosa de todas las magias. Viaja en un carro tirado por dos gatos y tiene una capa de plumas de halcón que le permite volar como un pájaro. Fue ella quien les enseñó magia a los propios dioses: hasta Odín, el más sabio, aprendió de ella.",
+        "texto": "Freya es la diosa nórdica del amor y de la magia seidr, la más poderosa de todas las magias. Viaja en un carro tirado por dos gatos y tiene una capa de plumas de halcón que le permite volar como un pájaro. Fue ella quien les enseñó magia a los propios dioses, y hasta Odín, el más sabio, la practicaba.",
         "porque": "En los mitos nórdicos, la magia más poderosa la maneja una diosa. Y Freya muestra algo más: enseñar lo que uno sabe también es una forma de poder.",
         "fuente": "descubrimiento",
         "estado": "publicado"
@@ -1275,7 +1275,7 @@
       {
         "texto": "¿A quién le enseñó magia esta diosa, según su historia?",
         "opciones": [
-          "A los propios dioses, incluso a Odín",
+          "A los propios dioses de Asgard",
           "A los gigantes de hielo",
           "A los enanos herreros"
         ],
@@ -1288,7 +1288,7 @@
       "Un carro de dos gatos y una capa de plumas la llevan de un lado a otro."
     ],
     "pistas_historia": [
-      "Les enseñó magia a los propios dioses, hasta al más sabio de todos.",
+      "Les enseñó magia a los propios dioses, y hasta el más sabio de todos la practicaba.",
       "Viaja en un carro tirado por dos gatos."
     ],
     "espejo": "afrodita"
@@ -1828,8 +1828,8 @@
       {
         "id": "reliquia_tridente",
         "titulo": "La marca en la roca",
-        "texto": "El tridente no salió del agua. Lo hicieron los Cíclopes, gigantes de un solo ojo, cuando Zeus los sacó del pozo donde estaban encerrados. Agradecidos, les regalaron a los tres hermanos lo mejor que sabían hacer: a Zeus el rayo, a Hades el casco, a Poseidón el tridente.\n\nCon él abría la tierra, hacía brotar manantiales y calmaba tormentas. Cuando compitió con Atenea por una ciudad, lo clavó en lo alto de la Acrópolis, y de la piedra salió agua de mar.\n\nPerdió el concurso, pero la marca quedó, y alrededor construyeron un templo. Siglos después, un viajero llamado Pausanias lo fue a ver y anotó dos cosas en su libro. Que en la roca estaba el dibujo de un tridente. Y que adentro había un pozo de agua salada donde, cuando soplaba el viento del sur, se escuchaban olas.",
-        "porque": "Los atenienses eligieron a Atenea, y sin embargo no taparon la marca de Poseidón: le construyeron un templo alrededor. Vivían del mar y sabían que no convenía olvidarse del que perdió. Además, el tridente se parece a una herramienta real, el arpón de los pescadores.",
+        "texto": "El tridente no salió del agua. Lo hicieron los Cíclopes, gigantes de un solo ojo, cuando Zeus los sacó del pozo donde estaban encerrados. Agradecidos, les regalaron a los tres hermanos lo mejor que sabían hacer: a Zeus el rayo, a Hades el casco, a Poseidón el tridente.\n\nCon él abría la tierra, hacía brotar manantiales y calmaba tormentas. Cuando compitió con Atenea por una ciudad, lo clavó en lo alto de la Acrópolis, y de la piedra salió agua de mar.\n\nPerdió el concurso, pero la marca quedó, dentro de un edificio sagrado llamado Erecteón. Siglos después, un viajero llamado Pausanias lo fue a ver y anotó dos cosas en su libro. Que en la roca estaba el dibujo de un tridente. Y que adentro había un pozo de agua salada donde, cuando soplaba el viento del sur, se escuchaban olas.",
+        "porque": "Los atenienses eligieron a Atenea, y sin embargo la marca de Poseidón siguió a la vista, dentro de un edificio sagrado. Vivían del mar y sabían que no convenía olvidarse del que perdió. Además, el tridente se parece a una herramienta real, el arpón de los pescadores.",
         "fuente": "reliquia:tridente",
         "estado": "publicado"
       }
@@ -2038,8 +2038,8 @@
       {
         "id": "mapa_demeter",
         "titulo": "El mapa de las estaciones",
-        "texto": "Todo empezó en un prado de Enna, en el centro de Sicilia, donde Perséfone desapareció. Su mamá, Deméter, la buscó por todos lados con dos antorchas encendidas, cruzando tierras y mares. Cansada, se detuvo en Eleusis, cerca de Atenas, y ahí los griegos le construyeron un santuario que todavía se puede visitar. Cuando Perséfone volvió, pero solo por una parte del año, nacieron las estaciones: cuando madre e hija están juntas es primavera; cuando se separan, llega el invierno. Un mito para explicar el calendario, atado a lugares reales.",
-        "porque": "Los griegos veían que el año cambiaba: crecían las plantas, después se secaban, después volvían. Ataron esa idea a un prado de Sicilia y a un santuario cerca de Atenas. Así, la geografía y las estaciones se explicaban con una misma historia que se podía visitar.",
+        "texto": "Todo empezó en un prado de Enna, en el centro de Sicilia, donde Perséfone desapareció. Su mamá, Deméter, la buscó por todos lados con dos antorchas encendidas, cruzando tierras y mares. Cansada, se detuvo en Eleusis, cerca de Atenas, y ahí los griegos le construyeron un santuario cuyas ruinas desenterraron los arqueólogos. Cuando Perséfone volvió, pero solo por una parte del año, nacieron las estaciones: cuando madre e hija están juntas es primavera; cuando se separan, llega el invierno. Un mito para explicar el calendario, atado a lugares reales.",
+        "porque": "Los griegos veían que el año cambiaba: crecían las plantas, después se secaban, después volvían. Ataron esa idea a un prado de Sicilia y a un santuario cerca de Atenas. Así, la geografía y las estaciones se explicaban con una misma historia atada al mapa.",
         "fuente": "mapa:demeter_persefone",
         "estado": "publicado"
       },
@@ -2187,9 +2187,9 @@
     "titulo": "La guardiana del hogar",
     "dones": [
       "Diosa del hogar y del fuego de la casa",
-      "La más serena del Olimpo"
+      "La diosa del rostro sereno"
     ],
-    "historia": "Hestia es la diosa griega del hogar y del fuego que arde en cada casa. Es la más tranquila y serena de todos los dioses del Olimpo: no participa en peleas ni en aventuras ruidosas, prefiere cuidar que el fuego de cada familia siga encendido. Cada casa griega tenía un fuego dedicado a ella, y también las ciudades mantenían uno público en su nombre.",
+    "historia": "Hestia es la diosa griega del hogar y del fuego que arde en cada casa. Los artistas la mostraban con un rostro serio y sereno, y su lugar es el fuego que cada familia mantiene encendido. Cada casa griega tenía un fuego dedicado a ella, y también las ciudades tenían uno público, que llevaba su nombre.",
     "porque": "Para los griegos, el hogar era el centro de todo: por eso le dedicaron una diosa entera solo para representar ese calor tranquilo que sostiene a una familia.",
     "atributos": {
       "fuerza": 3,
@@ -2206,7 +2206,7 @@
       {
         "id": "base",
         "titulo": "La guardiana del hogar",
-        "texto": "Hestia es la diosa griega del hogar y del fuego que arde en cada casa. Es la más tranquila y serena de todos los dioses del Olimpo: no participa en peleas ni en aventuras ruidosas, prefiere cuidar que el fuego de cada familia siga encendido. Cada casa griega tenía un fuego dedicado a ella, y también las ciudades mantenían uno público en su nombre.",
+        "texto": "Hestia es la diosa griega del hogar y del fuego que arde en cada casa. Los artistas la mostraban con un rostro serio y sereno, y su lugar es el fuego que cada familia mantiene encendido. Cada casa griega tenía un fuego dedicado a ella, y también las ciudades tenían uno público, que llevaba su nombre.",
         "porque": "Para los griegos, el hogar era el centro de todo: por eso le dedicaron una diosa entera solo para representar ese calor tranquilo que sostiene a una familia.",
         "fuente": "descubrimiento",
         "estado": "publicado"
@@ -2231,7 +2231,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Qué mantenían las ciudades griegas en nombre de Hestia?",
+        "texto": "¿Qué tenían las ciudades griegas dedicado a Hestia?",
         "opciones": [
           "Un fuego público",
           "Un templo de mármol",
@@ -2240,22 +2240,22 @@
         "correcta": 0
       },
       {
-        "texto": "¿Cómo es el carácter de Hestia comparado con otros dioses?",
+        "texto": "¿Cómo es el rostro de Hestia en las obras de los artistas?",
         "opciones": [
-          "Es la más tranquila y serena",
-          "Es la más peleadora",
-          "Es la más celosa"
+          "Sereno",
+          "Furioso",
+          "Burlón"
         ],
         "correcta": 0
       }
     ],
     "pistas_deduccion": [
-      "Es la más calma de todos los dioses: jamás se mete en peleas ni conquistas.",
+      "Los artistas solían mostrarla de pie, con un rostro serio y sereno.",
       "Su bondad es máxima, y su astucia iguala exactamente a su valentía.",
       "Cada casa griega guardaba, solo para ella, un fuego que nunca debía apagarse."
     ],
     "pistas_historia": [
-      "Nunca participa en peleas ni en aventuras: prefiere cuidar.",
+      "Dos grandes dioses quisieron casarse con ella, y dijo que no.",
       "Cada casa tenía encendido un fuego dedicado a ella."
     ],
     "imagen": "imagenes/hestia.jpg"
@@ -2270,7 +2270,7 @@
       "Dios del sol, la música y la poesía",
       "El oráculo de Delfos"
     ],
-    "historia": "Apolo es el dios griego del sol, la música y la poesía. Con su lira tocaba la música más hermosa que se había escuchado, capaz de calmar a cualquiera. En su templo de Delfos, la gente viajaba desde lugares lejanos para hacerle preguntas sobre el futuro a través de su oráculo. Es hermano mellizo de Artemisa: él representa el día, ella la noche.",
+    "historia": "Apolo es el dios griego del sol, la música y la poesía. Con su lira tocaba la música más hermosa que se había escuchado, capaz de calmar a cualquiera. En su templo de Delfos, la gente viajaba desde lugares lejanos para hacerle preguntas sobre el futuro a través de su oráculo. Es hermano mellizo de Artemisa: con el tiempo, a él lo unieron con el sol y a ella con la luna.",
     "porque": "Apolo junta en un solo dios dos cosas que los griegos valoraban muchísimo: el arte y el conocimiento. Para ellos, la belleza y la sabiduría iban de la mano.",
     "atributos": {
       "fuerza": 6,
@@ -2287,7 +2287,7 @@
       {
         "id": "base",
         "titulo": "El dios del sol y la música",
-        "texto": "Apolo es el dios griego del sol, la música y la poesía. Con su lira tocaba la música más hermosa que se había escuchado, capaz de calmar a cualquiera. En su templo de Delfos, la gente viajaba desde lugares lejanos para hacerle preguntas sobre el futuro a través de su oráculo. Es hermano mellizo de Artemisa: él representa el día, ella la noche.",
+        "texto": "Apolo es el dios griego del sol, la música y la poesía. Con su lira tocaba la música más hermosa que se había escuchado, capaz de calmar a cualquiera. En su templo de Delfos, la gente viajaba desde lugares lejanos para hacerle preguntas sobre el futuro a través de su oráculo. Es hermano mellizo de Artemisa: con el tiempo, a él lo unieron con el sol y a ella con la luna.",
         "porque": "Apolo junta en un solo dios dos cosas que los griegos valoraban muchísimo: el arte y el conocimiento. Para ellos, la belleza y la sabiduría iban de la mano.",
         "fuente": "descubrimiento",
         "estado": "publicado"
@@ -2353,7 +2353,7 @@
     ],
     "pistas_historia": [
       "La gente viajaba desde muy lejos para preguntarle por el futuro.",
-      "Representa el día y su melliza representa la noche."
+      "Con el tiempo lo unieron con el sol, y a su melliza con la luna."
     ],
     "espejo": "balder"
   },
@@ -2368,7 +2368,7 @@
       "Diosa de la caza y la luna",
       "Protectora de los animales salvajes"
     ],
-    "historia": "Artemisa es la diosa griega de la caza y de la luna, y hermana melliza de Apolo: mientras él representa el sol, ella representa la noche. Lleva siempre su arco, con el que nunca falla un tiro, y protege a los animales salvajes del bosque. A diferencia de otras diosas, eligió vivir libre e independiente, sin atarse a nadie.",
+    "historia": "Artemisa es la diosa griega de la caza y de la luna, y hermana melliza de Apolo: con el tiempo, a él lo unieron con el sol y a ella con la luna. Lleva siempre su arco, con el que nunca falla un tiro, y protege a los animales salvajes del bosque. A diferencia de otras diosas, eligió vivir libre e independiente, sin atarse a nadie.",
     "porque": "Los griegos la admiraban como un espejo distinto de la feminidad de su época: una diosa fuerte, independiente y dueña de sus propias decisiones.",
     "atributos": {
       "fuerza": 7,
@@ -2385,7 +2385,7 @@
       {
         "id": "base",
         "titulo": "La diosa de la caza y la luna",
-        "texto": "Artemisa es la diosa griega de la caza y de la luna, y hermana melliza de Apolo: mientras él representa el sol, ella representa la noche. Lleva siempre su arco, con el que nunca falla un tiro, y protege a los animales salvajes del bosque. A diferencia de otras diosas, eligió vivir libre e independiente, sin atarse a nadie.",
+        "texto": "Artemisa es la diosa griega de la caza y de la luna, y hermana melliza de Apolo: con el tiempo, a él lo unieron con el sol y a ella con la luna. Lleva siempre su arco, con el que nunca falla un tiro, y protege a los animales salvajes del bosque. A diferencia de otras diosas, eligió vivir libre e independiente, sin atarse a nadie.",
         "porque": "Los griegos la admiraban como un espejo distinto de la feminidad de su época: una diosa fuerte, independiente y dueña de sus propias decisiones.",
         "fuente": "descubrimiento",
         "estado": "publicado"
@@ -2554,7 +2554,7 @@
       "Diosa del amor y la belleza",
       "Nació de la espuma del mar"
     ],
-    "historia": "Afrodita es la diosa griega del amor y la belleza. Los mitos cuentan que nació de la espuma del mar; los artistas la imaginaron llegando a la orilla sobre una concha. Es capaz de despertar el amor entre dioses y mortales con solo proponérselo, y su sola presencia hace más bello todo lo que la rodea.",
+    "historia": "Afrodita es la diosa griega del amor y la belleza. Los mitos cuentan que nació de la espuma del mar; mucho después se la imaginó llegando a la orilla sobre una concha. Es capaz de despertar el amor entre dioses y mortales con solo proponérselo, y cuando pisó la orilla, la hierba creció bajo sus pies.",
     "porque": "Para los griegos, el amor era una fuerza tan poderosa e imposible de controlar que necesitaba tener su propia diosa. Afrodita mostraba que ese sentimiento merecía tanto respeto como la guerra o la sabiduría.",
     "atributos": {
       "fuerza": 3,
@@ -2571,7 +2571,7 @@
       {
         "id": "base",
         "titulo": "La diosa del amor y la belleza",
-        "texto": "Afrodita es la diosa griega del amor y la belleza. Los mitos cuentan que nació de la espuma del mar; los artistas la imaginaron llegando a la orilla sobre una concha. Es capaz de despertar el amor entre dioses y mortales con solo proponérselo, y su sola presencia hace más bello todo lo que la rodea.",
+        "texto": "Afrodita es la diosa griega del amor y la belleza. Los mitos cuentan que nació de la espuma del mar; mucho después se la imaginó llegando a la orilla sobre una concha. Es capaz de despertar el amor entre dioses y mortales con solo proponérselo, y cuando pisó la orilla, la hierba creció bajo sus pies.",
         "porque": "Para los griegos, el amor era una fuerza tan poderosa e imposible de controlar que necesitaba tener su propia diosa. Afrodita mostraba que ese sentimiento merecía tanto respeto como la guerra o la sabiduría.",
         "fuente": "descubrimiento",
         "estado": "publicado"
@@ -2612,7 +2612,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Cómo imaginaron muchos artistas su llegada a la orilla?",
+        "texto": "Según se la imaginó mucho después, ¿cómo llegó a la orilla?",
         "opciones": [
           "Flotando sobre una concha",
           "En un carro de oro",
@@ -2633,11 +2633,11 @@
     "pistas_deduccion": [
       "Puede encender un sentimiento entre dos corazones con solo desearlo.",
       "Su astucia iguala a su magia, y su valentía es exactamente el doble de su fuerza.",
-      "Muchos artistas la pintaron llegando a la orilla sobre una concha, recién nacida de la espuma del mar."
+      "A veces se la imagina llegando a la orilla sobre una concha, recién nacida de la espuma del mar."
     ],
     "pistas_historia": [
       "Puede hacer que dos personas se enamoren con solo proponérselo.",
-      "Nació de la espuma del mar, y muchos artistas la pintaron sobre una concha."
+      "Nació de la espuma del mar, y hay quien la imagina llegando sobre una concha."
     ],
     "espejo": "freya"
   },
@@ -2932,7 +2932,7 @@
       "La victoria alada",
       "Vuela junto a quien está por ganar"
     ],
-    "historia": "Nike es la diosa griega de la victoria, y casi siempre se la representa con alas, lista para volar junto a quien está por ganar una competencia o una batalla. Los griegos la esculpían en templos y en monedas como símbolo de triunfo. Su nombre sigue tan presente hoy que una marca de zapatillas muy famosa se llama igual que ella.",
+    "historia": "Nike es la diosa griega de la victoria, y casi siempre se la representa con alas, lista para volar junto a quien está por ganar una competencia o una batalla. Los griegos la esculpían en templos y en monedas como símbolo de triunfo. Su nombre, en griego, quiere decir justamente «victoria».",
     "porque": "Nike encarna ese instante exacto del triunfo: los griegos la ponían en todos lados donde querían celebrar un logro, desde templos hasta monedas.",
     "atributos": {
       "fuerza": 4,
@@ -2949,7 +2949,7 @@
       {
         "id": "base",
         "titulo": "La victoria alada",
-        "texto": "Nike es la diosa griega de la victoria, y casi siempre se la representa con alas, lista para volar junto a quien está por ganar una competencia o una batalla. Los griegos la esculpían en templos y en monedas como símbolo de triunfo. Su nombre sigue tan presente hoy que una marca de zapatillas muy famosa se llama igual que ella.",
+        "texto": "Nike es la diosa griega de la victoria, y casi siempre se la representa con alas, lista para volar junto a quien está por ganar una competencia o una batalla. Los griegos la esculpían en templos y en monedas como símbolo de triunfo. Su nombre, en griego, quiere decir justamente «victoria».",
         "porque": "Nike encarna ese instante exacto del triunfo: los griegos la ponían en todos lados donde querían celebrar un logro, desde templos hasta monedas.",
         "fuente": "descubrimiento",
         "estado": "publicado"
@@ -2965,11 +2965,11 @@
     ],
     "preguntas": [
       {
-        "texto": "¿Qué marca de zapatillas se llama igual que la diosa griega de la victoria?",
+        "texto": "¿De qué es diosa?",
         "opciones": [
-          "Nike",
-          "Adidas",
-          "Puma"
+          "La victoria",
+          "La guerra",
+          "La fortuna"
         ],
         "correcta": 0
       },
@@ -2995,7 +2995,7 @@
     "pistas_deduccion": [
       "En la mitología griega, revolotea junto a quien está por conquistar un triunfo.",
       "Su valentía es exactamente el doble de su fuerza.",
-      "Hoy, una marca de zapatillas conocida en todo el mundo lleva puesto su nombre."
+      "Su nombre, en griego, es la misma palabra que significa «victoria»."
     ],
     "pistas_historia": [
       "Aparece justo al lado de quien está por ganar.",
@@ -3684,7 +3684,7 @@
         "id": "reliquia_vellocino",
         "titulo": "Una nube colgada de un árbol",
         "texto": "Después de los toros, los guerreros y el dragón que nunca dormía, Jasón por fin lo vio. Colgaba de un roble enorme, y en la oscuridad del bosque parecía una nube cuando el sol recién sale y la tiñe de rojo.\n\nMientras Medea mantenía dormido al dragón, lo descolgó. Era grande como el cuero de un buey joven y pesaba, cargado de lana de oro. A cada paso, la luz del vellocino iba iluminando el suelo delante de sus pies. El poeta dice que Jasón estaba contento como una chica que juega a atrapar la luz de la luna en su vestido. Se lo ponía en un hombro, lo juntaba entre las manos: tenía miedo de que alguien se lo sacara.\n\nAl amanecer llegó al Argo. Todos se quedaron mirando, y todos quisieron tocarlo. Jasón les dijo que no, lo tapó con una manta nueva y les pidió que remaran.",
-        "porque": "El geógrafo Estrabón contó algo sobre la Cólquide, que hoy es Georgia. Los ríos de esas montañas arrastraban polvo de oro, y la gente ponía cueros de oveja en el agua para juntarlo: las pepitas se enganchaban en la lana. Él creía que de ahí salía el mito. Si tenía razón, atrás de ese tesoro hubo un cuero mojado, y alguien que lo vio brillar empezó a contar.",
+        "porque": "El geógrafo Estrabón contó algo sobre la Cólquide, en la costa este del mar Negro. Los ríos de esas montañas arrastraban polvo de oro, y la gente ponía cueros de oveja en el agua para juntarlo: las pepitas se enganchaban en la lana. Él creía que de ahí salía el mito. Si tenía razón, atrás de ese tesoro hubo un cuero mojado, y alguien que lo vio brillar empezó a contar.",
         "fuente": "reliquia:vellocino",
         "estado": "publicado"
       }
@@ -3779,7 +3779,7 @@
         "id": "reliquia_lira",
         "titulo": "La lira que cambió de manos",
         "texto": "La primera lira la hizo Hermes con el caparazón de una tortuga. Se la dio a Apolo para que lo perdonara. Y Apolo, que era el mejor músico de los dioses, se la regaló a un hombre: era Orfeo.\n\nCuentan que la lira tenía nueve cuerdas, una por cada musa, y que la mamá de Orfeo era una de ellas. Con esa lira caminaban los árboles, se quedaban quietos los ríos y hasta el rey del mundo subterráneo dijo que sí.\n\nCuando Orfeo ya no estuvo, la lira subió al cielo. Es una constelación que tiene una de las estrellas más brillantes de todas: Vega.",
-        "porque": "Los griegos ponían en el cielo lo que no querían olvidar. Eligieron la lira, el instrumento, y no a Orfeo: el músico se va, la música queda. Vega brilla tanto que fue una de las primeras estrellas a las que se les sacó una foto, en 1850. Desde Argentina se la busca en invierno, bien bajita, mirando hacia el norte.",
+        "porque": "Los griegos ponían en el cielo lo que no querían olvidar. Eligieron la lira, el instrumento, y no a Orfeo: el músico se va, la música queda. Vega brilla tanto que fue una de las primeras estrellas a las que se les sacó una foto, en 1850.",
         "fuente": "reliquia:lira",
         "estado": "publicado"
       }
@@ -3866,8 +3866,8 @@
       {
         "id": "reliquia_hilo",
         "titulo": "El ovillo en la mano",
-        "texto": "Todos en Creta conocían el laberinto por afuera. Ariadna había crecido al lado, y se hizo una pregunta que nadie se hacía. Los demás pensaban cómo vencer al Minotauro. Ella pensó cómo se sale.\n\nFue a preguntarle a Dédalo, que lo había construido. La respuesta era tan simple que daba risa: un ovillo de hilo. Atás una punta en la puerta, caminás, y el hilo se va desenrollando solo. No te dice por dónde ir. Te dice por dónde viniste, y con eso alcanza.\n\nAriadna le puso el ovillo en la mano a Teseo. Pesaba menos que una manzana. No era un arma ni un mapa, y ningún guardia lo hubiera mirado dos veces. Con eso, el lugar más difícil del mundo se convirtió en un camino de ida y vuelta.",
-        "porque": "En inglés antiguo, a un ovillo le decían «clew». De esa palabra viene «clue», que quiere decir pista: cada vez que un detective sigue una, está agarrando el hilo de Ariadna. En español también decimos «perder el hilo» cuando nos perdemos en lo que veníamos pensando. Los griegos encontraron la mejor imagen para una idea: los problemas grandes se resuelven dejando marcas del camino.",
+        "texto": "En Creta estaba el laberinto del que nadie lograba salir. Ariadna, la hija del rey, se hizo una pregunta que nadie se hacía. Los demás pensaban cómo vencer al Minotauro. Ella pensó cómo se sale.\n\nFue a preguntarle a Dédalo, que lo había construido. La respuesta era tan simple que daba risa: un ovillo de hilo. Atás una punta en la puerta, caminás, y el hilo se va desenrollando solo. No te dice por dónde ir. Te dice por dónde viniste, y con eso alcanza.\n\nAriadna le puso el ovillo en la mano a Teseo. Pesaba menos que una manzana. No era un arma ni un mapa, y ningún guardia lo hubiera mirado dos veces. Con eso, el lugar más difícil del mundo se convirtió en un camino de ida y vuelta.",
+        "porque": "En inglés antiguo, a un ovillo le decían «clew». De esa palabra viene «clue», que quiere decir pista: cada vez que un detective sigue una, está agarrando el hilo de Ariadna. En español también hablamos del «hilo» de una historia: lo que une cada parte con la siguiente. Los griegos encontraron la mejor imagen para una idea: los problemas grandes se resuelven dejando marcas del camino.",
         "fuente": "reliquia:hilo_ariadna",
         "estado": "publicado"
       }
@@ -4031,8 +4031,8 @@
       },
       {
         "id": "mapa_belerofonte",
-        "titulo": "La montaña que todavía echa fuego",
-        "texto": "Belerofonte domó a Pegaso junto a una fuente de Corinto que todavía existe. Después lo mandaron con una carta cerrada hasta Tirinto, y de ahí lo enviaron más lejos aún, a Licia, en la costa de la actual Turquía. Ahí lo esperaba la Quimera, un monstruo que echaba fuego por la boca. Belerofonte la venció desde el aire, montado en su caballo alado. Y lo más increíble es esto: en esa región hay una montaña, el Yanartaş, de la que salen llamas naturales de entre las piedras, todavía hoy.",
+        "titulo": "La montaña que echa fuego",
+        "texto": "Belerofonte domó a Pegaso junto a una fuente de Corinto que todavía existe. Después lo mandaron con una carta cerrada hasta Tirinto, y de ahí lo enviaron más lejos aún, a Licia, en la costa de la actual Turquía. Ahí lo esperaba la Quimera, un monstruo que echaba fuego por la boca. Belerofonte la venció desde el aire, montado en su caballo alado. Y lo más increíble es esto: en una montaña de esa región hay un fuego que sale solo de las grietas de las rocas. Es un gas que brota de la tierra y arde, y lo llamaron Quimera, como al monstruo.",
         "porque": "Es muy probable que los griegos conocieran ese fuego y lo unieran al mito: ahí habría vivido la Quimera. Cuando algo raro pasaba en el paisaje, un volcán, un fuego que no se apaga, un remolino, solían contar una historia para entenderlo. El mito era su manera de leer la geografía.",
         "fuente": "mapa:belerofonte",
         "estado": "publicado"
@@ -4327,7 +4327,7 @@
       "Vuela hasta el Olimpo"
     ],
     "historia": "Pegaso es un caballo alado capaz de volar hasta el Olimpo. Cuenta la leyenda que de una patada de su casco brotó una fuente mágica, la fuente de las musas, que desde entonces inspira a poetas y artistas. El héroe Belerofonte logró volar con él en sus aventuras más importantes.",
-    "porque": "Pegaso es el símbolo griego de la inspiración: por eso su imagen sigue apareciendo en logos, cuentos y películas hasta el día de hoy.",
+    "porque": "Por esa fuente, mucho después de los antiguos griegos, Pegaso se volvió un símbolo de la poesía y la inspiración.",
     "atributos": {
       "fuerza": 7,
       "astucia": 5,
@@ -4344,7 +4344,7 @@
         "id": "base",
         "titulo": "El caballo alado",
         "texto": "Pegaso es un caballo alado capaz de volar hasta el Olimpo. Cuenta la leyenda que de una patada de su casco brotó una fuente mágica, la fuente de las musas, que desde entonces inspira a poetas y artistas. El héroe Belerofonte logró volar con él en sus aventuras más importantes.",
-        "porque": "Pegaso es el símbolo griego de la inspiración: por eso su imagen sigue apareciendo en logos, cuentos y películas hasta el día de hoy.",
+        "porque": "Por esa fuente, mucho después de los antiguos griegos, Pegaso se volvió un símbolo de la poesía y la inspiración.",
         "fuente": "descubrimiento",
         "estado": "publicado"
       },
@@ -5869,7 +5869,7 @@
         "id": "mapa_eneas",
         "titulo": "El viaje que unió Troya con Roma",
         "texto": "Cuando Troya cayó, Eneas se subió a un barco y cruzó el Mediterráneo entero buscando un hogar. Paró en Delos, donde un oráculo le marcó el rumbo. Llegó a Cartago, en la costa de África, y después a Sicilia. Cerca de Nápoles, en Cumas, bajó a ver el mundo de los que ya no están. Y por fin desembarcó en el Lacio, junto al río Tíber, la tierra donde mucho después nacería Roma. Su ruta une, de una punta a la otra, el este griego y el oeste italiano: un solo viaje para explicar de dónde venía toda una ciudad.",
-        "porque": "Los romanos querían contar que su ciudad venía de lejos, de la mismísima Troya. Por eso trazaron el viaje de Eneas por lugares reales del Mediterráneo, desde la actual Turquía hasta Italia. El mapa de Eneas era, para ellos, la partida de nacimiento de Roma dibujada sobre el mar.",
+        "porque": "Los romanos querían contar que su ciudad venía de lejos, de la mismísima Troya. Por eso trazaron el viaje de Eneas por lugares reales del Mediterráneo, desde Troya, en Asia, hasta Italia. El mapa de Eneas era, para ellos, la partida de nacimiento de Roma dibujada sobre el mar.",
         "fuente": "mapa:eneas",
         "estado": "publicado"
       }
@@ -6276,8 +6276,8 @@
       {
         "id": "mapa_romulo_remo",
         "titulo": "La colina donde empezó una ciudad de verdad",
-        "texto": "Rómulo y Remo eran dos hermanos que, de bebés, quedaron solos a la orilla del río Tíber. Una loba los encontró y los cuidó hasta que crecieron. De grandes, quisieron fundar su propia ciudad, pero cada uno la imaginaba en un lugar distinto. Al final, la ciudad se levantó sobre el monte Palatino, una de las colinas junto al río, y tomó el nombre de Rómulo: Roma. Lo asombroso es que ese lugar no es un cuento: el Palatino sigue ahí, en el corazón de Roma, y todavía se puede subir a caminarlo.",
-        "porque": "Roma quiso contar su propio origen con un mito, pero lo puso en un lugar exacto: una colina junto al Tíber que cualquiera puede visitar. Por eso el mito de Rómulo y Remo no señala un mundo inventado, sino el punto del mapa donde, según los romanos, empezó una de las ciudades más importantes de la historia.",
+        "texto": "Rómulo y Remo eran dos hermanos que, de bebés, quedaron solos a la orilla del río Tíber. Una loba los encontró y los cuidó hasta que crecieron. De grandes, quisieron fundar su propia ciudad, pero cada uno la imaginaba en un lugar distinto. Al final, la ciudad se levantó sobre el monte Palatino, una de las colinas junto al río, y tomó el nombre de Rómulo: Roma. Lo asombroso es que ese lugar no es un cuento: el Palatino sigue ahí, en el corazón de Roma.",
+        "porque": "Roma quiso contar su propio origen con un mito, pero lo puso en un lugar exacto: una colina junto al Tíber que sigue ahí. Por eso el mito de Rómulo y Remo no señala un mundo inventado, sino el punto del mapa donde, según los romanos, empezó una de las ciudades más importantes de la historia.",
         "fuente": "mapa:romulo_remo",
         "estado": "publicado"
       }
@@ -7608,7 +7608,7 @@
         "id": "reliquia_barca",
         "titulo": "El día que se detuvo el sol",
         "texto": "Ra cruzaba el cielo en una barca con remeros. La llamaban la Barca de los Millones de Años.\n\nUn día, en los pantanos, un escorpión picó al pequeño Horus. Su mamá, Isis, lo encontró sin respirar. Sabía muchísima magia, pero esa vez no le alcanzaba, y gritó hacia el cielo con todas sus fuerzas. Los remeros la oyeron y soltaron los remos. El sol se quedó quieto.\n\nDe la barca bajó Thot, con las palabras más poderosas que existían. «No tengas miedo», le dijo a Isis. «Vine del cielo a curar a tu hijo.» Habló, el veneno salió y Horus volvió a respirar. Recién entonces los remeros agarraron los remos, y el día siguió.",
-        "porque": "Los egipcios contaban el tiempo mirando el sol, así que detener la barca era detener todo. El cuento dice que la vida de un solo chico valía eso. Cerca de la gran pirámide de Keops se encontró una barca de verdad, de cedro, enterrada hace más de cuatro mil años.",
+        "porque": "Los egipcios contaban el tiempo mirando el sol, así que detener la barca era detener todo. El cuento dice que la vida de un solo chico valía eso.",
         "fuente": "reliquia:barca_ra",
         "estado": "publicado"
       }
@@ -7763,7 +7763,7 @@
     "mitologia": "egipcia",
     "titulo": "La señora de la gran magia",
     "dones": [
-      "Trono sobre la cabeza",
+      "El signo de su nombre sobre la cabeza",
       "Alas de milano",
       "Sistro y barca de papiro"
     ],
@@ -7825,7 +7825,7 @@
       {
         "id": "reliquia_nudo",
         "titulo": "Un nudo para cuidar",
-        "texto": "El nudo de Isis se llama tyet. Es una tira de tela atada con una vuelta arriba y las puntas colgando a los costados. Se parece mucho al anj, el signo de la vida, solo que con los brazos hacia abajo, como quien descansa.\n\nLos egipcios lo tallaban en piedra roja, y lo ponían en el cuello de quien empezaba el viaje al otro mundo. Había un conjuro para eso en el Libro de los Muertos. Con él se buscaba que el poder de Isis cuidara ese cuerpo y lo protegiera de todo mal.\n\nEra lo que Isis había hecho con Osiris: buscarlo, juntarlo y no dejarlo solo.",
+        "texto": "El nudo de Isis se llama tyet. Es un lazo, como el de una faja atada con un moño largo adelante. Se parece al anj, el signo de la vida, que también es una especie de faja.\n\nLos egipcios lo tallaban en piedra roja, y lo ponían en el cuello de quien empezaba el viaje al otro mundo. Había un conjuro para eso en el Libro de los Muertos. Con él se buscaba que el poder de Isis cuidara ese cuerpo y lo protegiera de todo mal.\n\nEra lo que Isis había hecho con Osiris: buscarlo, juntarlo y no dejarlo solo.",
         "porque": "Un nudo une dos cosas que estaban sueltas, y eso es lo que hace Isis en casi todos sus mitos: junta, ata, repara. No necesita una espada. Su símbolo es algo que cualquiera sabe hacer con una tira de tela.",
         "fuente": "reliquia:nudo_isis",
         "estado": "publicado"
@@ -7938,7 +7938,7 @@
       {
         "id": "reliquia_ojo",
         "titulo": "El ojo que se curó",
-        "texto": "Los ojos de Horus eran azules como el mar en verano, y en ellos se podía ver el futuro. Un día Ra le pidió que lo dejara mirar. Mientras miraba, pasó por ahí un cerdo negro, enorme. «¡Fijate qué animal!», dijo Ra, y Horus se distrajo un instante.\n\nEl cerdo era Set disfrazado. Le lanzó un golpe de fuego a los ojos y desapareció.\n\nHorus gritó de dolor y de furia. Pero el ojo no se perdió: Thot, el dios sabio, lo curó y lo dejó entero. Desde entonces los egipcios lo llamaron udyat, que quiere decir «el que está sano otra vez», y lo llevaban colgado para que los cuidara.",
+        "texto": "Los ojos de Horus eran azules como el mar en verano, y en ellos se podía ver el futuro. Un día Ra le pidió que lo dejara mirar. Mientras miraba, pasó por ahí un cerdo negro, enorme. «¡Fijate qué animal!», dijo Ra, y Horus se distrajo un instante.\n\nEl cerdo era Set disfrazado. Le lanzó un golpe de fuego a los ojos y desapareció.\n\nHorus gritó de dolor y de furia. Pero el ojo no se perdió: Thot, el dios sabio, lo curó y lo dejó entero. Desde entonces los egipcios lo llamaron udyat, que quiere decir «sano», y lo llevaban atado al brazo o a la muñeca para que los cuidara.",
         "porque": "Podrían haber elegido como amuleto un ojo que nunca se hubiera lastimado. Eligieron este, porque sabía curarse. Los egipcios creían que esa fuerza para volver a estar bien se le pasaba a quien lo llevaba puesto.",
         "fuente": "reliquia:ojo_horus",
         "estado": "publicado"
@@ -8168,7 +8168,7 @@
     "titulo": "La señora de Bubastis",
     "dones": [
       "Cabeza de gata",
-      "Sistro",
+      "Sonajas de su fiesta",
       "Templo rodeado de agua"
     ],
     "historia": "Los egipcios tenían grandes fiestas en distintas ciudades, y la de Bubastis, para la diosa Bastet, era una de las más importantes. Heródoto, un viajero griego, la describe así: la gente viajaba en barcos llenos, hombres y mujeres juntos, y algunas mujeres tocaban sonajas mientras los hombres tocaban la flauta; todos cantaban y aplaudían durante el viaje. Cada vez que pasaban frente a una ciudad, acercaban el barco a la orilla para saludar, y seguían la música. Al llegar a Bubastis hacían grandes sacrificios y se consumía más vino que durante el resto del año. Los egipcios le contaron que cada año llegaban hasta setecientas mil personas, sin contar a los niños. Para los griegos, Bastet era Artemis, y según una tradición era hija de Osiris y de Isis.",
@@ -8451,7 +8451,7 @@
     "titulo": "La pluma blanca de la verdad",
     "dones": [
       "Pluma de avestruz",
-      "Alas extendidas",
+      "Sala de la Doble Verdad",
       "Balanza del juicio"
     ],
     "historia": "En el juicio de los muertos del papiro de Ani, hay una gran balanza. En un plato se pone el corazón del difunto, porque los egipcios creían que ahí vivían la voluntad, los sentimientos y la inteligencia. En el otro plato está la pluma de la verdad, que representa a Maat. Mientras se pesa, el difunto le habla a su corazón: «Corazón mío, no me contradigas cuando dé testimonio, no me empujes hacia atrás ante los jueces». Anubis cuida la aguja, y Thot anota. Si el corazón pasa la prueba, Thot dice que el difunto dijo la verdad, y los dioses confirman que no hay mancha en su nombre. Entonces se le dan ofrendas de comida y un hogar para siempre en el Campo de las Ofrendas.",
@@ -9195,11 +9195,11 @@
     "titulo": "La voz del saber",
     "dones": [
       "Vina, un instrumento de cuerdas",
-      "Libro de hojas",
+      "Libro",
       "Cisne blanco"
     ],
     "historia": "Saraswati fue primero un río, y su nombre quiere decir aguas. Después se la conoció como la diosa de la palabra, la poesía y el saber. Un sabio llamado Yajnavalkya quería aprender unos himnos sagrados que nadie le había enseñado. Se los pidió al Sol, y el Sol le dijo que abriera la boca: la diosa de la palabra iba a entrar en él. Así fue, y el sabio sintió que ardía por dentro. Se metió en un arroyo, enojado, hasta que el calor pasó. Más tarde, ya en su casa, pensó en ella, y Saraswati apareció frente a él, adornada con todas las letras. Entonces las enseñanzas empezaron a aparecer solas en su mente, y él las pasó a cien alumnos.",
-    "porque": "Para quienes contaban esto, saber no es solo memorizar: es que algo se enciende y ordena las ideas, y al principio puede costar. Por eso estudiantes y músicos la invocan antes de empezar.",
+    "porque": "Para quienes contaban esto, saber no es solo memorizar: es que algo se enciende y ordena las ideas, y al principio puede costar. Por eso se la tiene por protectora del estudio y de la música.",
     "atributos": {
       "fuerza": 4,
       "astucia": 9,
@@ -9216,14 +9216,14 @@
         "id": "base",
         "titulo": "La que entró con las palabras",
         "texto": "Saraswati fue primero un río, y su nombre quiere decir aguas. Después se la conoció como la diosa de la palabra, la poesía y el saber. Un sabio llamado Yajnavalkya quería aprender unos himnos sagrados que nadie le había enseñado. Se los pidió al Sol, y el Sol le dijo que abriera la boca: la diosa de la palabra iba a entrar en él. Así fue, y el sabio sintió que ardía por dentro. Se metió en un arroyo, enojado, hasta que el calor pasó. Más tarde, ya en su casa, pensó en ella, y Saraswati apareció frente a él, adornada con todas las letras. Entonces las enseñanzas empezaron a aparecer solas en su mente, y él las pasó a cien alumnos.",
-        "porque": "Para quienes contaban esto, saber no es solo memorizar: es que algo se enciende y ordena las ideas, y al principio puede costar. Por eso estudiantes y músicos la invocan antes de empezar.",
+        "porque": "Para quienes contaban esto, saber no es solo memorizar: es que algo se enciende y ordena las ideas, y al principio puede costar. Por eso se la tiene por protectora del estudio y de la música.",
         "fuente": "descubrimiento",
         "estado": "publicado"
       },
       {
         "id": "el_gran_rio",
         "titulo": "El río que partía los cerros",
-        "texto": "Mucho antes de ser la diosa de los libros, a Saraswati le cantaban como río. Un himno muy antiguo dice que con sus olas rompía las crestas de los cerros como quien arranca tallos de loto, y que avanzaba con un rugido de tormenta. La llama la más querida de las corrientes, la que tiene siete hermanas, y le pide que proteja a quienes le cantan. También dice que llenó con su fuerza la tierra y el ancho cielo.",
+        "texto": "Mucho antes de ser la diosa de los libros, a Saraswati le cantaban como río. Un himno muy antiguo dice que con sus olas rompía las crestas de los cerros como quien arranca tallos de loto, y que avanzaba con un rugido muy fuerte. La llama la más querida de las corrientes, la que tiene siete hermanas, y le pide que proteja a quienes le cantan. También dice que llenó con su resplandor la tierra y el ancho cielo.",
         "porque": "Un río grande da de beber, hace crecer y suena sin parar. No es raro que de esa corriente que fluye naciera la diosa de las palabras que fluyen.",
         "fuente": "vinculo:brahma",
         "estado": "publicado"
@@ -9236,7 +9236,7 @@
     ],
     "pistas_historia": [
       "Su nombre quiere decir aguas y su regalo son las palabras.",
-      "La invocan quienes estudian y quienes hacen música."
+      "Protege el estudio y la música."
     ],
     "preguntas": [
       {
@@ -9684,7 +9684,7 @@
       {
         "id": "reliquia_espejo",
         "titulo": "El rey que se vio la cara",
-        "texto": "El nombre de Tezcatlipoca quiere decir «espejo que humea». Llevaba un espejo negro y brillante, y miraba ahí todo lo que hacían las personas.\n\nUna vez lo usó de otra manera. Quetzalcóatl, el rey de Tollan, vivía encerrado en su casa. Tezcatlipoca envolvió el espejo y fue a verlo. Los guardias quisieron ver qué traía, pero se negó: «Solo se lo voy a mostrar al rey».\n\nCuando por fin entró, le puso el espejo delante. Quetzalcóatl se vio los ojos hundidos y la cara llena de marcas, y se asustó muchísimo. «Si mi pueblo me ve», dijo, «va a salir corriendo». No se animó a salir hasta que un artista le hizo un traje de plumas y una máscara de turquesa.",
+        "texto": "El nombre de Tezcatlipoca quiere decir «espejo que humea». Llevaba un espejo negro y brillante, y miraba ahí todo lo que hacían las personas.\n\nUna vez lo usó de otra manera. Quetzalcóatl, el rey de Tollan, vivía muy resguardado en su casa. Tezcatlipoca envolvió el espejo y fue a verlo. Los guardias quisieron ver qué traía, pero se negó: «Solo se lo voy a mostrar al rey».\n\nCuando por fin entró, le puso el espejo delante. Quetzalcóatl se vio los ojos hundidos y la cara llena de marcas, y se asustó muchísimo. «Si mi pueblo me ve», dijo, «va a salir corriendo». No se animó a salir hasta que un artista le hizo un traje de plumas y una máscara de turquesa.",
         "porque": "El espejo no mintió, pero tampoco dijo toda la verdad: mostró una cara, no a un buen rey. A veces la trampa no está en lo que te muestran, sino en hacerte creer que eso es todo lo que sos.",
         "fuente": "reliquia:espejo_humeante",
         "estado": "publicado"
@@ -9773,8 +9773,8 @@
       {
         "id": "maiz_del_cerro",
         "titulo": "El maíz escondido en el cerro",
-        "texto": "Después de crear a las personas, los dioses no sabían con qué alimentarlas. Quetzalcóatl vio a una hormiga roja cargando un grano de maíz y la siguió hasta el Cerro de los Mantenimientos, donde estaba guardada la comida. Más tarde, Nanáhuatl desgranó el cerro a golpes. Y entonces llegaron los tlaloque, los ayudantes de Tláloc, y se llevaron todo: el maíz blanco, el negro, el amarillo y el colorado, los porotos y las otras semillas.",
-        "porque": "La comida no está dada: hay que encontrarla, sacarla y después depende de la lluvia. Que se la lleven los ayudantes de Tláloc dice quién decide si hay cosecha.",
+        "texto": "Después de crear a las personas, los dioses no sabían con qué alimentarlas. Quetzalcóatl vio a una hormiga roja cargando un grano de maíz y la siguió hasta el Cerro de los Mantenimientos, donde estaba guardada la comida. Pero el cerro estaba cerrado. Hizo falta que Nanáhuatl, otro dios, lo abriera con su magia. Y entonces Tláloc, el señor de la lluvia, se llevó el maíz.",
+        "porque": "La comida no está dada: hay que encontrarla, sacarla y después depende de la lluvia. Que se la lleve Tláloc, el señor de la lluvia, dice quién decide si hay cosecha.",
         "fuente": "vinculo:quetzalcoatl",
         "estado": "publicado"
       }
@@ -9935,7 +9935,7 @@
       {
         "id": "escondites",
         "titulo": "Los tres escondites",
-        "texto": "Cuando nació el sol, se quedó quieto en el cielo, y los dioses tenían que entregarse para que pudiera moverse. Xólotl no quería. Lloró tanto que se le hincharon los ojos, y cuando fueron a buscarlo se escapó. Primero se metió en un maizal y se volvió una planta de maíz con dos raíces. Lo descubrieron. Corrió entre los magueyes y se transformó en un maguey doble. Lo descubrieron otra vez. Entonces se tiró al agua y se hizo un pez muy raro, el ajolote. Allí lo alcanzaron. Todavía hoy esas plantas y ese animal llevan su nombre en la lengua náhuatl.",
+        "texto": "Cuando nació el sol, se quedó quieto en el cielo, y los dioses tenían que entregarse para que pudiera moverse. Xólotl no quería. Lloró muchísimo, y cuando fueron a buscarlo se escapó. Primero se metió en un maizal y se volvió una planta de maíz con dos raíces. Lo descubrieron. Corrió entre los magueyes y se transformó en un maguey doble. Lo descubrieron otra vez. Entonces se tiró al agua y se hizo un pez muy raro, el ajolote. Allí lo alcanzaron. Todavía hoy esas plantas y ese animal llevan su nombre en la lengua náhuatl.",
         "porque": "Explica el nombre de plantas y animales cercanos y deja una imagen de ingenio: cambiar de forma para resistir. El ajolote, con su aspecto raro, todavía lleva ese nombre.",
         "fuente": "vinculo:conejo_luna",
         "estado": "publicado"
@@ -9989,7 +9989,7 @@
     "dones": [
       "Adornos de papel",
       "Lechuza",
-      "Manto de sombra"
+      "Cabellera negra con estrellas"
     ],
     "historia": "Mictlantecuhtli gobernaba el Mictlán, el lugar de quienes habían partido, junto a su esposa Mictecacíhuatl. Su casa quedaba en el noveno y último nivel, donde no había luz ni ventanas. Llegar llevaba mucho tiempo. Había que pasar entre dos montañas que chocaban, esquivar una serpiente enorme, cruzar desiertos y colinas y aguantar un viento filoso. Al final esperaba un río muy ancho. Allí ayudaba un perro de color rojizo que nadaba con la persona sobre el lomo. Al llegar, se le ofrecían regalos al señor: algodón, perfumes y un manto. No era un lugar de castigo, sino adonde iban a descansar muchos, fueran ricos o humildes.",
     "porque": "Para quienes contaban esto, partir no era desaparecer sino emprender un viaje que necesitaba preparación y compañía. El perro fiel ayuda hasta del otro lado.",
@@ -10024,7 +10024,7 @@
       {
         "id": "reliquia_piedra",
         "titulo": "Un corazón para el camino",
-        "texto": "El viaje hasta la casa de Mictlantecuhtli era largo, y nadie salía con las manos vacías. A cada persona que partía le ponían en la boca una piedra verde. Decían que esa piedra iba a ser su corazón.\n\nLa de los reyes y los nobles era de jade, una piedra muy valiosa. La de los demás era una piedra verde más sencilla, o de obsidiana, la piedra negra de los volcanes. Pero todos llevaban una.\n\nNi siquiera los dioses se quedaban sin la suya. Se contaba que, cuando los dioses antiguos se fueron, sus servidores envolvieron sus mantos en un palo y pusieron adentro una piedrita verde, para que tuviera corazón.",
+        "texto": "El viaje hasta la casa de Mictlantecuhtli era largo, y nadie salía con las manos vacías. A cada persona que partía le ponían en la boca una piedra. Decían que esa piedra iba a ser su corazón.\n\nLa de los reyes y los nobles era de jade, una piedra verde muy valiosa. La de los demás era una piedra de poco valor. Pero todos llevaban una.\n\nNi siquiera los dioses se quedaban sin la suya. Se contaba que, cuando los dioses antiguos se fueron, sus servidores envolvieron sus mantos en un palo y pusieron adentro una piedrita verde, para que tuviera corazón.",
         "porque": "El jade era tan apreciado que solo podían usarlo las personas de alto rango. Su verde hace pensar en el agua y en el maíz que brota: en lo que está vivo. Una piedra no se gasta ni se enferma, así que era un buen corazón para un viaje tan largo.",
         "fuente": "reliquia:piedra_verde",
         "estado": "publicado"
@@ -10104,9 +10104,9 @@
       },
       {
         "id": "la_piedra",
-        "titulo": "La piedra que apareció en 1978",
-        "texto": "Durante siglos, Coyolxauhqui quedó escondida debajo de la Ciudad de México. El 21 de febrero de 1978, unos trabajadores de la compañía de electricidad que estaban cavando se toparon con una enorme piedra redonda, de más de tres metros, con la diosa tallada. Estaba al pie de la escalinata del Templo Mayor, del lado de Huitzilopochtli. El hallazgo fue tan importante que se empezó a excavar el templo entero.",
-        "porque": "El templo repetía el mito en piedra: arriba su hermano, abajo ella, como al pie de la montaña. Y muestra que las historias antiguas todavía pueden aparecer bajo nuestros pies.",
+        "titulo": "La piedra al pie del templo",
+        "texto": "A Coyolxauhqui la tallaron en una gran piedra redonda, de más de tres metros de ancho. En la Ciudad de México la encontraron al pie de la pirámide de Huitzilopochtli, en el Templo Mayor. Estaba acostada al final de la escalinata, con la imagen mirando al cielo. Hoy se la conoce como la piedra de Coyolxauhqui.",
+        "porque": "El templo repetía el mito en piedra: arriba su hermano, abajo ella, como al pie de la montaña. Y muestra que una historia antigua puede volver a aparecer muchos siglos después.",
         "fuente": "vinculo:huitzilopochtli",
         "estado": "publicado"
       }
@@ -10267,8 +10267,8 @@
       {
         "id": "el_viento",
         "titulo": "El sol y la luna que no se movían",
-        "texto": "Cuando por fin salieron el sol y la luna, pasó algo que nadie esperaba: se quedaron quietos. No se movían del lugar. Los dioses probaron de todo, pero el sol seguía clavado en el cielo. Entonces empezó a soplar un viento muy fuerte, y recién ahí el sol se puso en marcha. La luna esperó un poco donde estaba y después arrancó también. Por eso se separaron: desde entonces uno alumbra de día y la otra de noche.",
-        "porque": "Responde una pregunta que parece simple: por qué el sol y la luna no andan juntos. La respuesta es que arrancaron en distinto momento.",
+        "texto": "Cuando por fin salieron el sol y la luna, pasó algo que nadie esperaba: se quedaron quietos. No se movían del lugar. Los dioses probaron de todo, pero el sol seguía clavado en el cielo. Entonces empezó a soplar un viento muy fuerte, y recién ahí el sol se puso en marcha. La luna, en cambio, siguió quieta todavía. Por eso se separaron: desde entonces uno alumbra de día y la otra de noche.",
+        "porque": "Responde una pregunta que parece simple: por qué el sol y la luna no andan juntos. La respuesta es que no se pusieron en marcha juntos.",
         "fuente": "vinculo:quetzalcoatl",
         "estado": "publicado"
       }

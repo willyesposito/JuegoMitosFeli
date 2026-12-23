@@ -915,7 +915,7 @@
   "huella": "61ade5cae478b800"
  },
  "cap:krishna|reliquia_flauta": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "P. Sinha, A Study of the Bhagavata Purana",
@@ -964,15 +964,58 @@
     "url": "https://www.gutenberg.org/cache/epub/74050/pg74050.txt",
     "cita": "makes his eye-brow, feet and cheek keep time",
     "respalda": "mueve las cejas al tocar"
+   },
+   {
+    "obra": "Bhagavata Purana 10.35 (trad. G. V. Tagare, wisdomlib)",
+    "url": "https://www.wisdomlib.org/hinduism/book/the-bhagavata-purana/d/doc1128902.html",
+    "cita": "with his left cheek inclined to the joint of his left arm and with dancing eyebrows",
+    "respalda": "mejilla izquierda sobre el brazo, cejas"
+   },
+   {
+    "obra": "Bhagavata Purana 10.35 (trad. G. V. Tagare, wisdomlib)",
+    "url": "https://www.wisdomlib.org/hinduism/book/the-bhagavata-purana/d/doc1128902.html",
+    "cita": "bulls in Vraja , deer and kine in their herds",
+    "respalda": "toros, ciervos y vacas"
+   },
+   {
+    "obra": "Bhagavata Purana 10.35 (trad. G. V. Tagare, wisdomlib)",
+    "url": "https://www.wisdomlib.org/hinduism/book/the-bhagavata-purana/d/doc1128902.html",
+    "cita": "with their ears erect and (holding unswallowed) half-chewed morsels of grass between their teeth (and look) as if they are asleep or drawn in picture.",
+    "respalda": "dejan de masticar, como dibujos"
+   },
+   {
+    "obra": "Bhagavata Purana 10.35 (trad. G. V. Tagare, wisdomlib)",
+    "url": "https://www.wisdomlib.org/hinduism/book/the-bhagavata-purana/d/doc1128902.html",
+    "cita": "the cranes, swans and other acquatic birds living in the lake",
+    "respalda": "garzas y cisnes"
+   },
+   {
+    "obra": "Bhagavata Purana 10.35 (trad. G. V. Tagare, wisdomlib)",
+    "url": "https://www.wisdomlib.org/hinduism/book/the-bhagavata-purana/d/doc1128902.html",
+    "cita": "laden wherewith the boughs of the trees are bowing down low",
+    "respalda": "árboles que inclinan las ramas"
+   },
+   {
+    "obra": "Bhagavata Purana 10.35 (trad. G. V. Tagare, wisdomlib)",
+    "url": "https://www.wisdomlib.org/hinduism/book/the-bhagavata-purana/d/doc1128902.html",
+    "cita": "spray forth a shower of honey",
+    "respalda": "miel"
+   },
+   {
+    "obra": "Bhagavata Purana 10.35 (trad. G. V. Tagare, wisdomlib)",
+    "url": "https://www.wisdomlib.org/hinduism/book/the-bhagavata-purana/d/doc1128902.html",
+    "cita": "rumbles softly keeping time with the tune of his flute, spreads himself over him as an umbrella",
+    "respalda": "la nube truena suave y hace de sombrilla"
+   },
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas 1 (trad. Seaton)",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "by the music of his songs charmed the stubborn rocks upon the mountains and the course of rivers.",
+    "respalda": "Orfeo y los ríos"
    }
   ],
-  "sin_confirmar": [
-   "Apoya la mejilla (izquierda) sobre el brazo para tocar",
-   "Los árboles bajan o inclinan las ramas cargadas de flores y frutas y les corre savia dulce (también es la respuesta de la pregunta)",
-   "La nube truena despacito para acompañar; garzas y cisnes en concreto; toros y ciervos que dejan de masticar, quietos como dibujos",
-   "La comparación con Orfeo (va en el porqué como lectura, sin cita)"
-  ],
-  "huella": "6aeeeb16df6ce7fc"
+  "sin_confirmar": [],
+  "huella": "a56f760a5f5fa955"
  },
  "cap:rama|base": {
   "estado": "verificado",
@@ -1389,7 +1432,7 @@
   "huella": "555d8e2d60692d5d"
  },
  "ficha:hanuman": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "D. Mackenzie, Indian Myth and Legend",
@@ -1438,11 +1481,15 @@
     "url": "https://www.gutenberg.org/cache/epub/24869/pg24869.txt",
     "cita": "Thou sprangest up in haste to seize What seemed the fruitage of the trees",
     "respalda": "de chico saltó por el sol creyéndolo fruta"
+   },
+   {
+    "obra": "Wisdomlib, glosario, voz Hanuman",
+    "url": "https://www.wisdomlib.org/definition/hanuman",
+    "cita": "brandishing his favourite weapon the club or Gadā.",
+    "respalda": "la maza"
    }
   ],
-  "sin_confirmar": [
-   "El don \"Maza\": ninguna obra abierta se la atribuye a Hanuman"
-  ],
+  "sin_confirmar": [],
   "huella": "bb31513a41347225"
  },
  "cap:hanuman|salto_al_sol": {
@@ -1562,7 +1609,7 @@
   "huella": "f55040b9228af644"
  },
  "cap:ganesha|base": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "W. Crooke, Popular Religion and Folk-Lore of Northern India, t. 1",
@@ -1587,16 +1634,103 @@
     "url": "https://www.gutenberg.org/cache/epub/43682/pg43682.txt",
     "cita": "propitiated at the commencement of any important enterprise",
     "respalda": "se lo saluda antes de empezar"
+   },
+   {
+    "obra": "Shiva Purana, Rudrasamhita, Kumarakhanda (trad. inglesa, wisdomlib)",
+    "url": "https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226133.html",
+    "cita": "created a person with all the characteristics, out of the dirt [3] from her body.",
+    "respalda": "Parvati forma al hijo"
+   },
+   {
+    "obra": "Shiva Purana, Rudrasamhita, Kumarakhanda (trad. inglesa, wisdomlib)",
+    "url": "https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226133.html",
+    "cita": "Once the friends Jayā and Vijayā conferred with Pārvatī and discussed.",
+    "respalda": "las amigas le sugieren tener un servidor propio"
+   },
+   {
+    "obra": "Shiva Purana, Rudrasamhita, Kumarakhanda (trad. inglesa, wisdomlib)",
+    "url": "https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226133.html",
+    "cita": "She gave him various clothes and ornaments. She blessed him with benediction",
+    "respalda": "lo viste y lo bendice"
+   },
+   {
+    "obra": "Shiva Purana, Rudrasamhita, Kumarakhanda (trad. inglesa, wisdomlib)",
+    "url": "https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226133.html",
+    "cita": "She placed him armed with a staff at her entrance as the gatekeeper.",
+    "respalda": "guardián de la puerta con bastón"
+   },
+   {
+    "obra": "Shiva Purana, Rudrasamhita, Kumarakhanda (trad. inglesa, wisdomlib)",
+    "url": "https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226134.html",
+    "cita": "After hearing his words, the Gaṇas of Śiva went back and informed Śiva about his stand.",
+    "respalda": "los ayudantes van y vuelven"
+   },
+   {
+    "obra": "Shiva Purana, Rudrasamhita, Kumarakhanda (trad. inglesa, wisdomlib)",
+    "url": "https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226135.html",
+    "cita": "all the gods including Viṣṇu and Indra came there.",
+    "respalda": "llegan los dioses"
+   },
+   {
+    "obra": "Shiva Purana, Rudrasamhita, Kumarakhanda (trad. inglesa, wisdomlib)",
+    "url": "https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226136.html",
+    "cita": "came there and cut off his head with his trident.",
+    "respalda": "Shiva le corta la cabeza en la batalla"
+   },
+   {
+    "obra": "Shiva Purana, Rudrasamhita, Kumarakhanda (trad. inglesa, wisdomlib)",
+    "url": "https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226137.html",
+    "cita": "angrily created in a moment hundreds and thousands of Śaktis",
+    "respalda": "Parvati furiosa crea fuerzas"
+   },
+   {
+    "obra": "Shiva Purana, Rudrasamhita, Kumarakhanda (trad. inglesa, wisdomlib)",
+    "url": "https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226137.html",
+    "cita": "If you can arrange for him an honourable status and position among you as the chief presiding officer, there may be peace in the world.",
+    "respalda": "condiciones: que viva y tenga un puesto de honor"
+   },
+   {
+    "obra": "Shiva Purana, Rudrasamhita, Kumarakhanda (trad. inglesa, wisdomlib)",
+    "url": "https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226137.html",
+    "cita": "You shall go to the northern direction and whatever person you meet at first you cut off his head and fit it to this body.",
+    "respalda": "la orden de ir al norte"
+   },
+   {
+    "obra": "Shiva Purana, Rudrasamhita, Kumarakhanda (trad. inglesa, wisdomlib)",
+    "url": "https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226137.html",
+    "cita": "It was a single-tusked elephant that they met.",
+    "respalda": "elefante de un colmillo"
+   },
+   {
+    "obra": "Shiva Purana, Rudrasamhita, Kumarakhanda (trad. inglesa, wisdomlib)",
+    "url": "https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226137.html",
+    "cita": "they jointly sprinkled the holy water",
+    "respalda": "agua sagrada"
+   },
+   {
+    "obra": "Shiva Purana, Rudrasamhita, Kumarakhanda (trad. inglesa, wisdomlib)",
+    "url": "https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226137.html",
+    "cita": "the boy woke up as from a sleep.",
+    "respalda": "despierta como de un sueño"
+   },
+   {
+    "obra": "Shiva Purana, Rudrasamhita, Kumarakhanda (trad. inglesa, wisdomlib)",
+    "url": "https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226138.html",
+    "cita": "My guilt shall be forgiven. Arrogance is the characteristic of Man’s nature.",
+    "respalda": "pide disculpas"
+   },
+   {
+    "obra": "Shiva Purana, Rudrasamhita, Kumarakhanda (trad. inglesa, wisdomlib)",
+    "url": "https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226138.html",
+    "cita": "Be the presiding officer of all my Gaṇas and worthy of worship now.",
+    "respalda": "al frente de la gente de Shiva"
    }
   ],
-  "sin_confirmar": [
-   "La escena de Shiva Purana que no se pudo abrir: que lo vistió y bendijo, las amigas de Parvati, el bastón, las dos embajadas de los ayudantes, los dioses armados",
-   "La furia de Parvati y las fuerzas que creó, el pedido de puesto de honor, que Shiva mandara ir al norte por el primer ser (elefante de un colmillo), el agua sagrada, el pedido de perdón, que quedara jefe de los servidores"
-  ],
-  "huella": "0974cc120e35a536"
+  "sin_confirmar": [],
+  "huella": "4b8cc9306914ab58"
  },
  "ficha:ganesha": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "W. Crooke, Popular Religion and Folk-Lore of Northern India, t. 1",
@@ -1645,17 +1779,115 @@
     "url": "https://www.gutenberg.org/cache/epub/43682/pg43682.txt",
     "cita": "the god of wisdom, the remover of obstacles",
     "respalda": "aparta obstáculos"
+   },
+   {
+    "obra": "Shiva Purana, Rudrasamhita, Kumarakhanda (trad. inglesa, wisdomlib)",
+    "url": "https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226133.html",
+    "cita": "created a person with all the characteristics, out of the dirt [3] from her body.",
+    "respalda": "Parvati forma al hijo"
+   },
+   {
+    "obra": "Shiva Purana, Rudrasamhita, Kumarakhanda (trad. inglesa, wisdomlib)",
+    "url": "https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226133.html",
+    "cita": "Once the friends Jayā and Vijayā conferred with Pārvatī and discussed.",
+    "respalda": "las amigas le sugieren tener un servidor propio"
+   },
+   {
+    "obra": "Shiva Purana, Rudrasamhita, Kumarakhanda (trad. inglesa, wisdomlib)",
+    "url": "https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226133.html",
+    "cita": "She gave him various clothes and ornaments. She blessed him with benediction",
+    "respalda": "lo viste y lo bendice"
+   },
+   {
+    "obra": "Shiva Purana, Rudrasamhita, Kumarakhanda (trad. inglesa, wisdomlib)",
+    "url": "https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226133.html",
+    "cita": "She placed him armed with a staff at her entrance as the gatekeeper.",
+    "respalda": "guardián de la puerta con bastón"
+   },
+   {
+    "obra": "Shiva Purana, Rudrasamhita, Kumarakhanda (trad. inglesa, wisdomlib)",
+    "url": "https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226134.html",
+    "cita": "After hearing his words, the Gaṇas of Śiva went back and informed Śiva about his stand.",
+    "respalda": "los ayudantes van y vuelven"
+   },
+   {
+    "obra": "Shiva Purana, Rudrasamhita, Kumarakhanda (trad. inglesa, wisdomlib)",
+    "url": "https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226135.html",
+    "cita": "all the gods including Viṣṇu and Indra came there.",
+    "respalda": "llegan los dioses"
+   },
+   {
+    "obra": "Shiva Purana, Rudrasamhita, Kumarakhanda (trad. inglesa, wisdomlib)",
+    "url": "https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226136.html",
+    "cita": "came there and cut off his head with his trident.",
+    "respalda": "Shiva le corta la cabeza en la batalla"
+   },
+   {
+    "obra": "Shiva Purana, Rudrasamhita, Kumarakhanda (trad. inglesa, wisdomlib)",
+    "url": "https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226137.html",
+    "cita": "angrily created in a moment hundreds and thousands of Śaktis",
+    "respalda": "Parvati furiosa crea fuerzas"
+   },
+   {
+    "obra": "Shiva Purana, Rudrasamhita, Kumarakhanda (trad. inglesa, wisdomlib)",
+    "url": "https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226137.html",
+    "cita": "If you can arrange for him an honourable status and position among you as the chief presiding officer, there may be peace in the world.",
+    "respalda": "condiciones: que viva y tenga un puesto de honor"
+   },
+   {
+    "obra": "Shiva Purana, Rudrasamhita, Kumarakhanda (trad. inglesa, wisdomlib)",
+    "url": "https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226137.html",
+    "cita": "You shall go to the northern direction and whatever person you meet at first you cut off his head and fit it to this body.",
+    "respalda": "la orden de ir al norte"
+   },
+   {
+    "obra": "Shiva Purana, Rudrasamhita, Kumarakhanda (trad. inglesa, wisdomlib)",
+    "url": "https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226137.html",
+    "cita": "It was a single-tusked elephant that they met.",
+    "respalda": "elefante de un colmillo"
+   },
+   {
+    "obra": "Shiva Purana, Rudrasamhita, Kumarakhanda (trad. inglesa, wisdomlib)",
+    "url": "https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226137.html",
+    "cita": "they jointly sprinkled the holy water",
+    "respalda": "agua sagrada"
+   },
+   {
+    "obra": "Shiva Purana, Rudrasamhita, Kumarakhanda (trad. inglesa, wisdomlib)",
+    "url": "https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226137.html",
+    "cita": "the boy woke up as from a sleep.",
+    "respalda": "despierta como de un sueño"
+   },
+   {
+    "obra": "Shiva Purana, Rudrasamhita, Kumarakhanda (trad. inglesa, wisdomlib)",
+    "url": "https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226138.html",
+    "cita": "My guilt shall be forgiven. Arrogance is the characteristic of Man’s nature.",
+    "respalda": "pide disculpas"
+   },
+   {
+    "obra": "Shiva Purana, Rudrasamhita, Kumarakhanda (trad. inglesa, wisdomlib)",
+    "url": "https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226138.html",
+    "cita": "Be the presiding officer of all my Gaṇas and worthy of worship now.",
+    "respalda": "al frente de la gente de Shiva"
+   },
+   {
+    "obra": "Shiva Purana, Rudrasamhita, Kumarakhanda (trad. inglesa, wisdomlib)",
+    "url": "https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226139.html",
+    "cita": "Gaṇeśa the ocean of intelligence",
+    "respalda": "gana la prueba sin salir de casa"
+   },
+   {
+    "obra": "Shiva Purana, Rudrasamhita, Kumarakhanda (trad. inglesa, wisdomlib)",
+    "url": "https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226139.html",
+    "cita": "They were worshipped by him and circumambulated seven times",
+    "respalda": "la vuelta a los padres"
    }
   ],
-  "sin_confirmar": [
-   "Que Parvati lo vistiera y bendijera, la furia de Parvati, la orden de ir al norte y que Shiva lo pusiera al frente de su gente",
-   "El don \"Bastón\"",
-   "Que ganara una vuelta al mundo sin salir de su casa (pista)"
-  ],
+  "sin_confirmar": [],
   "huella": "b5a25466f437db43"
  },
  "cap:ganesha|primero": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "W. Crooke, Popular Religion and Folk-Lore of Northern India, t. 2",
@@ -1686,17 +1918,85 @@
     "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
     "cita": "He is the general of Shiva",
     "respalda": "jefe de la hueste de Shiva"
+   },
+   {
+    "obra": "Shiva Purana, Rudrasamhita, Kumarakhanda (trad. inglesa, wisdomlib)",
+    "url": "https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226138.html",
+    "cita": "She then lovingly gave him different clothes and ornaments.",
+    "respalda": "abrazos, ropa y joyas"
+   },
+   {
+    "obra": "Shiva Purana, Rudrasamhita, Kumarakhanda (trad. inglesa, wisdomlib)",
+    "url": "https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226138.html",
+    "cita": "Hence you will be worshipped with vermillion by all men always.",
+    "respalda": "polvo rojo"
+   },
+   {
+    "obra": "Shiva Purana, Rudrasamhita, Kumarakhanda (trad. inglesa, wisdomlib)",
+    "url": "https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226138.html",
+    "cita": "they placed the boy in her lap for the happiness of the three worlds.",
+    "respalda": "lo ponen en la falda de Parvati"
+   },
+   {
+    "obra": "Shiva Purana, Rudrasamhita, Kumarakhanda (trad. inglesa, wisdomlib)",
+    "url": "https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226138.html",
+    "cita": "Placing his lotus-like hand on his head, Śiva told the gods. “This is another son of mine.”",
+    "respalda": "la mano de Shiva"
+   },
+   {
+    "obra": "Shiva Purana, Rudrasamhita, Kumarakhanda (trad. inglesa, wisdomlib)",
+    "url": "https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226138.html",
+    "cita": "My guilt shall be forgiven. Arrogance is the characteristic of Man’s nature.",
+    "respalda": "se disculpa"
+   },
+   {
+    "obra": "Shiva Purana, Rudrasamhita, Kumarakhanda (trad. inglesa, wisdomlib)",
+    "url": "https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226138.html",
+    "cita": "He shall be worshipped first and we shall be worshipped afterwards.",
+    "respalda": "honrado primero (Shiva, Vishnu y Brahma)"
+   },
+   {
+    "obra": "Shiva Purana, Rudrasamhita, Kumarakhanda (trad. inglesa, wisdomlib)",
+    "url": "https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226138.html",
+    "cita": "If the other deities are worshipped when he is not worshipped, the fruit of that rite will be lost.",
+    "respalda": "sin él no hay fruto"
+   },
+   {
+    "obra": "Shiva Purana, Rudrasamhita, Kumarakhanda (trad. inglesa, wisdomlib)",
+    "url": "https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226138.html",
+    "cita": "on the fourth day in the dark half of the Bhādra mouth",
+    "respalda": "fiesta anual en Bhadra"
+   },
+   {
+    "obra": "Shiva Purana, Rudrasamhita, Kumarakhanda (trad. inglesa, wisdomlib)",
+    "url": "https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226138.html",
+    "cita": "The idol shall be made of metal, coral, white Arka flowers or clay.",
+    "respalda": "figura de arcilla, coral o metal"
+   },
+   {
+    "obra": "Shiva Purana, Rudrasamhita, Kumarakhanda (trad. inglesa, wisdomlib)",
+    "url": "https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226138.html",
+    "cita": "He shall perform worship with the Dūrvā grass and observe fast.",
+    "respalda": "ayuno y hierba sagrada"
+   },
+   {
+    "obra": "Shiva Purana, Rudrasamhita, Kumarakhanda (trad. inglesa, wisdomlib)",
+    "url": "https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226138.html",
+    "cita": "These Vratas shall be performed by the people of all castes, particularly by women as well as kings",
+    "respalda": "quiénes pueden celebrar"
+   },
+   {
+    "obra": "Shiva Purana, Rudrasamhita, Kumarakhanda (trad. inglesa, wisdomlib)",
+    "url": "https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226138.html",
+    "cita": "The divine drums were sounded. The celestial damsels danced. The Gandharva chiefs sang. Flowers were showered upon him.",
+    "respalda": "tambores, danzas y flores"
    }
   ],
-  "sin_confirmar": [
-   "La escena entera de la fiesta tras revivir (Shiva Purana no abierto): abrazos, ropa y joyas, polvo rojo, mano de Shiva, disculpa",
-   "Que Shiva, Vishnu y Brahma declararan que debe ser honrado antes que todos y que sin él el culto no da fruto",
-   "La fiesta del cuarto día de la quincena oscura de Bhadra, sus ofrendas y quiénes pueden celebrarla; tambores y flores"
-  ],
-  "huella": "193caf9fdb80a562"
+  "sin_confirmar": [],
+  "huella": "541bdf87c47f2841"
  },
  "cap:ganesha|vuelta_al_mundo": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "D. Mackenzie, Indian Myth and Legend",
@@ -1709,11 +2009,63 @@
     "url": "https://www.gutenberg.org/cache/epub/15474/pg15474.txt",
     "cita": "And the child had six faces",
     "respalda": "Karttikeya (Skanda) tiene seis caras"
+   },
+   {
+    "obra": "Shiva Purana, Rudrasamhita, Kumarakhanda (trad. inglesa, wisdomlib)",
+    "url": "https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226139.html",
+    "cita": "The auspicious marriage will be celebrated of that boy who comes here first after going round the entire earth.",
+    "respalda": "la condición"
+   },
+   {
+    "obra": "Shiva Purana, Rudrasamhita, Kumarakhanda (trad. inglesa, wisdomlib)",
+    "url": "https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226139.html",
+    "cita": "the powerful Kumāra started immediately",
+    "respalda": "Karttikeya sale enseguida"
+   },
+   {
+    "obra": "Shiva Purana, Rudrasamhita, Kumarakhanda (trad. inglesa, wisdomlib)",
+    "url": "https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226139.html",
+    "cita": "What avails that happiness which is achieved after going round the earth?",
+    "respalda": "no veía qué ganaba"
+   },
+   {
+    "obra": "Shiva Purana, Rudrasamhita, Kumarakhanda (trad. inglesa, wisdomlib)",
+    "url": "https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226139.html",
+    "cita": "He performed the ceremonial ablution and returned, home.",
+    "respalda": "ablución"
+   },
+   {
+    "obra": "Shiva Purana, Rudrasamhita, Kumarakhanda (trad. inglesa, wisdomlib)",
+    "url": "https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226139.html",
+    "cita": "For your worship two seats have I placed here.",
+    "respalda": "los dos asientos"
+   },
+   {
+    "obra": "Shiva Purana, Rudrasamhita, Kumarakhanda (trad. inglesa, wisdomlib)",
+    "url": "https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226139.html",
+    "cita": "They were worshipped by him and circumambulated seven times and bowed too seven times.",
+    "respalda": "siete vueltas"
+   },
+   {
+    "obra": "Shiva Purana, Rudrasamhita, Kumarakhanda (trad. inglesa, wisdomlib)",
+    "url": "https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226139.html",
+    "cita": "He who worships his parents and circumambulates them, will certainly derive the fruit and merit of circumambulating the earth.",
+    "respalda": "el argumento"
+   },
+   {
+    "obra": "Shiva Purana, Rudrasamhita, Kumarakhanda (trad. inglesa, wisdomlib)",
+    "url": "https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226139.html",
+    "cita": "If so, your very forms will come false. Even the Vedas will become false.",
+    "respalda": "la picardía"
+   },
+   {
+    "obra": "Shiva Purana, Rudrasamhita, Kumarakhanda (trad. inglesa, wisdomlib)",
+    "url": "https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226139.html",
+    "cita": "Śiva and Pārvatī praised their son who was clever and intelligent",
+    "respalda": "la aprobación"
    }
   ],
-  "sin_confirmar": [
-   "Toda la prueba de la vuelta al mundo (Shiva Purana no abierto): la condición, las siete vueltas a los padres, el argumento de los Vedas y la aprobación"
-  ],
+  "sin_confirmar": [],
   "huella": "1b9a7b260cb59d0b"
  },
  "cap:ganesha|escriba": {
@@ -1991,7 +2343,7 @@
   "huella": "8997bdea807a6ace"
  },
  "cap:saraswati|base": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "D. Mackenzie, Indian Myth and Legend",
@@ -2046,15 +2398,25 @@
     "url": "https://www.gutenberg.org/cache/epub/15476/pg15476.txt",
     "cita": "arose in my mind like butter from curds",
     "respalda": "como manteca de la leche cuajada"
+   },
+   {
+    "obra": "H. A. Popley, The Music of India, cap. II",
+    "url": "https://en.wikisource.org/wiki/The_Music_of_India/Chapter_2",
+    "cita": "The goddess Sarasvatī is always represented as the goddess of art and learning",
+    "respalda": "protectora del saber"
+   },
+   {
+    "obra": "H. A. Popley, The Music of India, cap. II",
+    "url": "https://en.wikisource.org/wiki/The_Music_of_India/Chapter_2",
+    "cita": "gods and goddesses who were supposed to be its authors and patrons. The goddess Sarasvatī",
+    "respalda": "patrona de la música"
    }
   ],
-  "sin_confirmar": [
-   "Que los músicos en particular la invoquen antes de empezar (porqué)"
-  ],
-  "huella": "d4f83087c7f0b930"
+  "sin_confirmar": [],
+  "huella": "6123fb331475a022"
  },
  "ficha:saraswati": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "D. Mackenzie, Indian Myth and Legend",
@@ -2097,16 +2459,37 @@
     "url": "https://www.gutenberg.org/cache/epub/15476/pg15476.txt",
     "cita": "I then taught them to a hundred good disciples",
     "respalda": "cien alumnos"
+   },
+   {
+    "obra": "H. A. Popley, The Music of India, cap. II",
+    "url": "https://en.wikisource.org/wiki/The_Music_of_India/Chapter_2",
+    "cita": "seated on a white lotus with a vīṇā , lute, in one hand, playing it with another, a book in the third hand",
+    "respalda": "vina y libro"
+   },
+   {
+    "obra": "Wisdomlib, glosario, voz Sarasvati",
+    "url": "https://www.wisdomlib.org/definition/sarasvati",
+    "cita": "She usually sits on a white swan and holds a vīna (stringed instrument) in her hands.",
+    "respalda": "el cisne blanco"
+   },
+   {
+    "obra": "H. A. Popley, The Music of India, cap. II",
+    "url": "https://en.wikisource.org/wiki/The_Music_of_India/Chapter_2",
+    "cita": "gods and goddesses who were supposed to be its authors and patrons. The goddess Sarasvatī",
+    "respalda": "música"
+   },
+   {
+    "obra": "H. A. Popley, The Music of India, cap. II",
+    "url": "https://en.wikisource.org/wiki/The_Music_of_India/Chapter_2",
+    "cita": "The goddess Sarasvatī is always represented as the goddess of art and learning",
+    "respalda": "estudio y arte"
    }
   ],
-  "sin_confirmar": [
-   "Los dones vina, libro de hojas y cisne blanco",
-   "Que la invoquen quienes hacen música (porqué y pista)"
-  ],
-  "huella": "d3f05306a0ccb9ee"
+  "sin_confirmar": [],
+  "huella": "e7b454fb29b8384b"
  },
  "cap:saraswati|el_gran_rio": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "A. Macdonell, A History of Sanskrit Literature",
@@ -2119,12 +2502,40 @@
     "url": "https://www.gutenberg.org/cache/epub/41563/pg41563.txt",
     "cita": "the goddess of eloquence and wisdom, invoked as a muse",
     "respalda": "después diosa de la elocuencia y el saber"
+   },
+   {
+    "obra": "Rig Veda 6.61 (trad. H. H. Wilson)",
+    "url": "https://www.wisdomlib.org/hinduism/book/rig-veda-english-translation/d/doc834374.html",
+    "cita": "With impetuous and mighty waves she breaks down the precipices of the mountains, like a digger for the lotus fibres",
+    "respalda": "olas que rompen crestas"
+   },
+   {
+    "obra": "Rig Veda 6.61 (trad. H. H. Wilson)",
+    "url": "https://www.wisdomlib.org/hinduism/book/rig-veda-english-translation/d/doc834380.html",
+    "cita": "splendid, progressive, water-shedding, proceeds loud-sounding.",
+    "respalda": "estruendo"
+   },
+   {
+    "obra": "Rig Veda 6.61 (trad. H. H. Wilson)",
+    "url": "https://www.wisdomlib.org/hinduism/book/rig-veda-english-translation/d/doc834382.html",
+    "cita": "who has seven sisters, who is dearest among those dear to us",
+    "respalda": "siete hermanas, la más querida"
+   },
+   {
+    "obra": "Rig Veda 6.61 (trad. H. H. Wilson)",
+    "url": "https://www.wisdomlib.org/hinduism/book/rig-veda-english-translation/d/doc834377.html",
+    "cita": "Divine Sarasvatī , protect him engaged in conflict",
+    "respalda": "se le pide protección"
+   },
+   {
+    "obra": "Rig Veda 6.61 (trad. H. H. Wilson)",
+    "url": "https://www.wisdomlib.org/hinduism/book/rig-veda-english-translation/d/doc834383.html",
+    "cita": "filing (with radiance) the expanse of earth and heaven",
+    "respalda": "llena tierra y cielo de resplandor"
    }
   ],
-  "sin_confirmar": [
-   "El contenido del himno (Rig Veda 6.61, no se pudo abrir): rompe crestas como tallos de loto, rugido, la más querida, siete hermanas, llenó tierra y cielo, pedido de protección; también la respuesta de la pregunta"
-  ],
-  "huella": "8288fa60a98650d7"
+  "sin_confirmar": [],
+  "huella": "beb4dd17c293a149"
  },
  "cap:brahma|base": {
   "estado": "verificado",
@@ -2206,7 +2617,7 @@
   "huella": "7236352238fc8871"
  },
  "ficha:brahma": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "D. Mackenzie, Indian Myth and Legend",
@@ -2285,11 +2696,15 @@
     "url": "https://www.gutenberg.org/cache/epub/15474/pg15474.txt",
     "cita": "who hath four forms and four faces",
     "respalda": "cuatro cabezas"
+   },
+   {
+    "obra": "H. Krishna Sastri, South-Indian Images of Gods and Goddesses (1916), cap. II",
+    "url": "https://en.wikisource.org/wiki/South-Indian_Images_of_Gods_and_Goddesses/Chapter_2",
+    "cita": "The corresponding upper hands hold the water-pot ( kamandalu ) and the rosary",
+    "respalda": "el cántaro de agua"
    }
   ],
-  "sin_confirmar": [
-   "El don \"Cántaro de agua\""
-  ],
+  "sin_confirmar": [],
   "huella": "8d6620a04ab8491c"
  },
  "cap:brahma|permiso_del_rio": {
@@ -2342,7 +2757,7 @@
   "huella": "4f1028bbc1d442fd"
  },
  "ficha:durga": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Harivamsha (trad. M. N. Dutt)",
@@ -2367,16 +2782,109 @@
     "url": "https://www.gutenberg.org/cache/epub/15475/pg15475.txt",
     "cita": "In thy (six) other arms thou bearest a vessel, a lotus, a bell, a noose, a bow, a large discus, and various other weapons",
     "respalda": "muchos brazos y disco"
+   },
+   {
+    "obra": "Markandeya Purana, Devi Mahatmya (trad. F. E. Pargiter)",
+    "url": "https://www.wisdomlib.org/hinduism/book/the-markandeya-purana/d/doc117157.html",
+    "cita": "Cast out by that evil-souled Mahiṣa from Svarga all the hosts of the gods wander on the earth like mortals.",
+    "respalda": "los dioses echados del cielo"
+   },
+   {
+    "obra": "Markandeya Purana, Devi Mahatmya (trad. F. E. Pargiter)",
+    "url": "https://www.wisdomlib.org/hinduism/book/the-markandeya-purana/d/doc117157.html",
+    "cita": "from the bodies of Indra and the other gods went forth a very great energy; and it all amalgamated.",
+    "respalda": "las luces se juntan"
+   },
+   {
+    "obra": "Markandeya Purana, Devi Mahatmya (trad. F. E. Pargiter)",
+    "url": "https://www.wisdomlib.org/hinduism/book/the-markandeya-purana/d/doc117157.html",
+    "cita": "By what was Śiva’s energy her face was developed",
+    "respalda": "la cara de Shiva; partes de cada dios"
+   },
+   {
+    "obra": "Markandeya Purana, Devi Mahatmya (trad. F. E. Pargiter)",
+    "url": "https://www.wisdomlib.org/hinduism/book/the-markandeya-purana/d/doc117157.html",
+    "cita": "three eyes were developed by Agni’s energy; and her eyebrows were the energy of the two twilights, and her ears Vāyu’s energy",
+    "respalda": "ojos del fuego y oídos del viento"
+   },
+   {
+    "obra": "Markandeya Purana, Devi Mahatmya (trad. F. E. Pargiter)",
+    "url": "https://www.wisdomlib.org/hinduism/book/the-markandeya-purana/d/doc117157.html",
+    "cita": "The bearer of the low Pināka drawing a trident forth from his own trident gave it to her; and Kṛṣṇa gave a discus",
+    "respalda": "tridente y disco"
+   },
+   {
+    "obra": "Markandeya Purana, Devi Mahatmya (trad. F. E. Pargiter)",
+    "url": "https://www.wisdomlib.org/hinduism/book/the-markandeya-purana/d/doc117157.html",
+    "cita": "Māruta gave a bow and a quiver filled with arrows.",
+    "respalda": "arco y flechas de Vayu"
+   },
+   {
+    "obra": "Markandeya Purana, Devi Mahatmya (trad. F. E. Pargiter)",
+    "url": "https://www.wisdomlib.org/hinduism/book/the-markandeya-purana/d/doc117157.html",
+    "cita": "Indra lord of the Immortals gave a thunder-bolt",
+    "respalda": "rayo de Indra"
+   },
+   {
+    "obra": "Markandeya Purana, Devi Mahatmya (trad. F. E. Pargiter)",
+    "url": "https://www.wisdomlib.org/hinduism/book/the-markandeya-purana/d/doc117157.html",
+    "cita": "the Ocean of milk a spotless necklace of pearls and also a pair of undecaying garments.",
+    "respalda": "collar y ropas"
+   },
+   {
+    "obra": "Markandeya Purana, Devi Mahatmya (trad. F. E. Pargiter)",
+    "url": "https://www.wisdomlib.org/hinduism/book/the-markandeya-purana/d/doc117157.html",
+    "cita": "And Ocean gave her a garland of fadeless lotus-flowers for her head",
+    "respalda": "lotos que no se apagan"
+   },
+   {
+    "obra": "Markandeya Purana, Devi Mahatmya (trad. F. E. Pargiter)",
+    "url": "https://www.wisdomlib.org/hinduism/book/the-markandeya-purana/d/doc117157.html",
+    "cita": "Himavat gave her a lion to ride on",
+    "respalda": "el león de Himavat"
+   },
+   {
+    "obra": "Markandeya Purana, Devi Mahatmya (trad. F. E. Pargiter)",
+    "url": "https://www.wisdomlib.org/hinduism/book/the-markandeya-purana/d/doc117157.html",
+    "cita": "the goddess uttered a loud roar blended with a horse-laugh again and again.",
+    "respalda": "carcajada"
+   },
+   {
+    "obra": "Markandeya Purana, Devi Mahatmya (trad. F. E. Pargiter)",
+    "url": "https://www.wisdomlib.org/hinduism/book/the-markandeya-purana/d/doc117157.html",
+    "cita": "And “Conquer thou!” exclaimed the gods with joy",
+    "respalda": "los dioses gritan vencé"
+   },
+   {
+    "obra": "Markandeya Purana, Devi Mahatmya (trad. F. E. Pargiter)",
+    "url": "https://www.wisdomlib.org/hinduism/book/the-markandeya-purana/d/doc117158.html",
+    "cita": "Then he became a huge elephant, and tugged at her great lion with his trunk",
+    "respalda": "forma de elefante"
+   },
+   {
+    "obra": "Markandeya Purana, Devi Mahatmya (trad. F. E. Pargiter)",
+    "url": "https://www.wisdomlib.org/hinduism/book/the-markandeya-purana/d/doc117158.html",
+    "cita": "and then became a lion suddenly.",
+    "respalda": "forma de león"
+   },
+   {
+    "obra": "Markandeya Purana, Devi Mahatmya (trad. F. E. Pargiter)",
+    "url": "https://www.wisdomlib.org/hinduism/book/the-markandeya-purana/d/doc117158.html",
+    "cita": "he took the appearance of a man with scymitar in hand.",
+    "respalda": "forma de hombre"
+   },
+   {
+    "obra": "Markandeya Purana, Devi Mahatmya (trad. F. E. Pargiter)",
+    "url": "https://www.wisdomlib.org/hinduism/book/the-markandeya-purana/d/doc117157.html",
+    "cita": "standing pervading the sky all around with her thousand arms.",
+    "respalda": "muchos brazos"
    }
   ],
-  "sin_confirmar": [
-   "El relato del nacimiento (Devi Mahatmya, no abierto): los dioses echados del cielo, el resplandor, los regalos de cada dios (incluido el león de Himavat, también pregunta), la carcajada",
-   "Las formas búfalo, león, hombre y elefante (pista)"
-  ],
+  "sin_confirmar": [],
   "huella": "d6046b627ccbe669"
  },
  "cap:durga|base": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Harivamsha (trad. M. N. Dutt)",
@@ -2389,16 +2897,85 @@
     "url": "https://www.gutenberg.org/cache/epub/15475/pg15475.txt",
     "cita": "thou that hast slain the Mahishasura, [9] that thou art praised and worshipped by the gods for the protection of the three worlds",
     "respalda": "venció a Mahisha; protege los tres mundos"
+   },
+   {
+    "obra": "Markandeya Purana, Devi Mahatmya (trad. F. E. Pargiter)",
+    "url": "https://www.wisdomlib.org/hinduism/book/the-markandeya-purana/d/doc117157.html",
+    "cita": "Cast out by that evil-souled Mahiṣa from Svarga all the hosts of the gods wander on the earth like mortals.",
+    "respalda": "los dioses echados del cielo"
+   },
+   {
+    "obra": "Markandeya Purana, Devi Mahatmya (trad. F. E. Pargiter)",
+    "url": "https://www.wisdomlib.org/hinduism/book/the-markandeya-purana/d/doc117157.html",
+    "cita": "from the bodies of Indra and the other gods went forth a very great energy; and it all amalgamated.",
+    "respalda": "las luces se juntan"
+   },
+   {
+    "obra": "Markandeya Purana, Devi Mahatmya (trad. F. E. Pargiter)",
+    "url": "https://www.wisdomlib.org/hinduism/book/the-markandeya-purana/d/doc117157.html",
+    "cita": "By what was Śiva’s energy her face was developed",
+    "respalda": "la cara de Shiva; partes de cada dios"
+   },
+   {
+    "obra": "Markandeya Purana, Devi Mahatmya (trad. F. E. Pargiter)",
+    "url": "https://www.wisdomlib.org/hinduism/book/the-markandeya-purana/d/doc117157.html",
+    "cita": "three eyes were developed by Agni’s energy; and her eyebrows were the energy of the two twilights, and her ears Vāyu’s energy",
+    "respalda": "ojos del fuego y oídos del viento"
+   },
+   {
+    "obra": "Markandeya Purana, Devi Mahatmya (trad. F. E. Pargiter)",
+    "url": "https://www.wisdomlib.org/hinduism/book/the-markandeya-purana/d/doc117157.html",
+    "cita": "The bearer of the low Pināka drawing a trident forth from his own trident gave it to her; and Kṛṣṇa gave a discus",
+    "respalda": "tridente y disco"
+   },
+   {
+    "obra": "Markandeya Purana, Devi Mahatmya (trad. F. E. Pargiter)",
+    "url": "https://www.wisdomlib.org/hinduism/book/the-markandeya-purana/d/doc117157.html",
+    "cita": "Māruta gave a bow and a quiver filled with arrows.",
+    "respalda": "arco y flechas de Vayu"
+   },
+   {
+    "obra": "Markandeya Purana, Devi Mahatmya (trad. F. E. Pargiter)",
+    "url": "https://www.wisdomlib.org/hinduism/book/the-markandeya-purana/d/doc117157.html",
+    "cita": "Indra lord of the Immortals gave a thunder-bolt",
+    "respalda": "rayo de Indra"
+   },
+   {
+    "obra": "Markandeya Purana, Devi Mahatmya (trad. F. E. Pargiter)",
+    "url": "https://www.wisdomlib.org/hinduism/book/the-markandeya-purana/d/doc117157.html",
+    "cita": "the Ocean of milk a spotless necklace of pearls and also a pair of undecaying garments.",
+    "respalda": "collar y ropas"
+   },
+   {
+    "obra": "Markandeya Purana, Devi Mahatmya (trad. F. E. Pargiter)",
+    "url": "https://www.wisdomlib.org/hinduism/book/the-markandeya-purana/d/doc117157.html",
+    "cita": "And Ocean gave her a garland of fadeless lotus-flowers for her head",
+    "respalda": "lotos que no se apagan"
+   },
+   {
+    "obra": "Markandeya Purana, Devi Mahatmya (trad. F. E. Pargiter)",
+    "url": "https://www.wisdomlib.org/hinduism/book/the-markandeya-purana/d/doc117157.html",
+    "cita": "Himavat gave her a lion to ride on",
+    "respalda": "el león de Himavat"
+   },
+   {
+    "obra": "Markandeya Purana, Devi Mahatmya (trad. F. E. Pargiter)",
+    "url": "https://www.wisdomlib.org/hinduism/book/the-markandeya-purana/d/doc117157.html",
+    "cita": "the goddess uttered a loud roar blended with a horse-laugh again and again.",
+    "respalda": "carcajada"
+   },
+   {
+    "obra": "Markandeya Purana, Devi Mahatmya (trad. F. E. Pargiter)",
+    "url": "https://www.wisdomlib.org/hinduism/book/the-markandeya-purana/d/doc117157.html",
+    "cita": "And “Conquer thou!” exclaimed the gods with joy",
+    "respalda": "los dioses gritan vencé"
    }
   ],
-  "sin_confirmar": [
-   "Todo el relato del nacimiento y los regalos (Devi Mahatmya, no abierto)",
-   "Nota: Mahabharata 9 atribuye la muerte de Mahisha a Skanda; hay versiones distintas"
-  ],
+  "sin_confirmar": [],
   "huella": "e3e6e75527e91372"
  },
  "cap:durga|bufalo": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Harivamsha (trad. M. N. Dutt)",
@@ -2411,15 +2988,79 @@
     "url": "https://www.gutenberg.org/cache/epub/15475/pg15475.txt",
     "cita": "Durga had to fight for many many years before she could slay this formidable Asura",
     "respalda": "fue un combate largo"
+   },
+   {
+    "obra": "Markandeya Purana, Devi Mahatmya (trad. F. E. Pargiter)",
+    "url": "https://www.wisdomlib.org/hinduism/book/the-markandeya-purana/d/doc117158.html",
+    "cita": "the Asura Mahiṣa in his own buffalo-shape terrified her troops.",
+    "respalda": "búfalo"
+   },
+   {
+    "obra": "Markandeya Purana, Devi Mahatmya (trad. F. E. Pargiter)",
+    "url": "https://www.wisdomlib.org/hinduism/book/the-markandeya-purana/d/doc117158.html",
+    "cita": "tossed the mountains aloft [3] with his horns and bellowed.",
+    "respalda": "arroja montañas"
+   },
+   {
+    "obra": "Markandeya Purana, Devi Mahatmya (trad. F. E. Pargiter)",
+    "url": "https://www.wisdomlib.org/hinduism/book/the-markandeya-purana/d/doc117158.html",
+    "cita": "She flung her noose full over him, and bound the great Asura fast.",
+    "respalda": "lazo"
+   },
+   {
+    "obra": "Markandeya Purana, Devi Mahatmya (trad. F. E. Pargiter)",
+    "url": "https://www.wisdomlib.org/hinduism/book/the-markandeya-purana/d/doc117158.html",
+    "cita": "and then became a lion suddenly.",
+    "respalda": "león"
+   },
+   {
+    "obra": "Markandeya Purana, Devi Mahatmya (trad. F. E. Pargiter)",
+    "url": "https://www.wisdomlib.org/hinduism/book/the-markandeya-purana/d/doc117158.html",
+    "cita": "the goddess with her arrows swiftly pierced the man together with his scymitar and shield.",
+    "respalda": "hombre con espada y escudo, flechas"
+   },
+   {
+    "obra": "Markandeya Purana, Devi Mahatmya (trad. F. E. Pargiter)",
+    "url": "https://www.wisdomlib.org/hinduism/book/the-markandeya-purana/d/doc117158.html",
+    "cita": "Then he became a huge elephant, and tugged at her great lion with his trunk and roared, but the goddess cut off his trunk with her sword",
+    "respalda": "elefante y espada"
+   },
+   {
+    "obra": "Markandeya Purana, Devi Mahatmya (trad. F. E. Pargiter)",
+    "url": "https://www.wisdomlib.org/hinduism/book/the-markandeya-purana/d/doc117158.html",
+    "cita": "Next the great Asura assumed his buffalo shape again, and so shook the three worlds",
+    "respalda": "vuelve a búfalo"
+   },
+   {
+    "obra": "Markandeya Purana, Devi Mahatmya (trad. F. E. Pargiter)",
+    "url": "https://www.wisdomlib.org/hinduism/book/the-markandeya-purana/d/doc117158.html",
+    "cita": "Roar, roar on thy brief moment, O fool, the while I quaff this mead! The gods shall soon roar",
+    "respalda": "el trago y el aviso"
+   },
+   {
+    "obra": "Markandeya Purana, Devi Mahatmya (trad. F. E. Pargiter)",
+    "url": "https://www.wisdomlib.org/hinduism/book/the-markandeya-purana/d/doc117158.html",
+    "cita": "and kicked him on the neck with her foot",
+    "respalda": "el pie en el cuello"
+   },
+   {
+    "obra": "Markandeya Purana, Devi Mahatmya (trad. F. E. Pargiter)",
+    "url": "https://www.wisdomlib.org/hinduism/book/the-markandeya-purana/d/doc117158.html",
+    "cita": "half issued forth [5] from his own mouth",
+    "respalda": "sale a medias de la boca del búfalo"
+   },
+   {
+    "obra": "Markandeya Purana, Devi Mahatmya (trad. F. E. Pargiter)",
+    "url": "https://www.wisdomlib.org/hinduism/book/the-markandeya-purana/d/doc117158.html",
+    "cita": "the Gandharva chiefs burst into song and the bevies of Apsarases into dances.",
+    "respalda": "canto y baile"
    }
   ],
-  "sin_confirmar": [
-   "El combate y la secuencia de formas (búfalo, león, hombre con espada, elefante), lazo, trago, pie en el cuello, canto y baile (Devi Mahatmya, no abierto)"
-  ],
+  "sin_confirmar": [],
   "huella": "10a0a7638372de9c"
  },
  "cap:durga|promesa": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Mahabharata, libros 4-7 (trad. K. M. Ganguli)",
@@ -2438,11 +3079,45 @@
     "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
     "cita": "confirmed the promise of Dharma that the Pandava brethren and Draupadi would remain unrecognized during the thirteenth and last year of their exile",
     "respalda": "les asegura que no serán reconocidos el último año"
+   },
+   {
+    "obra": "Markandeya Purana, Devi Mahatmya (trad. F. E. Pargiter)",
+    "url": "https://www.wisdomlib.org/hinduism/book/the-markandeya-purana/d/doc117161.html",
+    "cita": "Śakra and the hosts of other gods poured forth their praises to her",
+    "respalda": "Indra y los dioses cantan"
+   },
+   {
+    "obra": "Markandeya Purana, Devi Mahatmya (trad. F. E. Pargiter)",
+    "url": "https://www.wisdomlib.org/hinduism/book/the-markandeya-purana/d/doc117161.html",
+    "cita": "they paid honour to her with celestial flowers that blossomed in Nandana , and with perfumes and unguents.",
+    "respalda": "flores, perfumes"
+   },
+   {
+    "obra": "Markandeya Purana, Devi Mahatmya (trad. F. E. Pargiter)",
+    "url": "https://www.wisdomlib.org/hinduism/book/the-markandeya-purana/d/doc117161.html",
+    "cita": "whenever we call thee, call thee to mind, do thou away with our direst calamities!",
+    "respalda": "el don pedido"
+   },
+   {
+    "obra": "Markandeya Purana, Devi Mahatmya (trad. F. E. Pargiter)",
+    "url": "https://www.wisdomlib.org/hinduism/book/the-markandeya-purana/d/doc117161.html",
+    "cita": "“Be it so!” said she, Bhadrakālī ; and vanished from their sight",
+    "respalda": "acepta y se va"
+   },
+   {
+    "obra": "Markandeya Purana, Devi Mahatmya (trad. F. E. Pargiter)",
+    "url": "https://www.wisdomlib.org/hinduism/book/the-markandeya-purana/d/doc117161.html",
+    "cita": "in order to slay the wicked Daityas and Śumbha and Niśumbha",
+    "respalda": "vuelve contra Shumbha y Nishumbha"
+   },
+   {
+    "obra": "Markandeya Purana, Devi Mahatmya (trad. F. E. Pargiter)",
+    "url": "https://www.wisdomlib.org/hinduism/book/the-markandeya-purana/d/doc117171.html",
+    "cita": "Thus whenever trouble shall arise caused by the Dānavas, at each such time I shall become incarnate",
+    "respalda": "futuras venidas"
    }
   ],
-  "sin_confirmar": [
-   "La escena de los dioses tras la victoria: ofrendas, el don pedido y la promesa, Shumbha y Nishumbha y las futuras venidas (Devi Mahatmya, no abierto)"
-  ],
+  "sin_confirmar": [],
   "huella": "920a3419e5463a46"
  }
 }
