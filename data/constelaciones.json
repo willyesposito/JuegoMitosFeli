@@ -130,7 +130,7 @@
     "tambienEnciende": [
       {
         "personajeId": "perseo",
-        "capituloTitulo": "Ventaja Aérea"
+        "capituloTitulo": "Desde el Aire"
       }
     ],
     "estado": "publicado"
@@ -216,7 +216,7 @@
     "tambienEnciende": [
       {
         "personajeId": "atenea",
-        "capituloTitulo": "La Red de Soporte"
+        "capituloTitulo": "La Ayuda de Atenea"
       }
     ],
     "estado": "publicado"

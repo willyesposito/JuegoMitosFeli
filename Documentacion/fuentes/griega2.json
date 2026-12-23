@@ -374,10 +374,16 @@
     "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
     "cita": "The symbol of his power was the fisherman's fork or trident,[37] by means of which he produced earthquakes, raised up islands from the bottom of the sea, and caused wells to spring forth out of the earth.",
     "respalda": "tridente, terremotos, manantiales"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "Aganippe and Hippocrene on Mount Helicon",
+    "respalda": "Hipocrene en el Helicón"
    }
   ],
   "sin_confirmar": [],
-  "huella": "3f52c41cd844d68a"
+  "huella": "97a06d188655795b"
  },
  "cap:poseidon|valor_olivo": {
   "estado": "verificado",
@@ -417,10 +423,22 @@
     "url": "https://www.gutenberg.org/cache/epub/45305/pg45305.txt",
     "cita": "Then Neptune, being enraged, laid waste the lands of the Athenians, by casting up the waves of the sea",
     "respalda": "versión: inunda las tierras de Atenas"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca, libro 3 (trad. Frazer)",
+    "url": "https://www.theoi.com/Text/Apollodorus3.html",
+    "cita": "with a blow of his trident on the middle of the acropolis, he produced a sea",
+    "respalda": "agua salada"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca, libro 3 (trad. Frazer)",
+    "url": "https://www.theoi.com/Text/Apollodorus3.html",
+    "cita": "in accordance with their verdict the country was adjudged to Athena",
+    "respalda": "los dioses le dan la ciudad a Atenea"
    }
   ],
   "sin_confirmar": [],
-  "huella": "508bf60097e76af9"
+  "huella": "9223e3253d8e7223"
  },
  "cap:poseidon|espejo_njord": {
   "estado": "verificado",
@@ -810,9 +828,21 @@
     "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
     "cita": "His curiosity prevailing, he neglects this injunction, on wh",
     "respalda": "mira hacia atrás"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
+    "cita": "nor could the royal consort, nor he who rules the infernal regions, endure to deny him his request",
+    "respalda": "la música convence a Hades"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
+    "cita": "they were not far from the verge of the upper earth",
+    "respalda": "cerca de la salida"
    }
   ],
-  "huella": "f18a230db05a2717"
+  "huella": "ff492a87086a1594"
  },
  "cap:hades|resolucion_parametrica": {
   "estado": "verificado",
@@ -846,10 +876,16 @@
     "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
     "cita": "carried him back to hell, after he had brought him before Eurystheus.",
     "respalda": "Cerbero vuelve"
+   },
+   {
+    "obra": "Hesíodo, Himnos homéricos y Homérica (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "A fearful hound guards the house in front",
+    "respalda": "Cerbero cuida la casa de Hades"
    }
   ],
   "sin_confirmar": [],
-  "huella": "b470ac4791974694"
+  "huella": "5dc6125fc4f6bab5"
  },
  "cap:hades|espejo_hel": {
   "estado": "verificado",
@@ -1468,7 +1504,7 @@
     "respalda": "vuelve a dar frutos"
    }
   ],
-  "huella": "8c2fd5e9ef11096a"
+  "huella": "e2ca29c6c7a08983"
  },
  "ficha:hestia": {
   "estado": "verificado",
@@ -1788,9 +1824,21 @@
     "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
     "cita": "Then he wove sandals with wicker-work by the sand of the sea",
     "respalda": "esconde las huellas"
+   },
+   {
+    "obra": "Hesíodo, Himnos homéricos y Homérica (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "this song of yours is worth fifty cows",
+    "respalda": "la lira vale el ganado"
+   },
+   {
+    "obra": "Hesíodo, Himnos homéricos y Homérica (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "Phoebus Apollo took it, and readily put his shining whip in Hermes",
+    "respalda": "el trato"
    }
   ],
-  "huella": "472162d8e3437237"
+  "huella": "1222e35e5351b725"
  },
  "cap:apolo|espejo_balder": {
   "estado": "verificado",
@@ -2050,9 +2098,21 @@
     "url": "https://www.gutenberg.org/cache/epub/21765/pg21765.txt",
     "cita": "drive the seven Triones away from your azure waters, and exp",
     "respalda": "la Osa no baja al mar"
+   },
+   {
+    "obra": "Hesíodo, Himnos homéricos y Homérica (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "the goddess was enraged and changed her into a beast. Thus she became a bear",
+    "respalda": "versión: fue Artemisa"
+   },
+   {
+    "obra": "Hesíodo, Himnos homéricos y Homérica (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "The Great Bear.]—Hesiod says she (Callisto) was the daughter of Lycaon",
+    "respalda": "Calisto es la Osa Mayor"
    }
   ],
-  "huella": "8aa7501350b0130d"
+  "huella": "f77bb282fa44afba"
  },
  "cap:artemisa|espejo_skadi": {
   "estado": "verificado",
@@ -2855,10 +2915,16 @@
     "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
     "cita": "I am not guilty: and I will swear a great oath upo",
     "respalda": "jura inocencia"
+   },
+   {
+    "obra": "Hesíodo, Himnos homéricos y Homérica (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "Apollo was seized with a longing not to be allayed",
+    "respalda": "Apolo queda encantado"
    }
   ],
   "sin_confirmar": [],
-  "huella": "3f0174d0d27d8f83"
+  "huella": "26def4a484b39e98"
  },
  "cap:hermes|espejo_loki": {
   "estado": "verificado",

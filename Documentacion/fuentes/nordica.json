@@ -2201,10 +2201,22 @@
     "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
     "cita": "The wolf swallows Odin, and thus causes his death",
     "respalda": "mata a Odín"
+   },
+   {
+    "obra": "Snorri Sturluson, Edda menor (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "when the asas would not loose the Fenris-wolf, he bit Tyr’s hand off",
+    "respalda": "pierde la mano"
+   },
+   {
+    "obra": "Snorri Sturluson, Edda menor (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "must become the bane of Odin",
+    "respalda": "el peligro"
    }
   ],
   "sin_confirmar": [],
-  "huella": "281af8109e9f2166"
+  "huella": "071a6133311bf31e"
  },
  "cap:tyr|espejo_ares": {
   "estado": "verificado",
