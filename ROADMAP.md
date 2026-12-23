@@ -170,7 +170,7 @@ Willy pidió hacerla en las tres dificultades. No está en la portada. Se prueba
 | 4. Las sirenas | `sirenas` | Todo mezclado; en Normal y Difícil, una mano sostiene y la otra toca | La lira tapa las voces |
 
 * **Fuente de capítulos:** ninguna todavía. Orfeo ya tiene 4 capítulos, el tope de un plateado.
-* **Excepciones:** una cuerda equivocada suena apagada; la canción espera. Con mouse o pantalla de un solo toque, lo que va junto se toca de a uno.
+* **Excepciones:** una cuerda equivocada suena apagada; la canción espera. En la compu se sostiene con el número del teclado que muestra la luz azul y se toca con el mouse (Willy, 2026-12-23). En una pantalla de un solo toque, lo que va junto se toca de a uno.
 * **Archivos:** `lira.html`, `modulos/lira.js`, `modulos/lira-canciones.js` (reglas y melodías), `modulos/lira.css`, `modulos/carta3d/lira.js`, `data/lira.json`. Fuentes: `Documentacion/fuentes/lira.json`.
 * **Nota de suavizado:** de las sirenas se dice que a muchos les quitaron la vuelta a casa, no que los mataban. De Idas se omite el vino. Butes salta y Afrodita lo rescata, como en la obra.
 * **Interpretación artística:** las sirenas se ven como tres luces en las rocas; la fogata que se calma y el camino dorado del sol acompañan lo que cuenta la canción.

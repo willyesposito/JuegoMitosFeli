@@ -2,7 +2,7 @@
 
 Cómo funciona Mundo de Mitos hoy: qué desbloquea qué, cuándo hay premio, qué pasa al fallar y qué cambia con la dificultad.
 
-Al día con la versión **3.42.0** (23/12/2026). Describe lo que está publicado. Lo que está en borrador figura aparte, al final.
+Al día con la versión **3.42.1** (23/12/2026). Describe lo que está publicado. Lo que está en borrador figura aparte, al final.
 
 ## 1. El juego en un minuto
 
@@ -212,7 +212,7 @@ Son cuatro canciones, cada una de un momento del viaje de Orfeo con los argonaut
 | Hay que tocar | en cualquier parte de la cuerda | cerca de la luz | más cerca de la luz |
 | Se ven venir | las dos notas que siguen | la que sigue | ninguna |
 
-No hay reloj ni forma de perder: una cuerda equivocada suena apagada y la canción espera. Con mouse, lo que va junto se toca de a uno. El botón de empezar de cero vuelve al principio de la canción.
+No hay reloj ni forma de perder: una cuerda equivocada suena apagada y la canción espera. En la compu, una mano sostiene con el teclado (la luz azul muestra el número de la tecla) y la otra toca con el mouse. El botón de empezar de cero vuelve al principio de la canción.
 
 Falta decidir antes de publicarlo: si se abre desde el principio o al conseguir la carta de Orfeo, y qué premio da.
 
