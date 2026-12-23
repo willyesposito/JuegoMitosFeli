@@ -1,0 +1,2329 @@
+{
+ "ficha:quetzalcoatl": {
+  "estado": "parcial",
+  "citas": [
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "QUETZALCOATL = “FEATHERED SERPENT”",
+    "respalda": "el nombre: serpiente emplumada"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "Quetzalcoatl discovered maize which was concealed in the mountain Tonacatepetl. Many of the gods searched for it, but Quetzalcoatl, taking the form of a black ant, was guided to the spot by a red ant.",
+    "respalda": "maíz escondido en el Tonacatépetl; lo buscaron muchos; hormiga negra guiada por una roja"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "As he was unable to lift the mountain, it was split open by the magical prowess of Xolotl in his manifestation of Nanahuatl, and the maize became the spoil of Quetzalcoatl.",
+    "respalda": "no pudo levantar el cerro; lo abrió otro dios (Nanáhuatl) y Quetzalcóatl obtuvo el maíz"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "But it was stolen from him by Tlaloc, the rain-god proper, perhaps an allegorical manner of alluding to the more direct influence of that deity upon growth.",
+    "respalda": "Tláloc se lo llevó; lectura del autor sobre la lluvia"
+   },
+   {
+    "obra": "Lewis Spence, The Myths of Mexico and Peru (1913)",
+    "url": "https://www.gutenberg.org/cache/epub/53080/pg53080.txt",
+    "cita": "Arriving at the sea-shore, he embarked upon a raft of serpents, and was wafted away toward the land of Tlapallan.",
+    "respalda": "balsa de serpientes hacia Tlapallan"
+   },
+   {
+    "obra": "Lewis Spence, The Myths of Mexico and Peru (1913)",
+    "url": "https://www.gutenberg.org/cache/epub/53080/pg53080.txt",
+    "cita": "the calabashes were as thick as one's arm, and cotton grew in all colours without having to be dyed. A variety of birds of rich plumage filled the air with their songs",
+    "respalda": "abundancia en Tollan: calabazas, algodón de colores, aves"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "it rained so heavily that all the maceguales were turned into fishes. And when it had ceased to destroy, the heavens fell upon the earth",
+    "respalda": "diluvio: las personas se volvieron peces y cayó el cielo"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "A variant myth makes Quetzalcoatl the god who seeks bones in the underworld from which to make the human race. As he returns, the bones drop to earth and quails gnaw them.",
+    "respalda": "buscó huesos para crear a las personas; las codornices"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "And the gods ordered four roads to be made to the middle of the earth for them, and raised the heavens, and to help them in holding them up they created four men",
+    "respalda": "cuatro caminos, cielo levantado, cuatro hombres"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "Then they made great trees, Tezcatlipocâ one which was called tazcaquavlt, which is to say “tree of the mirror,” and Quetzalcoatl one which was called queçalhuesuch",
+    "respalda": "dos árboles: el del espejo (Tezcatlipoca) y el de Quetzalcóatl"
+   }
+  ],
+  "sin_confirmar": [
+   "\"Para los pueblos de México el maíz era la base de todo\" (generalidad, sin cita propia)"
+  ],
+  "huella": "0a2808cc75e44294"
+ },
+ "cap:quetzalcoatl|base": {
+  "estado": "parcial",
+  "citas": [
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "Quetzalcoatl discovered maize which was concealed in the mountain Tonacatepetl. Many of the gods searched for it, but Quetzalcoatl, taking the form of a black ant, was guided to the spot by a red ant.",
+    "respalda": "maíz escondido en el Tonacatépetl; lo buscaron muchos; hormiga negra guiada por una roja"
+   },
+   {
+    "obra": "H. H. Bancroft, The Native Races, vol. 5",
+    "url": "https://www.gutenberg.org/cache/epub/45268/pg45268.txt",
+    "cita": "going to Tonacatepetl, 'mount of our subsistence,' for maize, was met by Quetzalcoatl",
+    "respalda": "Tonacatépetl significa monte del sustento; la hormiga iba por maíz"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "As he was unable to lift the mountain, it was split open by the magical prowess of Xolotl in his manifestation of Nanahuatl, and the maize became the spoil of Quetzalcoatl.",
+    "respalda": "no pudo levantar el cerro; lo abrió otro dios (Nanáhuatl) y Quetzalcóatl obtuvo el maíz"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "The offer was accepted by Nanahuatzin, who was afflicted with a painful disease",
+    "respalda": "Nanáhuatl estaba enfermo"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "But it was stolen from him by Tlaloc, the rain-god proper, perhaps an allegorical manner of alluding to the more direct influence of that deity upon growth.",
+    "respalda": "Tláloc se lo llevó; lectura del autor sobre la lluvia"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "This myth, which is given in the Anales de Quauhtitlan (Codex Chimalpopocâ), the second or historical portion",
+    "respalda": "el relato está en los Anales de Cuauhtitlán / Códice Chimalpopoca"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "QUETZALCOATL = “FEATHERED SERPENT”",
+    "respalda": "el nombre: serpiente emplumada"
+   },
+   {
+    "obra": "H. H. Bancroft, The Native Races, vol. 5",
+    "url": "https://www.gutenberg.org/cache/epub/45268/pg45268.txt",
+    "cita": "but they added, \"what will you eat, O gods?\" and Quetzalcoatl went to search for means of subsistence.",
+    "respalda": "faltaba alimento y Quetzalcóatl salió a buscarlo"
+   }
+  ],
+  "sin_confirmar": [
+   "Que Nanáhuatl abrió el cerro \"a golpes\" (Spence dice que lo partió con magia; la Leyenda de los Soles no se pudo abrir)",
+   "\"Humilde\" como rasgo de Nanáhuatl"
+  ],
+  "huella": "4262ef2e5250f28b"
+ },
+ "cap:quetzalcoatl|cielo": {
+  "estado": "parcial",
+  "citas": [
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "it rained so heavily that all the maceguales were turned into fishes. And when it had ceased to destroy, the heavens fell upon the earth",
+    "respalda": "diluvio: las personas se volvieron peces y cayó el cielo"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "And the gods ordered four roads to be made to the middle of the earth for them, and raised the heavens, and to help them in holding them up they created four men",
+    "respalda": "cuatro caminos, cielo levantado, cuatro hombres"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "Then they made great trees, Tezcatlipocâ one which was called tazcaquavlt, which is to say “tree of the mirror,” and Quetzalcoatl one which was called queçalhuesuch",
+    "respalda": "dos árboles: el del espejo (Tezcatlipoca) y el de Quetzalcóatl"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "with the help of the men they had made and the trees the gods held up the heavens and the stars and made a road in the sky.",
+    "respalda": "con árboles y hombres alzaron cielo y estrellas; quedó un camino"
+   },
+   {
+    "obra": "D. G. Brinton, American Hero-Myths (1882)",
+    "url": "https://www.gutenberg.org/cache/epub/11029/pg11029.txt",
+    "cita": "It was taken directly from the sacred books of the Aztecs, as explained by the most competent survivors of the Conquest.",
+    "respalda": "la Historia de los mexicanos por sus pinturas sale de los libros pintados, en tiempos coloniales"
+   },
+   {
+    "obra": "Lewis Spence, The Myths of Mexico and Peru (1913)",
+    "url": "https://www.gutenberg.org/cache/epub/53080/pg53080.txt",
+    "cita": "The rivalry between these gods symbolises that which existed between the civilised Toltecs and the barbarian Nahua",
+    "respalda": "Tezcatlipoca y Quetzalcóatl rivales"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "And there was for sun Tlaloc, which lasted three hundred and sixty-four years",
+    "respalda": "antes fue sol Tláloc"
+   }
+  ],
+  "sin_confirmar": [
+   "Que la enemistad previa y la cooperación sean el sentido del mito es lectura del porqué"
+  ],
+  "huella": "703bf5a7d9dbbbc3"
+ },
+ "cap:quetzalcoatl|partida": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Lewis Spence, The Myths of Mexico and Peru (1913)",
+    "url": "https://www.gutenberg.org/cache/epub/53080/pg53080.txt",
+    "cita": "the calabashes were as thick as one's arm, and cotton grew in all colours without having to be dyed. A variety of birds of rich plumage filled the air with their songs",
+    "respalda": "abundancia en Tollan: calabazas, algodón de colores, aves"
+   },
+   {
+    "obra": "Lewis Spence, The Myths of Mexico and Peru (1913)",
+    "url": "https://www.gutenberg.org/cache/epub/53080/pg53080.txt",
+    "cita": "gold, silver, and precious stones were abundant. In the reign of Quetzalcoatl there was peace and plenty for all men.",
+    "respalda": "oro, plata, piedras y paz"
+   },
+   {
+    "obra": "H. H. Bancroft, The Native Races, vol. 3 (con Sahagún y otros cronistas traducidos)",
+    "url": "https://www.gutenberg.org/cache/epub/43123/pg43123.txt",
+    "cita": "maize was abundant, and a head of it was as much as a man could carry clasped in his arms",
+    "respalda": "el maíz crecía enorme"
+   },
+   {
+    "obra": "Lewis Spence, The Myths of Mexico and Peru (1913)",
+    "url": "https://www.gutenberg.org/cache/epub/53080/pg53080.txt",
+    "cita": "Envious of the calm enjoyment of the god and his people the Toltecs, three wicked \"necromancers\" plotted their downfall.",
+    "respalda": "tres hechiceros envidiosos"
+   },
+   {
+    "obra": "Lewis Spence, The Myths of Mexico and Peru (1913)",
+    "url": "https://www.gutenberg.org/cache/epub/53080/pg53080.txt",
+    "cita": "He burned all the houses which he had built, and buried his treasure of gold and precious stones in the deep valleys between the mountains. He changed the cacao-trees into mezquites",
+    "respalda": "quemó las casas, enterró riquezas, cambió los cacaos; vuelve a Tlapallan"
+   },
+   {
+    "obra": "Lewis Spence, The Myths of Mexico and Peru (1913)",
+    "url": "https://www.gutenberg.org/cache/epub/53080/pg53080.txt",
+    "cita": "and he ordered all the birds of rich plumage and song to quit the valley of Anahuac and to follow him",
+    "respalda": "se llevó las aves"
+   },
+   {
+    "obra": "Lewis Spence, The Myths of Mexico and Peru (1913)",
+    "url": "https://www.gutenberg.org/cache/epub/53080/pg53080.txt",
+    "cita": "Regarding himself in the polished surface, he exclaimed, \"I am old,\"",
+    "respalda": "se miró y dijo que estaba viejo"
+   },
+   {
+    "obra": "Lewis Spence, The Myths of Mexico and Peru (1913)",
+    "url": "https://www.gutenberg.org/cache/epub/53080/pg53080.txt",
+    "cita": "Proceeding on his way accompanied by musicians who played the flute, he walked until fatigue arrested his steps, and he seated himself upon a stone, on which he left the imprint of his hands.",
+    "respalda": "flautas y huella de las manos"
+   },
+   {
+    "obra": "Lewis Spence, The Myths of Mexico and Peru (1913)",
+    "url": "https://www.gutenberg.org/cache/epub/53080/pg53080.txt",
+    "cita": "\"but leave us the secret of your art, the secret of founding in silver, of working in precious stones and woods, of painting, and of feather-working, and other matters.\" But Quetzalcoatl refused",
+    "respalda": "le pidieron sus artes y se negó"
+   },
+   {
+    "obra": "Lewis Spence, The Myths of Mexico and Peru (1913)",
+    "url": "https://www.gutenberg.org/cache/epub/53080/pg53080.txt",
+    "cita": "\"My father the Sun has called me thence,\" replied Quetzalcoatl.",
+    "respalda": "su padre el Sol lo llamaba"
+   },
+   {
+    "obra": "Lewis Spence, The Myths of Mexico and Peru (1913)",
+    "url": "https://www.gutenberg.org/cache/epub/53080/pg53080.txt",
+    "cita": "Arriving at the sea-shore, he embarked upon a raft of serpents, and was wafted away toward the land of Tlapallan.",
+    "respalda": "balsa de serpientes hacia Tlapallan"
+   },
+   {
+    "obra": "Lewis Spence, The Myths of Mexico and Peru (1913)",
+    "url": "https://www.gutenberg.org/cache/epub/53080/pg53080.txt",
+    "cita": "embarking upon a raft made of serpents, floated away to the east.",
+    "respalda": "se fue hacia el este"
+   },
+   {
+    "obra": "Lewis Spence, The Myths of Mexico and Peru (1913)",
+    "url": "https://www.gutenberg.org/cache/epub/53080/pg53080.txt",
+    "cita": "His heart also soared into the sky, and became the morning star.",
+    "respalda": "otra versión: estrella de la mañana"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "4f9bca0e5518b2ee"
+ },
+ "cap:quetzalcoatl|reliquia_caracola": {
+  "estado": "parcial",
+  "citas": [
+   {
+    "obra": "T. A. Joyce, Mexican Archaeology",
+    "url": "https://www.gutenberg.org/cache/epub/74836/pg74836.txt",
+    "cita": "According to this story he goes to the underworld to fetch bones; as he returns he falls, the bones drop to earth and quails gnaw them.",
+    "respalda": "bajó por los huesos, cayó y las codornices los roían"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "A variant myth makes Quetzalcoatl the god who seeks bones in the underworld from which to make the human race. As he returns, the bones drop to earth and quails gnaw them.",
+    "respalda": "buscó huesos para crear a las personas; las codornices"
+   },
+   {
+    "obra": "H. H. Bancroft, The Native Races, vol. 3 (con Sahagún y otros cronistas traducidos)",
+    "url": "https://www.gutenberg.org/cache/epub/43123/pg43123.txt",
+    "cita": "The priests of Quetzalcoatl sounded the hours of these watches with shell-trumpets and drums.",
+    "respalda": "las caracolas se usaban como trompetas en el culto"
+   }
+  ],
+  "sin_confirmar": [
+   "La condición de las cuatro vueltas y el trono de piedras preciosas",
+   "La caracola sin agujeros, los gusanos y las abejas",
+   "La pregunta de Mictlantecuhtli, el pozo en el camino, el desmayo, el llanto y que se llevó los restos (Leyenda de los Soles; no se pudo abrir ningún texto)"
+  ],
+  "huella": "f3b0df2d9bf2c4ad"
+ },
+ "ficha:huitzilopochtli": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "there dwelt a pious widow called Coatlicue, the mother of a tribe of Indians called Centzonuitznaua, who had a daughter called Coyolxauhqui",
+    "respalda": "Coatépec, Coatlicue viuda, hijos y Coyolxauhqui"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "she occupied herself ordinarily in sweeping and cleaning the sacred places of that mountain.",
+    "respalda": "barría los lugares sagrados"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "she was surprised by a small ball of brilliantly coloured feathers falling upon her from on high. She was pleased by the bright variety of its hues and placed it in her bosom",
+    "respalda": "la bolita de plumas en el pecho"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "Some time afterwards she learnt that she was to become the mother of another child. Her sons, hearing of this, rained abuse upon her",
+    "respalda": "esperaba un hijo y sus hijos se enojaron, incitados por Coyolxauhqui"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "Coatlicue went about in fear and anxiety; but the spirit of her unborn infant came and spoke to her and gave her words of encouragement",
+    "respalda": "el hijo le habla y la consuela"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "They attired themselves in their war-gear, and arranged their hair after the manner of warriors going to battle. But one of their number, Quauitlicac, relented",
+    "respalda": "se armaron y peinaron; uno se arrepintió"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "At the moment they arrived Uitzilopochtli was born, attired in full war panoply.",
+    "respalda": "nació armado al llegar ellos"
+   },
+   {
+    "obra": "H. H. Bancroft, The Native Races, vol. 3 (con Sahagún y otros cronistas traducidos)",
+    "url": "https://www.gutenberg.org/cache/epub/43123/pg43123.txt",
+    "cita": "He then caused to appear a serpent made of torches, _teas_, called _xiuhcoatl_; and he ordered a soldier named Tochaucalqui to light this serpent",
+    "respalda": "serpiente de teas encendida por Tochancalqui"
+   },
+   {
+    "obra": "H. H. Bancroft, The Native Races, vol. 3 (con Sahagún y otros cronistas traducidos)",
+    "url": "https://www.gutenberg.org/cache/epub/43123/pg43123.txt",
+    "cita": "having a shield called _teuehueli_ in his left hand, in his right a dart, or long blue pole, and all his face barred over with lines of the same color. His forehead was decorated with a great tuft of green feathers",
+    "respalda": "escudo a la izquierda, rayas azules, plumas verdes"
+   },
+   {
+    "obra": "H. H. Bancroft, The Native Races, vol. 3 (con Sahagún y otros cronistas traducidos)",
+    "url": "https://www.gutenberg.org/cache/epub/43123/pg43123.txt",
+    "cita": "This was the god who became protector of the Mexicans, who conducted them so many years in their pilgrimage, and settled them at last on the site of Mexico.",
+    "respalda": "dios protector que guió a los mexicas hasta México"
+   },
+   {
+    "obra": "Lewis Spence, The Myths of Mexico and Peru (1913)",
+    "url": "https://www.gutenberg.org/cache/epub/53080/pg53080.txt",
+    "cita": "the nomadic Nahua beheld perched upon a cactus plant an eagle of great size and majesty, grasping in its talons a huge serpent, and spreading its wings to catch the rays of the rising sun.",
+    "respalda": "águila en el nopal con serpiente, al sol naciente"
+   },
+   {
+    "obra": "Lewis Spence, The Myths of Mexico and Peru (1913)",
+    "url": "https://www.gutenberg.org/cache/epub/53080/pg53080.txt",
+    "cita": "the priest obtained permission from him to found a city on the site",
+    "respalda": "Tláloc dio permiso"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "Uitzilopochtli is the sun which rises out of the mountain, [106] or is born from it, fully armed with the xiuhcoatl, or fire-snake (the red dawn), with which he slays his sister Coyolxauhqui, the moon",
+    "respalda": "interpretación: sol, amanecer, luna"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "a1bf14eb9494a0b2"
+ },
+ "cap:huitzilopochtli|base": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "there dwelt a pious widow called Coatlicue, the mother of a tribe of Indians called Centzonuitznaua, who had a daughter called Coyolxauhqui",
+    "respalda": "Coatépec, Coatlicue viuda, hijos y Coyolxauhqui"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "Near the city of Tulla there is a mountain called Coatepec, that is to say the Mountain of the Snake",
+    "respalda": "Coatépec, cerro de la serpiente, cerca de Tula"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "she occupied herself ordinarily in sweeping and cleaning the sacred places of that mountain.",
+    "respalda": "barría los lugares sagrados"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "she was surprised by a small ball of brilliantly coloured feathers falling upon her from on high. She was pleased by the bright variety of its hues and placed it in her bosom",
+    "respalda": "la bolita de plumas en el pecho"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "Some time afterwards she learnt that she was to become the mother of another child. Her sons, hearing of this, rained abuse upon her",
+    "respalda": "esperaba un hijo y sus hijos se enojaron, incitados por Coyolxauhqui"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "Coatlicue went about in fear and anxiety; but the spirit of her unborn infant came and spoke to her and gave her words of encouragement",
+    "respalda": "el hijo le habla y la consuela"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "They attired themselves in their war-gear, and arranged their hair after the manner of warriors going to battle. But one of their number, Quauitlicac, relented",
+    "respalda": "se armaron y peinaron; uno se arrepintió"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "Later on Uitzilopochtli asked: “Where may they be now?” “At Coaxalco,” was the reply.",
+    "respalda": "le iban contando por dónde venían"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "At the moment they arrived Uitzilopochtli was born, attired in full war panoply.",
+    "respalda": "nació armado al llegar ellos"
+   },
+   {
+    "obra": "H. H. Bancroft, The Native Races, vol. 3 (con Sahagún y otros cronistas traducidos)",
+    "url": "https://www.gutenberg.org/cache/epub/43123/pg43123.txt",
+    "cita": "having a shield called _teuehueli_ in his left hand, in his right a dart, or long blue pole, and all his face barred over with lines of the same color. His forehead was decorated with a great tuft of green feathers",
+    "respalda": "escudo a la izquierda, rayas azules, plumas verdes"
+   },
+   {
+    "obra": "H. H. Bancroft, The Native Races, vol. 3 (con Sahagún y otros cronistas traducidos)",
+    "url": "https://www.gutenberg.org/cache/epub/43123/pg43123.txt",
+    "cita": "He then caused to appear a serpent made of torches, _teas_, called _xiuhcoatl_; and he ordered a soldier named Tochaucalqui to light this serpent",
+    "respalda": "serpiente de teas encendida por Tochancalqui"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "Her head rested upon the mountain of Coatepec. The infant god then pursued his brethren four times round the mountain.",
+    "respalda": "la cabeza quedó en el cerro; persiguió a los hermanos"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "Several fell into the lake and were drowned. Others he slew, only a few escaped, and these were banished to Uitzlampa in the south.",
+    "respalda": "algunos cayeron al lago; pocos escaparon al sur"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "Uitzilopochtli is the sun which rises out of the mountain, [106] or is born from it, fully armed with the xiuhcoatl, or fire-snake (the red dawn), with which he slays his sister Coyolxauhqui, the moon",
+    "respalda": "interpretación: sol, amanecer, luna"
+   },
+   {
+    "obra": "H. H. Bancroft, The Native Races, vol. 3 (con Sahagún y otros cronistas traducidos)",
+    "url": "https://www.gutenberg.org/cache/epub/43123/pg43123.txt",
+    "cita": "This was the god who became protector of the Mexicans, who conducted them so many years in their pilgrimage, and settled them at last on the site of Mexico.",
+    "respalda": "dios protector que guió a los mexicas hasta México"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "f3f0433527a67ded"
+ },
+ "cap:huitzilopochtli|aguila": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Lewis Spence, The Myths of Mexico and Peru (1913)",
+    "url": "https://www.gutenberg.org/cache/epub/53080/pg53080.txt",
+    "cita": "Led to its neighbourhood by Huitzilopochtli, a traditional chief, afterwards deified as the god of war",
+    "respalda": "guía, antiguo jefe luego honrado como dios"
+   },
+   {
+    "obra": "Lewis Spence, The Myths of Mexico and Peru (1913)",
+    "url": "https://www.gutenberg.org/cache/epub/53080/pg53080.txt",
+    "cita": "the nomadic Nahua beheld perched upon a cactus plant an eagle of great size and majesty, grasping in its talons a huge serpent, and spreading its wings to catch the rays of the rising sun.",
+    "respalda": "águila en el nopal con serpiente, al sol naciente"
+   },
+   {
+    "obra": "Lewis Spence, The Myths of Mexico and Peru (1913)",
+    "url": "https://www.gutenberg.org/cache/epub/53080/pg53080.txt",
+    "cita": "they proceeded to drive piles into the marshy ground, and thus laid the foundation of the great city of Mexico.",
+    "respalda": "buen presagio, estacas en el pantano"
+   },
+   {
+    "obra": "Lewis Spence, The Myths of Mexico and Peru (1913)",
+    "url": "https://www.gutenberg.org/cache/epub/53080/pg53080.txt",
+    "cita": "the Aztecs had about the year 1325 sought refuge upon the western shore of the Lake of Tezcuco, in an island among the marshes on which they found a stone",
+    "respalda": "1325, isla en el lago de Texcoco, piedra"
+   },
+   {
+    "obra": "Lewis Spence, The Myths of Mexico and Peru (1913)",
+    "url": "https://www.gutenberg.org/cache/epub/53080/pg53080.txt",
+    "cita": "a priest of high rank dived into a pool close at hand, where he found himself face to face with Tlaloc, the god of waters.",
+    "respalda": "el sacerdote se zambulle y encuentra a Tláloc"
+   },
+   {
+    "obra": "Lewis Spence, The Myths of Mexico and Peru (1913)",
+    "url": "https://www.gutenberg.org/cache/epub/53080/pg53080.txt",
+    "cita": "the priest obtained permission from him to found a city on the site",
+    "respalda": "Tláloc dio permiso"
+   },
+   {
+    "obra": "Lewis Spence, The Myths of Mexico and Peru (1913)",
+    "url": "https://www.gutenberg.org/cache/epub/53080/pg53080.txt",
+    "cita": "It contained 60,000 houses, and its inhabitants were computed to number 300,000.",
+    "respalda": "una de las ciudades más grandes de su tiempo"
+   },
+   {
+    "obra": "W. H. Prescott, History of the Conquest of Mexico, vol. 1",
+    "url": "https://www.gutenberg.org/cache/epub/59755/pg59755.txt",
+    "cita": "the device of the eagle and the cactus, which form the arms of the modern Mexican republic.",
+    "respalda": "el águila y el nopal están en el escudo de México"
+   },
+   {
+    "obra": "Lewis Spence, The Myths of Mexico and Peru (1913)",
+    "url": "https://www.gutenberg.org/cache/epub/53080/pg53080.txt",
+    "cita": "The soothsayers or medicine-men of the tribe, reading a good omen in the spectacle, advised the leaders of the people to settle on the spot",
+    "respalda": "los adivinos leyeron buen presagio"
+   },
+   {
+    "obra": "Lewis Spence, The Myths of Mexico and Peru (1913)",
+    "url": "https://www.gutenberg.org/cache/epub/53080/pg53080.txt",
+    "cita": "A nopal plant had sprung from an earth-filled crevice in this rude altar, and upon this the royal eagle",
+    "respalda": "nopal en una grieta con tierra"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "86dd1acb7856e245"
+ },
+ "cap:huitzilopochtli|nombre": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "Torquemada says of Uitzilopochtli: “Huitzilopochtli, the ancient god and guide of the Mexicans, is a name variously derived.",
+    "respalda": "el relato es de Torquemada"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "Some say it is composed of two words: huitzilin, ‘a humming-bird,’ and tlahuipuchtli, ‘a sorcerer that spits fire.’",
+    "respalda": "huitzilin = colibrí; segunda parte = hechicero de fuego"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "that is, ‘the left hand’; so that the whole name, Huitzilopochtli, would mean ‘the shining-feathered left hand.’ For this idol was decorated with rich and resplendent feathers on the left arm.",
+    "respalda": "o mano izquierda; plumas en el brazo izquierdo"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "And this god it was that led out the Mexicans from their own land and brought them into Anahuac.",
+    "respalda": "los sacó de su tierra hasta Anáhuac"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "Some held him to be a purely spiritual being, others affirmed that he had been born of a woman",
+    "respalda": "unos espíritu, otros nacido de mujer"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "Near the city of Tulla there is a mountain called Coatepec, that is to say the Mountain of the Snake",
+    "respalda": "Coatépec, cerro de la serpiente, cerca de Tula"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "b81bf74c5bcf1eb2"
+ },
+ "cap:huitzilopochtli|reliquia_xiuhcoatl": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "At the moment they arrived Uitzilopochtli was born, attired in full war panoply.",
+    "respalda": "nació armado al llegar ellos"
+   },
+   {
+    "obra": "H. H. Bancroft, The Native Races, vol. 3 (con Sahagún y otros cronistas traducidos)",
+    "url": "https://www.gutenberg.org/cache/epub/43123/pg43123.txt",
+    "cita": "He then caused to appear a serpent made of torches, _teas_, called _xiuhcoatl_; and he ordered a soldier named Tochaucalqui to light this serpent",
+    "respalda": "serpiente de teas encendida por Tochancalqui"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "Her head rested upon the mountain of Coatepec. The infant god then pursued his brethren four times round the mountain.",
+    "respalda": "la cabeza quedó en el cerro; persiguió a los hermanos"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "At their head marched their sister, Coyolxauhqui. They were armed to the teeth, and carried bundles of darts",
+    "respalda": "ella al frente, con dardos"
+   },
+   {
+    "obra": "H. H. Bancroft, The Native Races, vol. 3 (con Sahagún y otros cronistas traducidos)",
+    "url": "https://www.gutenberg.org/cache/epub/43123/pg43123.txt",
+    "cita": "The name Panquetzaliztli, of the Mexican month that began on the first of December, means, being interpreted, 'the elevation of banners.'",
+    "respalda": "Panquetzaliztli: levantar banderas"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "A priest then descended from the summit of the temple bearing a sheaf of white papers in his hand, which he held up to the four cardinal points in turn",
+    "respalda": "papeles blancos, cuatro rumbos"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "He was followed by another holding a very long pine-torch called xiuhcoatl (“fire-snake”), shaped like fire.",
+    "respalda": "tea larguísima en forma de llama llamada xiuhcóatl"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "This was cast burning into the vessel containing the papers, which were consumed.",
+    "respalda": "se arrojaba encendida sobre los papeles"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "This festival took place at the period of the winter solstice, when the sun has removed farthest to the south.",
+    "respalda": "fiesta en el solsticio de invierno"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "Paynal reappeared, and the slaves were sacrificed according to rank to the sound of conch-shells.",
+    "respalda": "en la fiesta había sacrificios"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "Uitzilopochtli is the sun which rises out of the mountain, [106] or is born from it, fully armed with the xiuhcoatl, or fire-snake (the red dawn), with which he slays his sister Coyolxauhqui, the moon",
+    "respalda": "interpretación: sol, amanecer, luna"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "The Centzonuitznaua, or “Four Hundred Southerners,” are the stars of the Southern Hemisphere. These the new-born god puts to flight with ease.",
+    "respalda": "los cuatrocientos del sur como estrellas"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "ebfc54fdf488f058"
+ },
+ "ficha:tezcatlipoca": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "Then Tezcatlipocâ became the sun-bearer. And the gods created the giants, who were very great men and of much strength",
+    "respalda": "Tezcatlipoca fue sol; gigantes"
+   },
+   {
+    "obra": "D. G. Brinton, American Hero-Myths (1882)",
+    "url": "https://www.gutenberg.org/cache/epub/11029/pg11029.txt",
+    "cita": "Quetzalcoatl seized a great stick, and with a blow of it knocked Tezcatlipoca from the sky into the waters, and himself became sun.",
+    "respalda": "Quetzalcóatl lo derriba al agua y pasa a ser sol"
+   },
+   {
+    "obra": "D. G. Brinton, American Hero-Myths (1882)",
+    "url": "https://www.gutenberg.org/cache/epub/11029/pg11029.txt",
+    "cita": "The fallen god transformed himself into a tiger, and emerged from the waves to attack and devour the giants",
+    "respalda": "jaguar contra los gigantes"
+   },
+   {
+    "obra": "D. G. Brinton, American Hero-Myths (1882)",
+    "url": "https://www.gutenberg.org/cache/epub/11029/pg11029.txt",
+    "cita": "After this, he passed to the nocturnal heavens, and became the constellation of the Great Bear.",
+    "respalda": "la Osa Mayor"
+   },
+   {
+    "obra": "T. A. Joyce, Mexican Archaeology",
+    "url": "https://www.gutenberg.org/cache/epub/74836/pg74836.txt",
+    "cita": "This smoking mirror is his especial sign, and constitutes the rebus of his name; in it he was supposed to see all that was occurring on earth",
+    "respalda": "espejo que humea; veía todo"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "From this stone, too, divinatory mirrors were made, one of which was held by the idols of Tezcatlipocâ",
+    "respalda": "espejo de obsidiana"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "to bring him singers and players of instruments to assist in the celebration of a festival.",
+    "respalda": "traer cantores y músicos"
+   },
+   {
+    "obra": "Lewis Spence, The Myths of Mexico and Peru (1913)",
+    "url": "https://www.gutenberg.org/cache/epub/53080/pg53080.txt",
+    "cita": "Disguised as an aged man with white hair, he presented himself at the palace of Quetzalcoatl, where he said to the pages-in-waiting",
+    "respalda": "anciano de pelo blanco en el palacio"
+   },
+   {
+    "obra": "Spence, The Gods of Mexico",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "In the left hand he carries an atlatl, or spear-thrower",
+    "respalda": "don: lanzadardos"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "5e871afee911da4a"
+ },
+ "cap:tezcatlipoca|base": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "Then Tezcatlipocâ became the sun-bearer. And the gods created the giants, who were very great men and of much strength",
+    "respalda": "Tezcatlipoca fue sol; gigantes"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "And they called the age in which Tezcatlipocâ was the sun the age of boasting and of tigers, for the giants gorged and ate and wanted for nothing. And when thirteen times fifty and two years were passed",
+    "respalda": "edad de la jactancia y de los jaguares; 13 x 52"
+   },
+   {
+    "obra": "D. G. Brinton, American Hero-Myths (1882)",
+    "url": "https://www.gutenberg.org/cache/epub/11029/pg11029.txt",
+    "cita": "Quetzalcoatl seized a great stick, and with a blow of it knocked Tezcatlipoca from the sky into the waters, and himself became sun.",
+    "respalda": "Quetzalcóatl lo derriba al agua y pasa a ser sol"
+   },
+   {
+    "obra": "D. G. Brinton, American Hero-Myths (1882)",
+    "url": "https://www.gutenberg.org/cache/epub/11029/pg11029.txt",
+    "cita": "The fallen god transformed himself into a tiger, and emerged from the waves to attack and devour the giants",
+    "respalda": "jaguar contra los gigantes"
+   },
+   {
+    "obra": "D. G. Brinton, American Hero-Myths (1882)",
+    "url": "https://www.gutenberg.org/cache/epub/11029/pg11029.txt",
+    "cita": "After this, he passed to the nocturnal heavens, and became the constellation of the Great Bear.",
+    "respalda": "la Osa Mayor"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "for they said that the ursa major sank in the water, because it is Tezcatlipocâ",
+    "respalda": "la Osa Mayor se hunde en el agua"
+   },
+   {
+    "obra": "D. G. Brinton, American Hero-Myths (1882)",
+    "url": "https://www.gutenberg.org/cache/epub/11029/pg11029.txt",
+    "cita": "It was taken directly from the sacred books of the Aztecs, as explained by the most competent survivors of the Conquest.",
+    "respalda": "la Historia de los mexicanos por sus pinturas sale de los libros pintados, en tiempos coloniales"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "4bd89f8a530fba25"
+ },
+ "cap:tezcatlipoca|musica": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "the gods left their raiment to their personal servants, of which each retainer made a bundle, wrapping his master’s clothing round a stick, placing a small green stone inside to serve as a heart, and naming it after the god",
+    "respalda": "mantos, palo, piedrita verde como corazón, nombre del dios"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "Mendieta suppresses the remainder of the myth",
+    "respalda": "el relato de Olmos llega por Mendieta"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "The retainers carried the bundles from place to place, and one of them, the servant of Tezcatlipocâ, coming to the sea-shore, had a vision of his deceased master, who commanded him to betake himself to the house of the sun",
+    "respalda": "el servidor llega al mar y tiene una visión"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "to bring him singers and players of instruments to assist in the celebration of a festival.",
+    "respalda": "traer cantores y músicos"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "the whale, the siren, and the tortoise were asked to form themselves into a bridge which might reach the abode of the luminary. The servant crossed it, singing sweetly as he went",
+    "respalda": "ballena, sirena y tortuga; cruzó cantando"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "his song was heard by the Sun, who straitly commanded his retainers not to respond to it",
+    "respalda": "el Sol mandó no responder"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "This some of them failed to do, and returning with the messenger, took with them the necessary instruments wherewith to celebrate the festival of Tezcatlipocâ.",
+    "respalda": "algunos respondieron y llevaron instrumentos"
+   },
+   {
+    "obra": "H. H. Bancroft, The Native Races, vol. 3 (con Sahagún y otros cronistas traducidos)",
+    "url": "https://www.gutenberg.org/cache/epub/43123/pg43123.txt",
+    "cita": "Immediately on the death of the gods the sun began his motion in the heavens",
+    "respalda": "los dioses antiguos ya no estaban cuando se movió el sol"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "69be334dd0fdb0ac"
+ },
+ "cap:tezcatlipoca|anciano": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Lewis Spence, The Myths of Mexico and Peru (1913)",
+    "url": "https://www.gutenberg.org/cache/epub/53080/pg53080.txt",
+    "cita": "Disguised as an aged man with white hair, he presented himself at the palace of Quetzalcoatl, where he said to the pages-in-waiting",
+    "respalda": "anciano de pelo blanco en el palacio"
+   },
+   {
+    "obra": "Lewis Spence, The Myths of Mexico and Peru (1913)",
+    "url": "https://www.gutenberg.org/cache/epub/53080/pg53080.txt",
+    "cita": "The pages advised him to retire, as Quetzalcoatl was indisposed and could see no one. He requested them, however, to tell the god that he was waiting outside.",
+    "respalda": "pajes, rey indispuesto, insistió"
+   },
+   {
+    "obra": "Lewis Spence, The Myths of Mexico and Peru (1913)",
+    "url": "https://www.gutenberg.org/cache/epub/53080/pg53080.txt",
+    "cita": "\"How are you, my son?\" he asked. \"I have brought you a drug which you should drink",
+    "respalda": "preguntó por su hijo y ofreció medicina"
+   },
+   {
+    "obra": "Lewis Spence, The Myths of Mexico and Peru (1913)",
+    "url": "https://www.gutenberg.org/cache/epub/53080/pg53080.txt",
+    "cita": "\"I have known for many days that you would come. I am exceedingly indisposed. The malady affects my entire system, and I can use neither my hands nor feet.\"",
+    "respalda": "hacía días que lo esperaba; no podía usar manos ni pies"
+   },
+   {
+    "obra": "Lewis Spence, The Myths of Mexico and Peru (1913)",
+    "url": "https://www.gutenberg.org/cache/epub/53080/pg53080.txt",
+    "cita": "proffered him a draught of pulque, which so intoxicated him",
+    "respalda": "la bebida lo embriagó"
+   },
+   {
+    "obra": "H. H. Bancroft, The Native Races, vol. 3 (con Sahagún y otros cronistas traducidos)",
+    "url": "https://www.gutenberg.org/cache/epub/43123/pg43123.txt",
+    "cita": "Quetzalcoatl was thus easily persuaded to what Tezcatlipoca desired",
+    "respalda": "bebió lo que el viejo le dio"
+   },
+   {
+    "obra": "H. H. Bancroft, The Native Races, vol. 3 (con Sahagún y otros cronistas traducidos)",
+    "url": "https://www.gutenberg.org/cache/epub/43123/pg43123.txt",
+    "cita": "Tezcatlipoca rose up against Quetzalcoatl and against Huemac, in order to separate them, and to destroy their government.",
+    "respalda": "Tezcatlipoca quiso destruir su gobierno"
+   },
+   {
+    "obra": "Lewis Spence, The Myths of Mexico and Peru (1913)",
+    "url": "https://www.gutenberg.org/cache/epub/53080/pg53080.txt",
+    "cita": "The Toltecs were so tormented by the enchantments of Tezcatlipoca that it was soon apparent to them that their fortunes were on the wane",
+    "respalda": "las desgracias acabaron con la ciudad"
+   },
+   {
+    "obra": "T. A. Joyce, Mexican Archaeology",
+    "url": "https://www.gutenberg.org/cache/epub/74836/pg74836.txt",
+    "cita": "This smoking mirror is his especial sign, and constitutes the rebus of his name; in it he was supposed to see all that was occurring on earth",
+    "respalda": "espejo que humea; veía todo"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "From this stone, too, divinatory mirrors were made, one of which was held by the idols of Tezcatlipocâ",
+    "respalda": "espejo de obsidiana"
+   },
+   {
+    "obra": "Lewis Spence, The Myths of Mexico and Peru (1913)",
+    "url": "https://www.gutenberg.org/cache/epub/53080/pg53080.txt",
+    "cita": "Quetzalcoatl drank the potion, and at once felt much revived. The cunning Tezcatlipoca pressed another and still another cup of the potion upon him",
+    "respalda": "alivio y otra copa, y otra"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "d5d14c2f3b42f793"
+ },
+ "cap:tezcatlipoca|reliquia_espejo": {
+  "estado": "parcial",
+  "citas": [
+   {
+    "obra": "T. A. Joyce, Mexican Archaeology",
+    "url": "https://www.gutenberg.org/cache/epub/74836/pg74836.txt",
+    "cita": "This smoking mirror is his especial sign, and constitutes the rebus of his name; in it he was supposed to see all that was occurring on earth",
+    "respalda": "espejo que humea; veía todo"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "From this stone, too, divinatory mirrors were made, one of which was held by the idols of Tezcatlipocâ",
+    "respalda": "espejo de obsidiana"
+   },
+   {
+    "obra": "T. A. Joyce, Mexican Archaeology",
+    "url": "https://www.gutenberg.org/cache/epub/74836/pg74836.txt",
+    "cita": "large slabs were polished to form mirrors, the surface being carefully finished by continuous rubbing with a handful of reeds.",
+    "respalda": "obsidiana pulida como espejo"
+   },
+   {
+    "obra": "T. A. Joyce, Mexican Archaeology",
+    "url": "https://www.gutenberg.org/cache/epub/74836/pg74836.txt",
+    "cita": "He bears this mirror on his head, or very often",
+    "respalda": "lo lleva en la cabeza"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "The foot, too, is torn off and replaced by a smoking mirror",
+    "respalda": "en otros dibujos, en lugar de un pie"
+   },
+   {
+    "obra": "D. G. Brinton, American Hero-Myths (1882)",
+    "url": "https://www.gutenberg.org/cache/epub/11029/pg11029.txt",
+    "cita": "and taking a mirror he wrapped it in a rabbit skin, and went to the house of Quetzalcoatl.",
+    "respalda": "envolvió un espejo y fue a verlo (Anales de Cuauhtitlán)"
+   },
+   {
+    "obra": "D. G. Brinton, American Hero-Myths (1882)",
+    "url": "https://www.gutenberg.org/cache/epub/11029/pg11029.txt",
+    "cita": "But Tezcatlipoca refused. \"I have not come to see you, but your master,\" he said to the servants. Then he was admitted",
+    "respalda": "se negó ante los sirvientes y lo dejaron pasar"
+   },
+   {
+    "obra": "D. G. Brinton, American Hero-Myths (1882)",
+    "url": "https://www.gutenberg.org/cache/epub/11029/pg11029.txt",
+    "cita": "Look, now, at your flesh; know yourself; see yourself as you are seen of others;\" and with that he handed him the mirror.",
+    "respalda": "le puso el espejo delante"
+   },
+   {
+    "obra": "D. G. Brinton, American Hero-Myths (1882)",
+    "url": "https://www.gutenberg.org/cache/epub/11029/pg11029.txt",
+    "cita": "\"How is it possible my subjects can look on me without affright? Well might they flee from me.",
+    "respalda": "miedo a que su pueblo huyera"
+   },
+   {
+    "obra": "D. G. Brinton, American Hero-Myths (1882)",
+    "url": "https://www.gutenberg.org/cache/epub/11029/pg11029.txt",
+    "cita": "filled as I am with foul sores, his face wrinkled and his aspect loathsome? I shall be seen no more",
+    "respalda": "cara marcada; no quiso salir"
+   },
+   {
+    "obra": "D. G. Brinton, American Hero-Myths (1882)",
+    "url": "https://www.gutenberg.org/cache/epub/11029/pg11029.txt",
+    "cita": "I will conceal your defects by art.",
+    "respalda": "le disimularon la cara"
+   },
+   {
+    "obra": "D. G. Brinton, American Hero-Myths (1882)",
+    "url": "https://www.gutenberg.org/cache/epub/11029/pg11029.txt",
+    "cita": "Quetzalcoatl surveyed himself in the mirror, and rejoiced at his appearance, and forthwith sallied forth to see his people.",
+    "respalda": "se gustó y salió"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "put off the garb with which he was arrayed, his quetzal-feather ornament, his turquoise mask.",
+    "respalda": "traje de plumas y máscara de turquesa (Anales de Cuauhtitlán)"
+   },
+   {
+    "obra": "Lewis Spence, The Myths of Mexico and Peru (1913)",
+    "url": "https://www.gutenberg.org/cache/epub/53080/pg53080.txt",
+    "cita": "the country was visited by the cunning magicians Tezcatlipoca and Coyotlinaual, god of the Amantecas.",
+    "respalda": "Coyotlináhual, dios de los artesanos de pluma, en el relato"
+   }
+  ],
+  "sin_confirmar": [
+   "Que el rey vivía apartado o encerrado y su gente no lo veía",
+   "Que el espejo era chico y de dos caras, y los párpados hinchados y ojos hundidos (Brinton solo dice llagas y arrugas)",
+   "Que Coyotlináhual le armó el traje de plumas y la máscara de turquesa en esa escena (en el resumen de Brinton es Tezcatlipoca quien le pinta la cara y le pone plumas)",
+   "Espejo de John Dee en el Museo Británico y análisis de 2021 (Pachuca): no se pudo abrir ninguna fuente"
+  ],
+  "huella": "cff4be57033d4200"
+ },
+ "ficha:tlaloc": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Lewis Spence, The Myths of Mexico and Peru (1913)",
+    "url": "https://www.gutenberg.org/cache/epub/53080/pg53080.txt",
+    "cita": "manifested himself in three forms, as the lightning-flash, the thunderbolt, and the thunder.",
+    "respalda": "dios del rayo y el trueno"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "These gods of water have their place in the four quarters, and in the middle of it was a great court, where there were four tubs of water. One water is very good, and this rains when they grow grain and wheat.",
+    "respalda": "cuatro direcciones, patio, cuatro tinas, una muy buena"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "these gods of water have many dwarfish servants in the said house, and these have pitchers, with which they take the water from the tubs, and sticks in the other hand.",
+    "respalda": "enanos con cántaros y palos"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "they take the pitchers and sticks and sprinkle the water as they are told. And when it thunders, they crack the pitchers with the sticks, and when it lightens they break off a portion of the pitcher.",
+    "respalda": "riegan; trueno y relámpago"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "the heights on the road from Texcuco to Huetzotzinca and Tlaxcallan, a high and shady place.",
+    "respalda": "Tlalocan en las alturas camino a Tlaxcala"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "In Tlalocan they enjoyed a perpetual summer.",
+    "respalda": "verano sin fin"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "all four gods joined together and made Tlaloc and his wife Chalchihuitlicue.",
+    "respalda": "los cuatro dioses crearon a Tláloc y su esposa"
+   },
+   {
+    "obra": "Spence, The Gods of Mexico",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "resulted in his case in the survival of a mere ring about the eye",
+    "respalda": "don: anteojeras redondas"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "e2ccc8a5129e2ec2"
+ },
+ "cap:tlaloc|base": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Lewis Spence, The Myths of Mexico and Peru (1913)",
+    "url": "https://www.gutenberg.org/cache/epub/53080/pg53080.txt",
+    "cita": "manifested himself in three forms, as the lightning-flash, the thunderbolt, and the thunder.",
+    "respalda": "dios del rayo y el trueno"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "all four gods joined together and made Tlaloc and his wife Chalchihuitlicue.",
+    "respalda": "los cuatro dioses crearon a Tláloc y su esposa"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "These gods of water have their place in the four quarters, and in the middle of it was a great court, where there were four tubs of water. One water is very good, and this rains when they grow grain and wheat.",
+    "respalda": "cuatro direcciones, patio, cuatro tinas, una muy buena"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "these gods of water have many dwarfish servants in the said house, and these have pitchers, with which they take the water from the tubs, and sticks in the other hand.",
+    "respalda": "enanos con cántaros y palos"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "they take the pitchers and sticks and sprinkle the water as they are told. And when it thunders, they crack the pitchers with the sticks, and when it lightens they break off a portion of the pitcher.",
+    "respalda": "riegan; trueno y relámpago"
+   },
+   {
+    "obra": "D. G. Brinton, American Hero-Myths (1882)",
+    "url": "https://www.gutenberg.org/cache/epub/11029/pg11029.txt",
+    "cita": "It was taken directly from the sacred books of the Aztecs, as explained by the most competent survivors of the Conquest.",
+    "respalda": "la Historia de los mexicanos por sus pinturas sale de los libros pintados, en tiempos coloniales"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "7057c285483aac6a"
+ },
+ "cap:tlaloc|tlalocan": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "the heights on the road from Texcuco to Huetzotzinca and Tlaxcallan, a high and shady place.",
+    "respalda": "Tlalocan en las alturas camino a Tlaxcala"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "This locality remained verdant and moist because of its proximity to the snowy peaks above it even when the plains beneath languished in drought",
+    "respalda": "verde por las cumbres nevadas aunque abajo hubiera sequía"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "Sahagun (c. ii, Appendix to bk. iii) says that there was abundance of all refreshments, green maize, calabashes, and other vegetables and fruits.",
+    "respalda": "Sahagún: maíz verde, calabazas, verduras y frutas"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "Here dwelt the Tlaloquê, who resembled the priests who ministered to their idols in that they wore their hair long.",
+    "respalda": "los tlaloque con pelo largo"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "The folk who went to that paradise were those who had been killed by lightning, the leprous, gouty, and dropsical",
+    "respalda": "quiénes iban: rayo y males del agua"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "In Tlalocan they enjoyed a perpetual summer.",
+    "respalda": "verano sin fin"
+   },
+   {
+    "obra": "D. G. Brinton, American Hero-Myths (1882)",
+    "url": "https://www.gutenberg.org/cache/epub/11029/pg11029.txt",
+    "cita": "They were taken down in the original Nahuatl, by him, from the mouth of the natives",
+    "respalda": "Sahagún recogió de boca de los indígenas"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "f4a0390c903f6728"
+ },
+ "cap:tlaloc|maiz_del_cerro": {
+  "estado": "parcial",
+  "citas": [
+   {
+    "obra": "H. H. Bancroft, The Native Races, vol. 5",
+    "url": "https://www.gutenberg.org/cache/epub/45268/pg45268.txt",
+    "cita": "but they added, \"what will you eat, O gods?\" and Quetzalcoatl went to search for means of subsistence.",
+    "respalda": "faltaba alimento y Quetzalcóatl salió a buscarlo"
+   },
+   {
+    "obra": "H. H. Bancroft, The Native Races, vol. 5",
+    "url": "https://www.gutenberg.org/cache/epub/45268/pg45268.txt",
+    "cita": "going to Tonacatepetl, 'mount of our subsistence,' for maize, was met by Quetzalcoatl",
+    "respalda": "Tonacatépetl significa monte del sustento; la hormiga iba por maíz"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "Quetzalcoatl discovered maize which was concealed in the mountain Tonacatepetl. Many of the gods searched for it, but Quetzalcoatl, taking the form of a black ant, was guided to the spot by a red ant.",
+    "respalda": "maíz escondido en el Tonacatépetl; lo buscaron muchos; hormiga negra guiada por una roja"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "As he was unable to lift the mountain, it was split open by the magical prowess of Xolotl in his manifestation of Nanahuatl, and the maize became the spoil of Quetzalcoatl.",
+    "respalda": "no pudo levantar el cerro; lo abrió otro dios (Nanáhuatl) y Quetzalcóatl obtuvo el maíz"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "But it was stolen from him by Tlaloc, the rain-god proper, perhaps an allegorical manner of alluding to the more direct influence of that deity upon growth.",
+    "respalda": "Tláloc se lo llevó; lectura del autor sobre la lluvia"
+   }
+  ],
+  "sin_confirmar": [
+   "Que Nanáhuatl \"desgranó el cerro a golpes\"",
+   "Que se llevaron el maíz blanco, negro, amarillo y colorado, los porotos y otras semillas, y que fueron los tlaloque (Spence dice Tláloc)"
+  ],
+  "huella": "7c76b6aad5cc9f09"
+ },
+ "ficha:chalchiuhtlicue": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "Chalchihuitlicue was the female counterpart of Tlaloc, and the goddess of water and moisture.",
+    "respalda": "diosa del agua"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "She was supposed to have her existence in the sea, the rivers and lakes",
+    "respalda": "mar, ríos y lagos"
+   },
+   {
+    "obra": "H. H. Bancroft, The Native Races, vol. 3 (con Sahagún y otros cronistas traducidos)",
+    "url": "https://www.gutenberg.org/cache/epub/43123/pg43123.txt",
+    "cita": "'petticoat of water, of a shade between green and blue,' that is, of the color of the stones called chalchihuites.",
+    "respalda": "falda del color de las piedras verdes"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "the name of his consort Chalchihuitlicue (“greenstone skirt”)",
+    "respalda": "nombre: falda de piedra verde; consorte de Tláloc"
+   },
+   {
+    "obra": "H. H. Bancroft, The Native Races, vol. 3 (con Sahagún y otros cronistas traducidos)",
+    "url": "https://www.gutenberg.org/cache/epub/43123/pg43123.txt",
+    "cita": "\"Your mother, Chalchiuhtlicue, goddess of water,\" is a phrase constantly found in the midwife's mouth, in her address to the child, in the Mexican washing or baptismal service.",
+    "respalda": "la partera: tu madre es la diosa del agua"
+   },
+   {
+    "obra": "H. H. Bancroft, The Native Races, vol. 3 (con Sahagún y otros cronistas traducidos)",
+    "url": "https://www.gutenberg.org/cache/epub/43123/pg43123.txt",
+    "cita": "The employment of this in a rite of avowed purification from inherent sin, at the time of giving a name",
+    "respalda": "purificación al poner nombre"
+   },
+   {
+    "obra": "H. H. Bancroft, The Native Races, vol. 3 (con Sahagún y otros cronistas traducidos)",
+    "url": "https://www.gutenberg.org/cache/epub/43123/pg43123.txt",
+    "cita": "Behold the pure water that washes and cleanses thine heart, that removes all filthiness",
+    "respalda": "la partera limpia al recién nacido"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "it rained so heavily that all the maceguales were turned into fishes. And when it had ceased to destroy, the heavens fell upon the earth",
+    "respalda": "diluvio: las personas se volvieron peces y cayó el cielo"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "created as the sun his wife Chalchihuitlicue. She was the sun for three hundred and twelve years.",
+    "respalda": "Quetzalcóatl la puso como sol; 312 años"
+   },
+   {
+    "obra": "Spence, The Gods of Mexico",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "On her shield is painted the emblem of a water flower",
+    "respalda": "don: flor de agua"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "818d5738f22e0a48"
+ },
+ "cap:chalchiuhtlicue|base": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "She was supposed to have her existence in the sea, the rivers and lakes",
+    "respalda": "mar, ríos y lagos"
+   },
+   {
+    "obra": "H. H. Bancroft, The Native Races, vol. 3 (con Sahagún y otros cronistas traducidos)",
+    "url": "https://www.gutenberg.org/cache/epub/43123/pg43123.txt",
+    "cita": "'petticoat of water, of a shade between green and blue,' that is, of the color of the stones called chalchihuites.",
+    "respalda": "falda del color de las piedras verdes"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "the name of his consort Chalchihuitlicue (“greenstone skirt”)",
+    "respalda": "nombre: falda de piedra verde; consorte de Tláloc"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "all four gods joined together and made Tlaloc and his wife Chalchihuitlicue.",
+    "respalda": "los cuatro dioses crearon a Tláloc y su esposa"
+   },
+   {
+    "obra": "H. H. Bancroft, The Native Races, vol. 3 (con Sahagún y otros cronistas traducidos)",
+    "url": "https://www.gutenberg.org/cache/epub/43123/pg43123.txt",
+    "cita": "According to Sahagun, Chalchihuitlicue was the sister of the Tlalocs.",
+    "respalda": "hermana de los tlaloque"
+   },
+   {
+    "obra": "H. H. Bancroft, The Native Races, vol. 3 (con Sahagún y otros cronistas traducidos)",
+    "url": "https://www.gutenberg.org/cache/epub/43123/pg43123.txt",
+    "cita": "\"Your mother, Chalchiuhtlicue, goddess of water,\" is a phrase constantly found in the midwife's mouth, in her address to the child, in the Mexican washing or baptismal service.",
+    "respalda": "la partera: tu madre es la diosa del agua"
+   },
+   {
+    "obra": "H. H. Bancroft, The Native Races, vol. 3 (con Sahagún y otros cronistas traducidos)",
+    "url": "https://www.gutenberg.org/cache/epub/43123/pg43123.txt",
+    "cita": "The employment of this in a rite of avowed purification from inherent sin, at the time of giving a name",
+    "respalda": "purificación al poner nombre"
+   },
+   {
+    "obra": "H. H. Bancroft, The Native Races, vol. 3 (con Sahagún y otros cronistas traducidos)",
+    "url": "https://www.gutenberg.org/cache/epub/43123/pg43123.txt",
+    "cita": "Behold the pure water that washes and cleanses thine heart, that removes all filthiness",
+    "respalda": "la partera limpia al recién nacido"
+   },
+   {
+    "obra": "H. H. Bancroft, The Native Races, vol. 3 (con Sahagún y otros cronistas traducidos)",
+    "url": "https://www.gutenberg.org/cache/epub/43123/pg43123.txt",
+    "cita": "we find it regarded among many tribes as the first of elemental things. It is from a primeval ocean of water that the earth is generally supposed to come up.",
+    "respalda": "agua como lo primero"
+   },
+   {
+    "obra": "H. H. Bancroft, The Native Races, vol. 3 (con Sahagún y otros cronistas traducidos)",
+    "url": "https://www.gutenberg.org/cache/epub/43123/pg43123.txt",
+    "cita": "it is but a short step to saying that it is the mother of those that live by the earth's fertility.",
+    "respalda": "madre de quienes viven de la fertilidad"
+   },
+   {
+    "obra": "H. H. Bancroft, The Native Races, vol. 3 (con Sahagún y otros cronistas traducidos)",
+    "url": "https://www.gutenberg.org/cache/epub/43123/pg43123.txt",
+    "cita": "When a body was buried, a vase of clean, sweet water was let down into the tomb; bright, clear, life-giving and preserving water",
+    "respalda": "cántaro de agua en la tumba"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "eceaba59aa6f1de4"
+ },
+ "cap:chalchiuhtlicue|sol_de_agua": {
+  "estado": "parcial",
+  "citas": [
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "Then Tezcatlipocâ became the sun-bearer. And the gods created the giants, who were very great men and of much strength",
+    "respalda": "Tezcatlipoca fue sol; gigantes"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "And they called the age in which Tezcatlipocâ was the sun the age of boasting and of tigers, for the giants gorged and ate and wanted for nothing. And when thirteen times fifty and two years were passed",
+    "respalda": "edad de la jactancia y de los jaguares; 13 x 52"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "And there was for sun Tlaloc, which lasted three hundred and sixty-four years",
+    "respalda": "antes fue sol Tláloc"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "created as the sun his wife Chalchihuitlicue. She was the sun for three hundred and twelve years.",
+    "respalda": "Quetzalcóatl la puso como sol; 312 años"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "it rained so heavily that all the maceguales were turned into fishes. And when it had ceased to destroy, the heavens fell upon the earth",
+    "respalda": "diluvio: las personas se volvieron peces y cayó el cielo"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "And the gods ordered four roads to be made to the middle of the earth for them, and raised the heavens, and to help them in holding them up they created four men",
+    "respalda": "cuatro caminos, cielo levantado, cuatro hombres"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "Then they made great trees, Tezcatlipocâ one which was called tazcaquavlt, which is to say “tree of the mirror,” and Quetzalcoatl one which was called queçalhuesuch",
+    "respalda": "dos árboles: el del espejo (Tezcatlipoca) y el de Quetzalcóatl"
+   },
+   {
+    "obra": "D. G. Brinton, American Hero-Myths (1882)",
+    "url": "https://www.gutenberg.org/cache/epub/11029/pg11029.txt",
+    "cita": "It was taken directly from the sacred books of the Aztecs, as explained by the most competent survivors of the Conquest.",
+    "respalda": "la Historia de los mexicanos por sus pinturas sale de los libros pintados, en tiempos coloniales"
+   }
+  ],
+  "sin_confirmar": [
+   "Que Tezcatlipoca y Quetzalcóatl se convirtieron en árboles (Spence traduce \"hicieron árboles\")"
+  ],
+  "huella": "9a60a81fe89aaaaf"
+ },
+ "ficha:xolotl": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "the earth-gods chose Xolotl [53] as their messenger to the place of the dead",
+    "respalda": "Xólotl enviado"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "after an interview with its terrible ruler, he succeeded in obtaining a bone of superhuman dimensions. Fearful of treachery at the hands of Mictlantecutli, Xolotl turned to flee, but was pursued and, falling in his flight, broke in pieces the precious relic",
+    "respalda": "hueso enorme, huida, persecución, se rompe"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "he placed the bone in a vessel, and each of the earth-gods, drawing blood from his own body, dropped it into the receptacle.",
+    "respalda": "vasija y sangre de cada dios"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "on the fourth the gory mass stirred, and from its depths there emerged a human boy. Satisfied with the experiment, the gods repeated it, and at the end of another four days a girl arose from the vessel.",
+    "respalda": "al cuarto día un niño; luego una niña"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "nourished them upon the milk-like juice of the maguey plant.",
+    "respalda": "los crió con jugo de maguey"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "concealed himself in a field of maize, where he changed himself into a stalk of that plant having two feet (roots) such as the peasants call xolotl.",
+    "respalda": "maizal, caña de dos pies llamada xolotl"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "changed himself into the double maguey plant which is called mexolotl (maguey of Xolotl).",
+    "respalda": "maguey doble mexolotl"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "threw himself into the water, where he took the form of a fish called axolotl. [58] But in this last disguise he was caught",
+    "respalda": "pez axolotl, donde lo alcanzaron"
+   },
+   {
+    "obra": "Lewis Spence, The Myths of Mexico and Peru (1913)",
+    "url": "https://www.gutenberg.org/cache/epub/53080/pg53080.txt",
+    "cita": "was represented by them as a dog",
+    "respalda": "Xólotl como perro"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "80aa9caefa2e7709"
+ },
+ "cap:xolotl|base": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "she directed them to seek the good offices of Mictlantecutli, Lord of the Realm of the Dead, from whom, she suggested, they might obtain some of the relics of past generations",
+    "respalda": "la madre manda pedir reliquias a Mictlantecuhtli"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "the earth-gods chose Xolotl [53] as their messenger to the place of the dead",
+    "respalda": "Xólotl enviado"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "after an interview with its terrible ruler, he succeeded in obtaining a bone of superhuman dimensions. Fearful of treachery at the hands of Mictlantecutli, Xolotl turned to flee, but was pursued and, falling in his flight, broke in pieces the precious relic",
+    "respalda": "hueso enorme, huida, persecución, se rompe"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "he placed the bone in a vessel, and each of the earth-gods, drawing blood from his own body, dropped it into the receptacle.",
+    "respalda": "vasija y sangre de cada dios"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "on the fourth the gory mass stirred, and from its depths there emerged a human boy. Satisfied with the experiment, the gods repeated it, and at the end of another four days a girl arose from the vessel.",
+    "respalda": "al cuarto día un niño; luego una niña"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "nourished them upon the milk-like juice of the maguey plant.",
+    "respalda": "los crió con jugo de maguey"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "who differ in bulk and stature as the pieces of the rescued bone varied in size and shape.",
+    "respalda": "distintas estaturas"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "a8f72011130401b3"
+ },
+ "cap:xolotl|escondites": {
+  "estado": "parcial",
+  "citas": [
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "Although the sun and moon were raised above the earth, they remained stationary.",
+    "respalda": "el sol y la luna quietos"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "The wind then offered to discharge the function of immolating the gods and slew them one by one. Only Xolotl refused to die, and begged for life, weeping so sorely",
+    "respalda": "el viento; solo Xólotl se negó y lloró"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "concealed himself in a field of maize, where he changed himself into a stalk of that plant having two feet (roots) such as the peasants call xolotl.",
+    "respalda": "maizal, caña de dos pies llamada xolotl"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "changed himself into the double maguey plant which is called mexolotl (maguey of Xolotl).",
+    "respalda": "maguey doble mexolotl"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "threw himself into the water, where he took the form of a fish called axolotl. [58] But in this last disguise he was caught",
+    "respalda": "pez axolotl, donde lo alcanzaron"
+   }
+  ],
+  "sin_confirmar": [
+   "Que se le hincharon los ojos (Spence dice que se le salieron; la versión suave viene de Sahagún en español, que no se pudo abrir)",
+   "Que el ajolote vive en lagos de México y regenera partes del cuerpo (dato de biología sin fuente abierta)"
+  ],
+  "huella": "4284c3daf8340eeb"
+ },
+ "ficha:mictlantecuhtli": {
+  "estado": "parcial",
+  "citas": [
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "presided over by Mictlantecutli (Lord of Mictlampa) and his spouse (Mictecaciuatl).",
+    "respalda": "señor del Mictlán y su esposa"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "“where there is neither light nor window,” and where all was shadow",
+    "respalda": "sin luz ni ventanas"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "having nine divisions, of which the last, Chiconahuimictlan, was the abode of the lord of the place.",
+    "respalda": "nueve niveles; el último es su casa"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "The first paper served to pass him by two mountains which threatened to clash together and crush him. The second saved him from the maw of a huge snake.",
+    "respalda": "papeles, dos montañas, serpiente"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "eight deserts and eight hills, and to avoid the grim crocodile Xochitonal. A wind of sharp flint knives then attacked him.",
+    "respalda": "desiertos, colinas, caimán, viento de filos"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "the river Chiconahuopan (Nine Waters), which he crossed on the back of a red-coloured dog",
+    "respalda": "río de las nueve aguas; perro rojizo"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "The deceased then came before Mictlantecutli, to whom he made suitable gifts—cotton, perfumes, and a mantle. He was told to which sphere he must go.",
+    "respalda": "ofrendas y destino"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "It is obvious that Mictlampa was not so much a place of punishment as a place of the dead",
+    "respalda": "no era lugar de castigo"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "The souls of the defunct who fared thither were those who died of disease, chiefs, great personages, or humbler folk.",
+    "respalda": "quiénes iban: ricos y humildes"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "after an interview with its terrible ruler, he succeeded in obtaining a bone of superhuman dimensions. Fearful of treachery at the hands of Mictlantecutli, Xolotl turned to flee, but was pursued and, falling in his flight, broke in pieces the precious relic",
+    "respalda": "hueso enorme, huida, persecución, se rompe"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "the earth-gods chose Xolotl [53] as their messenger to the place of the dead",
+    "respalda": "Xólotl enviado"
+   },
+   {
+    "obra": "Spence, The Gods of Mexico",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "At the nape of the neck he has a paper rosette",
+    "respalda": "don: adornos de papel"
+   },
+   {
+    "obra": "Spence, The Gods of Mexico",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "The symbolic crossways and the owl are figured before him",
+    "respalda": "don: lechuza"
+   }
+  ],
+  "sin_confirmar": [
+   "El don «Manto de sombra»: ninguna obra abierta lo describe"
+  ],
+  "huella": "328f3da050e5b0d6"
+ },
+ "cap:mictlantecuhtli|base": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "presided over by Mictlantecutli (Lord of Mictlampa) and his spouse (Mictecaciuatl).",
+    "respalda": "señor del Mictlán y su esposa"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "“where there is neither light nor window,” and where all was shadow",
+    "respalda": "sin luz ni ventanas"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "having nine divisions, of which the last, Chiconahuimictlan, was the abode of the lord of the place.",
+    "respalda": "nueve niveles; el último es su casa"
+   },
+   {
+    "obra": "H. H. Bancroft, The Native Races, vol. 3 (con Sahagún y otros cronistas traducidos)",
+    "url": "https://www.gutenberg.org/cache/epub/43123/pg43123.txt",
+    "cita": "The officiating priests, laid, besides, passports with the body, which were to serve for various points along the road.",
+    "respalda": "papeles de paso puestos junto al difunto"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "The first paper served to pass him by two mountains which threatened to clash together and crush him. The second saved him from the maw of a huge snake.",
+    "respalda": "papeles, dos montañas, serpiente"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "eight deserts and eight hills, and to avoid the grim crocodile Xochitonal. A wind of sharp flint knives then attacked him.",
+    "respalda": "desiertos, colinas, caimán, viento de filos"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "the river Chiconahuopan (Nine Waters), which he crossed on the back of a red-coloured dog",
+    "respalda": "río de las nueve aguas; perro rojizo"
+   },
+   {
+    "obra": "H. H. Bancroft, The Native Races, vol. 3 (con Sahagún y otros cronistas traducidos)",
+    "url": "https://www.gutenberg.org/cache/epub/43123/pg43123.txt",
+    "cita": "when he arrived at the river, he found it on the opposite bank, waiting with a number of others for their owners.",
+    "respalda": "el perro esperaba en la orilla"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "The deceased then came before Mictlantecutli, to whom he made suitable gifts—cotton, perfumes, and a mantle. He was told to which sphere he must go.",
+    "respalda": "ofrendas y destino"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "The souls of the defunct who fared thither were those who died of disease, chiefs, great personages, or humbler folk.",
+    "respalda": "quiénes iban: ricos y humildes"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "It is obvious that Mictlampa was not so much a place of punishment as a place of the dead",
+    "respalda": "no era lugar de castigo"
+   },
+   {
+    "obra": "H. H. Bancroft, The Native Races, vol. 3 (con Sahagún y otros cronistas traducidos)",
+    "url": "https://www.gutenberg.org/cache/epub/43123/pg43123.txt",
+    "cita": "at the end of the four years",
+    "respalda": "cuatro años hasta el descanso"
+   },
+   {
+    "obra": "H. H. Bancroft, The Native Races, vol. 3 (con Sahagún y otros cronistas traducidos)",
+    "url": "https://www.gutenberg.org/cache/epub/43123/pg43123.txt",
+    "cita": "As soon as the dog recognized its master, it swam over, and bore him safely across the rushing current.",
+    "respalda": "el perro nada y lleva al dueño"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "4e59e865d40aa907"
+ },
+ "cap:mictlantecuhtli|guardian": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "she directed them to seek the good offices of Mictlantecutli, Lord of the Realm of the Dead, from whom, she suggested, they might obtain some of the relics of past generations",
+    "respalda": "la madre manda pedir reliquias a Mictlantecuhtli"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "the earth-gods chose Xolotl [53] as their messenger to the place of the dead",
+    "respalda": "Xólotl enviado"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "after an interview with its terrible ruler, he succeeded in obtaining a bone of superhuman dimensions. Fearful of treachery at the hands of Mictlantecutli, Xolotl turned to flee, but was pursued and, falling in his flight, broke in pieces the precious relic",
+    "respalda": "hueso enorme, huida, persecución, se rompe"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "he placed the bone in a vessel, and each of the earth-gods, drawing blood from his own body, dropped it into the receptacle.",
+    "respalda": "vasija y sangre de cada dios"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "on the fourth the gory mass stirred, and from its depths there emerged a human boy. Satisfied with the experiment, the gods repeated it, and at the end of another four days a girl arose from the vessel.",
+    "respalda": "al cuarto día un niño; luego una niña"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "who differ in bulk and stature as the pieces of the rescued bone varied in size and shape.",
+    "respalda": "distintas estaturas"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "Mendieta suppresses the remainder of the myth",
+    "respalda": "el relato de Olmos llega por Mendieta"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "It follows from Sahagun’s general agreement with the Olmos-Mendieta account",
+    "respalda": "el relato es de Olmos transmitido por Mendieta"
+   },
+   {
+    "obra": "H. H. Bancroft, The Native Races, vol. 3 (con Sahagún y otros cronistas traducidos)",
+    "url": "https://www.gutenberg.org/cache/epub/43123/pg43123.txt",
+    "cita": "The old authorities, however, and especially Mendieta, from whom I take the legend",
+    "respalda": "el relato de Xólotl viene de Mendieta"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "d2e8c386cbb727aa"
+ },
+ "cap:mictlantecuhtli|reliquia_piedra": {
+  "estado": "parcial",
+  "citas": [
+   {
+    "obra": "H. H. Bancroft, The Native Races, vol. 2",
+    "url": "https://www.gutenberg.org/cache/epub/42808/pg42808.txt",
+    "cita": "and a chalchiuite, which was to serve for a heart, between the lips.",
+    "respalda": "a los reyes, piedra verde en la boca como corazón"
+   },
+   {
+    "obra": "H. H. Bancroft, The Native Races, vol. 2",
+    "url": "https://www.gutenberg.org/cache/epub/42808/pg42808.txt",
+    "cita": "a cheap stone called the _tentetl_, 'mouth-stone,' was inserted between the lips",
+    "respalda": "a la gente común, una piedra barata"
+   },
+   {
+    "obra": "Zelia Nuttall, The Fundamental Principles of Old and New World Civilizations (1901)",
+    "url": "https://www.gutenberg.org/cache/epub/32066/pg32066.txt",
+    "cita": "In the case of the lower class a stone of little value, named texaxoctli, was employed.",
+    "respalda": "piedra de poco valor para el pueblo"
+   },
+   {
+    "obra": "Zelia Nuttall, The Fundamental Principles of Old and New World Civilizations (1901)",
+    "url": "https://www.gutenberg.org/cache/epub/32066/pg32066.txt",
+    "cita": "placing a piece of jade, chal-chihuitl, or precious green stone, in the mouth of a noble person, after death, saying that it was “his heart.”",
+    "respalda": "jade en la boca de los nobles"
+   },
+   {
+    "obra": "T. A. Joyce, Mexican Archaeology",
+    "url": "https://www.gutenberg.org/cache/epub/74836/pg74836.txt",
+    "cita": "Fine green jadeite, called chalchiuitl, was highly prized, and its use was allowed only to persons of high rank.",
+    "respalda": "jade solo para gente de alto rango"
+   },
+   {
+    "obra": "H. H. Bancroft, The Native Races, vol. 2",
+    "url": "https://www.gutenberg.org/cache/epub/42808/pg42808.txt",
+    "cita": "and by his side were placed the water, the dog",
+    "respalda": "agua y perro para el viaje"
+   },
+   {
+    "obra": "H. H. Bancroft, The Native Races, vol. 3 (con Sahagún y otros cronistas traducidos)",
+    "url": "https://www.gutenberg.org/cache/epub/43123/pg43123.txt",
+    "cita": "The officiating priests, laid, besides, passports with the body, which were to serve for various points along the road.",
+    "respalda": "papeles de paso puestos junto al difunto"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "the gods left their raiment to their personal servants, of which each retainer made a bundle, wrapping his master’s clothing round a stick, placing a small green stone inside to serve as a heart, and naming it after the god",
+    "respalda": "mantos, palo, piedrita verde como corazón, nombre del dios"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "Olmos himself encountered such a relic in Tlalmanalco, exhibiting evidences of very considerable age.",
+    "respalda": "Olmos vio uno muy viejo en Tlalmanalco"
+   }
+  ],
+  "sin_confirmar": [
+   "Que la piedra de la gente común fuera verde o de obsidiana (lo abierto solo dice piedra barata o de poco valor)"
+  ],
+  "huella": "dff980d3025f9c12"
+ },
+ "ficha:coyolxauhqui": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "COYOLXAUHQUI = “PAINTED WITH BELLS”",
+    "respalda": "nombre: pintada con cascabeles"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "This represents her as having on both cheeks the sign for “gold” and “bells,”",
+    "respalda": "cascabeles en las mejillas"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "there dwelt a pious widow called Coatlicue, the mother of a tribe of Indians called Centzonuitznaua, who had a daughter called Coyolxauhqui",
+    "respalda": "Coatépec, Coatlicue viuda, hijos y Coyolxauhqui"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "Some time afterwards she learnt that she was to become the mother of another child. Her sons, hearing of this, rained abuse upon her",
+    "respalda": "esperaba un hijo y sus hijos se enojaron, incitados por Coyolxauhqui"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "They attired themselves in their war-gear, and arranged their hair after the manner of warriors going to battle. But one of their number, Quauitlicac, relented",
+    "respalda": "se armaron y peinaron; uno se arrepintió"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "At their head marched their sister, Coyolxauhqui. They were armed to the teeth, and carried bundles of darts",
+    "respalda": "ella al frente, con dardos"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "At the moment they arrived Uitzilopochtli was born, attired in full war panoply.",
+    "respalda": "nació armado al llegar ellos"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "Her head rested upon the mountain of Coatepec. The infant god then pursued his brethren four times round the mountain.",
+    "respalda": "la cabeza quedó en el cerro; persiguió a los hermanos"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "Coyolxauhqui’s insignia, as seen in the stone head of her from the great Temple of Mexico, is unquestionably that of a lunar goddess.",
+    "respalda": "relación con la luna"
+   },
+   {
+    "obra": "Spence, The Gods of Mexico",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "Her headdress is a small, close-fitting cap, the front of which is embroidered in a downy feather-ball pattern.",
+    "respalda": "don: tocado de plumas"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "07fff06a9ef26521"
+ },
+ "cap:coyolxauhqui|base": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "COYOLXAUHQUI = “PAINTED WITH BELLS”",
+    "respalda": "nombre: pintada con cascabeles"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "This represents her as having on both cheeks the sign for “gold” and “bells,”",
+    "respalda": "cascabeles en las mejillas"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "Some time afterwards she learnt that she was to become the mother of another child. Her sons, hearing of this, rained abuse upon her",
+    "respalda": "esperaba un hijo y sus hijos se enojaron, incitados por Coyolxauhqui"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "They attired themselves in their war-gear, and arranged their hair after the manner of warriors going to battle. But one of their number, Quauitlicac, relented",
+    "respalda": "se armaron y peinaron; uno se arrepintió"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "At their head marched their sister, Coyolxauhqui. They were armed to the teeth, and carried bundles of darts",
+    "respalda": "ella al frente, con dardos"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "Later on Uitzilopochtli asked: “Where may they be now?” “At Coaxalco,” was the reply.",
+    "respalda": "le iban contando por dónde venían"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "At the moment they arrived Uitzilopochtli was born, attired in full war panoply.",
+    "respalda": "nació armado al llegar ellos"
+   },
+   {
+    "obra": "H. H. Bancroft, The Native Races, vol. 3 (con Sahagún y otros cronistas traducidos)",
+    "url": "https://www.gutenberg.org/cache/epub/43123/pg43123.txt",
+    "cita": "He then caused to appear a serpent made of torches, _teas_, called _xiuhcoatl_; and he ordered a soldier named Tochaucalqui to light this serpent",
+    "respalda": "serpiente de teas encendida por Tochancalqui"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "Her head rested upon the mountain of Coatepec. The infant god then pursued his brethren four times round the mountain.",
+    "respalda": "la cabeza quedó en el cerro; persiguió a los hermanos"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "Several fell into the lake and were drowned. Others he slew, only a few escaped, and these were banished to Uitzlampa in the south.",
+    "respalda": "algunos cayeron al lago; pocos escaparon al sur"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "Uitzilopochtli is the sun which rises out of the mountain, [106] or is born from it, fully armed with the xiuhcoatl, or fire-snake (the red dawn), with which he slays his sister Coyolxauhqui, the moon",
+    "respalda": "interpretación: sol, amanecer, luna"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "The Centzonuitznaua, or “Four Hundred Southerners,” are the stars of the Southern Hemisphere. These the new-born god puts to flight with ease.",
+    "respalda": "los cuatrocientos del sur como estrellas"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "Coyolxauhqui’s insignia, as seen in the stone head of her from the great Temple of Mexico, is unquestionably that of a lunar goddess.",
+    "respalda": "relación con la luna"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "b50cea770e977276"
+ },
+ "cap:coyolxauhqui|la_piedra": {
+  "estado": "sin_confirmar",
+  "citas": [],
+  "sin_confirmar": [
+   "Todo el capítulo: hallazgo del 21 de febrero de 1978 por trabajadores de electricidad, piedra de más de tres metros al pie de la escalinata del Templo Mayor del lado de Huitzilopochtli, y la excavación posterior. No hay obra de dominio público y los demás sitios están bloqueados"
+  ],
+  "huella": "79c9e25598bd258e"
+ },
+ "ficha:xochiquetzal": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "XOCHIQUETZAL = “FLOWER FEATHER”",
+    "respalda": "nombre: flor de plumas"
+   },
+   {
+    "obra": "D. G. Brinton, Rig Veda Americanus (1890)",
+    "url": "https://www.gutenberg.org/cache/epub/14993/pg14993.txt",
+    "cita": "was the deity of the artists, the painters, weavers, engravers on metal, silver and goldsmiths, and of all who dealt in fine colors. Her figure was that of a young woman with gay garments and jewelry",
+    "respalda": "patrona de pintores, tejedores, grabadores, orfebres; joven con joyas"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "Xochiquetzal is more especially the goddess of flowers",
+    "respalda": "diosa de las flores"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "Out of the land of the rain and the mist I, Xochiquetzal, come. Out of Tamoanchan. The pious Piltzintecutli weeps; He seeks Xochiquetzal. To the land of corruption I must go.",
+    "respalda": "el himno"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "she comes from the fruitful supernatural country of Tamaonchan, the home of the maize. Piltzintecutli, the Sun-god, seeks her",
+    "respalda": "Tamoanchan, hogar del maíz; Piltzintecutli, el sol"
+   },
+   {
+    "obra": "D. G. Brinton, Rig Veda Americanus (1890)",
+    "url": "https://www.gutenberg.org/cache/epub/14993/pg14993.txt",
+    "cita": "appears to refer to the \"jar dance,\" _baile de las jicaras_, which took place at the festival of the goddess, in the month of October.",
+    "respalda": "danza de las jícaras en octubre"
+   },
+   {
+    "obra": "D. G. Brinton, Rig Veda Americanus (1890)",
+    "url": "https://www.gutenberg.org/cache/epub/14993/pg14993.txt",
+    "cita": "Ceremonial bathing was carried on at the same festival",
+    "respalda": "baños rituales"
+   },
+   {
+    "obra": "Spence, The Gods of Mexico",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "on her head is the wreath of flowers with two feather tufts",
+    "respalda": "don: corona de flores"
+   },
+   {
+    "obra": "Spence, The Gods of Mexico",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "the quetzal-bird is held under her arm",
+    "respalda": "don: ave quetzal"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "f27429780f50cb14"
+ },
+ "cap:xochiquetzal|base": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "XOCHIQUETZAL = “FLOWER FEATHER”",
+    "respalda": "nombre: flor de plumas"
+   },
+   {
+    "obra": "D. G. Brinton, Rig Veda Americanus (1890)",
+    "url": "https://www.gutenberg.org/cache/epub/14993/pg14993.txt",
+    "cita": "was the deity of the artists, the painters, weavers, engravers on metal, silver and goldsmiths, and of all who dealt in fine colors. Her figure was that of a young woman with gay garments and jewelry",
+    "respalda": "patrona de pintores, tejedores, grabadores, orfebres; joven con joyas"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "Xochiquetzal is more especially the goddess of flowers",
+    "respalda": "diosa de las flores"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "Out of the land of the rain and the mist I, Xochiquetzal, come. Out of Tamoanchan. The pious Piltzintecutli weeps; He seeks Xochiquetzal. To the land of corruption I must go.",
+    "respalda": "el himno"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "she comes from the fruitful supernatural country of Tamaonchan, the home of the maize. Piltzintecutli, the Sun-god, seeks her",
+    "respalda": "Tamoanchan, hogar del maíz; Piltzintecutli, el sol"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "she must betake herself to the Underworld, until it is once more time to resume her growth-assisting labours.",
+    "respalda": "baja y vuelve cuando toca crecer"
+   },
+   {
+    "obra": "D. G. Brinton, Rig Veda Americanus (1890)",
+    "url": "https://www.gutenberg.org/cache/epub/14993/pg14993.txt",
+    "cita": "appears to refer to the \"jar dance,\" _baile de las jicaras_, which took place at the festival of the goddess, in the month of October.",
+    "respalda": "danza de las jícaras en octubre"
+   },
+   {
+    "obra": "D. G. Brinton, Rig Veda Americanus (1890)",
+    "url": "https://www.gutenberg.org/cache/epub/14993/pg14993.txt",
+    "cita": "this was executed at a spot by the shore of the lake.",
+    "respalda": "a la orilla del lago"
+   },
+   {
+    "obra": "D. G. Brinton, Rig Veda Americanus (1890)",
+    "url": "https://www.gutenberg.org/cache/epub/14993/pg14993.txt",
+    "cita": "Ceremonial bathing was carried on at the same festival",
+    "respalda": "baños rituales"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "So the gods made of the hairs of Xochiquetzal a woman, and thus was the first marriage made.",
+    "respalda": "de su pelo, la primera mujer casada"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "e004171075ee5578"
+ },
+ "cap:xochiquetzal|jardin_sobre_los_cielos": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "Diego Muñoz Camargo, in his Historia de Tlaxcala",
+    "respalda": "cronista de Tlaxcala"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "“She dwells above the nine heavens in a very pleasant and delectable place, accompanied and guarded by many people and waited on by other women of the rank of goddesses, where are many delights of fountains, brooks, flower-gardens",
+    "respalda": "sobre los nueve cielos; otras diosas; fuentes y flores"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "the place of the fresh, cool winds",
+    "respalda": "viento fresco"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "she had a great many dwarfs and hunchbacks, jesters, and buffoons, who entertained her with music and dancing and whom she sent as her confidants and messengers to the other gods",
+    "respalda": "enanos y bufones mensajeros"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "their chief occupation was the spinning and weaving of sumptuous artistic fabrics",
+    "respalda": "hilaban y tejían"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "painted so beautifully and elegantly that nothing finer could be found amongst mortals.",
+    "respalda": "telas sin igual"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "“They say that she had formerly been the spouse of the Rain-god, Tlaloc",
+    "respalda": "había sido compañera de Tláloc"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "1bd7f1560aa4a265"
+ },
+ "ficha:conejo_luna": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "The gods met at Teotihuacan, and asked one another: “Who will undertake the task of lighting the world?”",
+    "respalda": "reunión en Teotihuacan"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "Tecciztecatl (he who was to become the Moon-god) replied: “That will I.”",
+    "respalda": "Tecciztécatl se ofrece"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "At last they fixed upon one who was afflicted with a terrible disease who at once agreed",
+    "respalda": "Nanáhuatl, enfermo, aceptó"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "Tecciztecatl made offerings of many precious things, rich feathers and golden ornaments.",
+    "respalda": "plumas y oro"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "Then the gods called upon Nanahuatl, who, on being summoned, immediately cast himself into the blazing mass",
+    "respalda": "Nanáhuatl salta al instante"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "Tecciztecatl, ashamed of his former conduct, now followed him into the conflagration",
+    "respalda": "el otro lo sigue por vergüenza"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "When the sun rose at length he appeared very red, and no one might look upon him without being blinded by his rays. The moon appeared at the same time, and gave forth light equal to that of the orb of day.",
+    "respalda": "sol rojo; luna con igual luz"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "But the gods thought it ill that the moon should be as bright as the sun, and therefore one of them took a rabbit and cast it at the face of the moon, so that it remained there to dim its splendour.",
+    "respalda": "el conejo atenúa la luna"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "1f25925bb405ef58"
+ },
+ "cap:conejo_luna|base": {
+  "estado": "parcial",
+  "citas": [
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "The gods met at Teotihuacan, and asked one another: “Who will undertake the task of lighting the world?”",
+    "respalda": "reunión en Teotihuacan"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "Tecciztecatl (he who was to become the Moon-god) replied: “That will I.”",
+    "respalda": "Tecciztécatl se ofrece"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "At last they fixed upon one who was afflicted with a terrible disease who at once agreed",
+    "respalda": "Nanáhuatl, enfermo, aceptó"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "Tecciztecatl made offerings of many precious things, rich feathers and golden ornaments.",
+    "respalda": "plumas y oro"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "The victim, who was called Nanahuatl, offered nine green reeds",
+    "respalda": "cañas verdes"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "Midnight having arrived, all the gods ranged themselves in the place called Teotexcalli, where the fire had burned for four days. They arranged themselves into two files",
+    "respalda": "medianoche, filas, fuego, cuatro días"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "Terrified by the intense heat which he experienced as he advanced towards the flames, the god recoiled; again and again he essayed to leap",
+    "respalda": "retrocedió varias veces"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "Then the gods called upon Nanahuatl, who, on being summoned, immediately cast himself into the blazing mass",
+    "respalda": "Nanáhuatl salta al instante"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "Tecciztecatl, ashamed of his former conduct, now followed him into the conflagration",
+    "respalda": "el otro lo sigue por vergüenza"
+   },
+   {
+    "obra": "H. H. Bancroft, The Native Races, vol. 3 (con Sahagún y otros cronistas traducidos)",
+    "url": "https://www.gutenberg.org/cache/epub/43123/pg43123.txt",
+    "cita": "but when the sun rose they were all proved wrong, for not one of them had fixed upon the east.",
+    "respalda": "salió por el este sin que lo supieran"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "When the sun rose at length he appeared very red, and no one might look upon him without being blinded by his rays. The moon appeared at the same time, and gave forth light equal to that of the orb of day.",
+    "respalda": "sol rojo; luna con igual luz"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "But the gods thought it ill that the moon should be as bright as the sun, and therefore one of them took a rabbit and cast it at the face of the moon, so that it remained there to dim its splendour.",
+    "respalda": "el conejo atenúa la luna"
+   }
+  ],
+  "sin_confirmar": [
+   "Que la luna salió después del sol (Spence dice \"al mismo tiempo\"; el orden viene de Sahagún en español, que no se pudo abrir)"
+  ],
+  "huella": "553b7bc5bd58ed7c"
+ },
+ "cap:conejo_luna|el_viento": {
+  "estado": "parcial",
+  "citas": [
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "Although the sun and moon were raised above the earth, they remained stationary.",
+    "respalda": "el sol y la luna quietos"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "When the gods had been slain the wind commenced to whistle and blow with violence, so that at length the burning globe of the sun began to drift over the heavens.",
+    "respalda": "el viento puso en marcha al sol"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "But the moon still remained at rest, and in this manner they became separated, so that their habit is to rise at different hours.",
+    "respalda": "la luna quedó quieta; por eso se separaron"
+   }
+  ],
+  "sin_confirmar": [
+   "Que la luna arrancó más tarde (Spence solo dice que seguía quieta cuando el sol empezó a moverse)"
+  ],
+  "huella": "0d2d92f9f95da10f"
+ }
+}

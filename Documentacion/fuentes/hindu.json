@@ -1,0 +1,2448 @@
+{
+ "cap:vishnu|base": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "concluding peace with the progeny of the Daitya's, ye should enlist their services in this task",
+    "respalda": "hubo que aliarse con los demonios"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "making Mandāra the churning-stick and Vāsuki the cord, let the deities churn (the Ocean) for ambrosia, I assisting them",
+    "respalda": "el plan de Vishnu: Mandara como palo, Vasuki como cuerda, para sacar el néctar"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "remaining in the midst of the Milky sea in the shape of a tortoise, the revered Hari himself became the support of the churning-stick",
+    "respalda": "Vishnu como tortuga sostiene la montaña"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "then from the water arose the exalted Sri, endowed with excellent grace,—seated on a blown lotus, and carrying also a lotus in her hand",
+    "respalda": "del océano sale la diosa de la fortuna sobre un loto"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "shorn of Auspiciousness, and the glory thereof faded; and sacrifices and medicinal herbs grew feebler",
+    "respalda": "los dioses pierden fuerza y buena fortuna"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "a body held that (part of Vāsuki's body) where the tail was, and the Daityas held by the fore-part of his body",
+    "respalda": "dioses por la cola, demonios por la cabeza"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "the Asuras, smitten with the fire sprung from the breath of Vāsuki's hood, became enfeebled",
+    "respalda": "el aliento de Vasuki agota a los demonios"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "first came into existence Surabhi, worshipped of the celestials,—home of clarified butter",
+    "respalda": "la vaca sagrada sale primero"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "of the Milky-sea arose Pārijāta",
+    "respalda": "sale el árbol perfumado"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "And then arose the divine Dhanwantari;[211] clad in white raiment, bearing a Kamandalu",
+    "respalda": "el médico de los dioses con el cántaro"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "assuming a female form, and thereby exciting their desire, secured the same",
+    "respalda": "Vishnu toma figura de mujer y recupera el néctar"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "went along with them to the Northern shore",
+    "respalda": "Brahma va al frente de los dioses"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "e7d64f87f4a98ff2"
+ },
+ "ficha:vishnu": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "concluding peace with the progeny of the Daitya's, ye should enlist their services in this task",
+    "respalda": "hubo que aliarse con los demonios"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "making Mandāra the churning-stick and Vāsuki the cord, let the deities churn (the Ocean) for ambrosia, I assisting them",
+    "respalda": "el plan de Vishnu: Mandara como palo, Vasuki como cuerda, para sacar el néctar"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "remaining in the midst of the Milky sea in the shape of a tortoise, the revered Hari himself became the support of the churning-stick",
+    "respalda": "Vishnu como tortuga sostiene la montaña"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "then from the water arose the exalted Sri, endowed with excellent grace,—seated on a blown lotus, and carrying also a lotus in her hand",
+    "respalda": "del océano sale la diosa de la fortuna sobre un loto"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "Avatara means literally “a descent”, but is used in the sense of an “Incarnation”",
+    "respalda": "avatar quiere decir descenso"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "With three paces he conquered the worlds and having released them from all disturbances he gave them to Purandara",
+    "respalda": "los tres pasos"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "Thou shalt, by my favour, O Dhruva, attain to a station which is above the three worlds and become the stay of stars and planets",
+    "respalda": "Dhruva logra un puesto entre los astros"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "in one of his right hands he holds a warshell, and in the other a flaming discus, which destroys enemies and returns after it is flung; in one left hand he holds a mace, and in the other a lotus bloom",
+    "respalda": "disco, caracola, maza y loto"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "f8552345c4d3664f"
+ },
+ "cap:vishnu|dhruva": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "Uttanpada, had, by his favourite wife Suruchi, a son, Uttama, whom he dearly loved",
+    "respalda": "Dhruva tiene un hermano de otra esposa, la preferida"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "But as Suruchi was present the king could not receive his son",
+    "respalda": "con Suruchi presente el rey no lo recibe"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "This regal throne is not for thee, since thou art not born of me",
+    "respalda": "la madrastra lo frena"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "Be thou good-natured, virtuous-souled, friendly and engaged in doing good to all living creatures",
+    "respalda": "el consejo de Suniti"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "I shall by my actions acquire such a position which had not been enjoyed even by my father",
+    "respalda": "quiere un puesto que ni su padre tuvo"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "He beheld there seven ascetics",
+    "respalda": "encuentra siete sabios"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "none can attain to that best of stations who does not propitiate Govinda",
+    "respalda": "solo Vishnu puede darlo"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "began to concert measures for interrupting",
+    "respalda": "intentan distraerlo desde el cielo"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "Thou shalt, by my favour, O Dhruva, attain to a station which is above the three worlds and become the stay of stars and planets",
+    "respalda": "le concede un lugar sobre los astros"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "and is raised to the skies as the pole-star",
+    "respalda": "la estrella polar"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "782c6753dc281f69"
+ },
+ "cap:vishnu|tres_pasos": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "In the present period Vishnu was again born as Vamana the son of Kasyapa by Aditi. With three paces he conquered the worlds and having released them from all disturbances he gave them to Purandara",
+    "respalda": "Vamana, Kashyapa, Aditi, tres pasos, se los da a Indra"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "Avatara means literally “a descent”, but is used in the sense of an “Incarnation”",
+    "respalda": "avatar quiere decir descenso"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "He is called Vishnu because his energy pervades the whole world",
+    "respalda": "el nombre y la energía que penetra todo"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "Aditi, the mother of Gods",
+    "respalda": "Aditi madre de los dioses"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "had, in the Treta Yuga, secured temporary ascendancy over the gods",
+    "respalda": "los dioses habían perdido el mando"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "appeared before him in the form of the dwarf Vamana",
+    "respalda": "Vamana era un enano"
+   },
+   {
+    "obra": "P. Sinha, A Study of the Bhagavata Purana",
+    "url": "https://www.gutenberg.org/cache/epub/39442/pg39442.txt",
+    "cita": "the Asvini-kumaras and the Ribhus are the Devas. Purandara is their Indra",
+    "respalda": "Purandara es Indra"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "cc547b9f1c3c4b18"
+ },
+ "cap:vishnu|reliquia_disco": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Mahabharata, libros 1-3 (trad. K. M. Ganguli)",
+    "url": "https://www.gutenberg.org/cache/epub/15474/pg15474.txt",
+    "cita": "a Danava named Rahu was also drinking it among them in the guise of a god",
+    "respalda": "Rahu bebe disfrazado de dios"
+   },
+   {
+    "obra": "Mahabharata, libros 1-3 (trad. K. M. Ganguli)",
+    "url": "https://www.gutenberg.org/cache/epub/15474/pg15474.txt",
+    "cita": "when the Amrita had reached Rahu's throat only, Surya and Soma (recognised him and) intimated the fact to the gods",
+    "respalda": "el néctar en la garganta; el sol y la luna avisan"
+   },
+   {
+    "obra": "Mahabharata, libros 1-3 (trad. K. M. Ganguli)",
+    "url": "https://www.gutenberg.org/cache/epub/15474/pg15474.txt",
+    "cita": "Narayana instantly cut off with his discus the well-adorned head",
+    "respalda": "el disco le corta la cabeza"
+   },
+   {
+    "obra": "Mahabharata, libros 1-3 (trad. K. M. Ganguli)",
+    "url": "https://www.gutenberg.org/cache/epub/15474/pg15474.txt",
+    "cita": "the huge head of the Danava, cut off by the discus and resembling a mountain peak, then rose up to the sky",
+    "respalda": "la cabeza sube al cielo"
+   },
+   {
+    "obra": "Mahabharata, libros 1-3 (trad. K. M. Ganguli)",
+    "url": "https://www.gutenberg.org/cache/epub/15474/pg15474.txt",
+    "cita": "And to this day it swalloweth Surya and Soma",
+    "respalda": "los eclipses"
+   },
+   {
+    "obra": "Mahabharata, libros 1-3 (trad. K. M. Ganguli)",
+    "url": "https://www.gutenberg.org/cache/epub/15474/pg15474.txt",
+    "cita": "lo! the discus, Sudarsana, destroyer of enemies, like to Agni in effulgence and dreadful in battle, came from the sky as soon as thought of",
+    "respalda": "el disco baja del cielo al pensarlo"
+   },
+   {
+    "obra": "Mahabharata, libros 1-3 (trad. K. M. Ganguli)",
+    "url": "https://www.gutenberg.org/cache/epub/15474/pg15474.txt",
+    "cita": "sharp-edged like the razor",
+    "respalda": "borde afilado"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "a64e6092502b185f"
+ },
+ "cap:shiva|base": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "originally confined to the Celestial regions, where it flowed from a toe of Vishnu",
+    "respalda": "Ganga corría por el cielo y nace de un dedo del pie de Vishnu"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "He prepared to perform a horse sacrifice, but Indra stole the sacred animal",
+    "respalda": "el caballo perdido de la ceremonia"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "consumed by the fire of Kapila",
+    "respalda": "los príncipes quedan hechos cenizas"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "His grandson went through rigid penances, and at length Brahma consented to grant the prayer that the sacred river should descend from the Himalayas",
+    "respalda": "el nieto consigue que Brahma dé permiso"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "Shiva broke the fall of the waters by allowing them to flow through his hair, and they were divided into seven streams",
+    "respalda": "Shiva frena la caída con su pelo; siete corrientes"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "When the waters reached the ashes of the slain princes, their spirits rose to heaven",
+    "respalda": "los espíritus suben al cielo"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "bade him to visit Mount Kailasa, the high seat of the gracious and propitious god Shiva, the three-eyed, the blue-throated",
+    "respalda": "vive en el monte Kailasa"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "the moon crescent on his forehead",
+    "respalda": "la luna en la frente"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "the cleanser of sins and the giver of immortality",
+    "respalda": "el Ganges limpia y da vida"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "224914ddd77f6dbc"
+ },
+ "ficha:shiva": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "originally confined to the Celestial regions, where it flowed from a toe of Vishnu",
+    "respalda": "Ganga corría por el cielo y nace de un dedo del pie de Vishnu"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "He prepared to perform a horse sacrifice, but Indra stole the sacred animal",
+    "respalda": "el caballo perdido de la ceremonia"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "consumed by the fire of Kapila",
+    "respalda": "los príncipes quedan hechos cenizas"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "His grandson went through rigid penances, and at length Brahma consented to grant the prayer that the sacred river should descend from the Himalayas",
+    "respalda": "el nieto consigue que Brahma dé permiso"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "Shiva broke the fall of the waters by allowing them to flow through his hair, and they were divided into seven streams",
+    "respalda": "Shiva frena la caída con su pelo; siete corrientes"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "When the waters reached the ashes of the slain princes, their spirits rose to heaven",
+    "respalda": "los espíritus suben al cielo"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "bade him to visit Mount Kailasa, the high seat of the gracious and propitious god Shiva, the three-eyed, the blue-throated",
+    "respalda": "monte Kailasa y garganta azul"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "but his most terrible weapon is the trident",
+    "respalda": "el tridente"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "the moon crescent on his forehead",
+    "respalda": "la luna creciente"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "A serpent, coiled on his head",
+    "respalda": "la serpiente"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "From that time he was called Nilakantha, “the blue-throated”",
+    "respalda": "Nilakantha"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "45dc892af1ca4403"
+ },
+ "cap:shiva|garganta_azul": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "the blue, devastating poison appeared and began to flow over the earth, blazing like a flame mixed with fumes",
+    "respalda": "el veneno azul"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "To save the world from destruction, Shiva swallowed the poison and held it in his throat",
+    "respalda": "Shiva lo retiene en la garganta"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "From that time he was called Nilakantha, “the blue-throated”",
+    "respalda": "Nilakantha"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "masses of vapour issued from the serpent's mouth which, becoming clouds charged with lightning, poured down refreshing rains",
+    "respalda": "vapores, nubes y lluvia"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "Fire darted forth and enwrapped the mountain",
+    "respalda": "la montaña se incendia"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "the back of Kurma, the king of tortoises, who was an incarnation of Vishnu",
+    "respalda": "la tortuga era Vishnu"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "making Mandāra the churning-stick and Vāsuki the cord, let the deities churn (the Ocean) for ambrosia, I assisting them",
+    "respalda": "Mandara y Vasuki"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "bbdd748299a250e5"
+ },
+ "cap:shiva|cazador": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "Arjuna, the warrior, invoked him by engaging in austerities until smoke issued from the earth",
+    "respalda": "austeridades hasta que la tierra echa humo"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "appeared in huge and stalwart form and wrestled with him. Arjuna's limbs were bruised and he was deprived of his senses",
+    "respalda": "Shiva lucha y Arjuna queda sin sentido"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "Thou hast a (red) eye on thy forehead",
+    "respalda": "el ojo en la frente"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "Thou art the source of universal blessing",
+    "respalda": "lo saluda como fuente de bendición"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "This combat in which I was engaged with thee (arose) from ignorance.... I seek thy protection",
+    "respalda": "peleó por ignorancia y pide protección"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "Shiva, whose sign is the bull, embraced Arjuna and said, “I have pardoned thee.”",
+    "respalda": "Shiva lo abraza y lo perdona"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "8b79577d82a97c1f"
+ },
+ "cap:shiva|reliquia_tridente_shiva": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "Being unable to endure the fervours of her husband, she engaged Chāya in his attendance and repaired to the forest to practise devout austerities",
+    "respalda": "Sanjna no aguanta el ardor, deja a Chaya y se va a hacer penitencia"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "Viswakarman placed him on his lathe and reduced some of his effulgence",
+    "respalda": "el torno"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "fell down shining on the earth and the artist constructed of them the discus of Vishnu—the trident of Siva, the weapon of the god of wealth, the lance of Kartikeya",
+    "respalda": "las virutas y las armas"
+   },
+   {
+    "obra": "Harivamsha (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/61937/pg61937.txt",
+    "cita": "she created Savarnā out of her own shadow",
+    "respalda": "la sombra igual a ella"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "fce6d1aa37ea3287"
+ },
+ "cap:krishna|base": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "We, father, are neither cultivators of the soil, nor merchants",
+    "respalda": "Krishna explica que son pastores"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "Upon the summit of Govaradhana Krishna stood and said \"I am the mountain\"",
+    "respalda": "Krishna en la cima dice ser la montaña"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "immediately upheld the mountain Govardhana with one hand as if in sport",
+    "respalda": "levanta el monte con una mano"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "hold it up as a large umbrella",
+    "respalda": "como un paraguas"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "For seven days and nights did the vast clouds, despatched by Indra, pour down showers",
+    "respalda": "siete días y siete noches"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "restored the great mountain Govardhana to its original site",
+    "respalda": "vuelve a ponerlo"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "presenting to it curds and milk",
+    "respalda": "ofrenda de leche y cuajada"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "they circumambulated the cows and the bulls",
+    "respalda": "caminan alrededor de los animales"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "Some covered their calves with flanks",
+    "respalda": "las vacas tapan a los terneros"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "Trembling in the wind, the calves cast",
+    "respalda": "los terneros tiemblan"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "ordered the clouds to cease",
+    "respalda": "Indra hace cesar las nubes"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "527d1797fa67477b"
+ },
+ "ficha:krishna": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "We, father, are neither cultivators of the soil, nor merchants",
+    "respalda": "Krishna explica que son pastores"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "Upon the summit of Govaradhana Krishna stood and said \"I am the mountain\"",
+    "respalda": "Krishna en la cima dice ser la montaña"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "immediately upheld the mountain Govardhana with one hand as if in sport",
+    "respalda": "levanta el monte con una mano"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "hold it up as a large umbrella",
+    "respalda": "como un paraguas"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "For seven days and nights did the vast clouds, despatched by Indra, pour down showers",
+    "respalda": "siete días y siete noches"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "restored the great mountain Govardhana to its original site",
+    "respalda": "vuelve a ponerlo"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "They made themselves crests of the peacocks' plumes and garlands of forest flowers and musical instruments of reeds",
+    "respalda": "pluma de pavo real, guirnaldas y flauta"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "and danced upon it victoriously",
+    "respalda": "baila sobre la serpiente"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "Thus the two protectors of the universe were keepers of cattle",
+    "respalda": "se crió entre pastores"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "When Yasoda could not prevent the two boys",
+    "respalda": "Yashoda lo cría"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "kept Vasudeva and Devaki in secret confinement",
+    "respalda": "el rey que lo perseguía; Devaki es la madre de nacimiento"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "428b36a8d0140f75"
+ },
+ "cap:krishna|noche_nacimiento": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "eighth child of this damsel, whom thou art carrying in the car, along with her husband, shall destroy thy life",
+    "respalda": "el anuncio a Kansa"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "kept Vasudeva and Devaki in secret confinement",
+    "respalda": "la pareja bajo guardia"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "the strong wind were pacified and the river flowed silently",
+    "respalda": "vientos en calma, ríos en silencio"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "At midnight, when the supporter of all was about to be born, the clouds began to emit low sounds and pour down rain of flowers",
+    "respalda": "medianoche y lluvia de flores"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "the Gandharvas began to sing",
+    "respalda": "música en el cielo"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "having four arms and the mystic mark",
+    "respalda": "cuatro brazos"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "Be pleased to withhold this thy celestial form",
+    "respalda": "le piden ocultar la forma divina"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "The guards and gate-keepers of Mathura were all charmed by Yoganidrā",
+    "respalda": "guardias dormidos"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "It was raining heavily at that time and the many-headed serpent Sesha followed Vasudeva spreading his hoods above their heads",
+    "respalda": "Shesha como techo"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "deep as it was and dangerous with numerous whirlpools, the waters were silent and rose not above his knee",
+    "respalda": "el Yamuna no pasa de las rodillas"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "placing his son in her place by the side of the mother",
+    "respalda": "cambia a los bebés en casa de Yashoda"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "expanded into a gigantic figure, having eight arms",
+    "respalda": "la niña se vuelve diosa de ocho brazos"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "He is born who shall destroy thee",
+    "respalda": "el aviso"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "3b4315aca8162aea"
+ },
+ "cap:krishna|kaliya": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "the huge trees on the banks were withered",
+    "respalda": "árboles secos"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "the thirsty cows and cow-herds cannot satisfy their thirst",
+    "respalda": "sin agua para las vacas"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "bound his clothes tightly about him",
+    "respalda": "se ajusta la ropa"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "Krishna and Yasoda almost in a swoon",
+    "respalda": "Yashoda casi se desmaya"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "Being thus reminded of his real character by Rāma, Krishna smiled gently and immediately freed himself",
+    "respalda": "Balarama le recuerda quién es y se suelta"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "bent it down and set his foot upon the hitherto-unbended hood; and danced upon it",
+    "respalda": "baila sobre la cabeza"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "have compassion upon this poor creature",
+    "respalda": "las esposas piden piedad"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "so I am not to blame in this",
+    "respalda": "la serpiente alega su naturaleza"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "go immediately, with your family and followers, to the sea. Garuda, the enemy of the serpents, will not injure thee if he sees the impressions of my feet upon your hood",
+    "respalda": "la manda al mar; Garuda no la tocará"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "c357159cfed94d74"
+ },
+ "cap:krishna|carreta_arboles": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "he cried for the breast and kicking up his feet he overturned the vehicle and all the pots and pans were upset and broken",
+    "respalda": "vuelca la carreta pataleando"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "said some of the boys who saw the circumstance",
+    "respalda": "los chicos lo cuentan"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "Nanda at once took up the boy",
+    "respalda": "Nanda lo alza"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "or amongst the calves, where they amused themselves by pulling their tails",
+    "respalda": "tira de la cola a los terneros"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "Fastening a cord round his waist",
+    "respalda": "lo ata con la soga"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "get away from here, if you can",
+    "respalda": "el reto de Yashoda"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "pulled the mortar after him to the space between the two Arjuna trees that grew near together",
+    "respalda": "arrastra el mortero entre dos árboles arjuna"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "Krishna is called Dāmodara from the binding of dama (rope) round his udara (belly)",
+    "respalda": "Damodara"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "Let us go away from here without any delay and go to Vrindavana",
+    "respalda": "la mudanza a Vrindavana"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "laughing and shewing his white teeth",
+    "respalda": "riéndose y mostrando los dientes"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "61ade5cae478b800"
+ },
+ "cap:krishna|reliquia_flauta": {
+  "estado": "parcial",
+  "citas": [
+   {
+    "obra": "P. Sinha, A Study of the Bhagavata Purana",
+    "url": "https://www.gutenberg.org/cache/epub/39442/pg39442.txt",
+    "cita": "filling the holes of the flute with nectar",
+    "respalda": "tapa los agujeros y toca"
+   },
+   {
+    "obra": "P. Sinha, A Study of the Bhagavata Purana",
+    "url": "https://www.gutenberg.org/cache/epub/39442/pg39442.txt",
+    "cita": "What did that bamboo piece of a flute do",
+    "respalda": "flauta de caña"
+   },
+   {
+    "obra": "P. Sinha, A Study of the Bhagavata Purana",
+    "url": "https://www.gutenberg.org/cache/epub/39442/pg39442.txt",
+    "cita": "the peacock madly dances to the tune of the flute",
+    "respalda": "los pavos reales bailan"
+   },
+   {
+    "obra": "P. Sinha, A Study of the Bhagavata Purana",
+    "url": "https://www.gutenberg.org/cache/epub/39442/pg39442.txt",
+    "cita": "the cows drink that music with ears erect. And even the calves stand with their mothers' milk in their mouths",
+    "respalda": "vacas con orejas paradas; terneros con la leche en la boca"
+   },
+   {
+    "obra": "P. Sinha, A Study of the Bhagavata Purana",
+    "url": "https://www.gutenberg.org/cache/epub/39442/pg39442.txt",
+    "cita": "with eyes closed they silently hear",
+    "respalda": "los pájaros cierran los ojos"
+   },
+   {
+    "obra": "P. Sinha, A Study of the Bhagavata Purana",
+    "url": "https://www.gutenberg.org/cache/epub/39442/pg39442.txt",
+    "cita": "they stop their course to embrace the feet of Krishna",
+    "respalda": "el río se detiene"
+   },
+   {
+    "obra": "P. Sinha, A Study of the Bhagavata Purana",
+    "url": "https://www.gutenberg.org/cache/epub/39442/pg39442.txt",
+    "cita": "The clouds give shadow and they shed dewy flowers on Krishna",
+    "respalda": "la nube da sombra"
+   },
+   {
+    "obra": "The Prem Sagur (trad. Hollings)",
+    "url": "https://www.gutenberg.org/cache/epub/74050/pg74050.txt",
+    "cita": "makes his eye-brow, feet and cheek keep time",
+    "respalda": "mueve las cejas al tocar"
+   }
+  ],
+  "sin_confirmar": [
+   "Apoya la mejilla (izquierda) sobre el brazo para tocar",
+   "Los árboles bajan o inclinan las ramas cargadas de flores y frutas y les corre savia dulce (también es la respuesta de la pregunta)",
+   "La nube truena despacito para acompañar; garzas y cisnes en concreto; toros y ciervos que dejan de masticar, quietos como dibujos",
+   "La comparación con Orfeo (va en el porqué como lectura, sin cita)"
+  ],
+  "huella": "6aeeeb16df6ce7fc"
+ },
+ "cap:rama|base": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Ramayana de Valmiki (trad. R. Griffith)",
+    "url": "https://www.gutenberg.org/cache/epub/24869/pg24869.txt",
+    "cita": "Five thousand youths in number, all Of manly strength and stature tall, The ponderous eight-wheeled chest that held The heavenly bow, with toil propelled",
+    "respalda": "cofre de hierro de ocho ruedas empujado por una multitud"
+   },
+   {
+    "obra": "Ramayana de Valmiki (trad. R. Griffith)",
+    "url": "https://www.gutenberg.org/cache/epub/24869/pg24869.txt",
+    "cita": "To him I give, as I have sworn",
+    "respalda": "la promesa de Janaka"
+   },
+   {
+    "obra": "Ramayana de Valmiki (trad. R. Griffith)",
+    "url": "https://www.gutenberg.org/cache/epub/24869/pg24869.txt",
+    "cita": "God, spirit, minstrel of the skies",
+    "respalda": "dioses, espíritus y cantores del cielo fracasaron"
+   },
+   {
+    "obra": "Ramayana de Valmiki (trad. R. Griffith)",
+    "url": "https://www.gutenberg.org/cache/epub/24869/pg24869.txt",
+    "cita": "The weapon by the middle raised",
+    "respalda": "lo toma por el medio"
+   },
+   {
+    "obra": "Ramayana de Valmiki (trad. R. Griffith)",
+    "url": "https://www.gutenberg.org/cache/epub/24869/pg24869.txt",
+    "cita": "Till burst the mighty bow in two",
+    "respalda": "el arco se parte"
+   },
+   {
+    "obra": "Ramayana de Valmiki (trad. R. Griffith)",
+    "url": "https://www.gutenberg.org/cache/epub/24869/pg24869.txt",
+    "cita": "As snapped the bow, an awful clang, Loud as the shriek of tempests, rang",
+    "respalda": "el estruendo"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "Vishwamitra informed Rama and Lakshmana that he and the other sages purposed to attend a great sacrifice which was to be offered up by Janaka, Rajah of Mithila",
+    "respalda": "llega con Lakshmana y un sabio"
+   },
+   {
+    "obra": "Ramayana de Valmiki (trad. R. Griffith)",
+    "url": "https://www.gutenberg.org/cache/epub/24869/pg24869.txt",
+    "cita": "Then, senseless at the fearful sound, The people fell upon the ground",
+    "respalda": "la gente cae desmayada"
+   },
+   {
+    "obra": "Ramayana de Valmiki (trad. R. Griffith)",
+    "url": "https://www.gutenberg.org/cache/epub/24869/pg24869.txt",
+    "cita": "With charges, to Ayodhyá sent His ministers",
+    "respalda": "mensajeros a Ayodhya"
+   },
+   {
+    "obra": "Ramayana de Valmiki (trad. R. Griffith)",
+    "url": "https://www.gutenberg.org/cache/epub/24869/pg24869.txt",
+    "cita": "Then Ráma at his word unclosed The chest",
+    "respalda": "Rama abre el cofre"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "1dc3ef264f9dc322"
+ },
+ "cap:rama|ciervo_dorado": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Ramayana de Valmiki (trad. R. Griffith)",
+    "url": "https://www.gutenberg.org/cache/epub/24869/pg24869.txt",
+    "cita": "A sapphire tipped each horn with light",
+    "respalda": "cuernos de zafiro"
+   },
+   {
+    "obra": "Ramayana de Valmiki (trad. R. Griffith)",
+    "url": "https://www.gutenberg.org/cache/epub/24869/pg24869.txt",
+    "cita": "His coat with drops of silver bright",
+    "respalda": "manchas de plata"
+   },
+   {
+    "obra": "Ramayana de Valmiki (trad. R. Griffith)",
+    "url": "https://www.gutenberg.org/cache/epub/24869/pg24869.txt",
+    "cita": "The fiend Márícha’s self may be",
+    "respalda": "Lakshmana desconfía"
+   },
+   {
+    "obra": "Ramayana de Valmiki (trad. R. Griffith)",
+    "url": "https://www.gutenberg.org/cache/epub/24869/pg24869.txt",
+    "cita": "He borrowed was like Ráma’s own",
+    "respalda": "imita la voz de Rama"
+   },
+   {
+    "obra": "Ramayana de Valmiki (trad. R. Griffith)",
+    "url": "https://www.gutenberg.org/cache/epub/24869/pg24869.txt",
+    "cita": "A mendicant in guise he came",
+    "respalda": "Ravana disfrazado de ermitaño"
+   },
+   {
+    "obra": "Ramayana de Valmiki (trad. R. Griffith)",
+    "url": "https://www.gutenberg.org/cache/epub/24869/pg24869.txt",
+    "cita": "Me wouldst thou vainly woo and press? A jackal woo a lioness",
+    "respalda": "Sita le responde: un chacal cortejando a una leona"
+   },
+   {
+    "obra": "Ramayana de Valmiki (trad. R. Griffith)",
+    "url": "https://www.gutenberg.org/cache/epub/24869/pg24869.txt",
+    "cita": "Stood monstrous in his giant size",
+    "respalda": "forma gigante"
+   },
+   {
+    "obra": "Ramayana de Valmiki (trad. R. Griffith)",
+    "url": "https://www.gutenberg.org/cache/epub/24869/pg24869.txt",
+    "cita": "The vulture king supreme in air",
+    "respalda": "Jatayu"
+   },
+   {
+    "obra": "Ramayana de Valmiki (trad. R. Griffith)",
+    "url": "https://www.gutenberg.org/cache/epub/24869/pg24869.txt",
+    "cita": "To earth each gleaming ornament",
+    "respalda": "deja caer las joyas"
+   },
+   {
+    "obra": "Ramayana de Valmiki (trad. R. Griffith)",
+    "url": "https://www.gutenberg.org/cache/epub/24869/pg24869.txt",
+    "cita": "Raised its high top five monkeys stood",
+    "respalda": "los monos las ven"
+   },
+   {
+    "obra": "Ramayana de Valmiki (trad. R. Griffith)",
+    "url": "https://www.gutenberg.org/cache/epub/24869/pg24869.txt",
+    "cita": "But still keep true the words he spake",
+    "respalda": "cumplir la palabra del padre"
+   },
+   {
+    "obra": "Ramayana de Valmiki (trad. R. Griffith)",
+    "url": "https://www.gutenberg.org/cache/epub/24869/pg24869.txt",
+    "cita": "In semblance of a golden deer Adorned with silver spots appear",
+    "respalda": "el aliado se transforma en ciervo dorado"
+   },
+   {
+    "obra": "Ramayana de Valmiki (trad. R. Griffith)",
+    "url": "https://www.gutenberg.org/cache/epub/24869/pg24869.txt",
+    "cita": "For twice seven years of exile wear The coat of bark and matted hair",
+    "respalda": "el exilio"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "5863f7d97ec895b3"
+ },
+ "ficha:rama": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Ramayana de Valmiki (trad. R. Griffith)",
+    "url": "https://www.gutenberg.org/cache/epub/24869/pg24869.txt",
+    "cita": "Five thousand youths in number, all Of manly strength and stature tall, The ponderous eight-wheeled chest that held The heavenly bow, with toil propelled",
+    "respalda": "cofre de hierro de ocho ruedas empujado por una multitud"
+   },
+   {
+    "obra": "Ramayana de Valmiki (trad. R. Griffith)",
+    "url": "https://www.gutenberg.org/cache/epub/24869/pg24869.txt",
+    "cita": "To him I give, as I have sworn",
+    "respalda": "la promesa de Janaka"
+   },
+   {
+    "obra": "Ramayana de Valmiki (trad. R. Griffith)",
+    "url": "https://www.gutenberg.org/cache/epub/24869/pg24869.txt",
+    "cita": "God, spirit, minstrel of the skies",
+    "respalda": "dioses, espíritus y cantores del cielo fracasaron"
+   },
+   {
+    "obra": "Ramayana de Valmiki (trad. R. Griffith)",
+    "url": "https://www.gutenberg.org/cache/epub/24869/pg24869.txt",
+    "cita": "The weapon by the middle raised",
+    "respalda": "lo toma por el medio"
+   },
+   {
+    "obra": "Ramayana de Valmiki (trad. R. Griffith)",
+    "url": "https://www.gutenberg.org/cache/epub/24869/pg24869.txt",
+    "cita": "Till burst the mighty bow in two",
+    "respalda": "el arco se parte"
+   },
+   {
+    "obra": "Ramayana de Valmiki (trad. R. Griffith)",
+    "url": "https://www.gutenberg.org/cache/epub/24869/pg24869.txt",
+    "cita": "As snapped the bow, an awful clang, Loud as the shriek of tempests, rang",
+    "respalda": "el estruendo"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "Vishwamitra informed Rama and Lakshmana that he and the other sages purposed to attend a great sacrifice which was to be offered up by Janaka, Rajah of Mithila",
+    "respalda": "llega con Lakshmana y un sabio"
+   },
+   {
+    "obra": "Ramayana de Valmiki (trad. R. Griffith)",
+    "url": "https://www.gutenberg.org/cache/epub/24869/pg24869.txt",
+    "cita": "But still keep true the words he spake",
+    "respalda": "deja el reino para cumplir la palabra del padre"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "constructed a causeway of rocky islands between the mainland and Lanka (Ceylon)",
+    "respalda": "cruza el mar por un camino de piedra"
+   },
+   {
+    "obra": "Ramayana de Valmiki (trad. R. Griffith)",
+    "url": "https://www.gutenberg.org/cache/epub/24869/pg24869.txt",
+    "cita": "The fiend Márícha’s self may be",
+    "respalda": "Lakshmana en el bosque"
+   },
+   {
+    "obra": "Ramayana de Valmiki (trad. R. Griffith)",
+    "url": "https://www.gutenberg.org/cache/epub/24869/pg24869.txt",
+    "cita": "For twice seven years of exile wear The coat of bark and matted hair",
+    "respalda": "ropa de corteza del exilio"
+   },
+   {
+    "obra": "Ramayana de Valmiki (trad. R. Griffith)",
+    "url": "https://www.gutenberg.org/cache/epub/24869/pg24869.txt",
+    "cita": "A pair of quivers too, that bore Of arrows an exhaustless store",
+    "respalda": "carcaj con flechas"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "52f561ed3ce8e8d3"
+ },
+ "cap:rama|puente": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "and restore Sita to her rightful lord",
+    "respalda": "Vibhishana aconseja devolver a Sita"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "Bibhishana was thus banished",
+    "respalda": "expulsado"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "Rama performed sacrifices to propitiate the God of Ocean",
+    "respalda": "ofrendas al océano"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "he seized his bow and shot Celestial weapons",
+    "respalda": "dispara sus armas"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "threatened to dry up the waters",
+    "respalda": "amenaza secar el mar"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "attended by shining water snakes",
+    "respalda": "rey del océano con serpientes"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "he must remain unfordable",
+    "respalda": "no puede volverse vadeable"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "Nala, son of Vishwakarma, the divine artisan",
+    "respalda": "Nala"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "constructed a causeway of rocky islands between the mainland and Lanka (Ceylon), and to this day it is called “Rama's Bridge”",
+    "respalda": "la calzada y el puente de Rama"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "In five days the strait was spanned",
+    "respalda": "cinco días"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "38da60c7ef004139"
+ },
+ "cap:rama|reliquia_anillo": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Ramayana de Valmiki (trad. R. Griffith)",
+    "url": "https://www.gutenberg.org/cache/epub/24869/pg24869.txt",
+    "cita": "He gave the ring that bore his name, A token for the captive dame",
+    "respalda": "el anillo con su nombre"
+   },
+   {
+    "obra": "Ramayana de Valmiki (trad. R. Griffith)",
+    "url": "https://www.gutenberg.org/cache/epub/24869/pg24869.txt",
+    "cita": "“This ring,” he said, “my wife will see, Nor fear an envoy sent by me",
+    "respalda": "que no tema al mensajero"
+   },
+   {
+    "obra": "Ramayana de Valmiki (trad. R. Griffith)",
+    "url": "https://www.gutenberg.org/cache/epub/24869/pg24869.txt",
+    "cita": "’Tis Rávaṇ, ’tis the fiend, who tries To mock me with a new disguise",
+    "respalda": "Sita cree que es Ravana disfrazado"
+   },
+   {
+    "obra": "Ramayana de Valmiki (trad. R. Griffith)",
+    "url": "https://www.gutenberg.org/cache/epub/24869/pg24869.txt",
+    "cita": "She seemed to touch the hand that sent The dearly valued ornament",
+    "respalda": "como tocar la mano"
+   },
+   {
+    "obra": "Ramayana de Valmiki (trad. R. Griffith)",
+    "url": "https://www.gutenberg.org/cache/epub/24869/pg24869.txt",
+    "cita": "Wise, brave, and faithful messenger",
+    "respalda": "lo llama sabio, valiente y fiel"
+   },
+   {
+    "obra": "Ramayana de Valmiki (trad. R. Griffith)",
+    "url": "https://www.gutenberg.org/cache/epub/24869/pg24869.txt",
+    "cita": "She took a gem that sparkled there A token which her husband’s eyes With eager love would recognize",
+    "respalda": "le da una joya"
+   },
+   {
+    "obra": "Ramayana de Valmiki (trad. R. Griffith)",
+    "url": "https://www.gutenberg.org/cache/epub/24869/pg24869.txt",
+    "cita": "Remember Chitrakúṭa’s peak",
+    "respalda": "el recuerdo compartido"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "fbfb719d76001216"
+ },
+ "cap:hanuman|base": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "Hanuman, son of Vayu, the wind god",
+    "respalda": "hijo del viento, consejero del rey mono"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "he stood upon a mountain top and leapt seaward",
+    "respalda": "salta desde una montaña, agigantado"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "Surasa, mother of the Nagas",
+    "respalda": "Surasa"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "Hanuman shrank to the size of a man's thumb",
+    "respalda": "se achica como un pulgar"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "showed her the ring of Rama",
+    "respalda": "le muestra el anillo"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "Sinhika, who clutched the shadow of Hanuman",
+    "respalda": "el monstruo que atrapa la sombra"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "He assumed the form of a cat",
+    "respalda": "forma de gato"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "offered to carry her away",
+    "respalda": "ofrece llevársela"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "She took from her hair a bright jewel",
+    "respalda": "la joya"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "mountain summit Sampati, the brother of Jatayus",
+    "respalda": "Sampati, el buitre"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "555d8e2d60692d5d"
+ },
+ "ficha:hanuman": {
+  "estado": "parcial",
+  "citas": [
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "Hanuman, son of Vayu, the wind god",
+    "respalda": "hijo del viento, consejero del rey mono"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "he stood upon a mountain top and leapt seaward",
+    "respalda": "salta desde una montaña, agigantado"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "Surasa, mother of the Nagas",
+    "respalda": "Surasa"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "Hanuman shrank to the size of a man's thumb",
+    "respalda": "se achica como un pulgar"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "showed her the ring of Rama",
+    "respalda": "le muestra el anillo"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "He searched for them in vain; then he tore up the mountain",
+    "respalda": "llevó la montaña"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "Sushena, the ape physician, bade Hanuman to hasten to a certain Himalayan mountain",
+    "respalda": "para curar a los heridos"
+   },
+   {
+    "obra": "Ramayana de Valmiki (trad. R. Griffith)",
+    "url": "https://www.gutenberg.org/cache/epub/24869/pg24869.txt",
+    "cita": "Thou sprangest up in haste to seize What seemed the fruitage of the trees",
+    "respalda": "de chico saltó por el sol creyéndolo fruta"
+   }
+  ],
+  "sin_confirmar": [
+   "El don \"Maza\": ninguna obra abierta se la atribuye a Hanuman"
+  ],
+  "huella": "bb31513a41347225"
+ },
+ "cap:hanuman|salto_al_sol": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Ramayana de Valmiki (trad. R. Griffith)",
+    "url": "https://www.gutenberg.org/cache/epub/24869/pg24869.txt",
+    "cita": "Why still, and silent, and apart",
+    "respalda": "callado y apartado"
+   },
+   {
+    "obra": "Ramayana de Valmiki (trad. R. Griffith)",
+    "url": "https://www.gutenberg.org/cache/epub/24869/pg24869.txt",
+    "cita": "Anjaná was the name she bore",
+    "respalda": "Anjana"
+   },
+   {
+    "obra": "Ramayana de Valmiki (trad. R. Griffith)",
+    "url": "https://www.gutenberg.org/cache/epub/24869/pg24869.txt",
+    "cita": "So strong and brave and wise shall be The glorious child I give to thee",
+    "respalda": "la promesa del viento"
+   },
+   {
+    "obra": "Ramayana de Valmiki (trad. R. Griffith)",
+    "url": "https://www.gutenberg.org/cache/epub/24869/pg24869.txt",
+    "cita": "Thou sprangest up in haste to seize What seemed the fruitage of the trees",
+    "respalda": "confunde el sol con una fruta"
+   },
+   {
+    "obra": "Ramayana de Valmiki (trad. R. Griffith)",
+    "url": "https://www.gutenberg.org/cache/epub/24869/pg24869.txt",
+    "cita": "A red bolt winged with wrath and flame",
+    "respalda": "el rayo de Indra"
+   },
+   {
+    "obra": "Ramayana de Valmiki (trad. R. Griffith)",
+    "url": "https://www.gutenberg.org/cache/epub/24869/pg24869.txt",
+    "cita": "The breath of all the worlds was stilled",
+    "respalda": "el viento deja de soplar"
+   },
+   {
+    "obra": "Ramayana de Valmiki (trad. R. Griffith)",
+    "url": "https://www.gutenberg.org/cache/epub/24869/pg24869.txt",
+    "cita": "That in the brunt of battle none Should slay with steel the Wind-God’s son",
+    "respalda": "don de Brahma contra armas de hierro"
+   },
+   {
+    "obra": "Ramayana de Valmiki (trad. R. Griffith)",
+    "url": "https://www.gutenberg.org/cache/epub/24869/pg24869.txt",
+    "cita": "Hurls from the heaven should injure thee",
+    "respalda": "juramento de Indra"
+   },
+   {
+    "obra": "Ramayana de Valmiki (trad. R. Griffith)",
+    "url": "https://www.gutenberg.org/cache/epub/24869/pg24869.txt",
+    "cita": "And stood before their joyous eyes Dilated in gigantic size",
+    "respalda": "se agranda"
+   },
+   {
+    "obra": "Ramayana de Valmiki (trad. R. Griffith)",
+    "url": "https://www.gutenberg.org/cache/epub/24869/pg24869.txt",
+    "cita": "Jámbaván bold and strong and tall",
+    "respalda": "Jambavan"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "d5b4746f25a16cf9"
+ },
+ "cap:hanuman|montana": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "Rendering himself invisible, he rose high in the air and showered arrows",
+    "respalda": "Indrajit invisible cubre de flechas"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "Hanuman and Bibhishana surveyed the battlefield with torches",
+    "respalda": "recorren el campo con antorchas"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "Sushena, the ape physician, bade Hanuman to hasten to a certain Himalayan mountain",
+    "respalda": "Sushena lo manda al Himalaya"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "He searched for them in vain; then he tore up the mountain",
+    "respalda": "no encuentra las plantas y arranca la montaña"
+   },
+   {
+    "obra": "Ramayana de Valmiki (trad. R. Griffith)",
+    "url": "https://www.gutenberg.org/cache/epub/24869/pg24869.txt",
+    "cita": "They hid them from his eager eyes",
+    "respalda": "las hierbas se escondieron de él"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "Hanuman returned with the mountain and restored it to its place",
+    "respalda": "la devuelve"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "he pounded them and made a paste which he placed under the nostrils",
+    "respalda": "la pasta del segundo viaje"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "f55040b9228af644"
+ },
+ "cap:ganesha|base": {
+  "estado": "parcial",
+  "citas": [
+   {
+    "obra": "W. Crooke, Popular Religion and Folk-Lore of Northern India, t. 1",
+    "url": "https://www.gutenberg.org/cache/epub/43681/pg43681.txt",
+    "cita": "Pârvatî is said to have formed him from the scurf of her body",
+    "respalda": "Parvati lo forma de su cuerpo"
+   },
+   {
+    "obra": "W. Crooke, Popular Religion and Folk-Lore of Northern India, t. 2",
+    "url": "https://www.gutenberg.org/cache/epub/43682/pg43682.txt",
+    "cita": "she put Ganesa to guard the door while she was bathing, and when he refused to allow Siva to enter, the angry god cut off his head, which was afterwards replaced by that of the elephant",
+    "respalda": "puerta, baño, Shiva le corta la cabeza, cabeza de elefante"
+   },
+   {
+    "obra": "W. Crooke, Popular Religion and Folk-Lore of Northern India, t. 1",
+    "url": "https://www.gutenberg.org/cache/epub/43681/pg43681.txt",
+    "cita": "and the head of an elephant with a single tusk",
+    "respalda": "un solo colmillo"
+   },
+   {
+    "obra": "W. Crooke, Popular Religion and Folk-Lore of Northern India, t. 2",
+    "url": "https://www.gutenberg.org/cache/epub/43682/pg43682.txt",
+    "cita": "propitiated at the commencement of any important enterprise",
+    "respalda": "se lo saluda antes de empezar"
+   }
+  ],
+  "sin_confirmar": [
+   "La escena de Shiva Purana que no se pudo abrir: que lo vistió y bendijo, las amigas de Parvati, el bastón, las dos embajadas de los ayudantes, los dioses armados",
+   "La furia de Parvati y las fuerzas que creó, el pedido de puesto de honor, que Shiva mandara ir al norte por el primer ser (elefante de un colmillo), el agua sagrada, el pedido de perdón, que quedara jefe de los servidores"
+  ],
+  "huella": "0974cc120e35a536"
+ },
+ "ficha:ganesha": {
+  "estado": "parcial",
+  "citas": [
+   {
+    "obra": "W. Crooke, Popular Religion and Folk-Lore of Northern India, t. 1",
+    "url": "https://www.gutenberg.org/cache/epub/43681/pg43681.txt",
+    "cita": "Pârvatî is said to have formed him from the scurf of her body",
+    "respalda": "Parvati lo forma de su cuerpo"
+   },
+   {
+    "obra": "W. Crooke, Popular Religion and Folk-Lore of Northern India, t. 2",
+    "url": "https://www.gutenberg.org/cache/epub/43682/pg43682.txt",
+    "cita": "she put Ganesa to guard the door while she was bathing, and when he refused to allow Siva to enter, the angry god cut off his head, which was afterwards replaced by that of the elephant",
+    "respalda": "puerta, baño, Shiva le corta la cabeza, cabeza de elefante"
+   },
+   {
+    "obra": "W. Crooke, Popular Religion and Folk-Lore of Northern India, t. 1",
+    "url": "https://www.gutenberg.org/cache/epub/43681/pg43681.txt",
+    "cita": "and the head of an elephant with a single tusk",
+    "respalda": "un solo colmillo"
+   },
+   {
+    "obra": "W. Crooke, Popular Religion and Folk-Lore of Northern India, t. 2",
+    "url": "https://www.gutenberg.org/cache/epub/43682/pg43682.txt",
+    "cita": "propitiated at the commencement of any important enterprise",
+    "respalda": "se lo saluda antes de empezar"
+   },
+   {
+    "obra": "W. Crooke, Popular Religion and Folk-Lore of Northern India, t. 2",
+    "url": "https://www.gutenberg.org/cache/epub/43682/pg43682.txt",
+    "cita": "Ganesa is accompanied by his rat",
+    "respalda": "el ratón"
+   },
+   {
+    "obra": "Mahabharata, libros 1-3 (trad. K. M. Ganguli)",
+    "url": "https://www.gutenberg.org/cache/epub/15474/pg15474.txt",
+    "cita": "Let Ganesa be thought of, O Muni, for the purpose of writing the poem",
+    "respalda": "escribió el Mahabharata al dictado"
+   },
+   {
+    "obra": "Mahabharata, libros 1-3 (trad. K. M. Ganguli)",
+    "url": "https://www.gutenberg.org/cache/epub/15474/pg15474.txt",
+    "cita": "provided my pen do not for a moment cease writing",
+    "respalda": "sin detener la pluma"
+   },
+   {
+    "obra": "W. Crooke, Popular Religion and Folk-Lore of Northern India, t. 2",
+    "url": "https://www.gutenberg.org/cache/epub/43682/pg43682.txt",
+    "cita": "the god of wisdom, the remover of obstacles",
+    "respalda": "aparta obstáculos"
+   }
+  ],
+  "sin_confirmar": [
+   "Que Parvati lo vistiera y bendijera, la furia de Parvati, la orden de ir al norte y que Shiva lo pusiera al frente de su gente",
+   "El don \"Bastón\"",
+   "Que ganara una vuelta al mundo sin salir de su casa (pista)"
+  ],
+  "huella": "b5a25466f437db43"
+ },
+ "cap:ganesha|primero": {
+  "estado": "parcial",
+  "citas": [
+   {
+    "obra": "W. Crooke, Popular Religion and Folk-Lore of Northern India, t. 2",
+    "url": "https://www.gutenberg.org/cache/epub/43682/pg43682.txt",
+    "cita": "propitiated at the commencement of any important enterprise",
+    "respalda": "se lo honra antes de empezar"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "At the beginning of books he is invoked by poets",
+    "respalda": "antes de un libro"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "before a journey is begun or any business is undertaken",
+    "respalda": "antes de un viaje"
+   },
+   {
+    "obra": "W. Crooke, Popular Religion and Folk-Lore of Northern India, t. 2",
+    "url": "https://www.gutenberg.org/cache/epub/43682/pg43682.txt",
+    "cita": "the god of wisdom, the remover of obstacles",
+    "respalda": "quita obstáculos"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "He is the general of Shiva",
+    "respalda": "jefe de la hueste de Shiva"
+   }
+  ],
+  "sin_confirmar": [
+   "La escena entera de la fiesta tras revivir (Shiva Purana no abierto): abrazos, ropa y joyas, polvo rojo, mano de Shiva, disculpa",
+   "Que Shiva, Vishnu y Brahma declararan que debe ser honrado antes que todos y que sin él el culto no da fruto",
+   "La fiesta del cuarto día de la quincena oscura de Bhadra, sus ofrendas y quiénes pueden celebrarla; tambores y flores"
+  ],
+  "huella": "193caf9fdb80a562"
+ },
+ "cap:ganesha|vuelta_al_mundo": {
+  "estado": "parcial",
+  "citas": [
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "Another son of Shiva and Parvati is Kartikeya, the Celestial general and slayer of demons",
+    "respalda": "Karttikeya es su hermano guerrero"
+   },
+   {
+    "obra": "Mahabharata, libros 1-3 (trad. K. M. Ganguli)",
+    "url": "https://www.gutenberg.org/cache/epub/15474/pg15474.txt",
+    "cita": "And the child had six faces",
+    "respalda": "Karttikeya (Skanda) tiene seis caras"
+   }
+  ],
+  "sin_confirmar": [
+   "Toda la prueba de la vuelta al mundo (Shiva Purana no abierto): la condición, las siete vueltas a los padres, el argumento de los Vedas y la aprobación"
+  ],
+  "huella": "1b9a7b260cb59d0b"
+ },
+ "cap:ganesha|escriba": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Mahabharata, libros 1-3 (trad. K. M. Ganguli)",
+    "url": "https://www.gutenberg.org/cache/epub/15474/pg15474.txt",
+    "cita": "Let Ganesa be thought of, O Muni, for the purpose of writing the poem",
+    "respalda": "Brahma aconseja pensar en Ganesha"
+   },
+   {
+    "obra": "Mahabharata, libros 1-3 (trad. K. M. Ganguli)",
+    "url": "https://www.gutenberg.org/cache/epub/15474/pg15474.txt",
+    "cita": "was no sooner thought of, than he repaired",
+    "respalda": "aparece apenas lo recuerda"
+   },
+   {
+    "obra": "Mahabharata, libros 1-3 (trad. K. M. Ganguli)",
+    "url": "https://www.gutenberg.org/cache/epub/15474/pg15474.txt",
+    "cita": "provided my pen do not for a moment cease writing",
+    "respalda": "su condición"
+   },
+   {
+    "obra": "Mahabharata, libros 1-3 (trad. K. M. Ganguli)",
+    "url": "https://www.gutenberg.org/cache/epub/15474/pg15474.txt",
+    "cita": "Wherever there be anything thou dost not comprehend, cease to continue writing",
+    "respalda": "la condición de Vyasa"
+   },
+   {
+    "obra": "Mahabharata, libros 1-3 (trad. K. M. Ganguli)",
+    "url": "https://www.gutenberg.org/cache/epub/15474/pg15474.txt",
+    "cita": "by repeating the word Om! proceeded to write",
+    "respalda": "Om"
+   },
+   {
+    "obra": "Mahabharata, libros 1-3 (trad. K. M. Ganguli)",
+    "url": "https://www.gutenberg.org/cache/epub/15474/pg15474.txt",
+    "cita": "he knit the knots of composition exceeding close",
+    "respalda": "los nudos"
+   },
+   {
+    "obra": "Mahabharata, libros 1-3 (trad. K. M. Ganguli)",
+    "url": "https://www.gutenberg.org/cache/epub/15474/pg15474.txt",
+    "cita": "Even the omniscient Ganesa took a moment to consider",
+    "respalda": "se toma un instante"
+   },
+   {
+    "obra": "Mahabharata, libros 1-3 (trad. K. M. Ganguli)",
+    "url": "https://www.gutenberg.org/cache/epub/15474/pg15474.txt",
+    "cita": "no one is able, to this day, to penetrate",
+    "respalda": "versos difíciles hasta hoy"
+   },
+   {
+    "obra": "A. Macdonell, A History of Sanskrit Literature",
+    "url": "https://www.gutenberg.org/cache/epub/41563/pg41563.txt",
+    "cita": "is by far the longest poem known to literary history",
+    "respalda": "uno de los poemas más largos"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "59ec6c9dd948675a"
+ },
+ "cap:lakshmi|base": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "Durvasa—was ranging this Earth",
+    "respalda": "Durvasa"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "placed it over the head of Airavata",
+    "respalda": "Indra pone la guirnalda en su elefante"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "smelt the perfume with his trunk (raised),—and then cast the same away to the earth",
+    "respalda": "el elefante la huele y la tira"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "thou dost not regard this wreath, which is the abode of Auspiciousness",
+    "respalda": "la guirnalda es la morada de la fortuna"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "sacrifices and medicinal herbs grew feebler",
+    "respalda": "plantas y sacrificios pierden poder"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "then from the water arose the exalted Sri, endowed with excellent grace,—seated on a blown lotus, and carrying also a lotus in her hand",
+    "respalda": "sale sobre un loto con otro en la mano"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "came with water, for bathing her",
+    "respalda": "los ríos la bañan"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "an elephant of one of the cardinal points, taking water out of the golden vessels, bathed that goddess",
+    "respalda": "un elefante, en singular, la baña con vasijas de oro"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "sought the bosom of Hari, And on being gazed at",
+    "respalda": "elige a Vishnu"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "wreath of unfading lotuses; and Viswakarmā decked her person",
+    "respalda": "guirnalda de lotos y el artesano divino"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "this triple world will I not leave",
+    "respalda": "promete no abandonar el mundo"
+   },
+   {
+    "obra": "W. Crooke, Popular Religion and Folk-Lore of Northern India, t. 2",
+    "url": "https://www.gutenberg.org/cache/epub/43682/pg43682.txt",
+    "cita": "At the Diwâlî, or feast of lamps",
+    "respalda": "su culto en la fiesta de las lámparas"
+   },
+   {
+    "obra": "W. Crooke, Popular Religion and Folk-Lore of Northern India, t. 2",
+    "url": "https://www.gutenberg.org/cache/epub/43682/pg43682.txt",
+    "cita": "capitalists worship their treasure under the name of Lakshmî, the goddess of wealth",
+    "respalda": "se la honra como diosa de la riqueza"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "62abd1d4b5027634"
+ },
+ "ficha:lakshmi": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "Durvasa—was ranging this Earth",
+    "respalda": "Durvasa"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "placed it over the head of Airavata",
+    "respalda": "Indra pone la guirnalda en su elefante"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "smelt the perfume with his trunk (raised),—and then cast the same away to the earth",
+    "respalda": "el elefante la huele y la tira"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "thou dost not regard this wreath, which is the abode of Auspiciousness",
+    "respalda": "la guirnalda es la morada de la fortuna"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "sacrifices and medicinal herbs grew feebler",
+    "respalda": "plantas y sacrificios pierden poder"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "then from the water arose the exalted Sri, endowed with excellent grace,—seated on a blown lotus, and carrying also a lotus in her hand",
+    "respalda": "sale sobre un loto con otro en la mano"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "came with water, for bathing her",
+    "respalda": "los ríos la bañan"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "an elephant of one of the cardinal points, taking water out of the golden vessels, bathed that goddess",
+    "respalda": "un elefante, en singular, la baña con vasijas de oro"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "sought the bosom of Hari, And on being gazed at",
+    "respalda": "elige a Vishnu"
+   },
+   {
+    "obra": "W. Crooke, Popular Religion and Folk-Lore of Northern India, t. 2",
+    "url": "https://www.gutenberg.org/cache/epub/43682/pg43682.txt",
+    "cita": "At the Diwâlî, or feast of lamps",
+    "respalda": "su culto en la fiesta de las lámparas"
+   },
+   {
+    "obra": "W. Crooke, Popular Religion and Folk-Lore of Northern India, t. 2",
+    "url": "https://www.gutenberg.org/cache/epub/43682/pg43682.txt",
+    "cita": "capitalists worship their treasure under the name of Lakshmî, the goddess of wealth",
+    "respalda": "se la honra como diosa de la riqueza"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "usually depicted as a golden lady with four arms, seated on a lotus",
+    "respalda": "cuatro brazos y loto"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "At time of the incarnation of Rāma, she became Sitā",
+    "respalda": "fue Sita"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "1a3954874fff245a"
+ },
+ "cap:lakshmi|siempre_a_su_lado": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "When Hari assumed the form of a dwarf, she took birth as a lotus, and when He descended on earth as Parasurāma, she appeared as the Earth",
+    "respalda": "loto con Vamana; la Tierra con Parashurama"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "At time of the incarnation of Rāma, she became Sitā, and when He was born as Krishna, she became Rukhmini",
+    "respalda": "Sita y Rukmini"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "Thou art the mother of all creatures, as that god of gods—Hari—is their father",
+    "respalda": "madre como él es padre"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "affluence, and intelligence",
+    "respalda": "riqueza e inteligencia en el himno"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "albeit devoid of any good quality",
+    "respalda": "aun sin cualidades"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "never can quarrelsome Alakshmi,[217] dwell in that house where this hymn of Sri is chanted",
+    "respalda": "el himno aleja la pobreza"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "8997bdea807a6ace"
+ },
+ "cap:saraswati|base": {
+  "estado": "parcial",
+  "citas": [
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "The name of the goddess Saraswati signifies “waters”; she was originally the spirit of the Saraswati river",
+    "respalda": "nombre y origen de río"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "Mother of the Vedas”, the goddess of poetry and eloquence",
+    "respalda": "diosa de la palabra"
+   },
+   {
+    "obra": "Mahabharata, libros 8-12 (trad. K. M. Ganguli)",
+    "url": "https://www.gutenberg.org/cache/epub/15476/pg15476.txt",
+    "cita": "Made up of the essence of speech, the goddess Saraswati will enter into thy body",
+    "respalda": "Saraswati entra en el cuerpo"
+   },
+   {
+    "obra": "Mahabharata, libros 8-12 (trad. K. M. Ganguli)",
+    "url": "https://www.gutenberg.org/cache/epub/15476/pg15476.txt",
+    "cita": "commanded me to open my mouth",
+    "respalda": "abre la boca"
+   },
+   {
+    "obra": "Mahabharata, libros 8-12 (trad. K. M. Ganguli)",
+    "url": "https://www.gutenberg.org/cache/epub/15476/pg15476.txt",
+    "cita": "Unable to endure the pain I plunged into a stream",
+    "respalda": "arde y se mete en un arroyo"
+   },
+   {
+    "obra": "Mahabharata, libros 8-12 (trad. K. M. Ganguli)",
+    "url": "https://www.gutenberg.org/cache/epub/15476/pg15476.txt",
+    "cita": "appeared instantly before my eyes, adorned with all the vowels and the consonants",
+    "respalda": "aparece con vocales y consonantes"
+   },
+   {
+    "obra": "Mahabharata, libros 8-12 (trad. K. M. Ganguli)",
+    "url": "https://www.gutenberg.org/cache/epub/15476/pg15476.txt",
+    "cita": "I then taught them to a hundred good disciples",
+    "respalda": "cien alumnos"
+   },
+   {
+    "obra": "Mahabharata, libros 8-12 (trad. K. M. Ganguli)",
+    "url": "https://www.gutenberg.org/cache/epub/15476/pg15476.txt",
+    "cita": "The Gandharva Viswavasu, well-conversant with the Vedanta scriptures",
+    "respalda": "quien pregunta es un gandharva"
+   },
+   {
+    "obra": "Mahabharata, libros 8-12 (trad. K. M. Ganguli)",
+    "url": "https://www.gutenberg.org/cache/epub/15476/pg15476.txt",
+    "cita": "arose in my mind like butter from curds",
+    "respalda": "como manteca de la leche cuajada"
+   }
+  ],
+  "sin_confirmar": [
+   "Que los músicos en particular la invoquen antes de empezar (porqué)"
+  ],
+  "huella": "d4f83087c7f0b930"
+ },
+ "ficha:saraswati": {
+  "estado": "parcial",
+  "citas": [
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "The name of the goddess Saraswati signifies “waters”; she was originally the spirit of the Saraswati river",
+    "respalda": "nombre y origen de río"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "Mother of the Vedas”, the goddess of poetry and eloquence",
+    "respalda": "diosa de la palabra"
+   },
+   {
+    "obra": "Mahabharata, libros 8-12 (trad. K. M. Ganguli)",
+    "url": "https://www.gutenberg.org/cache/epub/15476/pg15476.txt",
+    "cita": "Made up of the essence of speech, the goddess Saraswati will enter into thy body",
+    "respalda": "Saraswati entra en el cuerpo"
+   },
+   {
+    "obra": "Mahabharata, libros 8-12 (trad. K. M. Ganguli)",
+    "url": "https://www.gutenberg.org/cache/epub/15476/pg15476.txt",
+    "cita": "commanded me to open my mouth",
+    "respalda": "abre la boca"
+   },
+   {
+    "obra": "Mahabharata, libros 8-12 (trad. K. M. Ganguli)",
+    "url": "https://www.gutenberg.org/cache/epub/15476/pg15476.txt",
+    "cita": "Unable to endure the pain I plunged into a stream",
+    "respalda": "arde y se mete en un arroyo"
+   },
+   {
+    "obra": "Mahabharata, libros 8-12 (trad. K. M. Ganguli)",
+    "url": "https://www.gutenberg.org/cache/epub/15476/pg15476.txt",
+    "cita": "appeared instantly before my eyes, adorned with all the vowels and the consonants",
+    "respalda": "aparece con vocales y consonantes"
+   },
+   {
+    "obra": "Mahabharata, libros 8-12 (trad. K. M. Ganguli)",
+    "url": "https://www.gutenberg.org/cache/epub/15476/pg15476.txt",
+    "cita": "I then taught them to a hundred good disciples",
+    "respalda": "cien alumnos"
+   }
+  ],
+  "sin_confirmar": [
+   "Los dones vina, libro de hojas y cisne blanco",
+   "Que la invoquen quienes hacen música (porqué y pista)"
+  ],
+  "huella": "d3f05306a0ccb9ee"
+ },
+ "cap:saraswati|el_gran_rio": {
+  "estado": "parcial",
+  "citas": [
+   {
+    "obra": "A. Macdonell, A History of Sanskrit Literature",
+    "url": "https://www.gutenberg.org/cache/epub/41563/pg41563.txt",
+    "cita": "Sarasvati is, however, the most important river goddess",
+    "respalda": "fue cantada como diosa río"
+   },
+   {
+    "obra": "A. Macdonell, A History of Sanskrit Literature",
+    "url": "https://www.gutenberg.org/cache/epub/41563/pg41563.txt",
+    "cita": "the goddess of eloquence and wisdom, invoked as a muse",
+    "respalda": "después diosa de la elocuencia y el saber"
+   }
+  ],
+  "sin_confirmar": [
+   "El contenido del himno (Rig Veda 6.61, no se pudo abrir): rompe crestas como tallos de loto, rugido, la más querida, siete hermanas, llenó tierra y cielo, pedido de protección; también la respuesta de la pregunta"
+  ],
+  "huella": "8288fa60a98650d7"
+ },
+ "cap:brahma|base": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "sprang from a lotus bloom floating on the primordial waters",
+    "respalda": "nace de un loto sobre las aguas"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "practised rigid austerities in a forest for ten thousand years",
+    "respalda": "las austeridades de Manu"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "a fish rose from a stream and asked for his protection against the greater fish",
+    "respalda": "el pez pide amparo"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "Manu placed the fish in an earthen jar",
+    "respalda": "la vasija"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "Take me quickly to the Ocean",
+    "respalda": "al mar"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "the dissolution of the Universe is at hand",
+    "respalda": "avisa el diluvio"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "Build a strong and massive ark, and furnish it with a long rope",
+    "respalda": "el arca y la soga"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "take with thee all the different seeds",
+    "respalda": "las semillas"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "fastened to the horns on its head",
+    "respalda": "la soga al cuerno; el pez remolca"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "After many long years the vessel was towed to the highest peak of the Himavat",
+    "respalda": "llega a la cima del Himavat"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "I am Brahma, the Lord of all Creatures; there is none greater than me. I have saved thee from this cataclysm",
+    "respalda": "el pez es Brahma"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "Manu will create again all beings",
+    "respalda": "vuelve a crear los seres"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "7236352238fc8871"
+ },
+ "ficha:brahma": {
+  "estado": "parcial",
+  "citas": [
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "sprang from a lotus bloom floating on the primordial waters",
+    "respalda": "nace de un loto sobre las aguas"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "practised rigid austerities in a forest for ten thousand years",
+    "respalda": "las austeridades de Manu"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "a fish rose from a stream and asked for his protection against the greater fish",
+    "respalda": "el pez pide amparo"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "Manu placed the fish in an earthen jar",
+    "respalda": "la vasija"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "Take me quickly to the Ocean",
+    "respalda": "al mar"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "the dissolution of the Universe is at hand",
+    "respalda": "avisa el diluvio"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "Build a strong and massive ark, and furnish it with a long rope",
+    "respalda": "el arca y la soga"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "take with thee all the different seeds",
+    "respalda": "las semillas"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "fastened to the horns on its head",
+    "respalda": "la soga al cuerno; el pez remolca"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "After many long years the vessel was towed to the highest peak of the Himavat",
+    "respalda": "llega a la cima del Himavat"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "I am Brahma, the Lord of all Creatures; there is none greater than me. I have saved thee from this cataclysm",
+    "respalda": "el pez es Brahma"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "Manu will create again all beings",
+    "respalda": "vuelve a crear los seres"
+   },
+   {
+    "obra": "Mahabharata, libros 1-3 (trad. K. M. Ganguli)",
+    "url": "https://www.gutenberg.org/cache/epub/15474/pg15474.txt",
+    "cita": "who hath four forms and four faces",
+    "respalda": "cuatro cabezas"
+   }
+  ],
+  "sin_confirmar": [
+   "El don \"Cántaro de agua\""
+  ],
+  "huella": "8d6620a04ab8491c"
+ },
+ "cap:brahma|permiso_del_rio": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "originally confined to the Celestial regions, where it flowed from a toe of Vishnu",
+    "respalda": "Ganga corría por el cielo y nace de un dedo del pie de Vishnu"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "He prepared to perform a horse sacrifice, but Indra stole the sacred animal",
+    "respalda": "el caballo perdido de la ceremonia"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "consumed by the fire of Kapila",
+    "respalda": "los príncipes quedan hechos cenizas"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "His grandson went through rigid penances, and at length Brahma consented to grant the prayer that the sacred river should descend from the Himalayas",
+    "respalda": "el nieto consigue que Brahma dé permiso"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "Shiva broke the fall of the waters by allowing them to flow through his hair, and they were divided into seven streams",
+    "respalda": "Shiva frena la caída con su pelo; siete corrientes"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "When the waters reached the ashes of the slain princes, their spirits rose to heaven",
+    "respalda": "los espíritus suben al cielo"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "He performed penance, with the result that one wife became the mother of a single son and the other of sixty thousand sons",
+    "respalda": "Sagara y sus hijos"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "4f1028bbc1d442fd"
+ },
+ "ficha:durga": {
+  "estado": "parcial",
+  "citas": [
+   {
+    "obra": "Harivamsha (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/61937/pg61937.txt",
+    "cita": "who has slain the buffalo-faced demon and rides a lion",
+    "respalda": "mata al demonio búfalo y monta un león"
+   },
+   {
+    "obra": "Harivamsha (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/61937/pg61937.txt",
+    "cita": "who has the figure of a lion on her banner, who holds a trident",
+    "respalda": "tridente"
+   },
+   {
+    "obra": "Mahabharata, libros 4-7 (trad. K. M. Ganguli)",
+    "url": "https://www.gutenberg.org/cache/epub/15475/pg15475.txt",
+    "cita": "thou that hast slain the Mahishasura, [9] that thou art praised and worshipped by the gods for the protection of the three worlds",
+    "respalda": "venció a Mahisha; protege los tres mundos"
+   },
+   {
+    "obra": "Mahabharata, libros 4-7 (trad. K. M. Ganguli)",
+    "url": "https://www.gutenberg.org/cache/epub/15475/pg15475.txt",
+    "cita": "In thy (six) other arms thou bearest a vessel, a lotus, a bell, a noose, a bow, a large discus, and various other weapons",
+    "respalda": "muchos brazos y disco"
+   }
+  ],
+  "sin_confirmar": [
+   "El relato del nacimiento (Devi Mahatmya, no abierto): los dioses echados del cielo, el resplandor, los regalos de cada dios (incluido el león de Himavat, también pregunta), la carcajada",
+   "Las formas búfalo, león, hombre y elefante (pista)"
+  ],
+  "huella": "d6046b627ccbe669"
+ },
+ "cap:durga|base": {
+  "estado": "parcial",
+  "citas": [
+   {
+    "obra": "Harivamsha (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/61937/pg61937.txt",
+    "cita": "who has slain the buffalo-faced demon and rides a lion",
+    "respalda": "mata al demonio búfalo y monta un león"
+   },
+   {
+    "obra": "Mahabharata, libros 4-7 (trad. K. M. Ganguli)",
+    "url": "https://www.gutenberg.org/cache/epub/15475/pg15475.txt",
+    "cita": "thou that hast slain the Mahishasura, [9] that thou art praised and worshipped by the gods for the protection of the three worlds",
+    "respalda": "venció a Mahisha; protege los tres mundos"
+   }
+  ],
+  "sin_confirmar": [
+   "Todo el relato del nacimiento y los regalos (Devi Mahatmya, no abierto)",
+   "Nota: Mahabharata 9 atribuye la muerte de Mahisha a Skanda; hay versiones distintas"
+  ],
+  "huella": "e3e6e75527e91372"
+ },
+ "cap:durga|bufalo": {
+  "estado": "parcial",
+  "citas": [
+   {
+    "obra": "Harivamsha (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/61937/pg61937.txt",
+    "cita": "who has slain the buffalo-faced demon and rides a lion",
+    "respalda": "mata al demonio búfalo y monta un león"
+   },
+   {
+    "obra": "Mahabharata, libros 4-7 (trad. K. M. Ganguli)",
+    "url": "https://www.gutenberg.org/cache/epub/15475/pg15475.txt",
+    "cita": "Durga had to fight for many many years before she could slay this formidable Asura",
+    "respalda": "fue un combate largo"
+   }
+  ],
+  "sin_confirmar": [
+   "El combate y la secuencia de formas (búfalo, león, hombre con espada, elefante), lazo, trago, pie en el cuello, canto y baile (Devi Mahatmya, no abierto)"
+  ],
+  "huella": "10a0a7638372de9c"
+ },
+ "cap:durga|promesa": {
+  "estado": "parcial",
+  "citas": [
+   {
+    "obra": "Mahabharata, libros 4-7 (trad. K. M. Ganguli)",
+    "url": "https://www.gutenberg.org/cache/epub/15475/pg15475.txt",
+    "cita": "during the great Durga Puja festival in autumn",
+    "respalda": "fiesta de Durga en otoño"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "“O slayer of the Buffalo Asura, thou art worshipped by the gods, for thou art the protector of the three worlds",
+    "respalda": "los príncipes desterrados la llaman protectora de los tres mundos"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "confirmed the promise of Dharma that the Pandava brethren and Draupadi would remain unrecognized during the thirteenth and last year of their exile",
+    "respalda": "les asegura que no serán reconocidos el último año"
+   }
+  ],
+  "sin_confirmar": [
+   "La escena de los dioses tras la victoria: ofrendas, el don pedido y la promesa, Shumbha y Nishumbha y las futuras venidas (Devi Mahatmya, no abierto)"
+  ],
+  "huella": "920a3419e5463a46"
+ }
+}

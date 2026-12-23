@@ -57,6 +57,8 @@ Todo contenido nuevo nace con `"estado": "borrador"`. El hub y los módulos solo
 
 Si falta información para completar un capítulo, un módulo o un mapeo, decilo expresamente. No inventar mitos, no inventar pasos, no completar huecos por analogía.
 
+**Fuentes comprobadas (Willy, 2026-12-23).** Ningún texto del juego entra ni cambia sin una frase literal de una obra que lo respalde, comprobada con `python3 herramientas/fuentes.py --citas` y leída una segunda vez por una sesión o ayudante que no lo escribió. Lo que no se confirma no se publica como dato. Antes de mergear, `python3 herramientas/validar_repo.py` tiene que dar sin errores. Cómo se hace: `Documentacion/fuentes/README.md`.
+
 ### 2.5 Stack
 
 HTML + CSS + JavaScript. **Se permiten librerías** (decisión de Willy, 2026-12-21) cuando mejoran lo visual, por ejemplo animación o 3D, con una condición: el archivo de la librería se guarda dentro del repo y entra en la precarga de `sw.js`, para que el juego siga andando sin conexión. No migrar a React. Mobile-first, cero dependencias de red en runtime, cero texto visible en inglés, español rioplatense sin diminutivos forzados. Los puntos de entrada HTML y el núcleo compartido viven en la raíz; los JSON de datos en `data/`; el código/estilos de cada módulo en `modulos/`; la documentación en `Documentacion/`.
@@ -135,6 +137,8 @@ Cuando diseñes o documentes un módulo nuevo, usá esta estructura en `ROADMAP.
 | Archivo | Qué gobierna |
 |---|---|
 | `MEMORY.md` | Preferencias, reglas aprendidas y correcciones. **Leer primero, siempre.** |
+| `Documentacion/fuentes/` | Cita que respalda cada texto, regla y lo que quedó sin confirmar. |
+| `herramientas/fuentes.py` | Comprueba registro, huellas y citas. |
 | `Documentacion/guia_del_juego.md` | **Guía del juego para Willy.** Se actualiza con cada cambio de reglas (§2.8). |
 | `ROADMAP.md` | Ideas abiertas, estado por ola, checklist de publicación. |
 | `Documentacion/olas_y_fuentes_de_capitulos.md` | Detalle mecánico de cada ola y presupuesto de capítulos. Gana sobre cualquier resumen. |

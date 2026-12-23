@@ -1,0 +1,3485 @@
+{
+ "ficha:helios": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "As he rides in his chariot, he shines upon men and deathless gods",
+    "respalda": "Helios viaja en carro y alumbra al mundo"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis I-VII (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/21765/pg21765.txt",
+    "cita": "with the exception of myself, no one is able to take his stand",
+    "respalda": "Nadie más puede sostener el carro ardiente"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis I-VII (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/21765/pg21765.txt",
+    "cita": "Aurora opened her purple doors",
+    "respalda": "El recorrido empieza por el este, tras la aurora"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "drives them down again through heaven to Ocean",
+    "respalda": "El carro baja al final del día hacia el Océano"
+   }
+  ],
+  "huella": "ad86b2afb31c8d12"
+ },
+ "cap:helios|base": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "As he rides in his chariot, he shines upon men and deathless gods",
+    "respalda": "Helios viaja en carro y alumbra al mundo"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis I-VII (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/21765/pg21765.txt",
+    "cita": "with the exception of myself, no one is able to take his stand",
+    "respalda": "Nadie más puede sostener el carro ardiente"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis I-VII (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/21765/pg21765.txt",
+    "cita": "Aurora opened her purple doors",
+    "respalda": "El recorrido empieza por el este, tras la aurora"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "drives them down again through heaven to Ocean",
+    "respalda": "El carro baja al final del día hacia el Océano"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "And Theia was subject in love to Hyperion and bare great Helius (Sun) and clear Selene (Moon) and Eos (Dawn)",
+    "respalda": "Hijo de Hiperión y Tea; hermano de Selene y Eos"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "thou oh Sun, that seest and givest ear to all things",
+    "respalda": "Testigo de los juramentos"
+   },
+   {
+    "obra": "Homero, Odisea (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/1727/pg1727.txt",
+    "cita": "you will find the sheep and cattle belonging to the sun",
+    "respalda": "Trinacia y las vacas del sol"
+   },
+   {
+    "obra": "Homero, Odisea (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/1727/pg1727.txt",
+    "cita": "If you leave these flocks unharmed",
+    "respalda": "Nadie debía tocarlas"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis I-VII (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/21765/pg21765.txt",
+    "cita": "Hardly are they restrained by me",
+    "respalda": "Los caballos son difíciles de manejar"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis I-VII (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/21765/pg21765.txt",
+    "cita": "Seize the reins with thy hands",
+    "respalda": "Helios entrega las riendas a Faetón"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis I-VII (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/21765/pg21765.txt",
+    "cita": "Jupiter strikes Phaëton with a thunderbolt",
+    "respalda": "Zeus detiene el carro con un rayo"
+   }
+  ],
+  "huella": "56ac7df1bcc4ced0"
+ },
+ "cap:helios|espejo_ra": {
+  "estado": "parcial",
+  "citas": [
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "As he rides in his chariot, he shines upon men and deathless gods",
+    "respalda": "Helios viaja en carro y alumbra al mundo"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis I-VII (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/21765/pg21765.txt",
+    "cita": "with the exception of myself, no one is able to take his stand",
+    "respalda": "Nadie más puede sostener el carro ardiente"
+   },
+   {
+    "obra": "Heródoto, Historias vol. 1 (trad. Macaulay)",
+    "url": "https://www.gutenberg.org/cache/epub/2707/pg2707.txt",
+    "cita": "at Heliopolis for the Sun",
+    "respalda": "Heródoto: fiesta en Heliópolis para Helios"
+   },
+   {
+    "obra": "Heródoto, Historias vol. 1 (trad. Macaulay)",
+    "url": "https://www.gutenberg.org/cache/epub/2707/pg2707.txt",
+    "cita": "at the city of Bubastis for Artemis, and next at Busiris for Isis",
+    "respalda": "Varias fiestas: Bubastis y Busiris"
+   },
+   {
+    "obra": "Heródoto, Historias vol. 1 (trad. Macaulay)",
+    "url": "https://www.gutenberg.org/cache/epub/2707/pg2707.txt",
+    "cita": "they have a solemn assembly at the city of Saïs for Athene, fourthly at Heliopolis for the Sun",
+    "respalda": "Saís y, cuarta, Heliópolis"
+   },
+   {
+    "obra": "Bulfinch's Mythology",
+    "url": "https://www.gutenberg.org/cache/epub/4928/pg4928.txt",
+    "cita": "HELIOOPOLIS, city of the Sun, in Egypt",
+    "respalda": "Heliópolis significa ciudad del Sol"
+   },
+   {
+    "obra": "M. A. Murray, Ancient Egyptian Legends",
+    "url": "https://www.gutenberg.org/cache/epub/74354/pg74354.txt",
+    "cita": "Heliopolis, the city of Ra. Then the women of Heliopolis crushed barley and made beer",
+    "respalda": "Ciudad de Ra donde las mujeres prepararon la cerveza"
+   },
+   {
+    "obra": "M. A. Murray, Ancient Egyptian Legends",
+    "url": "https://www.gutenberg.org/cache/epub/74354/pg74354.txt",
+    "cita": "Ra rises in splendour on the eastern horizon of heaven",
+    "respalda": "Ra sale por el este en su cortejo"
+   },
+   {
+    "obra": "M. A. Murray, Ancient Egyptian Legends",
+    "url": "https://www.gutenberg.org/cache/epub/74354/pg74354.txt",
+    "cita": "the Mesektet Boat is it called in the evening, when Ra enters in glory",
+    "respalda": "Ra cruza en barca y baja por el oeste"
+   },
+   {
+    "obra": "M. A. Murray, Ancient Egyptian Legends",
+    "url": "https://www.gutenberg.org/cache/epub/74354/pg74354.txt",
+    "cita": "Send forth thy daughter, the apple of thine eye, against them",
+    "respalda": "La enviada de Ra llamada «su ojo»"
+   },
+   {
+    "obra": "M. A. Murray, Ancient Egyptian Legends",
+    "url": "https://www.gutenberg.org/cache/epub/74354/pg74354.txt",
+    "cita": "In the morning came the fierce Sekhmet, ready to slay",
+    "respalda": "La cerveza que calmó a Sekhmet"
+   },
+   {
+    "obra": "Heródoto, Historias vol. 1 (trad. Macaulay)",
+    "url": "https://www.gutenberg.org/cache/epub/2707/pg2707.txt",
+    "cita": "Isis is in the tongue of the Hellenes Demeter",
+    "respalda": "Heródoto traduce dioses egipcios por nombres griegos"
+   },
+   {
+    "obra": "Heródoto, Historias vol. 1 (trad. Macaulay)",
+    "url": "https://www.gutenberg.org/cache/epub/2707/pg2707.txt",
+    "cita": "at the city of Bubastis for Artemis",
+    "respalda": "Heródoto usa nombres griegos"
+   }
+  ],
+  "sin_confirmar": [
+   "La fecha del viaje de Heródoto (siglo V antes de nuestra era): no se abrió una obra que la diga"
+  ],
+  "huella": "7a86a0bbe3943573"
+ },
+ "ficha:selene": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "From her immortal head a radiance is shown from heaven and embraces earth",
+    "respalda": "Selene alumbra la noche"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "drives on her long-maned horses",
+    "respalda": "Conduce un carro de caballos; se baña en el Océano"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "Seated in a silvery chariot",
+    "respalda": "El carro es plateado"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "And Theia was subject in love to Hyperion and bare great Helius (Sun) and clear Selene (Moon) and Eos (Dawn)",
+    "respalda": "Selene es hermana de Helios y Eos"
+   }
+  ],
+  "huella": "174e94720bd4b408"
+ },
+ "cap:selene|base": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "And Theia was subject in love to Hyperion and bare great Helius (Sun) and clear Selene (Moon) and Eos (Dawn)",
+    "respalda": "Selene es hermana de Helios y Eos"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "From her immortal head a radiance is shown from heaven and embraces earth",
+    "respalda": "Selene alumbra la noche"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "drives on her long-maned horses",
+    "respalda": "Conduce un carro de caballos; se baña en el Océano"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "Seated in a silvery chariot",
+    "respalda": "El carro es plateado"
+   },
+   {
+    "obra": "Lemprière, Classical Dictionary",
+    "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
+    "cita": "=Endy̆mion=, a shepherd, son of Æthlius and Calyce. It is said that he required of Jupiter to grant to him to be always young, and to sleep as much as he would; whence came the proverb of _Endymionis somnum dormire_, to express a long sleep. Diana saw him naked as he slept on mount Latmos",
+    "respalda": "Endimión, pastor que dormía en el Latmo"
+   },
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas (trad. Seaton)",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "nor do I alone burn with love for fair Endymion",
+    "respalda": "Selene amaba a Endimión"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "glows with the light of her golden crown",
+    "respalda": "Corona de oro"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca (trad. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "he chose to sleep for ever, remaining deathless and ageless",
+    "respalda": "Endimión quedó dormido para siempre, sin envejecer"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "9529c1546f537a8a"
+ },
+ "cap:selene|endimion": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas (trad. Seaton)",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "Not I alone then stray to the Latinian cave, nor do I alone burn with love for fair Endymion",
+    "respalda": "Cueva del Latmos; amor por Endimión"
+   },
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas (trad. Seaton)",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "oft times with thoughts of love have I been driven away by thy crafty spells",
+    "respalda": "Las hechicerías de Medea la alejaban"
+   },
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas (trad. Seaton)",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "fiercely exulted over her",
+    "respalda": "La Luna se alegra al ver huir a Medea por amor"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "16ce087b1c4f597c"
+ },
+ "ficha:pan": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "goat’s feet and two horns",
+    "respalda": "Patas de cabra y cuernos"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis I-VII (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/21765/pg21765.txt",
+    "cita": "Pan, falling in love with the Nymph Syrinx, she flies from him; on which he pursues her. Syrinx, arrested in her flight by the waves of the river Ladon, invokes the aid of her sisters, the Naiads, who change her into reeds",
+    "respalda": "Siringa se transforma en cañas"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis I-VII (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/21765/pg21765.txt",
+    "cita": "unequal reeds being stuck together among themselves by a cement of wax",
+    "respalda": "La flauta de cañas unidas con cera"
+   },
+   {
+    "obra": "Webster's Unabridged Dictionary",
+    "url": "https://www.gutenberg.org/cache/epub/29765/pg29765.txt",
+    "cita": "Mouth organ. (Mus.) (a) Pan's pipes",
+    "respalda": "El instrumento todavía se llama flauta de Pan"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "All sudden and unaccountable sounds which startle travellers in lonely spots, were attributed to Pan, who possessed a frightful and most discordant voice",
+    "respalda": "Pan y los sustos en lugares solitarios; voz que asusta"
+   },
+   {
+    "obra": "Murray, Manual of Mythology",
+    "url": "https://www.gutenberg.org/cache/epub/61901/pg61901.txt",
+    "cita": "All such sensations of sudden and unaccountable fear were ascribed to Pan (Panic)",
+    "respalda": "El miedo repentino se llamó pánico por Pan"
+   }
+  ],
+  "huella": "03bd89fcc33b7bda"
+ },
+ "cap:pan|base": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "goat’s feet and two horns",
+    "respalda": "Patas de cabra y cuernos"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "But when the nurse saw his uncouth face and full beard, she was afraid and sprang up and fled",
+    "respalda": "La nodriza se asustó y huyó"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "they called the boy Pan 2532 because he delighted all their hearts",
+    "respalda": "Alegró a los dioses"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis I-VII (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/21765/pg21765.txt",
+    "cita": "Pan, falling in love with the Nymph Syrinx, she flies from him; on which he pursues her. Syrinx, arrested in her flight by the waves of the river Ladon, invokes the aid of her sisters, the Naiads, who change her into reeds",
+    "respalda": "Siringa se transforma en cañas"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis I-VII (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/21765/pg21765.txt",
+    "cita": "unequal reeds being stuck together among themselves by a cement of wax",
+    "respalda": "La flauta de cañas unidas con cera"
+   },
+   {
+    "obra": "Webster's Unabridged Dictionary",
+    "url": "https://www.gutenberg.org/cache/epub/29765/pg29765.txt",
+    "cita": "Mouth organ. (Mus.) (a) Pan's pipes",
+    "respalda": "El instrumento todavía se llama flauta de Pan"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "All sudden and unaccountable sounds which startle travellers in lonely spots, were attributed to Pan, who possessed a frightful and most discordant voice",
+    "respalda": "Pan y los sustos en lugares solitarios; voz que asusta"
+   },
+   {
+    "obra": "Murray, Manual of Mythology",
+    "url": "https://www.gutenberg.org/cache/epub/61901/pg61901.txt",
+    "cita": "All such sensations of sudden and unaccountable fear were ascribed to Pan (Panic)",
+    "respalda": "El miedo repentino se llamó pánico por Pan"
+   },
+   {
+    "obra": "Heródoto, Historias vol. 2 (trad. Macaulay)",
+    "url": "https://www.gutenberg.org/cache/epub/2456/pg2456.txt",
+    "cita": "established under the Acropolis a temple of Pan",
+    "respalda": "Atenas honró a Pan bajo la Acrópolis tras su aparición al corredor"
+   },
+   {
+    "obra": "Pausanias, Descripción de Grecia vol. 1 (trad. Shilleto)",
+    "url": "https://www.gutenberg.org/cache/epub/68946/pg68946.txt",
+    "cita": "temple of Apollo in a cave. Here they think Apollo had an amour with Creusa the daughter of Erechtheus. And as to Pan",
+    "respalda": "Cueva junto a la Acrópolis ligada a Pan"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "Muse, tell me about Pan, the dear son of Hermes",
+    "respalda": "Pan, hijo de Hermes"
+   },
+   {
+    "obra": "Heródoto, Historias vol. 2 (trad. Macaulay)",
+    "url": "https://www.gutenberg.org/cache/epub/2456/pg2456.txt",
+    "cita": "Pan chanced to meet by mount Parthenion",
+    "respalda": "Pan se aparece al corredor antes de Maratón"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis I-VII (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/21765/pg21765.txt",
+    "cita": "In the cold mountains of Arcadia",
+    "respalda": "Pan y los montes de Arcadia"
+   }
+  ],
+  "huella": "849a7b645d87bbb4"
+ },
+ "cap:pan|nacimiento": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "goat’s feet and two horns",
+    "respalda": "Patas de cabra y cuernos"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "But when the nurse saw his uncouth face and full beard, she was afraid and sprang up and fled",
+    "respalda": "La nodriza se asustó y huyó"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "carrying the son wrapped in warm skins of mountain hares",
+    "respalda": "Hermes lo envolvió en pieles de liebre y lo llevó al Olimpo"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "they called the boy Pan 2532 because he delighted all their hearts",
+    "respalda": "Su nombre: alegró el corazón de todos; Dioniso el que más"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "Muse, tell me about Pan, the dear son of Hermes",
+    "respalda": "Pan, hijo de Hermes"
+   }
+  ],
+  "huella": "ba9c5ec3ec5f37b8"
+ },
+ "ficha:prometeo": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "He hid fire; but that the noble son of Iapetus stole again for men from Zeus the counsellor in a hollow fennel-stalk",
+    "respalda": "Zeus escondió el fuego y Prometeo lo robó en una caña hueca"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "set on him a long-winged eagle, which used to eat his immortal liver; but by night the liver grew as much again everyway as the long-winged bird devoured in the whole day",
+    "respalda": "Encadenado; el águila come el hígado, que vuelve a crecer"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "That bird Heracles, the valiant son of shapely-ankled Alcmene, slew; and delivered",
+    "respalda": "Hércules mató al águila y lo liberó"
+   },
+   {
+    "obra": "Esquilo, Prometeo encadenado (trad. Morshead)",
+    "url": "https://www.gutenberg.org/cache/epub/8714/pg8714.txt",
+    "cita": "In hollowed caves they dwelt, as emmets dwell, Weak feathers for each blast, in sunless caves",
+    "respalda": "Antes vivían a oscuras, sin prever el frío"
+   }
+  ],
+  "huella": "8ca6074c2cee8d90"
+ },
+ "cap:prometeo|base": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "she bare him a stout-hearted son, Atlas: also she bare very glorious Menoetius and clever Prometheus",
+    "respalda": "Hijo de Jápeto, hermano de Atlas"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "Epimetheus signifies after-thought, Prometheus fore-thought",
+    "respalda": "Su nombre: el que piensa antes"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "He hid fire; but that the noble son of Iapetus stole again for men from Zeus the counsellor in a hollow fennel-stalk",
+    "respalda": "Zeus escondió el fuego y Prometeo lo robó en una caña hueca"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "For when the gods and mortal men had a dispute at Mecone, even then Prometheus was forward to cut up a great ox and set portions before them, trying to befool the mind of Zeus",
+    "respalda": "Reparto del buey en Mecone"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "therefore he planned sorrow and mischief against men",
+    "respalda": "Zeus responde con males para los hombres"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "set on him a long-winged eagle, which used to eat his immortal liver; but by night the liver grew as much again everyway as the long-winged bird devoured in the whole day",
+    "respalda": "Encadenado; el águila come el hígado, que vuelve a crecer"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "That bird Heracles, the valiant son of shapely-ankled Alcmene, slew; and delivered",
+    "respalda": "Hércules mató al águila y lo liberó"
+   },
+   {
+    "obra": "Esquilo, Prometeo encadenado (trad. Morshead)",
+    "url": "https://www.gutenberg.org/cache/epub/8714/pg8714.txt",
+    "cita": "In hollowed caves they dwelt, as emmets dwell, Weak feathers for each blast, in sunless caves",
+    "respalda": "Antes vivían a oscuras, sin prever el frío"
+   },
+   {
+    "obra": "Esquilo, Prometeo encadenado (trad. Morshead)",
+    "url": "https://www.gutenberg.org/cache/epub/8714/pg8714.txt",
+    "cita": "Copper and iron, silver, gold withal",
+    "respalda": "Los metales"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "he called this woman Pandora 1302, because all they who dwelt on Olympus gave each a gift",
+    "respalda": "Zeus manda a Pandora"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "fd6a2c73bf717d24"
+ },
+ "cap:prometeo|reparto": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "For when the gods and mortal men had a dispute at Mecone, even then Prometheus was forward to cut up a great ox and set portions before them, trying to befool the mind of Zeus",
+    "respalda": "Reparto del buey en Mecone"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "Before the rest he set flesh and inner parts thick with fat upon the hide, covering them with an ox paunch; but for Zeus he put the white bones",
+    "respalda": "Carne bajo la panza; huesos aparte"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "saw and failed not to perceive the trick",
+    "respalda": "Zeus se dio cuenta del engaño"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "tribes of men upon earth burn white bones",
+    "respalda": "Desde entonces se queman huesos para los dioses"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "He hid fire; but that the noble son of Iapetus stole again for men from Zeus the counsellor in a hollow fennel-stalk",
+    "respalda": "Zeus escondió el fuego y Prometeo lo robó en una caña hueca"
+   }
+  ],
+  "huella": "8ad8c752adc44838"
+ },
+ "cap:prometeo|caucaso": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "Cratos (Strength) and Bia (Force)",
+    "respalda": "Cratos y Bía, servidores de Zeus"
+   },
+   {
+    "obra": "Esquilo, Prometeo encadenado (trad. Morshead)",
+    "url": "https://www.gutenberg.org/cache/epub/8714/pg8714.txt",
+    "cita": "Kinship and friendship wring my heart for him",
+    "respalda": "Hefesto lo encadena con pena"
+   },
+   {
+    "obra": "Esquilo, Prometeo encadenado (trad. Morshead)",
+    "url": "https://www.gutenberg.org/cache/epub/8714/pg8714.txt",
+    "cita": "The lore of number, and the written word",
+    "respalda": "Enseñó a contar y escribir"
+   },
+   {
+    "obra": "Esquilo, Prometeo encadenado (trad. Morshead)",
+    "url": "https://www.gutenberg.org/cache/epub/8714/pg8714.txt",
+    "cita": "yoke strong animals, Obedient made to collar and to weight",
+    "respalda": "Enseñó a uncir y domar animales"
+   },
+   {
+    "obra": "Esquilo, Prometeo encadenado (trad. Morshead)",
+    "url": "https://www.gutenberg.org/cache/epub/8714/pg8714.txt",
+    "cita": "The medicinal blending of soft drugs",
+    "respalda": "Enseñó a curar"
+   },
+   {
+    "obra": "Esquilo, Prometeo encadenado (trad. Morshead)",
+    "url": "https://www.gutenberg.org/cache/epub/8714/pg8714.txt",
+    "cita": "the Sire supreme doth bid thee tell What is the wedlock",
+    "respalda": "Hermes exige que revele el secreto sobre las bodas de Zeus"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "set on him a long-winged eagle, which used to eat his immortal liver; but by night the liver grew as much again everyway as the long-winged bird devoured in the whole day",
+    "respalda": "Encadenado; el águila come el hígado, que vuelve a crecer"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "That bird Heracles, the valiant son of shapely-ankled Alcmene, slew; and delivered",
+    "respalda": "Hércules mató al águila y lo liberó"
+   },
+   {
+    "obra": "Esquilo, Prometeo encadenado (trad. Morshead)",
+    "url": "https://www.gutenberg.org/cache/epub/8714/pg8714.txt",
+    "cita": "Copper and iron, silver, gold withal",
+    "respalda": "Los metales"
+   },
+   {
+    "obra": "Esquilo, Prometeo encadenado (trad. Morshead)",
+    "url": "https://www.gutenberg.org/cache/epub/8714/pg8714.txt",
+    "cita": "Nor knew to link their building, brick with brick",
+    "respalda": "Les enseñó a construir casas"
+   },
+   {
+    "obra": "Esquilo, Prometeo encadenado (trad. Morshead)",
+    "url": "https://www.gutenberg.org/cache/epub/8714/pg8714.txt",
+    "cita": "for seafarers wrought Their ocean-roaming canvas-wingèd cars",
+    "respalda": "Les enseñó a navegar"
+   },
+   {
+    "obra": "Esquilo, Prometeo encadenado (trad. Morshead)",
+    "url": "https://www.gutenberg.org/cache/epub/8714/pg8714.txt",
+    "cita": "visited after a while by a Chorus of sea nymphs who, from the distant depths of ocean",
+    "respalda": "Lo visitan las Oceánides"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "06705611af4e351a"
+ },
+ "cap:prometeo|mapa_prometeo": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Esquilo, Prometeo encadenado (trad. Morshead)",
+    "url": "https://www.gutenberg.org/cache/epub/8714/pg8714.txt",
+    "cita": "ondemned by Zeus to uncounted ages of pain and torment, shackled and impaled in a lonely cleft of a Scythian precipice",
+    "respalda": "Las rocas de Escitia, en el fin de la tierra"
+   },
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas (trad. Seaton)",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "Prometheus fed with his liver an eagle that ever rushed back to its prey",
+    "respalda": "Cáucaso"
+   },
+   {
+    "obra": "Estrabón, Geografía vol. 2",
+    "url": "https://www.gutenberg.org/cache/epub/44885/pg44885.txt",
+    "cita": "Here they lay the scene of Prometheus and his chains, for these were the farthest places towards the east with which the people of those times were acquainted",
+    "respalda": "El Cáucaso, el extremo oriental conocido"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "That bird Heracles, the valiant son of shapely-ankled Alcmene, slew; and delivered",
+    "respalda": "Hércules mató al águila y lo liberó"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "in the frontier land towards Night where are the clear-voiced Hesperides",
+    "respalda": "El jardín está en el extremo oeste"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "And Atlas through hard constraint upholds the wide heaven with unwearying head and arms, standing at the borders of the earth before the clear-voiced Hesperides",
+    "respalda": "Atlas sostiene el cielo junto a las Hespérides"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca (trad. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "Prometheus had told Hercules not to go himself after the apples but to send Atlas",
+    "respalda": "Consejo de Prometeo sobre Atlas"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "He hid fire; but that the noble son of Iapetus stole again for men from Zeus the counsellor in a hollow fennel-stalk",
+    "respalda": "Zeus escondió el fuego y Prometeo lo robó en una caña hueca"
+   },
+   {
+    "obra": "Lemprière, Classical Dictionary",
+    "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
+    "cita": "=Caucăsus=, a celebrated mountain between the Euxine and Caspian seas",
+    "respalda": "El Cáucaso, entre el mar Negro y el Caspio"
+   }
+  ],
+  "huella": "37fa6bc02b2fb130"
+ },
+ "ficha:aquiles": {
+  "estado": "parcial",
+  "citas": [
+   {
+    "obra": "Lemprière, Classical Dictionary",
+    "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
+    "cita": "=Achilles=, the son of Peleus and Thetis, was the bravest of all the ♦Greeks in the Trojan war",
+    "respalda": "Hijo de Peleo y Tetis; el más valiente de los griegos en Troya"
+   },
+   {
+    "obra": "Lemprière, Classical Dictionary",
+    "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
+    "cita": "Thetis plunged him in the Styx, and made every part of his body invulnerable, except the heel, by which she held him",
+    "respalda": "Sumergido en la Estigia, menos el talón"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "fleet descendant of Aeacus",
+    "respalda": "Aquiles, el veloz"
+   }
+  ],
+  "sin_confirmar": [
+   "La expresión actual «talón de Aquiles» (no se abrió un diccionario que la recoja)"
+  ],
+  "huella": "0ec6554f2831da4a"
+ },
+ "cap:aquiles|base": {
+  "estado": "parcial",
+  "citas": [
+   {
+    "obra": "Lemprière, Classical Dictionary",
+    "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
+    "cita": "=Achilles=, the son of Peleus and Thetis, was the bravest of all the ♦Greeks in the Trojan war",
+    "respalda": "Hijo de Peleo y Tetis; el más valiente de los griegos en Troya"
+   },
+   {
+    "obra": "Lemprière, Classical Dictionary",
+    "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
+    "cita": "Thetis plunged him in the Styx, and made every part of his body invulnerable, except the heel, by which she held him",
+    "respalda": "Sumergido en la Estigia, menos el talón"
+   },
+   {
+    "obra": "Estacio, Aquileida (latín)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/master/data/phi1020/phi003/phi1020.phi003.perseus-lat2.xml",
+    "cita": "si progenitum Stygos amne severo",
+    "respalda": "Ya en la Antigüedad se contaba el baño en la Estigia (el pasaje no nombra el talón)"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "fleet descendant of Aeacus",
+    "respalda": "Aquiles, el veloz"
+   },
+   {
+    "obra": "Bulfinch's Mythology",
+    "url": "https://www.gutenberg.org/cache/epub/4928/pg4928.txt",
+    "cita": "Paris discharged at him a poisoned arrow, which, guided by Apollo, wounded Achilles in the heel",
+    "respalda": "La flecha de Paris guiada por Apolo le dio en el talón"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis VIII-XV (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
+    "cita": "directed his unerring arrow with a fatal right hand",
+    "respalda": "Apolo guía la flecha de Paris"
+   }
+  ],
+  "sin_confirmar": [
+   "La expresión actual «talón de Aquiles» (no se abrió un diccionario que la recoja)",
+   "Que la Ilíada no habla del talón: es una ausencia, no hay frase que citar"
+  ],
+  "huella": "7076303554d07861"
+ },
+ "cap:aquiles|escudo_cosmologico": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "He made the shield in five thicknesses",
+    "respalda": "Escudo de cinco capas"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "He wrought the earth, the heavens, and the sea",
+    "respalda": "La tierra, el cielo y el mar"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "He wrought also two cities, fair to see and busy with the hum of men. In the one were weddings",
+    "respalda": "Ciudades en paz y en guerra, bodas"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "He wrought also a fair fallow field",
+    "respalda": "Campos arados"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "He wrought also a vineyard, golden and fair to see",
+    "respalda": "La vendimia"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "none dared look full at it",
+    "respalda": "Los compañeros no se animaban a mirar las armas"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "to-morrow at break of day I shall be here, and will bring you goodly armour",
+    "respalda": "Tetis trae las armas al amanecer"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "As he spoke Patroclus put on his armour",
+    "respalda": "Patroclo se pone las armas"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "4c4ea9c600d03033"
+ },
+ "cap:aquiles|costo_impulsividad": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "the anger of Achilles son of Peleus",
+    "respalda": "La Ilíada empieza con la ira"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "angry with the king and sent a pestilence upon the host",
+    "respalda": "Apolo manda la peste"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "since Phoebus Apollo is taking Chryseis from me, I shall send her with my ship and my followers, but I shall come to your tent and take your own prize Briseis",
+    "respalda": "Agamenón devuelve a Criseida y toma a Briseida"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "fight nine years at Troy, but in the tenth shall take the town",
+    "respalda": "Nueve años de guerra"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "the Achaeans give my son his due and load him with riches in requital",
+    "respalda": "Tetis pide a Zeus que los griegos sufran"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "Let Phoenix, dear to Jove, lead the way; let Ajax and Ulysses follow",
+    "respalda": "Embajada de Fénix, Áyax y Ulises"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "As he spoke Patroclus put on his armour",
+    "respalda": "Patroclo sale con las armas de Aquiles"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "Patroclus has fallen, who was the bravest of the Achaeans",
+    "respalda": "Patroclo muere en la batalla"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "heaven is heaping calamity upon the Danaans, and giving victory to the Trojans",
+    "respalda": "Los griegos van perdiendo"
+   }
+  ],
+  "huella": "e7f4a600f6ba1e9b"
+ },
+ "cap:aquiles|ruptura_ciclo": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "Mercury opened the gate for the old man",
+    "respalda": "Hermes guía a Príamo"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "kissed the dread murderous hands",
+    "respalda": "Príamo le besa las manos"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "raised the old man by the hand, in pity for his white hair and beard",
+    "respalda": "Lo levanta"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "But when Achilles was now sated with grief and had unburthened the bitterness of his sorrow",
+    "respalda": "Lloran juntos"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "Therefore, noble sir, let us two now take food",
+    "respalda": "Comen juntos"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "I will stay our fighting for as long a time as you have named",
+    "respalda": "Tregua para el funeral"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "Thus, then, did they celebrate the funeral of Hector tamer of horses",
+    "respalda": "La Ilíada termina con el funeral"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "Patroclus has fallen, and a fight is raging about his naked body",
+    "respalda": "Héctor venció a Patroclo"
+   }
+  ],
+  "huella": "cc2f03284f873f3e"
+ },
+ "cap:aquiles|espejo_sigurd": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Saga de los Volsungos (trad. Morris y Magnússon)",
+    "url": "https://www.gutenberg.org/cache/epub/1152/pg1152.txt",
+    "cita": "There sittest thou, Sigurd, roasting Fafnir's heart for another, that thou shouldest eat thine ownself",
+    "respalda": "Sigurd y el corazón del dragón; los pájaros"
+   },
+   {
+    "obra": "Saga de los Volsungos (trad. Morris y Magnússon)",
+    "url": "https://www.gutenberg.org/cache/epub/1152/pg1152.txt",
+    "cita": "straightway he knew the voice of all fowls",
+    "respalda": "Entiende a los pájaros"
+   },
+   {
+    "obra": "Saga de los Volsungos (trad. Morris y Magnússon)",
+    "url": "https://www.gutenberg.org/cache/epub/1152/pg1152.txt",
+    "cita": "Originally written in Icelandic",
+    "respalda": "La saga se escribió en islandés"
+   },
+   {
+    "obra": "Cantar de los Nibelungos (trad. Needler)",
+    "url": "https://www.gutenberg.org/cache/epub/7321/pg7321.txt",
+    "cita": "Then in its blood he bathed him, / since when his skin hath been So horn-hard, ne'er a weapon / can pierce it",
+    "respalda": "Sigfrido se baña en la sangre y su piel se vuelve como cuerno"
+   },
+   {
+    "obra": "Cantar de los Nibelungos (trad. Needler)",
+    "url": "https://www.gutenberg.org/cache/epub/7321/pg7321.txt",
+    "cita": "Fell down between his shoulders / full broad a linden leaf",
+    "respalda": "La hoja de tilo en la espalda"
+   },
+   {
+    "obra": "Lemprière, Classical Dictionary",
+    "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
+    "cita": "Thetis plunged him in the Styx, and made every part of his body invulnerable, except the heel, by which she held him",
+    "respalda": "Sumergido en la Estigia, menos el talón"
+   }
+  ],
+  "huella": "d490b40437f00824"
+ },
+ "cap:aquiles|encrucijada_destinos": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "My mother Thetis tells me that there are two ways in which I may meet my end. If I stay here and fight, I shall not return alive but my name will live for ever",
+    "respalda": "Los dos destinos"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "Cattle and sheep are to be had for harrying, and a man buy both tripods and horses if he wants them, but when his life has once left him it can neither be bought nor harried back again",
+    "respalda": "La vida no se recupera"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "you will see my ships on the Hellespont",
+    "respalda": "Pensaba irse al día siguiente"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "Let Phoenix, dear to Jove, lead the way; let Ajax and Ulysses follow",
+    "respalda": "Embajada de Fénix, Áyax y Ulises"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "they found Achilles playing on a lyre",
+    "respalda": "Lo encuentran tocando la lira"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "in his hour of need my hand was not there to help him. What is there for me? Return to my own land I shall not",
+    "respalda": "No estuvo para ayudar a Patroclo y se queda"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "All hail and welcome—you must come upon some great matter, you, who for all my anger are still dearest to me of the Achaeans",
+    "respalda": "Aquiles recibe con cariño a la embajada"
+   }
+  ],
+  "huella": "d670771c316ecf41"
+ },
+ "ficha:hector": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Lemprière, Classical Dictionary",
+    "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
+    "cita": "He slew Hector the bulwark of Troy",
+    "respalda": "Héctor, el baluarte de Troya, rival de Aquiles"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "Even Achilles, who is far more doughty than you are, shrank from meeting him in battle",
+    "respalda": "Hasta los griegos respetaban a Héctor"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "win renown alike for my father and myself",
+    "respalda": "Héctor también pelea por la gloria"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "Wife, I too have thought upon all this, but with what face should I look upon the Trojans, men or women, if I shirked battle like a coward? I cannot do so: I know nothing save to fight bravely in the forefront of the Trojan",
+    "respalda": "Héctor teme la vergüenza si no pelea"
+   }
+  ],
+  "huella": "f0809c48ff9a9ed4"
+ },
+ "cap:hector|base": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Lemprière, Classical Dictionary",
+    "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
+    "cita": "He slew Hector the bulwark of Troy",
+    "respalda": "Héctor, el baluarte de Troya, rival de Aquiles"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "Even Achilles, who is far more doughty than you are, shrank from meeting him in battle",
+    "respalda": "Hasta los griegos respetaban a Héctor"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "win renown alike for my father and myself",
+    "respalda": "Héctor también pelea por la gloria"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "Wife, I too have thought upon all this, but with what face should I look upon the Trojans, men or women, if I shirked battle like a coward? I cannot do so: I know nothing save to fight bravely in the forefront of the Trojan",
+    "respalda": "Héctor teme la vergüenza si no pelea"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "fight nine years at Troy, but in the tenth shall take the town",
+    "respalda": "Nueve años de guerra"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "his wife came running towards him, Andromache, daughter of great Eetion",
+    "respalda": "Su esposa Andrómaca"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "4e01998f69418aa9"
+ },
+ "cap:hector|despedida": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "Hector had named him Scamandrius, but the people called him Astyanax, for his father stood alone as chief guardian of Ilius",
+    "respalda": "Escamandrio y Astianacte"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "horse-hair plume that nodded fiercely from his helmet",
+    "respalda": "El penacho asusta al niño"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "His father and mother laughed to see him, but Hector took the helmet from his head",
+    "respalda": "Héctor se ríe y se saca el casco"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "Then he took his darling child, kissed him, and dandled him in his arms",
+    "respalda": "Alza y besa al hijo"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "grant that this my child may be even as myself, chief among the Trojans; let him be not less excellent in strength, and let him rule Ilius with his might",
+    "respalda": "Pide que su hijo sea mejor que él"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "smiling through her tears",
+    "respalda": "Andrómaca sonríe entre lágrimas"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "win renown alike for my father and myself",
+    "respalda": "Héctor también pelea por la gloria"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "had reached the Scaean gates through which he would go out on to the plain, his wife came running towards him",
+    "respalda": "Se encuentran en las puertas Esceas"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "a nurse who carried his little child in her bosom",
+    "respalda": "La sirvienta lleva al bebé"
+   }
+  ],
+  "huella": "a41a6d322df5dea1"
+ },
+ "ficha:jason": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas (trad. Seaton)",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "when Pelias gave the command",
+    "respalda": "Pelias ordena el viaje"
+   },
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas (trad. Seaton)",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "Argus wrought by the guidance of Athena",
+    "respalda": "El Argo, hecho por Argos con Atenea"
+   },
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas (trad. Seaton)",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "in obedience to the behest of Cheiron",
+    "respalda": "Quirón aconsejó llevar a Orfeo"
+   },
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas (trad. Seaton)",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "In the middle sat Antaeus and mighty Heracles",
+    "respalda": "Hércules en la tripulación"
+   },
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas (trad. Seaton)",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "Next came Zetes and Calais, sons of Boreas, whom once Oreithyia, daughter of Erechtheus, bare to Boreas on the verge of wintry",
+    "respalda": "Zetes y Calais, hijos del viento Bóreas"
+   }
+  ],
+  "huella": "223953e48b3edc7c"
+ },
+ "cap:jason|base": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas (trad. Seaton)",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "when Pelias gave the command",
+    "respalda": "Pelias ordena el viaje"
+   },
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas (trad. Seaton)",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "Argus wrought by the guidance of Athena",
+    "respalda": "El Argo, hecho por Argos con Atenea"
+   },
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas (trad. Seaton)",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "in obedience to the behest of Cheiron",
+    "respalda": "Quirón aconsejó llevar a Orfeo"
+   },
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas (trad. Seaton)",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "In the middle sat Antaeus and mighty Heracles",
+    "respalda": "Hércules en la tripulación"
+   },
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas (trad. Seaton)",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "Peleus slew Zelus and Gephyrus swift in war",
+    "respalda": "Peleo en la tripulación"
+   },
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas (trad. Seaton)",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "Moreover Aetolian Leda sent from Sparta strong Polydeuces and Castor, skilled to guide swift-footed steeds",
+    "respalda": "Cástor y Pólux"
+   },
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas (trad. Seaton)",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "Next came Zetes and Calais, sons of Boreas, whom once Oreithyia, daughter of Erechtheus, bare to Boreas on the verge of wintry",
+    "respalda": "Zetes y Calais, hijos del viento Bóreas"
+   },
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas (trad. Seaton)",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "as, and if thou shouldst bear a male child, send him when grown up to Pelasgian Iolcus, to heal the grief of my father and mother if so be that he find them still living, in order that, far away from the ki",
+    "respalda": "Vuelta a Yolco"
+   },
+   {
+    "obra": "Lemprière, Classical Dictionary",
+    "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
+    "cita": "He succeeded his father in the kingdom of Iolchos",
+    "respalda": "Reino de Yolco"
+   }
+  ],
+  "huella": "722fdf6dd5afa2ab"
+ },
+ "cap:jason|vellocino_protector": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Apolodoro, Biblioteca (trad. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "But Ino plotted against the children of Nephele and persuaded the women to parch the wheat",
+    "respalda": "Ino trama contra los hijos"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca (trad. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "gave them a ram with a golden fleece, which she had received from Hermes",
+    "respalda": "Carnero de oro volador, de Hermes; lo manda Néfele"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca (trad. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "Helle slipped into the deep and was drowned, and the sea was called",
+    "respalda": "Hele cae: Helesponto"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca (trad. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "Phrixus sacrificed the ram with the golden fleece to Zeus the god of Escape, and the fleece he gave to Aeetes, who nailed it to an oak in",
+    "respalda": "Carnero ofrecido a Zeus y piel para Eetes"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca (trad. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "nailed it to an oak in a grove of Ares",
+    "respalda": "Vellocino colgado de un roble en el bosque de Ares"
+   },
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas (trad. Seaton)",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "so huge a serpent keeps guard round and about it, deathless and sleepless",
+    "respalda": "Serpiente que no duerme"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "bd31b8234abffc74"
+ },
+ "cap:jason|alquimia_fuerza": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "Aeetes, the son of Helios who shows light to men",
+    "respalda": "Eetes, hijo del Sol"
+   },
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas (trad. Seaton)",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "And he wrought for him bulls with feet of bronze, and their mouths were of bronze, and from them they breathed out a terrible flame of fire",
+    "respalda": "Toros que echan fuego; dientes"
+   },
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas (trad. Seaton)",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "a charm which men say is called the charm of Prometheus",
+    "respalda": "El ungüento de Medea"
+   },
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas (trad. Seaton)",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "could not be wounded by the stroke of bronze nor would he flinch from blazing fire",
+    "respalda": "Protege del fuego"
+   },
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas (trad. Seaton)",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "thought him of the counsels of Medea full of craft, and seized from the plain a huge round boulder, a terrible quoit of Ares Enyalius",
+    "respalda": "La piedra entre los guerreros"
+   },
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas (trad. Seaton)",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "and straightway Hera was the first to speak her thought: “Come, let us go to Cypris",
+    "respalda": "Hera y Atenea recurren a Afrodita para Medea"
+   },
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas (trad. Seaton)",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "so huge a serpent keeps guard round and about it, deathless and sleepless",
+    "respalda": "Serpiente que no duerme"
+   },
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas (trad. Seaton)",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "If a man should anoint his body therewithal",
+    "respalda": "El ungüento se pone en el cuerpo"
+   }
+  ],
+  "huella": "d644a68414c33c85"
+ },
+ "cap:jason|rocas_simplegades": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas (trad. Seaton)",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "But on a sudden, swooping through the clouds, the Harpies with their crooked beaks incessantly snatched the food away from his mouth and hands",
+    "respalda": "Las Arpías le quitan la comida a Fineo"
+   },
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas (trad. Seaton)",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "For Zeus imparted to them tireless strength",
+    "respalda": "Zetes y Calais persiguen a las Arpías"
+   },
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas (trad. Seaton)",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "First entrust the attempt to a dove when ye have sent her forth from the ship",
+    "respalda": "Consejo de Fineo: la paloma"
+   },
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas (trad. Seaton)",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "of the crashing rocks ceaselessly struck their ears, and the sea-washed shores resounded, and then Euphemus grasped the dove in his hand and started to mount the prow",
+    "respalda": "Eufemo suelta la paloma"
+   },
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas (trad. Seaton)",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "And the rocks shore away the end of the dove’s tail-feathers",
+    "respalda": "La paloma pierde plumas de la cola"
+   },
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas (trad. Seaton)",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "And the rocks in one spot at that moment were rooted fast for ever to each other, which thing had been destined by the blessed gods, when a man in his ship s",
+    "respalda": "Las rocas quedan quietas"
+   },
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas (trad. Seaton)",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "There Phineus, son of Agenor, had his home by the sea",
+    "respalda": "Fineo, el adivino"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "845821f4d5ee93c2"
+ },
+ "cap:jason|mapa_argonautas": {
+  "estado": "parcial",
+  "citas": [
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas (trad. Seaton)",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "when Pelias gave the command",
+    "respalda": "Pelias ordena el viaje"
+   },
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas (trad. Seaton)",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "And there appeared the misty mouth of Bosporus and the Mysian hills",
+    "respalda": "Paso por el Bósforo"
+   },
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas (trad. Seaton)",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "First entrust the attempt to a dove when ye have sent her forth from the ship",
+    "respalda": "Consejo de Fineo: la paloma"
+   },
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas (trad. Seaton)",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "And the rocks in one spot at that moment were rooted fast for ever to each other, which thing had been destined by the blessed gods, when a man in his ship s",
+    "respalda": "Las rocas quedan quietas"
+   },
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas (trad. Seaton)",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "rs, until ye round the swift river Rhebas and the black beach, and reach the harbour of the Isle of Thynias",
+    "respalda": "Isla desierta de Tinias y Apolo"
+   },
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas (trad. Seaton)",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "And to them the son of Leto, as he passed from Lycia far away to the countless folk of the Hyperboreans, appeared",
+    "respalda": "Apolo va al norte"
+   },
+   {
+    "obra": "Lemprière, Classical Dictionary",
+    "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
+    "cita": "=Colchis= and =Colchos=, a country of Asia, at the south of Asiatic Sarmatia, east of the Euxine sea, north of Armenia, and west of Iberia, now called _Mingrelia",
+    "respalda": "Cólquida al este del mar Negro"
+   }
+  ],
+  "sin_confirmar": [
+   "Que la Cólquida hoy forme parte de Georgia (Lemprière solo dice Mingrelia)"
+  ],
+  "huella": "b61eab55958b728d"
+ },
+ "cap:jason|encrucijada_dientes": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas (trad. Seaton)",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "And he wrought for him bulls with feet of bronze, and their mouths were of bronze, and from them they breathed out a terrible flame of fire",
+    "respalda": "Toros que echan fuego; dientes"
+   },
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas (trad. Seaton)",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "ickly cleaving it with the share up to the headland, I cast into the furrows the seed, not the corn of Demeter, but the teeth of a dread serpent that grow up into the fashion of armed men",
+    "respalda": "La prueba: arar y sembrar dientes"
+   },
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas (trad. Seaton)",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "And in the helmet he drew from the river’s stream and quenched his thirst with the water",
+    "respalda": "Agua en el casco"
+   },
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas (trad. Seaton)",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "allen on the earth and the storm blasts have dispersed the wintry clouds under the murky night, and all the hosts of the stars appear shining through the gloom",
+    "respalda": "El campo brilla como el cielo"
+   },
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas (trad. Seaton)",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "thought him of the counsels of Medea full of craft, and seized from the plain a huge round boulder, a terrible quoit of Ares Enyalius",
+    "respalda": "La piedra entre los guerreros"
+   },
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas (trad. Seaton)",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "and himself crouched unseen behind his shield, with full confidence",
+    "respalda": "Se esconde tras el escudo"
+   },
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas (trad. Seaton)",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "and speechless amazement seized Aeetes at the rush of the sturdy quoit",
+    "respalda": "El rey mudo"
+   },
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas (trad. Seaton)",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "a charm which men say is called the charm of Prometheus",
+    "respalda": "El ungüento de Medea"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "b52154cad8786a6c"
+ },
+ "cap:jason|reliquia_vellocino": {
+  "estado": "parcial",
+  "citas": [
+   {
+    "obra": "Apolodoro, Biblioteca (trad. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "nailed it to an oak in a grove of Ares",
+    "respalda": "Vellocino colgado de un roble en el bosque de Ares"
+   },
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas (trad. Seaton)",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "so huge a serpent keeps guard round and about it, deathless and sleepless",
+    "respalda": "Serpiente que no duerme"
+   },
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas (trad. Seaton)",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "like to a cloud that blushes red with the fiery beams of the rising sun",
+    "respalda": "Parece una nube al amanecer"
+   },
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas (trad. Seaton)",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "But she with a newly cut spray of juniper, dipping and drawing untempered charms from her mystic brew, sprinkled his eyes, while she chanted her song",
+    "respalda": "Medea duerme al dragón con enebro y canto"
+   },
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas (trad. Seaton)",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "And great as is the hide of a yearling ox or stag, which huntsmen call a brocket, so great in extent was the",
+    "respalda": "Grande como cuero de buey"
+   },
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas (trad. Seaton)",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "and as he moved along, even beneath his feet the sheen rose up from the earth",
+    "respalda": "La luz iluminaba el suelo"
+   },
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas (trad. Seaton)",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "And as a maiden catches on her finely wrought robe the gleam of the moon at the full, as it rises above her high-roofed chamber",
+    "respalda": "Como una chica que atrapa la luz de la luna"
+   },
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas (trad. Seaton)",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "for he feared exceedingly, lest some god or man should meet him and deprive him thereof",
+    "respalda": "Temía que se lo sacaran"
+   },
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas (trad. Seaton)",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "But the son of Aeson restrained them all, and threw over it a mantle newly-woven",
+    "respalda": "Lo tapa con un manto nuevo"
+   },
+   {
+    "obra": "Estrabón, Geografía vol. 2",
+    "url": "https://www.gutenberg.org/cache/epub/44885/pg44885.txt",
+    "cita": "winter torrents are said to bring down even gold, which the Barbarians collect in troughs pierced with holes, and lined with fleeces; and hence the fable of the golden fleece",
+    "respalda": "Estrabón: cueros para juntar oro; origen del mito"
+   },
+   {
+    "obra": "Lemprière, Classical Dictionary",
+    "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
+    "cita": "=Colchis= and =Colchos=, a country of Asia, at the south of Asiatic Sarmatia, east of the Euxine sea, north of Armenia, and west of Iberia, now called _Mingrelia",
+    "respalda": "Cólquida al este del mar Negro"
+   }
+  ],
+  "sin_confirmar": [
+   "Que la Cólquida hoy sea Georgia (Lemprière solo dice Mingrelia)",
+   "Que todavía se discuta si Estrabón tenía razón"
+  ],
+  "huella": "6d1f8a09e5066827"
+ },
+ "ficha:orfeo": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Bulfinch's Mythology",
+    "url": "https://www.gutenberg.org/cache/epub/4928/pg4928.txt",
+    "cita": "Not only his fellow-mortals but wild beasts were softened by his strains",
+    "respalda": "La música amansa a las fieras"
+   },
+   {
+    "obra": "Bulfinch's Mythology",
+    "url": "https://www.gutenberg.org/cache/epub/4928/pg4928.txt",
+    "cita": "Nay, the very trees and rocks were sensible to the charm",
+    "respalda": "Árboles y piedras"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis VIII-XV (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
+    "cita": "1-85] Eurydice, the wife of Orpheus, while sporting in the fields, with other Nymphs, is bitten by a serpent, which causes her death",
+    "respalda": "Una serpiente muerde a Eurídice"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis VIII-XV (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
+    "cita": "Tantalus did not catch at the retreating water, and the wheel of Ixion stood still, {as though} in amazement; the birds did not tear the liver {of Tityus}; and the gr",
+    "respalda": "Se detienen los castigos"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis VIII-XV (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
+    "cita": "The story is, that then, for the first time, the cheeks of the Eumenides, overcome by his music, were wet with tears; nor could the royal consort, nor he who rules the infernal regions, endure",
+    "respalda": "Las Furias lloran"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis VIII-XV (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
+    "cita": "He, enamoured, fearing lest she should flag, and impatient to behold her, turned his eyes; and immediately she sank back again",
+    "respalda": "Condición: no mirar; mira atrás"
+   }
+  ],
+  "huella": "0ff7e7bbf964f532"
+ },
+ "cap:orfeo|base": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas (trad. Seaton)",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "First then let us name Orpheus whom once Calliope bare, it is said, wedded to Thracian Oeagrus",
+    "respalda": "Hijo de Calíope, de Tracia"
+   },
+   {
+    "obra": "Bulfinch's Mythology",
+    "url": "https://www.gutenberg.org/cache/epub/4928/pg4928.txt",
+    "cita": "Not only his fellow-mortals but wild beasts were softened by his strains",
+    "respalda": "La música amansa a las fieras"
+   },
+   {
+    "obra": "Bulfinch's Mythology",
+    "url": "https://www.gutenberg.org/cache/epub/4928/pg4928.txt",
+    "cita": "Nay, the very trees and rocks were sensible to the charm",
+    "respalda": "Árboles y piedras"
+   },
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas (trad. Seaton)",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "in obedience to the behest of Cheiron",
+    "respalda": "Quirón aconsejó llevar a Orfeo"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis VIII-XV (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
+    "cita": "1-85] Eurydice, the wife of Orpheus, while sporting in the fields, with other Nymphs, is bitten by a serpent, which causes her death",
+    "respalda": "Una serpiente muerde a Eurídice"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis VIII-XV (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
+    "cita": "The story is, that then, for the first time, the cheeks of the Eumenides, overcome by his music, were wet with tears; nor could the royal consort, nor he who rules the infernal regions, endure",
+    "respalda": "Las Furias lloran"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis VIII-XV (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
+    "cita": "He, enamoured, fearing lest she should flag, and impatient to behold her, turned his eyes; and immediately she sank back again",
+    "respalda": "Condición: no mirar; mira atrás"
+   }
+  ],
+  "huella": "0b8da03fa9124677"
+ },
+ "cap:orfeo|inframundo": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Ovidio, Metamorfosis VIII-XV (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
+    "cita": "1-85] Eurydice, the wife of Orpheus, while sporting in the fields, with other Nymphs, is bitten by a serpent, which causes her death",
+    "respalda": "Una serpiente muerde a Eurídice"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis VIII-XV (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
+    "cita": "The enjoyment {of her} I beg as a favour",
+    "respalda": "Pide que se la presten un tiempo"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis VIII-XV (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
+    "cita": "Tantalus did not catch at the retreating water, and the wheel of Ixion stood still, {as though} in amazement; the birds did not tear the liver {of Tityus}; and the gr",
+    "respalda": "Se detienen los castigos"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis VIII-XV (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
+    "cita": "Ixion stood still, {as though} in amazement; the birds did not tear the liver {of Tityus}; and the granddaughters of Belus paused at their urns; thou, too, Sisyphus, didst seat thyself on thy stone",
+    "respalda": "Las Bélides dejan de cargar agua"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis VIII-XV (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
+    "cita": "thou, too, Sisyphus, didst seat thyself on thy stone",
+    "respalda": "Sísifo se sienta"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis VIII-XV (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
+    "cita": "The story is, that then, for the first time, the cheeks of the Eumenides, overcome by his music, were wet with tears; nor could the royal consort, nor he who rules the infernal regions, endure",
+    "respalda": "Las Furias lloran"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis VIII-XV (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
+    "cita": "He, enamoured, fearing lest she should flag, and impatient to behold her, turned his eyes; and immediately she sank back again",
+    "respalda": "Condición: no mirar; mira atrás"
+   }
+  ],
+  "huella": "fa79ad0a1a4dee2e"
+ },
+ "cap:orfeo|encrucijada_sirenas": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas (trad. Seaton)",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "and suddenly to the heroes, too, they sent forth from their lips a lily-like voice",
+    "respalda": "El canto como un lirio"
+   },
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas (trad. Seaton)",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "but we will now move from the river and openly fasten our hawsers to the shore",
+    "respalda": "Preparaban las sogas"
+   },
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas (trad. Seaton)",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "son of Oeagrus, stringing in his hands his Bistonian lyre, rung forth the hasty snatch of a rippling melody so that their ears might be filled with the sound of his twanging",
+    "respalda": "Orfeo toca una melodía rápida"
+   },
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas (trad. Seaton)",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "the lyre overcame the maidens’ voice",
+    "respalda": "La lira gana"
+   },
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas (trad. Seaton)",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "and the Sirens kept uttering their ceaseless song",
+    "respalda": "Las sirenas siguen cantando"
+   },
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas (trad. Seaton)",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "alone of the comrades leapt before them all from the polished bench into the sea, even Butes",
+    "respalda": "Solo Butes salta"
+   },
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas (trad. Seaton)",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "rules Eryx, Cypris, in pity snatched him away, while yet in the eddies, and graciously meeting him saved him to dwell on the Lilybean height",
+    "respalda": "Afrodita lo salva y lo lleva a Sicilia"
+   },
+   {
+    "obra": "Homero, Odisea (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/1727/pg1727.txt",
+    "cita": "bind me as I stand upright, with a bond so fast",
+    "respalda": "Ulises resiste con sogas"
+   },
+   {
+    "obra": "Platón, Protágoras (trad. Jowett)",
+    "url": "https://www.gutenberg.org/cache/epub/1591/pg1591.txt",
+    "cita": "troduce him to the poems of other excellent poets, who are the lyric poets; and these they set to music, and make their harmonies and rhythms quite familiar to the children's souls, in order that they may learn to be more gentle, and harmonious, and rhythmical, and so more fitted for speech",
+    "respalda": "Música en la educación de los chicos"
+   },
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas (trad. Seaton)",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "And the west wind and the sounding wave rushing astern bore the ship on",
+    "respalda": "El viento y las olas empujan el barco"
+   }
+  ],
+  "huella": "bc9f54582fc78904"
+ },
+ "cap:orfeo|reliquia_lira": {
+  "estado": "parcial",
+  "citas": [
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "First the new-born child found a tortoise and from its shell contrived the lyre",
+    "respalda": "Hermes hace la lira con una tortuga"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "this song of yours is worth fifty cows",
+    "respalda": "La lira resuelve el pleito por las vacas robadas"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "he held out the lyre: and Phoebus Apollo took it",
+    "respalda": "Hermes le da la lira a Apolo"
+   },
+   {
+    "obra": "Bulfinch's Mythology",
+    "url": "https://www.gutenberg.org/cache/epub/4928/pg4928.txt",
+    "cita": "The cords were nine, in honor of the nine Muses",
+    "respalda": "La lira con nueve cuerdas, una por cada musa"
+   },
+   {
+    "obra": "Lemprière, Classical Dictionary",
+    "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
+    "cita": "He received a lyre from Apollo, or, according to some, from Mercury, upon which he played with such a masterly",
+    "respalda": "Orfeo recibe la lira de Apolo"
+   },
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas (trad. Seaton)",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "First then let us name Orpheus whom once Calliope bare, it is said, wedded to Thracian Oeagrus",
+    "respalda": "Hijo de Calíope, de Tracia"
+   },
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas (trad. Seaton)",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "Men say that he by the music of his songs charmed the stubborn rocks upon the mountains and the course of rivers",
+    "respalda": "Ríos, rocas y árboles"
+   },
+   {
+    "obra": "Bulfinch's Mythology",
+    "url": "https://www.gutenberg.org/cache/epub/4928/pg4928.txt",
+    "cita": "Not only his fellow-mortals but wild beasts were softened by his strains",
+    "respalda": "La música amansa a las fieras"
+   },
+   {
+    "obra": "Lemprière, Classical Dictionary",
+    "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
+    "cita": "his lyre became one of the constellations in the heavens",
+    "respalda": "La lira de Orfeo quedó en el cielo"
+   },
+   {
+    "obra": "A Field Book of the Stars",
+    "url": "https://www.gutenberg.org/cache/epub/20769/pg20769.txt",
+    "cita": "Lyra may be easily distinguished because of the brilliant Vega, its brightest star",
+    "respalda": "La constelación de la Lira y Vega"
+   },
+   {
+    "obra": "Clerke, A Popular History of Astronomy",
+    "url": "https://www.gutenberg.org/cache/epub/28247/pg28247.txt",
+    "cita": "Vega photographed at Harvard College",
+    "respalda": "Vega fotografiada en 1850"
+   },
+   {
+    "obra": "Clerke, A Popular History of Astronomy",
+    "url": "https://www.gutenberg.org/cache/epub/28247/pg28247.txt",
+    "cita": "The earliest chemical star-pictures were those of Castor and Vega, obtained with the Cambridge refractor in 1850 by Whipple of Boston under the direction of W",
+    "respalda": "De las primeras estrellas fotografiadas"
+   }
+  ],
+  "sin_confirmar": [
+   "Que desde Argentina Vega se busque en invierno, baja hacia el norte"
+  ],
+  "huella": "16b54f589594a101"
+ },
+ "ficha:ariadna": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Apolodoro, Epítome (trad. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg002/tlg0548.tlg002.perseus-eng2.xml",
+    "cita": "she besought Daedalus to disclose the way out of the labyrinth",
+    "respalda": "Ariadna le pide la salida a Dédalo"
+   },
+   {
+    "obra": "Apolodoro, Epítome (trad. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg002/tlg0548.tlg002.perseus-eng2.xml",
+    "cita": "And at his suggestion she gave Theseus a clue",
+    "respalda": "Le da el ovillo a Teseo por consejo de Dédalo"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca (trad. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "He had the face of a bull, but the rest of him was human; and Minos, in compliance with certain oracles, shut him up and guar",
+    "respalda": "El Minotauro, mitad toro, en el laberinto"
+   }
+  ],
+  "huella": "cfe71ea31b37484d"
+ },
+ "cap:ariadna|base": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Apolodoro, Epítome (trad. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg002/tlg0548.tlg002.perseus-eng2.xml",
+    "cita": "she besought Daedalus to disclose the way out of the labyrinth",
+    "respalda": "Ariadna le pide la salida a Dédalo"
+   },
+   {
+    "obra": "Apolodoro, Epítome (trad. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg002/tlg0548.tlg002.perseus-eng2.xml",
+    "cita": "And at his suggestion she gave Theseus a clue",
+    "respalda": "Le da el ovillo a Teseo por consejo de Dédalo"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca (trad. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "He had the face of a bull, but the rest of him was human; and Minos, in compliance with certain oracles, shut him up and guar",
+    "respalda": "El Minotauro, mitad toro, en el laberinto"
+   },
+   {
+    "obra": "Pausanias, Descripción de Grecia vol. 1 (trad. Shilleto)",
+    "url": "https://www.gutenberg.org/cache/epub/68946/pg68946.txt",
+    "cita": "he Athenians had had no hand in the death of Androgeos,) and did great damage, until it was covenanted to send annually seven maidens and seven boys to Crete to the Minotaur, who was fabled to live in the Labyrinth at Gnossus",
+    "respalda": "Tributo de Atenas a Creta"
+   },
+   {
+    "obra": "Pausanias, Descripción de Grecia vol. 1 (trad. Shilleto)",
+    "url": "https://www.gutenberg.org/cache/epub/68946/pg68946.txt",
+    "cita": "Ariadne asleep, Theseus putting out to sea, and Dionysus coming to carry her off",
+    "respalda": "Abandonada dormida; llega Dioniso"
+   },
+   {
+    "obra": "Lemprière, Classical Dictionary",
+    "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
+    "cita": "notaur, he carried her away according to the promise he had made, and married her; but when he arrived at the island of Naxos he forsook her, though she was already pregnant, and repaid his love with the most endeari",
+    "respalda": "En Naxos la dejó"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "golden-haired Dionysus made brown-haired Ariadne, the daughter of Minos, his buxom wife: and the son of Cronos made her deathless",
+    "respalda": "Se casa con Dioniso y Zeus la hace inmortal"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca (trad. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "to which the Athenians every year sent seven youths and as many damsels",
+    "respalda": "Atenas enviaba jóvenes al laberinto"
+   }
+  ],
+  "huella": "4b35f9dd8aad33be"
+ },
+ "cap:ariadna|corona_cielo": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Pausanias, Descripción de Grecia vol. 1 (trad. Shilleto)",
+    "url": "https://www.gutenberg.org/cache/epub/68946/pg68946.txt",
+    "cita": "Ariadne asleep, Theseus putting out to sea, and Dionysus coming to carry her off",
+    "respalda": "Abandonada dormida; llega Dioniso"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "golden-haired Dionysus made brown-haired Ariadne, the daughter of Minos, his buxom wife: and the son of Cronos made her deathless",
+    "respalda": "Se casa con Dioniso y Zeus la hace inmortal"
+   },
+   {
+    "obra": "Apolodoro, Epítome (trad. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg002/tlg0548.tlg002.perseus-eng2.xml",
+    "cita": "/name> he enjoyed her, and begat Thoas, Staphylus, Oenopion, and Peparethus",
+    "respalda": "Tuvieron hijos"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis VIII-XV (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
+    "cita": "serted and greatly lamenting, Liber embraces and aids; and, that she may be famed by a lasting Constellation, he places in the heavens the crown taken from off her head",
+    "respalda": "Dioniso lanza la corona al cielo"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis VIII-XV (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
+    "cita": "its jewels are suddenly changed into fires, and they settle in their places, the shape of the crown {still} remaining",
+    "respalda": "Las piedras se vuelven fuegos"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis VIII-XV (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
+    "cita": "ven by Bacchus to Ariadne as a marriage present; while others state that it was made by Vulcan of gold and Indian jewels",
+    "respalda": "Otra versión: de oro y piedras de la India, hecha por Vulcano"
+   },
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas (trad. Seaton)",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "a crown of stars, which men call Ariadne’s crown",
+    "respalda": "Apolonio llama corona de Ariadna a esas estrellas"
+   },
+   {
+    "obra": "Lemprière, Classical Dictionary",
+    "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
+    "cita": "me writers, Bacchus loved her after Theseus had forsaken her, and he gave her a crown of seven stars, which, after her death, was made a constellation",
+    "respalda": "Siete estrellas"
+   },
+   {
+    "obra": "A Field Book of the Stars",
+    "url": "https://www.gutenberg.org/cache/epub/20769/pg20769.txt",
+    "cita": "No two of the seven stars composing the Crown",
+    "respalda": "Corona Boreal de siete estrellas"
+   }
+  ],
+  "huella": "84350ae674db3d5d"
+ },
+ "cap:ariadna|reliquia_hilo": {
+  "estado": "parcial",
+  "citas": [
+   {
+    "obra": "Apolodoro, Epítome (trad. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg002/tlg0548.tlg002.perseus-eng2.xml",
+    "cita": "she besought Daedalus to disclose the way out of the labyrinth",
+    "respalda": "Ariadna le pide la salida a Dédalo"
+   },
+   {
+    "obra": "Apolodoro, Epítome (trad. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg002/tlg0548.tlg002.perseus-eng2.xml",
+    "cita": "And at his suggestion she gave Theseus a clue",
+    "respalda": "Le da el ovillo a Teseo por consejo de Dédalo"
+   },
+   {
+    "obra": "Apolodoro, Epítome (trad. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg002/tlg0548.tlg002.perseus-eng2.xml",
+    "cita": "offered to help him if he would agree to carry her away",
+    "respalda": "Promesa de llevarla a Atenas"
+   },
+   {
+    "obra": "Webster's Unabridged Dictionary",
+    "url": "https://www.gutenberg.org/cache/epub/29765/pg29765.txt",
+    "cita": "CLEW; CLUE Clew, Clue, n. Etym: [OE. clewe, clowe, clue, AS. cleowen, cliwen, clywe ball of thread; akin to D. kluwen, OHG. chliwa, chliuwa, G. dim. kl",
+    "respalda": "«clew» viene de una voz antigua para ovillo"
+   },
+   {
+    "obra": "Webster's Unabridged Dictionary",
+    "url": "https://www.gutenberg.org/cache/epub/29765/pg29765.txt",
+    "cita": "That which guides or directs one in anything of a doubtful or intricate nature; that which gives a hint in the solution of a mystery",
+    "respalda": "De ahí «clue», pista"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca (trad. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "Now the Labyrinth which Daedalus constructed was a chamber",
+    "respalda": "Dédalo construyó el laberinto"
+   },
+   {
+    "obra": "Apolodoro, Epítome (trad. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg002/tlg0548.tlg002.perseus-eng2.xml",
+    "cita": "Theseus fastened it to the door, and, drawing it after him, entered in",
+    "respalda": "El hilo atado en la puerta"
+   }
+  ],
+  "sin_confirmar": [
+   "Que en español se diga «perder el hilo» (uso del idioma, sin diccionario abierto)"
+  ],
+  "huella": "5d225503c2b1e0d7"
+ },
+ "ficha:atalanta": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Lemprière, Classical Dictionary",
+    "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
+    "cita": "She dedicated her time to hunting, and resolved to live in celibacy",
+    "respalda": "Cazadora"
+   },
+   {
+    "obra": "Lemprière, Classical Dictionary",
+    "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
+    "cita": "As she was almost invincible in running, many of her suitors perished in the attempt, till Hippomenes the son of Macareus proposed himself as her admirer",
+    "respalda": "Corredora imbatible; los perdedores morían"
+   },
+   {
+    "obra": "Lemprière, Classical Dictionary",
+    "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
+    "cita": "While Atalanta, charmed at the sight, stopped to gather the apples, Hippomenes hastened on his course, arrived first at the goal, and obtained Atalanta in marriage",
+    "respalda": "Se distrae y pierde"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca (trad. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "Atalanta, daughter of Schoeneus, from",
+    "respalda": "Según Apolodoro navegó en el Argo"
+   },
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas (trad. Seaton)",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "but he himself of his own accord prevented the maid, for he feared bitter strife on account of her love",
+    "respalda": "Según Apolonio, Jasón no la dejó embarcar"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "76ddbab31397627e"
+ },
+ "cap:atalanta|base": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Lemprière, Classical Dictionary",
+    "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
+    "cita": "She dedicated her time to hunting, and resolved to live in celibacy",
+    "respalda": "Cazadora"
+   },
+   {
+    "obra": "Lemprière, Classical Dictionary",
+    "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
+    "cita": "As she was almost invincible in running, many of her suitors perished in the attempt, till Hippomenes the son of Macareus proposed himself as her admirer",
+    "respalda": "Corredora imbatible; los perdedores morían"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis VIII-XV (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
+    "cita": "For my father was Megareus, Onchestius his;[57] Neptune was his grandsire; I am the great grandson of the king of the waves",
+    "respalda": "Hipómenes, de Beocia"
+   },
+   {
+    "obra": "Lemprière, Classical Dictionary",
+    "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
+    "cita": "While Atalanta, charmed at the sight, stopped to gather the apples, Hippomenes hastened on his course, arrived first at the goal, and obtained Atalanta in marriage",
+    "respalda": "Se distrae y pierde"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis VIII-XV (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
+    "cita": "The maiden seemed to be in doubt, whether she should fetch it; I forced her to take it up, and added weight to the apple, when she had taken it up, and I impeded her, both by the heaviness of the burden, and the delay in reaching it",
+    "respalda": "La última manzana, más pesada"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis VIII-XV (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
+    "cita": "turn thanks to me, and the tribute of frankincense? but, in his ingratitude, he gave me neither thanks nor frankincense",
+    "respalda": "Hipómenes no agradeció"
+   },
+   {
+    "obra": "Lemprière, Classical Dictionary",
+    "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
+    "cita": "d the temple of Cybele; and the goddess was so offended at their impiety, and at the profanation of her house, that she changed them into two lions",
+    "respalda": "Convertidos en leones"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca (trad. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "Atalanta, daughter of Schoeneus, from",
+    "respalda": "Según Apolodoro navegó en el Argo"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis VIII-XV (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
+    "cita": "I carried three golden apples, that I had plucked, in my hand",
+    "respalda": "La diosa del amor le da tres manzanas de oro"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "662b4df7973dbc03"
+ },
+ "cap:atalanta|jabali": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Ovidio, Metamorfosis VIII-XV (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
+    "cita": "forgot Diana in his sacrifices. A wild boar, the same year having ravaged some part of his dominions",
+    "respalda": "El rey olvidó la ofrenda; llega el jabalí"
+   },
+   {
+    "obra": "Lemprière, Classical Dictionary",
+    "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
+    "cita": "She was present at the hunting of the Calydonian boar, which she first wounded, and she received the head as a present from Meleager, who was enamoured of her",
+    "respalda": "Primera en herir al jabalí; Meleagro le da el premio"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis VIII-XV (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
+    "cita": "the hand of the son of Œneus has different success; and of two discharged by him, the first spear is fastened in the earth, the se",
+    "respalda": "Meleagro da el golpe final"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis VIII-XV (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
+    "cita": "Immediately he gives her the skin as the spoil, thick with the stiffening bristles, and the head remarkable for the huge tusks",
+    "respalda": "Le entregan el premio"
+   }
+  ],
+  "huella": "b636386b43df0d5f"
+ },
+ "ficha:belerofonte": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Píndaro, Odas (trad. Myers)",
+    "url": "https://www.gutenberg.org/cache/epub/10717/pg10717.txt",
+    "cita": "maiden Pallas brought to him a bit with head-band of gold",
+    "respalda": "Atenea le da la brida de oro"
+   },
+   {
+    "obra": "Píndaro, Odas (trad. Myers)",
+    "url": "https://www.gutenberg.org/cache/epub/10717/pg10717.txt",
+    "cita": "he longed to bridle the snaky Gorgon's son, Pegasos, at Peirene's spring",
+    "respalda": "Domó a Pegaso junto a Pirene"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "ing, but a goddess, for she had the head of a lion and the tail of a serpent, while her body was that of a goat, and she breathed forth flames of fire; but Bellerophon slew her, for he was guided by signs from",
+    "respalda": "La Quimera: león, cabra, serpiente, fuego"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca (trad. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "soaring on high shot down the Chimera from the height",
+    "respalda": "La venció desde el aire con flechas"
+   }
+  ],
+  "huella": "2e79f71ff466f20a"
+ },
+ "cap:belerofonte|base": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Píndaro, Odas (trad. Myers)",
+    "url": "https://www.gutenberg.org/cache/epub/10717/pg10717.txt",
+    "cita": "maiden Pallas brought to him a bit with head-band of gold",
+    "respalda": "Atenea le da la brida de oro"
+   },
+   {
+    "obra": "Píndaro, Odas (trad. Myers)",
+    "url": "https://www.gutenberg.org/cache/epub/10717/pg10717.txt",
+    "cita": "he longed to bridle the snaky Gorgon's son, Pegasos, at Peirene's spring",
+    "respalda": "Domó a Pegaso junto a Pirene"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "ing, but a goddess, for she had the head of a lion and the tail of a serpent, while her body was that of a goat, and she breathed forth flames of fire; but Bellerophon slew her, for he was guided by signs from",
+    "respalda": "La Quimera: león, cabra, serpiente, fuego"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca (trad. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "soaring on high shot down the Chimera from the height",
+    "respalda": "La venció desde el aire con flechas"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "For Antea, wife of Proetus, lusted after him, and would have had him lie with her in secret",
+    "respalda": "La acusación en la corte de Preto"
+   },
+   {
+    "obra": "Lemprière, Classical Dictionary",
+    "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
+    "cita": "hospitality by punishing Bellerophon, sent him away to his father-in-law Jobates king of Lycia, and gave him a letter, in which he begged the king to punish with death a man who had so dishonourably treated his daughter",
+    "respalda": "Carta a Yóbates para que lo maten"
+   },
+   {
+    "obra": "Lemprière, Classical Dictionary",
+    "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
+    "cita": "Jobates, to satisfy his son-in-law, sent Bellerophon to conquer a horrible monster called Chimæra, in which dangerous expedition he hoped, and was even assured, h",
+    "respalda": "La misión de la Quimera"
+   },
+   {
+    "obra": "Píndaro, Odas (trad. Myers)",
+    "url": "https://www.gutenberg.org/cache/epub/10717/pg10717.txt",
+    "cita": "in the city of Peirene his sire bare rule",
+    "respalda": "Belerofonte, de Corinto"
+   }
+  ],
+  "huella": "fe0a61dc97e4f94c"
+ },
+ "cap:belerofonte|limite_vuelo": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "Then the king knew that he must be the valiant offspring of a god, so he kept him in Lycia, gave him his daughter in marriage",
+    "respalda": "Yóbates le da a su hija"
+   },
+   {
+    "obra": "Murray, Manual of Mythology",
+    "url": "https://www.gutenberg.org/cache/epub/61901/pg61901.txt",
+    "cita": "Zeus sent a gadfly to sting the horse",
+    "respalda": "El tábano de Zeus"
+   },
+   {
+    "obra": "Murray, Manual of Mythology",
+    "url": "https://www.gutenberg.org/cache/epub/61901/pg61901.txt",
+    "cita": "Pegasus cast off Bellerophon, and flew of his own accord to the stables of Zeus, whose thunder-chariot he has ever sinc",
+    "respalda": "Pegaso sigue solo a los establos de Zeus"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "he wandered all desolate and dismayed upon the Alean plain, gnawing at his own heart, and shunning the path of man",
+    "respalda": "Vagó solo el resto de su vida"
+   },
+   {
+    "obra": "Bulfinch's Mythology",
+    "url": "https://www.gutenberg.org/cache/epub/4928/pg4928.txt",
+    "cita": "At last Bellerophon by his pride and presumption drew upon himself the anger of the gods; it is said he even attempted to fly up into heaven on his winged steed, but Ju",
+    "respalda": "Soberbia"
+   },
+   {
+    "obra": "Píndaro, Odas (trad. Myers)",
+    "url": "https://www.gutenberg.org/cache/epub/10717/pg10717.txt",
+    "cita": "Pegasos hath in Olympus found a home in the ancient stalls of Zeus",
+    "respalda": "Pegaso en los establos de Zeus"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "brings to wise Zeus the thunder and lightning",
+    "respalda": "Lleva los rayos a Zeus"
+   },
+   {
+    "obra": "Hesíodo, Trabajos y días (griego)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0020/tlg002/tlg0020.tlg002.perseus-grc2.xml",
+    "cita": "ἀφραδίῃς· ὕβριν γὰρ ἀτάσθαλον οὐκ ἐδύναντο",
+    "respalda": "La palabra griega hybris (desmesura)"
+   }
+  ],
+  "huella": "c5ba98f6da1671d7"
+ },
+ "cap:belerofonte|mapa_belerofonte": {
+  "estado": "parcial",
+  "citas": [
+   {
+    "obra": "Píndaro, Odas (trad. Myers)",
+    "url": "https://www.gutenberg.org/cache/epub/10717/pg10717.txt",
+    "cita": "he longed to bridle the snaky Gorgon's son, Pegasos, at Peirene's spring",
+    "respalda": "Domó a Pegaso junto a Pirene"
+   },
+   {
+    "obra": "Frazer, Studies in Greek Scenery",
+    "url": "https://www.gutenberg.org/cache/epub/56002/pg56002.txt",
+    "cita": "the true Pirene described by Pausanias has lately been discovered",
+    "respalda": "La fuente Pirene existió y se hallaron sus restos"
+   },
+   {
+    "obra": "Lemprière, Classical Dictionary",
+    "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
+    "cita": "=Tirynthus=, a town of Argolis in the Peloponnesus, founded by Tyrinx son of Argus",
+    "respalda": "Tirinto, en la Argólide"
+   },
+   {
+    "obra": "Lemprière, Classical Dictionary",
+    "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
+    "cita": "hospitality by punishing Bellerophon, sent him away to his father-in-law Jobates king of Lycia, and gave him a letter, in which he begged the king to punish with death a man who had so dishonourably treated his daughter",
+    "respalda": "Carta a Yóbates para que lo maten"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis I-VII (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/21765/pg21765.txt",
+    "cita": "Lycia was a province of Asia Minor, on the shores of the Mediterranean Sea",
+    "respalda": "Licia, en Asia Menor"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca (trad. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "soaring on high shot down the Chimera from the height",
+    "respalda": "La venció desde el aire con flechas"
+   },
+   {
+    "obra": "Plinio, Historia natural vol. 1 (trad. Bostock)",
+    "url": "https://www.gutenberg.org/cache/epub/57493/pg57493.txt",
+    "cita": "Mount Chimæra[3897], which sends forth flames by night, and the city of Hephæstium",
+    "respalda": "Monte Quimera con llamas, en Licia"
+   },
+   {
+    "obra": "Plinio, Historia natural vol. 1 (trad. Bostock)",
+    "url": "https://www.gutenberg.org/cache/epub/57493/pg57493.txt",
+    "cita": "Here too formerly stood the city of Olympus[3899]; now we find the mountain places known as Gagæ[3900], Corydalla[3901], an",
+    "respalda": "La antigua ciudad de Olimpo, allí cerca"
+   },
+   {
+    "obra": "Hogarth, Accidents of an Antiquary's Life",
+    "url": "https://www.gutenberg.org/cache/epub/70857/pg70857.txt",
+    "cita": "emulously offered guidance to _Yanár_, the Fire, assuming without further question that, like our royal forerunner, we were come to see Chimaera",
+    "respalda": "El lugar llamado Yanar, «el fuego», o Quimera"
+   },
+   {
+    "obra": "Hogarth, Accidents of an Antiquary's Life",
+    "url": "https://www.gutenberg.org/cache/epub/70857/pg70857.txt",
+    "cita": "A huddle of mean ruins lay in the desolate clearing, which looked like the tailing of a furnace, and smelt of leaking coal gas",
+    "respalda": "Llamas alimentadas por gas"
+   }
+  ],
+  "sin_confirmar": [
+   "Que las llamas sigan encendidas hoy (la fuente, Hogarth, es de comienzos del siglo XX)",
+   "Que «taş» sea «piedra» y el nombre turco completo Yanartaş",
+   "Que Licia corresponda hoy a la costa sur de Turquía (se citó Asia Menor)"
+  ],
+  "huella": "586aef141d6fb9ad"
+ },
+ "ficha:pandora": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "And he bade famous Hephaestus make haste and mix earth with water and to put in it the voice and strength of human kind, and fashion a sweet, lovely maiden-shape, li",
+    "respalda": "Hefesto la modela con tierra y agua"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "and Athene to teach her needlework and the weaving of the varied web",
+    "respalda": "Atenea le enseña; Afrodita le da encanto"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "he called this woman Pandora 1302, because all they who dwelt on Olympus gave each a gift, a plague to men who eat bread",
+    "respalda": "Pandora: todos los dones"
+   },
+   {
+    "obra": "Bulfinch's Mythology",
+    "url": "https://www.gutenberg.org/cache/epub/4928/pg4928.txt",
+    "cita": "yet entrusted with a box she was cautioned not to open, but, curious, she opened it, and out flew all the ills of",
+    "respalda": "Versión posterior: prohibido abrirla"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "the woman took off the great lid of the jar 1303 with her hands and scattered all these and her thought caused sorrow and m",
+    "respalda": "Levanta la tapa de la jarra"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "Only Hope remained there in an unbreakable home within under the rim of the great jar, and did not fly out at the door; for ere that, the lid of the jar stopped her",
+    "respalda": "La esperanza queda bajo el borde"
+   }
+  ],
+  "huella": "a281ac4b86ec3aa4"
+ },
+ "cap:pandora|base": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "And he bade famous Hephaestus make haste and mix earth with water and to put in it the voice and strength of human kind, and fashion a sweet, lovely maiden-shape, li",
+    "respalda": "Hefesto la modela con tierra y agua"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "and Athene to teach her needlework and the weaving of the varied web",
+    "respalda": "Atenea le enseña; Afrodita le da encanto"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "he called this woman Pandora 1302, because all they who dwelt on Olympus gave each a gift, a plague to men who eat bread",
+    "respalda": "Pandora: todos los dones"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "And Epimetheus did not think on what Prometheus had said to him, bidding him never take a gift of Olympian Zeus, but to send it back for fear it mig",
+    "respalda": "Epimeteo acepta el regalo pese al aviso"
+   },
+   {
+    "obra": "Bulfinch's Mythology",
+    "url": "https://www.gutenberg.org/cache/epub/4928/pg4928.txt",
+    "cita": "yet entrusted with a box she was cautioned not to open, but, curious, she opened it, and out flew all the ills of",
+    "respalda": "Versión posterior: prohibido abrirla"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "the woman took off the great lid of the jar 1303 with her hands and scattered all these and her thought caused sorrow and m",
+    "respalda": "Levanta la tapa de la jarra"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "Of themselves diseases come upon men continually by day and by night, bringing mischief to mortals silently; for wis",
+    "respalda": "Los males se esparcen"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "Only Hope remained there in an unbreakable home within under the rim of the great jar, and did not fly out at the door; for ere that, the lid of the jar stopped her",
+    "respalda": "La esperanza queda bajo el borde"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "and the divine Graces and queenly Persuasion put necklaces of gold upon her, and the rich-haired Hours crowned her head with spring flowers",
+    "respalda": "Gracias: joyas; Horas: flores"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "contrived within her lies and crafty words and a deceitful nature",
+    "respalda": "Hermes: palabras astutas y carácter engañoso"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "51c4d24bee22ba66"
+ },
+ "cap:pandora|caja_esperanza": {
+  "estado": "parcial",
+  "citas": [
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "He hid fire; but that the noble son of Iapetus stole again for men from Zeus the counsellor in a hollow fennel-stalk",
+    "respalda": "Zeus escondió el fuego y Prometeo lo robó en una caña hueca"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "therefore he planned sorrow and mischief against men",
+    "respalda": "Zeus responde con males para los hombres"
+   },
+   {
+    "obra": "Bulfinch's Mythology",
+    "url": "https://www.gutenberg.org/cache/epub/4928/pg4928.txt",
+    "cita": "yet entrusted with a box she was cautioned not to open, but, curious, she opened it, and out flew all the ills of",
+    "respalda": "Versión posterior: prohibido abrirla"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "the woman took off the great lid of the jar 1303 with her hands and scattered all these and her thought caused sorrow and m",
+    "respalda": "Levanta la tapa de la jarra"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "Of themselves diseases come upon men continually by day and by night, bringing mischief to mortals silently; for wis",
+    "respalda": "Los males se esparcen"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "Only Hope remained there in an unbreakable home within under the rim of the great jar, and did not fly out at the door; for ere that, the lid of the jar stopped her",
+    "respalda": "La esperanza queda bajo el borde"
+   },
+   {
+    "obra": "Hesíodo, Trabajos y días (griego)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0020/tlg002/tlg0020.tlg002.perseus-grc2.xml",
+    "cita": "ἀλλὰ γυνὴ χείρεσσι πίθου μέγα πῶμʼ ἀφελοῦσα",
+    "respalda": "En griego, la jarra es un pithos"
+   },
+   {
+    "obra": "Bulfinch's Mythology",
+    "url": "https://www.gutenberg.org/cache/epub/4928/pg4928.txt",
+    "cita": "Another story is that Pandora was sent in good faith, by Jupiter, to bless man; that she was furnished with a box, containing her marriage presents, into which every god had put some blessing",
+    "respalda": "Versiones con una caja"
+   }
+  ],
+  "sin_confirmar": [
+   "Que el pithos fuera la vasija donde se guardaba el grano o el aceite"
+  ],
+  "huella": "7f97ba043cf9f5af"
+ },
+ "ficha:aracne": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Ovidio, Metamorfosis I-VII (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/21765/pg21765.txt",
+    "cita": "Let her contend with me. There is nothing which, if conquered, I should refuse",
+    "respalda": "Desafía a Atenea"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis I-VII (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/21765/pg21765.txt",
+    "cita": "Pallas could not blame that work, nor could Envy {censure} it",
+    "respalda": "Sin defecto; Atenea rompe el tapiz"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis I-VII (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/21765/pg21765.txt",
+    "cita": "The head of herself, {now} small as well throughout her whole body, becomes very small",
+    "respalda": "Se convierte en araña"
+   }
+  ],
+  "huella": "938ac872763fc036"
+ },
+ "cap:aracne|base": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Ovidio, Metamorfosis I-VII (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/21765/pg21765.txt",
+    "cita": "she used to live in the little {town} of Hypæpæ",
+    "respalda": "Vivía en Hipepa"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis I-VII (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/21765/pg21765.txt",
+    "cita": "Idmon, of Colophon,[1] her father, used to dye the soaking wool",
+    "respalda": "Su padre teñía lana de púrpura"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis I-VII (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/21765/pg21765.txt",
+    "cita": "[4] Often did the Nymphs desert the vineyards of their own Tymolus, that they might look at her admirable workmanship; {often} did the Nymphs of the {river} Pactolus",
+    "respalda": "Las ninfas iban a mirarla"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis I-VII (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/21765/pg21765.txt",
+    "cita": "Let her contend with me. There is nothing which, if conquered, I should refuse",
+    "respalda": "Desafía a Atenea"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis I-VII (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/21765/pg21765.txt",
+    "cita": "Pallas personates an old woman",
+    "respalda": "Atenea se disfraza de anciana"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis I-VII (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/21765/pg21765.txt",
+    "cita": "she adds, in four {different} parts, four contests bright in their coloring",
+    "respalda": "Escenas de mortales castigados por desafiar a los dioses"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis I-VII (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/21765/pg21765.txt",
+    "cita": "She surrounds the exterior borders with peaceful olive",
+    "respalda": "Borde de olivo"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis I-VII (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/21765/pg21765.txt",
+    "cita": "The extreme part of the web, being enclosed in a fine border, had flowers interwoven with the twining ivy",
+    "respalda": "Borde de hiedra y flores"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis I-VII (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/21765/pg21765.txt",
+    "cita": "Pallas could not blame that work, nor could Envy {censure} it",
+    "respalda": "Sin defecto; Atenea rompe el tapiz"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis I-VII (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/21765/pg21765.txt",
+    "cita": "The head of herself, {now} small as well throughout her whole body, becomes very small",
+    "respalda": "Se convierte en araña"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis I-VII (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/21765/pg21765.txt",
+    "cita": "let the same decree of punishment be pronounced against thy race, and against thy latest posterity, that thou mayst not be free from care in time to come",
+    "respalda": "También sus descendientes"
+   }
+  ],
+  "huella": "5cd81f6fd0ca81a2"
+ },
+ "cap:aracne|concurso_telar": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Ovidio, Metamorfosis I-VII (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/21765/pg21765.txt",
+    "cita": "Let her contend with me. There is nothing which, if conquered, I should refuse",
+    "respalda": "Desafía a Atenea"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis I-VII (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/21765/pg21765.txt",
+    "cita": "There, too, the pliant gold is mixed with the threads, and ancient subjects are represented on the webs",
+    "respalda": "Hilos de oro"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis I-VII (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/21765/pg21765.txt",
+    "cita": "Pallas could not blame that work, nor could Envy {censure} it",
+    "respalda": "Sin defecto; Atenea rompe el tapiz"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis I-VII (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/21765/pg21765.txt",
+    "cita": "The head of herself, {now} small as well throughout her whole body, becomes very small",
+    "respalda": "Se convierte en araña"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis I-VII (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/21765/pg21765.txt",
+    "cita": "let the same decree of punishment be pronounced against thy race, and against thy latest posterity, that thou mayst not be free from care in time to come",
+    "respalda": "También sus descendientes"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "7224e18aa666bee6"
+ },
+ "ficha:midas": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Ovidio, Metamorfosis VIII-XV (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
+    "cita": "es by Bacchus, who deserts Thrace, and betakes himself to Phrygia; where Midas, for his care of Silenus, receives the power of making gold",
+    "respalda": "Dioniso le concede el deseo"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis VIII-XV (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
+    "cita": "whether he touches the gifts of Ceres with his right hand, the gifts of Ceres, {as gold}, become hard",
+    "respalda": "El pan se endurece"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis VIII-XV (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
+    "cita": "you could see liquid gold flowing through his jaws",
+    "respalda": "La bebida se vuelve oro"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis VIII-XV (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
+    "cita": "Grant me pardon, father Lenæus; I have done wrong, but have pity on me, I pray, and deliver me from this specious calamity!” Bacchus, the gentle Di",
+    "respalda": "Ruega que se lo quite"
+   }
+  ],
+  "huella": "e946f33d1c3b992d"
+ },
+ "cap:midas|base": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Bulfinch's Mythology",
+    "url": "https://www.gutenberg.org/cache/epub/4928/pg4928.txt",
+    "cita": "Midas was king of Phrygia",
+    "respalda": "Rey de Frigia"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis VIII-XV (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
+    "cita": "es by Bacchus, who deserts Thrace, and betakes himself to Phrygia; where Midas, for his care of Silenus, receives the power of making gold",
+    "respalda": "Dioniso le concede el deseo"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis VIII-XV (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
+    "cita": "he pulls down a twig from a holm-oak, growing on a bough not lofty; the twig becomes gold",
+    "respalda": "Rama de roble, piedra"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis VIII-XV (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
+    "cita": "He plucks some dry ears of corn, that wheat is golden",
+    "respalda": "Espigas de oro"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis VIII-XV (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
+    "cita": "whether he touches the gifts of Ceres with his right hand, the gifts of Ceres, {as gold}, become hard",
+    "respalda": "El pan se endurece"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis VIII-XV (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
+    "cita": "you could see liquid gold flowing through his jaws",
+    "respalda": "La bebida se vuelve oro"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis VIII-XV (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
+    "cita": "Grant me pardon, father Lenæus; I have done wrong, but have pity on me, I pray, and deliver me from this specious calamity!” Bacchus, the gentle Di",
+    "respalda": "Ruega que se lo quite"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis VIII-XV (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
+    "cita": "red, go,” said he, “to the river adjoining to great Sardis,[10] and trace thy way, meeting the waters as they fall from the height of the mountain, until thou comest to the rise",
+    "respalda": "Baño en el Pactolo"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis VIII-XV (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
+    "cita": "” The king placed himself beneath the waters prescribed; the golden virtue tinged the river, and departed from the human body into the stream",
+    "respalda": "El río queda con oro"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis VIII-XV (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
+    "cita": "he assumes the ears of the slowly moving ass",
+    "respalda": "Orejas de burro"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "Midas, king of Phrygia, alone demurred at this decision, having the bad taste to prefer the uncouth tones of the Pan's pipe to the refined melodies of Apollo's lyre",
+    "respalda": "Solo Midas protesta"
+   }
+  ],
+  "huella": "5b957dc4ffdbf27b"
+ },
+ "cap:midas|orejas": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Ovidio, Metamorfosis VIII-XV (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
+    "cita": "He then touches the strings with a skilful thumb; charmed by the sweetness of which, Tmolus bids Pan to hold his reeds in submission to the lyre; and the judgment and decision of the sacred mountain pleases them all",
+    "respalda": "El juez es el monte Tmolo"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "Midas, king of Phrygia, alone demurred at this decision, having the bad taste to prefer the uncouth tones of the Pan's pipe to the refined melodies of Apollo's lyre",
+    "respalda": "Solo Midas protesta"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis VIII-XV (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
+    "cita": "he assumes the ears of the slowly moving ass",
+    "respalda": "Orejas de burro"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis VIII-XV (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
+    "cita": "But a servant, who was wont to cut his hair, when long, with the steel {scissars}, saw it; who, when he did not dare disclose the disgraceful t",
+    "respalda": "Turbante y peluquero"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis VIII-XV (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
+    "cita": "cret, retired, and dug up the ground, and disclosed, in a low voice, what kind of ears he had beheld on his master, and whispered it to the earth cast up",
+    "respalda": "Susurra el secreto a un pozo"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis VIII-XV (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
+    "cita": "There, a grove, thick set with quivering reeds, began to rise; and as soon as it came to maturity, after a complete year, it betrayed its planter",
+    "respalda": "Las cañas repiten el secreto"
+   }
+  ],
+  "huella": "116a5b2c23ca51b6"
+ },
+ "ficha:pegaso": {
+  "estado": "parcial",
+  "citas": [
+   {
+    "obra": "Lemprière, Classical Dictionary",
+    "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
+    "cita": "As soon as born he left the earth, and flew up into heaven, or rather, according to Ovid, he fixed",
+    "respalda": "Caballo alado que voló al cielo"
+   },
+   {
+    "obra": "Lemprière, Classical Dictionary",
+    "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
+    "cita": "It first rose from the ground, when struck by the feet of the horse Pegasus, whence the name ἱππου κρηνη, _the horse’s fountain_",
+    "respalda": "La fuente de las musas, Hipocrene, «fuente del caballo»"
+   },
+   {
+    "obra": "Lemprière, Classical Dictionary",
+    "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
+    "cita": "a fountain of Bœotia, near mount Helicon, sacred to the muses",
+    "respalda": "Fuente en el Helicón, de las musas"
+   },
+   {
+    "obra": "Bulfinch's Mythology",
+    "url": "https://www.gutenberg.org/cache/epub/4928/pg4928.txt",
+    "cita": "ers HELIADES, sisters of Phaeton HELICON, Mount, in Greece, residence of Apollo and the Muses, with fountains of poetic inspiration, Aganippe and Hippocrene HELIOOPOLIS, city of the Sun, in Egypt HELLAS, Gieece HELLE, daughter of Thessa",
+    "respalda": "Su agua inspira a los poetas"
+   },
+   {
+    "obra": "Píndaro, Odas (trad. Myers)",
+    "url": "https://www.gutenberg.org/cache/epub/10717/pg10717.txt",
+    "cita": "maiden Pallas brought to him a bit with head-band of gold",
+    "respalda": "Atenea le da la brida de oro"
+   }
+  ],
+  "sin_confirmar": [
+   "Que su imagen siga apareciendo hoy en logos, cuentos y películas"
+  ],
+  "huella": "4fd2e9a9fed307bd"
+ },
+ "cap:pegaso|base": {
+  "estado": "parcial",
+  "citas": [
+   {
+    "obra": "Lemprière, Classical Dictionary",
+    "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
+    "cita": "a winged horse sprung from the blood of Medusa, when Perseus had cut off her head",
+    "respalda": "Nace de Medusa"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "With her lay the Dark-haired One 1614 in a soft meadow amid spring flowers",
+    "respalda": "Poseidón, padre"
+   },
+   {
+    "obra": "Lemprière, Classical Dictionary",
+    "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
+    "cita": "It first rose from the ground, when struck by the feet of the horse Pegasus, whence the name ἱππου κρηνη, _the horse’s fountain_",
+    "respalda": "La fuente de las musas, Hipocrene, «fuente del caballo»"
+   },
+   {
+    "obra": "Lemprière, Classical Dictionary",
+    "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
+    "cita": "a fountain of Bœotia, near mount Helicon, sacred to the muses",
+    "respalda": "Fuente en el Helicón, de las musas"
+   },
+   {
+    "obra": "Bulfinch's Mythology",
+    "url": "https://www.gutenberg.org/cache/epub/4928/pg4928.txt",
+    "cita": "ers HELIADES, sisters of Phaeton HELICON, Mount, in Greece, residence of Apollo and the Muses, with fountains of poetic inspiration, Aganippe and Hippocrene HELIOOPOLIS, city of the Sun, in Egypt HELLAS, Gieece HELLE, daughter of Thessa",
+    "respalda": "Su agua inspira a los poetas"
+   },
+   {
+    "obra": "Píndaro, Odas (trad. Myers)",
+    "url": "https://www.gutenberg.org/cache/epub/10717/pg10717.txt",
+    "cita": "maiden Pallas brought to him a bit with head-band of gold",
+    "respalda": "Atenea le da la brida de oro"
+   },
+   {
+    "obra": "Píndaro, Odas (trad. Myers)",
+    "url": "https://www.gutenberg.org/cache/epub/10717/pg10717.txt",
+    "cita": "he longed to bridle the snaky Gorgon's son, Pegasos, at Peirene's spring",
+    "respalda": "Domó a Pegaso junto a Pirene"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca (trad. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "soaring on high shot down the Chimera from the height",
+    "respalda": "La venció desde el aire con flechas"
+   },
+   {
+    "obra": "Píndaro, Odas (trad. Myers)",
+    "url": "https://www.gutenberg.org/cache/epub/10717/pg10717.txt",
+    "cita": "Pegasos hath in Olympus found a home in the ancient stalls of Zeus",
+    "respalda": "Pegaso en los establos de Zeus"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "brings to wise Zeus the thunder and lightning",
+    "respalda": "Lleva los rayos a Zeus"
+   }
+  ],
+  "sin_confirmar": [
+   "Que su imagen siga apareciendo hoy en logos, cuentos y películas"
+  ],
+  "huella": "11dd8dd4047e1bfa"
+ },
+ "cap:pegaso|caballo_alado": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Lemprière, Classical Dictionary",
+    "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
+    "cita": "a winged horse sprung from the blood of Medusa, when Perseus had cut off her head",
+    "respalda": "Nace de Medusa"
+   },
+   {
+    "obra": "Píndaro, Odas (trad. Myers)",
+    "url": "https://www.gutenberg.org/cache/epub/10717/pg10717.txt",
+    "cita": "maiden Pallas brought to him a bit with head-band of gold",
+    "respalda": "Atenea le da la brida de oro"
+   },
+   {
+    "obra": "Píndaro, Odas (trad. Myers)",
+    "url": "https://www.gutenberg.org/cache/epub/10717/pg10717.txt",
+    "cita": "he longed to bridle the snaky Gorgon's son, Pegasos, at Peirene's spring",
+    "respalda": "Domó a Pegaso junto a Pirene"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca (trad. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "soaring on high shot down the Chimera from the height",
+    "respalda": "La venció desde el aire con flechas"
+   },
+   {
+    "obra": "Murray, Manual of Mythology",
+    "url": "https://www.gutenberg.org/cache/epub/61901/pg61901.txt",
+    "cita": "Pegasus cast off Bellerophon, and flew of his own accord to the stables of Zeus, whose thunder-chariot he has ever sinc",
+    "respalda": "Pegaso sigue solo a los establos de Zeus"
+   },
+   {
+    "obra": "Píndaro, Odas (trad. Myers)",
+    "url": "https://www.gutenberg.org/cache/epub/10717/pg10717.txt",
+    "cita": "Pegasos hath in Olympus found a home in the ancient stalls of Zeus",
+    "respalda": "Pegaso en los establos de Zeus"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "brings to wise Zeus the thunder and lightning",
+    "respalda": "Lleva los rayos a Zeus"
+   },
+   {
+    "obra": "Arato, Fenómenos (griego)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0653/tlg001/tlg0653.tlg001.perseus-grc2.xml",
+    "cita": "ἀλλʼ Ἵππος μιν ἔτυψε· τὸ δʼ ἀθρόον αὐτόθεν ὕδωρ",
+    "respalda": "Arato: el Caballo y la fuente"
+   },
+   {
+    "obra": "Arato, Fenómenos (griego)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0653/tlg001/tlg0653.tlg001.perseus-grc2.xml",
+    "cita": "ἐν Διὸς εἱλεῖται καί τοι πάρα θηήσασθαι",
+    "respalda": "Arato: el Caballo entre las estrellas"
+   },
+   {
+    "obra": "A Field Book of the Stars",
+    "url": "https://www.gutenberg.org/cache/epub/20769/pg20769.txt",
+    "cita": "PEGASUS 70 The great square of Pegasus is located by a line drawn from Polaris to Cassiopeia and prolonged",
+    "respalda": "El Gran Cuadrado de Pegaso"
+   }
+  ],
+  "huella": "72988f660696a3e0"
+ },
+ "ficha:quiron": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Bulfinch's Mythology",
+    "url": "https://www.gutenberg.org/cache/epub/4928/pg4928.txt",
+    "cita": "Chiron was the wisest and justest of all the Centaurs, and at his death Jupiter placed him among the stars as the constellation Sagittarius",
+    "respalda": "Sabio y distinto; entre las estrellas"
+   },
+   {
+    "obra": "Lemprière, Classical Dictionary",
+    "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
+    "cita": "Chiron was famous for his knowledge of music, medicine, and shooting",
+    "respalda": "Música, medicina y arquería"
+   },
+   {
+    "obra": "Lemprière, Classical Dictionary",
+    "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
+    "cita": "he instructed in all the polite arts the greatest heroes of his age; such as Achilles, Æsculapius, Hercules, Jason, Peleus, Æneas, &c",
+    "respalda": "Maestro de Aquiles, Asclepio, Jasón"
+   },
+   {
+    "obra": "Lemprière, Classical Dictionary",
+    "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
+    "cita": "His education was entrusted to the centaur Chiron, who taught him the art of war and made him master of music, and by feeding him with the marrow of wild beasts, rendered him vigorous and active",
+    "respalda": "Aquiles aprende guerra, música; vigor"
+   },
+   {
+    "obra": "Lemprière, Classical Dictionary",
+    "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
+    "cita": "and by feeding him with the marrow of wild beasts, rendered him vigorous and active",
+    "respalda": "Crianza de cazador"
+   }
+  ],
+  "huella": "fd8b8b957fd0bccf"
+ },
+ "cap:quiron|base": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Bulfinch's Mythology",
+    "url": "https://www.gutenberg.org/cache/epub/4928/pg4928.txt",
+    "cita": "Chiron was the wisest and justest of all the Centaurs, and at his death Jupiter placed him among the stars as the constellation Sagittarius",
+    "respalda": "Sabio y distinto; entre las estrellas"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca (trad. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "to Cronus and Philyra was born Chiron, a centaur of double form;",
+    "respalda": "Hijo de Cronos y Fílira"
+   },
+   {
+    "obra": "Píndaro, Odas (trad. Myers)",
+    "url": "https://www.gutenberg.org/cache/epub/10717/pg10717.txt",
+    "cita": "there still lorded it in Pelion's glens that Beast untamed",
+    "respalda": "Quirón vivía en el monte Pelión"
+   },
+   {
+    "obra": "Lemprière, Classical Dictionary",
+    "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
+    "cita": "Chiron was famous for his knowledge of music, medicine, and shooting",
+    "respalda": "Música, medicina y arquería"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca (trad. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "Peleus brought the child to Chiron, who received him",
+    "respalda": "Peleo lleva al niño Aquiles a Quirón"
+   },
+   {
+    "obra": "Píndaro, Odas (trad. Myers)",
+    "url": "https://www.gutenberg.org/cache/epub/10717/pg10717.txt",
+    "cita": "the gentle deviser of limb-saving anodynes, Asklepios",
+    "respalda": "Quirón formó a Asclepio"
+   },
+   {
+    "obra": "Píndaro, Odas (trad. Myers)",
+    "url": "https://www.gutenberg.org/cache/epub/10717/pg10717.txt",
+    "cita": "gave me to Cheiron the son of Kronos to be reared",
+    "respalda": "Jasón criado por Quirón"
+   },
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas (trad. Seaton)",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "in obedience to the behest of Cheiron",
+    "respalda": "Quirón aconsejó llevar a Orfeo"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca (trad. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "iron, Hercules shot an arrow at them, which, passing through the arm of Elatus, stuck in the knee of Chiron",
+    "respalda": "La flecha de Hércules lo hiere"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca (trad. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "Prometheus offered himself to Zeus to be immortal in his stead, and so Chiron died",
+    "respalda": "Cambia su inmortalidad por Prometeo"
+   },
+   {
+    "obra": "Lemprière, Classical Dictionary",
+    "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
+    "cita": "and by feeding him with the marrow of wild beasts, rendered him vigorous and active",
+    "respalda": "Crianza de cazador"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca (trad. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "brought it to Chiron, the centaur",
+    "respalda": "Apolo entrega a Asclepio a Quirón"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca (trad. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "But the hurt proving incurable, Chiron retired to the cave",
+    "respalda": "La herida no se curaba"
+   }
+  ],
+  "huella": "1898cf10bee71a7e"
+ },
+ "cap:quiron|maestro_heroes": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Bulfinch's Mythology",
+    "url": "https://www.gutenberg.org/cache/epub/4928/pg4928.txt",
+    "cita": "Chiron was the wisest and justest of all the Centaurs, and at his death Jupiter placed him among the stars as the constellation Sagittarius",
+    "respalda": "Sabio y distinto; entre las estrellas"
+   },
+   {
+    "obra": "Lemprière, Classical Dictionary",
+    "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
+    "cita": "Chiron was famous for his knowledge of music, medicine, and shooting",
+    "respalda": "Música, medicina y arquería"
+   },
+   {
+    "obra": "Píndaro, Odas (trad. Myers)",
+    "url": "https://www.gutenberg.org/cache/epub/10717/pg10717.txt",
+    "cita": "there still lorded it in Pelion's glens that Beast untamed",
+    "respalda": "Quirón vivía en el monte Pelión"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca (trad. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "Peleus brought the child to Chiron, who received him",
+    "respalda": "Peleo lleva al niño Aquiles a Quirón"
+   },
+   {
+    "obra": "Lemprière, Classical Dictionary",
+    "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
+    "cita": "His education was entrusted to the centaur Chiron, who taught him the art of war and made him master of music, and by feeding him with the marrow of wild beasts, rendered him vigorous and active",
+    "respalda": "Aquiles aprende guerra, música; vigor"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "shown you by Achilles, who was himself shown them by Chiron",
+    "respalda": "Los remedios de Aquiles los enseñó Quirón"
+   },
+   {
+    "obra": "Píndaro, Odas (trad. Myers)",
+    "url": "https://www.gutenberg.org/cache/epub/10717/pg10717.txt",
+    "cita": "the gentle deviser of limb-saving anodynes, Asklepios",
+    "respalda": "Quirón formó a Asclepio"
+   },
+   {
+    "obra": "Píndaro, Odas (trad. Myers)",
+    "url": "https://www.gutenberg.org/cache/epub/10717/pg10717.txt",
+    "cita": "And Jason was the name whereby the divine Beast",
+    "respalda": "Quirón le puso el nombre"
+   },
+   {
+    "obra": "Lemprière, Classical Dictionary",
+    "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
+    "cita": "=Achilles=, the son of Peleus and Thetis, was the bravest of all the ♦Greeks in the Trojan war",
+    "respalda": "Hijo de Peleo y Tetis; el más valiente de los griegos en Troya"
+   },
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas (trad. Seaton)",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "when Pelias gave the command",
+    "respalda": "Pelias ordena el viaje"
+   }
+  ],
+  "huella": "2c44e4cd1918165f"
+ },
+ "ficha:fenix": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Claudiano, obras vol. 2 (trad. Platnauer)",
+    "url": "https://www.gutenberg.org/cache/epub/51444/pg51444.txt",
+    "cita": "The ashes show signs of life; they begin to move though there is none to move them, and feathers clothe the mass of cinders",
+    "respalda": "Claudiano: las cenizas reviven"
+   },
+   {
+    "obra": "Claudiano, obras vol. 2 (trad. Platnauer)",
+    "url": "https://www.gutenberg.org/cache/epub/51444/pg51444.txt",
+    "cita": "A mysterious fire flashes from its eye, and a flaming aureole enriches its head",
+    "respalda": "Ave ligada al fuego y al sol"
+   },
+   {
+    "obra": "Claudiano, obras vol. 2 (trad. Platnauer)",
+    "url": "https://www.gutenberg.org/cache/epub/51444/pg51444.txt",
+    "cita": "it renews its outworn limbs with a rejuvenation of death, and at each decease wins a fresh lease of life",
+    "respalda": "Se renueva siempre"
+   }
+  ],
+  "huella": "884384a52bd0ba9f"
+ },
+ "cap:fenix|base": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Heródoto, Historias vol. 1 (trad. Macaulay)",
+    "url": "https://www.gutenberg.org/cache/epub/2707/pg2707.txt",
+    "cita": "There is also another sacred bird called the phoenix which I did not myself see except in painting",
+    "respalda": "Heródoto lo vio solo en pintura"
+   },
+   {
+    "obra": "Heródoto, Historias vol. 1 (trad. Macaulay)",
+    "url": "https://www.gutenberg.org/cache/epub/2707/pg2707.txt",
+    "cita": "at intervals, as the people of Heliopolis say, of five hundred years; and these say that he comes regularly when his father dies; and if he be like",
+    "respalda": "Cada 500 años, al morir su padre"
+   },
+   {
+    "obra": "Heródoto, Historias vol. 1 (trad. Macaulay)",
+    "url": "https://www.gutenberg.org/cache/epub/2707/pg2707.txt",
+    "cita": "some of his feathers are of gold colour and others red, and in outline and size he is as nearly as possible like an eagle",
+    "respalda": "Plumas doradas y rojas; tamaño de águila"
+   },
+   {
+    "obra": "Heródoto, Historias vol. 1 (trad. Macaulay)",
+    "url": "https://www.gutenberg.org/cache/epub/2707/pg2707.txt",
+    "cita": "he forms first an egg of myrrh as large as he is able to carry, and then he makes trial of carrying it, and when he has made trial sufficiently, then he hollows out the egg and place",
+    "respalda": "Huevo de mirra"
+   },
+   {
+    "obra": "Heródoto, Historias vol. 1 (trad. Macaulay)",
+    "url": "https://www.gutenberg.org/cache/epub/2707/pg2707.txt",
+    "cita": "setting forth from Arabia he conveys his father, they say, to the temple of the Sun (Helios) plastered up in myrrh, and buries him in the temple of the Sun; and he con",
+    "respalda": "De Arabia al templo del Sol"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis VIII-XV (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
+    "cita": "ages of its life, with its talons and its crooked beak constructs for itself a nest in the branches of a holm-oak, or on the top of a quivering palm",
+    "respalda": "Ovidio: nido en la palmera"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis VIII-XV (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
+    "cita": "Let the Panchæan land[42] be rich in amomum, and let it produce cinnamon, and its zedoary,[43] and frankincense distilling from its tree, and its other flowers, so long as it produces the myrr",
+    "respalda": "Canela y especias"
+   },
+   {
+    "obra": "Claudiano, obras vol. 2 (trad. Platnauer)",
+    "url": "https://www.gutenberg.org/cache/epub/51444/pg51444.txt",
+    "cita": "The ashes show signs of life; they begin to move though there is none to move them, and feathers clothe the mass of cinders",
+    "respalda": "Claudiano: las cenizas reviven"
+   },
+   {
+    "obra": "Claudiano, obras vol. 2 (trad. Platnauer)",
+    "url": "https://www.gutenberg.org/cache/epub/51444/pg51444.txt",
+    "cita": "A mysterious fire flashes from its eye, and a flaming aureole enriches its head",
+    "respalda": "Ave ligada al fuego y al sol"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis VIII-XV (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
+    "cita": "from the body of its parent, is reproduced a little",
+    "respalda": "Del nido nace un Fénix nuevo"
+   }
+  ],
+  "huella": "6411a42c9c3d1ca3"
+ },
+ "cap:fenix|huevo_de_mirra": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Heródoto, Historias vol. 1 (trad. Macaulay)",
+    "url": "https://www.gutenberg.org/cache/epub/2707/pg2707.txt",
+    "cita": "There is also another sacred bird called the phoenix which I did not myself see except in painting",
+    "respalda": "Heródoto lo vio solo en pintura"
+   },
+   {
+    "obra": "Heródoto, Historias vol. 1 (trad. Macaulay)",
+    "url": "https://www.gutenberg.org/cache/epub/2707/pg2707.txt",
+    "cita": "at intervals, as the people of Heliopolis say, of five hundred years; and these say that he comes regularly when his father dies; and if he be like",
+    "respalda": "Cada 500 años, al morir su padre"
+   },
+   {
+    "obra": "Heródoto, Historias vol. 1 (trad. Macaulay)",
+    "url": "https://www.gutenberg.org/cache/epub/2707/pg2707.txt",
+    "cita": "some of his feathers are of gold colour and others red, and in outline and size he is as nearly as possible like an eagle",
+    "respalda": "Plumas doradas y rojas; tamaño de águila"
+   },
+   {
+    "obra": "Heródoto, Historias vol. 1 (trad. Macaulay)",
+    "url": "https://www.gutenberg.org/cache/epub/2707/pg2707.txt",
+    "cita": "he forms first an egg of myrrh as large as he is able to carry, and then he makes trial of carrying it, and when he has made trial sufficiently, then he hollows out the egg and place",
+    "respalda": "Huevo de mirra"
+   },
+   {
+    "obra": "Heródoto, Historias vol. 1 (trad. Macaulay)",
+    "url": "https://www.gutenberg.org/cache/epub/2707/pg2707.txt",
+    "cita": "setting forth from Arabia he conveys his father, they say, to the temple of the Sun (Helios) plastered up in myrrh, and buries him in the temple of the Sun; and he con",
+    "respalda": "De Arabia al templo del Sol"
+   },
+   {
+    "obra": "Heródoto, Historias vol. 1 (trad. Macaulay)",
+    "url": "https://www.gutenberg.org/cache/epub/2707/pg2707.txt",
+    "cita": "This bird they say (but I cannot believe the story) contrives as follows",
+    "respalda": "Heródoto duda"
+   }
+  ],
+  "huella": "941215827988d121"
+ },
+ "ficha:cerbero": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Apolodoro, Biblioteca (trad. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "three heads of dogs, the tail of a dragon, and on his back the heads of all sorts of snakes",
+    "respalda": "Tres cabezas, cola de serpiente, serpientes en el lomo"
+   },
+   {
+    "obra": "Virgilio, Geórgicas (trad. Rhoades)",
+    "url": "https://www.gutenberg.org/cache/epub/232/pg232.txt",
+    "cita": "Even Cerberus held his triple jaws agape",
+    "respalda": "La música lo deja quieto"
+   },
+   {
+    "obra": "Lemprière, Classical Dictionary",
+    "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
+    "cita": "Orpheus lulled him to sleep with his lyre",
+    "respalda": "Orfeo y la lira"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca (trad. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "Pluto ordered him to take the animal provided he mastered him without the use of the weapons",
+    "respalda": "Hércules lo domina sin armas"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca (trad. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "A twelfth labour imposed on Hercules was to bring Cerberus from Hades",
+    "respalda": "Duodécimo trabajo"
+   },
+   {
+    "obra": "Virgilio, Eneida (trad. Mackail)",
+    "url": "https://www.gutenberg.org/cache/epub/22456/pg22456.txt",
+    "cita": "He laid fettering hand on the warder of Tartarus",
+    "respalda": "Hércules encadenó a Cerbero: por eso se cambió una opción"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "6bee4bab85925bfd"
+ },
+ "cap:cerbero|base": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "rcome and that may not be described, Cerberus who eats raw flesh, the brazen-voiced hound of Hades, fifty-headed, relentless and strong",
+    "respalda": "Hesíodo: cincuenta cabezas; guardián de Hades"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca (trad. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "three heads of dogs, the tail of a dragon, and on his back the heads of all sorts of snakes",
+    "respalda": "Tres cabezas, cola de serpiente, serpientes en el lomo"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "Men say that Typhaon the terrible, outrageous and lawless, was joined in love to her",
+    "respalda": "Hijo de Tifón y Equidna"
+   },
+   {
+    "obra": "Virgilio, Geórgicas (trad. Rhoades)",
+    "url": "https://www.gutenberg.org/cache/epub/232/pg232.txt",
+    "cita": "Even Cerberus held his triple jaws agape",
+    "respalda": "La música lo deja quieto"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca (trad. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "Pluto ordered him to take the animal provided he mastered him without the use of the weapons",
+    "respalda": "Hércules lo domina sin armas"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca (trad. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "A twelfth labour imposed on Hercules was to bring Cerberus from Hades",
+    "respalda": "Duodécimo trabajo"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca (trad. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "/note> and Hercules, after showing Cerberus to Eurystheus, carried him back to Hades",
+    "respalda": "Se lo muestra a Euristeo y lo devuelve"
+   }
+  ],
+  "huella": "ce52271d472fc338"
+ },
+ "cap:cerbero|torta_de_miel": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Virgilio, Eneida (trad. Mackail)",
+    "url": "https://www.gutenberg.org/cache/epub/22456/pg22456.txt",
+    "cita": "throws a cake made slumberous with honey and drugged grain",
+    "respalda": "La Sibila le tira una torta con miel y hierbas de sueño"
+   },
+   {
+    "obra": "Virgilio, Eneida (trad. Mackail)",
+    "url": "https://www.gutenberg.org/cache/epub/22456/pg22456.txt",
+    "cita": "This realm rings with the triple-throated baying of vast Cerberus, couched huge in the cavern opposite; to whom the prophetess, seeing the serpents alrea",
+    "respalda": "Cerbero en su cueva, tres bocas, serpientes"
+   },
+   {
+    "obra": "Virgilio, Eneida (trad. Mackail)",
+    "url": "https://www.gutenberg.org/cache/epub/22456/pg22456.txt",
+    "cita": "Why tell of the Lapithae, of Ixion and Pirithoüs? over whom a stone hangs just slipping and just as though it fell; or the high banqueting couches gleam golden-pillared, and the feast is spread in royal luxury before their faces; couched hard by, the eldest of the F",
+    "respalda": "Queda dormido y Eneas pasa"
+   }
+  ],
+  "huella": "d9f1fc8ce5c0a816"
+ }
+}

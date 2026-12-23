@@ -6,13 +6,13 @@
     "personaje": "thor",
     "condicion": "ordena:mjolnir",
     "gesto": "acorde",
-    "enigma": "Siempre vuelve a la mano que lo lanza. Los herreros se disculparon por un solo defecto.",
+    "enigma": "Siempre vuelve a la mano que lo lanza. Salió de la fragua con un solo defecto.",
     "estado": "publicado",
     "capitulo": {
       "id": "reliquia_mjolnir",
       "titulo": "El martillo del mango corto",
       "texto": "El enano Sindri trabajaba en la fragua y su hermano Brokk movía el fuelle. «No pares ni un segundo», le había dicho, «o se arruina todo». Loki, que había apostado en contra de ellos, no pensaba perder: se dice que la mosca que entró al taller era él.\n\nLa mosca le picó la mano, y Brokk siguió. Le picó el cuello, y siguió. Entonces le picó el párpado, y Brokk soltó el fuelle un instante para espantarla. Un instante nada más.\n\nDe la fragua salió Mjölnir. No se rompe nunca, no falla, vuelve siempre a la mano y se achica hasta entrar adentro de la ropa. Pero el mango quedó corto. Los dioses lo compararon con los otros tesoros y decidieron que era el mejor de todos los tesoros, con defecto y todo.",
-      "porque": "A los nórdicos les gustaba que el objeto más poderoso de Asgard tuviera una falla con historia. La gente usaba martillitos como ese colgados del cuello, de plata, de hierro y hasta de ámbar. El mango corto no le quitaba valor: era la prueba de que alguien siguió trabajando aunque le picaran los ojos.",
+      "porque": "A los nórdicos les gustaba que el objeto más poderoso de Asgard tuviera una falla con historia. La gente usaba martillitos como ese a modo de amuleto, y se encontraron muchos en Dinamarca y Suecia. El mango corto no le quitaba valor: era la prueba de que alguien siguió trabajando aunque le picaran los ojos.",
       "fuente": "reliquia:mjolnir",
       "estado": "publicado"
     }
@@ -30,7 +30,7 @@
       "id": "reliquia_gungnir",
       "titulo": "La lanza que no sabe errar",
       "texto": "Gungnir la hicieron unos enanos, los hijos de Ivaldi, los mismos que tejieron el pelo de oro de Sif. Loki se la llevó a Odín como regalo y le explicó cómo funcionaba con una sola frase: esta lanza no erra nunca.\n\nPara un rey que se pasó la vida buscando saberlo todo, era un regalo raro. Con Gungnir no hacía falta puntería, ni fuerza, ni práctica. Había que estar completamente seguro antes de lanzarla, porque después no había manera de equivocarse, ni de arrepentirse.\n\nEn la punta tenía runas grabadas, las letras secretas del norte. Un poema antiguo cuenta los lugares donde se tallaban runas poderosas: en el escudo del sol, en la oreja de un caballo, en la garra del lobo, en el pico del águila. Y ahí, en la lista, está la punta de Gungnir.",
-      "porque": "Los pueblos del norte usaban runas para escribir nombres en lanzas y espadas de verdad, y algunas todavía se leen. Creían que una palabra grabada le daba fuerza al objeto. Por eso el arma del dios más sabio no es la más grande ni la más pesada: es la que lleva algo escrito.",
+      "porque": "Los pueblos del norte usaban runas para grabar letras en lanzas y espadas de verdad, y algunas todavía se leen. Creían que una palabra grabada le daba fuerza al objeto. Por eso el arma del dios más sabio no es la más grande ni la más pesada: es la que lleva algo escrito.",
       "fuente": "reliquia:gungnir",
       "estado": "publicado"
     }
@@ -65,8 +65,8 @@
     "capitulo": {
       "id": "reliquia_tridente",
       "titulo": "La marca en la roca",
-      "texto": "El tridente nació bajo tierra, lejos del agua. Lo hicieron los Cíclopes, los primeros herreros, cuando Zeus los sacó del pozo donde estaban encerrados. Agradecidos, les regalaron a los tres hermanos lo mejor que sabían hacer: a Zeus el rayo, a Hades el casco, a Poseidón el tridente.\n\nCon él abría la tierra, hacía brotar manantiales y calmaba tormentas. Cuando compitió con Atenea por una ciudad, lo clavó en lo alto de la Acrópolis, y de la piedra salió agua de mar.\n\nPerdió el concurso, pero la marca quedó, y alrededor construyeron un templo. Más de quinientos años después, un viajero llamado Pausanias lo fue a ver y anotó dos cosas en su libro. Que en la roca estaba el dibujo de un tridente. Y que adentro había un pozo de agua salada donde, cuando soplaba el viento del sur, se escuchaban olas.",
-      "porque": "Los atenienses eligieron a Atenea, y sin embargo no taparon la marca de Poseidón: le construyeron un templo alrededor. Vivían del mar y sabían que no convenía olvidarse del que perdió. Muchos estudiosos creen además que el tridente era una herramienta real, una lanza para pescar.",
+      "texto": "El tridente no salió del agua. Lo hicieron los Cíclopes, gigantes de un solo ojo, cuando Zeus los sacó del pozo donde estaban encerrados. Agradecidos, les regalaron a los tres hermanos lo mejor que sabían hacer: a Zeus el rayo, a Hades el casco, a Poseidón el tridente.\n\nCon él abría la tierra, hacía brotar manantiales y calmaba tormentas. Cuando compitió con Atenea por una ciudad, lo clavó en lo alto de la Acrópolis, y de la piedra salió agua de mar.\n\nPerdió el concurso, pero la marca quedó, y alrededor construyeron un templo. Siglos después, un viajero llamado Pausanias lo fue a ver y anotó dos cosas en su libro. Que en la roca estaba el dibujo de un tridente. Y que adentro había un pozo de agua salada donde, cuando soplaba el viento del sur, se escuchaban olas.",
+      "porque": "Los atenienses eligieron a Atenea, y sin embargo no taparon la marca de Poseidón: le construyeron un templo alrededor. Vivían del mar y sabían que no convenía olvidarse del que perdió. Además, el tridente se parece a una herramienta real, el arpón de los pescadores.",
       "fuente": "reliquia:tridente",
       "estado": "publicado"
     }
@@ -83,7 +83,7 @@
     "capitulo": {
       "id": "reliquia_rayo",
       "titulo": "Un regalo de agradecimiento",
-      "texto": "Antes de Zeus, el rayo existía, pero estaba escondido adentro de la tierra. Los que sabían sacarlo eran tres hermanos Cíclopes, y sus nombres ya cuentan qué hacían: Brontes, el trueno; Estéropes, el relámpago; Arges, el resplandor. Nadie los escuchaba. Cronos les tenía miedo y los mantenía encerrados en el lugar más profundo que hay.\n\nLa guerra contra los titanes llevaba diez años empatada. Gea, la Tierra, le dio a Zeus un consejo: buscá aliados entre los que están encerrados. Zeus bajó y los soltó. No les pidió nada.\n\nEllos se acordaron del favor. Le dieron el trueno, el relámpago y el rayo, las tres cosas juntas. Con eso terminó la guerra. El arma más poderosa del mundo no la conquistó ni la robó: se la regalaron por haber sido justo con quienes todos habían olvidado.",
+      "texto": "Antes de Zeus, el rayo existía, pero estaba escondido adentro de la tierra. Los que sabían sacarlo eran tres hermanos Cíclopes, y sus nombres ya cuentan qué hacían: Brontes, el trueno; Estéropes, el relámpago; Arges, el resplandor. Nadie los escuchaba. Estaban encerrados en el lugar más profundo que hay, y mientras Cronos reinó no salieron.\n\nLa guerra contra los titanes llevaba diez años empatada. Gea, la Tierra, le dio a Zeus un consejo: buscá aliados entre los que están encerrados. Zeus bajó y los soltó.\n\nEllos se acordaron del favor. Le dieron el trueno, el relámpago y el rayo, las tres cosas juntas. Con eso terminó la guerra. El arma más poderosa del mundo no la conquistó ni la robó: se la regalaron por haber sido justo con quienes todos habían olvidado.",
       "porque": "Un griego que veía una tormenta sabía qué estaba mirando: primero Estéropes, después Brontes. Ponerles nombre a las partes de un rayo era una forma de observarlo con cuidado. Y Hesíodo agrega una idea política: Zeus llega a rey porque suma a los que Cronos había dejado afuera. Gobernar, para él, empieza por saber agradecer y saber incluir.",
       "fuente": "reliquia:rayo",
       "estado": "publicado"
@@ -101,7 +101,7 @@
     "capitulo": {
       "id": "reliquia_sandalias",
       "titulo": "El primer par de sandalias",
-      "texto": "Hermes nació a la mañana y a la noche ya estaba robando vacas. Eran de su hermano Apolo, cincuenta, y las huellas iban a delatarlo. Entonces, con un día de vida, inventó dos trucos. A las vacas las hizo caminar para atrás, así las marcas apuntaban al lado contrario. Y para él trenzó unas sandalias con ramas de mirto y de tamarisco, con hojas y todo.\n\nCuando Apolo vio el suelo, no entendió nada. Las vacas parecían haber salido de donde tendrían que haber entrado. Y al lado había unas marcas que no eran de hombre, ni de mujer, ni de lobo, ni de oso.\n\nCuando los hermanos hicieron las paces, Hermes pasó a ser el mensajero de los dioses, y cambió las ramas por oro. Las sandalias nuevas lo llevan sobre el mar y la tierra a la velocidad del viento. Ya no necesita borrar sus huellas: no pisa el suelo.",
+      "texto": "Hermes nació a la mañana y a la noche ya estaba robando vacas. Eran de su hermano Apolo, cincuenta, y las huellas iban a delatarlo. Entonces, con un día de vida, inventó dos trucos. A las vacas las hizo caminar para atrás, así las marcas apuntaban al lado contrario. Y para él trenzó unas sandalias con ramas de mirto y de tamarisco, con hojas y todo.\n\nCuando Apolo vio el suelo, no entendió nada. Las vacas parecían haber salido de donde tendrían que haber entrado. Y al lado había unas marcas que no eran de hombre, ni de mujer, ni de lobo, ni de oso.\n\nCuando los hermanos hicieron las paces, Hermes pasó a ser el mensajero de los dioses. En los poemas de Homero, ya mensajero, usa sandalias de oro que lo llevan sobre el mar y la tierra a la velocidad del viento. Ya no necesita borrar sus huellas: no pisa el suelo.",
       "porque": "Hermes es el dios de los viajeros, los comerciantes y también de los pícaros, y sus sandalias cuentan cómo un mismo talento puede usarse distinto. La cabeza que inventó un truco para esconderse es la misma que después lleva los mensajes de todos. A los griegos no les daba vergüenza que un dios hubiera empezado mal: les interesaba en qué se había convertido.",
       "fuente": "reliquia:sandalias",
       "estado": "publicado"
@@ -137,7 +137,7 @@
     "capitulo": {
       "id": "reliquia_arco",
       "titulo": "El arco que cantó",
-      "texto": "Era un regalo de un amigo. Ulises lo quería tanto que no se lo llevó a Troya: lo dejó en Ítaca, guardado en su estuche, colgado de un clavo. Ahí esperó veinte años.\n\nPenélope lo bajó cuando ya no pudo demorar más a los pretendientes. Propuso una prueba: se casaría con quien tensara ese arco y pasara una flecha por el hueco de doce hachas en fila. Uno por uno lo intentaron. Lo calentaron al fuego, le pusieron grasa. No se dobló.\n\nUn mendigo pidió probar, y se rieron. Él lo dio vuelta despacio, mirando si las polillas lo habían comido. Después le puso la cuerda con la misma facilidad con que un músico cambia la cuerda de su lira. La probó con un dedo, y el arco cantó como una golondrina. La flecha pasó por las doce hachas. Ulises había vuelto a casa.",
+      "texto": "Era un regalo de un amigo. Ulises lo quería tanto que no se lo llevó a Troya: lo dejó en Ítaca, guardado en su estuche, colgado de un clavo. Ahí esperó veinte años.\n\nPenélope lo bajó cuando ya no pudo demorar más a los pretendientes. Propuso una prueba: se casaría con quien tensara ese arco y pasara una flecha por el hueco de doce hachas en fila. Uno por uno lo intentaron. Lo calentaron al fuego, le pusieron grasa. No se dobló.\n\nUn mendigo pidió probar, y se rieron. Él lo dio vuelta despacio, mirando si los bichos lo habían comido. Después le puso la cuerda con la misma facilidad con que un músico cambia la cuerda de su lira. La probó con un dedo, y el arco cantó como una golondrina. La flecha pasó por las doce hachas. Ulises había vuelto a casa.",
       "porque": "El arco funciona como una cerradura, y las manos de Ulises son la llave. Podía cambiarse la ropa y la cara, pero no lo que sabía hacer. Homero compara al arquero con un músico a propósito: hay cosas que se aprenden con tanta paciencia que pasan a ser parte de uno, y nadie te las puede sacar ni copiar.",
       "fuente": "reliquia:arco_odiseo",
       "estado": "publicado"
@@ -155,8 +155,8 @@
     "capitulo": {
       "id": "reliquia_vellocino",
       "titulo": "Una nube colgada de un árbol",
-      "texto": "Después de los toros, los guerreros y el dragón que nunca dormía, Jasón por fin lo vio. Colgaba de un roble enorme, y en la oscuridad del bosque parecía una nube cuando el sol recién sale y la tiñe de rojo.\n\nMientras Medea mantenía dormido al dragón, lo descolgó. Era grande como el cuero de un buey y pesaba, cargado de lana de oro. A cada paso, la luz del vellocino iba iluminando el suelo delante de sus pies. El poeta dice que Jasón estaba contento como una chica que juega a atrapar la luz de la luna en su vestido. Se lo ponía en un hombro, lo juntaba entre las manos: tenía miedo de que alguien se lo sacara.\n\nAl amanecer llegó al Argo. Todos se quedaron mirando, y todos quisieron tocarlo. Jasón les dijo que no, lo tapó con una manta nueva y les pidió que remaran.",
-      "porque": "El geógrafo Estrabón averiguó algo sobre la Cólquide, que hoy es Georgia. Los ríos de esas montañas arrastraban polvo de oro, y la gente ponía cueros de oveja en el agua para juntarlo: las pepitas se enganchaban en la lana. Él creía que de ahí salía el mito. Un cuero lleno de oro existió de verdad, y alguien que lo vio brillar empezó a contar.",
+      "texto": "Después de los toros, los guerreros y el dragón que nunca dormía, Jasón por fin lo vio. Colgaba de un roble enorme, y en la oscuridad del bosque parecía una nube cuando el sol recién sale y la tiñe de rojo.\n\nMientras Medea mantenía dormido al dragón, lo descolgó. Era grande como el cuero de un buey joven y pesaba, cargado de lana de oro. A cada paso, la luz del vellocino iba iluminando el suelo delante de sus pies. El poeta dice que Jasón estaba contento como una chica que juega a atrapar la luz de la luna en su vestido. Se lo ponía en un hombro, lo juntaba entre las manos: tenía miedo de que alguien se lo sacara.\n\nAl amanecer llegó al Argo. Todos se quedaron mirando, y todos quisieron tocarlo. Jasón les dijo que no, lo tapó con una manta nueva y les pidió que remaran.",
+      "porque": "El geógrafo Estrabón contó algo sobre la Cólquide, que hoy es Georgia. Los ríos de esas montañas arrastraban polvo de oro, y la gente ponía cueros de oveja en el agua para juntarlo: las pepitas se enganchaban en la lana. Él creía que de ahí salía el mito. Si tenía razón, atrás de ese tesoro hubo un cuero mojado, y alguien que lo vio brillar empezó a contar.",
       "fuente": "reliquia:vellocino",
       "estado": "publicado"
     }
@@ -173,8 +173,8 @@
     "capitulo": {
       "id": "reliquia_escudo",
       "titulo": "Mirar de costado",
-      "texto": "Las Gorgonas dormían. Perseo se acercó caminando para atrás, con los ojos clavados en su escudo. Era de bronce, tan pulido que mostraba el mundo entero dado vuelta: las rocas, el cielo, y ahí en el medio, chiquita, la cara que nadie podía ver.\n\nEn el metal, Medusa no era peligrosa. Era un reflejo. Perseo guió cada paso con esa imagen, mientras Atenea le guiaba la mano. En ningún momento giró la cabeza, y así cumplió la misión que parecía imposible.\n\nDespués hizo algo que pocos héroes hacen: devolvió todo. Las sandalias, la bolsa y el casco no eran suyos, y se los entregó a Hermes para que los llevara de vuelta a sus dueñas. Lo que se quedó fue lo que había aprendido: hay cosas que se enfrentan mejor de costado.",
-      "porque": "Los espejos griegos eran así, de bronce pulido, y había que frotarlos seguido porque se opacaban. El mito usa ese objeto de todos los días para una idea muy fina: cuando algo te paraliza, a veces hace falta un reflejo para poder mirarlo. Los cuentos hacen exactamente eso. Nos dejan ver el miedo en un escudo, a una distancia segura.",
+      "texto": "Las Gorgonas dormían. Perseo se acercó sin mirarlas, con los ojos clavados en su escudo. Era de bronce, tan pulido que mostraba el mundo entero dado vuelta: las rocas, el cielo, y ahí en el medio, chiquita, la cara que nadie podía ver.\n\nEn el metal, Medusa no era peligrosa. Era un reflejo. Perseo guió cada paso con esa imagen, mientras Atenea le guiaba la mano. En ningún momento giró la cabeza, y así cumplió la misión que parecía imposible.\n\nDespués hizo algo que pocos héroes hacen: devolvió todo. Las sandalias, la bolsa y el casco no eran suyos, y se los entregó a Hermes para que los llevara de vuelta a sus dueñas. Lo que se quedó fue lo que había aprendido: hay cosas que se enfrentan mejor de costado.",
+      "porque": "Los espejos griegos eran así, de bronce pulido. El mito usa ese objeto de todos los días para una idea muy fina: cuando algo te paraliza, a veces hace falta un reflejo para poder mirarlo. Los cuentos hacen exactamente eso. Nos dejan ver el miedo en un escudo, a una distancia segura.",
       "fuente": "reliquia:escudo_espejo",
       "estado": "publicado"
     }
@@ -191,8 +191,8 @@
     "capitulo": {
       "id": "reliquia_lira",
       "titulo": "La lira que cambió de manos",
-      "texto": "La primera lira la hizo Hermes con el caparazón de una tortuga. Se la dio a Apolo para que lo perdonara. Y Apolo, que era el mejor músico de los dioses, un día escuchó tocar a un hombre y se la regaló. Era Orfeo.\n\nCuentan que él le agregó cuerdas hasta llegar a nueve, una por cada musa, porque su mamá era una de ellas. Con esa lira caminaban los árboles, se quedaban quietos los ríos y hasta el rey del mundo subterráneo dijo que sí.\n\nCuando Orfeo ya no estuvo, las musas, con permiso de Apolo y de Zeus, la pusieron en el cielo. Es una constelación chiquita, y tiene una de las estrellas más brillantes de todas: Vega.",
-      "porque": "Los griegos ponían en el cielo lo que no querían olvidar. Eligieron la lira, el instrumento, y no a Orfeo: el músico se va, la música queda. Vega está tan cerca y brilla tanto que fue una de las primeras estrellas a las que se les sacó una foto, en 1850. Desde Argentina se la busca en invierno, bien bajita, mirando hacia el norte.",
+      "texto": "La primera lira la hizo Hermes con el caparazón de una tortuga. Se la dio a Apolo para que lo perdonara. Y Apolo, que era el mejor músico de los dioses, se la regaló a un hombre: era Orfeo.\n\nCuentan que la lira tenía nueve cuerdas, una por cada musa, y que la mamá de Orfeo era una de ellas. Con esa lira caminaban los árboles, se quedaban quietos los ríos y hasta el rey del mundo subterráneo dijo que sí.\n\nCuando Orfeo ya no estuvo, la lira subió al cielo. Es una constelación que tiene una de las estrellas más brillantes de todas: Vega.",
+      "porque": "Los griegos ponían en el cielo lo que no querían olvidar. Eligieron la lira, el instrumento, y no a Orfeo: el músico se va, la música queda. Vega brilla tanto que fue una de las primeras estrellas a las que se les sacó una foto, en 1850. Desde Argentina se la busca en invierno, bien bajita, mirando hacia el norte.",
       "fuente": "reliquia:lira",
       "estado": "publicado"
     }
@@ -227,7 +227,7 @@
     "capitulo": {
       "id": "reliquia_gleipnir",
       "titulo": "Seis cosas que no existen",
-      "texto": "Dos veces los dioses trajeron cadenas de hierro, cada una más gruesa que la anterior, y dos veces Fenrir las hizo volar en pedazos. Entonces mandaron un mensajero a los enanos del mundo subterráneo. Los enanos no usaron hierro. Pidieron seis ingredientes.\n\nEl ruido de los pasos de un gato. La barba de una mujer. Las raíces de una montaña. Los tendones de un oso. El aliento de un pez. La saliva de un pájaro.\n\nEl resultado parecía un moño. Fenrir lo miró con desconfianza, y tenía razón: si algo tan finito hacía falta con él, era porque tenía trampa. Cuanto más tiraba, más dura se ponía. El que cuenta la historia agrega, muy serio, la prueba de que es verdad: fijate que los gatos no hacen ruido al caminar, y que las montañas no tienen raíces. Se gastaron todas en la cinta.",
+      "texto": "Dos veces los dioses trajeron cadenas de hierro, cada una más gruesa que la anterior, y dos veces Fenrir las hizo volar en pedazos. Entonces mandaron un mensajero a los enanos del mundo subterráneo. Los enanos no usaron hierro. Pidieron seis ingredientes.\n\nEl ruido de los pasos de un gato. La barba de una mujer. Las raíces de una montaña. Los tendones de un oso. El aliento de un pez. La saliva de un pájaro.\n\nEl resultado parecía una cinta de seda. Fenrir lo miró con desconfianza, y tenía razón: si algo tan finito hacía falta con él, era porque tenía trampa. Cuanto más tiraba, más dura se ponía. El que cuenta la historia agrega, muy serio, la prueba de que es verdad: fijate que los gatos no hacen ruido al caminar, y que las montañas no tienen raíces. Se gastaron todas en la cinta.",
       "porque": "Es una broma y es una idea profunda a la vez. Lo que una cadena no puede, lo puede algo que no se entiende. Los nórdicos sabían que las cosas más fuertes suelen no verse: una promesa, una regla, la confianza. Por eso la historia duele un poco. A Fenrir no lo venció el hierro, lo venció algo hecho con un engaño.",
       "fuente": "reliquia:gleipnir",
       "estado": "publicado"
@@ -246,7 +246,7 @@
       "id": "reliquia_piel",
       "titulo": "La única herramienta que servía",
       "texto": "Hércules ya había vencido al león de Nemea y tenía un problema que nadie había previsto. Quería llevarse la piel, y la piel no se podía cortar. Probó con el cuchillo de hierro. Probó con piedras afiladas. Nada le hacía ni un rasguño, y era lógico: por eso el león había sido invencible.\n\nEntonces algún dios, cuenta él mismo, le puso la idea en la cabeza. ¿Qué cosa en el mundo era tan dura como esa piel? Miró las patas del león. Las garras.\n\nCon ellas cortó lo que ningún metal había podido cortar, y se la puso encima, con la cabeza del león como casco. Cuando volvió con el león vencido, el rey Euristeo se asustó tanto que mandó hacer una vasija enorme de bronce para esconderse adentro, y desde ese día le mandó los trabajos por mensajero.",
-      "porque": "Todos recuerdan a Hércules por la fuerza, y el primer trabajo termina con una idea. La solución estaba adentro del problema. Los artistas griegos lo dibujaban siempre con esa piel, y por eso lo reconocemos en miles de vasijas: contaba quién era sin escribir su nombre. Es quizá el primer héroe con un traje propio.",
+      "porque": "Todos recuerdan a Hércules por la fuerza, y el primer trabajo termina con una idea. La solución estaba adentro del problema. Los artistas griegos solían dibujarlo con esa piel, y por eso lo reconocemos en miles de vasijas: contaba quién era sin escribir su nombre.",
       "fuente": "reliquia:piel_leon",
       "estado": "publicado"
     }
@@ -294,12 +294,12 @@
     "personaje": "ra",
     "condicion": "ordena:escorpiones_isis",
     "gesto": "seguir:onda",
-    "enigma": "Cruza el cielo todos los días y nunca se atrasa. Una sola vez se detuvo, y fue por un chico.",
+    "enigma": "Cruza el cielo todos los días y nunca se atrasa. Un día se detuvo, y fue por un chico.",
     "estado": "publicado",
     "capitulo": {
       "id": "reliquia_barca",
       "titulo": "El día que se detuvo el sol",
-      "texto": "Ra cruzaba el cielo en una barca con remeros. La llamaban la Barca de los Millones de Años, porque nunca paraba.\n\nUn día, en los pantanos, un escorpión picó al pequeño Horus. Su mamá, Isis, lo encontró sin respirar. Sabía muchísima magia, pero esa vez no le alcanzaba, y gritó hacia el cielo con todas sus fuerzas. Los remeros la oyeron y soltaron los remos. El sol se quedó quieto.\n\nDe la barca bajó Thot, con las palabras más poderosas que existían. «No tengas miedo», le dijo a Isis. «Vine del cielo a curar a tu hijo.» Habló, el veneno salió y Horus volvió a respirar. Recién entonces los remeros agarraron los remos, y el día siguió.",
+      "texto": "Ra cruzaba el cielo en una barca con remeros. La llamaban la Barca de los Millones de Años.\n\nUn día, en los pantanos, un escorpión picó al pequeño Horus. Su mamá, Isis, lo encontró sin respirar. Sabía muchísima magia, pero esa vez no le alcanzaba, y gritó hacia el cielo con todas sus fuerzas. Los remeros la oyeron y soltaron los remos. El sol se quedó quieto.\n\nDe la barca bajó Thot, con las palabras más poderosas que existían. «No tengas miedo», le dijo a Isis. «Vine del cielo a curar a tu hijo.» Habló, el veneno salió y Horus volvió a respirar. Recién entonces los remeros agarraron los remos, y el día siguió.",
       "porque": "Los egipcios contaban el tiempo mirando el sol, así que detener la barca era detener todo. El cuento dice que la vida de un solo chico valía eso. Cerca de la gran pirámide de Keops se encontró una barca de verdad, de cedro, enterrada hace más de cuatro mil años.",
       "fuente": "reliquia:barca_ra",
       "estado": "publicado"
@@ -317,7 +317,7 @@
     "capitulo": {
       "id": "reliquia_nudo",
       "titulo": "Un nudo para cuidar",
-      "texto": "El nudo de Isis se llama tyet. Es una tira de tela atada con una vuelta arriba y las puntas colgando a los costados. Se parece mucho al anj, el signo de la vida, solo que con los brazos hacia abajo, como quien descansa.\n\nLos egipcios lo tallaban en piedra roja, tan chiquito que entraba en la palma de la mano, y lo ponían en el cuello de quien empezaba el viaje al otro mundo. Había un conjuro para eso en el Libro de los Muertos. Decía que el poder de Isis iba a cuidar ese cuerpo, y que iba a alejar a cualquiera que quisiera hacerle daño.\n\nEra lo que Isis había hecho con Osiris: buscarlo, juntarlo y no dejarlo solo.",
+      "texto": "El nudo de Isis se llama tyet. Es una tira de tela atada con una vuelta arriba y las puntas colgando a los costados. Se parece mucho al anj, el signo de la vida, solo que con los brazos hacia abajo, como quien descansa.\n\nLos egipcios lo tallaban en piedra roja, y lo ponían en el cuello de quien empezaba el viaje al otro mundo. Había un conjuro para eso en el Libro de los Muertos. Con él se buscaba que el poder de Isis cuidara ese cuerpo y lo protegiera de todo mal.\n\nEra lo que Isis había hecho con Osiris: buscarlo, juntarlo y no dejarlo solo.",
       "porque": "Un nudo une dos cosas que estaban sueltas, y eso es lo que hace Isis en casi todos sus mitos: junta, ata, repara. No necesita una espada. Su símbolo es algo que cualquiera sabe hacer con una tira de tela.",
       "fuente": "reliquia:nudo_isis",
       "estado": "publicado"
@@ -353,7 +353,7 @@
     "capitulo": {
       "id": "reliquia_disco",
       "titulo": "El que quiso colarse en la fila",
-      "texto": "El néctar de la inmortalidad ya había salido del océano, y los dioses lo estaban tomando de a uno. Entre ellos se coló Rahu, un demonio disfrazado de dios. Agarró la copa y empezó a tomar.\n\nEl sol y la luna, que ven todo desde arriba, lo reconocieron y avisaron. Vishnu no discutió: lanzó su disco, el Sudarshana, que gira y brilla como el fuego. Cortó a Rahu en dos, justo cuando el néctar le llegaba a la garganta.\n\nPor eso la cabeza se volvió inmortal y el resto no. La cabeza subió al cielo, furiosa con los dos que la habían delatado. Desde ese día persigue al sol y a la luna, y cada tanto alcanza a uno y se lo traga.",
+      "texto": "El néctar de la inmortalidad ya había salido del océano, y los dioses lo estaban tomando. Entre ellos se coló Rahu, un demonio disfrazado de dios. También él empezó a tomar.\n\nEl sol y la luna, que ven todo desde arriba, lo reconocieron y avisaron. Vishnu no discutió: lanzó su disco, el Sudarshana, que gira y brilla como el fuego. Cortó a Rahu en dos, justo cuando el néctar le llegaba a la garganta.\n\nPor eso la cabeza se volvió inmortal y el resto no. La cabeza subió al cielo, furiosa con los dos que la habían delatado. Desde ese día persigue al sol y a la luna, y cada tanto alcanza a uno y se lo traga.",
       "porque": "Así explicaban los eclipses en la India. El sol se oscurece porque Rahu se lo tragó, y después vuelve a aparecer. Tiene lógica: Rahu es una cabeza sin cuerpo, no tiene dónde guardarlo. El mito acierta en algo: los eclipses siempre se terminan.",
       "fuente": "reliquia:disco_vishnu",
       "estado": "publicado"
@@ -371,7 +371,7 @@
     "capitulo": {
       "id": "reliquia_tridente_shiva",
       "titulo": "Las virutas del sol",
-      "texto": "El sol brillaba tanto que ni su esposa, Sanjna, aguantaba estar cerca. Un día se fue al bosque a rezar en silencio y dejó en su lugar a una sombra igual a ella. El sol tardó en darse cuenta. Cuando la encontró y volvieron juntos, había que resolver el problema.\n\nViswakarman, el artesano de los dioses, tuvo una idea: puso al sol en su torno, como quien pule una pieza de madera, y le fue sacando una parte del brillo.\n\nLas virutas cayeron a la tierra, encendidas. No las tiró. Con ellas hizo el disco de Vishnu, la lanza de Karttikeya y el tridente de Shiva.",
+      "texto": "El sol brillaba tanto que ni su esposa, Sanjna, aguantaba estar cerca. Un día se fue al bosque a hacer penitencia y dejó en su lugar a una sombra igual a ella. El sol tardó en darse cuenta. Cuando la encontró y volvieron juntos, había que resolver el problema.\n\nViswakarman, el artesano de los dioses, tuvo una idea: puso al sol en su torno, como quien pule una pieza de madera, y le fue sacando una parte del brillo.\n\nLas virutas cayeron a la tierra, encendidas. No las tiró. Con ellas hizo el disco de Vishnu, la lanza de Karttikeya y el tridente de Shiva.",
       "porque": "El mito imagina que el sol fue alguna vez mucho más fuerte, y que las armas de los dioses brillan porque están hechas con lo que se le sacó. También muestra a un buen artesano, de los que no desperdician nada. Lo que era demasiado para uno alcanzó para todos.",
       "fuente": "reliquia:tridente_shiva",
       "estado": "publicado"
@@ -461,8 +461,8 @@
     "capitulo": {
       "id": "reliquia_piedra",
       "titulo": "Un corazón para el camino",
-      "texto": "El viaje hasta la casa de Mictlantecuhtli era largo, y nadie salía con las manos vacías. A cada persona que partía le ponían en la boca una piedra verde. Decían que esa piedra iba a ser su corazón.\n\nLa de los reyes y los nobles era de jade, la piedra más valiosa que había. La de los demás era una piedra verde más sencilla, o de obsidiana, la piedra negra de los volcanes. Pero todos llevaban una.\n\nNi siquiera los dioses se quedaban sin la suya. Se contaba que, cuando los dioses antiguos se fueron, sus servidores envolvieron sus mantos en un palo y pusieron adentro una piedrita verde, para que tuviera corazón.",
-      "porque": "Para los pueblos de México el verde era el color del agua, del maíz que brota y de las plumas más lindas: el color de lo que está vivo. Por eso el jade valía más que el oro. Una piedra no se gasta ni se enferma, así que era un buen corazón para un viaje tan largo.",
+      "texto": "El viaje hasta la casa de Mictlantecuhtli era largo, y nadie salía con las manos vacías. A cada persona que partía le ponían en la boca una piedra verde. Decían que esa piedra iba a ser su corazón.\n\nLa de los reyes y los nobles era de jade, una piedra muy valiosa. La de los demás era una piedra verde más sencilla, o de obsidiana, la piedra negra de los volcanes. Pero todos llevaban una.\n\nNi siquiera los dioses se quedaban sin la suya. Se contaba que, cuando los dioses antiguos se fueron, sus servidores envolvieron sus mantos en un palo y pusieron adentro una piedrita verde, para que tuviera corazón.",
+      "porque": "El jade era tan apreciado que solo podían usarlo las personas de alto rango. Su verde hace pensar en el agua y en el maíz que brota: en lo que está vivo. Una piedra no se gasta ni se enferma, así que era un buen corazón para un viaje tan largo.",
       "fuente": "reliquia:piedra_verde",
       "estado": "publicado"
     }

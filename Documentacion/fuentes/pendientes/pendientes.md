@@ -1,0 +1,172 @@
+# Lo que quedó sin confirmar
+
+168 bloques de texto tienen al menos un punto sin prueba (23/12/2026). Siguen publicados tal como estaban o recortados. Se van sacando de acá a medida que se consiga la obra o se recorte el texto.
+
+- `balanza:mentira` (nada confirmado): todo el cuento de Verdad y Mentira (papiro Chester Beatty II; no se pudo abrir ninguna obra de dominio público que lo traiga)
+- `cap:coyolxauhqui|la_piedra` (nada confirmado): Todo el capítulo: hallazgo del 21 de febrero de 1978 por trabajadores de electricidad, piedra de más de tres metros al pie de la escalinata del Templo Mayor del lado de Huitzilopochtli, y la excavación posterior. No hay obra de dominio público y los demás sitios están bloqueados
+- `balanza:cierre`: la historia de Si-Osire y los dos entierros (no se pudo abrir ninguna obra que la traiga)
+- `balanza:tehutinejt`: que el cuento se copiara durante siglos · que Maat signifique también justicia con esas palabras
+- `cap:afrodita|base`: Que las pinturas famosas de siglos después la muestren sobre una gran concha (no se citó obra)
+- `cap:apolo|base`: Que en los relatos más viejos el sol sea Helios y no Apolo (se apoya en manuales, no en un pasaje antiguo)
+- `cap:apolo|espejo_balder`: Que la muerte de Balder anuncie el fin de los tiempos (no se cargó el pasaje de la Völuspá)
+- `cap:aquiles|base`: La expresión actual «talón de Aquiles» (no se abrió un diccionario que la recoja) · Que la Ilíada no habla del talón: es una ausencia, no hay frase que citar
+- `cap:ariadna|reliquia_hilo`: Que en español se diga «perder el hilo» (uso del idioma, sin diccionario abierto)
+- `cap:artemisa|base`: Que el relato de los deseos sea de Calímaco y que pidiera montes propios (no se pudo abrir Calímaco) · Que proteja a los animales salvajes
+- `cap:atenea|base`: Que Metis signifique «astucia» (Hesíodo trad. la glosa como «pensamiento») y el dolor de cabeza · Que Poseidón golpeara con el tridente
+- `cap:atenea|encrucijada_freno`: La promesa de regalos triples y la respuesta de Aquiles sobre obedecer a los dioses (no citadas)
+- `cap:atenea|primer_tribunal`: La historia previa de Agamenón y Clitemnestra y que Orestes abrazara la estatua (no citado) · Que Atenea convenza a las Erinias de quedarse (no citado literal)
+- `cap:atenea|red_soporte`: Que también Cefeo, Casiopea y el monstruo estén en el cielo (monstruo sin cita)
+- `cap:atenea|reliquia_egida`: Que quienes atacan huyan al sacudirla (no citado) · El uso actual de «bajo la égida»
+- `cap:atlas|base`: Que peleara del lado de los titanes (el difícil dice «según los relatos»; la fuente abierta habla de los gigantes)
+- `cap:atlas|boveda_celeste`: Que la versión del consejo sea de Apolodoro (atribución no abierta)
+- `cap:atlas|mapa_atlas`: Que el océano Atlántico se llame así por el gigante (ninguna obra abierta lo dice; el difícil ya lo atribuye a la tradición) · Marruecos, Argelia, Túnez, cumbres de más de cuatro mil metros y nieve (geografía moderna)
+- `cap:balder|espejo_apolo`: El arco de Apolo y su inmortalidad no tienen cita propia
+- `cap:belerofonte|mapa_belerofonte`: Que las llamas sigan encendidas hoy (la fuente, Hogarth, es de comienzos del siglo XX) · Que «taş» sea «piedra» y el nombre turco completo Yanartaş · Que Licia corresponda hoy a la costa sur de Turquía (se citó Asia Menor)
+- `cap:casiopea|base`: Que desde el hemisferio sur la W apenas asoma o no se ve: sale de la declinación de la constelación, pero no abrí una obra que lo diga.
+- `cap:chalchiuhtlicue|sol_de_agua`: Que Tezcatlipoca y Quetzalcóatl se convirtieron en árboles (Spence traduce "hicieron árboles")
+- `cap:conejo_luna|base`: Que la luna salió después del sol (Spence dice "al mismo tiempo"; el orden viene de Sahagún en español, que no se pudo abrir)
+- `cap:conejo_luna|el_viento`: Que la luna arrancó más tarde (Spence solo dice que seguía quieta cuando el sol empezó a moverse)
+- `cap:dedalo|hilo_caracola`: El acertijo de la caracola, el orificio en la punta, la hormiga y la recompensa (Apolodoro, no abierto; no hay prueba en las obras accesibles) · Que el agua del baño fuera hirviendo
+- `cap:dedalo|mapa_dedalo`: Que la atribución de la llegada a Sicilia sea de Apolodoro (obra no abierta)
+- `cap:demeter|espejo_sif`: Que la Edda de Snorri no presente a Sif cuidando campos (es una ausencia)
+- `cap:demeter|mapa_demeter`: Que las ruinas de Eleusis se puedan visitar hoy · Que no se sepa ubicar el prado de Nisa
+- `cap:dioniso|base`: Teatro en la ladera sur de la Acrópolis, con ruinas visitables hoy · Gradas de piedra para miles, máscaras, coro, competencia y jurado · La cautela de los griegos con el desborde de la fiesta
+- `cap:durga|base`: Todo el relato del nacimiento y los regalos (Devi Mahatmya, no abierto) · Nota: Mahabharata 9 atribuye la muerte de Mahisha a Skanda; hay versiones distintas
+- `cap:durga|bufalo`: El combate y la secuencia de formas (búfalo, león, hombre con espada, elefante), lazo, trago, pie en el cuello, canto y baile (Devi Mahatmya, no abierto)
+- `cap:durga|promesa`: La escena de los dioses tras la victoria: ofrendas, el don pedido y la promesa, Shumbha y Nishumbha y las futuras venidas (Devi Mahatmya, no abierto)
+- `cap:eneas|mapa_eneas`: Ubicacion moderna de los lugares (actual Turquia, Albania, Tunez, "cerca de Napoles"): es geografia actual, no se comprobo con una obra abierta · Que desembarco "junto a la desembocadura" del Tiber: la cita prueba el Tiber, revisar el detalle de la desembocadura
+- `cap:freya|base`: Que Odín aprendiera el seidr de Freya en particular: la fuente dice que ella lo enseñó primero a los Ases y que Odín lo practicaba
+- `cap:freya|espejo_afrodita`: Que Afrodita entrara a proteger a su hijo se apoya en la Ilíada 5, pero la cita copiada solo muestra la herida y la respuesta de Zeus
+- `cap:ganesha|base`: La escena de Shiva Purana que no se pudo abrir: que lo vistió y bendijo, las amigas de Parvati, el bastón, las dos embajadas de los ayudantes, los dioses armados · La furia de Parvati y las fuerzas que creó, el pedido de puesto de honor, que Shiva mandara ir al norte por el primer ser (elefante de un colmillo), el agua sagrada, el pedido de perdón, que quedara jefe de los servidores
+- `cap:ganesha|primero`: La escena entera de la fiesta tras revivir (Shiva Purana no abierto): abrazos, ropa y joyas, polvo rojo, mano de Shiva, disculpa · Que Shiva, Vishnu y Brahma declararan que debe ser honrado antes que todos y que sin él el culto no da fruto · La fiesta del cuarto día de la quincena oscura de Bhadra, sus ofrendas y quiénes pueden celebrarla; tambores y flores
+- `cap:ganesha|vuelta_al_mundo`: Toda la prueba de la vuelta al mundo (Shiva Purana no abierto): la condición, las siete vueltas a los padres, el argumento de los Vedas y la aprobación
+- `cap:hades|encrucijada_silla`: El nombre 'silla del olvido' y que Hades los recibiera con cortesía y les ofreciera asiento (es de Apolodoro, que no se pudo abrir) · Que los dos le estiraran las manos a Hércules
+- `cap:hades|espejo_hel`: Que Hel gobierne sola (sin pareja): ausencia, no hay pasaje que lo diga
+- `cap:hades|reliquia_casco`: Que Hermes usara el casco en la batalla contra los gigantes (Apolodoro, no se pudo abrir) · Que ningún poeta cuente quejas de Hades ni agradecimientos (afirmación de ausencia)
+- `cap:hathor|espejo_afrodita`: Comparacion con Afrodita: solo se apoya en la nota de Murray "Hathor, a quien los griegos llaman Afrodita" y en los Himnos; revisar cada detalle de Afrodita
+- `cap:helios|espejo_ra`: La fecha del viaje de Heródoto (siglo V antes de nuestra era): no se abrió una obra que la diga
+- `cap:hel|espejo_hades`: Que el reino de Hades quede detrás de un río no tiene cita propia
+- `cap:heracles|base`: Que Euristeo fuera rey de Micenas está en Lemprière como rey de Argos y Micenas, sin cita literal aparte · Su culto en muchas ciudades
+- `cap:heracles|espejo_thor`: Que el gato fuera en realidad la serpiente de Midgard y que Thor sea hijo de Odín (no se citó el pasaje) · La comparación con Hércules es lectura nuestra
+- `cap:heracles|establos_augias`: Que abriera un boquete o rompiera paredes en los establos (Apolodoro, no abierto) · Que fuera sin decirle que era una orden de Euristeo · Que el plazo fuera «antes del atardecer» y que fuera una trampa para humillarlo
+- `cap:heracles|leon_nemea`: Que la cueva tuviera dos entradas y que tapara una con piedras (Apolodoro, no abierto) · Que la constelación sea Leo y esté en el zodíaco (no cotejado)
+- `cap:heracles|mapa_heracles`: Que las Amazonas estuvieran junto al mar Negro y que las yeguas fueran «del rey» en Tracia (no hay cita literal de Tracia ni del mar Negro)
+- `cap:heracles|reliquia_piel`: Que usara la cabeza del león como casco · Que la vasija estuviera bajo tierra y que los trabajos le llegaran por mensajero (Apolodoro, no abierto) · Que los artistas lo pintaran casi siempre con la piel
+- `cap:hermes|espejo_loki`: Que Loki viaje con Odín y que cambie de forma (no se citó pasaje)
+- `cap:hermes|reliquia_sandalias`: Que las alas las agregaran 'después' los artistas (Homero no las menciona; no hay pasaje que fecheolas)
+- `cap:hestia|base`: Que no tenga aventuras en los mitos (ausencia) · Que el fuego de la ciudad se mantuviera encendido en nombre de todos
+- `cap:horus|espejo_apolo`: Que la gente hacia largos viajes a Delfos: las citas prueban que el oraculo era famoso, no los viajes
+- `cap:horus|reliquia_ojo`: Que Thot curo el ojo en este relato de Murray y que el nombre udyat significa "el que esta sano otra vez" solo se apoya en Maspero (uzait = sano) · Que se llevaba colgado como proteccion y que hay amuletos en museos de todo el mundo (ceramica azul, oro, piedra)
+- `cap:iris|base`: Que el cuerno de Heimdall sonará al fin del mundo (no se citó el pasaje del Ragnarök)
+- `cap:isis|reliquia_nudo`: El nombre tyet, la forma del nudo, su parecido con el anj y los brazos caidos, y lo que se sabe de su origen
+- `cap:jason|mapa_argonautas`: Que la Cólquida hoy forme parte de Georgia (Lemprière solo dice Mingrelia)
+- `cap:jason|reliquia_vellocino`: Que la Cólquida hoy sea Georgia (Lemprière solo dice Mingrelia) · Que todavía se discuta si Estrabón tenía razón
+- `cap:krishna|reliquia_flauta`: Apoya la mejilla (izquierda) sobre el brazo para tocar · Los árboles bajan o inclinan las ramas cargadas de flores y frutas y les corre savia dulce (también es la respuesta de la pregunta) · La nube truena despacito para acompañar; garzas y cisnes en concreto; toros y ciervos que dejan de masticar, quietos como dibujos · La comparación con Orfeo (va en el porqué como lectura, sin cita)
+- `cap:loki|espejo_hermes`: Que las travesuras de Hermes «casi siempre se arreglan con un trato» es una lectura general
+- `cap:mictlantecuhtli|reliquia_piedra`: Que la piedra de la gente común fuera verde o de obsidiana (lo abierto solo dice piedra barata o de poco valor)
+- `cap:nike|base`: Que la Victoria de Samotracia esté posándose en la proa de un barco, con el viento en la ropa · Que se la pintara en vasijas y pusiera en monedas · La marca deportiva que lleva su nombre
+- `cap:odiseo|base`: Los diez años de regreso como cifra literal
+- `cap:odiseo|caballo_troya`: Que quemaran el campamento al irse y que creyeran que era una ofrenda a los dioses
+- `cap:odiseo|ciclope`: Que entrara con doce compañeros y que Polifemo pidiera a Poseidón castigarlo (pasajes no citados)
+- `cap:odiseo|encrucijada_sirenas`: Que «atarse al mástil» se use hoy con ese sentido (uso actual)
+- `cap:odiseo|mapa_odisea`: Que las islas Eolias lleven el nombre por la isla de Eolo y que Escila y Caribdis se identifiquen con el estrecho de Mesina (pasaje no citado)
+- `cap:odiseo|reliquia_arco`: Que no se llevara el arco a Troya por quererlo y que nunca comieran juntos porque Ífito murió (no citado literal)
+- `cap:orfeo|reliquia_lira`: Que desde Argentina Vega se busque en invierno, baja hacia el norte
+- `cap:orion|base`: Que en los países de habla hispana el cinturón se llama «las Tres Marías»: no abrí una obra que lo diga.
+- `cap:osiris|espejo_dioniso`: Que en Atenas los festivales de Dioniso representaban obras delante de todo el pueblo
+- `cap:osiris|estrellas_sah`: Que Orion desaparece una parte del anio y vuelve (dato astronomico usado en el porque, sin cita)
+- `cap:pandora|caja_esperanza`: Que el pithos fuera la vasija donde se guardaba el grano o el aceite
+- `cap:pegaso|base`: Que su imagen siga apareciendo hoy en logos, cuentos y películas
+- `cap:perseo|encrucijada_grayas`: El nombre Dino y que aprovechara el instante del pase de mano en mano (Apolodoro, no abierto) · La palabra kairós es comentario nuestro
+- `cap:perseo|heroe_estrellas`: Que lo cuente Higinio (obra no abierta) y que Ceto sea una constelación del grupo
+- `cap:perseo|inventario_critico`: El nombre «kibisis»
+- `cap:perseo|mapa_perseo`: Que Jaffa esté al lado de Tel Aviv y que sigan en pie las ruinas (geografía moderna)
+- `cap:perseo|reliquia_escudo`: Que entregara sandalias, bolsa y casco a Hermes para devolverlos a las ninfas (Apolodoro, no abierto; Lemprière dice que las devolvió a Mercurio y el casco a Plutón)
+- `cap:perseo|ventaja_aerea`: Que volara «hacia el este» · La lectura sobre el orgullo es interpretación
+- `cap:poseidon|espejo_njord`: Que el nombre Nóatún signifique 'lugar de los barcos'
+- `cap:quetzalcoatl|base`: Que Nanáhuatl abrió el cerro "a golpes" (Spence dice que lo partió con magia; la Leyenda de los Soles no se pudo abrir) · "Humilde" como rasgo de Nanáhuatl
+- `cap:quetzalcoatl|cielo`: Que la enemistad previa y la cooperación sean el sentido del mito es lectura del porqué
+- `cap:quetzalcoatl|reliquia_caracola`: La condición de las cuatro vueltas y el trono de piedras preciosas · La caracola sin agujeros, los gusanos y las abejas · La pregunta de Mictlantecuhtli, el pozo en el camino, el desmayo, el llanto y que se llevó los restos (Leyenda de los Soles; no se pudo abrir ningún texto)
+- `cap:ra|nombre_secreto`: Que la serpiente no necesito conjuros porque llevaba la sustancia del propio Ra: sin cita puntual
+- `cap:ra|reliquia_barca`: Barca del rey Keops: hallazgo en 1954, mas de 1200 piezas, mas de 40 metros, madera de cedro y antiguedad de mas de 4000 anios (no hay obra de dominio publico y los sitios modernos estan bloqueados)
+- `cap:romulo_remo|mapa_romulo_remo`: Que el Palatino todavia se puede subir a caminar hoy (dato actual, sin fuente abierta)
+- `cap:saraswati|base`: Que los músicos en particular la invoquen antes de empezar (porqué)
+- `cap:saraswati|el_gran_rio`: El contenido del himno (Rig Veda 6.61, no se pudo abrir): rompe crestas como tallos de loto, rugido, la más querida, siete hermanas, llenó tierra y cielo, pedido de protección; también la respuesta de la pregunta
+- `cap:sibila_cumas|base`: Que Cumas esta en Campania (geografia, sin obra abierta)
+- `cap:sif|espejo_demeter`: Triptólemo recibiendo el grano y el carro de serpientes (Ovidio/Apolodoro): no quedó cita comprobada
+- `cap:teseo|encrucijada_camino`: Que soñara con las hazañas de Hércules dormido y que le diera vergüenza llegar con la espada sin usar (detalle de Plutarco no citado) · Que el sendero de Escirón estuviera al borde de un precipicio y que la gente viajara tranquila
+- `cap:teseo|hilo_ariadna`: Que la constelación se llame hoy Corona Boreal (dato astronómico no cotejado en las obras)
+- `cap:teseo|laberinto`: La relación con el palacio de Cnosos es una hipótesis moderna (el texto corto la presenta con «puede que», el difícil como idea moderna) · Detalles narrativos de ambiente (giros, sala más profunda)
+- `cap:tezcatlipoca|reliquia_espejo`: Que el rey vivía apartado o encerrado y su gente no lo veía · Que el espejo era chico y de dos caras, y los párpados hinchados y ojos hundidos (Brinton solo dice llagas y arrugas) · Que Coyotlináhual le armó el traje de plumas y la máscara de turquesa en esa escena (en el resumen de Brinton es Tezcatlipoca quien le pinta la cara y le pone plumas) · Espejo de John Dee en el Museo Británico y análisis de 2021 (Pachuca): no se pudo abrir ninguna fuente
+- `cap:thor|base`: Que el nombre Thor signifique literalmente «trueno» está apoyado solo de forma indirecta (diccionario: dios del trueno; thunor = trueno)
+- `cap:thot|espejo_hermes`: Que de tanto juntarlos los griegos terminaron imaginando un Hermes sabio y mago (idea del porque)
+- `cap:tlaloc|maiz_del_cerro`: Que Nanáhuatl "desgranó el cerro a golpes" · Que se llevaron el maíz blanco, negro, amarillo y colorado, los porotos y otras semillas, y que fueron los tlaloque (Spence dice Tláloc)
+- `cap:xolotl|escondites`: Que se le hincharon los ojos (Spence dice que se le salieron; la versión suave viene de Sahagún en español, que no se pudo abrir) · Que el ajolote vive en lagos de México y regenera partes del cuerpo (dato de biología sin fuente abierta)
+- `cap:zeus|base`: Que Hera sea su hermana, que el Olimpo sea la montaña más alta de Grecia y la asamblea de los dioses (sin cita)
+- `cap:zeus|boda_cielo`: Que Hera tenga trono propio y que sea diosa del matrimonio (sin cita literal)
+- `cap:zeus|espejo_odin`: La comparación entre los dos es lectura nuestra
+- `cap:zeus|prueba_xenia`: La jarra que se llena sola, el monte, la inundación y el roble y el tilo como final (solo parte citada) · Que Zeus fuera protector de los huéspedes y el nombre «xenia»
+- `cap:zeus|reliquia_rayo`: Que Cronos volviera a encerrar a los Cíclopes y que Gea aconsejara liberarlos a ellos (Apolodoro, no abierto; Hesíodo da el consejo para los de cien brazos)
+- `cap:zeus|vision_panoramica`: El nombre «ónfalo»
+- `constelacion:escorpio`: el vínculo del escorpión del cielo con Orión
+- `constelacion:leo`: el vínculo de Leo con el león de Nemea
+- `encrucijada:intrusos`: la silla del olvido y que Hades les ofreciera asiento · que la tierra temblara al intentar soltar a Pirítoo (Apolodoro)
+- `encrucijada:ojo_compartido`: que Perseo les devolviera el ojo y el diente (Apolodoro) · la palabra kairós aplicada a este mito
+- `encrucijada:sostener`: la piedra sueca donde se ve el pie de Thor bajo el barco
+- `espejo:amor_egipto`: que Hathor tenga cara de leona y el amor y la fiesta como su ámbito
+- `espejo:cosecha`: que el pelo de Sif represente el trigo (lectura moderna)
+- `ficha:afrodita`: Que su presencia embellezca todo lo que la rodea · Que los artistas la imaginaran o pintaran sobre una concha (no se citó obra de arte)
+- `ficha:apolo`: Que Artemisa 'represente la noche' y Apolo 'el día' es una simplificación tardía
+- `ficha:aquiles`: La expresión actual «talón de Aquiles» (no se abrió un diccionario que la recoja)
+- `ficha:artemisa`: Que proteja especialmente a los animales salvajes (no hay pasaje directo)
+- `ficha:atlas`: Que peleara del lado de los titanes: Higino (vía Lemprière) habla de la guerra de los gigantes
+- `ficha:bastet`: El sistro como atributo propio de Bastet
+- `ficha:brahma`: El don "Cántaro de agua"
+- `ficha:durga`: El relato del nacimiento (Devi Mahatmya, no abierto): los dioses echados del cielo, el resplandor, los regalos de cada dios (incluido el león de Himavat, también pregunta), la carcajada · Las formas búfalo, león, hombre y elefante (pista)
+- `ficha:freya`: Que Odín aprendiera el seidr de Freya en particular: la fuente dice que ella lo enseñó primero a los Ases y que Odín lo practicaba
+- `ficha:ganesha`: Que Parvati lo vistiera y bendijera, la furia de Parvati, la orden de ir al norte y que Shiva lo pusiera al frente de su gente · El don "Bastón" · Que ganara una vuelta al mundo sin salir de su casa (pista)
+- `ficha:hanuman`: El don "Maza": ninguna obra abierta se la atribuye a Hanuman
+- `ficha:hathor`: El disco solar entre cuernos de vaca y el sistro como atributos, y el titulo "dama del cielo"
+- `ficha:heracles`: Que sea «el más fuerte de toda Grecia» (valoración)
+- `ficha:hestia`: Que Hestia sea 'la más serena' y no participe en peleas es una caracterización (no hay pasaje que lo afirme) · Que la ciudad mantuviera su fuego 'en nombre de ella' se apoya solo en la imagen de Vesta en el Pritaneo
+- `ficha:horus`: Cabeza de halcon se apoya en Maspero; la doble corona como atributo de Horus no se comprobo
+- `ficha:isis`: Trono sobre la cabeza y alas de milano como atributos de Isis
+- `ficha:maat`: Que la pluma es de avestruz y las alas extendidas como atributos de Maat
+- `ficha:mictlantecuhtli`: El don «Manto de sombra»: ninguna obra abierta lo describe
+- `ficha:nike`: Que se la grabara en monedas · La marca de zapatillas Nike lleva su nombre (dato actual, sin obra para citar)
+- `ficha:odiseo`: Los «diez años» de regreso como cifra literal no se citaron
+- `ficha:osiris`: Corona atef con plumas: la cubre Murray solo de forma general
+- `ficha:pegaso`: Que su imagen siga apareciendo hoy en logos, cuentos y películas
+- `ficha:quetzalcoatl`: "Para los pueblos de México el maíz era la base de todo" (generalidad, sin cita propia)
+- `ficha:ra`: El disco solar sobre la cabeza como atributo de Ra no se comprobo
+- `ficha:saraswati`: Los dones vina, libro de hojas y cisne blanco · Que la invoquen quienes hacen música (porqué y pista)
+- `ficha:thot`: Disco lunar como atributo de Thot
+- `mictlan:rio`: que el perro blanco y el negro se nieguen a cruzar (Sahagún no se pudo abrir)
+- `ordena:atenas_olivo`: Que el olivo diera "aceite, comida y madera" es un dato general, sin cita.
+- `ordena:cerbero`: Que Cerbero quede "sin lastimar" y que se "calme": no está en la fuente abierta.
+- `ordena:cerveza_roja`: Que la cerveza fuera roja: las traducciones abiertas dicen que llevaba mandrágoras y sangre (la sangre está suavizada), no nombran el color.
+- `ordena:ciclo_natural`: Que la tierra queda sin frutos mientras Perséfone está abajo cada año (invierno) es lectura posterior del himno; sin cita.
+- `ordena:forja_enana`: Fuente secundaria (Guerber). "Que ellos saben lo que vale" es interpretación.
+- `puente:4`: la historia de la ardilla (tradición popular; no está en las traducciones abiertas)
+- `puente:cierre`: la descripción actual como hilera de bancos de arena
+- `reliquia:barca_ra`: la barca de cedro hallada junto a la pirámide de Keops
+- `reliquia:caracola`: todo el episodio de la caracola, las cuatro vueltas, los gusanos y las abejas (Leyenda de los Soles no se pudo abrir) · que las caracolas sonaran como trompetas en las fiestas
+- `reliquia:casco`: que Hermes lo usara contra los gigantes (Apolodoro)
+- `reliquia:escudo_espejo`: que Atenea le guiara la mano y que Hermes devolviera las cosas a sus dueñas (Apolodoro)
+- `reliquia:espejo_humeante`: que viviera encerrado en su casa · ojos hundidos, traje de plumas y máscara de turquesa hechos por un artista
+- `reliquia:flauta_krishna`: la mejilla sobre el brazo, las vacas como en un cuadro y los árboles que inclinan ramas
+- `reliquia:hilo_ariadna`: que Ariadna haya consultado a Dédalo (Apolodoro no se pudo abrir) · que todos en Creta conocieran el laberinto por afuera y que Ariadna creciera al lado (ambientación)
+- `reliquia:lira`: que Orfeo agregara cuerdas hasta nueve · que las musas la pusieran en el cielo con permiso de Apolo y Zeus · visibilidad desde Argentina en invierno hacia el norte
+- `reliquia:ojo_horus`: el significado de udyat como el que está sano otra vez
+- `reliquia:piedra_verde`: jade para nobles y obsidiana para otros · que la piedra fuera a ser el corazón del difunto · que el jade valiera más que el oro y el sentido del color verde
+- `reliquia:piel_leon`: que Euristeo se escondiera en una vasija tras el primer trabajo (las obras abiertas lo sitúan en otros trabajos) · la frecuencia de la piel en las vasijas
+- `reliquia:rayo`: que el consejo de Gea fuera específicamente liberar a los Cíclopes (en Hesíodo el consejo es sobre los de cien manos)
+- `reliquia:sandalias`: el detalle de que las huellas no eran de hombre, mujer, lobo ni oso
+- `reliquia:tridente`: que los Cíclopes hicieran el tridente (Apolodoro no se pudo abrir) · que alrededor de la marca se construyera un templo dedicado a tapar o no tapar la marca (Pausanias habla del Erecteo sin decir que fue por Poseidón)
+- `reliquia:vellocino`: que la Cólquide corresponda a la Georgia actual
+- `viaje:argonautas`: las equivalencias modernas (Volos, Bulgaria y Turquía, Estambul, Georgia)
+- `viaje:batallas_horus`: las ubicaciones modernas de las paradas
+- `viaje:belerofonte`: las llamas actuales en Yanartaş · que la fuente Pirene siga a la vista hoy
+- `viaje:dedalo`: que Dédalo viviera en Atenas y que el rey de Sicilia lo protegiera (Apolodoro no se pudo abrir) · que el palacio de Cnosos todavía se visite
+- `viaje:demeter_persefone`: que las ruinas de Eleusis todavía se visiten
+- `viaje:heracles_doce_trabajos`: la correspondencia moderna de Marruecos para el jardín

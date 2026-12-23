@@ -1,0 +1,3898 @@
+{
+ "ficha:thor": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Thor is the foremost of them. He is called Asa-Thor, or Oku-Thor.[33] He is the strongest of all gods and men",
+    "respalda": "Thor es el más fuerte"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Thor has two goats, by name Tangnjost and Tangrisner, and a chariot, wherein he drives. The goats draw the chariot",
+    "respalda": "carro tirado por dos cabras"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "wherever he might throw it he would never lose it; it would never fly so far that it did not return to his hand",
+    "respalda": "el martillo vuelve a la mano"
+   },
+   {
+    "obra": "Guerber, Myths of the Norsemen",
+    "url": "https://www.gutenberg.org/cache/epub/28497/pg28497.txt",
+    "cita": "The rumble and roar of the thunder were said to be the roll of his chariot",
+    "respalda": "el trueno es el rodar del carro"
+   },
+   {
+    "obra": "Craigie, The Religion of Ancient Scandinavia",
+    "url": "https://www.gutenberg.org/cache/epub/46118/pg46118.txt",
+    "cita": "His weapon, the thunderbolt, was imagined as a hammer, mythologically known by the name of _Mjölnir_",
+    "respalda": "el martillo como rayo"
+   },
+   {
+    "obra": "Chambers's Twentieth Century Dictionary (S-Z)",
+    "url": "https://www.gutenberg.org/cache/epub/38700/pg38700.txt",
+    "cita": "the second principal Scandinavian divinity, the god of thunder",
+    "respalda": "dios del trueno"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "the frost-giants and mountain-giants well know when it is raised",
+    "respalda": "defiende contra los gigantes"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "58a1fdc6ad7cb705"
+ },
+ "cap:thor|base": {
+  "estado": "parcial",
+  "citas": [
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Thor is the foremost of them. He is called Asa-Thor, or Oku-Thor.[33] He is the strongest of all gods and men",
+    "respalda": "Thor es el más fuerte"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Thor has two goats, by name Tangnjost and Tangrisner, and a chariot, wherein he drives. The goats draw the chariot",
+    "respalda": "carro tirado por dos cabras"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "wherever he might throw it he would never lose it; it would never fly so far that it did not return to his hand",
+    "respalda": "el martillo vuelve a la mano"
+   },
+   {
+    "obra": "Guerber, Myths of the Norsemen",
+    "url": "https://www.gutenberg.org/cache/epub/28497/pg28497.txt",
+    "cita": "The rumble and roar of the thunder were said to be the roll of his chariot",
+    "respalda": "el trueno es el rodar del carro"
+   },
+   {
+    "obra": "Craigie, The Religion of Ancient Scandinavia",
+    "url": "https://www.gutenberg.org/cache/epub/46118/pg46118.txt",
+    "cita": "His weapon, the thunderbolt, was imagined as a hammer, mythologically known by the name of _Mjölnir_",
+    "respalda": "el martillo como rayo"
+   },
+   {
+    "obra": "Chambers's Twentieth Century Dictionary (S-Z)",
+    "url": "https://www.gutenberg.org/cache/epub/38700/pg38700.txt",
+    "cita": "the second principal Scandinavian divinity, the god of thunder",
+    "respalda": "dios del trueno"
+   },
+   {
+    "obra": "Edda poética (trad. Bellows)",
+    "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+    "cita": "Jorth: Earth, Thor’s mother, Othin being his father",
+    "respalda": "hijo de Odín y la Tierra"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "by name Tangnjost and Tangrisner, and a chariot, wherein he drives",
+    "respalda": "Tanngrisnir y Tanngnjóstr"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Loke wagered his head with the dwarf, who hight Brok, that his brother Sindre would not be able to make three other treasures equally as good as these were",
+    "respalda": "Brok y Sindri forjan los tres tesoros"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "and if he desired, it would become so small that he might conceal it in his bosom; but it had one fault, which was, that the handle was rather short",
+    "respalda": "se los da Sindre/Brok a Thor"
+   },
+   {
+    "obra": "Edda poética (trad. Bellows)",
+    "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+    "cita": "The mountains burst, | earth burned with fire, And Othin’s son | sought Jotunheim",
+    "respalda": "cuando pasa todo retumba"
+   }
+  ],
+  "sin_confirmar": [
+   "Que el nombre Thor signifique literalmente «trueno» está apoyado solo de forma indirecta (diccionario: dios del trueno; thunor = trueno)"
+  ],
+  "huella": "af30647e36943fa1"
+ },
+ "cap:thor|mjolnir": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Loke Laufey’s son had once craftily cut all the hair off Sif; but when Thor found it out he seized Loke, and would have broken every bone in him, had he not pledged himself with an oath to get the swarthy elves to make for Sif a hair of gold that should grow like other hair",
+    "respalda": "Loki corta el pelo y Thor lo obliga"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Then went Loke to the dwarfs that are called Ivald’s sons, and they made the hair and Skidbladner, and the spear that Odin owned and is called Gungner",
+    "respalda": "los hijos de Ivaldi: cabello, barco y lanza"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Loke wagered his head with the dwarf, who hight Brok, that his brother Sindre would not be able to make three other treasures equally as good as these were",
+    "respalda": "apuesta de Loki contra Brok y Sindre"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "That was now a boar, and its bristles were of gold",
+    "respalda": "jabalí de oro"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "saying that every ninth night eight other rings as heavy as it would drop from it",
+    "respalda": "anillo"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "The decision of the gods was, that the hammer was the best of all these treasures and the greatest protection against the frost-giants",
+    "respalda": "el martillo es el mejor regalo"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "wherever he might throw it he would never lose it; it would never fly so far that it did not return to his hand",
+    "respalda": "vuelve a la mano"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Then he gave to Thor the hammer, and said that he might strike with it as hard as he pleased; no matter what was before him, the hammer would take no scathe",
+    "respalda": "no se rompe"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "and if he desired, it would become so small that he might conceal it in his bosom; but it had one fault, which was, that the handle was rather short",
+    "respalda": "se achica y mango corto"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Now the fly lighted between his eyes and stung his eye-lids, and as the blood ran down into his eyes so that he could not see, he let go of the bellows just for a moment and drove the fly away with his hands",
+    "respalda": "la picadura que hace soltar el fuelle"
+   },
+   {
+    "obra": "Guerber, Myths of the Norsemen",
+    "url": "https://www.gutenberg.org/cache/epub/28497/pg28497.txt",
+    "cita": "Loki, hoping to make him pause, changed himself into a gadfly and cruelly stung his hand",
+    "respalda": "la mosca era Loki"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "It was agreed to abide by the decision which should be pronounced by Odin, Thor and Frey",
+    "respalda": "Odín, Thor y Frey"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Now Brok sewed Loke’s mouth together",
+    "respalda": "castigo: la boca cosida"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Now the dwarf wanted to cut the head off Loke, but Loke said that the head was his, but not the neck",
+    "respalda": "apostó la cabeza"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "db34c2a95602f6b6"
+ },
+ "cap:thor|jotunheim": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Oku-Thor went on a journey with his goats and chariot, and with him went the asa who is called Loke",
+    "respalda": "viaja con Loki"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "a son by name Thjalfe, and a daughter by name Roskva, to eat with them",
+    "respalda": "Thjalfi y Röskva"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Loke had eaten all the flesh off from the bones, but Loge had consumed both the flesh and the bones, and the trough too",
+    "respalda": "Loki pierde comiendo"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "bade him run a race with Thjalfe. Then they took the first heat, and Huge was so much ahead that when he turned at the goal he met Thjalfe",
+    "respalda": "el sirviente pierde la carrera"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "but the horn could now be borne without spilling",
+    "respalda": "el cuerno apenas baja"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "but the cat bent its back in the same degree as Thor raised his hands; and when he had stretched them up as far as he was able the cat lifted one foot",
+    "respalda": "solo levanta una pata"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "They had some very hard tussles, and before long Thor was brought down on one knee",
+    "respalda": "cae sobre una rodilla"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "but he whose name was Loge was wildfire, and he burned the trough no less rapidly than the meat",
+    "respalda": "Logi era el fuego"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "When Thjalfe ran a race with him whose name was Huge, that was my thought, and it was impossible for him to keep pace with its swiftness",
+    "respalda": "Hugi era el pensamiento"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "One end of the horn stood in the sea, but that you did not see. When you come to the sea-shore you will discover how much the sea has sunk by your drinking; that is now called the ebb",
+    "respalda": "el cuerno llegaba al mar y las mareas"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "It was in reality the Midgard-serpent, which surrounds all lands. It was scarcely long enough to touch the earth with its tail and head, and you raised it so high that your hand nearly reached to heaven",
+    "respalda": "el gato era la Serpiente"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "It was also a most astonishing feat when you wrestled with Elle, for none has ever been, and none shall ever be, that Elle (eld, old age) will not get the better of him",
+    "respalda": "Elli es la vejez"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "but when he was about to strike he saw Utgard-Loke nowhere; and when he turned back to the burg and was going to dash that to pieces",
+    "respalda": "el castillo desaparece"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "ebb78185c8954189"
+ },
+ "cap:thor|companero_viajes": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Edda poética (trad. Bellows)",
+    "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+    "cita": "Then Loki flew, | and the feather-dress whirred, Till he left behind him | the home of the gods, And reached at last | the realm of the giants",
+    "respalda": "Loki vuela con el manto de plumas"
+   },
+   {
+    "obra": "Edda poética (trad. Bellows)",
+    "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+    "cita": "“I have hidden | Hlorrithi’s hammer, Eight miles down | deep in the earth",
+    "respalda": "Thrym escondió el martillo y pide a Freya"
+   },
+   {
+    "obra": "Edda poética (trad. Bellows)",
+    "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+    "cita": "Wrathful was Freyja, | and fiercely she snorted, And the dwelling great | of the gods was shaken",
+    "respalda": "Freya se niega"
+   },
+   {
+    "obra": "Edda poética (trad. Bellows)",
+    "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+    "cita": "Then Heimdall spake, | whitest of the gods, Like the Wanes he knew | the future well: “Bind we on Thor | the bridal veil",
+    "respalda": "Heimdall propone el disfraz"
+   },
+   {
+    "obra": "Edda poética (trad. Bellows)",
+    "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+    "cita": "“As thy maid-servant thither | I go with thee",
+    "respalda": "Loki va como criada"
+   },
+   {
+    "obra": "Edda poética (trad. Bellows)",
+    "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+    "cita": "Thor alone ate an ox, | and eight salmon, All the dainties as well | that were set for the women; And drank Sif’s mate | three tuns of mead",
+    "respalda": "buey, ocho salmones, tres barriles"
+   },
+   {
+    "obra": "Edda poética (trad. Bellows)",
+    "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+    "cita": "From food has Freyja | eight nights fasted",
+    "respalda": "ocho noches sin comer"
+   },
+   {
+    "obra": "Edda poética (trad. Bellows)",
+    "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+    "cita": "Bring in the hammer | to hallow the bride",
+    "respalda": "el martillo bendice la boda"
+   },
+   {
+    "obra": "Edda poética (trad. Bellows)",
+    "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+    "cita": "First Thrym, the king | of the giants, he killed, Then all the folk | of the giants he felled",
+    "respalda": "mata a los gigantes"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "560a6afb6a0f2eb7"
+ },
+ "cap:thor|espejo_heracles": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Bulfinch, Age of Fable",
+    "url": "https://www.gutenberg.org/cache/epub/4928/pg4928.txt",
+    "cita": "Eurystheus enjoined upon him a succession of desperate adventures, which are called the \"Twelve Labors of Hercules.\"",
+    "respalda": "doce trabajos"
+   },
+   {
+    "obra": "Bulfinch, Age of Fable",
+    "url": "https://www.gutenberg.org/cache/epub/4928/pg4928.txt",
+    "cita": "The first was the fight with the Nemean lion",
+    "respalda": "león de Nemea"
+   },
+   {
+    "obra": "Bulfinch, Age of Fable",
+    "url": "https://www.gutenberg.org/cache/epub/4928/pg4928.txt",
+    "cita": "His next labor was the slaughter of the Hydra",
+    "respalda": "hidra"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "Heracles destroyed this new adversary with his club",
+    "respalda": "garrote"
+   },
+   {
+    "obra": "Bulfinch, Age of Fable",
+    "url": "https://www.gutenberg.org/cache/epub/4928/pg4928.txt",
+    "cita": "wrapped some of them up in his lion's skin",
+    "respalda": "piel de león"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "And Alcmena was joined in love with Zeus who drives the clouds and bare mighty Heracles",
+    "respalda": "Hércules hijo de Alcmena, mortal de nacimiento"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "who now was on a journey to the east fighting trolls",
+    "respalda": "Thor viaja contra los gigantes"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Asa-Thor fells the Midgard-serpent with his Mjolner, but he retreats only nine paces when he himself falls dead",
+    "respalda": "la Serpiente, su gran enemiga"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "Happy he! For he has finished his great works and lives amongst the undying gods",
+    "respalda": "Hércules se gana un lugar entre los dioses"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "300ca7e57dbc1198"
+ },
+ "cap:thor|encrucijada_serpiente": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "he lies in the midst of the ocean, surrounds all the earth, and bites his own tail",
+    "respalda": "rodea el mundo y se muerde la cola"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "you will get cold if I row as far out and remain as long as I am wont",
+    "respalda": "Hymir le advierte del frío"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "He asked Hymer what they were to have for bait, but Hymer replied that he would have to find his own bait",
+    "respalda": "la carnada"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "He took the largest ox, which was called Himinbrjot, twisted his head off and brought it down to the sea-strand",
+    "respalda": "cabeza del buey"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Then said Hymer that they had come to the place where he was wont to sit and catch flat-fish, but Thor said he would like to row much farther out",
+    "respalda": "peces planos"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "he tugged so hard that both Thor’s hands were dashed against the gunwale",
+    "respalda": "puños contra el borde"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "both his feet went through the boat and he stood on the bottom of the sea",
+    "respalda": "pies a través del barco"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "in truth no one has ever seen a more terrible sight than when Thor whet his eyes on the serpent, and the latter stared at him and spouted venom",
+    "respalda": "la mirada"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "the giant fumbled for his fishing-knife and cut off Thor’s line at the gunwale, whereby the serpent sank back into the sea",
+    "respalda": "Hymir corta la línea"
+   },
+   {
+    "obra": "Du Chaillu, The Viking Age, vol. 2",
+    "url": "https://www.gutenberg.org/cache/epub/56168/pg56168.txt",
+    "cita": "seems to have been divided into four sections, each containing a separate subject",
+    "respalda": "escudo descrito por un poeta"
+   },
+   {
+    "obra": "Du Chaillu, The Viking Age, vol. 2",
+    "url": "https://www.gutenberg.org/cache/epub/56168/pg56168.txt",
+    "cita": "Thór fishing the serpent (Midgardsorm); the everlasting fight between Högni and Hédin",
+    "respalda": "el escudo muestra a Thor pescando la serpiente"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Asa-Thor fells the Midgard-serpent with his Mjolner, but he retreats only nine paces when he himself falls dead",
+    "respalda": "se reencuentran en el Ragnarök"
+   },
+   {
+    "obra": "Du Chaillu, The Viking Age, vol. 2",
+    "url": "https://www.gutenberg.org/cache/epub/56168/pg56168.txt",
+    "cita": "The shield of Bragi Boddason, presented to him as a gift by the famous Ragnar Lodbrók, seems to have been divided into four sections",
+    "respalda": "el poeta recibió el escudo como regalo"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "71e61c2ef14b9e35"
+ },
+ "cap:thor|reliquia_mjolnir": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Loke Laufey’s son had once craftily cut all the hair off Sif; but when Thor found it out he seized Loke, and would have broken every bone in him, had he not pledged himself with an oath to get the swarthy elves to make for Sif a hair of gold that should grow like other hair",
+    "respalda": "Loki corta el pelo y Thor lo obliga"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Then went Loke to the dwarfs that are called Ivald’s sons, and they made the hair and Skidbladner, and the spear that Odin owned and is called Gungner",
+    "respalda": "los hijos de Ivaldi: cabello, barco y lanza"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Loke wagered his head with the dwarf, who hight Brok, that his brother Sindre would not be able to make three other treasures equally as good as these were",
+    "respalda": "apuesta de Loki contra Brok y Sindre"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "That was now a boar, and its bristles were of gold",
+    "respalda": "jabalí de oro"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "saying that every ninth night eight other rings as heavy as it would drop from it",
+    "respalda": "anillo"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "The decision of the gods was, that the hammer was the best of all these treasures and the greatest protection against the frost-giants",
+    "respalda": "el martillo es el mejor regalo"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "wherever he might throw it he would never lose it; it would never fly so far that it did not return to his hand",
+    "respalda": "vuelve a la mano"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Then he gave to Thor the hammer, and said that he might strike with it as hard as he pleased; no matter what was before him, the hammer would take no scathe",
+    "respalda": "no se rompe"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "and if he desired, it would become so small that he might conceal it in his bosom; but it had one fault, which was, that the handle was rather short",
+    "respalda": "se achica y mango corto"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Now the fly lighted between his eyes and stung his eye-lids, and as the blood ran down into his eyes so that he could not see, he let go of the bellows just for a moment and drove the fly away with his hands",
+    "respalda": "la picadura que hace soltar el fuelle"
+   },
+   {
+    "obra": "Guerber, Myths of the Norsemen",
+    "url": "https://www.gutenberg.org/cache/epub/28497/pg28497.txt",
+    "cita": "Loki, hoping to make him pause, changed himself into a gadfly and cruelly stung his hand",
+    "respalda": "la mosca era Loki"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "It was agreed to abide by the decision which should be pronounced by Odin, Thor and Frey",
+    "respalda": "Odín, Thor y Frey"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "the ship could be folded together like a napkin and be carried in his pocket if he desired",
+    "respalda": "barco plegable"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "and that Skidbladner would always have fair wind as soon as the sails were hoisted",
+    "respalda": "Skidbladnir"
+   },
+   {
+    "obra": "Craigie, The Religion of Ancient Scandinavia",
+    "url": "https://www.gutenberg.org/cache/epub/46118/pg46118.txt",
+    "cita": "small figures of it were apparently used as amulets, of which a number have been found in Denmark and Sweden",
+    "respalda": "martillitos usados como amuleto en Dinamarca y Suecia"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "7cc82cbc65750e57"
+ },
+ "ficha:loki": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "He surpasses other men in the craft called cunning, and cheats in all things. He has often brought the asas into great trouble, and often helped them out again, with his cunning contrivances",
+    "respalda": "astucia; mete a los dioses en líos y los saca"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "He got the falcon-guise, flew north into Jotunheim, and came one day to the giant Thjasse",
+    "respalda": "se vuelve halcón"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "He then transformed himself into a fly and tried every opening",
+    "respalda": "se vuelve mosca"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Loke Laufey’s son had once craftily cut all the hair off Sif; but when Thor found it out he seized Loke, and would have broken every bone in him, had he not pledged himself with an oath to get the swarthy elves to make for Sif a hair of gold that should grow like other hair",
+    "respalda": "cortó el pelo de Sif"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "The decision of the gods was, that the hammer was the best of all these treasures and the greatest protection against the frost-giants",
+    "respalda": "de la apuesta salió el martillo"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "8a5a12901dbf3a2e"
+ },
+ "cap:loki|base": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "He surpasses other men in the craft called cunning, and cheats in all things. He has often brought the asas into great trouble, and often helped them out again, with his cunning contrivances",
+    "respalda": "astucia; mete a los dioses en líos y los saca"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "He got the falcon-guise, flew north into Jotunheim, and came one day to the giant Thjasse",
+    "respalda": "se vuelve halcón"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "He then transformed himself into a fly and tried every opening",
+    "respalda": "se vuelve mosca"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "His father is the giant Farbaute, but his mother’s name is Laufey, or Nal",
+    "respalda": "hijo de un gigante"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "A giantess in Jotunheim, hight Angerboda. With her he begat three children. The first was the Fenris-wolf; the second, Jormungand, that is, the Midgard-serpent, and the third, Hel",
+    "respalda": "hijos con Angrboda"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Loke Laufey’s son had once craftily cut all the hair off Sif; but when Thor found it out he seized Loke, and would have broken every bone in him, had he not pledged himself with an oath to get the swarthy elves to make for Sif a hair of gold that should grow like other hair",
+    "respalda": "Sif"
+   },
+   {
+    "obra": "Edda poética (trad. Bellows)",
+    "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+    "cita": "Then Loki flew, | and the feather-dress whirred, Till he left behind him | the home of the gods, And reached at last | the realm of the giants",
+    "respalda": "vuela a buscar el martillo"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "09a654578f107192"
+ },
+ "cap:loki|pelo_sif": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Loke Laufey’s son had once craftily cut all the hair off Sif; but when Thor found it out he seized Loke, and would have broken every bone in him, had he not pledged himself with an oath to get the swarthy elves to make for Sif a hair of gold that should grow like other hair",
+    "respalda": "Loki corta el pelo y Thor lo obliga"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Then went Loke to the dwarfs that are called Ivald’s sons, and they made the hair and Skidbladner, and the spear that Odin owned and is called Gungner",
+    "respalda": "los hijos de Ivaldi: cabello, barco y lanza"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Loke wagered his head with the dwarf, who hight Brok, that his brother Sindre would not be able to make three other treasures equally as good as these were",
+    "respalda": "apuesta de Loki contra Brok y Sindre"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "That was now a boar, and its bristles were of gold",
+    "respalda": "jabalí de oro"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "saying that every ninth night eight other rings as heavy as it would drop from it",
+    "respalda": "anillo"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "The decision of the gods was, that the hammer was the best of all these treasures and the greatest protection against the frost-giants",
+    "respalda": "el martillo es el mejor regalo"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "that the hair would grow as soon as it was placed on Sif s head",
+    "respalda": "crece como pelo real"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "a fly lighted on his hand and stung him; but he kept on blowing as before",
+    "respalda": "la mosca"
+   },
+   {
+    "obra": "Guerber, Myths of the Norsemen",
+    "url": "https://www.gutenberg.org/cache/epub/28497/pg28497.txt",
+    "cita": "Loki, hoping to make him pause, changed himself into a gadfly and cruelly stung his hand",
+    "respalda": "la mosca era Loki"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Now the dwarf wanted to cut the head off Loke, but Loke said that the head was his, but not the neck",
+    "respalda": "cabeza sí, cuello no"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Now Brok sewed Loke’s mouth together",
+    "respalda": "le cose la boca"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "stating that the spear never would miss its mark",
+    "respalda": "lanza de Odín"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "29bc414a9a195549"
+ },
+ "cap:loki|atar_fenrir": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "A giantess in Jotunheim, hight Angerboda. With her he begat three children. The first was the Fenris-wolf; the second, Jormungand, that is, the Midgard-serpent, and the third, Hel",
+    "respalda": "hijo de Loki y Angrboda"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "The wolf was fostered by the asas at home, and Tyr was the only one who had the courage to go to him and give him food",
+    "respalda": "criado en Asgard; solo Tyr le da de comer"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "When the gods saw how much he grew every day, and all prophecies declared that he was predestined to become fatal to them, they resolved to make a very strong fetter, which they called Lading",
+    "respalda": "crece y las profecías"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "But as soon as he spurned against it the fetter burst asunder, and he was free from Lading",
+    "respalda": "Leyding"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Thus he broke loose out of Drome",
+    "respalda": "Dromi"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "It was made of six things: of the footfall of cats, of the beard of woman, of the roots of the mountain, of the sinews of the bear, of the breath of the fish, and of the spittle of the birds",
+    "respalda": "cosas imposibles"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "It was smooth and soft as a silken string",
+    "respalda": "cinta como seda"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "let some one of you lay his hand in my mouth as a pledge that this is done without deceit",
+    "respalda": "pide una mano"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "no one would offer his hand, before Tyr held out his right hand and laid it in the wolf’s mouth",
+    "respalda": "Tyr se ofrece"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "They all laughed except Tyr; he lost his hand",
+    "respalda": "pierde la mano"
+   },
+   {
+    "obra": "Edda poética (trad. Bellows)",
+    "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+    "cita": "Fain would I tell | how Fenrir once Thy right hand rent from thee",
+    "respalda": "Loki se lo recuerda en el banquete"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "There he will lie until Ragnarok",
+    "respalda": "atado hasta el Ragnarök"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "95e369665538c8ae"
+ },
+ "cap:loki|espejo_hermes": {
+  "estado": "parcial",
+  "citas": [
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "Born with the dawning, at mid-day he played on the lyre, and in the evening he stole the cattle of far-shooting Apollo",
+    "respalda": "el mismo día: lira y vacas"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "he found a tortoise there and gained endless delight",
+    "respalda": "la tortuga"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "For it was Hermes who first made the tortoise a singer",
+    "respalda": "inventa la lira"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "Then glorious Hermes went hurriedly to his cradle, wrapping his swaddling clothes about his shoulders as though he were a feeble babe",
+    "respalda": "se hace el inocente en la cuna"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "worth fifty cows, and I believe that presently we shall settle our quarrel peacefully.",
+    "respalda": "el trato con Apolo"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "he is essentially the god of travellers, over whose safety he presided",
+    "respalda": "protector de viajeros"
+   },
+   {
+    "obra": "Lemprière, A Classical Dictionary",
+    "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
+    "cita": "Mercury was the messenger of the gods, and of Jupiter in particular; he was the patron of travellers and of shepherds",
+    "respalda": "mensajero"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "He surpasses other men in the craft called cunning, and cheats in all things. He has often brought the asas into great trouble, and often helped them out again, with his cunning contrivances",
+    "respalda": "ingenio de Loki"
+   }
+  ],
+  "sin_confirmar": [
+   "Que las travesuras de Hermes «casi siempre se arreglan con un trato» es una lectura general"
+  ],
+  "huella": "3da14014109542c3"
+ },
+ "cap:loki|encrucijada_muralla": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "there came a certain builder and offered to make them a burg, in three half years, so excellent that it should be perfectly safe against the mountain-giants",
+    "respalda": "llega un constructor"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "But he demanded as his reward, that he should have Freyja, and he wanted the sun and moon besides",
+    "respalda": "Freya, sol y luna"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "if he could get the burg done in one winter; but if on the first day of summer any part of the burg was unfinished, then the contract should be void",
+    "respalda": "un invierno"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "It was also agreed that no man should help him with the work",
+    "respalda": "sin ayuda"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "he requested that they should allow him to have the help of his horse, called Svadilfare, and at the suggestion of Loke this was granted him",
+    "respalda": "Loki aconseja permitir el caballo"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "but by night he hauled stone for it with his horse",
+    "respalda": "acarrea de noche"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "When there were three days left before summer, the work was all completed excepting the burg gate",
+    "respalda": "faltaba la puerta"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "all agreed that this must have been advised by him who gives the most bad counsels, namely, Loke, son of Laufey",
+    "respalda": "culpan a Loki"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "a mare suddenly ran out of the woods to the horse and began to neigh at him",
+    "respalda": "la yegua"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "The steed, knowing what sort of horse this was, grew excited, burst the reins asunder and ran after the mare",
+    "respalda": "rompe las riendas"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "these horses kept running all night, and thus the time was lost",
+    "respalda": "corren toda la noche"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "But Loke had run such a race with Svadilfare that he some time after bore a foal. It was gray, and had eight feet, and this is the best horse among gods and men",
+    "respalda": "potro gris de ocho patas, el mejor"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Odin’s steed, Sleipner, was led forth",
+    "respalda": "es el caballo de Odín"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "4c59059dd755763f"
+ },
+ "ficha:odin": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "for this reason Odin is called Alfather, that he is the father of all gods and men",
+    "respalda": "Padre de todos"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Two ravens sit on Odin’s shoulders, and bring to his ears all that they hear and see. Their names are Hugin and Munin",
+    "respalda": "dos cuervos en los hombros"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "At dawn he sends them out to fly over the whole world, and they come back at breakfast time",
+    "respalda": "salen al alba y vuelven al desayuno"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Alfather once came there and asked for a drink from the well, but he did not get it before he left one of his eyes as a pledge",
+    "respalda": "deja un ojo en prenda"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "But under the second root, which extends to the frost-giants, is the well of Mimer, wherein knowledge and wisdom are concealed",
+    "respalda": "pozo de Mimir bajo una raíz del fresno"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "b451432229bd8e4b"
+ },
+ "cap:odin|base": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "for this reason Odin is called Alfather, that he is the father of all gods and men",
+    "respalda": "Padre de todos"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Two ravens sit on Odin’s shoulders, and bring to his ears all that they hear and see. Their names are Hugin and Munin",
+    "respalda": "dos cuervos en los hombros"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "At dawn he sends them out to fly over the whole world, and they come back at breakfast time",
+    "respalda": "salen al alba y vuelven al desayuno"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Alfather once came there and asked for a drink from the well, but he did not get it before he left one of his eyes as a pledge",
+    "respalda": "deja un ojo en prenda"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "But under the second root, which extends to the frost-giants, is the well of Mimer, wherein knowledge and wisdom are concealed",
+    "respalda": "pozo de Mimir bajo una raíz del fresno"
+   },
+   {
+    "obra": "Guerber, Myths of the Norsemen",
+    "url": "https://www.gutenberg.org/cache/epub/28497/pg28497.txt",
+    "cita": "Two ravens, Hugin (thought) and Munin (memory), perched upon his shoulders",
+    "respalda": "pensamiento y memoria"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Odin is the highest and oldest of the asas. He rules all things",
+    "respalda": "el más alto de los dioses"
+   },
+   {
+    "obra": "Edda poética (trad. Bellows)",
+    "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+    "cita": "Nine worlds I knew, | the nine in the tree With mighty roots | beneath the mold",
+    "respalda": "nueve mundos en el árbol"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "The owner of the well hight Mimer. He is full of wisdom, for he drinks from the well with the Gjallar-horn",
+    "respalda": "Mimir"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "d6b610a70a239908"
+ },
+ "cap:odin|ojo_pozo": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "But under the second root, which extends to the frost-giants, is the well of Mimer, wherein knowledge and wisdom are concealed",
+    "respalda": "pozo de sabiduría"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "The owner of the well hight Mimer. He is full of wisdom, for he drinks from the well with the Gjallar-horn",
+    "respalda": "Mimir bebe con un cuerno"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Alfather once came there and asked for a drink from the well, but he did not get it before he left one of his eyes as a pledge",
+    "respalda": "deja un ojo como prenda"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Well know I, Odin, Where you hid your eye: In the crystal-clear Well of Mimer",
+    "respalda": "el ojo queda en el pozo"
+   },
+   {
+    "obra": "Guerber, Myths of the Norsemen",
+    "url": "https://www.gutenberg.org/cache/epub/28497/pg28497.txt",
+    "cita": "their respective descendants were the sea giants Mimir, Gymir, and Grendel",
+    "respalda": "Mimir entre los gigantes del mar"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "9b42df8d39ba7721"
+ },
+ "cap:odin|vinculo_frigg": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Alfather once came there and asked for a drink from the well, but he did not get it before he left one of his eyes as a pledge",
+    "respalda": "entrega un ojo"
+   },
+   {
+    "obra": "Edda poética (trad. Bellows)",
+    "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+    "cita": "The whole poem is essentially encyclopædic in character, and thus was particularly useful to Snorri in his preparation of the Prose Edda",
+    "respalda": "duelo de preguntas"
+   },
+   {
+    "obra": "Edda poética (trad. Bellows)",
+    "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+    "cita": "The wisdom then | of the giant wise Forth did he fare to try; He found the hall | of the father of Im, And in forthwith went Ygg",
+    "respalda": "desafía a un gigante"
+   },
+   {
+    "obra": "Edda poética (trad. Bellows)",
+    "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+    "cita": "“Counsel me, Frigg, | for I long to fare, And Vafthruthnir fain would find",
+    "respalda": "pide consejo a Frigg"
+   },
+   {
+    "obra": "Edda poética (trad. Bellows)",
+    "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+    "cita": "“Heerfather here | at home would I keep, Where the gods together dwell; Amid all the giants | an equal in might To Vafthruthnir know I none",
+    "respalda": "ella prefiere que se quede"
+   },
+   {
+    "obra": "Edda poética (trad. Bellows)",
+    "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+    "cita": "“Safe mayst thou go, | safe come again, And safe be the way thou wendest! Father of men, | let thy mind be keen When speech with the giant thou seekest",
+    "respalda": "le desea buen viaje"
+   },
+   {
+    "obra": "Edda poética (trad. Bellows)",
+    "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+    "cita": "The fate of all | does Frigg know well, Though herself she says it not",
+    "respalda": "Freya: Frigg conoce el destino y no lo dice"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "a926e691764dc45d"
+ },
+ "cap:odin|espejo_zeus": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "We were three brothers whom Rhea bore to Saturn—Jove, myself, and Hades who rules the world below",
+    "respalda": "hijo de Rea y Cronos (Saturno)"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "Two events mark the early reign of Zeus, the war with the Titans and the overthrow of Typhoeus",
+    "respalda": "guerra contra los titanes"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "Even the heart of Zeus, who delights in thunder",
+    "respalda": "Zeus del trueno"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Alfather once came there and asked for a drink from the well, but he did not get it before he left one of his eyes as a pledge",
+    "respalda": "Odín entrega un ojo"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "At dawn he sends them out to fly over the whole world, and they come back at breakfast time",
+    "respalda": "manda los cuervos"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "88be02115d34bf9f"
+ },
+ "cap:odin|encrucijada_duelo": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Edda poética (trad. Bellows)",
+    "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+    "cita": "“Counsel me, Frigg, | for I long to fare, And Vafthruthnir fain would find",
+    "respalda": "quiere medirse"
+   },
+   {
+    "obra": "Edda poética (trad. Bellows)",
+    "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+    "cita": "“Heerfather here | at home would I keep, Where the gods together dwell; Amid all the giants | an equal in might To Vafthruthnir know I none",
+    "respalda": "Frigg no quiere"
+   },
+   {
+    "obra": "Edda poética (trad. Bellows)",
+    "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+    "cita": "“Gagnrath they call me, | and thirsty I come From a journey hard to thy hall",
+    "respalda": "nombre falso"
+   },
+   {
+    "obra": "Edda poética (trad. Bellows)",
+    "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+    "cita": "“Wise art thou, guest! | To my bench shalt thou go",
+    "respalda": "recién entonces se sienta"
+   },
+   {
+    "obra": "Edda poética (trad. Bellows)",
+    "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+    "cita": "If a poor man reaches | the home of the rich, Let him wisely speak or be still",
+    "respalda": "el pobre habla bien o calla"
+   },
+   {
+    "obra": "Edda poética (trad. Bellows)",
+    "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+    "cita": "“Skinfaxi is he, | the steed who for men The glittering day doth draw",
+    "respalda": "Skinfaxi"
+   },
+   {
+    "obra": "Edda poética (trad. Bellows)",
+    "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+    "cita": "And brightly his mane doth burn",
+    "respalda": "crin brillante"
+   },
+   {
+    "obra": "Edda poética (trad. Bellows)",
+    "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+    "cita": "“Ifing is the river | that ’twixt the realms Of the gods and the giants goes",
+    "respalda": "Ifing"
+   },
+   {
+    "obra": "Edda poética (trad. Bellows)",
+    "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+    "cita": "For all time ever | open it flows, No ice on the river there is",
+    "respalda": "nunca se congela"
+   },
+   {
+    "obra": "Edda poética (trad. Bellows)",
+    "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+    "cita": "Out of Ymir’s flesh | was fashioned the earth, And the mountains were made of his bones; The sky from the frost-col",
+    "respalda": "la tierra sale de Ymir"
+   },
+   {
+    "obra": "Edda poética (trad. Bellows)",
+    "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+    "cita": "“In an eagle’s guise | at the end of heaven Hræsvelg sits, they say",
+    "respalda": "águila Hraesvelg"
+   },
+   {
+    "obra": "Edda poética (trad. Bellows)",
+    "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+    "cita": "And from his wings | does the wind come forth To move o’er the world of men",
+    "respalda": "viento de sus alas"
+   },
+   {
+    "obra": "Edda poética (trad. Bellows)",
+    "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+    "cita": "“In Hoddmimir’s wood | shall hide themselves Lif and Lifthrasir then",
+    "respalda": "Líf y Lífthrasir"
+   },
+   {
+    "obra": "Edda poética (trad. Bellows)",
+    "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+    "cita": "What spake Othin himself | in the ears of his son, Ere in the bale-fire he burned?",
+    "respalda": "última pregunta"
+   },
+   {
+    "obra": "Edda poética (trad. Bellows)",
+    "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+    "cita": "With Othin in knowledge | now have I striven, And ever the wiser thou art",
+    "respalda": "el gigante reconoce a Odín"
+   },
+   {
+    "obra": "Edda poética (trad. Bellows)",
+    "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+    "cita": "The whole poem is essentially encyclopædic in character, and thus was particularly useful to Snorri in his preparation of the Prose Edda",
+    "respalda": "poema enciclopédico"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "943b632e38331767"
+ },
+ "cap:odin|reliquia_gungnir": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Edda poética (trad. Bellows)",
+    "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+    "cita": "Ivaldi (“The Mighty”): he is known only as the father of the craftsmen-dwarfs who made not only the ship Skithblathnir, but also Othin’s spear Gungnir, and the golden hair for Thor’s wife, Sif",
+    "respalda": "la hicieron los hijos de Ivaldi, como el pelo de Sif"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Loke gave to Odin the spear Gungner",
+    "respalda": "Loki se la da a Odín"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "stating that the spear never would miss its mark",
+    "respalda": "no erra"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Alfather once came there and asked for a drink from the well, but he did not get it before he left one of his eyes as a pledge",
+    "respalda": "entregó un ojo"
+   },
+   {
+    "obra": "Edda poética (trad. Bellows)",
+    "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+    "cita": "He bade write on the shield | before the shining goddess, On Arvak’s ear, | and on Alsvith’s hoof",
+    "respalda": "lista de lugares con runas: escudo, oreja de caballo"
+   },
+   {
+    "obra": "Edda poética (trad. Bellows)",
+    "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+    "cita": "On the paws of the bear, | and on Bragi’s tongue, On the wolf’s claws bared, | and the eagle’s beak, On bloody wings, | and bridge’s end",
+    "respalda": "garra, pico, puente"
+   },
+   {
+    "obra": "Edda poética (trad. Bellows)",
+    "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+    "cita": "On Gungnir’s point, | and on Grani’s breast",
+    "respalda": "punta de Gungnir"
+   },
+   {
+    "obra": "Edda poética (trad. Bellows)",
+    "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+    "cita": "Winning-runes learn, | if thou longest to win, And the runes on thy sword-hilt write",
+    "respalda": "runas para vencer en la espada"
+   },
+   {
+    "obra": "Du Chaillu, The Viking Age, vol. 1",
+    "url": "https://www.gutenberg.org/cache/epub/56167/pg56167.txt",
+    "cita": "Iron spear-point, with runes and figures inlaid with silver",
+    "respalda": "puntas de lanza con runas halladas"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "e86244b27512bc6a"
+ },
+ "ficha:freya": {
+  "estado": "parcial",
+  "citas": [
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "in which the greatest power is lodged, and which he himself practiced, namely, what is called magic",
+    "respalda": "seidr, el arte de mayor poder"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Freyja, was priestess of the sacrifices, and first taught the Asaland people the magic art, as it was in use and fashion among the Vanaland people",
+    "respalda": "Freya enseñó la magia a los Ases"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "When she goes abroad, she drives in a car drawn by two cats",
+    "respalda": "carro de dos gatos"
+   },
+   {
+    "obra": "Guerber, Myths of the Norsemen",
+    "url": "https://www.gutenberg.org/cache/epub/28497/pg28497.txt",
+    "cita": "which enabled the wearer to flit through the air as a bird",
+    "respalda": "traje de halcón"
+   },
+   {
+    "obra": "Edda poética (trad. Bellows)",
+    "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+    "cita": "The ninth is Folkvang, | where Freyja decrees Who shall have seats in the hall",
+    "respalda": "Fólkvang"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "He got the falcon-guise, flew north into Jotunheim, and came one day to the giant Thjasse",
+    "respalda": "capa de halcón"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "She is fond of love ditties, and it is good to call on her in love affairs",
+    "respalda": "diosa del amor"
+   }
+  ],
+  "sin_confirmar": [
+   "Que Odín aprendiera el seidr de Freya en particular: la fuente dice que ella lo enseñó primero a los Ases y que Odín lo practicaba"
+  ],
+  "huella": "c91056677b791dae"
+ },
+ "cap:freya|base": {
+  "estado": "parcial",
+  "citas": [
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "in which the greatest power is lodged, and which he himself practiced, namely, what is called magic",
+    "respalda": "seidr, el arte de mayor poder"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Freyja, was priestess of the sacrifices, and first taught the Asaland people the magic art, as it was in use and fashion among the Vanaland people",
+    "respalda": "Freya enseñó la magia a los Ases"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "When she goes abroad, she drives in a car drawn by two cats",
+    "respalda": "carro de dos gatos"
+   },
+   {
+    "obra": "Guerber, Myths of the Norsemen",
+    "url": "https://www.gutenberg.org/cache/epub/28497/pg28497.txt",
+    "cita": "which enabled the wearer to flit through the air as a bird",
+    "respalda": "traje de halcón"
+   },
+   {
+    "obra": "Edda poética (trad. Bellows)",
+    "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+    "cita": "The ninth is Folkvang, | where Freyja decrees Who shall have seats in the hall",
+    "respalda": "Fólkvang"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Njord, in Noatun, afterward begat two children: a son, by name Frey, and a daughter, by name Freyja",
+    "respalda": "hija de Njörd, hermana de Freyr"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "He was fostered in Vanaheim, but the vans[37] gave him as a hostage to the gods, and received in his stead as an asa-hostage the god whose name is Honer",
+    "respalda": "Njörd viene de los Vanir"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "when she rides to the battle, one half of the slain belong to her, and the other half to Odin",
+    "respalda": "la mitad de los caídos"
+   },
+   {
+    "obra": "Edda poética (trad. Bellows)",
+    "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+    "cita": "Then Loki flew, | and the feather-dress whirred, Till he left behind him | the home of the gods, And reached at last | the realm of the giants",
+    "respalda": "la capa sirve para buscar el martillo"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "She is fond of love ditties, and it is good to call on her in love affairs",
+    "respalda": "diosa del amor"
+   }
+  ],
+  "sin_confirmar": [
+   "Que Odín aprendiera el seidr de Freya en particular: la fuente dice que ella lo enseñó primero a los Ases y que Odín lo practicaba"
+  ],
+  "huella": "b5f98af42a75e7f9"
+ },
+ "cap:freya|forja_enana": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Not far from the palace dwelt four dwarfs, whose names were Alfrig, Dvalin, Berling and Grer; they were skillful smiths",
+    "respalda": "cuatro enanos y el collar"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "on conditions quite incompatible with the fidelity she owed to Odin, but to which she, nevertheless, was tempted to accede",
+    "respalda": "precio que aceptó"
+   },
+   {
+    "obra": "Edda poética (trad. Bellows)",
+    "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+    "cita": "Brisings’ necklace: a marvelous necklace fashioned by the dwarfs, here called Brisings (i.e., “Twiners",
+    "respalda": "nombre Brísingos"
+   },
+   {
+    "obra": "Edda poética (trad. Bellows)",
+    "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+    "cita": "And burst was the mighty | Brisings’ necklace",
+    "respalda": "en el poema antiguo ya lo tiene"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Odin commanded him to get possession of the ornament",
+    "respalda": "Odín manda a Loki"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "He then transformed himself into a fly and tried every opening",
+    "respalda": "Loki como mosca"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "she repaired to Odin’s hall, and upbraided him with having stolen her ornament, and insisted on its restoration, which she finally obtained",
+    "respalda": "Freya lo reclama y lo recupera"
+   },
+   {
+    "obra": "Guerber, Myths of the Norsemen",
+    "url": "https://www.gutenberg.org/cache/epub/28497/pg28497.txt",
+    "cita": "the latter changed himself into a seal, and, Heimdall imitating him, a last struggle took place, which ended in Loki being forced to give up the necklace, which was duly restored to Freya",
+    "respalda": "Heimdall y Loki como focas; Freya lo recupera"
+   },
+   {
+    "obra": "Rydberg, Teutonic Mythology, vol. 3",
+    "url": "https://www.gutenberg.org/cache/epub/58830/pg58830.txt",
+    "cita": "The rock is also called Singastein (Younger Edda, i. 264, 268)",
+    "respalda": "Singastein"
+   },
+   {
+    "obra": "Rydberg, Teutonic Mythology, vol. 3",
+    "url": "https://www.gutenberg.org/cache/epub/58830/pg58830.txt",
+    "cita": "Heimdal assumes the same guise, the seals fight on the rock, and Loke must retire with his errand unperformed",
+    "respalda": "pelea de focas en la roca"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "c708f209b88f9b84"
+ },
+ "cap:freya|espejo_afrodita": {
+  "estado": "parcial",
+  "citas": [
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "and a white foam spread around them from the immortal flesh, and in it there grew a maiden",
+    "respalda": "nace de la espuma"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "First she drew near holy Cythera, and from there, afterwards, she came to sea-girt Cyprus",
+    "respalda": "llega a Chipre"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "Even the heart of Zeus, who delights in thunder, is led astray by her",
+    "respalda": "ni Zeus se libra"
+   },
+   {
+    "obra": "Edda poética (trad. Bellows)",
+    "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+    "cita": "Brisings’ necklace: a marvelous necklace fashioned by the dwarfs, here called Brisings (i.e., “Twiners",
+    "respalda": "collar"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Oder went far away. Freyja weeps for him, but her tears are red gold",
+    "respalda": "Od se va y ella llora oro"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "it has not been given you to be a warrior. Attend, henceforth, to your own delightful matrimonial duties, and leave all this fighting to Mars and to Minerva",
+    "respalda": "Zeus: la guerra no es lo tuyo"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "one or other of them she must have torn her delicate hand with the gold pin of the woman’s brooch",
+    "respalda": "Afrodita herida"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "when she rides to the battle, one half of the slain belong to her, and the other half to Odin",
+    "respalda": "Freya en la batalla"
+   }
+  ],
+  "sin_confirmar": [
+   "Que Afrodita entrara a proteger a su hijo se apoya en la Ilíada 5, pero la cita copiada solo muestra la herida y la respuesta de Zeus"
+  ],
+  "huella": "eff67659544926e8"
+ },
+ "ficha:heimdall": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "He is the ward of the gods, and sits at the end of heaven, guarding the bridge against the mountain-giants",
+    "respalda": "guardián contra los gigantes"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "He needs less sleep than a bird; sees an hundred miles around him, and as well by night as by day",
+    "respalda": "duerme menos que un pájaro, ve cien millas"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "He hears the grass grow and the wool on the backs of the sheep",
+    "respalda": "oye crecer la hierba"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "He has a trumpet called the Gjallarhorn, and when he blows it it can be heard in all the worlds",
+    "respalda": "cuerno oído en todos los mundos"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "He dwells in a place called Himinbjorg, near Bifrost",
+    "respalda": "junto a Bifröst"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "The red which you see in the rainbow is burning fire",
+    "respalda": "el rojo del arcoíris es fuego"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "The frost-giants and the mountain-giants would go up to heaven if Bifrost were passable for all who desired to go there",
+    "respalda": "para que no crucen los gigantes"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "bf0b9f96240f796d"
+ },
+ "cap:heimdall|base": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "He is the ward of the gods, and sits at the end of heaven, guarding the bridge against the mountain-giants",
+    "respalda": "guardián contra los gigantes"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "He needs less sleep than a bird; sees an hundred miles around him, and as well by night as by day",
+    "respalda": "duerme menos que un pájaro, ve cien millas"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "He hears the grass grow and the wool on the backs of the sheep",
+    "respalda": "oye crecer la hierba"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "He has a trumpet called the Gjallarhorn, and when he blows it it can be heard in all the worlds",
+    "respalda": "cuerno oído en todos los mundos"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "He dwells in a place called Himinbjorg, near Bifrost",
+    "respalda": "junto a Bifröst"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "He hight also Hallinskide and Gullintanne, for his teeth were of gold",
+    "respalda": "dientes de oro"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "born of nine maidens, all of whom were sisters",
+    "respalda": "nueve madres"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Heimdal stands up, blows with all his might in the Gjallar-horn and awakens all the gods",
+    "respalda": "suena al comienzo del Ragnarök"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Heimdal and Loke fight and kill each other",
+    "respalda": "él y Loki mueren"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "The red which you see in the rainbow is burning fire",
+    "respalda": "fuego en el arcoíris"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "The frost-giants and the mountain-giants would go up to heaven if Bifrost were passable for all who desired to go there",
+    "respalda": "gigantes"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "9741204aacf11635"
+ },
+ "cap:heimdall|ancho_banda": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "He is the ward of the gods, and sits at the end of heaven, guarding the bridge against the mountain-giants",
+    "respalda": "guardián contra los gigantes"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "He needs less sleep than a bird; sees an hundred miles around him, and as well by night as by day",
+    "respalda": "duerme menos que un pájaro, ve cien millas"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "He hears the grass grow and the wool on the backs of the sheep",
+    "respalda": "oye crecer la hierba"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "He has a trumpet called the Gjallarhorn, and when he blows it it can be heard in all the worlds",
+    "respalda": "cuerno oído en todos los mundos"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "He dwells in a place called Himinbjorg, near Bifrost",
+    "respalda": "junto a Bifröst"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "The red which you see in the rainbow is burning fire",
+    "respalda": "rojo es fuego"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "The frost-giants and the mountain-giants would go up to heaven if Bifrost were passable for all who desired to go there",
+    "respalda": "gigantes"
+   },
+   {
+    "obra": "Guerber, Myths of the Norsemen",
+    "url": "https://www.gutenberg.org/cache/epub/28497/pg28497.txt",
+    "cita": "the latter changed himself into a seal, and, Heimdall imitating him, a last struggle took place, which ended in Loki being forced to give up the necklace, which was duly restored to Freya",
+    "respalda": "pelea por el collar y devolución"
+   },
+   {
+    "obra": "Rydberg, Teutonic Mythology, vol. 3",
+    "url": "https://www.gutenberg.org/cache/epub/58830/pg58830.txt",
+    "cita": "The rock is also called Singastein (Younger Edda, i. 264, 268)",
+    "respalda": "Singastein"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Heimdal stands up, blows with all his might in the Gjallar-horn and awakens all the gods",
+    "respalda": "alarma en el Ragnarök"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "a8d48e49d84c1f07"
+ },
+ "ficha:sif": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Loke Laufey’s son had once craftily cut all the hair off Sif; but when Thor found it out he seized Loke, and would have broken every bone in him, had he not pledged himself with an oath to get the swarthy elves to make for Sif a hair of gold that should grow like other hair",
+    "respalda": "Loki corta el pelo"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Then went Loke to the dwarfs that are called Ivald’s sons, and they made the hair and Skidbladner, and the spear that Odin owned and is called Gungner",
+    "respalda": "los hijos de Ivaldi"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "that the hair would grow as soon as it was placed on Sif s head",
+    "respalda": "crece"
+   },
+   {
+    "obra": "Guerber, Myths of the Norsemen",
+    "url": "https://www.gutenberg.org/cache/epub/28497/pg28497.txt",
+    "cita": "her hair was said to represent the long grass, or the golden grain covering the Northern harvest fields",
+    "respalda": "comparación moderna con el trigo"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "1e83ccb06c843857"
+ },
+ "cap:sif|base": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Loke Laufey’s son had once craftily cut all the hair off Sif; but when Thor found it out he seized Loke, and would have broken every bone in him, had he not pledged himself with an oath to get the swarthy elves to make for Sif a hair of gold that should grow like other hair",
+    "respalda": "Loki corta el pelo"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Then went Loke to the dwarfs that are called Ivald’s sons, and they made the hair and Skidbladner, and the spear that Odin owned and is called Gungner",
+    "respalda": "los hijos de Ivaldi"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "that the hair would grow as soon as it was placed on Sif s head",
+    "respalda": "crece"
+   },
+   {
+    "obra": "Guerber, Myths of the Norsemen",
+    "url": "https://www.gutenberg.org/cache/epub/28497/pg28497.txt",
+    "cita": "her hair was said to represent the long grass, or the golden grain covering the Northern harvest fields",
+    "respalda": "comparación moderna con el trigo"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Thruda was a daughter of Thor and Sif",
+    "respalda": "madre de Thrud"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Loke gave to Odin the spear Gungner, to Thor the hair, which Sif was to have, and to Frey, Skidbladner",
+    "respalda": "Gungnir para Odín"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "and that Skidbladner would always have fair wind as soon as the sails were hoisted",
+    "respalda": "Skidbladnir"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Njord, in Noatun, afterward begat two children: a son, by name Frey, and a daughter, by name Freyja",
+    "respalda": "Freyr"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "41b9d140141f9544"
+ },
+ "cap:sif|apuesta_enanos": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Loke Laufey’s son had once craftily cut all the hair off Sif; but when Thor found it out he seized Loke, and would have broken every bone in him, had he not pledged himself with an oath to get the swarthy elves to make for Sif a hair of gold that should grow like other hair",
+    "respalda": "Loki corta el pelo y Thor lo obliga"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Then went Loke to the dwarfs that are called Ivald’s sons, and they made the hair and Skidbladner, and the spear that Odin owned and is called Gungner",
+    "respalda": "los hijos de Ivaldi: cabello, barco y lanza"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Loke wagered his head with the dwarf, who hight Brok, that his brother Sindre would not be able to make three other treasures equally as good as these were",
+    "respalda": "apuesta de Loki contra Brok y Sindre"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "That was now a boar, and its bristles were of gold",
+    "respalda": "jabalí de oro"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "saying that every ninth night eight other rings as heavy as it would drop from it",
+    "respalda": "anillo"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "The decision of the gods was, that the hammer was the best of all these treasures and the greatest protection against the frost-giants",
+    "respalda": "el martillo es el mejor regalo"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "a fly lighted on his hand and stung him; but he kept on blowing as before",
+    "respalda": "la mosca"
+   },
+   {
+    "obra": "Guerber, Myths of the Norsemen",
+    "url": "https://www.gutenberg.org/cache/epub/28497/pg28497.txt",
+    "cita": "Loki, hoping to make him pause, changed himself into a gadfly and cruelly stung his hand",
+    "respalda": "quién era la mosca"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "and if he desired, it would become so small that he might conceal it in his bosom; but it had one fault, which was, that the handle was rather short",
+    "respalda": "mango corto"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Now the dwarf wanted to cut the head off Loke, but Loke said that the head was his, but not the neck",
+    "respalda": "cabeza sí, cuello no"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Now Brok sewed Loke’s mouth together",
+    "respalda": "le cosen la boca"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "dd4f5b9b8b534e5c"
+ },
+ "cap:sif|espejo_demeter": {
+  "estado": "parcial",
+  "citas": [
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "I begin to sing of rich-haired Demeter, awful goddess—of her and her trim-ankled daughter whom Aidoneus",
+    "respalda": "himno a Deméter"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "Then for nine days queenly Deo wandered over the earth with flaming torches in her hands",
+    "respalda": "la busca"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "the ground would not make the seed sprout, for rich-crowned Demeter kept it hid",
+    "respalda": "nada crece"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "for the third part of the circling year to darkness and gloom, but for the two parts should live with her mother and the other deathless gods",
+    "respalda": "parte del año abajo"
+   },
+   {
+    "obra": "Guerber, Myths of the Norsemen",
+    "url": "https://www.gutenberg.org/cache/epub/28497/pg28497.txt",
+    "cita": "her hair was said to represent the long grass, or the golden grain covering the Northern harvest fields",
+    "respalda": "la Sif del trigo es interpretación"
+   }
+  ],
+  "sin_confirmar": [
+   "Triptólemo recibiendo el grano y el carro de serpientes (Ovidio/Apolodoro): no quedó cita comprobada"
+  ],
+  "huella": "80460aff2d3c16a8"
+ },
+ "ficha:tyr": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "But as soon as he spurned against it the fetter burst asunder, and he was free from Lading",
+    "respalda": "primera cadena"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "It was smooth and soft as a silken string",
+    "respalda": "cinta"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "let some one of you lay his hand in my mouth as a pledge that this is done without deceit",
+    "respalda": "pide una mano"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "no one would offer his hand, before Tyr held out his right hand and laid it in the wolf’s mouth",
+    "respalda": "solo Tyr, en la boca"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "They all laughed except Tyr; he lost his hand",
+    "respalda": "pierde la mano"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "There is yet an asa, whose name is Tyr. He is very daring and stout-hearted. He sways victory in war, wherefore warriors should call on him",
+    "respalda": "muy audaz"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "There is a saw, that he who surpasses others in bravery, and never yields, is Tyr-strong",
+    "respalda": "supera a todos en valentía"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "So Alfather sent the youth, who is called Skirner, and is Frey’s messenger, to some dwarfs in Svartalfaheim, and had them make the fetter which is called Gleipner",
+    "respalda": "la hacen los enanos"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "5f194466c1ddc756"
+ },
+ "cap:tyr|base": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "But as soon as he spurned against it the fetter burst asunder, and he was free from Lading",
+    "respalda": "primera cadena"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "It was smooth and soft as a silken string",
+    "respalda": "cinta"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "let some one of you lay his hand in my mouth as a pledge that this is done without deceit",
+    "respalda": "pide una mano"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "no one would offer his hand, before Tyr held out his right hand and laid it in the wolf’s mouth",
+    "respalda": "solo Tyr, en la boca"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "They all laughed except Tyr; he lost his hand",
+    "respalda": "pierde la mano"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "There is yet an asa, whose name is Tyr. He is very daring and stout-hearted. He sways victory in war, wherefore warriors should call on him",
+    "respalda": "muy audaz"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "There is a saw, that he who surpasses others in bravery, and never yields, is Tyr-strong",
+    "respalda": "supera a todos en valentía"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "So Alfather sent the youth, who is called Skirner, and is Frey’s messenger, to some dwarfs in Svartalfaheim, and had them make the fetter which is called Gleipner",
+    "respalda": "la hacen los enanos"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "A giantess in Jotunheim, hight Angerboda. With her he begat three children. The first was the Fenris-wolf; the second, Jormungand, that is, the Midgard-serpent, and the third, Hel",
+    "respalda": "hijo de Loki"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Thus he broke loose out of Drome",
+    "respalda": "segunda cadena"
+   },
+   {
+    "obra": "Edda poética (trad. Bellows)",
+    "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+    "cita": "Fain would I tell | how Fenrir once Thy right hand rent from thee",
+    "respalda": "Loki se burla"
+   },
+   {
+    "obra": "Edda poética (trad. Bellows)",
+    "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+    "cita": "My hand do I lack, | but Hrothvitnir thou, And the loss brings longing to both; Ill fares the wolf",
+    "respalda": "Tyr contesta"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "a7f7e44c518abb34"
+ },
+ "cap:tyr|fenrir_paradoja": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "But as soon as he spurned against it the fetter burst asunder, and he was free from Lading",
+    "respalda": "rompe las cadenas"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "So Alfather sent the youth, who is called Skirner, and is Frey’s messenger, to some dwarfs in Svartalfaheim, and had them make the fetter which is called Gleipner",
+    "respalda": "los enanos"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "It was smooth and soft as a silken string",
+    "respalda": "suave como seda"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "It was made of six things: of the footfall of cats, of the beard of woman, of the roots of the mountain, of the sinews of the bear, of the breath of the fish, and of the spittle of the birds",
+    "respalda": "seis cosas"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "you must have observed that a woman has no beard, that a cat’s footfall cannot be heard, and that mountains have no roots",
+    "respalda": "gatos y montañas"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "no one would offer his hand, before Tyr held out his right hand and laid it in the wolf’s mouth",
+    "respalda": "la mano como garantía"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "They all laughed except Tyr; he lost his hand",
+    "respalda": "la pierde"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "There he will lie until Ragnarok",
+    "respalda": "atado hasta el Ragnarök"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "The wolf swallows Odin, and thus causes his death",
+    "respalda": "mata a Odín"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "281af8109e9f2166"
+ },
+ "cap:tyr|espejo_ares": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "Ares, the son of Zeus and Hera, was the god of war",
+    "respalda": "Ares hijo de Zeus y Hera, dios de la guerra"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "Diomed then threw, and Pallas Minerva drove the spear into the pit of Mars’s stomach where his under-girdle went round him. There Diomed wounded him",
+    "respalda": "Diomedes lo hiere con Atenea"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "I hate you worst of all the gods in Olympus, for you are ever fighting and making mischief",
+    "respalda": "Zeus le reprocha las peleas"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "He sways victory in war, wherefore warriors should call on him",
+    "respalda": "dios de la victoria"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "let some one of you lay his hand in my mouth as a pledge that this is done without deceit",
+    "respalda": "la mano como garantía"
+   },
+   {
+    "obra": "Tácito, Germania (con notas)",
+    "url": "https://www.gutenberg.org/cache/epub/7524/pg7524.txt",
+    "cita": "To Hercules and Mars [64] they offer the animals usually allotted for sacrifice",
+    "respalda": "Tácito: los germanos y Marte"
+   },
+   {
+    "obra": "Tácito, Germania (con notas)",
+    "url": "https://www.gutenberg.org/cache/epub/7524/pg7524.txt",
+    "cita": "This appears to have been not _Thor_, who is rather the representative of the Roman Jupiter, but _Tyr_, \"a warrior god, and the protector of champions and brave men!",
+    "respalda": "ese Marte sería Tyr"
+   },
+   {
+    "obra": "Chambers's Twentieth Century Dictionary (S-Z)",
+    "url": "https://www.gutenberg.org/cache/epub/38700/pg38700.txt",
+    "cita": "[A.S. _Tíwes dæg_, the day of Tíw (the god of war)",
+    "respalda": "Tuesday, día de Tiw"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "in contradistinction to her brother Ares, the god of war, who loved strife for its own sake",
+    "respalda": "Atenea frente a Ares"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "67ca8f0880c01d8f"
+ },
+ "ficha:frigg": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Frigg is his wife, and she knows the fate of men",
+    "respalda": "esposa de Odín, conoce el destino"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "she knows the fate of men, although she tells not thereof",
+    "respalda": "no lo dice"
+   },
+   {
+    "obra": "Chambers's Twentieth Century Dictionary (E-M)",
+    "url": "https://www.gutenberg.org/cache/epub/38538/pg38538.txt",
+    "cita": "[A.S. _Frígedæg_, day of (the goddess) _Fríg_--Latinised _Frigga_--wife of Odin",
+    "respalda": "Friday, día de Frig"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "So Frigg exacted an oath from fire, water, iron and all kinds of metal, stones, earth, trees, sicknesses, beasts, birds and creeping things, that they should not hurt Balder",
+    "respalda": "juramento"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "28334ebac4cd06b3"
+ },
+ "cap:frigg|base": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Frigg is his wife, and she knows the fate of men",
+    "respalda": "esposa de Odín, conoce el destino"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "she knows the fate of men, although she tells not thereof",
+    "respalda": "no lo dice"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Frigg is the first; she possesses the right lordly dwelling which is called Fensaler",
+    "respalda": "primera de las diosas"
+   },
+   {
+    "obra": "Edda poética (trad. Bellows)",
+    "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+    "cita": "The death of Baldr, the son of Othin and Frigg",
+    "respalda": "madre de Balder"
+   },
+   {
+    "obra": "Edda poética (trad. Bellows)",
+    "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+    "cita": "The fate of all | does Frigg know well, Though herself she says it not",
+    "respalda": "Freya se lo advierte a Loki"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "So Frigg exacted an oath from fire, water, iron and all kinds of metal, stones, earth, trees, sicknesses, beasts, birds and creeping things, that they should not hurt Balder",
+    "respalda": "actúa por su hijo"
+   },
+   {
+    "obra": "Chambers's Twentieth Century Dictionary (E-M)",
+    "url": "https://www.gutenberg.org/cache/epub/38538/pg38538.txt",
+    "cita": "[A.S. _Frígedæg_, day of (the goddess) _Fríg_--Latinised _Frigga_--wife of Odin",
+    "respalda": "día de Frig"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "9944716a986f3ee9"
+ },
+ "cap:frigg|juramento": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Balder dreamed dreams great and dangerous to his life. When he told these dreams to the asas",
+    "respalda": "sueños de Balder"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "So Frigg exacted an oath from fire, water, iron and all kinds of metal, stones, earth, trees, sicknesses, beasts, birds and creeping things, that they should not hurt Balder",
+    "respalda": "juramento de todas las cosas"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "West of Valhal there grows a little shrub that is called the mistletoe, that seemed to me too young to exact an oath from",
+    "respalda": "el muérdago"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "it became the pastime of Balder and the asas that he should stand up at their meetings while some of them should shoot at him, others should hew at him, while others should throw stones at him",
+    "respalda": "el juego"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "So he went to Frigg, in Fensal, having taken on himself the likeness of a woman",
+    "respalda": "Loki disfrazado de mujer"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Hoder stood far to one side in the ring of men, because he was blind",
+    "respalda": "Höd ciego"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Hoder took the mistletoe and shot at Balder under the guidance of Loke. The dart pierced him and he fell dead to the ground",
+    "respalda": "Loki guía el tiro"
+   },
+   {
+    "obra": "Edda poética (trad. Bellows)",
+    "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+    "cita": "Loki, the trouble-maker, brought the mistletoe to Baldr’s blind brother, Hoth, and guided his hand in hurling the twig",
+    "respalda": "Höd hermano de Balder"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "3c5d77e6e1d86a57"
+ },
+ "cap:frigg|espejo_hera": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "Queen of the immortals is she, surpassing all in beauty: she is the sister and the wife of loud-thundering Zeus",
+    "respalda": "Hera reina y esposa de Zeus"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "is on that account the protectress of purity and married women",
+    "respalda": "protectora de las casadas"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "You have the intolerable and stubborn spirit of your mother Juno: it is all I can do to manage her",
+    "respalda": "carácter fuerte"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Frigg is the first; she possesses the right lordly dwelling which is called Fensaler",
+    "respalda": "Frigg"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "So Frigg exacted an oath from fire, water, iron and all kinds of metal, stones, earth, trees, sicknesses, beasts, birds and creeping things, that they should not hurt Balder",
+    "respalda": "cuida a Balder"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "she knows the fate of men, although she tells not thereof",
+    "respalda": "su silencio"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "416771753bef80bc"
+ },
+ "ficha:balder": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "He is so fair of face and so bright that rays of light issue from him",
+    "respalda": "de él sale luz"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "So Frigg exacted an oath from fire, water, iron and all kinds of metal, stones, earth, trees, sicknesses, beasts, birds and creeping things, that they should not hurt Balder",
+    "respalda": "juramento"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "West of Valhal there grows a little shrub that is called the mistletoe, that seemed to me too young to exact an oath from",
+    "respalda": "el muérdago quedó afuera"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "He is the best, and all praise him",
+    "respalda": "el más querido"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "c0b6ae666287c0c8"
+ },
+ "cap:balder|base": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "He is so fair of face and so bright that rays of light issue from him",
+    "respalda": "de él sale luz"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "So Frigg exacted an oath from fire, water, iron and all kinds of metal, stones, earth, trees, sicknesses, beasts, birds and creeping things, that they should not hurt Balder",
+    "respalda": "juramento"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "West of Valhal there grows a little shrub that is called the mistletoe, that seemed to me too young to exact an oath from",
+    "respalda": "el muérdago quedó afuera"
+   },
+   {
+    "obra": "Edda poética (trad. Bellows)",
+    "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+    "cita": "The death of Baldr, the son of Othin and Frigg",
+    "respalda": "hijo de Odín y Frigg"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "there is a plant so white that it is likened unto Balder’s brow",
+    "respalda": "flor blanca"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "He is the wisest, mildest and most eloquent of all the asas",
+    "respalda": "el más elocuente"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Balder dreamed dreams great and dangerous to his life. When he told these dreams to the asas",
+    "respalda": "sueños"
+   },
+   {
+    "obra": "Edda poética (trad. Bellows)",
+    "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+    "cita": "All ills grow better, | and Baldr comes back",
+    "respalda": "vuelve después del Ragnarök"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "He is the best, and all praise him",
+    "respalda": "el más querido"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "fc1a27717b4ef021"
+ },
+ "cap:balder|breidablik": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "He inhabits the place in heaven called Breidablik, and there nothing unclean can enter",
+    "respalda": "nada impuro"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Another place is called Breidablik, and no place is fairer",
+    "respalda": "no hay lugar más hermoso"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Where Balder has Built for himself a hall In the land Where I know is found The least of evil",
+    "respalda": "donde menos males hay"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "when his wife, Nanna, daughter of Nep, saw this, her heart was broken with grief and she died",
+    "respalda": "Nanna muere de pena"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Hoder took the mistletoe and shot at Balder under the guidance of Loke. The dart pierced him and he fell dead to the ground",
+    "respalda": "la trampa de Loki"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "c6c98f1c9767d26c"
+ },
+ "cap:balder|espejo_apolo": {
+  "estado": "parcial",
+  "citas": [
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "Apollo is himself the heavenly musician among the Olympic gods",
+    "respalda": "música y lira"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "hence he was regarded as the god of healing",
+    "respalda": "medicina"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "but Apollo, as sun-god, was the concentration of all prophetic power",
+    "respalda": "sol y profecía"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "Thus was established the far-famed oracle of Delphi",
+    "respalda": "Delfos"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "for he was angry with the king and sent a pestilence upon the host to plague the people, because the son of Atreus had dishonoured Chryses his priest",
+    "respalda": "peste en la Ilíada"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "He is so fair of face and so bright that rays of light issue from him",
+    "respalda": "Balder luminoso"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Hoder took the mistletoe and shot at Balder under the guidance of Loke. The dart pierced him and he fell dead to the ground",
+    "respalda": "Balder muere"
+   }
+  ],
+  "sin_confirmar": [
+   "El arco de Apolo y su inmortalidad no tienen cita propia"
+  ],
+  "huella": "806b28a1ec2bb69d"
+ },
+ "ficha:njord": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "He rules the course of the wind and checks the fury of the sea and of fire",
+    "respalda": "viento y mar"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "He is invoked by seafarers and by fishermen",
+    "respalda": "lo invocan navegantes"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "e077ef9c4a3b0377"
+ },
+ "cap:njord|base": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "He rules the course of the wind and checks the fury of the sea and of fire",
+    "respalda": "viento y mar"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "He is invoked by seafarers and by fishermen",
+    "respalda": "lo invocan navegantes"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "He was fostered in Vanaheim, but the vans[37] gave him as a hostage to the gods, and received in his stead as an asa-hostage the god whose name is Honer",
+    "respalda": "Vanir y rehén"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "He established peace between the gods and vans",
+    "respalda": "paz entre familias"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "He is so rich and wealthy that he can give broad lands and abundance to those who call on him for them",
+    "respalda": "da tierras y bienes"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Njord took to wife Skade, a daughter of the giant Thjasse. She wished to live where her father had dwelt, that is, on the mountains in Thrymheim",
+    "respalda": "Noatun junto al mar"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Njord, in Noatun, afterward begat two children: a son, by name Frey, and a daughter, by name Freyja",
+    "respalda": "padre de Freyr y Freya"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "7f737244e2218388"
+ },
+ "cap:njord|convivencia": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "she was to make her choice by the feet, which was all she was to see of their persons",
+    "respalda": "eligió por los pies"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "This one I choose! On Balder there are few blemishes",
+    "respalda": "esperaba a Balder"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Njord took to wife Skade, a daughter of the giant Thjasse. She wished to live where her father had dwelt, that is, on the mountains in Thrymheim",
+    "respalda": "viven repartidos"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "They therefore agreed to pass nine nights in Thrymheim and three in Noatun",
+    "respalda": "nueve y tres noches"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Weary am I of the mountains, Not long was I there, Only nine nights. The howl of the wolves Methought sounded ill To the song of the swans",
+    "respalda": "lobos y cisnes"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Sleep I could not On my sea-strand couch, For the scream of the sea-fowl. _There_ wakes me, As he comes from the sea, Every morning the mew",
+    "respalda": "gaviotas"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "She often goes on skees (snow-shoes), with her bow, and shoots wild beasts. She is called skee-goddess or skee-dis",
+    "respalda": "vuelve a esquís y arco"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "bbfb2d13b983cc40"
+ },
+ "cap:njord|espejo_poseidon": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "We were three brothers whom Rhea bore to Saturn—Jove, myself, and Hades who rules the world below",
+    "respalda": "hermano de Zeus, señor del mar"
+   },
+   {
+    "obra": "Homero, Odisea (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/1727/pg1727.txt",
+    "cita": "he seized his trident in his two brawny hands, and split the rock of Gyrae in two pieces",
+    "respalda": "tridente"
+   },
+   {
+    "obra": "Homero, Odisea (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/1727/pg1727.txt",
+    "cita": "sacrifice of black bulls to Neptune lord of the Earthquake",
+    "respalda": "señor de los terremotos"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "Poseidon struck the ground with his trident, and the horse sprang forth in all his untamed strength and",
+    "respalda": "caballos"
+   },
+   {
+    "obra": "Homero, Odisea (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/1727/pg1727.txt",
+    "cita": "Neptune, who still persecuted him without ceasing",
+    "respalda": "persigue a Ulises"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "He rules the course of the wind and checks the fury of the sea and of fire",
+    "respalda": "Njörd calma el mar"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "He is invoked by seafarers and by fishermen",
+    "respalda": "peces y viajes"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "722ae78a06a50da3"
+ },
+ "ficha:skadi": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Skade, the daughter of the giant Thjasse, donned her helmet, and byrnie, and all her war-gear, and betook herself to Asgard to avenge her father’s death",
+    "respalda": "llega armada a Asgard"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "The asas offered her ransom and atonement; and it was agreed to, in the first place, that she should choose herself a husband among the asas",
+    "respalda": "la escuchan y compensan"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "She often goes on skees (snow-shoes), with her bow, and shoots wild beasts. She is called skee-goddess or skee-dis",
+    "respalda": "esquiadora y cazadora"
+   },
+   {
+    "obra": "Guerber, Myths of the Norsemen",
+    "url": "https://www.gutenberg.org/cache/epub/28497/pg28497.txt",
+    "cita": "Skadi, the goddess of winter, was very beautiful",
+    "respalda": "se la llama diosa del invierno"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Njord took to wife Skade, a daughter of the giant Thjasse. She wished to live where her father had dwelt, that is, on the mountains in Thrymheim",
+    "respalda": "montañas"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "360116844c9784bd"
+ },
+ "cap:skadi|base": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Skade, the daughter of the giant Thjasse, donned her helmet, and byrnie, and all her war-gear, and betook herself to Asgard to avenge her father’s death",
+    "respalda": "llega armada a Asgard"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "The asas offered her ransom and atonement; and it was agreed to, in the first place, that she should choose herself a husband among the asas",
+    "respalda": "la escuchan y compensan"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "She often goes on skees (snow-shoes), with her bow, and shoots wild beasts. She is called skee-goddess or skee-dis",
+    "respalda": "esquiadora y cazadora"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "He got the falcon-guise, flew north into Jotunheim, and came one day to the giant Thjasse",
+    "respalda": "Loki rescata a Idun"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "The asas were on hand and slew the giant Thjasse within the gates of Asgard",
+    "respalda": "matan a Thjazi en Asgard"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "that was to make her laugh",
+    "respalda": "hacerla reír"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Njord took to wife Skade, a daughter of the giant Thjasse. She wished to live where her father had dwelt, that is, on the mountains in Thrymheim",
+    "respalda": "Thrymheim"
+   },
+   {
+    "obra": "Guerber, Myths of the Norsemen",
+    "url": "https://www.gutenberg.org/cache/epub/28497/pg28497.txt",
+    "cita": "Skadi, the goddess of winter, was very beautiful",
+    "respalda": "diosa del invierno"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "d9edcb73d32be447"
+ },
+ "cap:skadi|eleccion_ciegas": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Skade, the daughter of the giant Thjasse, donned her helmet, and byrnie, and all her war-gear, and betook herself to Asgard to avenge her father’s death",
+    "respalda": "llega armada a Asgard"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "The asas offered her ransom and atonement; and it was agreed to, in the first place, that she should choose herself a husband among the asas",
+    "respalda": "la escuchan y compensan"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "She often goes on skees (snow-shoes), with her bow, and shoots wild beasts. She is called skee-goddess or skee-dis",
+    "respalda": "esquiadora y cazadora"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "she was to make her choice by the feet, which was all she was to see of their persons",
+    "respalda": "solo los pies"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "This one I choose! On Balder there are few blemishes",
+    "respalda": "creyó que era Balder"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "But it was Njord, from Noatun",
+    "respalda": "era Njörd"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Then Loke tied one end of a string fast to the beard of a goat and the other around his own body, and one pulled this way and the other that, and both of them shrieked out loud",
+    "respalda": "Loki la hace reír"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Odin did even more than was asked, in that he took Thjasse’s eyes and cast them up into heaven, and made two stars of them",
+    "respalda": "ojos de Thjazi como estrellas"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "c8ba608ddb4aabfe"
+ },
+ "cap:skadi|espejo_artemisa": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "She was the goddess of Hunting and Chastity, and having obtained from her father permission to lead a life of celibacy",
+    "respalda": "Artemisa pide no casarse"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "was the daughter of Zeus and Leto, and twin-sister of Apollo",
+    "respalda": "hermana de Apolo"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "she roamed over the mountains in pursuit of her favourite exercise, destroying in her course the wild animals of the forest",
+    "respalda": "montes y compañeras"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "She often goes on skees (snow-shoes), with her bow, and shoots wild beasts. She is called skee-goddess or skee-dis",
+    "respalda": "Skadi caza con arco"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "They therefore agreed to pass nine nights in Thrymheim and three in Noatun",
+    "respalda": "Skadi casada"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Njord took to wife Skade, a daughter of the giant Thjasse. She wished to live where her father had dwelt, that is, on the mountains in Thrymheim",
+    "respalda": "vuelve a las montañas"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "d503e1ee49f92ad4"
+ },
+ "ficha:sigurd": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Then Regin made the sword which is hight Gram",
+    "respalda": "espada Gram"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Sigurd pierced him with the sword, and this thrust caused his death",
+    "respalda": "vence a Fafnir"
+   },
+   {
+    "obra": "Edda poética (trad. Bellows)",
+    "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+    "cita": "He burned his finger, and put it in his mouth. But when Fafnir’s heart’s-blood came on his tongue, he understood the speech of birds",
+    "respalda": "entiende a los pájaros"
+   },
+   {
+    "obra": "Edda poética (trad. Bellows)",
+    "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+    "cita": "There sits Sigurth, | sprinkled with blood, And Fafnir’s heart | with fire he cooks",
+    "respalda": "los pájaros hablan de él"
+   },
+   {
+    "obra": "Edda poética (trad. Bellows)",
+    "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+    "cita": "“There Regin lies, | and plans he lays The youth to betray | who trusts him well",
+    "respalda": "advierten la traición"
+   },
+   {
+    "obra": "Edda poética (trad. Bellows)",
+    "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+    "cita": "Sigurth (Siegfried), Brynhild, the sons of Gjuki, Atli (Attila), and Jormunrek",
+    "respalda": "Sigurd es el Sigfrido alemán"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "5acf95f0b14841e8"
+ },
+ "cap:sigurd|base": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Then Regin made the sword which is hight Gram",
+    "respalda": "espada Gram"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Sigurd pierced him with the sword, and this thrust caused his death",
+    "respalda": "vence a Fafnir"
+   },
+   {
+    "obra": "Edda poética (trad. Bellows)",
+    "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+    "cita": "He burned his finger, and put it in his mouth. But when Fafnir’s heart’s-blood came on his tongue, he understood the speech of birds",
+    "respalda": "entiende a los pájaros"
+   },
+   {
+    "obra": "Edda poética (trad. Bellows)",
+    "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+    "cita": "There sits Sigurth, | sprinkled with blood, And Fafnir’s heart | with fire he cooks",
+    "respalda": "los pájaros hablan de él"
+   },
+   {
+    "obra": "Edda poética (trad. Bellows)",
+    "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+    "cita": "“There Regin lies, | and plans he lays The youth to betray | who trusts him well",
+    "respalda": "advierten la traición"
+   },
+   {
+    "obra": "Saga de los Volsungos (trad. Morris y Magnússon)",
+    "url": "https://www.gutenberg.org/cache/epub/1152/pg1152.txt",
+    "cita": "king Volsung let build a noble hall in such a wise, that a big oak-tree stood therein, and that the limbs of the tree blossomed fair out over the roof of the hall, while below stood the trunk within it, and the said trunk did men call Branstock.",
+    "respalda": "familia de los Volsungos"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "But Fafner went to Gnita-heath (the glittering heath), where he made himself a bed, took on him the likeness of a serpent (dragon), and lay brooding over the gold",
+    "respalda": "Fafnir guarda el oro"
+   },
+   {
+    "obra": "Saga de los Volsungos (trad. Morris y Magnússon)",
+    "url": "https://www.gutenberg.org/cache/epub/1152/pg1152.txt",
+    "cita": "rather dig thee many pits, and let the blood run therein; but sit thee down in one thereof, and so thrust the worm",
+    "respalda": "varias fosas"
+   },
+   {
+    "obra": "Saga de los Volsungos (trad. Morris y Magnússon)",
+    "url": "https://www.gutenberg.org/cache/epub/1152/pg1152.txt",
+    "cita": "there came to him an old man with a long beard, and asked what he wrought there",
+    "respalda": "anciano de barba larga"
+   },
+   {
+    "obra": "Edda poética (trad. Bellows)",
+    "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+    "cita": "Fafnir spake: 3. “If father thou hadst not, | as others have, By what wonder wast thou born? (Though thy name on the day | of my death thou hidest, Thou knowest now thou dost lie.)” Sigurth",
+    "respalda": "el dragón habla"
+   },
+   {
+    "obra": "Edda poética (trad. Bellows)",
+    "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+    "cita": "Sigurth (Siegfried), Brynhild, the sons of Gjuki, Atli (Attila), and Jormunrek",
+    "respalda": "Sigurd es el Sigfrido alemán"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "bb311e782fe14c3f"
+ },
+ "cap:sigurd|traicion": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Then Regin made the sword which is hight Gram",
+    "respalda": "espada Gram"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Sigurd pierced him with the sword, and this thrust caused his death",
+    "respalda": "vence a Fafnir"
+   },
+   {
+    "obra": "Edda poética (trad. Bellows)",
+    "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+    "cita": "He burned his finger, and put it in his mouth. But when Fafnir’s heart’s-blood came on his tongue, he understood the speech of birds",
+    "respalda": "entiende a los pájaros"
+   },
+   {
+    "obra": "Edda poética (trad. Bellows)",
+    "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+    "cita": "There sits Sigurth, | sprinkled with blood, And Fafnir’s heart | with fire he cooks",
+    "respalda": "los pájaros hablan de él"
+   },
+   {
+    "obra": "Edda poética (trad. Bellows)",
+    "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+    "cita": "“There Regin lies, | and plans he lays The youth to betray | who trusts him well",
+    "respalda": "advierten la traición"
+   },
+   {
+    "obra": "Edda poética (trad. Bellows)",
+    "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+    "cita": "Sigurth hewed off Regin’s head",
+    "respalda": "mata a Regin"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Then Sigurd went to Regin and slew him, and thereupon he mounted his horse hight Grane, and rode until he came to Fafner’s bed",
+    "respalda": "va al nido y toma el oro"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "184104fafe377214"
+ },
+ "cap:sigurd|espejo_aquiles": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Bulfinch, Age of Fable",
+    "url": "https://www.gutenberg.org/cache/epub/4928/pg4928.txt",
+    "cita": "For Thetis his mother had dipped him when an infant in the river Styx, which made every part of him invulnerable except the heel by which she held him",
+    "respalda": "Tetis y el Estigia"
+   },
+   {
+    "obra": "Bulfinch, Age of Fable",
+    "url": "https://www.gutenberg.org/cache/epub/4928/pg4928.txt",
+    "cita": "Paris discharged at him a poisoned arrow, which, guided by Apollo, wounded Achilles in the heel",
+    "respalda": "flecha de Paris en el talón"
+   },
+   {
+    "obra": "Bulfinch, Age of Fable",
+    "url": "https://www.gutenberg.org/cache/epub/4928/pg4928.txt",
+    "cita": "The story of the invulnerability of Achilles is not found in Homer",
+    "respalda": "versión posterior a Homero"
+   },
+   {
+    "obra": "Cantar de los Nibelungos (trad. Needler)",
+    "url": "https://www.gutenberg.org/cache/epub/7321/pg7321.txt",
+    "cita": "Then in its blood he bathed him, / since when his skin hath been",
+    "respalda": "Sigfrido se baña en la sangre"
+   },
+   {
+    "obra": "Cantar de los Nibelungos (trad. Needler)",
+    "url": "https://www.gutenberg.org/cache/epub/7321/pg7321.txt",
+    "cita": "Fell down between his shoulders / full broad a linden leaf. There may he be smitten; / 'tis cause to me of mickle grief",
+    "respalda": "hoja de tilo"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "5b8c984f37440794"
+ },
+ "ficha:valquirias": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "These are called valkyries. Odin sends them to all battles, where they choose those who are to be slain, and rule over the victory",
+    "respalda": "Odín las envía a elegir"
+   },
+   {
+    "obra": "Bulfinch, Age of Fable",
+    "url": "https://www.gutenberg.org/cache/epub/4928/pg4928.txt",
+    "cita": "The Valkyrie are his messengers, and their name means \"Choosers of the slain",
+    "respalda": "nombre: las que eligen a los caídos"
+   },
+   {
+    "obra": "Bulfinch, Age of Fable",
+    "url": "https://www.gutenberg.org/cache/epub/4928/pg4928.txt",
+    "cita": "their armor sheds a strange flickering light, which flashes up over the northern skies, making what men call the \"Aurora Borealis,\" or \"Northern Lights",
+    "respalda": "armaduras y aurora (libro moderno)"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Gud and Rosta, and the youngest norn, Skuld, always ride to sway the battle and choose the slain",
+    "respalda": "cabalgan"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "There are still others who are to serve in Valhal, bear the drink around, wait upon the table and pass the ale-horns",
+    "respalda": "Valhalla"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "483c571dc4e6839d"
+ },
+ "cap:valquirias|base": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "These are called valkyries. Odin sends them to all battles, where they choose those who are to be slain, and rule over the victory",
+    "respalda": "Odín las envía a elegir"
+   },
+   {
+    "obra": "Bulfinch, Age of Fable",
+    "url": "https://www.gutenberg.org/cache/epub/4928/pg4928.txt",
+    "cita": "The Valkyrie are his messengers, and their name means \"Choosers of the slain",
+    "respalda": "nombre: las que eligen a los caídos"
+   },
+   {
+    "obra": "Bulfinch, Age of Fable",
+    "url": "https://www.gutenberg.org/cache/epub/4928/pg4928.txt",
+    "cita": "their armor sheds a strange flickering light, which flashes up over the northern skies, making what men call the \"Aurora Borealis,\" or \"Northern Lights",
+    "respalda": "armaduras y aurora (libro moderno)"
+   },
+   {
+    "obra": "Edda poética (trad. Bellows)",
+    "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+    "cita": "Five hundred doors | and forty there are, I ween, in Valhall’s walls",
+    "respalda": "540 puertas"
+   },
+   {
+    "obra": "Edda poética (trad. Bellows)",
+    "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+    "cita": "After the day’s fighting they are healed of their wounds and all feast together",
+    "respalda": "combate y banquete"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "There are still others who are to serve in Valhal, bear the drink around, wait upon the table and pass the ale-horns",
+    "respalda": "sirven la bebida"
+   },
+   {
+    "obra": "Edda poética (trad. Bellows)",
+    "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+    "cita": "Skuld bore the shield, | and Skogul rode next, Guth, Hild, Gondul, | and Geirskogul",
+    "respalda": "Skögul, Göndul, Hild"
+   },
+   {
+    "obra": "Saga de los Volsungos (trad. Morris y Magnússon)",
+    "url": "https://www.gutenberg.org/cache/epub/1152/pg1152.txt",
+    "cita": "so I smote down Helm Gunnar in the fight; and Odin, in vengeance for that deed, stuck the sleep-thorn into me, and said that I should never again have the victory",
+    "respalda": "una desobedece a Odín"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Gud and Rosta, and the youngest norn, Skuld, always ride to sway the battle and choose the slain",
+    "respalda": "cabalgan"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "9b1ef20d110f0529"
+ },
+ "cap:valquirias|salon_de_odin": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "There are still others who are to serve in Valhal, bear the drink around, wait upon the table and pass the ale-horns",
+    "respalda": "sirven en el Valhalla"
+   },
+   {
+    "obra": "Edda poética (trad. Bellows)",
+    "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+    "cita": "Hrist and Mist | bring the horn at my will, Skeggjold and Skogul; Hild and Thruth, | Hlokk and Herfjotur, Gol and Geironul, Randgrith and Rathgrith | and Reginleif",
+    "respalda": "Skogul y Reginleif"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "These are called valkyries. Odin sends them to all battles, where they choose those who are to be slain, and rule over the victory",
+    "respalda": "Odín las envía"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Gud and Rosta, and the youngest norn, Skuld, always ride to sway the battle and choose the slain",
+    "respalda": "Skuld cabalga siempre"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "If the norns rule the fortunes of men, then they deal them out exceedingly unevenly",
+    "respalda": "las nornas y el destino"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "85d96caf193a45ea"
+ },
+ "ficha:ratatosk": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "A squirrel, by name Ratatosk, springs up and down the tree, and carries words of envy between the eagle and Nidhug",
+    "respalda": "Ratatosk lleva palabras de envidia"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "On one of the boughs of the ash sits an eagle, who knows many things. Between his eyes sits a hawk that is called Vedfolner",
+    "respalda": "águila y halcón"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "In Hvergelmer with Nidhug are more serpents than tongue can tell",
+    "respalda": "Nidhogg en las raíces"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "4c19bd6ff293d04b"
+ },
+ "cap:ratatosk|base": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "A squirrel, by name Ratatosk, springs up and down the tree, and carries words of envy between the eagle and Nidhug",
+    "respalda": "Ratatosk lleva palabras de envidia"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "On one of the boughs of the ash sits an eagle, who knows many things. Between his eyes sits a hawk that is called Vedfolner",
+    "respalda": "águila y halcón"
+   },
+   {
+    "obra": "Edda poética (trad. Bellows)",
+    "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+    "cita": "Nine worlds I knew, | the nine in the tree With mighty roots | beneath the mold",
+    "respalda": "nueve mundos"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "At the side it rots, Nidhug gnaws it below",
+    "respalda": "Nidhogg roe la raíz"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Four stags leap about in the branches of the ash and bite the leaves",
+    "respalda": "cuatro ciervos"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "f3020faf159c9e45"
+ },
+ "cap:ratatosk|el_fresno": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "A squirrel, by name Ratatosk, springs up and down the tree, and carries words of envy between the eagle and Nidhug",
+    "respalda": "Ratatosk lleva palabras de envidia"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "On one of the boughs of the ash sits an eagle, who knows many things. Between his eyes sits a hawk that is called Vedfolner",
+    "respalda": "águila y halcón"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "In Hvergelmer with Nidhug are more serpents than tongue can tell",
+    "respalda": "serpientes"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Four stags leap about in the branches of the ash and bite the leaves",
+    "respalda": "ciervos"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "226f94dcd0c0b063"
+ },
+ "ficha:fenrir": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "When the gods saw how much he grew every day, and all prophecies declared that he was predestined to become fatal to them, they resolved to make a very strong fetter, which they called Lading",
+    "respalda": "crece y preocupa"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "But as soon as he spurned against it the fetter burst asunder, and he was free from Lading",
+    "respalda": "rompe cadenas"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "So Alfather sent the youth, who is called Skirner, and is Frey’s messenger, to some dwarfs in Svartalfaheim, and had them make the fetter which is called Gleipner",
+    "respalda": "enanos"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "It was made of six things: of the footfall of cats, of the beard of woman, of the roots of the mountain, of the sinews of the bear, of the breath of the fish, and of the spittle of the birds",
+    "respalda": "cosas imposibles"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "no one would offer his hand, before Tyr held out his right hand and laid it in the wolf’s mouth",
+    "respalda": "Tyr"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "556e6fb09516252e"
+ },
+ "cap:fenrir|base": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "When the gods saw how much he grew every day, and all prophecies declared that he was predestined to become fatal to them, they resolved to make a very strong fetter, which they called Lading",
+    "respalda": "crece y preocupa"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "But as soon as he spurned against it the fetter burst asunder, and he was free from Lading",
+    "respalda": "rompe cadenas"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "So Alfather sent the youth, who is called Skirner, and is Frey’s messenger, to some dwarfs in Svartalfaheim, and had them make the fetter which is called Gleipner",
+    "respalda": "enanos"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "It was made of six things: of the footfall of cats, of the beard of woman, of the roots of the mountain, of the sinews of the bear, of the breath of the fish, and of the spittle of the birds",
+    "respalda": "cosas imposibles"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "no one would offer his hand, before Tyr held out his right hand and laid it in the wolf’s mouth",
+    "respalda": "Tyr"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "A giantess in Jotunheim, hight Angerboda. With her he begat three children. The first was the Fenris-wolf; the second, Jormungand, that is, the Midgard-serpent, and the third, Hel",
+    "respalda": "hijo de Angrboda"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "The wolf was fostered by the asas at home, and Tyr was the only one who had the courage to go to him and give him food",
+    "respalda": "criado en Asgard"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "It was smooth and soft as a silken string",
+    "respalda": "seda"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "let some one of you lay his hand in my mouth as a pledge that this is done without deceit",
+    "respalda": "garantía"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "you must have observed that a woman has no beard, that a cat’s footfall cannot be heard, and that mountains have no roots",
+    "respalda": "montañas sin raíces"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "There he will lie until Ragnarok",
+    "respalda": "hasta el Ragnarök"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "c61d5d2f8a5642b4"
+ },
+ "cap:fenrir|cinta_imposible": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "When the gods saw how much he grew every day, and all prophecies declared that he was predestined to become fatal to them, they resolved to make a very strong fetter, which they called Lading",
+    "respalda": "crece y preocupa"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "But as soon as he spurned against it the fetter burst asunder, and he was free from Lading",
+    "respalda": "rompe cadenas"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "So Alfather sent the youth, who is called Skirner, and is Frey’s messenger, to some dwarfs in Svartalfaheim, and had them make the fetter which is called Gleipner",
+    "respalda": "enanos"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "It was made of six things: of the footfall of cats, of the beard of woman, of the roots of the mountain, of the sinews of the bear, of the breath of the fish, and of the spittle of the birds",
+    "respalda": "cosas imposibles"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "no one would offer his hand, before Tyr held out his right hand and laid it in the wolf’s mouth",
+    "respalda": "Tyr"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "The wolf was fostered by the asas at home, and Tyr was the only one who had the courage to go to him and give him food",
+    "respalda": "solo Tyr lo alimentaba"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Thus he broke loose out of Drome",
+    "respalda": "segunda cadena"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "If you get me bound so fast that I am not able to loose myself again, you will skulk away, and it will be long before I get any help from you",
+    "respalda": "teme que no lo suelten"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "let some one of you lay his hand in my mouth as a pledge that this is done without deceit",
+    "respalda": "pide una mano"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "They all laughed except Tyr; he lost his hand",
+    "respalda": "pierde la mano"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "But when the asas would not loose the Fenris-wolf, he bit Tyr’s hand off",
+    "respalda": "no lo sueltan"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "0b5c6ed65b080e59"
+ },
+ "cap:fenrir|reliquia_gleipnir": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "The wolf was fostered by the asas at home, and Tyr was the only one who had the courage to go to him and give him food",
+    "respalda": "criado en Asgard"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "But as soon as he spurned against it the fetter burst asunder, and he was free from Lading",
+    "respalda": "Leyding"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Thus he broke loose out of Drome",
+    "respalda": "Dromi"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "So Alfather sent the youth, who is called Skirner, and is Frey’s messenger, to some dwarfs in Svartalfaheim, and had them make the fetter which is called Gleipner",
+    "respalda": "Skirnir enviado por Odín"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "It was made of six things: of the footfall of cats, of the beard of woman, of the roots of the mountain, of the sinews of the bear, of the breath of the fish, and of the spittle of the birds",
+    "respalda": "seis ingredientes"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "It was smooth and soft as a silken string",
+    "respalda": "como cinta de seda"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "It seems to me that I will get no fame though I break asunder so slender a thread as this is",
+    "respalda": "no hay fama"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "If you get me bound so fast that I am not able to loose myself again, you will skulk away, and it will be long before I get any help from you",
+    "respalda": "no me van a soltar"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "let some one of you lay his hand in my mouth as a pledge that this is done without deceit",
+    "respalda": "acepta para no parecer cobarde"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "the band grew stiffer, and the more he strained the tighter it got",
+    "respalda": "cuanto más tira más dura"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "you must have observed that a woman has no beard, that a cat’s footfall cannot be heard, and that mountains have no roots",
+    "respalda": "gatos y montañas"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "But when the asas would not loose the Fenris-wolf, he bit Tyr’s hand off",
+    "respalda": "engaño"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "56ee64908ff6e4c4"
+ },
+ "ficha:hel": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Hel he cast into Niflheim, and gave her power over nine worlds,[45] that she should appoint abodes to them that are sent to her, namely, those who die from sickness or old age",
+    "respalda": "reino para enfermos y viejos"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Eljudner is the name of her hall",
+    "respalda": "salón Eljudner"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Her looks are very stern and grim",
+    "respalda": "aspecto severo"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "eba95bde3aceea56"
+ },
+ "cap:hel|base": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Hel he cast into Niflheim, and gave her power over nine worlds,[45] that she should appoint abodes to them that are sent to her, namely, those who die from sickness or old age",
+    "respalda": "reino para enfermos y viejos"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Eljudner is the name of her hall",
+    "respalda": "salón Eljudner"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Her looks are very stern and grim",
+    "respalda": "aspecto severo"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "A giantess in Jotunheim, hight Angerboda. With her he begat three children. The first was the Fenris-wolf; the second, Jormungand, that is, the Midgard-serpent, and the third, Hel",
+    "respalda": "hija de Loki y Angrboda"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Alfather sent some of the gods to take the children and bring them to him",
+    "respalda": "Odín reparte a los hijos"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "But downward and northward lies the way to Hel",
+    "respalda": "hacia el norte"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "As cold and all things grim proceeded from Niflheim",
+    "respalda": "Niflheim frío"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "76382d4c48487012"
+ },
+ "cap:hel|condicion_justa": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Balder dreamed dreams great and dangerous to his life. When he told these dreams to the asas",
+    "respalda": "sueños de Balder"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "So Frigg exacted an oath from fire, water, iron and all kinds of metal, stones, earth, trees, sicknesses, beasts, birds and creeping things, that they should not hurt Balder",
+    "respalda": "juramento de todas las cosas"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "West of Valhal there grows a little shrub that is called the mistletoe, that seemed to me too young to exact an oath from",
+    "respalda": "el muérdago"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "it became the pastime of Balder and the asas that he should stand up at their meetings while some of them should shoot at him, others should hew at him, while others should throw stones at him",
+    "respalda": "el juego"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "So he went to Frigg, in Fensal, having taken on himself the likeness of a woman",
+    "respalda": "Loki disfrazado de mujer"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Hoder stood far to one side in the ring of men, because he was blind",
+    "respalda": "Höd ciego"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Hoder took the mistletoe and shot at Balder under the guidance of Loke. The dart pierced him and he fell dead to the ground",
+    "respalda": "Loki guía el tiro"
+   },
+   {
+    "obra": "Edda poética (trad. Bellows)",
+    "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+    "cita": "Loki, the trouble-maker, brought the mistletoe to Baldr’s blind brother, Hoth, and guided his hand in hurling the twig",
+    "respalda": "Höd hermano de Balder"
+   },
+   {
+    "obra": "Guerber, Myths of the Norsemen",
+    "url": "https://www.gutenberg.org/cache/epub/28497/pg28497.txt",
+    "cita": "Another of Odin's sons was Hermod, his special attendant",
+    "respalda": "Hermod hijo de Odín"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "that he rode nine nights through deep and dark valleys",
+    "respalda": "nueve noches"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "If all things, said she, both quick and dead, will weep for him, then he shall go back to the asas, but if anything refuses to shed tears, then he shall remain with Hel",
+    "respalda": "la condición"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "All things did so,--men and beasts, the earth, stones, trees and all metals, just as you must have seen that these things weep when they come out of frost and into heat",
+    "respalda": "todo llora"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "they found a certain cave wherein sat a giantess (gygr = ogress) whose name was Thok",
+    "respalda": "Thok"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "It is generally believed that this Thok was Loke",
+    "respalda": "Thok era Loki"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "0875321dc0a7c975"
+ },
+ "cap:hel|espejo_hades": {
+  "estado": "parcial",
+  "citas": [
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "When we cast lots, it fell to me to have my dwelling in the sea for evermore; Hades took the darkness of the realms under the earth",
+    "respalda": "los hermanos se sortean"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "We were three brothers whom Rhea bore to Saturn—Jove, myself, and Hades who rules the world below",
+    "respalda": "Zeus, Poseidón, Hades"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "Two events mark the early reign of Zeus, the war with the Titans and the overthrow of Typhoeus",
+    "respalda": "guerra con los titanes"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "permitted Aides to seize Persephone, and transport her to the lower world",
+    "respalda": "Perséfone"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Alfather sent some of the gods to take the children and bring them to him",
+    "respalda": "Odín la manda"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Hel he cast into Niflheim, and gave her power over nine worlds,[45] that she should appoint abodes to them that are sent to her, namely, those who die from sickness or old age",
+    "respalda": "Niflheim"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "This tribunal was guarded by the terrible triple-headed dog Cerberus",
+    "respalda": "Cerbero"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "until he came to the Gjallar-river and rode on the Gjallar-bridge, which is thatched with shining gold",
+    "respalda": "puente Gjallar"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Modgud is the name of the may who guards the bridge",
+    "respalda": "la doncella"
+   }
+  ],
+  "sin_confirmar": [
+   "Que el reino de Hades quede detrás de un río no tiene cita propia"
+  ],
+  "huella": "78feee75d28c36ff"
+ }
+}

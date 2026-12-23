@@ -1,0 +1,2047 @@
+{
+ "ordena:ciclope": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Homero, Odisea (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/1727/pg1727.txt",
+    "cita": "give me, therefore, the present you promised me; my name is Noman",
+    "respalda": "el nombre Nadie"
+   },
+   {
+    "obra": "Homero, Odisea (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/1727/pg1727.txt",
+    "cita": "Even thus did we bore the red hot beam into his eye",
+    "respalda": "lo dejan ciego"
+   },
+   {
+    "obra": "Homero, Odisea (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/1727/pg1727.txt",
+    "cita": "But Polyphemus shouted to them from inside the cave, ‘Noman is killing me by fraud; no man is killing me by force.",
+    "respalda": "los otros cíclopes oyen \"Nadie\""
+   },
+   {
+    "obra": "Homero, Odisea (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/1727/pg1727.txt",
+    "cita": "‘if no man is attacking you, you must be ill",
+    "respalda": "no lo ayudan"
+   },
+   {
+    "obra": "Homero, Odisea (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/1727/pg1727.txt",
+    "cita": "There was to be a man under the middle sheep, and the two on either side were to cover him",
+    "respalda": "escape bajo las ovejas"
+   },
+   {
+    "obra": "Homero, Odisea (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/1727/pg1727.txt",
+    "cita": "rolled a huge stone to the mouth of the cave—so huge that two and twenty strong",
+    "respalda": "quedan encerrados en la cueva"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "b0f0a6940ef61092"
+ },
+ "ordena:simplegades": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "First entrust the attempt to a dove when ye have sent her forth from the ship",
+    "respalda": "probar con una paloma"
+   },
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "Euphemus seized her and brought her all quivering with fear",
+    "respalda": "la suelta un Argonauta, no Jasón"
+   },
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "the rocks shore away the end of the dove’s tail-feathers; but away she flew unscathed",
+    "respalda": "le rozan la cola"
+   },
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "shore off as she passed the extreme end of the stern-ornament",
+    "respalda": "el Argo pasa con un raspón en la popa"
+   },
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "the rocks were again parting asunder",
+    "respalda": "reman cuando se abren"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "88b016cfa3cab66d"
+ },
+ "ordena:laberinto": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "Ariadne furnished him with a sharp sword and a clue of thread, the end of which she desired him to fasten at the entrance to the labyrinth and to continue to unwind it till he reached the lair of the Minotaur",
+    "respalda": "hilo de Ariadna, atado en la entrada"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "then carefully feeling his way, by means of the clue of thread, he led his companions safely out of the labyrinth",
+    "respalda": "vence y sale siguiendo el hilo"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "f1152b5cfa2c65e3"
+ },
+ "ordena:establos_augias": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "Eurystheus commanded Heracles to cleanse in one day the stables of Augeas. Augeas was a king of Elis who was very rich in herds",
+    "respalda": "encargo en un día"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "in an inclosure where the refuse had accumulated for many years",
+    "respalda": "años sin limpiar"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "Near the palace were the two rivers Peneus and Alpheus, the streams of which Heracles conducted into the stables by means of a trench which he dug for this purpose",
+    "respalda": "dos ríos desviados"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "as the waters rushed through the shed, they swept away with them the whole mass of accumulated filth",
+    "respalda": "el agua limpia"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "60ffc0b0b36d7b49"
+ },
+ "ordena:equipamiento": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "it was decided that the slaying of the Gorgon, Medusa, would bring him the greatest renown",
+    "respalda": "el encargo"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "it was necessary for him to be provided with a pair of winged sandals, a magic wallet, and the helmet of Aides",
+    "respalda": "junta objetos; sandalias aladas"
+   },
+   {
+    "obra": "Bulfinch, Mythology",
+    "url": "https://www.gutenberg.org/cache/epub/4928/pg4928.txt",
+    "cita": "Minerva and Mercury, the former of whom lent him her shield and the latter his winged shoes",
+    "respalda": "recibe escudo y sandalias"
+   },
+   {
+    "obra": "Bulfinch, Mythology",
+    "url": "https://www.gutenberg.org/cache/epub/4928/pg4928.txt",
+    "cita": "taking care not to look directly at her, but guided by her image reflected in the bright shield which he bore",
+    "respalda": "la mira reflejada"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "whoever looked upon these weird sisters would be transformed into stone",
+    "respalda": "la mirada petrifica"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "fcc2de645beb7457"
+ },
+ "ordena:inframundo": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Ovidio, Metamorfosis VIII-XV (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
+    "cita": "Pluto and the Fates consent to her return, on condition that Orpheus shall not look on her till he is out of their dominions",
+    "respalda": "condición de Hades"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "Moved to pity by his sweet strains, they listened to his {82} melancholy story, and consented to release Eurydice on condition that he should not look upon her until they reached the upper world",
+    "respalda": "conmovidos por la música"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis VIII-XV (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
+    "cita": "Orpheus resolves to go down to the Infernal Regions in quest of her",
+    "respalda": "baja a buscarla"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "All went well until he was just about to pass the extreme",
+    "respalda": "mira justo antes de salir"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis VIII-XV (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
+    "cita": "impatient to behold her, turned his eyes; and immediately she sank back again",
+    "respalda": "duda, mira y ella vuelve abajo"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "918990111f6437c4"
+ },
+ "ordena:robo_ganado": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "First the new-born child found a tortoise and from its shell contrived the lyre; next, with much cunning circumstance, he stole Apollo’s cattle",
+    "respalda": "orden: lira y después robo"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "reversed the marks of their hoofs, making the front behind and the hind before",
+    "respalda": "huellas al revés"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "when charged with the theft by Apollo",
+    "respalda": "Apolo le reclama"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "Hermes by the gift of the lyre wins Apollo’s friendship",
+    "respalda": "regala la lira y hacen las paces"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "a8ef75f97f4e6072"
+ },
+ "ordena:atenas_olivo": {
+  "estado": "parcial",
+  "citas": [
+   {
+    "obra": "Bulfinch, Mythology",
+    "url": "https://www.gutenberg.org/cache/epub/4928/pg4928.txt",
+    "cita": "the two deities contended for the possession of the city. The gods decreed that it should be awarded to that one who produced the gift most useful to mortals",
+    "respalda": "disputa; regalos; juzgan los dioses"
+   },
+   {
+    "obra": "Bulfinch, Mythology",
+    "url": "https://www.gutenberg.org/cache/epub/4928/pg4928.txt",
+    "cita": "Minerva produced the olive. The gods gave judgment that the olive was the more useful of the two, and awarded the city to the goddess; and it was named after her, Athens",
+    "respalda": "olivo gana; nombre"
+   },
+   {
+    "obra": "Heródoto, Historias vol. 2 (trad. Macaulay)",
+    "url": "https://www.gutenberg.org/cache/epub/2456/pg2456.txt",
+    "cita": "there is an olive-tree and a sea, which (according to the story told by the Athenians) Poseidon and Athene, when they contended for the land, set as witnesses",
+    "respalda": "agua salada de Poseidón"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "by means of which he produced earthquakes, raised up islands from the bottom of the sea, and caused wells to spring forth out of the earth",
+    "respalda": "tridente hace brotar agua"
+   }
+  ],
+  "sin_confirmar": [
+   "Que el olivo diera \"aceite, comida y madera\" es un dato general, sin cita."
+  ],
+  "huella": "203f9c868b4a68f7"
+ },
+ "ordena:mjolnir": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Loke Laufey’s son had once craftily cut all the hair off Sif",
+    "respalda": "Loki le corta el pelo"
+   },
+   {
+    "obra": "Guerber, Myths of the Norsemen",
+    "url": "https://www.gutenberg.org/cache/epub/28497/pg28497.txt",
+    "cita": "upon waking one morning, to find her shorn",
+    "respalda": "mientras duerme"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "but when Thor found it out he seized Loke",
+    "respalda": "Thor obliga a arreglarlo"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Then went Loke to the dwarfs that are called Ivald’s sons, and they made the hair",
+    "respalda": "enanos hacen el pelo de oro"
+   },
+   {
+    "obra": "Guerber, Myths of the Norsemen",
+    "url": "https://www.gutenberg.org/cache/epub/28497/pg28497.txt",
+    "cita": "This time, still in the guise of the gadfly, he stung the dwarf above the eye",
+    "respalda": "la mosca es Loki"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "but it had one fault, which was, that the handle was rather short. The decision of the gods was, that the hammer was the best of all these treasures",
+    "respalda": "mango corto; el mejor"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "7d56c6c84f37c9f2"
+ },
+ "ordena:fenrir_paradoja": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "When the gods saw how much he grew every day, and all prophecies declared that he was predestined to become fatal to them",
+    "respalda": "crece y es peligroso"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "as soon as he spurned against it the fetter burst asunder, and he was free from Lading",
+    "respalda": "rompe las cadenas"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "It was smooth and soft as a silken string",
+    "respalda": "cinta suave y firme"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "he would not believe that they would loose him again until Tyr put his hand in his mouth as a pledge",
+    "respalda": "pide una mano"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "when the asas would not loose the Fenris-wolf, he bit Tyr’s hand off",
+    "respalda": "Tyr pierde la mano"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "0e5a5490b61ded9b"
+ },
+ "ordena:eleccion_ciegas": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "it was agreed to, in the first place, that she should choose herself a husband among the asas, but she was to make her choice by the feet",
+    "respalda": "elige por los pies"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "This one I choose! On Balder there are few blemishes. But it was Njord",
+    "respalda": "creía que era Balder"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "She wished to live where her father had dwelt, that is, on the mountains in Thrymheim; Njord, on the other hand, preferred to be near the sea",
+    "respalda": "montaña y mar"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Skade, the daughter of the giant Thjasse, donned her helmet, and byrnie, and all her war-gear, and betook herself to Asgard to avenge her father’s death. The asas offered her ransom and atonement",
+    "respalda": "para hacer las paces"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Then went Skade up on the mountain, and dwelt in Thrymheim",
+    "respalda": "se separan: Skade vuelve a la montaña"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "8f7cd03807e823d1"
+ },
+ "ordena:pozo_mimir": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "is the well of Mimer, wherein knowledge and wisdom are concealed",
+    "respalda": "pozo de la sabiduría"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Alfather once came there and asked for a drink from the well, but he did not get it before he left one of his eyes as a pledge",
+    "respalda": "ojo a cambio del trago"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "7630cd1b71d1b4fe"
+ },
+ "ordena:desafio_minos": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Heródoto, Historias vol. 2 (trad. Macaulay)",
+    "url": "https://www.gutenberg.org/cache/epub/2456/pg2456.txt",
+    "cita": "For the story goes that Minos, having come to Sicania, which is now called Sicily, in search of Daidalos",
+    "respalda": "Minos busca a Dédalo"
+   },
+   {
+    "obra": "Apolodoro, Epítome (trad. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg002/tlg0548.tlg002.perseus-eng2.xml",
+    "cita": "in every country that he searched he carried a spiral shell and promised to give a great reward to him who should pass a thread through the shell",
+    "respalda": "el desafío de la caracola"
+   },
+   {
+    "obra": "Apolodoro, Epítome (trad. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg002/tlg0548.tlg002.perseus-eng2.xml",
+    "cita": "and Daedalus fastened a thread to an ant, and, having bored a hole in the spiral shell, allowed the ant to pass through it.",
+    "respalda": "hilo atado a una hormiga, agujero en la caracola"
+   },
+   {
+    "obra": "Apolodoro, Epítome (trad. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg002/tlg0548.tlg002.perseus-eng2.xml",
+    "cita": "But when Minos found the thread passed through the shell, he perceived that Daedalus was with Cocalus",
+    "respalda": "así descubre a Dédalo"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "7faad0926ba98eb3"
+ },
+ "ordena:talos": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Kingsley, The Heroes",
+    "url": "https://www.gutenberg.org/cache/epub/677/pg677.txt",
+    "cita": "Hephaistos the Fire King made him in his forge in Ætna beneath the earth, and called him Talus, and gave him to Minos for a servant, to guard the coast of Crete. Thrice a day he walks round the island",
+    "respalda": "Hefesto lo fabrica; guarda Creta"
+   },
+   {
+    "obra": "Kingsley, The Heroes",
+    "url": "https://www.gutenberg.org/cache/epub/677/pg677.txt",
+    "cita": "he has but one vein in all his body, filled with liquid fire; and that this vein is closed with a nail",
+    "respalda": "un solo clavo"
+   },
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "beneath the sinew by his ankle was a blood-red vein",
+    "respalda": "en el tobillo"
+   },
+   {
+    "obra": "Kingsley, The Heroes",
+    "url": "https://www.gutenberg.org/cache/epub/677/pg677.txt",
+    "cita": "she drew the nail out gently, but she poured no ichor in; and instead the liquid fire spouted forth",
+    "respalda": "le sacan el clavo, se escapa el líquido"
+   },
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "the man of bronze, as he broke off rocks from the hard cliff, stayed them from fastening hawsers to the shore",
+    "respalda": "espanta barcos"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "352540be1143e8bc"
+ },
+ "ordena:reparto": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "Prometheus was forward to cut up a great ox and set portions before them, trying to befool the mind of Zeus",
+    "respalda": "reparto del buey"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "but for Zeus he put the white bones dressed up with cunning art and covered with shining fat",
+    "respalda": "huesos bajo grasa"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "But Zeus in the anger of his heart hid it, because Prometheus the crafty deceived him",
+    "respalda": "castigo: esconde el fuego"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "c8a9251d13bf6f43"
+ },
+ "ordena:jotunheim": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "went on his way east into Jotunheim, clear to the sea, and then he went on across the deep ocean, and went ashore on the other side, together with Loke and Thjalfe",
+    "respalda": "Thor y Loki en Jotunheim"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "He put it to his lips and swallowed",
+    "respalda": "bebe del cuerno"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "all who saw it were frightened when they saw that you raised one of its feet from the ground",
+    "respalda": "levanta apenas una pata"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "One end of the horn stood in the sea, but that you did not see",
+    "respalda": "el cuerno unido al mar"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "It was in reality the Midgard-serpent, which surrounds all lands",
+    "respalda": "el gato era la serpiente"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "20862a16f54e8e9d"
+ },
+ "ordena:traicion": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Saga de los Volsungos (trad. Morris y Magnússon)",
+    "url": "https://www.gutenberg.org/cache/epub/1152/pg1152.txt",
+    "cita": "when the blood bubbled out he laid his finger thereon to essay it",
+    "respalda": "cocina el corazón y prueba la sangre"
+   },
+   {
+    "obra": "Saga de los Volsungos (trad. Morris y Magnússon)",
+    "url": "https://www.gutenberg.org/cache/epub/1152/pg1152.txt",
+    "cita": "Bear the heart to the fire, and roast it, and give me thereof to eat",
+    "respalda": "Regin se lo pide"
+   },
+   {
+    "obra": "Saga de los Volsungos (trad. Morris y Magnússon)",
+    "url": "https://www.gutenberg.org/cache/epub/1152/pg1152.txt",
+    "cita": "lo, when the heart-blood of the worm touched his tongue, straightway he knew the voice of all fowls",
+    "respalda": "entiende a los pájaros"
+   },
+   {
+    "obra": "Saga de los Volsungos (trad. Morris y Magnússon)",
+    "url": "https://www.gutenberg.org/cache/epub/1152/pg1152.txt",
+    "cita": "There lies Regin, minded to beguile the man who trusts in him",
+    "respalda": "los pájaros avisan"
+   },
+   {
+    "obra": "Saga de los Volsungos (trad. Morris y Magnússon)",
+    "url": "https://www.gutenberg.org/cache/epub/1152/pg1152.txt",
+    "cita": "he drew his sword Gram and struck off Regin's head",
+    "respalda": "se protege"
+   },
+   {
+    "obra": "Saga de los Volsungos (trad. Morris y Magnússon)",
+    "url": "https://www.gutenberg.org/cache/epub/1152/pg1152.txt",
+    "cita": "So he took all the gold and laid it in two great chests",
+    "respalda": "se queda con el tesoro"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "9bf7f33b738b2934"
+ },
+ "ordena:juramento": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Guerber, Myths of the Norsemen",
+    "url": "https://www.gutenberg.org/cache/epub/28497/pg28497.txt",
+    "cita": "strict charge to prevail upon all living creatures, all plants, metals, stones",
+    "respalda": "Frigg pide juramento"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "that seemed to me too young to exact an oath from",
+    "respalda": "omite el muérdago"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Loke went and pulled up the mistletoe and proceeded to the meeting",
+    "respalda": "Loki usa muérdago"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Hoder took the mistletoe and shot at Balder under the guidance of Loke. The dart pierced him and he fell dead",
+    "respalda": "lo lanzan contra Balder"
+   },
+   {
+    "obra": "Guerber, Myths of the Norsemen",
+    "url": "https://www.gutenberg.org/cache/epub/28497/pg28497.txt",
+    "cita": "was such a puny, inoffensive thing that no harm could be feared from it",
+    "respalda": "planta que parecía chica"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "it became the pastime of Balder and the asas that he should stand up at their meetings while some of them should shoot at him",
+    "respalda": "los dioses le tiran cosas"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "1bd3a6c7dec5dd85"
+ },
+ "ordena:teseo": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Kingsley, The Heroes",
+    "url": "https://www.gutenberg.org/cache/epub/677/pg677.txt",
+    "cita": "take down the black sail of the ship (for I shall watch for it all day upon the cliffs), and hoist instead a white sail",
+    "respalda": "promesa de las velas; acantilado"
+   },
+   {
+    "obra": "Kingsley, The Heroes",
+    "url": "https://www.gutenberg.org/cache/epub/677/pg677.txt",
+    "cita": "Theseus forgot to put up the white sail",
+    "respalda": "se olvida"
+   },
+   {
+    "obra": "Kingsley, The Heroes",
+    "url": "https://www.gutenberg.org/cache/epub/677/pg677.txt",
+    "cita": "And when he saw the black sail, and not the white one, he gave up Theseus for dead, and in his grief he fell into the sea, and died; so it is called the Ægean to this day",
+    "respalda": "el mar lleva su nombre"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "succeeded in finding the Minotaur, whom, after a fierce and violent struggle, he defeated and killed",
+    "respalda": "vence al Minotauro"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "7c63fae348c61241"
+ },
+ "ordena:heracles": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "the conviction that work would be the best means of procuring oblivion of the past decided him to enter, without delay, upon the tasks appointed him by Eurystheus",
+    "respalda": "trabajos para reparar"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "whose hide was invulnerable against any mortal weapon",
+    "respalda": "león de Nemea"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "The twelfth and last labour which Eurystheus imposed on Heracles was to bring up Cerberus",
+    "respalda": "doce trabajos"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "Near the palace were the two rivers Peneus and Alpheus",
+    "respalda": "dos ríos"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "which had been accomplished in the space of eight years",
+    "respalda": "años de trabajos"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "performing ten tasks for his cousin Eurystheus his servitude would be at an end",
+    "respalda": "al terminar queda libre"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "5deff4f979a4830f"
+ },
+ "ordena:troya": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Quinto de Esmirna, La caída de Troya",
+    "url": "https://www.gutenberg.org/cache/epub/658/pg658.txt",
+    "cita": "A great Horse let us fashion, in the which Our mightiest shall take ambush",
+    "respalda": "Odiseo propone el caballo"
+   },
+   {
+    "obra": "Virgilio, Eneida (trad. Mackail)",
+    "url": "https://www.gutenberg.org/cache/epub/22456/pg22456.txt",
+    "cita": "not ten years nor a thousand ships brought down",
+    "respalda": "diez años sin caer"
+   },
+   {
+    "obra": "Virgilio, Eneida (trad. Mackail)",
+    "url": "https://www.gutenberg.org/cache/epub/22456/pg22456.txt",
+    "cita": "men go rejoicingly to see the Doric camp, the deserted stations and abandoned shore",
+    "respalda": "fingen irse"
+   },
+   {
+    "obra": "Virgilio, Eneida (trad. Mackail)",
+    "url": "https://www.gutenberg.org/cache/epub/22456/pg22456.txt",
+    "cita": "if hand of yours should violate Minerva's offering",
+    "respalda": "los troyanos lo creen ofrenda"
+   },
+   {
+    "obra": "Quinto de Esmirna, La caída de Troya",
+    "url": "https://www.gutenberg.org/cache/epub/658/pg658.txt",
+    "cita": "When unsuspecting sleep the sons of Troy",
+    "respalda": "salen de noche"
+   },
+   {
+    "obra": "Virgilio, Eneida (trad. Mackail)",
+    "url": "https://www.gutenberg.org/cache/epub/22456/pg22456.txt",
+    "cita": "at the open gates they welcome all their comrades",
+    "respalda": "abren las puertas desde adentro"
+   },
+   {
+    "obra": "Virgilio, Eneida (trad. Mackail)",
+    "url": "https://www.gutenberg.org/cache/epub/22456/pg22456.txt",
+    "cita": "They sweep down the city buried in drunken sleep",
+    "respalda": "Troya duerme"
+   },
+   {
+    "obra": "Virgilio, Eneida (trad. Mackail)",
+    "url": "https://www.gutenberg.org/cache/epub/22456/pg22456.txt",
+    "cita": "boys and unwedded girls chant hymns and joyfully lay their hand on the rope",
+    "respalda": "entran el caballo festejando"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "aabfb393743480cf"
+ },
+ "ordena:areopago": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Esquilo, Las Euménides (trad. Morshead)",
+    "url": "https://www.gutenberg.org/cache/epub/8604/pg8604.txt",
+    "cita": "Here to all time for Aegeus’ Attic host Shall stand this council-court of judges sworn, Here the tribunal, set on Ares’ Hill",
+    "respalda": "Atenea funda el Areópago"
+   },
+   {
+    "obra": "Esquilo, Las Euménides (trad. Morshead)",
+    "url": "https://www.gutenberg.org/cache/epub/8604/pg8604.txt",
+    "cita": "if the votes Equal do fall, Orestes shall prevail",
+    "respalda": "empate a favor"
+   },
+   {
+    "obra": "Esquilo, Las Euménides (trad. Morshead)",
+    "url": "https://www.gutenberg.org/cache/epub/8604/pg8604.txt",
+    "cita": "To all this answer me in words made plain",
+    "respalda": "las partes exponen"
+   },
+   {
+    "obra": "Esquilo, Las Euménides (trad. Morshead)",
+    "url": "https://www.gutenberg.org/cache/epub/8604/pg8604.txt",
+    "cita": "With blood for blood avenging my loved sire",
+    "respalda": "cadena de venganzas"
+   },
+   {
+    "obra": "Esquilo, Las Euménides (trad. Morshead)",
+    "url": "https://www.gutenberg.org/cache/epub/8604/pg8604.txt",
+    "cita": "Arise, take each his vote, mete out the right",
+    "respalda": "votan"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "5ef13c236cc62a30"
+ },
+ "ordena:aguila": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Ovidio, Metamorfosis VIII-XV (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
+    "cita": "Jupiter, having let go two eagles, or pigeons, at the opposite extremities of the earth, with the view of ascertaining the central spot of it, they met in their fli",
+    "respalda": "dos águilas, desde extremos, buscan el centro"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis VIII-XV (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
+    "cita": "Delphi, situated on a ridge of Parnassus, was styled the navel of the world",
+    "respalda": "Delfos, ombligo del mundo"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "4003037097c4f771"
+ },
+ "ordena:hospitalidad": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Ovidio, Metamorfosis VIII-XV (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
+    "cita": "Jupiter came hither in the shape of a man",
+    "respalda": "Zeus disfrazado"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis VIII-XV (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
+    "cita": "To a thousand houses did they go, asking for lodging and for rest. A thousand houses did the bolts fasten {against them}",
+    "respalda": "nadie los recibe"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "the humble cottage of an old man and his wife called Philemon and Baucis, who entertained them with the greatest kindness",
+    "respalda": "Filemón y Baucis"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "the wine bowl was miraculously replen",
+    "respalda": "la jarra se llena sola"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "Zeus now asked the worthy pair to name any wish they particularly desired and it should be granted",
+    "respalda": "premio"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "severely punishing perjury, cruelty, and want of hospitality",
+    "respalda": "deber que Zeus cuida"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "c7f8b497599745a5"
+ },
+ "ordena:orfeo": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "consented to release Eurydice on condition that he should not look upon her until they reached the upper world",
+    "respalda": "trato y condición"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "Orpheus gladly promised to comply with this injunction, and, followed by Eurydice, ascended the steep and gloomy path",
+    "respalda": "sale con ella detrás"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "Armed only with his golden lyre, the gift of Apollo, he descended into the gloomy depths of Hades",
+    "respalda": "baja con la lira"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis VIII-XV (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
+    "cita": "Pluto and the Fates consent to her return",
+    "respalda": "Hades acepta"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis VIII-XV (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
+    "cita": "turned his eyes; and immediately she sank back again",
+    "respalda": "mira atrás y la pierde"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis VIII-XV (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
+    "cita": "that he turn not back his eyes until he has passed the Avernian vallies",
+    "respalda": "condición"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "906bb1bf3695b148"
+ },
+ "ordena:cerbero": {
+  "estado": "parcial",
+  "citas": [
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "The twelfth and last labour which Eurystheus imposed on Heracles was to bring up Cerberus from the lower world",
+    "respalda": "último trabajo"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "Cerberus was a monster dog with three heads",
+    "respalda": "tres cabezas"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "Heracles then demanded of him permission to take Cerberus to the upper-world, and to this Aides consented on condition that he should secure him unarmed",
+    "respalda": "permiso y condición"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "he seized the {251} throat with one hand and the legs with the other",
+    "respalda": "solo con los brazos"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "he returned the hell-hound to the hero",
+    "respalda": "vuelve a su lugar"
+   }
+  ],
+  "sin_confirmar": [
+   "Que Cerbero quede \"sin lastimar\" y que se \"calme\": no está en la fuente abierta."
+  ],
+  "huella": "6cf7b8a55494b861"
+ },
+ "ordena:escudo": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "First he shaped the shield so great and strong",
+    "respalda": "lo forja"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "He wrought also two cities, fair to see and busy with the hum of men",
+    "respalda": "dos ciudades"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "About the other city there lay encamped two hosts in gleaming armour",
+    "respalda": "ejércitos"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "He wrought also a vineyard, golden and fair to see",
+    "respalda": "viña"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "He wrought also a herd of horned cattle",
+    "respalda": "rebaños"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "Hereon there danced youths and maidens whom all would woo",
+    "respalda": "danzas"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "silver-footed Thetis went her way that she might bring the armour for her son",
+    "respalda": "lo pide la madre"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "a29604762924060f"
+ },
+ "ordena:ira": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "Agamemnon, son of Atreus, has done me dishonour, and has robbed me of my prize by force",
+    "respalda": "ofensa del jefe"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "But Achilles abode at his ships and nursed his anger. He went not to the honourable assembly, and sallied not forth to fight",
+    "respalda": "se retira"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "the Achaeans were flying with loud cries before murderous Hector till they reached the ships",
+    "respalda": "compañeros en peligro"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "Let the Achaeans be hemmed in at the sterns of their ships, and perish on the sea-shore",
+    "respalda": "exposición buscada por Aquiles"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "by reason of the sternness with which Achilles had refused them",
+    "respalda": "no escucha a los enviados"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "what boots it to me, seeing that my dear comrade Patroclus has fallen",
+    "respalda": "el daño ya está hecho"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "e98734add059b204"
+ },
+ "ordena:reconciliacion": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "Priam sprang from his chariot to the ground, leaving Idaeus where he was, in charge of the mules and horses. The old man went straight into the house where Achilles",
+    "respalda": "Príamo entra de noche (con heraldo afuera)"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "He took the old man’s hand and moved him gently away. The two wept bitterly",
+    "respalda": "se conmueve, toma su mano"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "the heart of Achilles yearned as he bethought him of his father",
+    "respalda": "se refleja en su propia pérdida"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "let him that brings the ransom bear the body away",
+    "respalda": "acepta devolver el cuerpo"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "6d8af5eb33057e20"
+ },
+ "ordena:vellocino": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "their children were Helle and Phryxus",
+    "respalda": "Frixo y Hele"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "placed them both on the back of a winged ram, with a fleece of pure gold",
+    "respalda": "carnero los rescata"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "Helle, becoming seized with giddiness, fell into the sea (called after her the Hellespont) and was drowned. Phryxus arrived safely at Colchis",
+    "respalda": "solo Frixo llega"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "Phryxus sacrificed to him the gold",
+    "respalda": "agradecimiento"
+   },
+   {
+    "obra": "Kingsley, The Heroes",
+    "url": "https://www.gutenberg.org/cache/epub/677/pg677.txt",
+    "cita": "Aietes nailed the ram’s fleece to a beech, in the grove of Ares",
+    "respalda": "vellocino guardado"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "7a8d5b0757d60ae5"
+ },
+ "ordena:colquida": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "The bulls meantime raged exceedingly, breathing forth furious flame of fire",
+    "respalda": "toros de fuego"
+   },
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "There is a maiden, nurtured in the halls of Aeetes, whom the goddess Hecate taught to handle magic herbs with exceeding skill",
+    "respalda": "Medea y las plantas"
+   },
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "With them is quenched the blast of unwearied flame",
+    "respalda": "protege del fuego"
+   },
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "And then he sprinkled his body, and terrible prowess entered into him",
+    "respalda": "se unta el cuerpo"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "b6ec6fbede3bd7ac"
+ },
+ "ordena:titanomaquia": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "For he learned from Earth and starry Heaven that he was destined to be overcome by his own son",
+    "respalda": "profecía"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "were fighting continually with one another at that time for ten full years",
+    "respalda": "diez años"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "the lordly Titans from high Othyrs, but the gods, givers of good",
+    "respalda": "titanes contra dioses"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "Cronos swallowed as each came forth from the womb to his mother’s knees with this intent",
+    "respalda": "se aferra al poder"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "bound them in bitter chains when they had conquered them by their strength",
+    "respalda": "ganan los hijos de Cronos y aliados"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "This war was called the Titanomachia, and is most graphically described by the old classic poets.",
+    "respalda": "el nombre Titanomaquia"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "c84aff6eeb8a3cb5"
+ },
+ "ordena:dragon_dormido": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "whom the goddess Hecate taught to handle magic herbs with exceeding skill",
+    "respalda": "Medea aprendió de Hécate"
+   },
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "so huge a serpent keeps guard round and about it, deathless and sleepless",
+    "respalda": "dragón que no duerme"
+   },
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "sprinkled his eyes, while she chanted her song; and all around the potent scent of the charm cast sleep",
+    "respalda": "lo duerme rociando los ojos"
+   },
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "where the serpent was keeping watch and ward over the fleece as it hung on the leafy branches of an oak",
+    "respalda": "vellocino en un árbol"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "3f9f67a0852a41db"
+ },
+ "ordena:vuelo_icaro": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Ovidio, Metamorfosis VIII-XV (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
+    "cita": "Icarus, I recommend thee to keep the middle tract; lest, if thou shouldst go too low, the water should clog thy wings; if too high, the fire {of the sun} should scorch them",
+    "respalda": "la regla"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis VIII-XV (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
+    "cita": "the lowermost ones with wax",
+    "respalda": "plumas y cera"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis VIII-XV (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
+    "cita": "the boy began to be pleased with a bolder flight, and forsook his guide",
+    "respalda": "sube demasiado"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis VIII-XV (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
+    "cita": "The wax was melted; he shook his naked arms",
+    "respalda": "se deshacen las alas"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis VIII-XV (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
+    "cita": "was received in the azure water",
+    "respalda": "cae al mar"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis VIII-XV (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
+    "cita": "abhorring Crete and his prolonged exile,[16] and inflamed by the love of his native soil, was enclosed {there} by the sea",
+    "respalda": "encerrado en la isla de Creta"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "f05472555d77e89a"
+ },
+ "ordena:forja_enana": {
+  "estado": "parcial",
+  "citas": [
+   {
+    "obra": "Guerber, Myths of the Norsemen",
+    "url": "https://www.gutenberg.org/cache/epub/28497/pg28497.txt",
+    "cita": "she saw four dwarfs fashioning the most wonderful necklace she had ever seen",
+    "respalda": "taller de cuatro enanos"
+   },
+   {
+    "obra": "Guerber, Myths of the Norsemen",
+    "url": "https://www.gutenberg.org/cache/epub/28497/pg28497.txt",
+    "cita": "which was called Brisinga-men",
+    "respalda": "el nombre"
+   },
+   {
+    "obra": "Guerber, Myths of the Norsemen",
+    "url": "https://www.gutenberg.org/cache/epub/28497/pg28497.txt",
+    "cita": "they obstinately refused to do so unless she would promise to grant them her favour. Having secured the necklace at this price",
+    "respalda": "no lo venden; trato"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "She has the necklace Brising",
+    "respalda": "su marca"
+   }
+  ],
+  "sin_confirmar": [
+   "Fuente secundaria (Guerber). \"Que ellos saben lo que vale\" es interpretación."
+  ],
+  "huella": "90cf6e8027d53c4f"
+ },
+ "ordena:heimdall": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "He dwells in a place called Himinbjorg, near Bi",
+    "respalda": "vive junto al puente"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "sits at the end of heaven, guarding the bridge against the mountain-giants",
+    "respalda": "extremo del cielo; gigantes"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "He needs less sleep than a bird; sees an hundred miles around him, and as well by night as by day. He hears the grass grow",
+    "respalda": "vista, oído, casi sin dormir"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "He has a trumpet called the Gjallarhorn, and when he blows it it can be heard in all the worlds",
+    "respalda": "cuerno"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "at the end of heaven, where the Bifrost-bridge is united with heaven",
+    "respalda": "puente con el cielo"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "c5f74cc422b77100"
+ },
+ "ordena:apuesta_enanos": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Then went Loke to the dwarfs that are called Ivald’s sons, and they made the hair",
+    "respalda": "pelo nuevo"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Thereupon Loke wagered his head with the dwarf, who hight Brok, that his brother Sindre would not be able to make three other treasures equally as good",
+    "respalda": "apuesta y hermanos"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "That was now a boar, and its bristles were of gold",
+    "respalda": "jabalí"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "the gold ring called Draupner",
+    "respalda": "anillo"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Now the dwarf wanted to cut the head off Loke, but Loke said that the head was his, but not the neck",
+    "respalda": "tecnicismo"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "0dd1e6551a90fbb7"
+ },
+ "ordena:argos": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Ovidio, Metamorfosis I-VII (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/21765/pg21765.txt",
+    "cita": "she gave her to Argus, the son of Aristor, to be kept {by him}. Argus had his head encircled with a hundred eyes. Two of them used to take rest in their turns",
+    "respalda": "guardián, cien ojos, nunca duermen todos"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis I-VII (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/21765/pg21765.txt",
+    "cita": "With this, as a shepherd, he drives some she-goats",
+    "respalda": "Hermes disfrazado de pastor"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis I-VII (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/21765/pg21765.txt",
+    "cita": "perceived that all his eyes were sunk in sleep",
+    "respalda": "se duermen todos"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis I-VII (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/21765/pg21765.txt",
+    "cita": "The daughter of Saturn takes them, and places them on the feathers of her own bird",
+    "respalda": "ojos en el pavo real"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "ca775af4c3a1928c"
+ },
+ "ordena:triptolemo": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "until she came to the house of wise Celeus who then was lord of fragrant Eleusis",
+    "respalda": "casa de Céleo en Eleusis"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "And no one of men or deep-bosomed women knew her when they saw her",
+    "respalda": "disfrazada"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "Demeter presented Triptolemus with her chariot drawn by winged dragons, and, giving him some grains of corn, desired him to journey through the world, teaching mankind the arts of agriculture",
+    "respalda": "carro y enseñanza"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "21b1aaa92a1b6e14"
+ },
+ "ordena:ciclo_natural": {
+  "estado": "parcial",
+  "citas": [
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "agreed that her daughter should go down for the third part of the circling year to darkness and gloom, but for the two parts should live with her mother",
+    "respalda": "el acuerdo"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "when the earth shall bloom with the fragrant flowers of spring in every kind, then from the realm of darkness and gloom thou shalt come up once more",
+    "respalda": "vuelta en primavera"
+   }
+  ],
+  "sin_confirmar": [
+   "Que la tierra queda sin frutos mientras Perséfone está abajo cada año (invierno) es lectura posterior del himno; sin cita."
+  ],
+  "huella": "2b8e4b89dad28a8d"
+ },
+ "ordena:armonia_lyra": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "First the new-born child found a tortoise and from its shell contrived the lyre",
+    "respalda": "Hermes inventa la lira"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "And Phoebus Apollo laughed for joy; for the sweet throb of the marvellous music went to his heart",
+    "respalda": "Apolo queda encantado"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "He took the lyre upon his left arm and tried each string in turn with the key",
+    "respalda": "prueba las cuerdas"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "Hermes by the gift of the lyre wins Apollo’s friendship",
+    "respalda": "regalo para hacer las paces"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "he held out the lyre: and Phoebus Apollo took it",
+    "respalda": "Hermes le da la lira después de que Apolo la oyó"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "the lord far-working Apollo, took the lyre upon his left arm and tried each string with the key.",
+    "respalda": "Apolo toma la lira y prueba las cuerdas"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "02467be7c0ed26cc"
+ },
+ "ordena:aloadas": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "Mars had to suffer when Otus and Ephialtes, children of Aloeus, bound him in cruel bonds, so that he lay thirteen months imprisoned in a vessel of bronze",
+    "respalda": "encierro más de un año"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "had not fair Eeriboea, stepmother to the sons of Aloeus, told Mercury, who stole him away",
+    "respalda": "madrastra y Hermes"
+   },
+   {
+    "obra": "Homero, Odisea (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/1727/pg1727.txt",
+    "cita": "at nine years old they were nine fathoms high",
+    "respalda": "crecen rapidísimo"
+   },
+   {
+    "obra": "Homero, Odisea (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/1727/pg1727.txt",
+    "cita": "They threatened to make war with the gods in Olympus",
+    "respalda": "desafían a los dioses"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "1ebd19b6b31e1edb"
+ },
+ "ordena:manzana_dorada": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Bulfinch, Mythology",
+    "url": "https://www.gutenberg.org/cache/epub/4928/pg4928.txt",
+    "cita": "the goddess threw a golden apple among the guests, with the inscription, \"For the fairest.\" Thereupon Juno, Venus, and Minerva each claimed the apple",
+    "respalda": "manzana y disputa"
+   },
+   {
+    "obra": "Bulfinch, Mythology",
+    "url": "https://www.gutenberg.org/cache/epub/4928/pg4928.txt",
+    "cita": "Jupiter, not willing to decide in so delicate a matter, sent the goddesses to Mount Ida, where the beautiful shepherd Paris was tending his flocks",
+    "respalda": "Zeus deriva en Paris"
+   },
+   {
+    "obra": "Bulfinch, Mythology",
+    "url": "https://www.gutenberg.org/cache/epub/4928/pg4928.txt",
+    "cita": "Juno promised him power and riches, Minerva glory and renown in war, and Venus the fairest of women",
+    "respalda": "promesas"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "to her he awarded the golden apple",
+    "respalda": "elige a Afrodita"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "108012afe6ae2982"
+ },
+ "ordena:midas": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Ovidio, Metamorfosis VIII-XV (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
+    "cita": "Phrygian rustics took him, as he was staggering with age and wine, and, bound with garlands, they led him to {their} king, Midas",
+    "respalda": "Sileno llevado a Midas"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis VIII-XV (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
+    "cita": "he hospitably kept a festival on the coming of this guest, for twice five days",
+    "respalda": "lo agasaja"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis VIII-XV (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
+    "cita": "Midas asks to be able to turn everything that he touches into gold",
+    "respalda": "el deseo"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis VIII-XV (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
+    "cita": "Midas begs the God to deprive him of it, on which he is ordered to bathe in the river Pactolus",
+    "respalda": "río que deshace el don"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis VIII-XV (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
+    "cita": "His tutor, Silenus, having become intoxicated, loses his companions",
+    "respalda": "Sileno maestro de Dioniso"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis VIII-XV (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
+    "cita": "turn everything that he touches into gold. This power is granted; but, soon convinced of his folly",
+    "respalda": "el problema del don"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis VIII-XV (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
+    "cita": "whether he touches the gifts of Ceres with his right hand, the gifts of Ceres, {as gold}, become hard",
+    "respalda": "la comida se vuelve oro"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "f8dabf5e2c696f98"
+ },
+ "ordena:caucaso": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "Prometheus fed with his liver an eagle that ever rushed back to its prey",
+    "respalda": "Cáucaso, cadenas y águila"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "he bound with inextricable bonds, cruel chains",
+    "respalda": "encadenado"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "That bird Heracles, the valiant son of shapely-ankled Alcmene, slew; and delivered the son of Iapetus",
+    "respalda": "Hércules lo libera"
+   },
+   {
+    "obra": "Esquilo, Prometeo encadenado (trad. Morshead)",
+    "url": "https://www.gutenberg.org/cache/epub/8714/pg8714.txt",
+    "cita": "All arts, for mortals’ use, Prometheus gave",
+    "respalda": "fuego y artes"
+   },
+   {
+    "obra": "Esquilo, Prometeo encadenado (trad. Morshead)",
+    "url": "https://www.gutenberg.org/cache/epub/8714/pg8714.txt",
+    "cita": "I willed to sin, and sinned, I own it all",
+    "respalda": "no se arrepiente"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "8dae32289f10cc15"
+ },
+ "ordena:despedida": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "now came to meet him with a nurse who carried his little child in her bosom",
+    "respalda": "la nodriza lleva a Astianacte"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "the boy cried and nestled in his nurse’s bosom, scared at the sight of his father’s armour, and at the horse-hair plume",
+    "respalda": "llora por el penacho"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "Hector took the helmet from his head and laid it all gleaming upon the ground",
+    "respalda": "se saca el casco"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "The son is far better than the father",
+    "respalda": "deseo para el hijo"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "And straightway they were at the Scaean gates",
+    "respalda": "puertas Esceas"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "had reached the Scaean gates through which he would go out on to the plain, his wife came running towards him",
+    "respalda": "se encuentran en las puertas Esceas"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "ccfa122e3c885c04"
+ },
+ "ordena:limite_vuelo": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "he slew the Chimaera with his arrows",
+    "respalda": "vence a la Quimera"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "became intoxicated with pride and vanity, and incurred the displeasure of the gods by endeavouring to mount to heaven on his winged horse",
+    "respalda": "soberbia"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "a gadfly to sting the horse, who became so restive that he threw his rider",
+    "respalda": "Pegaso lo tira"
+   },
+   {
+    "obra": "Píndaro, Odas",
+    "url": "https://www.gutenberg.org/cache/epub/10717/pg10717.txt",
+    "cita": "howbeit Pegasos hath in Olympus found a home in the ancient stalls of Zeus",
+    "respalda": "Pegaso queda con Zeus"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "b418d6715ef57441"
+ },
+ "ordena:breidablik": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "He inhabits the place in heaven called Breidablik, and there nothing unclean can enter",
+    "respalda": "nada impuro"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Another place is called Breidablik, and no place is fairer",
+    "respalda": "el más hermoso"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Where Balder has Built for himself a hall",
+    "respalda": "lo construye"
+   },
+   {
+    "obra": "Guerber, Myths of the Norsemen",
+    "url": "https://www.gutenberg.org/cache/epub/28497/pg28497.txt",
+    "cita": "He took up his abode in the palace of Breidablik",
+    "respalda": "su salón"
+   },
+   {
+    "obra": "Edda poética (trad. Bellows), nota a Grimnismol",
+    "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+    "cita": "Breithablik (“Wide-Shining”): the house in heaven, free from everything unclean",
+    "respalda": "el significado del nombre"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "1aa8d75b2df7809b"
+ },
+ "ordena:convivencia": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "She wished to live where her father had dwelt, that is, on the mountains in Thrymheim; Njord, on the other hand, preferred to be near the sea",
+    "respalda": "dónde vivir"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "They therefore agreed to pass nine nights in Thrymheim and three in Noatun",
+    "respalda": "reparten el tiempo"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "The howl of the wolves Methought sounded ill",
+    "respalda": "lobos"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "For the scream of the sea-fowl. There wakes me, As he comes from the sea, Every morning the mew",
+    "respalda": "las gaviotas despiertan a Skade"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Then went Skade up on the mountain, and dwelt in Thrymheim",
+    "respalda": "vuelve a vivir en su lugar"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Njord took to wife Skade, a daughter of the giant Thjasse",
+    "respalda": "se casan"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "b05bc3ca270bd959"
+ },
+ "ordena:cerveza_roja": {
+  "estado": "parcial",
+  "citas": [
+   {
+    "obra": "Budge, Legends of the Gods",
+    "url": "https://www.gutenberg.org/cache/epub/9411/pg9411.txt",
+    "cita": "his Majesty (Life, Strength, and Health to him!) hath grown old",
+    "respalda": "quejas porque Ra envejece"
+   },
+   {
+    "obra": "Budge, Legends of the Gods",
+    "url": "https://www.gutenberg.org/cache/epub/9411/pg9411.txt",
+    "cita": "Let there be brought along with my Eye his ministers, and let them be led to me hither secretly",
+    "respalda": "reunión secreta"
+   },
+   {
+    "obra": "Budge, The Literature of the Ancient Egyptians",
+    "url": "https://www.gutenberg.org/cache/epub/15932/pg15932.txt",
+    "cita": "When the women slaves were bruising grain for making beer",
+    "respalda": "las mujeres hacen la cerveza"
+   },
+   {
+    "obra": "Budge, The Literature of the Ancient Egyptians",
+    "url": "https://www.gutenberg.org/cache/epub/15932/pg15932.txt",
+    "cita": "seven thousand vessels were filled with it",
+    "respalda": "miles de jarras"
+   },
+   {
+    "obra": "Budge, Legends of the Gods",
+    "url": "https://www.gutenberg.org/cache/epub/9411/pg9411.txt",
+    "cita": "I must protect men and women against her",
+    "respalda": "Ra quiere proteger"
+   },
+   {
+    "obra": "Budge, The Literature of the Ancient Egyptians",
+    "url": "https://www.gutenberg.org/cache/epub/15932/pg15932.txt",
+    "cita": "she became very merry, and, the sleepy stage of drunkenness coming on her, she forgot all about men",
+    "respalda": "bebe, se adormece, olvida"
+   }
+  ],
+  "sin_confirmar": [
+   "Que la cerveza fuera roja: las traducciones abiertas dicen que llevaba mandrágoras y sangre (la sangre está suavizada), no nombran el color."
+  ],
+  "huella": "0887c70d6902d004"
+ },
+ "ordena:escorpiones_isis": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Budge, The Literature of the Ancient Egyptians",
+    "url": "https://www.gutenberg.org/cache/epub/15932/pg15932.txt",
+    "cita": "there accompanied me Seven Scorpions",
+    "respalda": "siete escorpiones"
+   },
+   {
+    "obra": "Budge, The Literature of the Ancient Egyptians",
+    "url": "https://www.gutenberg.org/cache/epub/15932/pg15932.txt",
+    "cita": "she shut her door in my face",
+    "respalda": "le cierran la puerta"
+   },
+   {
+    "obra": "Budge, The Literature of the Ancient Egyptians",
+    "url": "https://www.gutenberg.org/cache/epub/15932/pg15932.txt",
+    "cita": "a peasant woman called Taha opened her door",
+    "respalda": "otra la recibe"
+   },
+   {
+    "obra": "Budge, The Literature of the Ancient Egyptians",
+    "url": "https://www.gutenberg.org/cache/epub/15932/pg15932.txt",
+    "cita": "they shot out their poison on the tail of Tefen",
+    "respalda": "juntan veneno"
+   },
+   {
+    "obra": "Budge, The Literature of the Ancient Egyptians",
+    "url": "https://www.gutenberg.org/cache/epub/15932/pg15932.txt",
+    "cita": "the scorpion Tefen crawled in under the door of the woman Usert",
+    "respalda": "entra bajo la puerta"
+   },
+   {
+    "obra": "Budge, Legends of the Gods",
+    "url": "https://www.gutenberg.org/cache/epub/9411/pg9411.txt",
+    "cita": "Then Isis placed her two hands on the child in order to make to live him",
+    "respalda": "Isis cura"
+   },
+   {
+    "obra": "Budge, Legends of the Gods",
+    "url": "https://www.gutenberg.org/cache/epub/9411/pg9411.txt",
+    "cita": "Then the lady Usert came, and she brought unto me her possessions",
+    "respalda": "lleva sus bienes"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "c4431ff4d31cabd6"
+ },
+ "ordena:cofre_set": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "M. A. Murray, Ancient Egyptian Legends",
+    "url": "https://www.gutenberg.org/cache/epub/74354/pg74354.txt",
+    "cita": "Set, that Wicked One, had in secret measured the body of Osiris, and the coffer was made to fit the body of the King",
+    "respalda": "medida secreta y cofre"
+   },
+   {
+    "obra": "M. A. Murray, Ancient Egyptian Legends",
+    "url": "https://www.gutenberg.org/cache/epub/74354/pg74354.txt",
+    "cita": "He who lies down in this coffer and whom it fits, to that man I will give it",
+    "respalda": "la promesa en el banquete"
+   },
+   {
+    "obra": "M. A. Murray, Ancient Egyptian Legends",
+    "url": "https://www.gutenberg.org/cache/epub/74354/pg74354.txt",
+    "cita": "One after one, the conspirators lay down in the coffer",
+    "respalda": "los invitados prueban"
+   },
+   {
+    "obra": "M. A. Murray, Ancient Egyptian Legends",
+    "url": "https://www.gutenberg.org/cache/epub/74354/pg74354.txt",
+    "cita": "At once the conspirators seized the lid and clapped it on",
+    "respalda": "cierran"
+   },
+   {
+    "obra": "M. A. Murray, Ancient Egyptian Legends",
+    "url": "https://www.gutenberg.org/cache/epub/74354/pg74354.txt",
+    "cita": "They flung it far into the water, and Hapi the Nile-god caught it",
+    "respalda": "al Nilo"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "d4b99f6fcc95c3e7"
+ },
+ "ordena:dados_thot": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "M. A. Murray, Ancient Egyptian Legends",
+    "url": "https://www.gutenberg.org/cache/epub/74354/pg74354.txt",
+    "cita": "Ra cursed Nut, and his curse was that none of her children should be born on any day of any year",
+    "respalda": "maldición"
+   },
+   {
+    "obra": "M. A. Murray, Ancient Egyptian Legends",
+    "url": "https://www.gutenberg.org/cache/epub/74354/pg74354.txt",
+    "cita": "Thoth by his wisdom opened a way of escape. He went to the Moon-god",
+    "respalda": "ayuda y desafío"
+   },
+   {
+    "obra": "M. A. Murray, Ancient Egyptian Legends",
+    "url": "https://www.gutenberg.org/cache/epub/74354/pg74354.txt",
+    "cita": "challenged him to a game of dice",
+    "respalda": "dados"
+   },
+   {
+    "obra": "M. A. Murray, Ancient Egyptian Legends",
+    "url": "https://www.gutenberg.org/cache/epub/74354/pg74354.txt",
+    "cita": "Game after game they played and always the luck was with Thoth",
+    "respalda": "gana"
+   },
+   {
+    "obra": "M. A. Murray, Ancient Egyptian Legends",
+    "url": "https://www.gutenberg.org/cache/epub/74354/pg74354.txt",
+    "cita": "by his power and might he formed it into five days",
+    "respalda": "cinco días"
+   },
+   {
+    "obra": "M. A. Murray, Ancient Egyptian Legends",
+    "url": "https://www.gutenberg.org/cache/epub/74354/pg74354.txt",
+    "cita": "Osiris on the first day, Horus on the second, Set on the third, Isis on the fourth, and Nephthys on the fifth",
+    "respalda": "nacimientos"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "3e4faaae6c63b9a4"
+ },
+ "ordena:libro_thot": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "M. A. Murray, Ancient Egyptian Legends",
+    "url": "https://www.gutenberg.org/cache/epub/74354/pg74354.txt",
+    "cita": "If thou wouldest read writings that are worth the reading I can tell thee where the Book of Thoth lies hidden",
+    "respalda": "sacerdote y libro"
+   },
+   {
+    "obra": "M. A. Murray, Ancient Egyptian Legends",
+    "url": "https://www.gutenberg.org/cache/epub/74354/pg74354.txt",
+    "cita": "Go not on this journey, for trouble and grief await thee",
+    "respalda": "el ruego"
+   },
+   {
+    "obra": "M. A. Murray, Ancient Egyptian Legends",
+    "url": "https://www.gutenberg.org/cache/epub/74354/pg74354.txt",
+    "cita": "Nefer-ka-ptah saw that the snake was immortal and could not be slain, but must be overcome by subtle means",
+    "respalda": "vence a la serpiente"
+   },
+   {
+    "obra": "M. A. Murray, Ancient Egyptian Legends",
+    "url": "https://www.gutenberg.org/cache/epub/74354/pg74354.txt",
+    "cita": "He opened the Book and read a page",
+    "respalda": "abre las cajas y lee"
+   },
+   {
+    "obra": "M. A. Murray, Ancient Egyptian Legends",
+    "url": "https://www.gutenberg.org/cache/epub/74354/pg74354.txt",
+    "cita": "Thoth had discovered the loss of his Book",
+    "respalda": "Thot se queja ante Ra"
+   },
+   {
+    "obra": "M. A. Murray, Ancient Egyptian Legends",
+    "url": "https://www.gutenberg.org/cache/epub/74354/pg74354.txt",
+    "cita": "the Book of Thoth should be buried with him",
+    "respalda": "el libro en su tumba"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "ccbbfa5708497d9a"
+ },
+ "ordena:principe_destino": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Petrie, Egyptian Tales, segunda serie",
+    "url": "https://www.gutenberg.org/cache/epub/7413/pg7413.txt",
+    "cita": "His death is to be by the crocodile, or by the serpent, or by the dog",
+    "respalda": "tres peligros"
+   },
+   {
+    "obra": "Petrie, Egyptian Tales, segunda serie",
+    "url": "https://www.gutenberg.org/cache/epub/7413/pg7413.txt",
+    "cita": "Then came the Hathors to decree for him a destiny",
+    "respalda": "las Hathors"
+   },
+   {
+    "obra": "Petrie, Egyptian Tales, segunda serie",
+    "url": "https://www.gutenberg.org/cache/epub/7413/pg7413.txt",
+    "cita": "caused a house to be built upon the desert",
+    "respalda": "encierro"
+   },
+   {
+    "obra": "Petrie, Egyptian Tales, segunda serie",
+    "url": "https://www.gutenberg.org/cache/epub/7413/pg7413.txt",
+    "cita": "he went up upon the roof, and he saw a dog",
+    "respalda": "ve un perro"
+   },
+   {
+    "obra": "Petrie, Egyptian Tales, segunda serie",
+    "url": "https://www.gutenberg.org/cache/epub/7413/pg7413.txt",
+    "cita": "He who reaches the window of my daughter, she shall be to him for a wife",
+    "respalda": "trepa a la ventana"
+   },
+   {
+    "obra": "Petrie, Egyptian Tales, segunda serie",
+    "url": "https://www.gutenberg.org/cache/epub/7413/pg7413.txt",
+    "cita": "and also his dog to follow him",
+    "respalda": "se va con su perro"
+   },
+   {
+    "obra": "Petrie, Egyptian Tales, segunda serie",
+    "url": "https://www.gutenberg.org/cache/epub/7413/pg7413.txt",
+    "cita": "Then came out a serpent from his hole, to bite the youth; behold his wife was sitting by him",
+    "respalda": "aparece la serpiente"
+   },
+   {
+    "obra": "Petrie, Egyptian Tales, segunda serie",
+    "url": "https://www.gutenberg.org/cache/epub/7413/pg7413.txt",
+    "cita": "Then his wife made it to perish with the blows of her dagger",
+    "respalda": "la esposa lo salva"
+   },
+   {
+    "obra": "Petrie, Egyptian Tales, segunda serie",
+    "url": "https://www.gutenberg.org/cache/epub/7413/pg7413.txt",
+    "cita": "Then came out the crocodile, and took him",
+    "respalda": "después el cocodrilo"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "d543e042cfd2f386"
+ }
+}
