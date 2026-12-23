@@ -43,7 +43,7 @@ El juego pasa de noche, entre templos con fuego adentro. Entonces la interfaz es
 
 - **La carta plana** es la ilustración detrás de un marco de metal con relieve. Los marcos están en `imagenes/pantallas/marco-<mitologia>-<bronce|plata|oro>.webp` y son fotos del marco en 3D, así la carta plana y la que gira se ven iguales. Una mitología nueva necesita su marco en 3D (`imagenes/carta3d/comun/`) y sus tres fotos. Griega, nórdica, romana y egipcia ya los tienen.
 - En la Colección, el metal dice cuánto se avanzó: bronce, plata, oro o arcoíris (`metalDe()` y `cartaPlana()` en `app.js`). En Espejo solo distingue los dos mundos: oro para Grecia, plata para el otro.
-- **El dorso** muestra el lugar del personaje de noche y sin nadie (`imagenes/carta3d/<id>-fondo.webp`), oscuro en el centro para leer. Los seis atributos forman una figura de seis puntas (`figuraAtributos()` en `app.js`), distinta en cada personaje, con el número al lado de cada punta. El mismo lugar, desenfocado, llena la pantalla detrás.
+- **El dorso**, solo con la historia completa, muestra el lugar del personaje de noche y sin nadie (`imagenes/carta3d/<id>-fondo.webp`), oscuro en el centro para leer. Los seis atributos forman una figura de seis puntas (`figuraAtributos()` en `app.js`), distinta en cada personaje, con el número al lado de cada punta. El mismo lugar, desenfocado, llena la pantalla detrás. Sin completar es violeta liso, para no adelantar el premio.
 - **Las miniaturas** (`imagenes/mini/<id>.jpg`) miden 396 × 528. Las de 180 × 240 se ven borrosas en la grilla.
 - Al abrir una carta en la Colección, `modulos/carta3d/vitrina.js` la muestra en 3D y se gira con el dedo. Sin 3D queda la carta plana, que se da vuelta igual.
 
