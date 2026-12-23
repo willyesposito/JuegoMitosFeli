@@ -23,21 +23,41 @@ async function malla(ruta) {
   for (let j = 0; j < 4; j++) suma(p, j, 4, n); for (let j = 0; j < 2; j++) suma(u, j, 2, n); for (let j = 0; j < 4; j++, d += n) for (let i = 0; i < n; i++) q[i * 4 + j] = b[d + i]; suma(lo, 0, 1, k); if (n > 65535) { const hi = new Uint16Array(k); suma(hi, 0, 1, k); x = Uint32Array.from(lo, (v, i) => v | hi[i] << 16); }
   const g = new T.BufferGeometry, A = T.BufferAttribute; g.setAttribute('aP', new A(p, 4, true)); g.setAttribute('uv', new A(u, 2, true)); g.setAttribute('normal', new A(q, 4, true)); g.setIndex(new A(x, 1)); return g;
 }
+// dibujos que se repiten sin costura (`piedra.py`)
+export async function traeDibujos(...ids) { const L = await Promise.all(ids.map(x => imagen(`lugares/${x}.webp`))); L.forEach(t => { t.wrapS = t.wrapT = T.RepeatWrapping; }); return L; }
 async function trio(id) { const [g, noche, luz] = await Promise.all([malla(id + '.bin'), imagen(id + '-noche.webp'), imagen(id + '-luz.webp')]); return { g, noche, luz }; }
 export const traeIsla = id => trio('islas/' + id), traeLugar = id => trio('lugares/' + id);
 
 const BLANCO = new T.Vector3(1, 1, 1);
-const VERT = `attribute vec4 aP;varying vec2 vU;varying vec3 vW,vN;varying float vM,vY;void main(){vU=uv;vM=step(.00001,aP.w);vec3 p=aP.xyz*MAX;vY=p.y;vN=mat3(modelMatrix)*normal;vec4 w=modelMatrix*vec4(p,1.);vW=w.xyz;gl_Position=projectionMatrix*viewMatrix*w;}`;
+const VERT = `attribute vec4 aP;varying vec2 vU;varying vec3 vW,vN;varying float vM,vY;void main(){vU=uv;vM=step(.00001,aP.w);vec3 p=aP.xyz*MAX;vY=p.y;vN=mat3(modelMatrix)*normal;vec4 w=modelMatrix*vec4(p,1.);
+#ifdef USE_INSTANCING
+w=modelMatrix*instanceMatrix*vec4(p,1.);
+#endif
+vW=w.xyz;gl_Position=projectionMatrix*viewMatrix*w;}`;
 const FRAG = RUIDO + AMBIENTE + /* glsl */`
 varying vec2 vU;varying vec3 vW,vN;varying float vM,vY;uniform sampler2D tNoche,tLuz;uniform float uK,uFx,uGris;uniform vec3 uTinte;
+#ifdef PUNTO
+uniform vec3 uLp,uLc;
+#endif
 void main(){
   vec3 c=texture2D(tNoche,vU).rgb,l=texture2D(tLuz,vU).rgb;c*=c*4.;l*=l*4.*LUZ*uTinte;
   vec3 x=c*NOCHE+l*uK*1.3;
+#ifdef PUNTO
+  // una luz que camina: la que llevan quienes viajan
+  vec3 lp=uLp-vW;x+=mix(c,vec3(dot(c,vec3(.30,.59,.11))),.55)*uLc*PUNTO/(.40+dot(lp,lp)*1.25);
+#endif
   if(vM>.5){vec3 m=metalico(normalize(vN),normalize(cameraPosition-vW),c,1.)*.62;c=mix(m,.85+.75*(1.-exp(-(m-.85)*.9)),step(vec3(.85),m))+l*uK*1.6;}
   else c=pow(x,vec3(.74))*1.02;
 #ifdef ISLA
   // la bruma de abajo se come la raíz de la isla
   c=mix(c,vec3(.17,.12,.30),smoothstep(-.45,-1.75,vY)*.66);
+#endif
+#ifdef ABISMO
+  c=mix(c,vec3(.010,.105,.130),smoothstep(-.12,-.80,vW.y)*.92);c=mix(c,vec3(.016,.14,.155),1.-exp(-max(0.,length(cameraPosition-vW)-17.)*.030));
+#endif
+#ifdef MAR
+  // lo que toca el mar se moja, se tiñe de agua y desaparece abajo; a lo lejos, la bruma del atardecer
+  c*=mix(.55,1.,smoothstep(.0,.09,vW.y));c=mix(c,vec3(.85,.42,.26),(1.-exp(-max(0.,length(cameraPosition-vW)-12.)*.020))*.42);c=mix(c,vec3(.02,.13,.16),smoothstep(.03,-.20,vW.y)*.9);if(vW.y<-.34)discard;
 #endif
 #ifdef FIN
   // el piso se pierde en la sombra antes de su borde, para el lado de quien mira
@@ -46,11 +66,22 @@ void main(){
   c=mix(c,vec3(dot(c,vec3(.30,.59,.11)))*vec3(1.85,1.88,2.15)+.022,uGris);
   gl_FragColor=vec4(c*uFx,1.);}`;
 // los mismos nombres de `uniforms` que materialPiedra: uK (la luz propia), uFx (fundido) y uGris; uTinte le cambia el color a la luz propia
-function arma({ g, noche, luz }, u, defines) {
-  const m = new T.Mesh(g, new T.ShaderMaterial({ defines, vertexShader: VERT, fragmentShader: FRAG, uniforms: { uT: G.uT, uN: G.uN, uLuz: G.uLuz, uLuzDir: G.uLuzDir, uLuzK: G.uLuzK, tNoche: { value: noche }, tLuz: { value: luz }, uTinte: { value: BLANCO }, ...u } }));
-  m.frustumCulled = false; return m;
+const pinta = ({ noche, luz }, u, defines) => new T.ShaderMaterial({ defines, vertexShader: VERT, fragmentShader: FRAG, uniforms: { uT: G.uT, uN: G.uN, uLuz: G.uLuz, uLuzDir: G.uLuzDir, uLuzK: G.uLuzK, tNoche: { value: noche }, tLuz: { value: luz }, uTinte: { value: BLANCO }, uGris: { value: 0 }, ...u } });
+function arma(l, u, defines) { const m = new T.Mesh(l.g, pinta(l, u, defines)); m.frustumCulled = false; return m; }
+const opciones = ({ max = 5, noche = 1.7, luz = 1, fin = 0, punto = 0, abismo = 0, mar = 0 } = {}) => ({ MAX: max.toFixed(1), NOCHE: noche.toFixed(2), LUZ: luz.toFixed(2), ...(fin && { FIN: fin.toFixed(2) }), ...(punto && { PUNTO: punto.toFixed(2) }), ...(abismo && { ABISMO: 1 }), ...(mar && { MAR: 1 }) });
+export const mallaIsla = (l, u) => arma(l, u, { ISLA: 1, MAX: '3.2', NOCHE: '1.', LUZ: '1.' }), mallaLugar = (l, u, o) => arma(l, u, opciones(o));
+
+/* Un juego de piezas sueltas (`piezas.py`): vienen en fila, una cada `cada` sobre x, y acá
+   se separan. `una(k)` da la pieza k y `muchas(k, lugares)` la repite, de un solo trazo. */
+export function juego(l, u, o) {
+  const { max, cada: PASO = 8 } = o, P = l.g.attributes.aP.array, X = l.g.index.array, L = [], mat = pinta(l, u, opciones(o)), eje = new T.Object3D;
+  for (let i = 0; i < X.length; i += 3) { const k = Math.round(P[X[i] * 4] / 32767 * max / PASO); (L[k] ??= []).push(X[i], X[i + 1], X[i + 2]); }
+  const G_ = L.map(x => { const h = new T.BufferGeometry; for (const a in l.g.attributes) h.setAttribute(a, l.g.attributes[a]); h.setIndex(new T.BufferAttribute(X.constructor.from(x), 1)); h.userData.fija = true; return h; });
+  return {
+    mat, una(k, corre = 0) { const m = new T.Mesh(G_[k], mat), g = new T.Group; m.frustumCulled = false; m.position.x = -k * PASO - corre; g.add(m); return g; },
+    muchas(k, lugares) { const m = new T.InstancedMesh(G_[k], mat, lugares.length); m.frustumCulled = false; lugares.forEach(([x, y, z], i) => { eje.position.set(x - k * PASO, y, z); eje.updateMatrix(); m.setMatrixAt(i, eje.matrix); }); return m; },
+  };
 }
-export const mallaIsla = (l, u) => arma(l, { uGris: { value: 0 }, ...u }, { ISLA: 1, MAX: '3.2', NOCHE: '1.', LUZ: '1.' }), mallaLugar = (l, u, { max = 5, noche = 1.7, luz = 1, fin = 0 } = {}) => arma(l, { uGris: { value: 0 }, ...u }, { MAX: max.toFixed(1), NOCHE: noche.toFixed(2), LUZ: luz.toFixed(2), ...(fin && { FIN: fin.toFixed(2) }) });
 
 /* Una escena arranca con su lugar simple, armado por el juego, y lo cambia por el
    preparado cuando llega. `paso` dice cuánto se ve la sala: si el simple ya estaba

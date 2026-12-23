@@ -15,6 +15,8 @@ Se corre desde una carpeta de trabajo vacía, fuera del repo, con el juego servi
 
 `luna.py` dibuja la luna.
 
+Los lugares de La Encrucijada salen igual, con `node saca-cruces.js` en vez de `saca.js`: `TAM=1024 python isla.py cruce-<id> hornear 20` y `python empaca.py --lugar cruce-<id>`. Los usa `encrucijada.js`.
+
 ## Los lugares de las pantallas
 
 `lugar.py` los modela enteros, sin partir de las piezas del juego. Están pensados para verse desde adentro: lo que ninguna cámara del juego alcanza a ver no se calcula, y lo que está cerca recibe más detalle.
@@ -23,6 +25,8 @@ Se corre desde una carpeta de trabajo vacía, fuera del repo, con el juego servi
 |---|---|---|
 | `templo` | El Oráculo | `oraculo.js` |
 | `sala` | La Balanza de Maat (antes, `node signos.js`) | `balanza.js` |
+| `camara` | Las Reliquias | `reliquias.js` |
+| `trono` | El final del Viaje al Mictlán | `mictlan.js` |
 
 1. `TAM=960 python lugar.py <nombre> ver 8`: imagen rápida.
 2. `MIDE=1 python lugar.py <nombre> hornear 1`: solo dice cuánto de la textura se aprovecha y cuántos puntos tiene, sin calcular.
@@ -31,8 +35,19 @@ Se corre desde una carpeta de trabajo vacía, fuera del repo, con el juego servi
 
 Si se mueve la cámara de una de esas pantallas, hay que revisar los puntos de vista (`ojos`) de `lugar.py` y volver a calcular, porque puede aparecer algo que antes no se veía.
 
+## Las piezas sueltas
+
+`piezas.py` hace lo que el juego repite o mueve: `mictlan` (losas, estela, peñasco, laderas y puerta) y `puente` (la ciudad de Lanka, la costa y los escollos). Van todas en fila, separadas por la misma distancia, y el juego las separa con `juego()` de `islas-listas.js`. Los dibujos tallados son inventados y no dicen nada.
+
+- `SOLO=0,1 VER=2 AN=13 python piezas.py puente ver 6`: imagen rápida de esas piezas, dos por fila.
+- `TAM=2560 python piezas.py mictlan hornear 16` y `TAM=3072 python piezas.py puente hornear 12`, y después `empaca.py --lugar`. `mictlan` tarda unos veinte minutos.
+
+## Los dibujos que se repiten
+
+`python piedra.py` dibuja en segundos, sin Blender, la piedra del Puente de Rama (`piedra-*.webp`) y el empedrado y el pasto de La Encrucijada (`suelo-*.webp`). Se repiten sin que se note la unión.
+
 ## Qué hay en cada archivo
 
-`taller.py` tiene lo común: materiales, formas, luces, el desplegado y el cálculo. `isla.py` y `lugar.py` lo usan.
+`taller.py` tiene lo común: materiales, formas, luces, el desplegado y el cálculo. `formas.py` suma las piezas con las que se arman los lugares: cajas, columnas, piedra gastada, tallas, braseros. `isla.py` usa el primero; `lugar.py` y `piezas.py`, los dos.
 
 Necesita Python con `bpy` (Blender 5), `numpy` y `Pillow`, y Node con `playwright`. Todo archivo nuevo de `imagenes/islas/` o `imagenes/lugares/` va también en la lista de `sw.js`.

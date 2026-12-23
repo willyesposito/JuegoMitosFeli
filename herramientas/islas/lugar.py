@@ -1,60 +1,6 @@
 # Modela un lugar visto desde adentro (el templo del Oráculo...) y le calcula sombras, luz y texturas. Ver README.md
 # Mismas medidas y ejes que la escena del juego: x a la derecha, y arriba, z hacia quien mira.
-from taller import *
-
-MARMOL = (.74, .70, .68); BRONCE = (1, .70, .30); VIOLETA = (1.0, .55, 1.7); BRASA = (1.7, .55, .14)
-g2b = lambda P: np.array([a_b(*p) for p in P])
-def pone(nombre, V, F, clase, c, e=0, suave=40, bisel=0, **attr):
-    o = malla(nombre, g2b(V), F, material(clase, c), suave, **attr); o['e'] = e
-    bm = bmesh.new(); bm.from_mesh(o.data); bmesh.ops.remove_doubles(bm, verts=bm.verts, dist=1e-5); bmesh.ops.recalc_face_normals(bm, faces=bm.faces); bm.to_mesh(o.data); bm.free()
-    if bisel: modif(o, 'BEVEL', width=bisel, segments=2, limit_method='ANGLE', angle_limit=.8); o.data.shade_smooth(); o.data.set_sharp_from_angle(angle=.7)
-    return o
-def caja(w, h, d, p, clase='marmol', c=MARMOL, bisel=.008, e=0):
-    x, y, z = p; V = [(x + a * w / 2, y + b * h / 2, z + k * d / 2) for a in (-1, 1) for b in (-1, 1) for k in (-1, 1)]
-    return pone('caja', V, [(0, 1, 3, 2), (4, 6, 7, 5), (0, 4, 5, 1), (2, 3, 7, 6), (0, 2, 6, 4), (1, 5, 7, 3)], clase, c, e, 40, min(bisel, min(w, h, d) * .3))
-# perfil girado: [(radio, alto)…]; `onda(ángulo, i)` cambia el radio
-def torno(P, p=(0, 0, 0), lados=48, clase='marmol', c=MARMOL, onda=None, e=0, suave=35, tapas=True):
-    V = []; F = []; n = len(P)
-    for i, (r, y) in enumerate(P):
-        for j in range(lados): a = j / lados * math.tau; k = r * (onda(a, i) if onda else 1); V.append((p[0] + math.cos(a) * k, p[1] + y, p[2] + math.sin(a) * k))
-    for i in range(n - 1): F += [(i * lados + j, i * lados + (j + 1) % lados, (i + 1) * lados + (j + 1) % lados, (i + 1) * lados + j) for j in range(lados)]
-    if tapas: F += [tuple(range(lados)), tuple((n - 1) * lados + j for j in range(lados))]
-    return pone('torno', V, F, clase, c, e, suave)
-def tubo(P, r, c=BRONCE, clase='metal', lados=10):      # `r`: un número o uno por punto
-    P = [Vector(p) for p in P]; V = []; F = []; r = r if isinstance(r, list) else [r] * len(P)
-    for i, p in enumerate(P):
-        t = (P[min(i + 1, len(P) - 1)] - P[max(i - 1, 0)]).normalized(); u = t.cross(Vector((.31, .2, .93))).normalized(); w = t.cross(u)
-        V += [p + (u * math.cos(j / lados * math.tau) + w * math.sin(j / lados * math.tau)) * r[i] for j in range(lados)]
-    for i in range(len(P) - 1): F += [(i * lados + j, i * lados + (j + 1) % lados, (i + 1) * lados + (j + 1) % lados, (i + 1) * lados + j) for j in range(lados)]
-    F += [tuple(range(lados)), tuple((len(P) - 1) * lados + j for j in range(lados))]; return pone('tubo', V, F, clase, c, 0, 60)
-# columna dórica: 20 estrías de canto vivo, fuste que se afina con una panza apenas marcada, collarino, equino y ábaco
-def dorica(x, z, h, r, c=MARMOL):
-    n, L = 20, 100; onda = lambda a, i: 1 - .085 * math.sin((a * n / math.tau) % 1 * math.pi); F = []
-    for i in range(11): t = i / 10; F.append((r * (1 - .20 * t + .035 * math.sin(t * math.pi)), t * (h - r * .95)))
-    o = torno(F, (x, 0, z), L, 'marmol', c, onda, suave=24); me = o.data; q = np.empty(len(me.polygons) * 3, np.float32); me.polygons.foreach_get('center', q); q = q.reshape(-1, 3) - np.array([x, -z, 0]); q[:, 2] = 0; q /= np.maximum(np.linalg.norm(q, axis=1), 1e-6)[:, None]; me.attributes.new('guia', 'FLOAT_VECTOR', 'FACE').data.foreach_set('vector', q.astype(np.float32).ravel())
-    y = h - r * .95; k = .80 * r; torno([(k * .985, 0), (k, .02 * r), (k, .10 * r), (k * .97, .115 * r), (k * 1.0, .13 * r), (k * 1.03, .15 * r), (k * 1.03, .19 * r), (k * 1.10, .22 * r), (k * 1.34, .42 * r), (k * 1.50, .56 * r), (k * 1.52, .62 * r), (k * 1.44, .66 * r)], (x, y, z), 56, 'marmol', c)
-    caja(r * 2.7, r * .32, r * 2.7, (x, h - r * .95 + .66 * r + r * .16, z), c=c)
-
-def brasero(x, z, h=1.02):      # pebetero de bronce sobre tres patas
-    for i in range(3):
-        a = i / 3 * math.tau + .52; X, Z = math.cos(a), math.sin(a); tubo([(x + X * (.15 - .10 * math.sin(t * math.pi) - .03 * t), t * h * .93, z + Z * (.15 - .10 * math.sin(t * math.pi) - .03 * t)) for t in [j / 12 for j in range(13)]], [.013 + .006 * abs(1 - 2 * j / 12) ** 3 for j in range(13)]); torno([(.0, 0), (.030, .0), (.034, .014), (.020, .034), (.0, .038)], (x + X * .152, 0, z + Z * .152), 14, 'metal', BRONCE)
-    torno([(.055, -.012), (.064, 0), (.055, .012)], (x, h * .45, z), 28, 'metal', BRONCE)
-    torno([(.02, 0), (.085, .012), (.140, .055), (.165, .105), (.182, .112), (.182, .126), (.160, .128), (.150, .112), (.0, .104)], (x, h * .90, z), 40, 'metal', BRONCE)
-    brasas(x, h * .90 + .108, z, .140, 26)
-def brasas(x, y, z, R, n):       # carbones encendidos
-    for i in range(n):
-        a = i * 2.39996; r = R * math.sqrt((i + .3) / n) * .92; t = R * (.13 + .08 * rnd.random()); V = [(x + math.cos(a) * r + (rnd.random() - .5) * t * .4 + u * t, y + v * t * .8 + (1 - r / R) * R * .14, z + math.sin(a) * r + w * t) for u in (-1, 1) for v in (-1, 1) for w in (-1, 1)]; k = (.6, .8, 1.0, 1.25)[int(rnd.random() * 4)]
-        pone('brasa', V, [(0, 1, 3, 2), (4, 6, 7, 5), (0, 4, 5, 1), (2, 3, 7, 6), (0, 2, 6, 4), (1, 5, 7, 3)], 'luz' if i % 4 else 'piedra', tuple(q * k for q in BRASA) if i % 4 else (.10, .05, .04), 1.2 if i % 4 else 0)
-def tapiz(x, z, y0, y1, w, s, c):  # paño colgado contra la pared; `s`: para qué lado mira
-    n, m = 40, 44; V = []; F = []; U = []; W = []
-    for j in range(m + 1):
-        v = j / m; cae = 1 - v
-        for i in range(n + 1): u = i / n * 2 - 1; f = (.016 + .020 * cae) * math.sin(u * 8.5 + .6 * math.sin(v * 3) + z * 5) + .010 * math.sin(u * 19 + 1.7); V.append((x + s * (.035 + f * (.35 + .65 * cae)), y0 + (y1 - y0) * v - .018 * (1 - u * u) * (1 if j == m else 0), z + u * w / 2 * (1 - .05 * math.sin(v * math.pi)))); U.append(u); W.append(v * 5.2)
-    for j in range(m): F += [(j * (n + 1) + i, j * (n + 1) + i + 1, (j + 1) * (n + 1) + i + 1, (j + 1) * (n + 1) + i) for i in range(n)]
-    o = malla('tapiz', g2b(V), F, material('tela', c), 80, u=U, v=W); o['e'] = 0
-    if (np.array(o.data.polygons[0].normal)[0] * s) < 0: o.data.flip_normals()
-    tubo([(x + s * .045, y1 + .012, z - w * .60), (x + s * .045, y1 + .012, z + w * .60)], .013)
-    for q in (-1, 1): torno([(0, -.026), (.020, -.016), (.027, 0), (.020, .016), (0, .026)], (x + s * .045, y1 + .012, z + q * w * .61), 16, 'metal', BRONCE)
+from formas import *
 
 FUEGOS = []; SIEMPRE = []; LUNA = (-.34, .85, .40); OJOS = [(0, 1.17, 4.15)]; MAX = 5; PULIDO = True; ANCHO = (.72, .33); CIELO = (.17, .13, .34); FUERZA = (2.7, .42, 24)      # luna, cielo y fuegos
 def CAMPO(P):                    # lo que puede entrar en la pantalla, de la más ancha a la más angosta
@@ -263,7 +209,7 @@ def camara():
     # el techo no se ve: deja pasar la luna por un óculo justo encima del pedestal
     bm = bmesh.new(); n = 40; a = [bm.verts.new(a_b(math.cos(i / n * math.tau) * 1.5 - .6, 9.4, math.sin(i / n * math.tau) * 1.5 + 1.3)) for i in range(n)]; b = [bm.verts.new(a_b(math.cos(i / n * math.tau) * 40, 9.4, math.sin(i / n * math.tau) * 40)) for i in range(n)]; [bm.faces.new((a[i], a[(i + 1) % n], b[(i + 1) % n], b[i])) for i in range(n)]; me = bpy.data.meshes.new('techo'); bm.to_mesh(me); bm.free(); me.materials.append(material('piedra', (.2, .18, .25))); S.collection.objects.link(bpy.data.objects.new('techo', me))
     # el pedestal
-    M = (.62, .58, .64); torno([(1.40, 0), (1.40, .03), (1.36, .05), (1.32, .13), (1.34, .15), (1.34, .16), (1.20, .165), (1.20, .19), (1.16, .27), (1.18, .29), (1.18, .30), (0, .30)], (0, 0, 0), 96, 'marmolG', M)
+    M = (.36, .32, .40); torno([(1.40, 0), (1.40, .03), (1.36, .05), (1.32, .13), (1.34, .15), (1.34, .16), (1.20, .165), (1.20, .19), (1.16, .27), (1.18, .29), (1.18, .30), (0, .30)], (0, 0, 0), 96, 'marmolG', M)
     torno([(.745, .30), (.74, .36), (.69, .60), (.665, .90), (.67, 1.08), (.68, 1.14)], (0, 0, 0), 192, 'marmol', M, lambda a, i: 1 - .035 * abs(math.sin(a * 24)) if 0 < i < 5 else 1, suave=30)
     torno([(.70, 1.12), (.76, 1.15), (.92, 1.24), (.985, 1.27), (1.0, 1.28), (1.0, 1.36), (.985, 1.37), (.80, 1.372), (0, 1.372)], (0, 0, 0), 96, 'marmolG', M); torno([(.80, 1.370), (.80, 1.380), (.785, 1.384), (0, 1.384)], (0, 0, 0), 64, 'piedra', (.30, .07, .17))
     for y, R, g in ((.34, .77, .045), (1.12, .70, .035), (1.32, 1.0, .028), (1.378, .80, .012)): aroH(y, R, g)
@@ -289,6 +235,99 @@ def greca(x, s, y, h, z1, z0):      # meandro en relieve
         for a, b, c_, d in D_: caja(.035, (d - b) * u, (c_ - a) * u, (x, y + (b + d) / 2 * u, q - (a + c_) / 2 * u), bisel=.004, c=(.62, .55, .60))
         q -= 7 * u
 
+# ---------- El Viaje al Mictlán: el trono de Mictlantecuhtli, al final de la calzada ----------
+def bolaF(p, s, clase, c, n=40, e=0):           # bola estirada
+    o = torno([(max(0, math.sin(i / 16 * math.pi)), -math.cos(i / 16 * math.pi)) for i in range(17)], (0, 0, 0), n, clase, c, e=e, suave=80, tapas=False); o.data.transform(Matrix.Translation(Vector(a_b(*p))) @ Matrix.Diagonal((s[0], s[2], s[1], 1))); return o
+def gira(o, p, r):                               # la acuesta de cara a quien mira y la lleva a su lugar; `r`: cuánto gira sobre sí
+    o.data.transform(Matrix.Translation(Vector(a_b(*p))) @ Matrix.Rotation(r, 4, 'Y') @ Matrix.Rotation(math.pi / 2, 4, 'X')); return o
+def disco(p, R, c, clase='tallada', g=.05): return gira(torno([(0, 0), (R, 0), (R, g * .6), (R * .9, g), (R * .6, g), (R * .52, g * .55), (0, g * .55)], (0, 0, 0), 36, clase, c, suave=30), p, 0)
+def pluma(x, y, z, a, l, w, c, comba=.12, punta=.35):    # pluma larga: hoja con nervio, combada hacia atrás
+    n = 16; V = []; F = []; dx, dy = math.sin(a), math.cos(a)
+    for i in range(n + 1):
+        t = i / n; an = w * (.55 + .45 * math.sin(min(1, t * 1.5) * math.pi / 2)) * (1 if t < 1 - punta else math.sqrt(max(0, 1 - ((t - 1 + punta) / punta) ** 2)) + .02); zz = z - comba * t * t
+        for k in (-1, -.5, 0, .5, 1): q = k * an / 2; V.append((x + dx * l * t + dy * q, y + dy * l * t - dx * q, zz + .035 * (1 - k * k) + .012 * math.sin(t * 40 + k * 3) * abs(k)))
+    for i in range(n): F += [(i * 5 + k, i * 5 + k + 1, i * 5 + k + 6, i * 5 + k + 5) for k in range(4)]
+    o = malla('pluma', g2b(V), F, material('madera', c), 60); o['e'] = 0
+    if o.data.polygons[2].normal[1] > 0: o.data.flip_normals()
+    tubo([(x + dx * l * t, y + dy * l * t, z - comba * t * t + .042) for t in (0, .3, .6, .93)], [.014, .011, .008, .004], tuple(min(1, k * 1.5 + .12) for k in c), 'barro', 6)
+def trono():
+    global OJOS, FUEGOS, LUNA, ANCHO, CIELO, MAX, FUERZA, PULIDO
+    OJOS = [(math.sin(w * 2.4) * 1.1 + s, 2.6 + .5 * w, 13 - (1 - w) * .001 + (.8 + (1 - w) * 8.6)) for w in (0, .35, .7, 1) for s in (-.3, .3)]; LUNA = (-.50, .72, .48); ANCHO = (.62, .36); CIELO = (.10, .22, .28); MAX = 13; FUERZA = (3.0, .55, 95); PULIDO = False
+    tallas(); P = (.36, .43, .45); O = (.27, .33, .35); R = (.60, .13, .07); HU = (.90, .82, .66)
+    for i in range(6):                           # basamento de tableros
+        w, d, z, y = 7.4 - i * .9, 4.6 - i * .55, -.2 * i, .34 * (i + 1); gastada(w, .34, d, (0, y, z), 60 + i, c=P if i % 2 else O, fuerza=.02, bisel=.025, nivel=5, caras=2600)
+        gastada(w + .10, .07, d + .10, (0, y, z), 160 + i, c=P, fuerza=.012, bisel=.02, nivel=5, caras=1600); n = int((w / 2 - 1.35) / .52)
+        for s in (-1, 1):
+            for k in range(n): x = s * (1.42 + k * .52); caja(.40, .15, .04, (x, y - .18, z + d / 2 + .01), 'tallada', O if i % 2 else P, .012); [caja(a, .06, .03, (x + b, y - .18, z + d / 2 + .035), 'tallada', c, .008) for a, b, c in ((.10, 0, R if (i + k) % 2 else TURQ), (.05, -.13, TURQ), (.05, .13, TURQ))]
+    n = 12                                          # escalinata y alfardas
+    for i in range(n): y = 2.04 * (i + 1) / n; z = 3.25 - i * .27; gastada(1.72, .24, .36, (0, y, z - .18), 80 + i, c=P if i % 2 else (.40, .47, .48), fuerza=.018, bisel=.02, nivel=4, caras=700)
+    for s in (-1, 1):
+        V = [(s * x, y, z) for x in (.88, 1.24) for y, z in ((0, 3.55), (0, 0), (2.16, 0), (2.16, .30), (.22, 3.38))]; o = pone('alfarda', V, [(0, 1, 2, 3, 4), (5, 9, 8, 7, 6), (0, 5, 6, 1), (2, 7, 8, 3), (3, 8, 9, 4), (4, 9, 5, 0), (1, 6, 7, 2)], 'tallada', O, bisel=.02)
+        for k in range(6): t = (k + .5) / 6; caja(.20, .20, .03, (0, 0, 0), 'tallada', TURQ if k % 2 else R, .01).data.transform(Matrix.Translation(Vector(a_b(s * 1.06, .22 + 1.94 * t + .02, 3.38 - 3.08 * t))) @ Matrix.Rotation(-math.pi / 2 + math.atan2(1.94, 3.08), 4, 'X'))
+        gastada(.62, .44, .62, (s * 1.06, .44, 3.62), 95 + s, c=O, fuerza=.03); disco((s * 1.06, .22, 3.93), .17, TURQ)
+    y, z = 2.04, -1.2
+    # el respaldo, con su greca, y el asiento
+    gastada(2.5, 3.3, .55, (0, y + 3.3, z - .75), 71, c=P, fuerza=.03, bisel=.06, nivel=5, caras=2600); gastada(2.86, .24, .70, (0, y + 3.42, z - .75), 74, c=O, fuerza=.02, bisel=.03, nivel=5, caras=1200)
+    for s in (-1, 1):
+        for k in range(5): greca_(s * 1.08, y + 1.30 + k * .42, z - .465, .044, TURQ if k % 2 == 0 else R, s)
+    for i in range(-4, 5): disco((i * .29, y + 3.30, z - .395), .085, HU if i % 2 else BRONCE, 'barro' if i % 2 else 'metal')
+    gastada(2.2, .85, 1.5, (0, y + .85, z), 72, c=O, fuerza=.03, bisel=.05, caras=1400); gastada(.0001 + 2.5, .10, 1.7, (0, y + .10, z), 75, c=P, fuerza=.02)
+    for s in (-1, 1):
+        gastada(.42, 1.35, 1.6, (s * 1.22, y + 1.35, z), 73 + s, c=P, fuerza=.025, bisel=.05, caras=1600); gastada(.52, .10, 1.72, (s * 1.22, y + 1.42, z), 77 + s, c=O, fuerza=.02, caras=700); disco((s * 1.22, y + 1.10, z + .81), .14, TURQ); greca_(s * 1.22, y + .60, z + .815, .046, TURQ, s); [caja(.34, .05, .03, (s * 1.22, y + h, z + .81), 'tallada', R, .008) for h in (.22, .88)]
+    # el señor del Mictlán: solemne y tranquilo
+    b = y + .85; C = (.07, .24, .29); V = []; F = []; m, k = 44, 120; perfil = [(.70, 0), (.66, .30), (.60, .60), (.62, .95), (.66, 1.18), (.62, 1.38), (.42, 1.52), (.22, 1.60), (.20, 1.75)]
+    def en(q, i): t = i * (len(q) - 1); a = min(int(t), len(q) - 2); f_ = t - a; f_ = f_ * f_ * (3 - 2 * f_) * .4 + f_ * .6; return [q[a][j] * (1 - f_) + q[a + 1][j] * f_ for j in (0, 1)]
+    for i in range(m + 1):
+        r, h = en(perfil, i / m)
+        for j in range(k): a = j / k * math.tau; pl = 1 + .045 * (1 - i / m) * math.sin(a * 17 + .7 * math.sin(h * 5)) + .012 * math.sin(a * 41 + h * 3); V.append((math.cos(a) * r * 1.12 * pl, b + h, z - .05 + math.sin(a) * r * .80 * pl))
+    F = [(i * k + j, i * k + (j + 1) % k, (i + 1) * k + (j + 1) % k, (i + 1) * k + j) for i in range(m) for j in range(k)]; pone('manta', V, F, 'barro', C, suave=60)
+    for h, r, c in ((.10, .705, R), (.17, .70, (.95, .62, .20)), (.24, .69, HU)): o = torno([(r - .02, -.022), (r + .02, -.022), (r + .03, 0), (r + .02, .022), (r - .02, .022)], (0, 0, 0), 80, 'barro', c, tapas=False); o.data.transform(Matrix.Translation(Vector(a_b(0, b + h, z - .05))) @ Matrix.Diagonal((1.13, .82, 1, 1)))
+    # falda sobre las piernas, con tiras de papel
+    V = []; F = []; m, k = 26, 90
+    for i in range(m + 1):
+        t = i / m; cae = max(0, t - .55) / .45; yy = b + .30 - .10 * t - 1.02 * cae ** 1.3; zz = z + .30 + .78 * min(1, t / .62) + .05 * cae
+        for j in range(k + 1): u = j / k * 2 - 1; V.append((u * (.76 + .05 * cae), yy - .20 * u * u * (1 - cae * .6) + .05 * math.cos(u * 6.28) * (1 - .4 * cae), zz + .030 * cae * math.sin(u * 34) + .05 * math.cos(u * 6.28)))
+    for i in range(m): F += [(i * (k + 1) + j, i * (k + 1) + j + 1, (i + 1) * (k + 1) + j + 1, (i + 1) * (k + 1) + j) for j in range(k)]
+    o = pone('falda', V, F, 'barro', (.80, .74, .62), suave=60); modif(o, 'SOLIDIFY', thickness=.03)
+    for j in range(9): u = (j - 4) / 4.6; x = u * .80; caja(.10, .13, .03, (x, b - .70 + .0 * u, z + 1.19 + .05 * math.cos(u * 6.28)), 'barro', (R, (.95, .62, .20), TURQ)[j % 3], .01)
+    for s in (-1, 1):
+        x = s * .40; tubo([(x, b - .20, z + .98), (x, b - .50, z + 1.02), (x, b - .78, z + 1.0)], [.15, .12, .10], HU, 'barro', 24); bolaF((x, b - .80, z + 1.12), (.14, .07, .24), 'barro', HU); caja(.30, .05, .50, (x, b - .85, z + 1.12), 'madera', (.34, .21, .12), .02); [tubo([(x - .13, b - .82, z + 1.05 + q), (x, b - .70, z + 1.08 + q), (x + .13, b - .82, z + 1.05 + q)], .016, R, 'barro', 8) for q in (0, .12)]
+        tubo([(s * .60, b + 1.36, z), (s * .92, b + 1.02, z + .10), (s * .98, b + .74, z + .26), (s * .86, b + .55, z + .62), (s * .66, b + .52, z + 1.0)], [.17, .145, .125, .115, .095], HU, 'barro', 24)
+        for q, c in ((.0, BRONCE), (.07, TURQ), (.14, BRONCE)): bolaF((s * (.71 + q * .55), b + .53 + q * .10, z + .92 - q), (.125, .125, .030), 'metal' if c == BRONCE else 'barro', c)
+        bolaF((s * .60, b + .53, z + 1.12), (.12, .07, .15), 'barro', HU); [tubo([(s * (.53 + .05 * d), b + .54, z + 1.20), (s * (.52 + .052 * d), b + .53, z + 1.31), (s * (.52 + .052 * d), b + .48, z + 1.37)], [.028, .026, .018], HU, 'barro', 10) for d in range(4)]
+        for q in range(5): bolaF((s * (.80 + .05 * math.sin(q)), b + 1.24 - q * .02, z + .02 + (q - 2) * .10), (.05, .10, .06), 'barro', (.95, .62, .20) if q % 2 else R)
+    for k_ in range(4):                             # collares
+        for i in range(-7, 8): a = i / 7 * 1.25; r = .40 + k_ * .115; bolaF((math.sin(a) * r * 1.12, b + 1.50 - math.cos(a) * r * .82, z + .28 + math.cos(a) * .26 + .03 * k_), (.044,) * 3, 'metal' if k_ == 2 else 'barro', (TURQ, HU, BRONCE, TURQ)[k_], 16)
+    disco((0, b + .80, z + .60), .17, BRONCE, 'metal', .07); disco((0, b + .80, z + .64), .09, TURQ, 'barro', .06)
+    # la cara: una máscara de hueso pulido
+    h, f = b + 2.12, z + .16; o = bolaF((0, h, f), (.54, .56, .50), 'barro', HU, 80); me = o.data
+    for v in me.vertices:                            # órbitas, pómulos y sienes
+        x, yy, zz = v.co.x, v.co.z - h, -v.co.y - f
+        if zz > 0:
+            for s in (-1, 1): d = math.hypot((x - s * .205) / .155, (yy + .01) / .165); v.co.y += .16 * max(0, 1 - d * d) ** .7; d = math.hypot((x - s * .32) / .15, (yy + .19) / .12); v.co.y -= .05 * max(0, 1 - d * d)
+            d = math.hypot(x / .065, (yy + .185) / .10); v.co.y += .12 * max(0, 1 - d * d)
+    me.update(); o = bolaF((0, h - .37, f + .10), (.38, .24, .36), 'barro', HU, 60)
+    for s in (-1, 1): bolaF((s * .205, h - .01, f + .30), (.150, .155, .075), 'negro', (.05, .04, .05), 32); bolaF((s * .200, h - .015, f + .375), (.040, .042, .03), 'luz', (1.0, .46, .10), 20, .5); [disco((s * .585, h - .08, f + .02 + q), r_, c, cl, .06) for q, r_, c, cl in ((0, .20, TURQ, 'barro'), (.05, .12, BRONCE, 'metal'), (.09, .05, R, 'barro'))]; tubo([(s * .585, h - .26, f + .06), (s * .59, h - .50, f + .08)], [.05, .02], BRONCE)
+    bolaF((0, h - .185, f + .405), (.050, .085, .05), 'negro', (.05, .04, .05), 24)
+    for fi in (0, 1):
+        for i in range(-3, 4): caja(.078, .085, .05, (i * .088, h - .315 - fi * .10 + i * i * .005, f + .455 - i * i * .013), 'marmol', (.95, .90, .78), .016)
+    # tocado: faja con rosetas de papel plegado y dos vuelos de plumas
+    N = 13
+    for i in range(-N, N + 1): a = i / N * 1.50; pluma(math.sin(a) * .50, h + .22 + math.cos(a) * .40, f - .26, a, 1.30 + (.16 if i % 2 else 0), .215, ((.06, .36, .33), (.05, .26, .44), (.10, .46, .24))[i % 3], .22)
+    for i in range(-10, 11): a = i / 10 * 1.42; pluma(math.sin(a) * .48, h + .22 + math.cos(a) * .38, f - .14, a, .80, .19, (.86, .80, .66) if i % 2 else (.62, .12, .07), .10, .22)
+    for i in range(-8, 9): a = i / 8 * 1.36; pluma(math.sin(a) * .46, h + .22 + math.cos(a) * .36, f - .04, a, .42, .16, (.95, .50, .12), .04, .3); bolaF((math.sin(a) * .95, h + .22 + math.cos(a) * .85, f - .04), (.034,) * 3, 'metal', BRONCE, 14)
+    for q, r_, c, cl in ((.24, .055, R, 'barro'), (.345, .030, BRONCE, 'metal'), (.145, .026, BRONCE, 'metal')): o = torno([(.535 - r_ * .5, -r_), (.535 + r_, -r_ * .6), (.535 + r_ * 1.2, 0), (.535 + r_, r_ * .6), (.535 - r_ * .5, r_)], (0, 0, 0), 72, cl, c, tapas=False); o.data.transform(Matrix.Translation(Vector(a_b(0, h + q, f))) @ Matrix.Rotation(.10, 4, 'X') @ Matrix.Diagonal((1, .95, 1, 1)))
+    for i in range(-2, 3):
+        a = i * .52; p = (math.sin(a) * .60, h + .27, f + math.cos(a) * .55); o = torno([(0, 0), (.13, 0), (.135, .02), (.05, .05), (0, .05)], (0, 0, 0), 48, 'barro', (.96, .90, .76), lambda t_, i_: 1 + .10 * math.sin(t_ * 14), tapas=False); o.data.transform(Matrix.Translation(Vector(a_b(*p))) @ Matrix.Rotation(a, 4, 'Z') @ Matrix.Rotation(math.pi / 2, 4, 'X')); bolaF((p[0] + math.sin(a) * .05, p[1], p[2] + math.cos(a) * .05), (.04,) * 3, 'metal', BRONCE, 18)
+    # la calzada de las ofrendas, con un pebetero a cada lado
+    for i in range(9): gastada(2.6, .5, .98, (0, 0, 4.4 + i), 90 + i, c=tuple(x * (.82 + .16 * (i % 2)) for x in P), fuerza=.04, nivel=4, caras=1100, celda=(6, 4, 2, 0, 1, 3, 6, 4, 2)[i])
+    for i in range(4):
+        for s in (-1, 1): z_ = 3.3 + i * 2.1 + (1.3 if i == 0 else 0); gastada(.66, .55, .66, (s * 1.68, .03, z_), 101 + i * 2 + s, c=O, fuerza=.05); pebetero(s * 1.68, .03, z_); FUEGOS.append((s * 1.68, .62, z_, .16))
+    for s in (-1, 1): pebetero(s * 2.98, .68, 1.58); FUEGOS.append((s * 2.98, 1.26, 1.58, .30)); pebetero(s * 2.12, 1.36, .62); FUEGOS.append((s * 2.12, 1.94, .62, .34))
+    FUEGOS.append((0, 4.3, 3.4, .62))
+def greca_(x, y, z, t, c, s):                      # greca escalonada, de frente
+    for a, b, w, h in ((0, 0, 8, 1), (7, 1, 1, 6), (2, 6, 6, 1), (2, 3, 1, 4), (3, 3, 2, 1)): caja(w * t, h * t, .05, (x + s * (a + w / 2 - 4) * t, y + (b + h / 2 - 3.5) * t, z), 'tallada', c, .008)
+
 globals()[ID]()
 import collections; C_ = collections.Counter()
 for o in OBJ: C_[o.name.split('.')[0]] += len(o.data.polygons)
@@ -311,7 +350,7 @@ def luces(noche, propia):
             N[0].salida['x'] = 1; N[0].em = N[0].n('Emission', {'Color': tuple(x / max(N[2]) for x in N[2]), 'Strength': 0}); N[0].t.links.new(N[0].em.outputs[0], N[0].salida.inputs[0])
         if N and N[1] == 'luz': N[0].em.inputs['Strength'].default_value = max(N[2]) * o.get('e', 1) * 2.2 * propia
 cam = bpy.data.cameras.new('c'); cam.sensor_fit = 'VERTICAL'; cam.angle = math.radians(40 if ID == 'camara' else 32); co = bpy.data.objects.new('c', cam); S.collection.objects.link(co); S.camera = co
-ve = {'templo': ((0, 1.17, 4.15), (0, 1.13, .3)), 'sala': ((0, 1.02, 4.6), (0, .86, 0)), 'camara': ((0, 3.3, 9.5), (0, 2.73, 0))}[ID]; co.location = a_b(*ve[0]); co.rotation_mode = 'QUATERNION'; co.rotation_quaternion = (Vector(co.location) - Vector(a_b(*ve[1]))).to_track_quat('Z', 'Y')
+ve = {'templo': ((0, 1.17, 4.15), (0, 1.13, .3)), 'sala': ((0, 1.02, 4.6), (0, .86, 0)), 'camara': ((0, 3.3, 9.5), (0, 2.73, 0)), 'trono': ((.4, 2.9, float(os.environ.get('Z', 15))), (0, float(os.environ.get('Y', 3.6)), 0))}[ID]; co.location = a_b(*ve[0]); co.rotation_mode = 'QUATERNION'; co.rotation_quaternion = (Vector(co.location) - Vector(a_b(*ve[1]))).to_track_quat('Z', 'Y')
 
 if MODO == 'ver':
     luces(1, 1.3); an = int(os.environ.get('TAM', 960)); S.render.resolution_x = an; S.render.resolution_y = an * 9 // 16; S.cycles.use_denoising = True; S.render.filepath = f'{AQUI}/ver-{ID}.png'; bpy.ops.render.render(write_still=True)

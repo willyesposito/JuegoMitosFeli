@@ -6,6 +6,7 @@ import { T, G } from './motor.js';
 import { Base, vivir, gsap, mezcla } from './base.js';
 import { Carta, suelta } from './carta.js';
 import { Particulas, Humo, Halo, Anillo, Fondo } from './efectos.js';
+import { traeLugar, traeDibujos, mallaLugar, quita } from './islas-listas.js';
 import { caja, cil, toro, bola, pieza, mueve, junta, columna, cipres, escalones, nave, materialPiedra, malla, resplandor, rayo, fuego } from './formas.js';
 
 const TAU = Math.PI * 2, ORO = [1, .70, .30], BRONCE = [.80, .50, .28], HIERRO = [.62, .66, .76], MARMOL = [.74, .70, .68], ROCA = [.30, .27, .34], MADERA = [.30, .18, .11], LEJOS = -7, CHICO = .80;
@@ -15,7 +16,7 @@ const cono = (r, h, n = 16) => new T.ConeGeometry(r, h, n);
 const torno = (P, n = 32) => new T.LatheGeometry(P.map(p => new T.Vector2(...p)), n);
 const tubo = (P, r, n = 40, c = false) => new T.TubeGeometry(new T.CatmullRomCurve3(P.map(p => new T.Vector3(...p)), c), n, r, 8, c);
 
-const F_FONDO = /* glsl */`uniform float uK,uHoriz;uniform vec3 uCo,uT1,uT2;uniform float uTi,uEncien;
+const F_FONDO = /* glsl */`uniform float uK,uHoriz;uniform vec3 uCo,uT1,uT2;uniform float uTi,uEncien,uDib;uniform sampler2D tCam,tPas;
 float estrellas(vec2 p,float corte){vec2 i=floor(p),q=fract(p)-.5;float h=hash(i+3.1);q-=vec2(hash(i+7.7),hash(i+1.3))*.6-.3;return step(corte,h)*smoothstep(.16,.0,length(q))*(.35+.65*sin(uT*(.6+h*2.)+h*400.)*.5+.5)*(.4+h*h);}
 float cerros(float x,float e,float s){return (fl(vec2(x*e+s,.31))-.5)*.30+(fl(vec2(x*e*3.1+s,.72))-.5)*.07;}
 vec3 cielo(vec3 d){
@@ -40,7 +41,34 @@ vec3 suelo(vec3 o,vec3 d){
   // la luz del lugar brilla sobre las piedras del camino
   c+=uCo*s*pow(max(0.,1.-v.x*1.5),3.)*(.16+uEncien*.35)/(1.+rh*.05)*exp(-abs(p.x)*1.1);
   float ni=1.-exp(-max(t-6.,0.)*.055);float bru=fb(p*.10+vec2(uT*.006,uT*.004));c=mix(c,vec3(.115,.085,.22)+uCo*.20*exp(-abs(p.x)*.35),clamp(ni*(.45+bru*1.1),0.,1.));return c;}
-void main(){vec3 d=normalize(vR);vec3 c=d.y>0.?cielo(d):suelo(cameraPosition,d);float ho=exp(-abs(d.y)*55.);c+=(vec3(.10,.08,.20)+uCo*.22*exp(-abs(d.x)*4.))*ho*(.5+fb(vec2(d.x*1.5+uT*.006,.4)));gl_FragColor=vec4(c*uK,1.);}`;
+// el mismo suelo con el empedrado y el pasto dibujados de antemano
+vec3 sueloFino(vec3 o,vec3 d){
+  float t=-o.y/d.y;vec2 p=(o+d*t).xz;float n=fb(p*.13),m=fb(p*.55+.3),bo;senda(p,bo);vec3 a=texture2D(tCam,p*.345).rgb,b=texture2D(tPas,p*.60).rgb,e=texture2D(tPas,mat2(.8,.6,-.6,.8)*p*.23).rgb;
+  float s=smoothstep(.05,-.05,bo+(m-.5)*.34+(b.b-.30)*.30);b.b=mix(b.b,e.b,.35);a=mix(b,a,s);a.rg=a.rg*2.-1.004;
+  vec3 N=normalize(vec3(a.r,mix(.55,.70,s),a.g)),al=mix(mix(vec3(.115,.20,.085),vec3(.20,.27,.11),m)*1.15,mix(vec3(.62,.56,.66),vec3(.80,.68,.62),fb(p*.9+3.))*.95,s)*a.b;
+  vec3 c=al*(vec3(.24,.25,.50)*(.75+n*.6)+vec3(.30,.34,.62)*max(0.,dot(N,normalize(vec3(-.5,.6,.35)))));
+  for(int i=0;i<2;i++){vec3 L=(i==0?uT1:uT2)-vec3(p.x,0.,p.y);float r=dot(L,L);c+=al*vec3(2.5,1.25,.50)*uTi*(.12+1.35*max(0.,dot(N,L/sqrt(r))))/(1.+r*.62)*2.1;}
+  vec3 H=vec3(0.,1.5,${LEJOS.toFixed(1)})-vec3(p.x,0.,p.y);float rh=dot(H*vec3(1.15,0.,.62),H*vec3(1.15,0.,.62));H=normalize(H);c+=al*uCo*(3.0+uEncien*5.)*(.25+1.5*max(0.,dot(N,H)))/(1.+rh*.16);
+  // la luz del lugar brilla en las piedras gastadas
+  vec3 R=reflect(d,N);c+=uCo*mix(.10,1.,s)*a.b*(pow(max(0.,dot(R,H)),14.)*(.42+uEncien*.8)+pow(max(0.,dot(R,normalize(uT2-vec3(p.x,0.,p.y)))),22.)*.18)/(1.+rh*.03);
+  float ni=1.-exp(-max(t-6.,0.)*.055);float bru=fb(p*.10+vec2(uT*.006,uT*.004));return mix(c,vec3(.115,.085,.22)+uCo*.20*exp(-abs(p.x)*.35),clamp(ni*(.45+bru*1.1),0.,1.));}
+void main(){vec3 d=normalize(vR);vec3 c=d.y>0.?cielo(d):uDib>.5?sueloFino(cameraPosition,d):suelo(cameraPosition,d);float ho=exp(-abs(d.y)*55.);c+=(vec3(.10,.08,.20)+uCo*.22*exp(-abs(d.x)*4.))*ho*(.5+fb(vec2(d.x*1.5+uT*.006,.4)));gl_FragColor=vec4(c*uK,1.);}`;
+
+/* Matas de pasto a los costados del camino: cada brizna es una tirita que se mece. Comparten las luces del suelo. */
+function matas(u) {
+  const n = 15000, P = new Float32Array(n * 15), B = new Float32Array(n * 20), I = new Uint32Array(n * 9); let i = 0, q = 7; const r = () => (q = (q * 16807) % 2147483647) / 2147483647;
+  for (let v = 0; v < 9e5 && i < n;) {
+    v++; const z = 4 - r() ** 1.5 * 11, X = (r() * 2 - 1) * (2.2 + (4 - z) * .55), o = 2.2 - z, w = .62, k = o < 0 ? Math.abs(X) - w * 1.12 : Math.min(Math.abs(X) - w, Math.min(Math.abs(X - (o * .3 + o * o * .03)), Math.abs(X + (o * .3 + o * o * .03))) - w * .86, Math.max(Math.abs(X) - w * 1.5, o - 1.2) + 9);
+    if (k < .03 + r() * .10 || r() > .25 + .75 * Math.exp(-(k - .05) * 2.2)) continue;
+    const g = 5 + (r() * 7 | 0); for (let j = 0; j < g && i < n; j++, i++) { const a = r() * TAU, h = (.05 + .11 * r() * r() + .03 * r()) * (1 + .5 * Math.exp(-k * 3)), x = X + (r() - .5) * .09, y = z + (r() - .5) * .09; for (let m = 0; m < 5; m++) { P.set([x, 0, y], (i * 5 + m) * 3); B.set([m === 4 ? 0 : m % 2 ? 1 : -1, [0, 0, .5, .5, 1][m], a, h], (i * 5 + m) * 4); } I.set([0, 1, 2, 2, 1, 3, 2, 3, 4].map(m => i * 5 + m), i * 9); }
+  }
+  const g = new T.BufferGeometry; g.setAttribute('position', new T.BufferAttribute(P.subarray(0, i * 15), 3)); g.setAttribute('aB', new T.BufferAttribute(B.subarray(0, i * 20), 4)); g.setIndex(new T.BufferAttribute(I.subarray(0, i * 9), 1));
+  return malla(g, new T.ShaderMaterial({ side: T.DoubleSide, uniforms: { ...u, uT: G.uT }, vertexShader: /* glsl */`attribute vec4 aB;uniform float uT,uTi,uEncien;uniform vec3 uCo,uT1,uT2;varying vec3 vC;
+void main(){float t=aB.y,h=aB.w;vec2 D=vec2(cos(aB.z),sin(aB.z)),S=vec2(-D.y,D.x);float vi=sin(uT*1.3+position.x*1.7+position.z*.9)*.25+sin(uT*2.9+aB.z*3.)*.10;vec3 p=position;p.xz+=S*aB.x*.0055*(1.-t*.4)+D*t*t*h*.55+vec2(vi,vi*.3)*t*t*h;p.y=h*t*(1.-.18*t);
+  float e=fract(aB.z*7.3);vec3 al=mix(vec3(.10,.19,.07),vec3(.26,.32,.12),e)*(.22+.95*t),c=al*vec3(.50,.54,.95);
+  vec3 L=uT1-p;c+=al*vec3(2.5,1.25,.50)*uTi/(1.+dot(L,L)*.62)*1.9;L=uT2-p;c+=al*vec3(2.5,1.25,.50)*uTi/(1.+dot(L,L)*.62)*1.9;vec2 H=p.xz-vec2(0.,${LEJOS.toFixed(1)});H*=vec2(1.15,.62);c+=al*uCo*(3.4+uEncien*5.)*(.6+.8*t)/(1.+dot(H,H)*.16);
+  vec4 w=viewMatrix*vec4(p,1.);vC=mix(c,vec3(.115,.085,.22)+uCo*.20*exp(-abs(p.x)*.35),(1.-exp(-max(-w.z-6.,0.)*.055))*.9);gl_Position=projectionMatrix*w;}`, fragmentShader: 'varying vec3 vC;uniform float uK;void main(){gl_FragColor=vec4(vC*uK,1.);}' }));
+}
 
 /* ---------- El pilar de Hécate: tres figuras espalda con espalda ---------- */
 function hecate() {
@@ -96,18 +124,23 @@ const LUGARES = {
   dos_destinos: { color: [1.45, .75, .60], foco: [.7, 2.1, .1], crea: () => { const c = [.52, .44, .40], L = [pieza(caja(.86, .62, .7), { c, p: [-.85, .31, 0] }), pieza(caja(.20, .36, .03), { c: [1.8, 1.0, .4], e: 1.2, p: [-.95, .20, .36] }), pieza(caja(.14, .14, .03), { c: [1.8, 1.0, .4], e: 1.2, p: [-.62, .38, .36] })]; const s = new T.Shape(); s.moveTo(-.52, 0); s.lineTo(.52, 0); s.lineTo(0, .36); s.closePath(); L.push(pieza(new T.ExtrudeGeometry(s, { depth: .8, bevelEnabled: false }), { c: [.42, .24, .20], p: [-.85, .62, -.4] }), ...cipres(.95, -1.45, -.1, 0, 5), ...escalones(4, .50, .08).map(x => (x.g.translate(.72, 0, 0), x)), ...mueve(columna(1.30, .13), { p: [.72, .32, 0] }), pieza(cil(.17, .09, .13, 24), { c: BRONCE, m: 1, p: [.72, 1.98, 0] })); return L; }, llama: [.72, 2.02, 0] },
   ejercito_brota: { color: [1.3, .95, .38], foco: [0, .8, .3], crea: () => { const L = []; for (let f = 0; f < 4; f++) { const z = .9 - f * .62; L.push(pieza(cil(.13, .13, 3.0, 10), { c: [.24, .16, .12], p: [0, -.02, z], r: [0, 0, Math.PI / 2], s: [1, 1, 1] })); const n = 4 + f % 2; for (let i = 0; i < n; i++) { const x = (i - (n - 1) / 2) * .62 + (f % 2) * .05, sa = .10 + ((i * 7 + f * 5) % 5) * .13; L.push(...mueve([pieza(torno([[.001, .30], [.07, .285], [.13, .22], [.155, .12], [.15, 0], [.13, -.08]], 24), { c: BRONCE, m: 1 }), pieza(caja(.03, .20, .34), { c: [.60, .16, .14], p: [0, .30, -.02] }), pieza(caja(.20, .045, .03), { c: [.02, .01, .02], p: [0, .07, .14] })], { p: [x, sa, z] }), ...lanza(x + .21, z, .75 + sa * 1.6, { r: [0, 0, ((i * 3 + f) % 3 - 1) * .08] })); } } return L; } },
 };
-function arma(id) { return junta(LUGARES[id].crea().map(x => { if (!x.listo) return x; mueve([x], x.lugar); return x; })); }
+// `solo`: nada más que el agua, que se mueve y por eso no viene en el lugar preparado
+function arma(id, solo) { return junta(LUGARES[id].crea().filter(x => !solo || x.m === 2).map(x => { if (!x.listo) return x; mueve([x], x.lugar); return x; })); }
 
 class Cruce extends Base {
   constructor(M) {
     super(M); M.cam.fov = 44; const { esc, s } = this; Object.assign(s, { vin: .52, brillo: .62, croma: .0010 }); this.luzD = [0, .35, -.9]; this.luzC = [1.2, .9, .6]; this.flashC = [1, .93, .8];
     this.co = [.9, .7, 1.2]; this.coM = [...this.co];
-    this.fondo = new Fondo(F_FONDO, { uK: { value: 0 }, uHoriz: { value: 0 }, uCo: { value: new T.Vector3 }, uT1: { value: new T.Vector3 }, uT2: { value: new T.Vector3 }, uTi: { value: 1 }, uEncien: { value: 0 } }); Object.assign(this.fondo.material, { transparent: false, depthTest: true }); this.fondo.renderOrder = 1; esc.add(this.fondo);
+    this.fondo = new Fondo(F_FONDO, { uK: { value: 0 }, uHoriz: { value: 0 }, uCo: { value: new T.Vector3 }, uT1: { value: new T.Vector3 }, uT2: { value: new T.Vector3 }, uTi: { value: 1 }, uEncien: { value: 0 }, uDib: { value: 0 }, tCam: { value: null }, tPas: { value: null } }); Object.assign(this.fondo.material, { transparent: false, depthTest: true }); this.fondo.renderOrder = 1; esc.add(this.fondo);
     const u = (p, c, x = {}) => ({ uLp: { value: new T.Vector3(...p) }, uLc: { value: new T.Vector3(...c) }, uK: { value: 1 }, uEsc: { value: 1 }, uFx: { value: 0 }, uLuna: { value: .42 }, ...x });
     const FUEGO = [2.3, 1.15, .50]; this.uH = u([.1, 1.75, .55], FUEGO); this.uA = u([0, 1.75, .25], FUEGO); this.uC = u([0, 1.2, .4], [.5, .4, .7], { uLuna: { value: .30 } });
     this.pilar = malla(hecate(), materialPiedra(this.uH)); this.poste = malla(antorcha(), materialPiedra(this.uA));
     this.arboles = malla(junta([...arbol(-3.0, -5.4, 2.7, 1), ...arbol(-2.5, -7.2, 2.3, 2), ...arbol(-3.6, -8.2, 3.2, 3), ...arbol(2.9, -5.8, 2.9, 4), ...arbol(3.5, -7.4, 2.5, 5), ...arbol(2.6, -8.6, 2.4, 6), ...arbol(-4.8, -5.0, 3.0, 7), ...arbol(5.0, -5.2, 3.1, 8), ...arbol(-6.6, -7, 3.3, 9), ...arbol(6.9, -7.4, 3.2, 10)]), materialPiedra(this.uC));
     esc.add(this.pilar, this.poste, this.arboles);
+    // los preparados en el taller reemplazan a los simples a medida que llegan
+    const trae = (cual, u, o) => traeLugar('cruce-' + cual).then(l => { const n = mallaLugar(l, { uK: u.uK, uFx: u.uFx }, o); quita(this[cual]); this[cual] = n; esc.add(n); }).catch(e => console.warn('Lugar simple:', cual, e.message));
+    trae('pilar', this.uH, { max: 3.2 }); trae('poste', this.uA, { max: 3.2 }); trae('arboles', this.uC, { max: 9 });
+    traeDibujos('suelo-camino', 'suelo-pasto').then(([a, b]) => { const u = this.fondo.u; u.tCam.value = a; u.tPas.value = b; u.uDib.value = 1; if (!M.liviano) esc.add(matas(u)); }).catch(e => console.warn('Suelo simple:', e.message));
     // fuegos: los dos del pilar, que miran al camino, y el del poste
     this.fuegos = [[.15, .25], [.15, .25], [.27, .46]].map(([w, h], i) => { const f = fuego([2.5, .95, .28], w * 1.25, h * 1.25), r = resplandor([1.9, .95, .50], i === 2 ? 2.2 : 1.3); esc.add(r, f); return { f, r, i }; });
     this.hito = malla(new T.BufferGeometry, materialPiedra(this.uL = u([0, 1.4, -1.2], [1, 1, 1], { uLuna: { value: 1.5 } }))); this.hito.position.z = LEJOS; this.hito.visible = false; esc.add(this.hito);
@@ -126,7 +159,9 @@ class Cruce extends Base {
   get activa() { return !!this.fin || (this.tA ?? 0) < this.hasta; }
   reloj(t) { return t - this.va; }
   pon(id) {
-    const g = arma(id), l = LUGARES[id], cambia = this.hito.visible; this.hito.geometry.dispose(); this.hito.geometry = g; this.hito.visible = true; this.alzaK = cambia && !this.M.reducido ? 0 : 1; this.coM = l.color; if (!cambia) this.co = [...l.color];
+    const turno = this.turno = (this.turno ?? 0) + 1; this.falta = 1.5; if (this.fino) { quita(this.fino); this.fino.lista.noche.dispose(); this.fino.lista.luz.dispose(); this.fino = null; }
+    traeLugar('cruce-' + id).then(l => { if (turno !== this.turno) return; this.hito.geometry.dispose(); this.hito.geometry = arma(id, true); this.fino = mallaLugar(l, { uK: this.uL.uK, uFx: this.uL.uFx }, { max: 3.2, luz: .5 }); this.fino.lista = l; this.hito.add(this.fino); this.falta = 0; }).catch(e => { if (turno === this.turno) this.falta = 0; console.warn('Lugar simple:', id, e.message); });
+    const g = arma(id), l = LUGARES[id], cambia = this.hito.visible; this.hito.geometry.dispose(); this.hito.geometry = g; this.hito.visible = true; this.alzaK = this.M.reducido ? 1 : 0; this.coM = l.color; if (!cambia) this.co = [...l.color];
     this.uL.uLp.value.set(...l.foco); this.uL.uLc.value.set(...l.color).multiplyScalar(1.35); this.llama.visible = !!l.llama; if (l.llama) this.llamaP = l.llama; this.luzQuiere = 0; if (id === 'sirenas') this.agua = 1;
   }
   // la carta sale por el camino; `bien` decide cómo termina
@@ -151,7 +186,7 @@ class Cruce extends Base {
   guarda() { this.guardando = this.tA ?? 0; }
   quita() { if (this.carta) { this.carta.remove(this.halo); this.esc.remove(this.carta); suelta(this.carta); this.carta = null; } this.guardando = null; this.v.on = 0; this.va = 1e9; Object.assign(this.s, { zoom: 0, flash: 0, onda: 0, expo: 1, temblor: 0 }); this.tl = gsap.timeline({ paused: true }); }
   cada(t) {
-    const { M, s, v } = this, c = M.cam, q = M.reducido ? 0 : 1, dt = Math.min(.05, Math.max(0, t - (this.tA ?? t))), va = x => q ? 1 - Math.exp(-dt * x) : 1; this.tA = t; this.k += (1 - this.k) * va(2.4); this.alzaK += (1 - this.alzaK) * va(3.4);
+    const { M, s, v } = this, c = M.cam, q = M.reducido ? 0 : 1, dt = Math.min(.05, Math.max(0, t - (this.tA ?? t))), va = x => q ? 1 - Math.exp(-dt * x) : 1; this.tA = t; this.k += (1 - this.k) * va(2.4); this.falta -= dt; if (!(this.falta > 0)) this.alzaK += (1 - this.alzaK) * va(3.4);
     this.luzQuiere = Math.max(this.luzQuiere ?? 0, v.on && this.cuando?.bien ? v.enc : 0); this.luz += ((this.luzQuiere) - this.luz) * va(6); const L = this.luz; this.co.forEach((x, i) => { this.co[i] += (this.coM[i] - x) * va(3); });
     // la cámara: el horizonte queda a un tercio del hueco que deja la pantalla
     const [cx, cy, alto] = this.zona(), z = this.z ??= [cx, cy, alto]; [cx, cy, alto].forEach((b, i) => { z[i] += (b - z[i]) * va(4.5); });

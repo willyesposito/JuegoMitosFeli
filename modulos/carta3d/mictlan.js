@@ -7,6 +7,7 @@
 import { T, G, azar } from './motor.js';
 import { Base, vivir, paso, mezcla } from './base.js';
 import { Particulas, Humo, Fondo, Anillo } from './efectos.js';
+import { traeLugar, mallaLugar, juego } from './islas-listas.js';
 import { caja, cil, toro, bola, pieza, mueve, junta, ruido, materialPiedra, malla, resplandor, rayo, fuego } from './formas.js';
 
 const TAU = Math.PI * 2, ANCHO = 5, ALTO = 8, ORO = [1, .70, .30], TURQ = [.10, .52, .50], HUESO = [.96, .86, .66], BERMEJO = [.70, .25, .11], NARANJA = [1.0, .42, .06], NEGRO = [.05, .05, .07], ROJO = [.62, .12, .07];
@@ -151,6 +152,8 @@ class Camino extends Base {
     const u = this.u = { uFx: { value: 1 }, uLp: { value: new T.Vector3 }, uLc: { value: new T.Vector3(1.9, .92, .36) }, uK: { value: .95 }, uEsc: { value: 1 }, uLuna: { value: .95 } };
     this.mat = (x = {}) => { const m = materialPiedra({ ...u, ...x }); m.fragmentShader = m.fragmentShader.replace(/c=mix\(c,vec3\(\.17,\.12,\.30\)[^;]*;/, `c+=al*vec3(.10,.62,.60)*max(0.,-N.y*.6+.25)*.55;c=mix(c,vec3(.010,.105,.130),smoothstep(-.10,-.75,vW.y)*.92);float le=length(cameraPosition-vW);c=mix(c,vec3(.016,.14,.155),1.-exp(-max(0.,le-17.)*.030));`); return m; };
     this.m0 = this.mat(); this.mV = this.mat({ uLp: { value: new T.Vector3(.35, 1.0, -.5) }, uK: { value: .75 }, uEsc: { value: .35 }, uLuna: { value: 1.15 } });
+    // las losas, las montañas y la puerta preparadas en el taller; si el camino ya está a la vista, se cambia en el lugar
+    this.falta = 2.5; traeLugar('mictlan').then(l => { this.j = juego(l, { uFx: u.uFx, uLp: u.uLp, uLc: u.uLc, uK: this.uFuego = { value: 1 } }, { max: 108, noche: 1.15, punto: .9, abismo: 1 }); if (this.n) this.suelo(); traeLugar('trono').then(l => { this.lT = l; this.alTrono?.(); }).catch(e => console.warn('Trono simple:', e.message)); }).catch(e => console.warn('Camino simple:', e.message)).finally(() => { this.falta = 0; });
     this.piso = new T.Group; this.peligro = new T.Group; esc.add(this.piso, this.peligro);
     // marcas
     this.mk = new Float32Array(ANCHO * ALTO * 4); this.mkM = new Float32Array(ANCHO * ALTO * 4); this.mb = new Uint8Array(ANCHO * ALTO * 4); this.tM = new T.DataTexture(this.mb, ANCHO, ALTO); this.tM.minFilter = this.tM.magFilter = T.NearestFilter;
@@ -172,15 +175,30 @@ class Camino extends Base {
   alMedir() { const { M } = this; this.z = this.zona() ?? { x: M.w / 2, y: M.h * .5, ancho: M.w, alto: M.h * .7 }; }
   lugar([x, y]) { return [x - 2, -y]; }
   enAgua([x, y]) { return !!this.n && this.n.peligro.tipo === 'rio' && y > 1 && y < 7; }
-  vacia(g) { [...g.children].forEach(m => { g.remove(m); m.traverse(q => q.geometry !== this.gf && q.geometry?.dispose()); }); }
-  arma(n, e) {
-    this.n = n; this.vacia(this.piso); this.vacia(this.peligro); const q = n.peligro, L = [], rio = q.tipo === 'rio'; this.fondo.u.uRio.value = rio ? 1 : 0; for (let y = 0; y < 8; y++) this.cor[y] = rio ? q.corrientes[y] : 0;
+  vacia(g) { [...g.children].forEach(m => { g.remove(m); m.traverse(q => q.geometry !== this.gf && !q.geometry?.userData.fija && q.geometry?.dispose()); }); }
+  // el camino, los reparos, la puerta y las montañas: con las piezas del taller o, si no llegaron, con las simples
+  suelo() {
+    const { n, j } = this, q = n.peligro, L = [], rio = q.tipo === 'rio', X = n.meta[0] - 2; this.vacia(this.piso); (this.dien ?? []).forEach(m => { this.peligro.remove(m); m.geometry?.dispose(); }); this.dien = null;
+    if (j) this.sueloListo(n, rio, X); else this.sueloSimple(n, rio, X, L);
+    this.fu = [-1.02, 1.02].map(d => { const f = fuego([2.0, .72, .16], .50, .80); f.position.set(X + d, .27, -8.05); this.piso.add(f); return f; }); const r = resplandor([1.9, .95, .32], 3.2); r.position.set(X, .75, -8.25); r.material.uniforms.uK.value = .75; this.piso.add(r);
+    if (q.tipo === 'montanas') { this.dien = []; for (const [y, d] of Object.entries(q.filas)) for (const s of [0, 1]) { const m = j ? j.una(10 + (+y + s) % 2, 2.6) : malla(junta([ladera(+y * 3 + s * 17)]), this.m0); if (s) m.scale.x = -1; m.userData = { y: +y, s, d }; m.position.z = -y; this.peligro.add(m); this.dien.push(m); } }
+  }
+  sueloListo(n, rio, X) {
+    const S = Array.from({ length: 10 }, () => []); let antes = -1; const losa = (x, y, s, p) => { let k = Math.floor(azar(s * 53 + 11)() * 8); if (p !== undefined) k = p; else if (k === antes) k = (k + 3) % 8; antes = k; S[k].push([x - 2, -.02 * azar(s * 17)(), -y]); };
+    for (let y = 0; y < ALTO; y++) for (let x = 0; x < ANCHO; x++) { const s = x + y * 7 + n.meta[0] * 11 + 1, agua = rio && y > 1 && y < 7; if (!agua) losa(x, y, s); if (n.piedra(x, y)) S[agua ? 9 : 8].push([x - 2, 0, -y]); }
+    if (rio) for (const y of [1, 7]) for (const s of [-1, 1]) for (let i = 0; i < 4; i++) { losa(s * (3 + i) + 2, y, 70 + i + y * 5 + s * 31); losa(s * (3 + i) + 2, y === 7 ? 8 : 0, 90 + i + y * 5 + s * 31); }
+    for (let i = 1; i < 4; i++) losa(2 + (i % 2) * .1, -i, 40 + i); for (let i = 0; i < 5; i++) losa(n.meta[0], 8 + i, 50 + i, [6, 4, 0, 6, 4][i]);
+    S.forEach((l, k) => l.length && this.piso.add(this.j.muchas(k, l))); const g = this.j.una(12); g.position.set(X, 0, -8.35); this.piso.add(g);
+  }
+  sueloSimple(n, rio, X, L) {
     for (let y = 0; y < ALTO; y++) for (let x = 0; x < ANCHO; x++) { const S = x + y * 7 + n.meta[0] * 11 + 1, agua = rio && y > 1 && y < 7; if (!agua) L.push(...losa(x, y, S)); if (n.piedra(x, y)) L.push(...estela(x, y, S, agua)); }
     if (rio) for (const y of [1, 7]) for (const s of [-1, 1]) for (let i = 0; i < 4; i++) L.push(...losa(s * (3 + i) + 2, y, 70 + i + y * 5), ...losa(s * (3 + i) + 2, y === 7 ? 8 : 0, 90 + i + y * 5));
     // el camino viene de atrás y sigue por la puerta
-    const X = n.meta[0] - 2; for (let i = 1; i < 4; i++) L.push(...losa(2 + (i % 2) * .1, -i, 40 + i)); for (let i = 0; i < 5; i++) L.push(...losa(n.meta[0], 8 + i, 50 + i)); L.push(...brasero(X - 1.02, -8.05, -.02), ...brasero(X + 1.02, -8.05, -.02), pieza(bloque(.7, .5, .7, 31, { afina: .4 }), { c: [.24, .33, .35], p: [X - 1.02, 0, -8.05] }), pieza(bloque(.7, .5, .7, 32, { afina: .4 }), { c: [.24, .33, .35], p: [X + 1.02, 0, -8.05] }));
-    this.piso.add(malla(junta(L), this.m0)); const g = malla(puerta(), this.mat({ uLp: { value: new T.Vector3(0, .8, .9) }, uK: { value: .55 } })); g.position.set(X, 0, -8.35); this.piso.add(g); this.fu = [-1.02, 1.02].map(d => { const f = fuego([2.0, .72, .16], .50, .80); f.position.set(X + d, .27, -8.05); this.piso.add(f); return f; }); const r = resplandor([1.9, .95, .32], 3.2); r.position.set(X, .75, -8.25); r.material.uniforms.uK.value = .75; this.piso.add(r);
-    if (q.tipo === 'montanas') { this.dien = []; for (const [y, d] of Object.entries(q.filas)) for (const s of [0, 1]) { const m = malla(junta([ladera(+y * 3 + s * 17)]), this.m0); if (s) m.scale.x = -1; m.userData = { y: +y, s, d }; m.position.z = -y; this.peligro.add(m); this.dien.push(m); } }
+    for (let i = 1; i < 4; i++) L.push(...losa(2 + (i % 2) * .1, -i, 40 + i)); for (let i = 0; i < 5; i++) L.push(...losa(n.meta[0], 8 + i, 50 + i)); L.push(...brasero(X - 1.02, -8.05, -.02), ...brasero(X + 1.02, -8.05, -.02), pieza(bloque(.7, .5, .7, 31, { afina: .4 }), { c: [.24, .33, .35], p: [X - 1.02, 0, -8.05] }), pieza(bloque(.7, .5, .7, 32, { afina: .4 }), { c: [.24, .33, .35], p: [X + 1.02, 0, -8.05] }));
+    this.piso.add(malla(junta(L), this.m0)); const g = malla(puerta(), this.mat({ uLp: { value: new T.Vector3(0, .8, .9) }, uK: { value: .55 } })); g.position.set(X, 0, -8.35); this.piso.add(g);
+  }
+  arma(n, e) {
+    this.n = n; this.vacia(this.peligro); const q = n.peligro, rio = q.tipo === 'rio'; this.fondo.u.uRio.value = rio ? 1 : 0; for (let y = 0; y < 8; y++) this.cor[y] = rio ? q.corrientes[y] : 0; this.dien = null; this.suelo();
     if (q.tipo === 'serpiente') this.sierpes = q.serpientes.map(s => { const c = new T.CatmullRomCurve3(s.ronda.map(([x, y]) => new T.Vector3(x - 2, .27, -y)), true, 'catmullrom', .5), N = Math.round((s.largo - 1) * 5.2), ge = ESCAMA.map((k, i) => junta([pieza(bola(.235, 3), { c: k, s: [1, .92, 1] }), pieza(toro(.222, .026, 22), { c: i ? k : ORO, m: i ? 0 : 1, r: [0, 0, 0] }), pieza(new T.ConeGeometry(.05, .14, 6), { c: [.72, .16, .09], p: [0, .25, 0] })])), cu = Array.from({ length: N }, (_, i) => { const m = malla(ge[i % 3], this.mV); this.peligro.add(m); return m; }), ca = malla(cabezaSerpiente(), this.mV); this.peligro.add(ca); return { s, c, cu, ca, N }; });
     if (q.tipo === 'lagartija') this.lagar = q.lagartijas.map(l => { const m = malla(lagartija(), this.mV), g = new T.Group; g.add(m); g.position.set(l.x - 2, .76, -l.y); g.scale.setScalar(1.25); const h = resplandor([1.1, 1.7, .25], 1.3); h.position.set(0, .2, -.2); h.material.uniforms.uK.value = .35; g.add(h); this.peligro.add(g); return { l, g }; });
     if (q.tipo === 'viento') this.soplos = [1, -1].filter(d => d === q.lado).map(d => { const F = []; for (let y = 1; y < ALTO - 1; y++) { let l = 0; while (l < ANCHO && !n.piedra(d > 0 ? l : ANCHO - 1 - l, y)) l++; F.push([y, l]); } const T0 = F.reduce((s, f) => s + f[1] + 3, 0), gen = (v, an) => r => { let k = r() * T0, y = 0, l = 0; for (const f of F) { y = f[0]; l = f[1]; if ((k -= l + 3) < 0) break; } const ve = v * (.8 + r() * .4), vi = (l + 2.6) / ve; return { p: [d * -5.1, .12 + r() * .75, -y + (r() - .5) * .86], v: [d * ve, 0, 0], t0: -r() * 1.2, vida: vi, tam: an * (.6 + r() * .8) }; }, o = { bucle: 1.2, arr: .01 }; const a = new Particulas({ ...o, tipo: 'chispa', n: 260, semilla: 71, orden: 18, estira: .055, gen: gen(8.5, .011), c0: [.55, 1.0, 1.0], c1: [.25, .60, .70] }), b = new Particulas({ ...o, tipo: 'ceniza', n: 120, semilla: 72, orden: 17, gen: gen(6.5, .085), c0: [.20, .50, .54], c1: [.010, .020, .035] }); this.peligro.add(a, b); return { d, a, b }; });
@@ -198,7 +216,7 @@ class Camino extends Base {
     p.lerp(p1, v); m.lerp(m1, v); p.x += M.incl.x * .42 * q + Math.sin(t * 63) * this.s.temblor * .03; p.y += M.incl.y * .24 * q + Math.sin(t * 71) * this.s.temblor * .02; c.position.copy(p); c.lookAt(m); c.updateMatrixWorld();
   }
   cada(t) {
-    const { M, R, n } = this, q = M.reducido ? 0 : 1, dt = Math.min(.05, Math.max(0, t - (this.tA ?? t))), va = k => q ? 1 - Math.exp(-dt * k) : 1; this.tA = t; this.k += (1 - this.k) * va(3); this.entra = (this.entra ?? 1) * (1 - va(2.4)); if (!n) { this.fondo.u.uK.value = this.k; this.camara(t, q); this.fondo.prepara(M); return; }
+    const { M, R, n } = this, q = M.reducido ? 0 : 1, dt = Math.min(.05, Math.max(0, t - (this.tA ?? t))), va = k => q ? 1 - Math.exp(-dt * k) : 1; this.tA = t; if ((this.falta -= dt) <= 0) this.k += (1 - this.k) * va(3); this.entra = (this.entra ?? 1) * (1 - va(2.4)); if (!n) { this.fondo.u.uK.value = this.k; this.camara(t, q); this.fondo.prepara(M); return; }
     this.s.temblor *= Math.exp(-dt * 6); this.vivo += (this.vivoM - this.vivo) * va(11);
     // el turno que se ve
     if (this.f < 1) { this.f = q ? Math.min(1, this.f + dt / this.dur) : 1; }
@@ -237,6 +255,10 @@ class Camino extends Base {
 export async function abrirMictlan(lienzo, R) {
   const v = await vivir(lienzo, M => new Camino(M, R), { inclina: true }), { M, E } = v, rayoDe = new T.Raycaster; let gTrono = null;
   const espera = s => new Promise(ok => { E.hasta = v.t + s + 2.5; E.espera?.f(); E.espera = { t: v.t + (M.reducido ? Math.min(s, .5) : s), f: ok }; }), rumbo = (a, b) => Math.atan2(-(b[0] - a[0]), b[1] - a[1]);
+  // el trono preparado de antemano y, si no llegó, uno simple; `fTrono` es lo que se cambia
+  const fTrono = new T.Group, llama = (x, y, z, k = 1) => { const f = fuego([2.0, .72, .16], .62 * k, 1.05 * k); f.position.set(x, y, z); fTrono.add(f); };
+  function tronoSimple() { const m = malla(trono(), E.mat({ uLp: { value: new T.Vector3(0, 4.6, 2.2) }, uLc: { value: new T.Vector3(1.9, 1.15, .62) }, uK: { value: 3.6 }, uEsc: { value: .45 }, uLuna: { value: .55 } })); fTrono.add(m); for (let i = 0; i < 4; i++) for (const s of [-1, 1]) llama(s * 1.62, .32, 3.3 + i * 2.1); E.alTrono = () => { if (E.vuelo < .3) { fTrono.clear(); tronoListo(); } }; }
+  function tronoListo() { fTrono.add(mallaLugar(E.lT, { uFx: E.u.uFx, uK: E.uFuego }, { max: 13, noche: 1.5 })); for (const s of [-1, 1]) { for (let i = 0; i < 4; i++) llama(s * 1.68, .30, 3.3 + i * 2.1 + (i ? 0 : 1.3), .8); llama(s * 2.98, .98, 1.58, .8); llama(s * 2.12, 1.66, .62, .8); } }
   const limpia = () => { E.alegre = E.huele = false; };
   if (M.liviano) E.alLiviano();
   return {
@@ -262,7 +284,7 @@ export async function abrirMictlan(lienzo, R) {
     festeja() { E.alegre = true; E.fies.position.copy(E.pe.position); E.tFies = v.t; E.anillo.position.set(E.pe.position.x, .05, E.pe.position.z); return espera(1.35); },
     // la calzada de las ofrendas, hasta el trono
     final() {
-      limpia(); if (!gTrono) { gTrono = new T.Group; const m = malla(trono(), E.mat({ uLp: { value: new T.Vector3(0, 4.6, 2.2) }, uLc: { value: new T.Vector3(1.9, 1.15, .62) }, uK: { value: 3.6 }, uEsc: { value: .45 }, uLuna: { value: .55 } })); gTrono.add(m); for (let i = 0; i < 4; i++) for (const s of [-1, 1]) { const f = fuego([2.0, .72, .16], .62, 1.05); f.position.set(s * 1.62, .32, 3.3 + i * 2.1); gTrono.add(f); } const r = rayo([1.1, .70, .28], 5, 9); r.position.set(0, 1.5, -2.6); r.material.uniforms.uK.value = .40; gTrono.add(r); gTrono.position.set(0, 0, -37); E.esc.add(gTrono); }
+      limpia(); if (!gTrono) { gTrono = new T.Group; gTrono.add(fTrono); if (E.lT) tronoListo(); else tronoSimple(); const r = rayo([1.1, .70, .28], 5, 9); r.position.set(0, 1.5, -2.6); r.material.uniforms.uK.value = .40; gTrono.add(r); gTrono.position.set(0, 0, -37); E.esc.add(gTrono); }
       gTrono.visible = true; E.piso.visible = E.peligro.visible = false; E.flores.forEach(f => { f.visible = false; }); E.k = 0; E.finM = 1; E.fin = 1; E.monta = false; if (M.reducido) { E.vuelo = 1; return Promise.resolve(); } E.vuelo = 0; return new Promise(ok => { E.viaja = { t: v.t, f: ok }; });
     },
     salta() { if (E.viaja) E.viaja.t = Math.min(E.viaja.t, v.t - 6.6); },

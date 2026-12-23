@@ -7,6 +7,7 @@ import { T, G } from './motor.js';
 import { Base, vivir, paso, mezcla } from './base.js';
 import { Particulas, Fondo, Anillo } from './efectos.js';
 import { caja, cil, toro, bola, pieza, mueve, junta, ruido, materialPiedra, malla, resplandor, rayo } from './formas.js';
+import { traeLugar, traeDibujos, juego, quita as sacaMalla } from './islas-listas.js';
 
 const TAU = Math.PI * 2, ORO = [1, .70, .30], MADERA = [.36, .20, .11], ALTO = .20, FILAS = 35, por = (a, k) => a.map(x => x * k);
 // «Rama» en devanagari, en una caja de 139 × 100
@@ -127,16 +128,23 @@ function ardillita() {
   return junta(L);
 }
 
+// la piedra dibujada de antemano, envuelta por los tres lados: cada pieza empieza en otro lugar del dibujo (uSem)
+const VACIA = c => { const t = new T.DataTexture(new Uint8Array(c), 1, 1); t.needsUpdate = true; return t; }, PIEDRA = { tPc: { value: VACIA([200, 200, 200, 255]) }, tPf: { value: VACIA([128, 128, 200, 255]) }, uPi: { value: 0 } };
+const F_LOSA = /* glsl */`float hu=1.;if(uPi>.5&&ag+me<.5&&vX.y<.01){vec3 q=(vL+uSem)*.40,b=normalize(vNw);vec3 a1=texture2D(tPf,q.zy).rgb,a2=texture2D(tPf,q.xz).rgb,a3=texture2D(tPf,q.xy).rgb,k=texture2D(tPc,q.zy).rgb*w.x+texture2D(tPc,q.xz).rgb*w.y+texture2D(tPc,q.xy).rgb*w.z;
+  hu=a1.b*w.x+a2.b*w.y+a3.b*w.z;a1=a1*2.-1.004;a2=a2*2.-1.004;a3=a3*2.-1.004;vec3 e=M*vec3(a2.x*w.y+a3.x*w.z,a1.y*w.x+a3.y*w.z,a1.x*w.x+a2.y*w.y)/length(M[0]);N=normalize(b-(e-b*dot(e,b))*1.05);
+  al=mix(vec3(dot(vC,vec3(.333))),vC,.55)*k*k*2.1*mix(.42,1.,smoothstep(.0,.10,vW.y));}`;
+
 class Mar extends Base {
   constructor(M) {
     super(M); const { esc, s } = this; Object.assign(s, { vin: .40, brillo: .55, croma: .0010 }); this.luzC = [1.5, .8, .4]; this.luzD = [0, .25, -1]; this.flashC = [1, .9, .7]; this.zona = () => null; this.k = 0; this.atras = 0; this.desde = 0; this.filas = 5; this.ver = 0; this.verM = 0; this.cam0 = null; this.fiesta = 0; this.fiestaM = 0; this.salpica = [];
     this.oc = new Uint8Array(7 * 41 * 4); this.tO = new T.DataTexture(this.oc, 7, 41, T.RGBAFormat, T.UnsignedByteType); this.tO.minFilter = this.tO.magFilter = T.LinearFilter; this.tO.needsUpdate = true; this.dia = new T.Vector4(0, 5, 0, 0);
     this.fondo = new Fondo(F_MAR, { uK: { value: 0 }, uFiesta: { value: 0 }, tO: { value: this.tO }, uDia: { value: this.dia }, uSol: { value: new T.Vector3(-.20, .075, -1).normalize() }, uLanka: { value: 1 } }); Object.assign(this.fondo.material, { transparent: false, depthTest: true }); this.fondo.renderOrder = 1; esc.add(this.fondo);
     // la piedra se tiñe del color del agua cuando se hunde
-    const u = this.u = { uLp: { value: new T.Vector3(0, .9, 0) }, uLc: { value: new T.Vector3(1.6, .85, .40) }, uK: { value: .55 }, uEsc: { value: 1 }, uFx: { value: 1 }, uLuna: { value: .95 }, uOro: { value: 0 } };
-    this.mat = (x = {}) => { const m = materialPiedra({ ...u, ...x }); m.fragmentShader = m.fragmentShader.replace('uniform vec3 uLp', 'uniform float uOro;uniform vec3 uLp').replace(/c=mix\(c,vec3\(\.17,\.12,\.30\)[^;]*;/, `c+=al*vec3(1.35,.62,.26)*max(0.,dot(N,normalize(vec3(-.30,.30,-.75))))*1.2;c+=vec3(1.5,.9,.32)*uOro*(.10+.5*pow(1.-max(dot(N,V),0.),2.));c=mix(c,vec3(.02,.13,.16),smoothstep(.03,-.20,vW.y)*.9);if(vW.y<-.34)discard;`); return m; };
+    const u = this.u = { uLp: { value: new T.Vector3(0, .9, 0) }, uLc: { value: new T.Vector3(1.6, .85, .40) }, uK: { value: .55 }, uEsc: { value: 1 }, uFx: { value: 1 }, uLuna: { value: .95 }, uOro: { value: 0 }, uSem: { value: new T.Vector3 }, ...PIEDRA };
+    this.mat = (x = {}) => { const m = materialPiedra({ ...u, ...x }); m.fragmentShader = m.fragmentShader.replace('uniform vec3 uLp', 'uniform sampler2D tPc,tPf;uniform vec3 uSem;uniform float uPi;uniform float uOro;uniform vec3 uLp').replace('vec3 l=uLp-vL;', F_LOSA + 'vec3 l=uLp-vL;').replace('vec3(.17,.17,.34),cielo)', 'vec3(.17,.17,.34),cielo)*mix(.35,1.35,hu)').replace(/c=mix\(c,vec3\(\.17,\.12,\.30\)[^;]*;/, `c+=al*vec3(1.35,.62,.26)*max(0.,dot(N,normalize(vec3(-.30,.30,-.75))))*1.2;c+=vec3(1.5,.9,.32)*uOro*(.10+.5*pow(1.-max(dot(N,V),0.),2.));c=mix(c,vec3(.02,.13,.16),smoothstep(.03,-.20,vW.y)*.9);if(vW.y<-.34)discard;`); return m; };
     const m0 = this.mat(); this.m0 = m0; const lj = this.mat({ uEsc: { value: .30 }, uLuna: { value: .75 }, uK: { value: 0 } });
-    esc.add(malla(orilla(), m0)); this.lanka = malla(lanka(), lj); this.lanka.position.set(0, 0, -(FILAS + 5.2)); esc.add(this.lanka); this.resL = resplandor([1.8, .95, .35], 15); this.resL.position.set(0, 3.8, -(FILAS + 3)); this.resL.material.uniforms.uK.value = .32; esc.add(this.resL);
+    this.costa = malla(orilla(), m0); esc.add(this.costa); this.lanka = malla(lanka(), lj); this.lanka.position.set(0, 0, -(FILAS + 5.2)); esc.add(this.lanka); this.resL = resplandor([1.8, .95, .35], 15); this.resL.position.set(0, 3.8, -(FILAS + 3)); this.resL.material.uniforms.uK.value = .32; esc.add(this.resL);
+    this.falta = 2.5; Promise.all([traeDibujos('piedra-color', 'piedra-forma').then(([c, f]) => { PIEDRA.tPc.value = c; PIEDRA.tPf.value = f; PIEDRA.uPi.value = 1; }), traeLugar('puente').then(l => this.listo(l))]).catch(e => console.warn('Puente simple:', e.message)).finally(() => { this.falta = 0; });
     this.tramos = new T.Group; esc.add(this.tramos); this.piezas = new Map; this.escollos = new T.Group; esc.add(this.escollos);
     const c = document.createElement('canvas'); c.width = 278; c.height = 200; const x = c.getContext('2d'); x.scale(2, 2); x.fillStyle = '#fff'; x.fill(new Path2D(RAMA)); this.tRama = new T.CanvasTexture(c); this.tRama.anisotropy = 4;
     const gv = vanara(), gn = vanara({ piel: [.60, .38, .20], ropa: [.12, .24, .46], corona: 1 }), mv = this.mat({ uK: { value: .8 } }); this.gente = Array.from({ length: 11 }, (_, i) => { const q = malla(i ? gv : gn, mv); q.userData = { f: i * 1.7, x: ((i * 37) % 23) / 11.5 - 1, z: ((i * 53) % 19) / 19, e: i ? 1.05 + (i % 3) * .10 : 1.35 }; esc.add(q); return q; });
@@ -145,10 +153,16 @@ class Mar extends Base {
     esc.add(this.motas = new Particulas({ tipo: 'polvo', n: 90, semilla: 12, orden: 22, gen: r => ({ p: [(r() - .5) * 7, r() * 3, -r() * 9], v: [(r() - .5) * .12, .02 + r() * .06, 0], t0: -r() * 11, vida: 11, tam: .008 + r() * .014 }), arr: .01, bucle: 11, turb: .7, c0: [1.6, .9, .4], c1: [1.2, .6, .7] }));
     this.agua = Array.from({ length: 3 }, (_, i) => { const p = new Particulas({ reloj: true, tipo: 'gota', n: 110, semilla: 40 + i, orden: 19, grav: [0, -4.6, 0], arr: .5, estira: .03, c0: [.75, .95, 1.0], c1: [.10, .34, .40], gen: r => { const a = r() * TAU, v = .4 + r() * 1.1, l = .55 + r() * .4; return { p: [Math.cos(a) * l, .02, Math.sin(a) * l], v: [Math.cos(a) * v, 1.4 + r() * 2.0, Math.sin(a) * v], t0: r() * .08, vida: .5 + r() * .55, tam: .012 + r() * .026 }; } }), n = new Anillo([1.0, 1.1, 1.1], { piso: true, tam: 2.4 }); n.position.y = .04; esc.add(p, n); p.visible = false; return { p, n, t: -99 }; }); this.nA = 0;
   }
+  // la ciudad, la costa y las piedras preparadas de antemano, cuando llegan
+  listo(l) {
+    const { esc } = this, uK = { value: 1 }, j = this.j = juego(l, { uK, uFx: this.u.uFx }, { max: 106, cada: 24, noche: 1.15, luz: .8, mar: 1 }), a = j.una(0), b = j.una(1); a.position.set(0, 0, -(FILAS + 5.2)); esc.add(a, b); sacaMalla(this.lanka, this.costa); this.lanka = a; this.costa = b;
+    this.escollos.children.forEach(m => { m.geometry.dispose(); }); const L = this.dondeE ?? []; this.escollos.clear(); L.forEach(p => this.escollo(...p));
+  }
+  escollo(x, z, i) { if (!this.j) return false; const m = this.j.una(2 + i % 3), g = new T.Group; g.add(m); g.rotation.y = i * 1.9; g.position.set(x, .05, z); this.escollos.add(g); return true; }
   // el polvo de oro que deja Hanuman: cada mota nace donde él pasa
   rastro() { const n = 160, g = new T.BufferGeometry; this.rp = new Float32Array(n * 3).fill(-99); this.rt = new Float32Array(n).fill(-99); g.setAttribute('position', new T.BufferAttribute(this.rp, 3)); g.setAttribute('aT', new T.BufferAttribute(this.rt, 1)); const m = new T.ShaderMaterial({ transparent: true, depthWrite: false, blending: T.CustomBlending, blendSrc: T.OneFactor, blendDst: T.OneFactor, uniforms: { uT: G.uT, uA: { value: 800 } }, vertexShader: 'attribute float aT;uniform float uT,uA;varying float v;void main(){v=clamp((uT-aT)/1.5,0.,1.);vec3 p=position;p.y-=v*v*.35;gl_Position=projectionMatrix*viewMatrix*vec4(p,1.);gl_PointSize=uA*.10*(1.-v*.7)/gl_Position.w;}', fragmentShader: 'varying float v;void main(){float r=length(gl_PointCoord-.5)*2.;gl_FragColor=vec4(vec3(2.4,1.4,.45)*pow(max(0.,1.-r),2.5)*(1.-v)*(1.-v),0.);}' }), p = new T.Points(g, m); p.frustumCulled = false; p.renderOrder = 21; this.esc.add(p); this.ri = 0; return p; }
   // quieta, alcanza con la mitad de los cuadros
-  get activa() { return !!(this.vuela || this.viaja || this.tiro || this.lista || this.fiestaM) || this.k < .97 || (this.tA ?? 0) < (this.hasta ?? 0); }
+  get activa() { return !!(this.vuela || this.viaja || this.tiro || this.lista || this.fiestaM) || this.k < .97 || this.falta > 0 || (this.tA ?? 0) < (this.hasta ?? 0); }
   alLiviano() { [this.motas].forEach(h => { h.visible = false; }); }
   alMedir() { const { M } = this; this.z = this.zona() ?? { x: M.w / 2, y: M.h * .42, ancho: M.w, alto: M.h * .55 }; this.chispas.material.uniforms.uA.value = M.H; }
   marca(casillas, canal, v) { for (const [x, y] of casillas) { const i = ((y + 3) * 7 + x + 3) * 4 + canal; if (y > -4 && y < 38) this.oc[i] = v; } this.tO.needsUpdate = true; }
@@ -164,7 +178,7 @@ class Mar extends Base {
     p.lerp(p1, v); m.lerp(m1, v); p.x += M.incl.x * .30 * q + Math.sin(t * 63) * this.s.temblor * .02; p.y += M.incl.y * .16 * q; c.position.copy(p); c.lookAt(m); c.updateMatrixWorld();
   }
   cada(t) {
-    const { M } = this, q = M.reducido ? 0 : 1, dt = Math.min(.05, Math.max(0, t - (this.tA ?? t))), va = k => q ? 1 - Math.exp(-dt * k) : 1; this.tA = t; this.k += (1 - this.k) * va(2); this.ver += (this.verM - this.ver) * va(2.0); this.fiesta += (this.fiestaM - this.fiesta) * va(1); const ce = this.desde + (this.filas - 1 - this.atras) / 2, R = this.filas + this.atras; this.cen = this.cen == null ? ce : this.cen + (ce - this.cen) * va(2.2); this.filR = this.filR == null ? R : this.filR + (R - this.filR) * va(2.2);
+    const { M } = this, q = M.reducido ? 0 : 1, dt = Math.min(.05, Math.max(0, t - (this.tA ?? t))), va = k => q ? 1 - Math.exp(-dt * k) : 1; this.tA = t; if ((this.falta -= dt) <= 0) this.k += (1 - this.k) * va(2); this.ver += (this.verM - this.ver) * va(2.0); this.fiesta += (this.fiestaM - this.fiesta) * va(1); const ce = this.desde + (this.filas - 1 - this.atras) / 2, R = this.filas + this.atras; this.cen = this.cen == null ? ce : this.cen + (ce - this.cen) * va(2.2); this.filR = this.filR == null ? R : this.filR + (R - this.filR) * va(2.2);
     if (this.viaja) { const f = (t - this.viaja.t) / 7.5; this.vuelo = f * f * (3 - 2 * f); if (f >= 1) { this.vuelo = 1; const g = this.viaja.f; this.viaja = null; g(); } }
     this.camara(t, q); this.s.temblor *= Math.exp(-dt * 6);
     this.dia.set(this.desde, this.desde + this.filas, 1 - this.ver, 0);
@@ -197,7 +211,7 @@ class Mar extends Base {
   // arma (o rearma, si giró) la piedra `id` con esas casillas
   piedra(id, forma) {
     const cl = JSON.stringify(forma); let o = this.piezas.get(id); if (o?.cl === cl) return o; if (o) { this.esc.remove(o.g); o.g.traverse(m => m.geometry?.dispose()); }
-    const uO = { uOro: { value: 0 }, uLp: { value: new T.Vector3(0, 1.2, 0) }, uK: { value: .25 } }, h = [...id].reduce((s, c) => s * 31 + c.charCodeAt(0) | 0, 7), g = new T.Group; g.add(malla(roca(forma, Math.abs(h % 97), COLORES[Math.abs(h) % 6]), this.mat(uO)));
+    const uO = { uOro: { value: 0 }, uLp: { value: new T.Vector3(0, 1.2, 0) }, uK: { value: .25 }, uSem: { value: new T.Vector3 } }, h = [...id].reduce((s, c) => s * 31 + c.charCodeAt(0) | 0, 7), g = new T.Group; uO.uSem.value.set(h % 17 * .37, h % 5 * .61, h % 23 * .29); g.add(malla(roca(forma, Math.abs(h % 97), COLORES[Math.abs(h) % 6]), this.mat(uO)));
     const cx = forma.reduce((s, c) => s + c[0], 0) / forma.length, cy = forma.reduce((s, c) => s + c[1], 0) / forma.length, ce = forma.reduce((a, b) => Math.hypot(a[0] - cx, a[1] - cy) < Math.hypot(b[0] - cx, b[1] - cy) ? a : b), uR = { value: 0 };
     const w = new T.Mesh(new T.PlaneGeometry(.78, .56), new T.ShaderMaterial({ transparent: true, depthWrite: false, blending: T.CustomBlending, blendSrc: T.OneFactor, blendDst: T.OneFactor, uniforms: { t: { value: this.tRama }, uR }, vertexShader: 'varying vec2 v;void main(){v=uv;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}', fragmentShader: 'varying vec2 v;uniform sampler2D t;uniform float uR;void main(){float a=texture2D(t,v).a,b=texture2D(t,v,3.5).a;gl_FragColor=vec4(vec3(2.3,1.25,.38)*(a*.60+b*b*.5)*uR,0.);}' })); w.rotation.x = -Math.PI / 2; w.position.set(ce[0], ALTO + .035, -ce[1]); w.renderOrder = 7; g.add(w); this.esc.add(g);
     if (o) g.position.copy(o.g.position); else g.position.set(0, 2, -this.cen); o = { cl, g, u: uO, uR, cx, cy, n: forma.length, x: 0, y: .6, y0: .6, z: 0, oro: 0, rama: 0, f: h % 7, vale: false, cae: null }; this.piezas.set(id, o); return o;
@@ -211,7 +225,7 @@ export async function abrirMar(lienzo) {
   function suelta(id, forma, x, y, desde = null) { const o = E.piedra(id, forma); previas.length && (E.marca(previas, 1, 0), previas = []); Object.assign(o, { x: x - 1, z: -(y + E.desde), cel: mundo(forma.map(c => [c[0] + x, c[1] + y])), cae: v.t, toco: 0, vale: false }); o.y0 = desde ?? Math.max(.45, o.g.position.y); return new Promise(ok => { o.alCaer = ok; }); }
   function saca(id) { const o = E.piezas.get(id); if (!o) return; if (o.cae != null) E.marca(o.cel, 0, 0); o.cae = null; o.vale = false; }
   function quita(id) { const o = E.piezas.get(id); if (!o) return; saca(id); E.esc.remove(o.g); o.g.traverse(m => m.geometry?.dispose()); E.piezas.delete(id); }
-  function escollo(x, y) { const g = bola(.40, 4), P = g.attributes.position; for (let i = 0; i < P.count; i++) { const a = P.getX(i), b = P.getY(i), c = P.getZ(i), k = 1 + .35 * ruido(a * 5 + x * 3, b * 5, c * 5 + y); P.setXYZ(i, a * k * 1.05, b * k * 1.15, c * k * 1.05); } g.computeVertexNormals(); const m = malla(junta([pieza(g, { c: [.24, .27, .25] })]), E.m0); m.position.set(x - 1, .05, -(y + E.desde)); E.escollos.add(m); E.marca([[x, y + E.desde]], 0, 255); }
+  function escollo(x, y) { const i = E.escollos.children.length; (E.dondeE ??= []).push([x - 1, -(y + E.desde), i]); E.marca([[x, y + E.desde]], 0, 255); if (E.escollo(x - 1, -(y + E.desde), i)) return; const g = bola(.40, 4), P = g.attributes.position; for (let i = 0; i < P.count; i++) { const a = P.getX(i), b = P.getY(i), c = P.getZ(i), k = 1 + .35 * ruido(a * 5 + x * 3, b * 5, c * 5 + y); P.setXYZ(i, a * k * 1.05, b * k * 1.15, c * k * 1.05); } g.computeVertexNormals(); const m = malla(junta([pieza(g, { c: [.24, .27, .25] })]), E.m0); m.position.set(x - 1, .05, -(y + E.desde)); E.escollos.add(m); }
   const manejo = {
     alCortarse(f) { v.alCortarse(() => { E.viaja?.f(); E.vuela?.f?.(); E.tiro?.f(); E.piezas.forEach(o => o.alCaer?.()); f(); }); },
     zona(f) { E.zona = f; E.alMedir(); },
@@ -219,7 +233,7 @@ export async function abrirMar(lienzo) {
     // `base` son las casillas que ya vienen hechas; `atras`, cuánta costa se ve
     dia({ desde, filas, escollos, base = [], hechos, atras = 0 }) {
       [...E.piezas.keys()].forEach(id => { if (!hechos || !id.startsWith('hecho')) quita(id); }); Object.assign(E, { desde, filas, atras, camino: null, tiro: null, verM: 0, vuelo: null, fiestaM: 0, frente: desde - .6 });
-      E.escollos.clear(); E.tramos.clear(); E.oc.fill(0); E.tO.needsUpdate = true;
+      E.escollos.clear(); E.dondeE = []; E.tramos.clear(); E.oc.fill(0); E.tO.needsUpdate = true;
       // los tramos de los días anteriores
       const m = E.mat({ uLp: { value: new T.Vector3(0, .6, -desde) }, uK: { value: .7 } }); for (const h of hechos) { E.tramos.add(malla(roca(h.casillas, h.desde + 3, [.56, .42, .36]), E.m0)); const r = E.tramos.children.at(-1); r.position.set(-1, 0, -h.desde); E.tramos.add(malla(barandas(h.filas, h.desde), m)); E.marca(h.casillas.map(([x, y]) => [x, y + h.desde]), 0, 255); }
       E.marca([[0, -1], [1, -1], [2, -1], [0, -2], [1, -2], [2, -2]], 0, 0); escollos.forEach(([x, y]) => escollo(x, y));
