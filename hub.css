@@ -91,7 +91,7 @@
 @media (max-height: 480px) and (orientation: landscape) {
   .hub-header { padding-top: 8px; align-items: center; }
   .hub-header-centro { display: flex; align-items: baseline; gap: 12px; margin-left: 52px; } /* el lugar del "?" */
-  .hub-wordmark { font-size: 1.35rem; }
+  .hub-wordmark { font-size: 1.35rem; white-space: nowrap; }
   .hub-header .bolsa { margin-top: 0; }
   .hub-pie { display: flex; align-items: center; gap: 8px; padding: 0 12px 6px; }
   .hub-rumbos { flex: none; margin: 0 auto; }

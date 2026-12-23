@@ -153,7 +153,7 @@ function construirCielo(n) {
 
 function renderHeader() {
   const n = personajes.filter(p => estaDesbloqueada(p.id)).length;
-  document.getElementById("hub-contador").textContent = `${n} de ${personajes.length} héroes descubiertos`;
+  document.getElementById("hub-contador").innerHTML = `${iconoUI("coleccion")}${n} de ${personajes.length} héroes`;
   document.getElementById("hub-avatar").textContent = (estado.nombre || "F").trim().charAt(0).toUpperCase() || "F";
 }
 
