@@ -108,6 +108,24 @@ Zeus, Orfeo, Medea y Midas se rehicieron de cero. Las otras siete conservan la c
 | Iris | Abre la tormenta para salvar un barco | Apolonio de Rodas, Argonáuticas 4.753-841. Que el arcoíris abra la tormenta es interpretación |
 | Pegaso | De un golpe de casco hace nacer una fuente | Ovidio, Metamorfosis 5.254-263 |
 
+### Séptima tanda: egipcias y secundarios (23/12/2026)
+
+La puesta en escena es interpretación; el episodio sale de los capítulos del juego, con su cita en `fuentes/romana-egipcia.json`.
+
+| Personaje | Episodio elegido | Capítulo del juego |
+|---|---|---|
+| Ra | Frena a Apofis desde su barca | El sol que se hizo a sí mismo |
+| Osiris | Vuelve de la muerte y la tierra brota | Catorce lugares, un solo rey |
+| Isis | Cuida al niño escondida en los pantanos | El niño que nadie encontró |
+| Set | Levanta la tormenta de arena | El hipopótamo rojo; El alma en la Osa |
+| Anubis | Cierra el paso ante la puerta, con la balanza | El que pregunta el nombre de la puerta |
+| Bastet | El sistro espanta a la tormenta | El sonajero que espanta tormentas |
+| Thot | Le gana a la luna los cinco días | Los cinco días ganados a la luna |
+| Hathor | La leona ve el campo rojo y se calma | La leona que bebió cerveza roja |
+| Maat | Pone su pluma frente al corazón | La pluma frente al corazón |
+
+Si una carta trae a otro personaje del juego, se adjunta la carta de ese personaje al pedido (regla de Willy, 23/12/2026). Con ese criterio se igualaron Dioniso (en Midas), Eneas (en Sibila), Apolo (en Dafne) y las cabezas de Cerbero.
+
 ## Fuentes y límites de la investigación
 
 - Frigg: *Gylfaginning*, capítulos de las diosas y conocimiento del destino: https://www.gutenberg.org/files/18947/18947-h/18947-h.htm y https://www.mythopedia.com/library/prose-edda-brodeur-1916/gylfaginning/ . Sustentan su posición y conocimiento; el vestido y borde tejido son diseño.

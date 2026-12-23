@@ -22,16 +22,16 @@ Isis y Maat se reemplazaron el mismo día por versiones que coinciden con la car
 
 | Personaje (ID) | Imagen integrada | Estado de aprobación |
 |---|---|---|
-| Ra (`ra`) | [imagenes/ra.jpg](../imagenes/ra.jpg) | Sin constancia (cargada en borrador) |
-| Osiris (`osiris`) | [imagenes/osiris.jpg](../imagenes/osiris.jpg) | Sin constancia (cargada en borrador) |
-| Isis (`isis`) | [imagenes/isis.jpg](../imagenes/isis.jpg) | Sin constancia (cargada en borrador) |
+| Ra (`ra`) | [imagenes/ra.jpg](../imagenes/ra.jpg) | Rehecha el 2026-12-23; Willy pidió publicarla (`criterio_riqueza_narrativa_2026-11-04.md`, séptima tanda) |
+| Osiris (`osiris`) | [imagenes/osiris.jpg](../imagenes/osiris.jpg) | Rehecha el 2026-12-23; Willy pidió publicarla (`criterio_riqueza_narrativa_2026-11-04.md`, séptima tanda) |
+| Isis (`isis`) | [imagenes/isis.jpg](../imagenes/isis.jpg) | Rehecha el 2026-12-23; Willy pidió publicarla (`criterio_riqueza_narrativa_2026-11-04.md`, séptima tanda) |
 | Horus (`horus`) | [imagenes/horus.jpg](../imagenes/horus.jpg) | Sin constancia (cargada en borrador) |
-| Set (`set`) | [imagenes/set.jpg](../imagenes/set.jpg) | Sin constancia (cargada en borrador) |
-| Anubis (`anubis`) | [imagenes/anubis.jpg](../imagenes/anubis.jpg) | Sin constancia (cargada en borrador) |
-| Bastet (`bastet`) | [imagenes/bastet.jpg](../imagenes/bastet.jpg) | Sin constancia (cargada en borrador) |
-| Thot (`thot`) | [imagenes/thot.jpg](../imagenes/thot.jpg) | Sin constancia (cargada en borrador) |
-| Hathor (`hathor`) | [imagenes/hathor.jpg](../imagenes/hathor.jpg) | Sin constancia (cargada en borrador) |
-| Maat (`maat`) | [imagenes/maat.jpg](../imagenes/maat.jpg) | Sin constancia (cargada en borrador) |
+| Set (`set`) | [imagenes/set.jpg](../imagenes/set.jpg) | Rehecha el 2026-12-23; Willy pidió publicarla (`criterio_riqueza_narrativa_2026-11-04.md`, séptima tanda) |
+| Anubis (`anubis`) | [imagenes/anubis.jpg](../imagenes/anubis.jpg) | Rehecha el 2026-12-23; Willy pidió publicarla (`criterio_riqueza_narrativa_2026-11-04.md`, séptima tanda) |
+| Bastet (`bastet`) | [imagenes/bastet.jpg](../imagenes/bastet.jpg) | Rehecha el 2026-12-23; Willy pidió publicarla (`criterio_riqueza_narrativa_2026-11-04.md`, séptima tanda) |
+| Thot (`thot`) | [imagenes/thot.jpg](../imagenes/thot.jpg) | Rehecha el 2026-12-23; Willy pidió publicarla (`criterio_riqueza_narrativa_2026-11-04.md`, séptima tanda) |
+| Hathor (`hathor`) | [imagenes/hathor.jpg](../imagenes/hathor.jpg) | Rehecha el 2026-12-23; Willy pidió publicarla (`criterio_riqueza_narrativa_2026-11-04.md`, séptima tanda) |
+| Maat (`maat`) | [imagenes/maat.jpg](../imagenes/maat.jpg) | Rehecha el 2026-12-23; Willy pidió publicarla (`criterio_riqueza_narrativa_2026-11-04.md`, séptima tanda) |
 
 ## Inventario histórico del 7/11/2026
 
@@ -74,10 +74,10 @@ Todas las imágenes de la columna «Imagen integrada» están integradas. La col
 | Casandra (`casandra`) | [imagenes/casandra.jpg](../imagenes/casandra.jpg) | — | Retocada en diciembre de 2026 sobre la anterior, con más magia; se aprueba al mergear su PR. | — | Tercera tanda |
 | Casiopea (`casiopea`) | [imagenes/casiopea.jpg](../imagenes/casiopea.jpg) | — | Aprobada por Willy en la carpeta `02_Aprobadas` de Drive, noviembre de 2026; integrada en diciembre. Cinco estrellas en W inequívoca y trono completo | — | Archivo `06_casiopea_TESEO_20261107T1720.png` |
 | Cástor y Pólux (`castor_polux`) | [imagenes/castor_polux.jpg](../imagenes/castor_polux.jpg) | — | Rehecha en diciembre de 2026; se aprueba al mergear el PR #75. Cástor domador de caballos y Pólux boxeador (Ilíada 3); luz compartida por la inmortalidad: interpretación artística | — | [PR #75](https://github.com/willyesposito/JuegoMitosFeli/pull/75) |
-| Cerbero (`cerbero`) | [imagenes/cerbero.jpg](../imagenes/cerbero.jpg) | — | Rehecha el 2026-12-22 sobre la carta anterior, elegida por Willy. La Sibila le muestra la torta de miel | — | `criterio_riqueza_narrativa_2026-11-04.md`, sexta tanda |
+| Cerbero (`cerbero`) | [imagenes/cerbero.jpg](../imagenes/cerbero.jpg) | — | Rehecha el 2026-12-22 sobre la carta anterior, elegida por Willy. La Sibila le muestra la torta de miel Cabezas rehechas el 2026-12-23 para igualar las de Sibila y Hades. | — | `criterio_riqueza_narrativa_2026-11-04.md`, sexta tanda |
 | Circe (`circe`) | [imagenes/circe.jpg](../imagenes/circe.jpg) | — | Retocada en diciembre de 2026 sobre la anterior, con más magia; se aprueba al mergear su PR. | — | Tercera tanda |
 | Cronos (`cronos`) | [imagenes/cronos.jpg](../imagenes/cronos.jpg) | — | Rehecha en diciembre de 2026; se aprueba al mergear el PR #75. Hoz y piedra envuelta en pañales en lugar de Zeus (Teogonía); rayo de luz y titanes en las nubes: interpretación artística | — | [PR #75](https://github.com/willyesposito/JuegoMitosFeli/pull/75) |
-| Dafne (`dafne`) | [imagenes/dafne.jpg](../imagenes/dafne.jpg) | — | Rehecha el 2026-12-23; se aprueba al mergear. Apolo está por alcanzarla y ella ya es árbol; su padre, el río, la ayuda | — | `criterio_riqueza_narrativa_2026-11-04.md`, sexta tanda |
+| Dafne (`dafne`) | [imagenes/dafne.jpg](../imagenes/dafne.jpg) | — | Rehecha el 2026-12-23; se aprueba al mergear. Apolo está por alcanzarla y ella ya es árbol; su padre, el río, la ayuda Apolo igualado a su carta el 2026-12-23. | — | `criterio_riqueza_narrativa_2026-11-04.md`, sexta tanda |
 | Dédalo (`dedalo`) | [imagenes/dedalo.jpg](../imagenes/dedalo.jpg) | — | Aprobada por Willy en la carpeta `02_Aprobadas` de Drive, noviembre de 2026; integrada en diciembre. Alas en construcción, plano y laberinto al fondo | — | Archivo `05_dedalo_TESEO_20261107T1720.png` |
 | Deméter (`demeter`) | [imagenes/demeter.jpg](../imagenes/demeter.jpg) | — | Rehecha el 2026-12-23; se aprueba al mergear. El campo se congeló y vuelve a brotar al ver a su hija | — | `criterio_riqueza_narrativa_2026-11-04.md`, sexta tanda |
 | Dido (`dido`) | [imagenes/dido.jpg](../imagenes/dido.jpg) | — | Retocada en diciembre de 2026 sobre la anterior, con más magia; se aprueba al mergear su PR. | — | Tercera tanda |
@@ -108,7 +108,7 @@ Todas las imágenes de la columna «Imagen integrada» están integradas. La col
 | Loki (`loki`) | [imagenes/loki.jpg](../imagenes/loki.jpg) | — | Rehecha de cero el 2026-12-22, elegida por Willy. Su sombra muestra la yegua y el salmón; la sombra es interpretación | — | `criterio_riqueza_narrativa_2026-11-04.md`, sexta tanda |
 | Medea (`medea`) | [imagenes/medea.jpg](../imagenes/medea.jpg) | — | Rehecha el 2026-12-22 con el criterio de tensión; se aprueba al mergear. Duerme al dragón del vellocino con canto y enebro (Argonáuticas 4) | — | `criterio_riqueza_narrativa_2026-11-04.md`, quinta tanda |
 | Medusa (`medusa`) | [imagenes/medusa.jpg](../imagenes/medusa.jpg) | — | Rehecha en diciembre de 2026; se aprueba al mergear su PR. Animales y plantas de piedra, sin personas (Metamorfosis 4) | — | Tanda 2, [episodios y fuentes](criterio_riqueza_narrativa_2026-11-04.md) |
-| Midas (`midas`) | [imagenes/midas.jpg](../imagenes/midas.jpg) | — | Rehecha el 2026-12-22 con el criterio de tensión; se aprueba al mergear. El banquete se vuelve oro y Dioniso mira (Ovidio, Metamorfosis 11). Se borraron tenedor y cuchillo | — | `criterio_riqueza_narrativa_2026-11-04.md`, quinta tanda |
+| Midas (`midas`) | [imagenes/midas.jpg](../imagenes/midas.jpg) | — | Rehecha el 2026-12-22 con el criterio de tensión; se aprueba al mergear. El banquete se vuelve oro y Dioniso mira (Ovidio, Metamorfosis 11). Se borraron tenedor y cuchillo Dioniso igualado a su carta el 2026-12-23. | — | `criterio_riqueza_narrativa_2026-11-04.md`, quinta tanda |
 | Minotauro (`minotauro`) | [imagenes/minotauro.jpg](../imagenes/minotauro.jpg) | — | Rehecha en diciembre de 2026; se aprueba al mergear su PR. Laberinto de noche, hilo rojo y estrellas en el pelaje (interpretación) | — | Tanda 2, [episodios y fuentes](criterio_riqueza_narrativa_2026-11-04.md) |
 | Narciso (`narciso`) | [imagenes/narciso.jpg](../imagenes/narciso.jpg) | — | Rehecha el 2026-12-23, elegida por Willy. El reflejo le sonríe y Eco lo mira | — | `criterio_riqueza_narrativa_2026-11-04.md`, sexta tanda |
 | Nausícaa (`nausicaa`) | [imagenes/nausicaa.jpg](../imagenes/nausicaa.jpg) | — | Retocada en diciembre de 2026 sobre la anterior, con más magia; se aprueba al mergear su PR. | — | Tercera tanda |
