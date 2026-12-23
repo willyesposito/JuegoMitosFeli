@@ -90,15 +90,22 @@ void main(){
   float ho=max(0.,-s)*pow(uGr,.55);vec3 mar=mix(vec3(.10,.44,.46),vec3(.030,.17,.30),smoothstep(0.,.9,ho));mar=mix(mar,vec3(.012,.062,.165),smoothstep(.5,5.,ho));mar*=.62+.75*o;
   vec3 R=reflect(-V,n);float fr=pow(1.-max(dot(n,V),0.),4.);mar+=mix(vec3(.10,.12,.30),vec3(.95,.52,.34),smoothstep(-.2,.9,-R.x*.6+R.y*.5))*fr*1.3;
   // los destellos salen de ondas chicas: muchos puntos finos en vez de manchas
+  float sol=max(dot(R,normalize(vec3(-.42,.62,.66))),0.),so2=sol*.995;
+  #ifndef LIVIANO
   vec2 ec=e*.32;
-  #define ONDA(q) (olas((q)*6.3+3.,vec2(t*.022,-t*.016))+olas((q)*11.7,vec2(-t*.03,t*.02))*.5)
-  float o2=ONDA(p);vec3 n2=normalize(n+vec3(o2-ONDA(p+ec.xy),o2-ONDA(p+ec.yx),0.)*1.3);float sol=max(dot(R,normalize(vec3(-.42,.62,.66))),0.),so2=max(dot(reflect(-V,n2),normalize(vec3(-.42,.62,.66))),0.);mar*=.82+.36*o2;mar+=vec3(1.7,1.02,.52)*(pow(so2,190.)*.85+pow(sol,10.)*.13)*(.35+.65*smoothstep(-1.,1.,vS.y-vS.x));
+  #define ONDA(q) (fb((q)*uE*9.+vec2(t*.022,-t*.016))*1.35)
+  float o2=ONDA(p);vec3 n2=normalize(n+vec3(o2-ONDA(p+ec.xy),o2-ONDA(p+ec.yx),0.)*1.3);so2=max(dot(reflect(-V,n2),normalize(vec3(-.42,.62,.66))),0.);mar*=.82+.36*o2;
+  #endif
+  mar+=vec3(1.7,1.02,.52)*(pow(so2,190.)*.85+pow(sol,10.)*.13)*(.35+.65*smoothstep(-1.,1.,vS.y-vS.x));
   // la espuma llega a la costa en tandas
   float es=fb(p*uGr*.35+vec2(t*.01,0.));float on=ho*7.-es*1.1;mar+=vec3(.75,.85,.90)*(exp(-ho*30.)*.55+smoothstep(.75,1.,sin(on*5.+t*.9))*exp(-ho*5.5)*.30*es*1.6);
   c=mar;}
   if(tierra>0.){
     float a=alto(p,s,uGr);vec2 d=vec2(max(px*1.4,.016/uE),0.);vec3 N=normalize(vec3(-(alto(p+d.xy,costa(p+d.xy),uGr)-a),-(alto(p+d.yx,costa(p+d.yx),uGr)-a),d.x*uE/uAlt*1.0));
-    float r=lejos(p).g,m=fb(p*.09+.2),f=fb(p*uGr*.16+.6),g2=olas(p*4.6+1.,vec2(0.)),g3=olas(p*4.6+1.+vec2(.010,-.008)/uE,vec2(0.));f=mix(f,g2,.35);N=normalize(N+vec3(-.62,.50,0.)*(g2-g3)*2.6);
+    float r=lejos(p).g,m=fb(p*.09+.2),f=fb(p*uGr*.16+.6);
+    #ifndef LIVIANO
+    float g2=fb(p*uGr*.24+1.),g3=fb((p+vec2(.0022,-.0017)/uE)*uGr*.24+1.);f=mix(f,g2,.35);N=normalize(N+vec3(-.62,.50,0.)*(g2-g3)*2.6);
+    #endif
     float seco=clamp(smoothstep(62.,49.,p.y+(m-.5)*9.)+smoothstep(80.,92.,p.x)*smoothstep(66.,58.,p.y),0.,1.);
     vec3 v=mix(vec3(.115,.185,.075),vec3(.30,.27,.115),smoothstep(.30,.68,m*.6+f*.4));v=mix(v,vec3(.58,.43,.27)*(.72+.45*f),seco);
     v=mix(v,vec3(.30,.225,.20)*(.6+.8*f),smoothstep(.34,.62,a+(f-.5)*.2));float ni=smoothstep(.70,.86,a+(f-.5)*.25)*smoothstep(58.,64.,p.y);v=mix(v,vec3(.92,.93,1.04),ni);

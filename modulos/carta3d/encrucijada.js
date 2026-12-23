@@ -55,7 +55,7 @@ vec3 sueloFino(vec3 o,vec3 d){
 void main(){vec3 d=normalize(vR);vec3 c=d.y>0.?cielo(d):uDib>.5?sueloFino(cameraPosition,d):suelo(cameraPosition,d);float ho=exp(-abs(d.y)*55.);c+=(vec3(.10,.08,.20)+uCo*.22*exp(-abs(d.x)*4.))*ho*(.5+fb(vec2(d.x*1.5+uT*.006,.4)));gl_FragColor=vec4(c*uK,1.);}`;
 
 /* Matas de pasto a los costados del camino: cada brizna es una tirita que se mece. Comparten las luces del suelo. */
-function matas(u) {
+function matas(u, quietas) {
   const n = 15000, P = new Float32Array(n * 15), B = new Float32Array(n * 20), I = new Uint32Array(n * 9); let i = 0, q = 7; const r = () => (q = (q * 16807) % 2147483647) / 2147483647;
   for (let v = 0; v < 9e5 && i < n;) {
     v++; const z = 4 - r() ** 1.5 * 11, X = (r() * 2 - 1) * (2.2 + (4 - z) * .55), o = 2.2 - z, w = .62, k = o < 0 ? Math.abs(X) - w * 1.12 : Math.min(Math.abs(X) - w, Math.min(Math.abs(X - (o * .3 + o * o * .03)), Math.abs(X + (o * .3 + o * o * .03))) - w * .86, Math.max(Math.abs(X) - w * 1.5, o - 1.2) + 9);
@@ -63,7 +63,7 @@ function matas(u) {
     const g = 5 + (r() * 7 | 0); for (let j = 0; j < g && i < n; j++, i++) { const a = r() * TAU, h = (.05 + .11 * r() * r() + .03 * r()) * (1 + .5 * Math.exp(-k * 3)), x = X + (r() - .5) * .09, y = z + (r() - .5) * .09; for (let m = 0; m < 5; m++) { P.set([x, 0, y], (i * 5 + m) * 3); B.set([m === 4 ? 0 : m % 2 ? 1 : -1, [0, 0, .5, .5, 1][m], a, h], (i * 5 + m) * 4); } I.set([0, 1, 2, 2, 1, 3, 2, 3, 4].map(m => i * 5 + m), i * 9); }
   }
   const g = new T.BufferGeometry; g.setAttribute('position', new T.BufferAttribute(P.subarray(0, i * 15), 3)); g.setAttribute('aB', new T.BufferAttribute(B.subarray(0, i * 20), 4)); g.setIndex(new T.BufferAttribute(I.subarray(0, i * 9), 1));
-  return malla(g, new T.ShaderMaterial({ side: T.DoubleSide, uniforms: { ...u, uT: G.uT }, vertexShader: /* glsl */`attribute vec4 aB;uniform float uT,uTi,uEncien;uniform vec3 uCo,uT1,uT2;varying vec3 vC;
+  return malla(g, new T.ShaderMaterial({ side: T.DoubleSide, uniforms: { ...u, uT: quietas ? { value: 0 } : G.uT }, vertexShader: /* glsl */`attribute vec4 aB;uniform float uT,uTi,uEncien;uniform vec3 uCo,uT1,uT2;varying vec3 vC;
 void main(){float t=aB.y,h=aB.w;vec2 D=vec2(cos(aB.z),sin(aB.z)),S=vec2(-D.y,D.x);float vi=sin(uT*1.3+position.x*1.7+position.z*.9)*.25+sin(uT*2.9+aB.z*3.)*.10;vec3 p=position;p.xz+=S*aB.x*.0055*(1.-t*.4)+D*t*t*h*.55+vec2(vi,vi*.3)*t*t*h;p.y=h*t*(1.-.18*t);
   float e=fract(aB.z*7.3);vec3 al=mix(vec3(.10,.19,.07),vec3(.26,.32,.12),e)*(.22+.95*t),c=al*vec3(.50,.54,.95);
   vec3 L=uT1-p;c+=al*vec3(2.5,1.25,.50)*uTi/(1.+dot(L,L)*.62)*1.9;L=uT2-p;c+=al*vec3(2.5,1.25,.50)*uTi/(1.+dot(L,L)*.62)*1.9;vec2 H=p.xz-vec2(0.,${LEJOS.toFixed(1)});H*=vec2(1.15,.62);c+=al*uCo*(3.4+uEncien*5.)*(.6+.8*t)/(1.+dot(H,H)*.16);
@@ -140,7 +140,7 @@ class Cruce extends Base {
     // los preparados en el taller reemplazan a los simples a medida que llegan
     const trae = (cual, u, o) => traeLugar('cruce-' + cual).then(l => { const n = mallaLugar(l, { uK: u.uK, uFx: u.uFx }, o); quita(this[cual]); this[cual] = n; esc.add(n); }).catch(e => console.warn('Lugar simple:', cual, e.message));
     trae('pilar', this.uH, { max: 3.2 }); trae('poste', this.uA, { max: 3.2 }); trae('arboles', this.uC, { max: 9 });
-    traeDibujos('suelo-camino', 'suelo-pasto').then(([a, b]) => { const u = this.fondo.u; u.tCam.value = a; u.tPas.value = b; u.uDib.value = 1; if (!M.liviano) esc.add(matas(u)); }).catch(e => console.warn('Suelo simple:', e.message));
+    traeDibujos('suelo-camino', 'suelo-pasto').then(([a, b]) => { const u = this.fondo.u; u.tCam.value = a; u.tPas.value = b; u.uDib.value = 1; if (!M.liviano) esc.add(matas(u, M.reducido)); }).catch(e => console.warn('Suelo simple:', e.message));
     // fuegos: los dos del pilar, que miran al camino, y el del poste
     this.fuegos = [[.15, .25], [.15, .25], [.27, .46]].map(([w, h], i) => { const f = fuego([2.5, .95, .28], w * 1.25, h * 1.25), r = resplandor([1.9, .95, .50], i === 2 ? 2.2 : 1.3); esc.add(r, f); return { f, r, i }; });
     this.hito = malla(new T.BufferGeometry, materialPiedra(this.uL = u([0, 1.4, -1.2], [1, 1, 1], { uLuna: { value: 1.5 } }))); this.hito.position.z = LEJOS; this.hito.visible = false; esc.add(this.hito);
