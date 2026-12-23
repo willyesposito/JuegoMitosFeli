@@ -37,7 +37,7 @@ Si se mueve la cámara de una de esas pantallas, hay que revisar los puntos de v
 
 ## Las piezas sueltas
 
-`piezas.py` hace lo que el juego repite o mueve: `mictlan` (losas, estela, peñasco, laderas y puerta) y `puente` (la ciudad de Lanka, la costa y los escollos). Van todas en fila, separadas por la misma distancia, y el juego las separa con `juego()` de `islas-listas.js`. Los dibujos tallados son inventados y no dicen nada.
+`piezas.py` hace lo que el juego repite o mueve: `mictlan` (losas, estela, peñasco, laderas y puerta) y `puente` (la ciudad de Lanka y la costa). Van todas en fila, separadas por la misma distancia, y el juego las separa con `juego()` de `islas-listas.js`. Los dibujos tallados son inventados y no dicen nada.
 
 - `SOLO=0,1 VER=2 AN=13 python piezas.py puente ver 6`: imagen rápida de esas piezas, dos por fila.
 - `TAM=2560 python piezas.py mictlan hornear 16` y `TAM=3072 python piezas.py puente hornear 12`, y después `empaca.py --lugar`. `mictlan` tarda unos veinte minutos.

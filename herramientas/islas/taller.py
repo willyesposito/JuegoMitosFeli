@@ -86,6 +86,9 @@ def material(clase, c):
         col = N.mezcla(N.mat('MULTIPLY', hondo, .72), col, tuple(x * .22 for x in c)); col = N.mezcla(N.mat('MULTIPLY', N.rampa(q[1], .3, .6), N.mat('ADD', .25, N.mat('MULTIPLY', gasta, .75))), col, (.05, .50, .47))
         col = N.mezcla(N.mat('MULTIPLY', grieta, .85), col, tuple(x * .10 for x in c)); col = N.mezcla(N.rampa(N.ao(.07), .85, .3, 0, .8), col, tuple(x * .16 for x in c))
         N.cierra(col, N.mat('SUBTRACT', N.mat('ADD', N.mat('MULTIPLY', m, .9), N.mat('MULTIPLY', f, .35)), N.mat('ADD', N.mat('ADD', N.mat('MULTIPLY', hondo, 1.5), N.mat('MULTIPLY', grieta, 1.6)), N.mat('MULTIPLY', poro, .5))), .75, .016)
+    elif clase == 'arena':                         # arena con las ondas que le deja el viento
+        g = N.ruido(1.4, 5, .5); d = N.n('VectorMath', {0: N.pos(), 1: N.n('VectorMath', {0: N.n('TexNoise', {'Scale': .9, 'Detail': 4, 'Vector': N.pos()}).outputs[1], 1: (.9, .9, .9)}, operation='MULTIPLY').outputs[0]}).outputs[0]; o_ = N.n('TexWave', {'Scale': 2.6, 'Distortion': 1.6, 'Detail': 2, 'Vector': d}, bands_direction='Y').outputs['Fac']; f = N.ruido(60, 3)
+        col = N.mezcla(N.rampa(g, .30, .70), tuple(x * .86 for x in c), tuple(min(1, x * 1.08) for x in c)); col = N.mezcla(N.mat('MULTIPLY', N.mat('SUBTRACT', 1, o_), .22), col, tuple(x * .55 for x in c)); col = N.mezcla(N.rampa(f, .60, .72, 0, .35), col, tuple(x * .5 for x in c)); N.cierra(N.mezcla(N.rampa(N.ao(.10), .85, .35, 0, .6), col, tuple(x * .35 for x in c)), N.mat('ADD', o_, N.mat('MULTIPLY', f, .25)), .55, .012)
     elif clase == 'barro':
         g = N.ruido(5, 6, .4); N.cierra(N.mezcla(N.rampa(N.ao(.08), .85, .35, 0, .6), N.mezcla(N.rampa(g, .32, .70), tuple(x * .72 for x in c), tuple(x * 1.25 for x in c)), tuple(x * .25 for x in c)), N.ruido(40, 4), .25, .006)
     elif clase == 'negro':                         # madera pintada de negro, lustrada

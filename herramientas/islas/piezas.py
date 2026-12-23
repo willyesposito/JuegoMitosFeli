@@ -67,7 +67,7 @@ def mictlan():
     estela(8 * PASO, 0); penasco(9 * PASO); ladera(10 * PASO + 2.6, 1); ladera(11 * PASO + 2.6, 2); puerta(12 * PASO)
     f = 12 * PASO; return dict(fuegos=[((f + s * 1.02, .50, .32), 1) for s in (-1, 1)] + [((f, .75, .35), .7)], dirs=[(a, e) for a in (-.35, 0, .35) for e in (.72, 1.0, 1.25)], E=108, luna=(-.42, .85, .16), cielo=(.12, .26, .34), abajo=(.03, .30, .30), fuerza=(4.2, .42, 9), color=(1.0, .50, .18))
 
-# ---------- El Puente de Rama: Lanka, la costa y los escollos ----------
+# ---------- El Puente de Rama: Lanka y la costa ----------
 ss = lambda a, b, x: (lambda t: t * t * (3 - 2 * t))(min(1, max(0, (x - a) / (b - a))))
 PIEDRA_O = (.86, .56, .26); ORO_M = (1, .70, .30); VENTANA = (1.9, 1.05, .36)
 def copa(x, y, z, r, s, c=(.05, .13, .05), clase='hoja'):   # copa de árbol
@@ -79,10 +79,10 @@ def palma(x, y, z, h, s, e=1):
     for i in range(13):
         a = i / 13 * math.tau + s; l = (.95 + .25 * r.random()) * e; sube = .30 + .5 * r.random(); V = []; F = []; T_ = []; n = 16; dx, dz = math.cos(a), math.sin(a)
         for j in range(n + 1): t = j / n; R = t * l; V.append((a0 + dx * R, b0 + l * (sube * t - (.62 + sube) * t * t), c0 + dz * R)); T_.append(.6)
-        for j in range(1, n):
-            t = j / n; an = .26 * e * math.sin(min(1, t * 1.15 + .12) * math.pi) + .03 * e
-            for q in (-1, 1): k = len(V); p = V[j]; p2 = V[j + 1]; V.append((p[0] - dz * q * an + dx * an * .55, p[1] - an * (.35 + .2 * r.random()), p[2] + dx * q * an + dz * an * .55)); T_.append(.2 + .5 * r.random()); F.append((j, j + 1, k) if q > 0 else (j + 1, j, k))
-        k = len(V); V += [(p[0], p[1] - .004, p[2]) for p in V]; F += [(c_ + k, b_ + k, a_ + k) for a_, b_, c_ in F]; o = malla('palma', g2b(V), F, material('hoja', (.07, .16, .05)), None, tono=T_ * 2); o['e'] = 0
+        for j in range(1, n):                    # hojitas largas a los dos lados del nervio, que se pisan entre ellas
+            t = j / n; an = .34 * e * math.sin(min(1, t * 1.05 + .16) * math.pi) ** .7 + .03 * e
+            for q in (-1, 1): k = len(V); p = V[j]; b = [(V[j + 1][h] - p[h]) * .9 for h in range(3)]; w = an * (.85 + .3 * r.random()); m = (p[0] - dz * q * w * .5 + dx * w * .34, p[1] - w * .10, p[2] + dx * q * w * .5 + dz * w * .34); V += [*(tuple(u[h] + b[h] * s_ for h in range(3)) for u, s_ in ((p, -.6), (p, 1), (m, -.6), (m, .8))), (p[0] - dz * q * w + dx * w * .8, p[1] - w * (.42 + .25 * r.random()), p[2] + dx * q * w + dz * w * .8)]; T_ += [.45, .45, .5 + .3 * r.random(), .5 + .3 * r.random(), .15 + .2 * r.random()]; F += [(k, k + 1, k + 3, k + 2), (k + 2, k + 3, k + 4)] if q > 0 else [(k + 1, k, k + 2, k + 3), (k + 3, k + 2, k + 4)]
+        k = len(V); V += [(p[0], p[1] - .004, p[2]) for p in V]; F += [tuple(x + k for x in reversed(f)) for f in F]; o = malla('palma', g2b(V), F, material('hoja', (.07, .16, .05)), None, tono=T_ * 2); o['e'] = 0
     for i in range(5): bolita((a0 + .06 * e * math.cos(i * 1.3), b0 - .05 * e, c0 + .06 * e * math.sin(i * 1.3)), .045 * e, 'barro', (.20, .12, .06))
 def bolita(p, r, clase, c, n=14, s=(1, 1, 1)): o = torno([(max(0, math.sin(i / 8 * math.pi)) * r, -math.cos(i / 8 * math.pi) * r) for i in range(9)], (0, 0, 0), n, clase, c, suave=80, tapas=False); o.data.transform(Matrix.Translation(Vector(a_b(*p))) @ Matrix.Diagonal((s[0], s[2], s[1], 1))); return o
 def ventana(x, y, z, w, h, a=0):                 # arco encendido; `a`: para dónde mira
@@ -154,7 +154,7 @@ def costa(X):
     def alto(x, z): r = math.hypot(x / 9.4, z / 3.4) * (1 + .10 * noise.noise(Vector((x * .55, z * .55, 1)))); return .52 * (1 - r ** 2.2) - .10 + .03 * noise.fractal(Vector((x * 1.8, z * 1.8, 0)), 1, 2, 4) + .012 * math.sin(z * 26 + 3 * noise.noise(Vector((x * .8, z, 3))))
     for i in range(n + 1):
         for j in range(m + 1): x, z = (i / n * 2 - 1) * 10, (j / m * 2 - 1) * 3.8; V.append((X + x, alto(x, z), z + 3.72))
-    F = [(i * (m + 1) + j, i * (m + 1) + j + 1, (i + 1) * (m + 1) + j + 1, (i + 1) * (m + 1) + j) for i in range(n) for j in range(m)]; o = pone('playa', V, F, 'barro', (.88, .64, .40), suave=80); alivia(o, 9000); o.data.shade_smooth()
+    F = [(i * (m + 1) + j, i * (m + 1) + j + 1, (i + 1) * (m + 1) + j + 1, (i + 1) * (m + 1) + j) for i in range(n) for j in range(m)]; o = pone('playa', V, F, 'arena', (.92, .80, .62), suave=80); alivia(o, 9000); o.data.shade_smooth()
     for x, z, h, s in ((-2.6, 2.6, 2.3, -1), (2.9, 2.9, 2.7, 1.1), (-4.0, 3.6, 2.9, .8), (4.4, 3.9, 2.4, -.9)): palma(X + x, alto(x, z - 3.72) - .05, z, h, s, 1.15)
     r = random.Random(4)
     for i in range(16): x = (r.random() * 2 - 1) * 6; z = 1.0 + r.random() * 2.6; abs(x) > 1.7 and roquita(X + x, alto(x, z - 3.72), z, .12 + .28 * r.random() ** 2, i)
@@ -164,7 +164,6 @@ def roquita(x, y, z, r, s, c=(.40, .33, .30), caras=500):
     pone_puntos(o, W); alivia(o, caras); o.data.shade_smooth(); o.data.set_sharp_from_angle(angle=.75); return o
 def puente():
     global PASO; PASO = 24; tallas(); lanka(0); [o.__setitem__('peso', .5) for o in OBJ]; n = len(OBJ); costa(PASO); [o.__setitem__('peso', .6) for o in OBJ[n:]]
-    for i in range(3): roquita((i + 2) * PASO, .05, 0, .44, i + 3, (.34, .38, .35), 2200)
     return dict(fuegos=[((s * .5, 1.9, 4.6), .5) for s in (-1, 1)] + [((0, 5.2, 1.6), 1), ((-3.5, 2.6, 3.4), .6), ((3.5, 2.6, 3.4), .6)], dirs=[(a, e) for a in (-.25, 0, .25) for e in (.03, .16)] + [(a, .9) for a in (-.3, .3)], E=106, luna=(-.80, .42, .34), sol=(1.0, .60, .34), cielo=(.42, .22, .36), abajo=(.30, .16, .16), fuerza=(3.6, .55, 26), color=(1.0, .58, .24))
 
 Q = globals()[ID](); n = 1 + round(max(v.co.x for o in OBJ for v in o.data.vertices) / PASO)

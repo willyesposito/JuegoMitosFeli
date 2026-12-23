@@ -56,8 +56,11 @@ void main(){
   c=mix(c,vec3(.010,.105,.130),smoothstep(-.12,-.80,vW.y)*.92);c=mix(c,vec3(.016,.14,.155),1.-exp(-max(0.,length(cameraPosition-vW)-17.)*.030));
 #endif
 #ifdef MAR
-  // lo que toca el mar se moja, se tiñe de agua y desaparece abajo; a lo lejos, la bruma del atardecer
-  c*=mix(.55,1.,smoothstep(.0,.09,vW.y));c=mix(c,vec3(.85,.42,.26),(1.-exp(-max(0.,length(cameraPosition-vW)-12.)*.020))*.42);c=mix(c,vec3(.02,.13,.16),smoothstep(.03,-.20,vW.y)*.9);if(vW.y<-.34)discard;
+  // el agua sube y baja en la orilla: moja, deja espuma y tapa lo de abajo; a lo lejos, la bruma del atardecer
+  float es=fb(vW.xz*1.1+uT*.01),ag=vW.y-(sin(uT*.9+vW.x*.7)+sin(uT*.6-vW.x*1.3+2.))*.010-(es-.5)*.07;if(ag<(vN.y>.75?-.13:-.015))discard;
+  c*=mix(.50,1.,smoothstep(.0,.08,ag));c=mix(c,vec3(.045,.34,.36)*(.7+.6*es),smoothstep(.004,-.075,ag));
+  float ola=.045*fract(uT*.11+vW.x*.03),fi=fb(vW.xz*4.3-uT*.03);c=mix(c,vec3(.80,.80,.78),clamp((smoothstep(.014,.0,abs(ag))+smoothstep(.010,.0,abs(ag+.055-ola))*(1.-ola*20.))*smoothstep(.34,.60,fi+es*.25),0.,1.)*.8);
+  c=mix(c,vec3(.85,.42,.26),(1.-exp(-max(0.,length(cameraPosition-vW)-12.)*.020))*.42);
 #endif
 #ifdef FIN
   // el piso se pierde en la sombra antes de su borde, para el lado de quien mira

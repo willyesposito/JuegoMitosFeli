@@ -238,9 +238,9 @@ def greca(x, s, y, h, z1, z0):      # meandro en relieve
 # ---------- El Viaje al Mictlán: el trono de Mictlantecuhtli, al final de la calzada ----------
 def bolaF(p, s, clase, c, n=40, e=0):           # bola estirada
     o = torno([(max(0, math.sin(i / 16 * math.pi)), -math.cos(i / 16 * math.pi)) for i in range(17)], (0, 0, 0), n, clase, c, e=e, suave=80, tapas=False); o.data.transform(Matrix.Translation(Vector(a_b(*p))) @ Matrix.Diagonal((s[0], s[2], s[1], 1))); return o
-def gira(o, p, r):                               # la acuesta de cara a quien mira y la lleva a su lugar; `r`: cuánto gira sobre sí
+def de_cara(o, p, r):                               # la acuesta de cara a quien mira y la lleva a su lugar; `r`: cuánto gira sobre sí
     o.data.transform(Matrix.Translation(Vector(a_b(*p))) @ Matrix.Rotation(r, 4, 'Y') @ Matrix.Rotation(math.pi / 2, 4, 'X')); return o
-def disco(p, R, c, clase='tallada', g=.05): return gira(torno([(0, 0), (R, 0), (R, g * .6), (R * .9, g), (R * .6, g), (R * .52, g * .55), (0, g * .55)], (0, 0, 0), 36, clase, c, suave=30), p, 0)
+def disco(p, R, c, clase='tallada', g=.05): return de_cara(torno([(0, 0), (R, 0), (R, g * .6), (R * .9, g), (R * .6, g), (R * .52, g * .55), (0, g * .55)], (0, 0, 0), 36, clase, c, suave=30), p, 0)
 def pluma(x, y, z, a, l, w, c, comba=.12, punta=.35):    # pluma larga: hoja con nervio, combada hacia atrás
     n = 16; V = []; F = []; dx, dy = math.sin(a), math.cos(a)
     for i in range(n + 1):
