@@ -449,6 +449,16 @@ function elegirMundo(id) {
   render();
 }
 
+// el tablero vuelve mezclado y sin nada elegido; los pares encontrados quedan
+function deCero() {
+  if (parError || (fase !== "apareando" && fase !== "categoria")) return;
+  fase = "apareando";
+  selG = null; selN = null; parEnCurso = null; enEscena = false;
+  if (mundos) { mundos.vacia(); mundos.suelta(0); mundos.suelta(1); }
+  armarTablero();
+  render();
+}
+
 /* ---------- Render general ---------- */
 
 function render() {
@@ -495,6 +505,7 @@ async function iniciar() {
   }
 
   document.getElementById("espejo-area").classList.remove("oculto");
+  document.getElementById("espejo-cero").addEventListener("click", deCero);
   // arranca en el primer mundo que todavía tenga reflejos por encontrar
   elegirMundo(abiertos.find(id => delMundo(jugables, id).some(par => !hecho(par))) || abiertos[0]);
 

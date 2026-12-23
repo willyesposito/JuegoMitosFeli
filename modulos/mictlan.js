@@ -228,6 +228,18 @@ async function olfatear() {
   mostrarTurno();
 }
 
+// el mismo tablero desde la partida; Olfatear sigue valiendo una sola vez
+function deCero() {
+  if (quieto) return;
+  ronda++; pendiente = null; sigueA = null; historia = [];
+  if (vivo()) { nivel.peligro.sopla = 0; nivel.peligro.aviso = false; }
+  ahora = MICTLAN.inicio(nivel);
+  if (mundo) mundo.nivel(nivel, ahora);
+  ponerLuz(true);
+  quieto = true;
+  jugar();
+}
+
 /* ---------- Etapas ---------- */
 
 function guia(texto) { $m("guia").textContent = texto; }
@@ -331,6 +343,7 @@ async function iniciar() {
   $m("esperar").addEventListener("click", () => mover(null));
   $m("olfatear").addEventListener("click", olfatear);
   $m("deshacer").addEventListener("click", deshacer);
+  $m("cero").addEventListener("click", deCero);
   const hechas = progresoAventura("mictlan"), sigue = datosMictlan.etapas.findIndex(e => !hechas.includes(e.id));
   empezarEtapa(Math.max(0, sigue));
   mundo = await abrirEscena($m("lienzo"), async l => (await import("./carta3d/mictlan.js")).abrirMictlan(l, MICTLAN), () => { mundo = null; dibujarCamino(); });

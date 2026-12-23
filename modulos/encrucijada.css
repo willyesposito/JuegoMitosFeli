@@ -38,6 +38,8 @@
 .cruce-mano[data-cartas="7"] .cruce-carta, .cruce-mano[data-cartas="8"] .cruce-carta, .cruce-mano[data-cartas="9"] .cruce-carta { height: 72px; }
 
 .cruce-accion { flex: none; display: grid; justify-items: center; gap: 5px; padding: 9px 14px 4px; }
+.cruce-botones { display: flex; justify-content: center; align-items: center; gap: 10px; width: 100%; min-width: 0; padding: 0 6px; }
+.cruce-botones .boton { min-width: 0; }
 .cruce-quien { min-height: 1.3em; text-align: center; font: 500 1.0625rem/1.25 var(--voz); color: var(--marfil-suave); text-shadow: 0 1px 3px var(--noche-0), 0 0 10px var(--noche-0); text-wrap: balance; }
 .cruce-quien:empty { display: none; }
 #cruce-mandar { min-width: min(300px, 78vw); }

@@ -207,6 +207,7 @@ async function iniciar() {
     return;
   }
   await prepararAventura("balanza");
+  $b("cero").addEventListener("click", () => { if (!ocupada) empezar(caso); });
   montarEscena();
   empezar(datosBalanza.casos.find(c => !pesado(c)) || datosBalanza.casos[0]);
 }

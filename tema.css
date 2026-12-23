@@ -99,6 +99,9 @@ a.bolsa:active { scale: .94; filter: brightness(1.25); }
 }
 .moneda .icono-ui { width: 24px; height: 24px; }
 .moneda:active { scale: .92; filter: brightness(1.25); }
+/* "Empezar de cero" en la esquina del tablero */
+.moneda.de-cero { position: absolute; right: 8px; bottom: 4px; z-index: 3; }
+.moneda.de-cero:disabled { opacity: .45; }
 .moneda--letra { font: 800 1.2rem/1 var(--inscripcion); }
 
 /* ---------- Botones ----------

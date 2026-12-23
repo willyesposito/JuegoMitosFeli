@@ -193,6 +193,15 @@ function oraculo() {
   datos("preguntas_lectura").preguntas?.forEach(q => pide(q.opciones[q.correcta] !== undefined, `Colección, ${q.personaje}: una pregunta de lectura no tiene respuesta correcta`));
 }
 
+/* ---------- Empezar de cero ---------- */
+
+// En el Oráculo no hay tablero que volver a armar, y errar un hilo tiene su espera.
+function botonDeCero(nombre) {
+  if (nombre === "oraculo") return;
+  const codigo = leer(nombre + ".html") + (fs.existsSync(path.join(RAIZ, `modulos/${nombre}.js`)) ? leer(`modulos/${nombre}.js`) : "");
+  pide(/data-cero|dataset\.cero/.test(codigo), `${nombre}: le falta el botón para empezar de cero (data-cero)`);
+}
+
 /* ---------- Ningún juego sin control ---------- */
 
 const JUEGOS = { balanza, cielo, encrucijada, espejo, mapa, mictlan, ordena, oraculo, puente, reliquias };
@@ -204,7 +213,7 @@ for (const a of fs.readdirSync(RAIZ).filter(a => a.endsWith(".html"))) {
 }
 for (const [nombre, control] of Object.entries(JUEGOS)) {
   const antes = errores.length;
-  try { control(); } catch (e) { pide(false, `${nombre}: el control se rompió (${e.message})`); }
+  try { botonDeCero(nombre); control(); } catch (e) { pide(false, `${nombre}: el control se rompió (${e.message})`); }
   console.log(`${errores.length === antes ? "bien " : "MAL  "} ${nombre}`);
 }
 if (errores.length) { console.log("\n" + errores.join("\n")); process.exit(1); }

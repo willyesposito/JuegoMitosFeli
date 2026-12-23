@@ -83,6 +83,8 @@ Subir `VERSION` en `sw.js` en cada deploy real.
 
 Antes de mergear, `node herramientas/validar_juegos.js` tiene que dar sin errores. Un **juego nuevo, o un tablero nuevo de uno que ya existe**, no sale sin su control ahí: armar muchas veces cada tablero al azar, en las tres dificultades, y resolverlo, incluyendo que ningún camino deje a la jugadora en un punto sin salida del que no pueda volver. Además, jugarlo entero con toques en pantalla de celular y de tablet. Si un movimiento puede trabar el tablero, el juego lo avisa y dice cómo deshacerlo.
 
+Todo juego con tablero tiene un botón para **empezar de cero** lo que se está jugando, sin perder nada ganado (Willy, 2026-12-23). Se marca con `data-cero` y el control de arriba lo exige.
+
 ---
 
 ## 3. Protocolo de Carga de Contexto y Memoria
