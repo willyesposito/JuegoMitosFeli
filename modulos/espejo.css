@@ -77,7 +77,7 @@ body:not(.con-lienzo) .espejo-categoria { top: 60px; display: flex; flex-directi
   .espejo-fila { grid-template-rows: auto; column-gap: 24px; }
   .con-lienzo .espejo-idea { left: 54%; bottom: 40%; }
   .con-lienzo .espejo-categoria { left: 54%; top: 0; display: flex; flex-direction: column; justify-content: center; background: linear-gradient(90deg, transparent, rgba(8, 7, 30, .9) 24%); }
-  body:not([data-fase="apareando"]) .espejo :is(.barra-titulo, .barra-cuenta) { visibility: hidden; }
+  body:not([data-fase="apareando"]) .espejo .barra-titulo, body[data-fase]:not([data-fase="apareando"]) .espejo .barra-lado { visibility: hidden; }
   .espejo .hoja { left: 54%; top: 0; max-height: 100%; border-radius: 0; }
 }
 
