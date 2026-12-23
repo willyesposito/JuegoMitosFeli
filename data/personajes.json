@@ -578,17 +578,17 @@
       },
       {
         "id": "red_soporte",
-        "titulo": "La Red de Soporte",
-        "texto": "Aconseja a varios héroes y les da ayuda concreta, como un escudo pulido como un espejo y buenas indicaciones.",
-        "porque": "Trabajo interdisciplinario. El éxito de los grandes proyectos rara vez es un esfuerzo individual; requiere consultar a especialistas y utilizar herramientas tecnológicas precisas.",
+        "titulo": "La Ayuda de Atenea",
+        "texto": "Atenea no deja solos a los héroes: a Perseo lo guía para que mire a Medusa en el reflejo de su escudo, y a Belerofonte le da en sueños una brida de oro para domar a Pegaso.",
+        "porque": "Porque ni el héroe más valiente puede con todo solo. A veces la mejor ayuda es un buen consejo y la herramienta justa en el momento justo.",
         "fuente": "cielo:andromeda",
         "estado": "publicado"
       },
       {
         "id": "primer_tribunal",
         "titulo": "El Primer Tribunal",
-        "texto": "Establece el Areópago, un consejo donde los ciudadanos deben presentar pruebas y argumentos para resolver disputas, para que la justicia no quede en manos de la venganza.",
-        "porque": "Fundamentos del sistema judicial. Enseña que la evolución de una sociedad depende de reemplazar la violencia física con el debate estructurado y la argumentación lógica.",
+        "texto": "Perseguido por las Erinias, Orestes le pide ayuda a Atenea. La diosa reúne un tribunal en la colina de Ares, el Areópago, para que las dos partes hablen y un jurado vote antes de decidir.",
+        "porque": "Porque este mito cuenta cómo los griegos imaginaron el primer juicio: en lugar de una venganza detrás de otra, escuchar a todos y después decidir.",
         "fuente": "ordena:areopago",
         "estado": "publicado"
       },
@@ -691,17 +691,17 @@
       },
       {
         "id": "inventario_critico",
-        "titulo": "Inventario Crítico",
-        "texto": "Antes de enfrentar a Medusa, reúne regalos de dioses y ninfas: sandalias voladoras, escudo pulido y casco de invisibilidad.",
-        "porque": "Gestión logística. La preparación previa del equipo adecuado es buena parte del éxito de una misión difícil.",
+        "titulo": "Los Regalos para el Viaje",
+        "texto": "Antes de enfrentar a Medusa, Perseo junta regalos de dioses y ninfas: unas sandalias aladas, un escudo brillante como un espejo y un casco que lo vuelve invisible.",
+        "porque": "Porque a Medusa no se la podía mirar de frente. Antes de ir a buscarla, hacía falta prepararse muy bien.",
         "fuente": "ordena:equipamiento",
         "estado": "publicado"
       },
       {
         "id": "ventaja_aerea",
-        "titulo": "Ventaja Aérea",
-        "texto": "Evade un ataque marino utilizando las sandalias aladas, atacando desde un eje vertical inalcanzable para la criatura.",
-        "porque": "Táctica espacial. Alterar el plano físico del conflicto (moverse al aire) neutraliza la ventaja biológica de un oponente terrestre o acuático.",
+        "titulo": "Desde el Aire",
+        "texto": "Para salvar a Andrómeda, Perseo se eleva con sus sandalias aladas, espera al monstruo marino y de golpe se lanza sobre él desde arriba.",
+        "porque": "Porque en el agua el monstruo tenía ventaja. Perseo no pelea donde el otro es más fuerte: usa lo que solo él tiene, que es volar.",
         "fuente": "cielo:casiopea",
         "estado": "publicado"
       },
@@ -802,17 +802,17 @@
       },
       {
         "id": "vuelo_icaro",
-        "titulo": "Límites Operativos",
-        "texto": "Diseña alas de cera y plumas para escapar de la isla, instruyendo a su hijo a volar en la franja de seguridad entre el calor del sol y la humedad del mar.",
-        "porque": "Parámetros termodinámicos. Toda tecnología tiene límites de tolerancia; ignorar el manual de usuario y los límites físicos del material produce fallos catastróficos.",
+        "titulo": "El Vuelo de Ícaro",
+        "texto": "Dédalo hace alas de plumas y cera para escapar con su hijo, y le pide que vuele por el medio: ni tan bajo que el mar moje las plumas, ni tan alto que el sol ablande la cera. Ícaro se entusiasma, sube demasiado y cae al mar.",
+        "porque": "Porque las alas servían, pero tenían un límite. Para Dédalo, el invento que los liberó quedó unido para siempre a la pérdida de su hijo.",
         "fuente": "ordena:vuelo_icaro",
         "estado": "publicado"
       },
       {
         "id": "hilo_caracola",
         "titulo": "El Hilo y la Caracola",
-        "texto": "Para pasar un hilo por dentro de una caracola espiral, Dédalo ata el hilo a una hormiga y la hace entrar en la caracola, dejando que la biología resuelva la geometría.",
-        "porque": "Micro-mecánica y pensamiento lateral. Utilizar los instintos biológicos preexistentes de un sistema es más eficiente que forzar una solución mecánica compleja.",
+        "texto": "Minos ofrece un premio a quien pase un hilo por dentro de una caracola. Dédalo ata el hilo a una hormiga, le abre un agujerito a la caracola y deja que la hormiga recorra sola todas las vueltas.",
+        "porque": "Porque no todo se resuelve a la fuerza. Dédalo encuentra quién puede hacer lo que sus manos no pueden.",
         "fuente": "ordena:desafio_minos",
         "estado": "publicado"
       },
@@ -1496,8 +1496,8 @@
       {
         "id": "fenrir_paradoja",
         "titulo": "La Paradoja de Gleipnir",
-        "texto": "Para encadenar a Fenrir con la cinta mágica (hecha de elementos imposibles), Tyr pone su mano como garantía en las fauces del lobo.",
-        "porque": "Para frenar un peligro que amenazaba a todos, alguien tenía que arriesgar algo propio. Tyr fue el que se animó.",
+        "texto": "Para atar al lobo Fenrir con Gleipnir, una cinta hecha de cosas imposibles, Tyr pone su mano en la boca del lobo como garantía. Cuando Fenrir ve que no lo van a soltar, muerde, y Tyr pierde la mano.",
+        "porque": "Porque para frenar un peligro que amenazaba a todos, alguien tenía que arriesgar algo propio. Tyr fue el que se animó.",
         "fuente": "ordena:fenrir_paradoja",
         "estado": "publicado"
       },
@@ -1592,17 +1592,17 @@
       },
       {
         "id": "vision_panoramica",
-        "titulo": "Visión Panorámica",
-        "texto": "Utiliza un águila como mensajera que cruza el cielo y lleva sus señales.",
-        "porque": "El águila simboliza la perspectiva macro. Un líder estratégico debe observar el sistema completo antes de tomar decisiones, elevándose por encima del conflicto inmediato.",
+        "titulo": "El Águila Mensajera",
+        "texto": "Zeus tiene un águila como mensajera, que cruza el cielo y lleva sus señales.",
+        "porque": "Porque los griegos veían al águila como el ave de Zeus: cuando aparecía una en el cielo, podía ser una señal suya.",
         "fuente": "ordena:aguila",
         "estado": "publicado"
       },
       {
         "id": "prueba_xenia",
         "titulo": "La Prueba de la Xenia",
-        "texto": "Viaja con Hermes, los dos con aspecto de mortales, a probar a los humanos. Solo Filemón y Baucis, dos ancianos pobres, les dan refugio y comida.",
-        "porque": "Enseña el concepto de la xenia (hospitalidad). La verdadera nobleza y el valor de una persona se miden por cómo trata a los vulnerables, no por su acumulación de riqueza.",
+        "texto": "Zeus viaja con Hermes, los dos con aspecto de mortales, a probar a los humanos. Solo Filemón y Baucis, dos ancianos pobres, les dan refugio y comida.",
+        "porque": "Porque para los griegos recibir bien al que llega era un deber sagrado, la xenia. Filemón y Baucis tenían muy poco y aun así compartieron lo que había.",
         "fuente": "ordena:hospitalidad",
         "estado": "publicado"
       },
@@ -1796,16 +1796,16 @@
       {
         "id": "origen_pegaso",
         "titulo": "El Origen de Pegaso",
-        "texto": "Al golpear la roca, hace brotar fuentes de agua, y es el padre del caballo alado Pegaso.",
-        "porque": "El agua que brota puede leerse como una imagen de la inspiración libre y del fluir de las ideas.",
+        "texto": "Poseidón es el padre de Pegaso, el caballo alado. Y Pegaso tiene su propia magia con el agua: golpea el suelo del monte Helicón con el casco y brota un manantial.",
+        "porque": "Porque se decía que el agua de ese manantial, la Hipocrene, inspiraba a los poetas.",
         "fuente": "cielo:pegaso",
         "estado": "publicado"
       },
       {
         "id": "valor_olivo",
         "titulo": "El Valor del Olivo",
-        "texto": "Compite por ser el protector de una ciudad ofreciendo un manantial de agua salada (poder naval). Gana su oponente, que ofrece un árbol de olivo.",
-        "porque": "Economía a largo plazo. Un recurso sostenible que provee alimento, aceite y madera (el olivo) garantiza la supervivencia de una civilización de manera mucho más eficiente que la capacidad de iniciar guerras.",
+        "texto": "Poseidón quiere ser el protector de una ciudad y hace brotar un pozo de agua salada. Atenea planta un olivo, y los dioses le dan la ciudad a ella: desde entonces se llama Atenas.",
+        "porque": "Porque el agua salada no servía para beber ni para regar, y el olivo en cambio da aceitunas y aceite. Así explicaban los griegos el nombre de su ciudad.",
         "fuente": "ordena:atenas_olivo",
         "estado": "publicado"
       },
@@ -1916,17 +1916,17 @@
       },
       {
         "id": "contrato_booleano",
-        "titulo": "El Contrato Booleano",
-        "texto": "Establece un trato con Orfeo basado en una condición única: la salida es válida SI y SOLO SI no mira hacia atrás.",
-        "porque": "Lógica de programación. Los sistemas funcionan con reglas inflexibles; el fallo humano al no seguir la instrucción colapsa la ejecución.",
+        "titulo": "La Condición de Hades",
+        "texto": "Orfeo baja a buscar a Eurídice, y su música logra que Hades acepte dejarla ir con una condición: no mirarla hasta haber salido a la luz. Cerca del final, Orfeo se da vuelta y la pierde.",
+        "porque": "Porque hasta el señor de los muertos se conmovió con la música, pero puso una regla. Orfeo consiguió lo que parecía imposible y lo perdió por una sola mirada.",
         "fuente": "ordena:orfeo",
         "estado": "publicado"
       },
       {
         "id": "resolucion_parametrica",
-        "titulo": "Resolución Paramétrica",
-        "texto": "Permite a Hércules llevarse temporalmente al guardián Cerbero bajo una condición estricta: dominarlo sin recurrir a ningún arma.",
-        "porque": "Negociación diplomática. Un líder altamente competente no necesita la guerra para probar a sus oponentes; impone reglas que exigen habilidad e inteligencia en lugar de destrucción.",
+        "titulo": "El Préstamo de Cerbero",
+        "texto": "Hércules le pide permiso a Hades para llevarse a Cerbero, el perro que cuida el reino de los muertos. Hades acepta si lo domina sin armas, y después Cerbero vuelve a su puesto.",
+        "porque": "Porque Cerbero tenía un trabajo en el mundo de abajo. Hades no lo regala: lo presta, y pone una regla para cuidar a su guardián.",
         "fuente": "ordena:cerbero",
         "estado": "publicado"
       },
@@ -2134,9 +2134,9 @@
       },
       {
         "id": "ciclo_natural",
-        "titulo": "Algoritmo de las Estaciones",
-        "texto": "El movimiento entre mundos define el estado de la superficie; la sincronización es perfecta para que la vida no se detenga.",
-        "porque": "Gestión de recursos en sistemas cerrados. La estabilidad de un sistema depende de la transición suave entre procesos opuestos, no de la eliminación de uno de ellos.",
+        "titulo": "El Camino de las Estaciones",
+        "texto": "Perséfone comió un grano de granada en el mundo de abajo, y por eso cada año pasa allí una parte del tiempo y el resto con su madre, Deméter. Cuando ella vuelve, la tierra se llena de hojas y frutos.",
+        "porque": "Porque así explicaban los griegos que los campos descansen una parte del año y después vuelvan a crecer.",
         "fuente": "ordena:ciclo_natural",
         "estado": "publicado"
       }
@@ -2294,9 +2294,9 @@
       },
       {
         "id": "armonia_lyra",
-        "titulo": "Armonía Matemática",
-        "texto": "Apolo perfecciona la lira, instrumento que traduce las matemáticas en sonidos placenteros.",
-        "porque": "Relación entre arte y lógica. La música no es azar; es una estructura matemática que organiza la percepción humana y crea orden en el entorno.",
+        "titulo": "La Lira de Apolo",
+        "texto": "Hermes inventa la lira con un caparazón de tortuga y se lleva el ganado de Apolo. Cuando Apolo la escucha, hacen un trato: Hermes le regala la lira y Apolo le deja el ganado.",
+        "porque": "Porque este mito explica cómo llegó la lira a manos del dios de la música, y cómo una pelea entre hermanos terminó en regalo.",
         "fuente": "ordena:armonia_lyra",
         "estado": "publicado"
       },
@@ -2393,8 +2393,8 @@
       {
         "id": "metamorfosis",
         "titulo": "La Metamorfosis",
-        "texto": "Su compañera Calisto sufre una transformación en osa tras la intervención de terceros en el ecosistema de Artemisa.",
-        "porque": "Causalidad externa. Demuestra cómo las decisiones externas (Zeus/Hera) pueden alterar permanentemente el estado de un sistema cerrado y la vida de sus integrantes.",
+        "texto": "Calisto, compañera de caza de Artemisa, termina convertida en osa. Algunos cuentan que fue Hera, por celos de Zeus, y otros que fue la propia Artemisa. Al final Zeus sube a la osa al cielo.",
+        "porque": "Porque así veían los griegos en las estrellas la historia de Calisto: la Osa Mayor.",
         "fuente": "cielo:osa_mayor",
         "estado": "publicado"
       },
@@ -2764,9 +2764,9 @@
       },
       {
         "id": "robo_ganado",
-        "titulo": "Negociación de Activos",
-        "texto": "Siendo un bebé, interviene en la propiedad de Apolo (el ganado) pero resuelve el conflicto entregando como pago la lira que había inventado con un caparazón de tortuga.",
-        "porque": "Resolución de conflictos por innovación. Un problema legal o territorial puede neutralizarse creando nueva tecnología que compense el valor del daño original.",
+        "titulo": "El Trato del Ganado",
+        "texto": "El mismo día en que nace, Hermes se lleva las vacas de Apolo haciéndolas caminar hacia atrás para confundir las huellas. Todo se arregla cuando le regala la lira que inventó con un caparazón de tortuga.",
+        "porque": "Porque Hermes es puro ingenio: hace la travesura, y después encuentra algo tan bueno para ofrecer que Apolo queda encantado.",
         "fuente": "ordena:robo_ganado",
         "estado": "publicado"
       },
@@ -3354,16 +3354,16 @@
       {
         "id": "reparto",
         "titulo": "El Engaño de Mecone",
-        "texto": "Engaña a Zeus al dividir un buey, ocultando la carne nutritiva bajo la panza del animal y los huesos bajo grasa brillante, asegurando que los humanos conserven los nutrientes.",
-        "porque": "Asignación eficiente de recursos. Priorizar la supervivencia biológica y la nutrición del ecosistema humano sobre la estética de los tributos divinos.",
+        "texto": "Prometeo reparte un buey en dos montones: tapa la carne con la panza del animal y cubre los huesos con grasa brillante. Zeus elige el montón de los huesos.",
+        "porque": "Porque así explicaban los griegos una costumbre: en los sacrificios, las personas queman huesos blancos para los dioses.",
         "fuente": "ordena:reparto",
         "estado": "publicado"
       },
       {
         "id": "caucaso",
-        "titulo": "La Resiliencia",
-        "texto": "Castigado por su innovación, soporta el encierro en la montaña hasta ser liberado, sin arrepentirse de haber acelerado el progreso humano.",
-        "porque": "Costo de la innovación disruptiva. Los cambios estructurales masivos en cualquier sociedad siempre generan resistencia inicial de las autoridades establecidas.",
+        "titulo": "El Titán que no se Arrepintió",
+        "texto": "Por darles el fuego a los humanos, Prometeo queda encadenado a una roca, y un águila le come el hígado, que vuelve a crecer cada noche. No se arrepiente, y al final Hércules lo libera.",
+        "porque": "Porque Prometeo desobedeció a Zeus para ayudar a la gente, y sostuvo lo que hizo aunque le costara muy caro.",
         "fuente": "ordena:caucaso",
         "estado": "publicado"
       },
@@ -3449,25 +3449,25 @@
       },
       {
         "id": "escudo_cosmologico",
-        "titulo": "El Escudo Cosmológico",
-        "texto": "Recibe un escudo donde está grabado el mundo entero: el cielo y el mar, una ciudad en paz y otra en guerra, campos sembrados y danzas.",
-        "porque": "Perspectiva macro. El conflicto es temporal y destructivo; la verdadera base de la civilización es la paz y el trabajo colaborativo.",
+        "titulo": "El Escudo con el Mundo Adentro",
+        "texto": "Aquiles recibe un escudo donde está grabado el mundo entero: el cielo y el mar, una ciudad en paz y otra en guerra, campos sembrados y danzas.",
+        "porque": "Porque en un arma de guerra quedó grabado todo lo que la guerra puede romper: las fiestas, los campos, la vida de todos los días.",
         "fuente": "ordena:escudo",
         "estado": "publicado"
       },
       {
         "id": "costo_impulsividad",
-        "titulo": "El Costo de la Impulsividad",
-        "texto": "Se retira de sus responsabilidades por una ofensa a su honor, permitiendo que el orgullo gane. Su negativa a actuar obliga a su círculo cercano a asumir riesgos letales.",
-        "porque": "Regulación emocional. La falta de control sobre el ego y la ira genera daños colaterales irreversibles en el entorno afectivo.",
+        "titulo": "La Ira de Aquiles",
+        "texto": "Herido en su orgullo por una ofensa de Agamenón, Aquiles deja de pelear. Los griegos empiezan a perder, y su amigo Patroclo sale a combatir con su armadura y no vuelve.",
+        "porque": "Porque el enojo de Aquiles tenía un motivo, pero quienes lo pagaron fueron los demás, y sobre todo la persona que más quería.",
         "fuente": "ordena:ira",
         "estado": "publicado"
       },
       {
         "id": "ruptura_ciclo",
-        "titulo": "Ruptura del Ciclo",
-        "texto": "Se reúne en secreto con el rey rival. Al ver el dolor del anciano, depone las armas temporalmente y devuelve lo que le pertenece.",
-        "porque": "Empatía pura. La única forma de desactivar un ciclo infinito de conflicto es reconocer el propio dolor reflejado en el adversario.",
+        "titulo": "El Rey en la Tienda",
+        "texto": "El viejo rey Príamo entra de noche en la tienda de Aquiles a pedirle el cuerpo de su hijo. Aquiles piensa en su propio padre, lloran juntos, le devuelve a Héctor y le promete una tregua.",
+        "porque": "Porque Aquiles vio en su enemigo un dolor parecido al suyo, y por un rato la guerra se detuvo.",
         "fuente": "ordena:reconciliacion",
         "estado": "publicado"
       },
@@ -3643,8 +3643,8 @@
       {
         "id": "vellocino_protector",
         "titulo": "El Vellocino Protector",
-        "texto": "El objeto buscado proviene de un carnero mágico enviado previamente para rescatar a dos hermanos de una situación de opresión.",
-        "porque": "Significado de los artefactos. El valor real del objetivo no reside en que sea de oro, sino en que simboliza el rescate y la protección de los más débiles.",
+        "texto": "El vellocino de oro era la lana de un carnero mágico que voló a rescatar a dos hermanos, Frixo y Hele. Años después, Jasón tiene que ir a buscarlo.",
+        "porque": "Porque ese tesoro ya tenía una historia antes de Jasón: era el recuerdo de un rescate.",
         "fuente": "ordena:vellocino",
         "estado": "publicado"
       },

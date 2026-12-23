@@ -593,9 +593,15 @@
     "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
     "cita": "He hid fire; but that the noble son of Iapetus stole again for men from Zeus the counsellor in a hollow fennel-stalk",
     "respalda": "Zeus escondió el fuego y Prometeo lo robó en una caña hueca"
+   },
+   {
+    "obra": "Hesíodo, Himnos homéricos y Homérica (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "With both hands he took up the white fat",
+    "respalda": "Zeus elige la grasa"
    }
   ],
-  "huella": "8ad8c752adc44838"
+  "huella": "56423d2513d863bb"
  },
  "cap:prometeo|caucaso": {
   "estado": "verificado",
@@ -671,10 +677,22 @@
     "url": "https://www.gutenberg.org/cache/epub/8714/pg8714.txt",
     "cita": "visited after a while by a Chorus of sea nymphs who, from the distant depths of ocean",
     "respalda": "Lo visitan las Oceánides"
+   },
+   {
+    "obra": "Esquilo, Prometeo encadenado (trad. Morshead)",
+    "url": "https://www.gutenberg.org/cache/epub/8714/pg8714.txt",
+    "cita": "I willed to sin, and sinned, I own it all",
+    "respalda": "no se arrepiente"
+   },
+   {
+    "obra": "Esquilo, Prometeo encadenado (trad. Morshead)",
+    "url": "https://www.gutenberg.org/cache/epub/8714/pg8714.txt",
+    "cita": "With stubborn links of adamantine chain",
+    "respalda": "encadenado a la roca"
    }
   ],
   "sin_confirmar": [],
-  "huella": "06705611af4e351a"
+  "huella": "746c2c7514f4c8b3"
  },
  "cap:prometeo|mapa_prometeo": {
   "estado": "verificado",
@@ -878,10 +896,16 @@
     "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
     "cita": "As he spoke Patroclus put on his armour",
     "respalda": "Patroclo se pone las armas"
+   },
+   {
+    "obra": "Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "Hereon there danced youths and maidens",
+    "respalda": "danzas"
    }
   ],
   "sin_confirmar": [],
-  "huella": "4c4ea9c600d03033"
+  "huella": "8706833fd5064ace"
  },
  "cap:aquiles|costo_impulsividad": {
   "estado": "verificado",
@@ -939,9 +963,15 @@
     "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
     "cita": "heaven is heaping calamity upon the Danaans, and giving victory to the Trojans",
     "respalda": "Los griegos van perdiendo"
+   },
+   {
+    "obra": "Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "loved as dearly as my own life",
+    "respalda": "Patroclo, el más querido"
    }
   ],
-  "huella": "e7f4a600f6ba1e9b"
+  "huella": "5a3f600e917e13a1"
  },
  "cap:aquiles|ruptura_ciclo": {
   "estado": "verificado",
@@ -993,9 +1023,27 @@
     "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
     "cita": "Patroclus has fallen, and a fight is raging about his naked body",
     "respalda": "Héctor venció a Patroclo"
+   },
+   {
+    "obra": "Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "in the dead of night when other men are asleep",
+    "respalda": "de noche"
+   },
+   {
+    "obra": "Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "the heart of Achilles yearned as he bethought him of his father",
+    "respalda": "piensa en su padre"
+   },
+   {
+    "obra": "Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "your son is now laid upon his bier and is ransomed according to desire",
+    "respalda": "le devuelve a Héctor"
    }
   ],
-  "huella": "cc2f03284f873f3e"
+  "huella": "6a94813b0a7b7c5e"
  },
  "cap:aquiles|espejo_sigurd": {
   "estado": "verificado",
@@ -1354,10 +1402,16 @@
     "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
     "cita": "so huge a serpent keeps guard round and about it, deathless and sleepless",
     "respalda": "Serpiente que no duerme"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca, libro 1 (trad. Frazer)",
+    "url": "https://www.theoi.com/Text/Apollodorus1.html",
+    "cita": "No sooner did Pelias hear that than he bade him go in quest of the fleece.",
+    "respalda": "Jasón va a buscarlo"
    }
   ],
   "sin_confirmar": [],
-  "huella": "bd31b8234abffc74"
+  "huella": "3289738450f55f27"
  },
  "cap:jason|alquimia_fuerza": {
   "estado": "verificado",

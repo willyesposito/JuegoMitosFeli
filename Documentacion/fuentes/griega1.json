@@ -1913,10 +1913,22 @@
     "url": "https://www.gutenberg.org/cache/epub/36741/pg36741.txt",
     "cita": "Cassiopeia; Cepheus; Cetus, the Whale",
     "respalda": "Cefeo, Casiopea y el monstruo (Cetus) son constelaciones"
+   },
+   {
+    "obra": "Píndaro, Odas (trad. Myers)",
+    "url": "https://www.gutenberg.org/cache/epub/10717/pg10717.txt",
+    "cita": "until the time when maiden Pallas brought to him a bit with head-band of gold, and from a dream behold it was very deed.",
+    "respalda": "Atenea da la brida en sueños a Belerofonte"
+   },
+   {
+    "obra": "Píndaro, Odas (trad. Myers)",
+    "url": "https://www.gutenberg.org/cache/epub/10717/pg10717.txt",
+    "cita": "when he longed to bridle the snaky Gorgon's son, Pegasos",
+    "respalda": "Belerofonte quiere domar a Pegaso"
    }
   ],
   "sin_confirmar": [],
-  "huella": "7ea284a1d36b1ccb"
+  "huella": "6c36f1865717254a"
  },
  "cap:atenea|primer_tribunal": {
   "estado": "verificado",
@@ -1974,10 +1986,28 @@
     "url": "https://www.theoi.com/Text/ApollodorusE.html",
     "cita": "they killed Cassandra also.",
     "respalda": "la muerte de Agamenón a manos de Clitemnestra y Egisto"
+   },
+   {
+    "obra": "Esquilo, Euménides (trad. Smyth)",
+    "url": "https://www.theoi.com/Text/AeschylusEumenides.html",
+    "cita": "Two parties are present; only half the case is heard.",
+    "respalda": "las dos partes hablan"
+   },
+   {
+    "obra": "Esquilo, Euménides (trad. Smyth)",
+    "url": "https://www.theoi.com/Text/AeschylusEumenides.html",
+    "cita": "as you judge the first trial for bloodshed",
+    "respalda": "primer juicio"
+   },
+   {
+    "obra": "Esquilo, Euménides (trad. Smyth)",
+    "url": "https://www.theoi.com/Text/AeschylusEumenides.html",
+    "cita": "they rightly pursue by reason of their office",
+    "respalda": "las Erinias persiguen"
    }
   ],
   "sin_confirmar": [],
-  "huella": "c90703db78e6cc24"
+  "huella": "76dd7b2621de69df"
  },
  "cap:atenea|encrucijada_freno": {
   "estado": "verificado",
@@ -2266,10 +2296,16 @@
     "url": "https://www.theoi.com/Text/Apollodorus2.html",
     "cita": "these nymphs had winged sandals and the kibisis, which they say was a wallet.",
     "respalda": "la bolsa se llama kibisis"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "they are said to have turned into stone all who beheld them",
+    "respalda": "no se la podía mirar"
    }
   ],
   "sin_confirmar": [],
-  "huella": "16904d24c88e6382"
+  "huella": "b530802f8b6762ab"
  },
  "cap:perseo|ventaja_aerea": {
   "estado": "verificado",
@@ -2306,7 +2342,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "006b2578f5241775"
+  "huella": "b8332ceb84fb23d6"
  },
  "cap:perseo|mapa_perseo": {
   "estado": "verificado",
@@ -2655,9 +2691,21 @@
     "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
     "cita": "was received in the azure water, which received its name",
     "respalda": "el mar toma su nombre"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
+    "cita": "Dædalus being unable to escape from the island of Crete, invents wings and flies away",
+    "respalda": "escapar de Creta"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
+    "cita": "when} he beheld his wings in the waters, and {then} he cursed his own arts",
+    "respalda": "Dédalo maldice su invento"
    }
   ],
-  "huella": "68c1388290612e4c"
+  "huella": "d7128d7d9f50200f"
  },
  "cap:dedalo|hilo_caracola": {
   "estado": "verificado",
@@ -2706,7 +2754,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "760a9459f37daa6f"
+  "huella": "422ada2d67d80b89"
  },
  "cap:dedalo|mapa_dedalo": {
   "estado": "verificado",
@@ -2962,7 +3010,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "f945b6ebdf5fde80"
+  "huella": "c5cd329392bc0766"
  },
  "cap:zeus|prueba_xenia": {
   "estado": "verificado",
@@ -3032,10 +3080,16 @@
     "url": "https://www.gutenberg.org/cache/epub/1727/pg1727.txt",
     "cita": "Jove takes all respectable travellers under his protection",
     "respalda": "Zeus protege a los viajeros"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
+    "cita": "a pious old woman {named} Baucis, and Philemon of a like age",
+    "respalda": "ancianos"
    }
   ],
   "sin_confirmar": [],
-  "huella": "a2c1d80ad3b911c5"
+  "huella": "6f5be2ddf5a45612"
  },
  "cap:zeus|espejo_odin": {
   "estado": "verificado",
