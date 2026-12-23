@@ -79,6 +79,10 @@ Subir `VERSION` en `sw.js` en cada deploy real.
 
 `Documentacion/guia_del_juego.md` es la guía que lee Willy para entender el juego: qué desbloquea qué, premios, errores y dificultades. **Todo cambio de reglas, premios, desbloqueos, dificultad o contenido publicado la actualiza en el mismo PR**, junto con la versión y la fecha del encabezado. Se escribe en castellano llano, sin términos técnicos ni datos personales, y describe lo que hace el código publicado.
 
+### 2.9 Todo juego se tiene que poder resolver
+
+Antes de mergear, `node herramientas/validar_juegos.js` tiene que dar sin errores. Un **juego nuevo, o un tablero nuevo de uno que ya existe**, no sale sin su control ahí: armar muchas veces cada tablero al azar, en las tres dificultades, y resolverlo, incluyendo que ningún camino deje a la jugadora en un punto sin salida del que no pueda volver. Además, jugarlo entero con toques en pantalla de celular y de tablet. Si un movimiento puede trabar el tablero, el juego lo avisa y dice cómo deshacerlo.
+
 ---
 
 ## 3. Protocolo de Carga de Contexto y Memoria
@@ -140,6 +144,7 @@ Cuando diseñes o documentes un módulo nuevo, usá esta estructura en `ROADMAP.
 | `MEMORY.md` | Preferencias, reglas aprendidas y correcciones. **Leer primero, siempre.** |
 | `Documentacion/fuentes/` | Cita que respalda cada texto, regla y lo que quedó sin confirmar. |
 | `herramientas/fuentes.py` | Comprueba registro, huellas y citas. |
+| `herramientas/validar_juegos.js` | Comprueba que todos los juegos se puedan resolver (§2.9). |
 | `Documentacion/guia_del_juego.md` | **Guía del juego para Willy.** Se actualiza con cada cambio de reglas (§2.8). |
 | `ROADMAP.md` | Ideas abiertas, estado por ola, checklist de publicación. |
 | `Documentacion/olas_y_fuentes_de_capitulos.md` | Detalle mecánico de cada ola y presupuesto de capítulos. Gana sobre cualquier resumen. |

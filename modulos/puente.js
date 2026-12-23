@@ -1,7 +1,8 @@
 /* El Puente de Rama — cinco días, cinco tramos de mar, y cada día se juega distinto
    (`tipo` en data/puente.json):
 
-     encastre   días 1 y 5: tapar el agua con las piedras. Un toque gira, arrastrar pone.
+     encastre   días 1 y 5: tapar el agua con las piedras. Un toque gira, arrastrar pone,
+                y un toque en una piedra ya puesta la saca.
                 Una vez por día, Hanuman corrige una piedra mal puesta.
      lanzar, varas y ardilla   días 2, 3 y 4: modulos/puente-dias.js
 
@@ -11,7 +12,7 @@
 
 const $p = id => document.getElementById("puente-" + id);
 const COLORES_PIEDRA = ["#c79a74", "#b58478", "#cfa972", "#a97a63", "#bd9685", "#b38c6a"];
-let datosPuente = null, dia = 0, piedras = [], mar = null, ocupado = false, mano = null, hanumanListo = true;
+let datosPuente = null, dia = 0, piedras = [], mar = null, ocupado = false, mano = null, hanumanListo = true, trabado = false;
 // el tablero de hoy: rocas del mar que no se pisan y casillas que ya venían hechas
 let escollos = [], base = [], juego = null;
 
@@ -170,7 +171,8 @@ function tomar(e, p, boton) {
 function moverMano(e) {
   if (juego) return juego.mueve(e);
   if (!mano || e.pointerId !== mano.id) return;
-  if (!mano.movio && Math.hypot(e.clientX - mano.x0, e.clientY - mano.y0) < 9) return;
+  if (Math.hypot(e.clientX - mano.x0, e.clientY - mano.y0) >= 9) mano.arrastro = true;
+  if (!mano.movio && !mano.arrastro) return;
   if (!mano.movio) { mano.movio = true; mano.boton?.classList.add("en-mano"); }
   const f = mano.p.forma, an = Math.max(...f.map(c => c[0])) / 2, al = Math.max(...f.map(c => c[1])) / 2;
   const c = casillaEn(e.clientX, e.clientY - mano.sube), x = c.x - an, y = c.y - al, L = libres(mano.p);
@@ -187,11 +189,12 @@ function moverMano(e) {
 function soltarMano(e) {
   if (juego) return juego.suelta(e);
   if (!mano || e.pointerId !== mano.id) return;
-  const { p, boton, movio, vale, en } = mano;
+  const { p, boton, movio, vale, en, delAgua, arrastro } = mano;
   mano = null;
   boton?.classList.remove("en-mano");
   if (!movio && boton && e.type === "pointerup") return girarPiedra(p, boton);
-  if (vale && e.type === "pointerup") return poner(p, en);
+  // un toque en una piedra del agua la saca: solo vuelve al agua si se la arrastra
+  if (vale && e.type === "pointerup" && (arrastro || !delAgua)) return poner(p, en);
   p.en = null;
   if (mar) mar.quita(idPiedra(p));
   dibujarBandeja(); dibujarTablero(); contar();
@@ -208,7 +211,7 @@ function levantar(e) {
   if (mar) mar.saca(idPiedra(p));
   p.en = null;
   dibujarBandeja(); contar();
-  mano = { p, boton: p.boton, id: e.pointerId, x0: -99, y0: -99, movio: true, sube: e.pointerType === "touch" ? 58 : 0 };
+  mano = { p, boton: p.boton, id: e.pointerId, x0: e.clientX, y0: e.clientY, movio: true, delAgua: true, sube: e.pointerType === "touch" ? 58 : 0 };
   p.boton.classList.add("en-mano");
   moverMano(e);
 }
@@ -270,6 +273,19 @@ function piedrasMal(puestas) {
   return { mal: [], plan: [] };
 }
 
+/* Las piedras puestas no se pueden deducir de las que faltan: si ya no entra ninguna,
+   se avisa y se dice cómo sacarlas. No se avisa antes, para no resolver el juego. */
+function sinLugar() {
+  const L = libres(), casillas = [...L].map(c => c.split(",").map(Number));
+  return L.size > 0 && !piedras.some(p => !p.en && giros(p.forma).some(f => casillas.some(([x, y]) => f.some(([ax, ay]) => entra(f, x - ax, y - ay, L)))));
+}
+function revisarTraba() {
+  const ahora = sinLugar();
+  if (ahora) guia("Ya no queda lugar para las que faltan. Tocá una piedra del agua para sacarla.");
+  else if (trabado) guia(hoy().guia);
+  trabado = ahora;
+}
+
 /* ---------- Un día de trabajo ---------- */
 
 function contar() {
@@ -279,6 +295,7 @@ function contar() {
   $p("cuenta").setAttribute("aria-label", `${total} yojanas de 100`);
   $p("progreso").innerHTML = datosPuente.dias.map((_, i) => `<i class="${i < dia ? "lleno" : ""}"></i>`).join("");
   $p("progreso").setAttribute("aria-label", `Día ${dia + 1} de 5`);
+  if (!juego && piedras.length) revisarTraba();
 }
 
 function placaPuente(html) {
@@ -290,7 +307,7 @@ function placaPuente(html) {
 }
 
 function empezarDia(d) {
-  dia = d; ocupado = true; mano = null; hanumanListo = true;
+  dia = d; ocupado = true; mano = null; hanumanListo = true; trabado = false;
   cerrarHoja($p("hoja"));
   piedras = []; escollos = []; base = [];
   juego = JUEGOS_DEL_PUENTE[hoy().tipo] || null;
