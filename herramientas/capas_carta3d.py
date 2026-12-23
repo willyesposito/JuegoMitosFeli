@@ -29,6 +29,7 @@ ANCHO, ALTO = 768, 1024
 # Partes que el recorte automático deja afuera y se recuperan por profundidad:
 # (x0, x1, y0, y1, profundidad mínima), en fracciones de la imagen.
 ZONAS = {
+    "pegaso": (0.56, 1, 0.33, 0.63, 0.34),
     "thor": [(0.40, 0.56, 0.11, 0.24, 0.35), (0.47, 0.85, 0.50, 0.70, 0.45)],
     "poseidon": (0.60, 0.82, 0.12, 0.83, 0.335),
     "cronos": (0.30, 0.70, 0.42, 0.88, 0.30),
