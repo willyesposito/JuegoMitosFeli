@@ -27,7 +27,7 @@
     "respalda": "El carro baja al final del día hacia el Océano"
    }
   ],
-  "huella": "ad86b2afb31c8d12"
+  "huella": "c39faf2bb1792c58"
  },
  "cap:helios|base": {
   "estado": "verificado",
@@ -220,7 +220,7 @@
     "respalda": "Selene es hermana de Helios y Eos"
    }
   ],
-  "huella": "174e94720bd4b408"
+  "huella": "6d207a7d043d650a"
  },
  "cap:selene|base": {
   "estado": "verificado",
@@ -342,7 +342,7 @@
     "respalda": "El miedo repentino se llamó pánico por Pan"
    }
   ],
-  "huella": "03bd89fcc33b7bda"
+  "huella": "cef3444034c5b29a"
  },
  "cap:pan|base": {
   "estado": "verificado",
@@ -492,7 +492,7 @@
     "respalda": "Antes vivían a oscuras, sin prever el frío"
    }
   ],
-  "huella": "fc77029c89c40ca4"
+  "huella": "cf1549c820f08376"
  },
  "cap:prometeo|base": {
   "estado": "verificado",
@@ -789,7 +789,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "eba07db6e48eacaa"
+  "huella": "e0e9d8152f5e4f35"
  },
  "cap:aquiles|base": {
   "estado": "verificado",
@@ -1169,7 +1169,7 @@
     "respalda": "Héctor teme la vergüenza si no pelea"
    }
   ],
-  "huella": "f0809c48ff9a9ed4"
+  "huella": "239e9916511c198e"
  },
  "cap:hector|base": {
   "estado": "verificado",
@@ -1308,7 +1308,7 @@
     "respalda": "Zetes y Calais, hijos del viento Bóreas"
    }
   ],
-  "huella": "223953e48b3edc7c"
+  "huella": "6a7b53e0cd14804e"
  },
  "cap:jason|base": {
   "estado": "verificado",
@@ -1751,7 +1751,7 @@
     "respalda": "Condición: no mirar; mira atrás"
    }
   ],
-  "huella": "0ff7e7bbf964f532"
+  "huella": "5e47d040437fb0fc"
  },
  "cap:orfeo|base": {
   "estado": "verificado",
@@ -2016,7 +2016,7 @@
     "respalda": "El Minotauro, mitad toro, en el laberinto"
    }
   ],
-  "huella": "b79a8cb46e18b470"
+  "huella": "d82e1d28652f2598"
  },
  "cap:ariadna|base": {
   "estado": "verificado",
@@ -2222,7 +2222,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "76ddbab31397627e"
+  "huella": "251fff3f27055f8f"
  },
  "cap:atalanta|base": {
   "estado": "verificado",
@@ -2343,7 +2343,7 @@
     "respalda": "La venció desde el aire con flechas"
    }
   ],
-  "huella": "2e79f71ff466f20a"
+  "huella": "8785bcdc1c47936b"
  },
  "cap:belerofonte|base": {
   "estado": "verificado",
@@ -2584,7 +2584,7 @@
     "respalda": "La esperanza queda bajo el borde"
    }
   ],
-  "huella": "a281ac4b86ec3aa4"
+  "huella": "6645dcb4add62e39"
  },
  "cap:pandora|base": {
   "estado": "verificado",
@@ -2742,7 +2742,7 @@
     "respalda": "Se convierte en araña"
    }
   ],
-  "huella": "938ac872763fc036"
+  "huella": "acbe6c3fedcd21b2"
  },
  "cap:aracne|base": {
   "estado": "verificado",
@@ -2881,7 +2881,7 @@
     "respalda": "Ruega que se lo quite"
    }
   ],
-  "huella": "e946f33d1c3b992d"
+  "huella": "69eeae59e8fca013"
  },
  "cap:midas|base": {
   "estado": "verificado",
@@ -3038,7 +3038,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "e94976d657b4ed90"
+  "huella": "21730b352418e673"
  },
  "cap:pegaso|base": {
   "estado": "verificado",
@@ -3213,7 +3213,7 @@
     "respalda": "Crianza de cazador"
    }
   ],
-  "huella": "79fe048ad29919c9"
+  "huella": "b16407ccea08b52d"
  },
  "cap:quiron|base": {
   "estado": "verificado",
@@ -3387,7 +3387,7 @@
     "respalda": "Se renueva siempre"
    }
   ],
-  "huella": "884384a52bd0ba9f"
+  "huella": "e0bd488709901d12"
  },
  "cap:fenix|base": {
   "estado": "verificado",
@@ -3538,7 +3538,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "6bee4bab85925bfd"
+  "huella": "f6109b46868ca1ff"
  },
  "cap:cerbero|base": {
   "estado": "verificado",
