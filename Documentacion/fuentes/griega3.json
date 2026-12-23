@@ -780,10 +780,16 @@
     "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Achilles",
     "cita": "whence the proverbial “heel of Achilles”",
     "respalda": "la expresión «talón de Aquiles»"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "My mother Thetis tells me that there are two ways in which I may meet my end. If I stay here and fight, I shall not return alive but my name will live for ever: whereas if I go home my name will die, but it will be long ere death shall take me.",
+    "respalda": "los dos futuros que le contó su madre (pista)"
    }
   ],
   "sin_confirmar": [],
-  "huella": "0ec6554f2831da4a"
+  "huella": "eba07db6e48eacaa"
  },
  "cap:aquiles|base": {
   "estado": "verificado",
