@@ -8,6 +8,7 @@ import { Base, vivir, gsap } from './base.js';
 import { Cerrada, AN, AL } from './carta.js';
 import { Particulas, Humo, Halo, Fondo } from './efectos.js';
 import { Sobre, Hilo, Tapiz, cerrado, rasga, SALE, FIN, PL } from './sobre.js';
+import { Relevo, quita, mallaLugar } from './islas-listas.js';
 import { caja, cil, toro, bola, pieza, mueve, junta, columna, escalones, materialPiedra, malla, resplandor, rayo, fuego } from './formas.js';
 
 const TAU = Math.PI * 2, ESC = 3.1, ORO = [1, .70, .30], VIOLETA = [1.0, .66, 1.9], MAX = 5, MAX_HILOS = 9, por = (a, k) => a.map(x => x * k);
@@ -44,7 +45,7 @@ class Camara extends Base {
     super(M); const { esc, s, tl } = this; Object.assign(s, { vin: .50, brillo: .60, croma: .0010, va: 0 }); this.luzD = [0, .5, -.6]; this.luzC = [1.6, .85, .55]; this.flashC = [1, .92, .8];
     this.fondo = new Fondo(F_FONDO, { uK: { value: 0 }, uMira: { value: new T.Vector2 } }); Object.assign(this.fondo.material, { transparent: false, depthTest: true }); this.fondo.renderOrder = 1; esc.add(this.fondo);
     const u = this.up = { uLp: { value: new T.Vector3(0, 1.25, -.85) }, uLc: { value: new T.Vector3(2.0, 1.02, .55) }, uK: { value: 0 }, uEsc: { value: ESC }, uFx: { value: 0 }, uLuna: { value: .34 } }, mat = materialPiedra(u);
-    const g = this.sala = new T.Group; g.scale.setScalar(ESC); g.add(malla(templo(), mat)); const tr = malla(tripode(), mat); tr.position.set(0, 0, 0); const t3 = this.tri = new T.Group; t3.position.set(0, 0, -.85); t3.add(malla(tr.geometry, materialPiedra({ ...u, uLp: { value: new T.Vector3(0, 1.22, .10) }, uLuna: { value: .5 } })));
+    const g = this.sala = new T.Group; g.scale.setScalar(ESC); this.simple = [malla(templo(), mat)]; g.add(...this.simple); const tr = malla(tripode(), mat); tr.position.set(0, 0, 0); const t3 = this.tri = new T.Group; t3.position.set(0, 0, -.85); this.simple.push(malla(tr.geometry, materialPiedra({ ...u, uLp: { value: new T.Vector3(0, 1.22, .10) }, uLuna: { value: .5 } }))); t3.add(this.simple[1]); this.pebeteros = []; this.relevo = new Relevo('templo', l => this.viste(l));
     this.f1 = fuego([2.5, .92, .26], .50, .78); this.f2 = fuego([1.3, .45, 1.6], .74, 1.15); this.res = resplandor([1.9, .95, .60], 3.4); this.col = rayo([.85, .55, 1.6], 1.3, 3.0); this.f1.position.y = this.f2.position.y = 1.02; this.res.position.y = 1.25; this.col.position.y = 1.1; t3.add(this.res, this.col, this.f2, this.f1); g.add(t3); esc.add(g);
     this.humo = new Humo({ n: 34, semilla: 6, orden: 5, prof: true, nace: false, gen: (r, q) => ({ p: [(r() - .5) * 3.4, 0, -2.9 + (r() - .5) * .5], v: [(r() - .5) * .30, .22 + r() * .34, (r() - .2) * .28], t0: -r() * 13, vida: 13, tam: .9 + r() * 1.2 }), arr: .03, bucle: 13, turb: .5, c0: [.045, .028, .085], c1: [.23, .16, .34], foco: [0, 1.4, -2.6], focoC: [.55, .24, .22], radio: 1.8, k: .30 }); esc.add(this.humo);
     this.brasas = new Particulas({ tipo: 'brasa', n: 70, semilla: 3, orden: 14, gen: r => ({ p: [(r() - .5) * .9, 0, (r() - .5) * .8], v: [(r() - .5) * .5, .7 + r() * 1.3, (r() - .3) * .5], t0: -r() * 5, vida: 2.4 + r() * 2.6, tam: .014 + r() * .020 }), arr: .15, bucle: 5, turb: .9, c0: [3, 1.5, .5], c1: [2, .5, .7] }); esc.add(this.brasas);
@@ -55,6 +56,11 @@ class Camara extends Base {
     this.tlS = rasga(gsap.timeline({ paused: true }), this.sobre.b);
     tl.to(s, { va: 1, duration: .55, ease: 'power2.inOut' }, 0).to(s, { zoom: .16, duration: .3, ease: 'power2.in' }, .28); this.final = .58;
     this.va = 1e9; this.k = 0; this.elegida = -1; this.calma = 0; this.calmaM = 0; this.zona = () => []; this.hasta = 15; for (const x of ['pointerdown', 'focusin']) addEventListener(x, () => { this.hasta = (this.tA ?? 0) + 15; });
+  }
+  // llegó el templo preparado en el taller, con sus cuatro braseros
+  viste(lista) {
+    quita(...this.simple); this.sala.add(mallaLugar(lista, { uK: this.up.uK, uFx: this.up.uFx }));
+    for (const x of [-1, 1]) for (const z of [-.27, -1.83]) { const f = fuego([2.5, .92, .26], .30, .54), r = resplandor([1.9, .95, .60], 1.5); f.position.set(x * 1.34, .98, z); r.position.set(x * 1.34, 1.12, z); this.sala.add(r, f); this.pebeteros.push({ f, r, s: x * 3 + z }); }
   }
   get activa() { return !!this.fin || !!this.alTejer || this.sobre.va < 1e8 || (this.tA ?? 0) < this.hasta; }
   reloj(t) { return t - this.va; }
@@ -69,13 +75,14 @@ class Camara extends Base {
     return [(m[0] / M.w - .5) * M.anchoVista, (.5 - m[1] / M.h) * alto, m[2] / M.h * alto / ALTO];
   }
   cada(t) {
-    const { M, s } = this, c = M.cam, q = M.reducido ? 0 : 1, dt = Math.min(.05, Math.max(0, t - (this.tA ?? t))), va = v => q ? 1 - Math.exp(-dt * v) : 1; this.tA = t; this.k += (1 - this.k) * va(2.6); this.calma += (this.calmaM - this.calma) * va(4);
-    const w = this.elegida >= 0 ? s.va : 0, ti = q ? 1 + .07 * Math.sin(t * 9.1) + .05 * Math.sin(t * 14.3 + 1) : 1, ap = 1 - this.calma * .55;
+    const { M, s } = this, c = M.cam, q = M.reducido ? 0 : 1, dt = Math.min(.05, Math.max(0, t - (this.tA ?? t))), va = v => q ? 1 - Math.exp(-dt * v) : 1; this.tA = t; const kS = this.relevo.paso(dt, this.k); if (!this.relevo.espera) this.k += (1 - this.k) * va(2.6); this.calma += (this.calmaM - this.calma) * va(4);
+    const w = this.elegida >= 0 ? s.va : 0, ti = q ? 1 + .07 * Math.sin(t * 9.1) + .05 * Math.sin(t * 14.3 + 1) : 1, ap = (1 - this.calma * .55) * kS;
     c.position.set(M.incl.x * .55 * q, .12 + M.incl.y * .25 * q, M.dist); c.lookAt(M.incl.x * .1 * q, 0, 0); c.updateMatrixWorld();
     // el piso queda abajo de todo y el fuego, por encima de las cartas
     const alto = M.altoVista; this.sala.position.set(0, -alto * .5 - .1, M.vertical ? -2.7 : -.8); this.sala.scale.setScalar(ESC * Math.max(.62, alto / 6.7)); const e = this.sala.scale.x; this.up.uEsc.value = e;
     this.up.uK.value = 1.7 * ti * (1 + w * .6); this.up.uFx.value = this.k * ap; const a = this.sala.position, fy = a.y + e * 1.05, fz = a.z - .85 * e;
     this.f1.material.uniforms.uK.value = .52 * ti * this.k * ap; this.f2.material.uniforms.uK.value = .30 * this.k * ap; this.res.material.uniforms.uK.value = .42 * ti * this.k * ap; this.col.material.uniforms.uK.value = .30 * this.k * ap;
+    for (const { f, r, s: o } of this.pebeteros) { const l = q ? 1 + .09 * Math.sin(t * 8.3 + o * 2) + .06 * Math.sin(t * 13.1 + o) : 1; f.material.uniforms.uK.value = .50 * l * this.k * ap; r.material.uniforms.uK.value = .26 * l * this.k * ap; }
     this.humo.position.set(0, a.y + .1, a.z + 1.4); this.humo.scale.setScalar(1); this.brasas.position.set(0, fy, fz); this.humo.u.uK.value = .30 * this.k * (1 - this.calma * .4);
     this.cartas.forEach((x, i) => {
       x.oro += (x.oroM - x.oro) * va(5); const L = this.lleva(x, va, alto); if (!L) return;

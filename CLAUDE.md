@@ -153,7 +153,7 @@ Cuando diseñes o documentes un módulo nuevo, usá esta estructura en `ROADMAP.
 | `skills/nuevo-personaje-mitos/SKILL.md` | Skill de producción visual controlada para generar una única imagen desde el ADN del repo y con preflight anti-clonación. |
 | `herramientas/capas_carta3d.py` | Regenera las capas 3D de un personaje. Correrla siempre que cambie su ilustración. |
 | `herramientas/capturar-pantallas.js` | No es parte del juego. Herramienta de Claude Code para sembrar un perfil de prueba y sacar capturas de las pantallas principales, así una revisión visual arranca viendo el juego real en vez de leer CSS. |
-| `herramientas/islas/` | Taller de las islas de la portada: las modela en Blender y deja en `imagenes/islas/` la malla, las sombras y la luz. Correrlo si cambia una isla o se suma un módulo. |
+| `herramientas/islas/` | Taller de las islas de la portada y de los lugares de las pantallas (templo del Oráculo, sala de la Balanza): los modela en Blender y deja en `imagenes/islas/` e `imagenes/lugares/` la malla, las sombras y la luz. Correrlo si cambia un lugar o se suma un módulo. |
 | `herramientas/volcar_ola3.py` | Pasa los capítulos nuevos de La Encrucijada y Las Reliquias a `personajes.json`. Solo al publicar. |
 | `modulos/ensayo.js` | Prueba de módulos en borrador con `?borrador` en la dirección, sin tocar ninguna partida. |
 | `Archivos anteriores/` | Superado. **No partir de estos archivos.** |
