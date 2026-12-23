@@ -1,7 +1,7 @@
 /* Service worker: deja el juego disponible offline una vez cargado.
    Al cambiar cualquier archivo, subir la versión para que se actualice la caché. */
 
-const VERSION = "feli-mitos-v3.34.2";
+const VERSION = "feli-mitos-v3.35.0";
 const ARCHIVOS = [
   "./",
   "index.html",
@@ -12,6 +12,7 @@ const ARCHIVOS = [
   "manifest.webmanifest",
   "hub.css",
   "hub.js",
+  "tutorial.js",
   "coleccion.html",
   "estilos.css",
   "app.js",

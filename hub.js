@@ -361,6 +361,16 @@ function abrirModalPerfiles() {
 
 function cerrarModalPerfiles() {
   document.getElementById("modal-perfiles").classList.add("oculto");
+  tutorialSiToca();
+}
+
+/* El recorrido (tutorial.js) siempre explica las islas cercanas. */
+function verTutorial() {
+  mostrarGrupo(0, true);
+  abrirTutorial();
+}
+function tutorialSiToca() {
+  if (estado.tutorial === "pendiente") verTutorial();
 }
 
 function configurarPerfiles() {
@@ -387,8 +397,7 @@ function abrirModalDificultad(nombre) {
       const i = crearPerfil(nombre, boton.dataset.dificultad);
       if (i === -1) { informar("Ya hay 5 perfiles", "Es el máximo. Para sumar otro, primero hay que borrar uno."); return; }
       cambiarPerfil(i);
-      actualizarTodo();
-      renderListaPerfiles();
+      actualizarTodo().then(cerrarModalPerfiles); // el usuario nuevo arranca con el recorrido
     };
   });
 }
@@ -506,6 +515,7 @@ async function iniciar() {
   configurarOpciones();
   configurarGrupos();
   configurarVuelo();
+  document.getElementById("boton-tutorial").addEventListener("click", verTutorial);
   addEventListener("resize", ubicarLugares);
   document.fonts?.ready.then(ubicarLugares);
   await actualizarTodo();
@@ -518,6 +528,8 @@ async function iniciar() {
   if (datos.perfiles.length > 1 && !sessionStorage.getItem("feli-selector-mostrado")) {
     sessionStorage.setItem("feli-selector-mostrado", "1");
     abrirModalPerfiles();
+  } else {
+    tutorialSiToca();
   }
 
   if ("serviceWorker" in navigator && location.protocol.startsWith("http")) {

@@ -2,7 +2,7 @@
 
 Cómo funciona Mundo de Mitos hoy: qué desbloquea qué, cuándo hay premio, qué pasa al fallar y qué cambia con la dificultad.
 
-Al día con la versión **3.34.2** (23/12/2026). Describe lo que está publicado. Lo que está en borrador figura aparte, al final.
+Al día con la versión **3.35.0** (23/12/2026). Describe lo que está publicado. Lo que está en borrador figura aparte, al final.
 
 ## 1. El juego en un minuto
 
@@ -14,6 +14,12 @@ Al día con la versión **3.34.2** (23/12/2026). Describe lo que está publicado
 El círculo es: adivinar una carta → se abren juegos de ese personaje → terminarlos enciende capítulos y da sobres → con los sobres salen más cartas.
 
 **De dónde salen los textos.** Los textos se contrastan con obras y cada uno guarda la frase que lo respalda. Todavía hay algunos con puntos sin confirmar, anotados en `Documentacion/fuentes/pendientes/pendientes.md`. Un texto nuevo o cambiado no se publica sin esa comprobación.
+
+### Cómo se juega: el recorrido de la portada
+
+Con un usuario nuevo, la portada muestra sola un recorrido de cinco pasos: la bienvenida, el Oráculo, Héroes y Dioses, las demás islas y un botón para abrir el primer sobre. Se avanza tocando y se puede saltear. Arranca al crear un perfil, al abrir el juego por primera vez en un aparato y después de reiniciar un perfil. Los perfiles que ya existían no lo ven solos.
+
+El botón **?** de la portada lo vuelve a mostrar cuando se quiera.
 
 ## 2. Partidas y dificultad
 
