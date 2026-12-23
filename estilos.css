@@ -94,19 +94,49 @@ button.carta:active { scale: .965; }
 .con-carta3d .gira-entra { animation: none; }
 @keyframes carta-gira { from { transform: perspective(1100px) rotateY(-90deg); } to { transform: perspective(1100px) rotateY(0); } }
 
-/* El dorso: el mismo marco de metal, con lo que sabe hacer */
-.reverso { width: min(87cqw, 100cqh * .75, 440px); min-height: min(116cqw, 100cqh, 586px); max-height: 100cqh; overflow-y: auto; scrollbar-width: none; display: flex; flex-direction: column; justify-content: space-evenly; padding: 6px 8px; text-align: center; border: 26px solid transparent; border-image: var(--marco) 35 / 26px stretch; background: radial-gradient(circle at 50% 30%, #33276e, #150d36 75%) padding-box, linear-gradient(#150d36, #150d36) content-box; box-shadow: 0 18px 44px rgba(0, 0, 0, .6); border-radius: 16px; }
-.reverso h2 { font: 800 1.6rem/1.15 var(--inscripcion); color: var(--oro); }
+/* El dorso: el mismo marco de metal, y adentro el lugar del personaje de noche.
+   El centro va oscuro para leer; el lugar se ve en los bordes. */
+.reverso { position: relative; width: min(87cqw, 100cqh * .75, 440px); height: min(116cqw, 100cqh, 586px); overflow: hidden; container-type: size; border: 26px solid transparent; border-image: var(--marco) 35 / 26px stretch; background: radial-gradient(80% 62% at 50% 54%, rgba(16, 10, 42, .93) 45%, rgba(16, 10, 42, .5) 85%, rgba(16, 10, 42, .34)) padding-box, var(--lugar) center / cover padding-box, linear-gradient(#150d36, #150d36) content-box; box-shadow: 0 18px 44px rgba(0, 0, 0, .6), 0 0 46px color-mix(in srgb, var(--luz-carta) 30%, transparent); border-radius: 16px; text-align: center; }
+.reverso { display: grid; grid-template-rows: auto auto 1fr; gap: 2cqh; }
+.reverso > :first-child { padding-top: 3.5cqh; }
+.reverso::before { content: ""; position: absolute; inset: 0; box-shadow: inset 0 0 26px 6px rgba(0, 0, 0, .7); pointer-events: none; }
+.reverso h2 { font: 800 clamp(1.5rem, 9.5cqi, 2.7rem)/1.1 var(--inscripcion); color: var(--oro); text-shadow: 0 2px 3px var(--noche-0), 0 0 16px var(--noche-0), 0 0 30px var(--noche-0); }
+.reverso-emblema { display: flex; align-items: center; justify-content: center; gap: 10px; margin-top: 1cqh; color: var(--luz-carta); }
+.reverso-emblema::before, .reverso-emblema::after { content: ""; width: 24cqi; height: 2px; background: linear-gradient(90deg, transparent, var(--luz-carta)); }
+.reverso-emblema::after { scale: -1 1; }
+.reverso-emblema .icono-ui { width: clamp(24px, 8cqi, 38px); height: clamp(24px, 8cqi, 38px); }
 .dones, .atributos { list-style: none; }
-.dones { display: grid; gap: 5px; margin: 10px 0 14px; }
-.dones li { display: flex; align-items: center; gap: 8px; font: 400 1.25rem/1.2 var(--lectura); text-align: left; }
-.dones .icono-ui { width: 20px; height: 20px; color: var(--luz-carta); }
-.atributos { display: grid; gap: 11px; }
-.atributos li { display: grid; grid-template-columns: 26px 6.1em 1fr 1.4em; align-items: center; gap: 9px; font: 800 1.0625rem/1.1 var(--voz); text-align: left; }
-.atributos .icono-ui { width: 25px; height: 25px; color: var(--oro); }
-.atributos b { text-align: right; font-variant-numeric: lining-nums tabular-nums; }
-.atributo-barra { height: 9px; border-radius: 9px; background: rgba(8, 5, 24, .7); box-shadow: inset 0 0 0 1px rgba(255, 216, 103, .3); overflow: hidden; }
-.atributo-barra i { display: block; height: 100%; border-radius: 9px; background: linear-gradient(180deg, #fff0bd, #ffcb58 45%, #d48a25); }
+.dones { display: grid; gap: 1cqh; padding: 0 4cqi; }
+.dones li { font: 400 clamp(1.125rem, 5.4cqi, 1.6rem)/1.15 var(--lectura); text-wrap: balance; text-shadow: 0 1px 2px var(--noche-0), 0 0 8px var(--noche-0); }
+
+/* Los seis atributos. Cada rótulo va pegado a su punta, en el orden de ATRIBUTOS */
+.figura { position: relative; min-height: 0; container-type: size; font: 700 clamp(1rem, 4.8cqi, 1.45rem)/1 var(--voz); }
+.figura > * { --lado: min(100cqh - 4.9em - 12px, (50cqw - 3.5em) / .416); }
+.figura svg:not(.icono-ui) { position: absolute; left: 50%; top: 50%; width: var(--lado); height: var(--lado); translate: -50% -50%; overflow: visible; }
+.figura-base { fill: rgba(8, 5, 24, .72); stroke: var(--oro-hondo); stroke-width: 2; }
+.figura-guia { fill: none; stroke: rgba(255, 216, 103, .2); }
+.figura-valor { filter: drop-shadow(0 0 7px rgba(255, 190, 80, .55)); transform-origin: 0 0; animation: figura-abre .7s .12s cubic-bezier(.2, 1.2, .4, 1) both; }
+.figura-valor polygon { fill: url(#figura-oro); stroke: #fff0bd; stroke-width: 1.6; stroke-linejoin: round; }
+.figura-valor circle { fill: #fffaf0; }
+@keyframes figura-abre { from { transform: scale(0) rotate(-40deg); } }
+.atributos { --r: calc(var(--lado) * .48); }
+.atributos li { position: absolute; left: calc(50% + var(--x) * var(--r)); top: calc(50% + var(--y) * var(--r)); translate: var(--dx) var(--dy); display: grid; color: var(--marfil); text-shadow: 0 1px 2px var(--noche-0), 0 0 8px var(--noche-0), 0 0 8px var(--noche-0); }
+.atributos li:nth-child(1) { --x: 0; --y: -1; --dx: -50%; --dy: calc(-100% - 5px); }
+.atributos li:nth-child(2) { --x: .866; --y: -.5; --dx: -24%; --dy: calc(-100% - 5px); }
+.atributos li:nth-child(3) { --x: .866; --y: .5; --dx: -24%; --dy: 5px; }
+.atributos li:nth-child(4) { --x: 0; --y: 1; --dx: -50%; --dy: 5px; }
+.atributos li:nth-child(5) { --x: -.866; --y: .5; --dx: -76%; --dy: 5px; }
+.atributos li:nth-child(6) { --x: -.866; --y: -.5; --dx: -76%; --dy: calc(-100% - 5px); }
+.atributos b { display: flex; align-items: center; justify-content: center; gap: 4px; font: 800 1.2em/1 var(--voz); color: var(--oro); font-variant-numeric: lining-nums; }
+.atributos .icono-ui { width: 1.15em; height: 1.15em; }
+
+/* El mismo lugar, desenfocado, llena la pantalla detrás de la carta. Con la
+   historia completa ya está su mundo vivo y no hace falta */
+.dorso-lugar { position: absolute; z-index: -1; inset: 0 calc(50% - 50vw); background: center / cover; filter: blur(16px) brightness(.62) saturate(1.25); opacity: .9; animation: tema-prende .5s both; pointer-events: none; }
+.con-mundo .dorso-lugar { display: none; }
+/* parada, en el celular, el alto es para la carta */
+.dorso-estado { display: none; }
+@media (orientation: landscape) and (min-height: 600px) { .dorso-estado { display: grid; gap: 14px; margin-bottom: 8px; } }
 
 /* ---------- Su historia ---------- */
 .historia-cuenta { flex: none; padding: 0 20px 12px; text-align: center; font: 500 1.0625rem/1.2 var(--voz); color: var(--marfil-suave); }
@@ -181,13 +211,16 @@ button.carta:active { scale: .965; }
   .abierta-lugar { flex: 1.1; padding: 0 0 10px; }
   .abierta-pie { flex: 1; justify-content: center; margin: 0; }
   .detalle:not(:has(.historia)) .barra { padding-bottom: 0; }
-  .reverso { width: 100%; padding: 2px 6px; }
-  .reverso h2 { font-size: 1.3rem; }
-  .atributos { grid-template-columns: 1fr 1fr; gap: 6px 14px; }
-  .atributos li { grid-template-columns: 24px 1fr 1.3em; }
-  .atributo-barra { display: none; }
-  .dones { margin: 4px 0 6px; }
+  .reverso { width: 100%; height: 100cqh; grid-template: 1fr 1.4fr / 1fr 1.6fr; gap: 0 2cqi; }
+  .reverso > :first-child { align-self: end; padding: 0; }
+  .reverso h2 { font-size: clamp(1.2rem, 6cqi, 1.7rem); }
+  .reverso-emblema::before, .reverso-emblema::after { width: 11cqi; }
+  .dones { align-content: start; padding: 8px 0 0 2cqi; }
+  .dones li { font-size: 1.125rem; }
+  .figura { grid-area: 1 / 2 / 3 / 3; font-size: 1rem; }
+  .abierta-lugar:has(.reverso) { flex: 1.6; }
 }
+@media (max-height: 520px) and (max-width: 740px) and (orientation: landscape) { .abierta-lugar:has(.reverso) { flex: 2.4; } .reverso h2 { font-size: 1rem; } }
 
 /* ---------- Tablet y pantallas grandes ---------- */
 @media (min-width: 600px) and (min-height: 600px) {
@@ -196,7 +229,7 @@ button.carta:active { scale: .965; }
   .mitos, .herramientas, .galeria { padding-inline: 22px; }
   .abierta-carta { width: min(78cqw, 96cqh * .75, 640px); }
   .abierta-pie { max-width: 34rem; padding-bottom: calc(26px + env(safe-area-inset-bottom)); }
-  .reverso { width: min(80cqw, 100cqh * .75, 620px); min-height: min(106cqw, 100cqh, 800px); }
+  .reverso { width: min(80cqw, 100cqh * .75, 620px); height: min(106cqw, 100cqh, 826px); }
   .historia { width: 100%; max-width: 50rem; margin-inline: auto; }
 }
 @media (min-width: 900px) and (min-height: 600px) and (orientation: landscape) {

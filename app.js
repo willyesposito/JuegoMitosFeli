@@ -251,27 +251,58 @@ function caraFrenteHTML(p, completa) {
     </div>`;
 }
 
-/* ---------- Cara 2: el dorso ---------- */
+/* ---------- Cara 2: el dorso ----------
+   El lugar del personaje, de noche y sin nadie: es el fondo de su carta en 3D.
+   Encima van sus dones y los seis atributos en una figura de seis puntas, que
+   en cada personaje tiene otra forma. */
+
+const punta = (i, valor) => {
+  const a = (i * 60 - 90) * Math.PI / 180;
+  return `${(Math.cos(a) * valor * 10).toFixed(1)},${(Math.sin(a) * valor * 10).toFixed(1)}`;
+};
+const seisPuntas = valorDe => ATRIBUTOS.map((a, i) => punta(i, valorDe(a))).join(" ");
+
+function figuraAtributos(p) {
+  const valor = a => p.atributos[a.clave] || 0;
+  return `
+    <div class="figura">
+      <svg viewBox="-104 -104 208 208" aria-hidden="true">
+        <defs><radialGradient id="figura-oro" gradientUnits="userSpaceOnUse" r="100"><stop stop-color="#fff0bd" stop-opacity=".95"/><stop offset=".55" stop-color="#ffcb58" stop-opacity=".8"/><stop offset="1" stop-color="#d48a25" stop-opacity=".75"/></radialGradient></defs>
+        <polygon class="figura-base" points="${seisPuntas(() => 10)}"/>
+        ${[2.5, 5, 7.5].map(n => `<polygon class="figura-guia" points="${seisPuntas(() => n)}"/>`).join("")}
+        ${ATRIBUTOS.map((a, i) => `<path class="figura-guia" d="M0 0L${punta(i, 10)}"/>`).join("")}
+        <g class="figura-valor">
+          <polygon points="${seisPuntas(valor)}"/>
+          ${ATRIBUTOS.map((a, i) => `<circle r="3.6" transform="translate(${punta(i, valor(a))})"/>`).join("")}
+        </g>
+      </svg>
+      <ul class="atributos">${ATRIBUTOS.map(a => `
+        <li role="img" aria-label="${a.nombre}: ${valor(a)} de 10"><b>${iconoUI(a.clave)}${valor(a)}</b><span>${a.nombre}</span></li>`).join("")}
+      </ul>
+    </div>`;
+}
 
 function caraDorsoHTML(p) {
-  const atributos = ATRIBUTOS
-    .filter(a => typeof p.atributos[a.clave] === "number")
-    .map(a => `
-      <li role="img" aria-label="${a.nombre}: ${p.atributos[a.clave]} de 10">
-        ${iconoUI(a.clave)}<span>${a.nombre}</span>
-        <span class="atributo-barra"><i style="width:${p.atributos[a.clave] * 10}%"></i></span><b>${p.atributos[a.clave]}</b>
-      </li>`).join("");
+  const lugar = p.imagen ? `url(imagenes/carta3d/${p.id}-fondo.webp)` : "none";
   return `
     ${barraDetalle(p.titulo)}
+    <i class="dorso-lugar" style="background-image:${lugar}" aria-hidden="true"></i>
     <div class="abierta">
       <div class="abierta-lugar">
-        <div class="reverso" style="--marco:url(imagenes/pantallas/marco-${p.mitologia}-${metalDe(p)}.webp)">
-          <h2 id="detalle-nombre">${p.nombre}</h2>
-          <ul class="dones">${p.dones.map(d => `<li>${iconoUI("magia")}${d}</li>`).join("")}</ul>
-          <ul class="atributos">${atributos}</ul>
+        <div class="reverso" style="--marco:url(imagenes/pantallas/marco-${p.mitologia}-${metalDe(p)}.webp);--lugar:${lugar}">
+          <header>
+            <h2 id="detalle-nombre">${p.nombre}</h2>
+            <p class="reverso-emblema">${iconoUI(p.mitologia)}</p>
+          </header>
+          <ul class="dones">${p.dones.map(d => `<li>${d}</li>`).join("")}</ul>
+          ${figuraAtributos(p)}
         </div>
       </div>
       <div class="abierta-pie">
+        <div class="dorso-estado">
+          ${marcasDe(p, historiaCompleta(p))}
+          <div class="abierta-historia"><span>${cuentaHistoria(p)}</span>${progresoCapitulos(p)}</div>
+        </div>
         <button class="boton boton--oro" data-cara="capitulos">Leer su historia</button>
         <div class="abierta-mas"><button class="boton" data-cara="frente">${iconoUI("girar")}Dar vuelta</button></div>
       </div>
