@@ -1,7 +1,7 @@
 /* Piezas para construir lugares en 3D sin modelos descargados: se arman con
    formas simples y se juntan en una sola malla por lugar, que es lo que hace
    que la portada ande liviana en el celular. */
-import { T, G, RUIDO } from './motor.js';
+import { T, G, RUIDO, PENDIENTE } from './motor.js';
 import { AMBIENTE } from './carta.js';
 import { LUZ } from './efectos.js';
 
@@ -81,14 +81,17 @@ export function nave() {
 
 /* ---------- El material: piedra, pasto, metal, agua y luz propia en uno solo ---------- */
 const V_PIEDRA = `attribute vec3 aC;attribute vec2 aX;varying vec3 vL,vN,vW,vNw,vC;varying vec2 vX;void main(){vL=position;vN=normal;vC=aC;vX=aX;vec4 w=modelMatrix*vec4(position,1.);vW=w.xyz;vNw=mat3(modelMatrix)*normal;gl_Position=projectionMatrix*viewMatrix*w;}`;
-const F_PIEDRA = RUIDO + AMBIENTE + /* glsl */`
+const F_PIEDRA = `#define PEND ${PENDIENTE.toFixed(1)}\n` + RUIDO + AMBIENTE + /* glsl */`
 varying vec3 vL,vN,vW,vNw,vC;varying vec2 vX;uniform vec3 uLp,uLc;uniform float uK,uEsc,uFx,uLuna,uGris;
-float tri(vec3 p,vec3 w){return fb(p.zy)*w.x+fb(p.xz)*w.y+fb(p.xy)*w.z;}
+uniform sampler2D uNP;uniform mat4 modelMatrix;
+// altura (x) y hacia dónde sube (yzw), en una sola lectura por lado: el relieve sale liso, sin medirlo entre puntos vecinos de la pantalla
+vec4 tri(vec3 p,vec3 w){vec3 a=texture2D(uNP,p.zy).rgb,b=texture2D(uNP,p.xz).rgb,c=texture2D(uNP,p.xy).rgb;a.gb=(a.gb-.50196)*PEND;b.gb=(b.gb-.50196)*PEND;c.gb=(c.gb-.50196)*PEND;
+  return vec4(a.r*w.x+b.r*w.y+c.r*w.z,b.g*w.y+c.g*w.z,a.b*w.x+c.b*w.z,a.g*w.x+b.b*w.y);}
 void main(){
   vec3 N=normalize(vNw),V=normalize(cameraPosition-vW),w=abs(normalize(vN));w=w*w;w/=w.x+w.y+w.z;
   float ag=step(1.5,vX.x),me=step(.5,vX.x)*(1.-ag);
-  float h=tri(vL*.55,w)*.7+tri(vL*2.1,w)*.3;if(ag>.5)h=fb(vL.xz*.8+uT*vec2(.02,.013))*.6+fb(vL.xz*1.9-uT*vec2(.03,.02))*.4;
-  vec3 a=dFdx(vW),b=dFdy(vW),r1=cross(b,N),r2=cross(N,a);float de=dot(a,r1);vec3 g=sign(de)*(dFdx(h)*r1+dFdy(h)*r2);if(ag<.5)N=normalize(abs(de)*N-g*uEsc*mix(.13-.07*smoothstep(.45,.70,vC.g),.03,me));
+  vec4 h1=tri(vL*.55,w),h2=tri(vL*2.1,w);float h=h1.x*.7+h2.x*.3;if(ag>.5)h=fb(vL.xz*.8+uT*vec2(.02,.013))*.6+fb(vL.xz*1.9-uT*vec2(.03,.02))*.4;
+  mat3 M=mat3(modelMatrix);vec3 g=M*(h1.yzw*.385+h2.yzw*(.63-.5*me))/dot(M[0],M[0]);g-=N*dot(g,N);if(ag<.5)N=normalize(N-g*uEsc*mix(.085-.04*smoothstep(.45,.70,vC.g),.03,me));
   else{vec2 q=vL.xz*.55,e=vec2(.012,0.);vec2 v=uT*vec2(.010,.007);
 #define OLA(p) (fb((p)+v)+fb((p)*1.7-v*1.6+.4)*.6)
   float o=OLA(q);N=normalize(N+vec3(o-OLA(q+e.xy),0.,o-OLA(q+e.yx))*7.);}
@@ -108,7 +111,7 @@ void main(){
 const V_PLANO = `varying vec2 vP;void main(){vP=position.xy;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}`;
 const V_CARTEL = `varying vec2 vP;uniform vec2 uTa;void main(){vP=position.xy;vec4 c=modelViewMatrix*vec4(0.,0.,0.,1.);float e=length(modelMatrix[1].xyz);c.xy+=vec2(position.x,position.y)*uTa*e;gl_Position=projectionMatrix*c;}`;
 // `uniforms` propios: uLp y uLc (dónde está la luz del lugar y de qué color), uK (cuánta), uEsc (tamaño), uFx (fundido) uLuna (la luz de afuera) y uGris (1: todavía en construcción)
-export const materialPiedra = u => new T.ShaderMaterial({ vertexShader: V_PIEDRA, fragmentShader: F_PIEDRA, uniforms: { uT: G.uT, uN: G.uN, uLuz: G.uLuz, uLuzDir: G.uLuzDir, uLuzK: G.uLuzK, uLuna: { value: 1 }, uGris: { value: 0 }, ...u } });
+export const materialPiedra = u => new T.ShaderMaterial({ vertexShader: V_PIEDRA, fragmentShader: F_PIEDRA, uniforms: { uT: G.uT, uN: G.uN, uNP: G.uNP, uLuz: G.uLuz, uLuzDir: G.uLuzDir, uLuzK: G.uLuzK, uLuna: { value: 1 }, uGris: { value: 0 }, ...u } });
 export const malla = (g, m) => { const q = new T.Mesh(g, m); q.frustumCulled = false; return q; };
 
 /* ---------- Luces: siempre de frente a la cámara, paradas sobre su base ---------- */

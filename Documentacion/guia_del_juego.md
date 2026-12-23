@@ -2,7 +2,7 @@
 
 Cómo funciona Mundo de Mitos hoy: qué desbloquea qué, cuándo hay premio, qué pasa al fallar y qué cambia con la dificultad.
 
-Al día con la versión **3.33.3** (22/12/2026). Describe lo que está publicado. Lo que está en borrador figura aparte, al final.
+Al día con la versión **3.34.0** (23/12/2026). Describe lo que está publicado. Lo que está en borrador figura aparte, al final.
 
 ## 1. El juego en un minuto
 

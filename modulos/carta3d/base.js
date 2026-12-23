@@ -1,4 +1,4 @@
-import { Motor, Ritmo, EQUIPO, T, G, azar, mezcla, paso, textura } from './motor.js';
+import { Motor, Ritmo, EQUIPO, T, G, azar, mezcla, paso, textura, conPendiente } from './motor.js';
 // GSAP viene como script clásico, no como módulo: se carga con una etiqueta y se espera.
 await new Promise((ok, falla) => { const e = document.createElement('script'); e.src = new URL('../../lib/gsap.min.js', import.meta.url).href; e.onload = ok; e.onerror = falla; document.head.append(e); });
 export const gsap = window.gsap;
@@ -8,7 +8,7 @@ let comun;
 export const cargarComun = () => comun ??= Promise.all([
   textura('imagenes/carta3d/comun/ruido.webp', { rep: true }), textura('imagenes/carta3d/comun/humo.jpg', { mips: false }),
   document.fonts.load('800 40px Cinzel', 'Áé'), document.fonts.load('700 40px Cinzel', 'Áé'),
-]).then(r => { G.uN.value = r[0]; G.tHumo.value = r[1]; }).catch(e => { comun = null; throw e; });
+]).then(r => { G.uN.value = r[0]; G.uNP.value = conPendiente(r[0]); G.tHumo.value = r[1]; }).catch(e => { comun = null; throw e; });
 // si el aparato puede con el 3D
 let apto;
 export function puede() {

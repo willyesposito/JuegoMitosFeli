@@ -14,7 +14,8 @@ export { T };
    Al que le sobra, en cambio, se le sube la resolución por encima de la de siempre
    (`extra`), de a un escalón: si con el nuevo pierde cuadros, vuelve al anterior y
    ese día no insiste. */
-const CLAVE = 'mitos-equipo', AQUI = location.pathname.split('/').pop() || 'index.html';
+// subir EDICION cuando una escena pasa a costar bastante menos o más: cada equipo vuelve a medirse, sin esperar al otro día
+const EDICION = 2, CLAVE = 'mitos-equipo', AQUI = location.pathname.split('/').pop() || 'index.html';
 // nunca menos que poco más de medio punto por punto de pantalla: por debajo se ven los cuadraditos
 export const piso = () => Math.max(.45, .55 / Math.min(2, devicePixelRatio || 1));
 export const EQUIPO = { calidad: 1, liviano: false, plano: false, techo: 1, cambios: 0, extra: 1, techoAlto: 9 };
@@ -27,21 +28,21 @@ function extraMaximo() {
 let tope = 0, paginas = {}, altas = {}; try { tope = +sessionStorage.getItem(CLAVE) || 0; } catch { /* sin memoria */ }
 const hoy = () => new Date().toLocaleDateString('sv');
 try {
-  const g = JSON.parse(localStorage.getItem(CLAVE)) ?? {}, mismo = g.dia === hoy();
+  const g = JSON.parse(localStorage.getItem(CLAVE)) ?? {}, nueva = g.ed !== EDICION, mismo = g.dia === hoy() && !nueva;
   if (g.fijo) Object.assign(EQUIPO, g); // para las pruebas: no se ajusta solo
   else if (g.liviano) {
     if (g.paginas) { paginas = g.paginas; if (!mismo) for (const x of Object.values(paginas)) { x.techo = 1; x.plano = false; } }
     const a = paginas[AQUI];
     // al que ayer le sobraba en modo liviano se le prueba el completo
     if (mismo || !(a?.calidad > .97)) Object.assign(EQUIPO, { liviano: true, calidad: Math.max(piso(), a?.calidad ?? .7), techo: a?.techo ?? 1, plano: !!a?.plano });
-  } else if (g.calidad < 1) EQUIPO.calidad = Math.min(1, Math.max(.45, mismo ? g.calidad : g.calidad / .82));
+  } else if (g.calidad < 1) EQUIPO.calidad = Math.min(1, Math.max(.45, mismo ? g.calidad : nueva ? 1 : g.calidad / .82));
   if (!g.fijo && !EQUIPO.liviano && EQUIPO.calidad === 1 && g.altas) { altas = g.altas; if (!mismo) for (const x of Object.values(altas)) x.techoAlto = 9; Object.assign(EQUIPO, altas[AQUI]); EQUIPO.extra = Math.min(EQUIPO.extra, extraMaximo()); }
 } catch { /* sin memoria: arranca completo */ }
 const marca = () => document.documentElement.classList.toggle('equipo-lento', EQUIPO.liviano); marca();
 function recuerda() {
   if (EQUIPO.liviano) EQUIPO.extra = 1;
   const { calidad, liviano, techo, plano, extra, techoAlto, base } = EQUIPO; EQUIPO.cambios++; marca(); if (liviano) paginas[AQUI] = { calidad, techo, plano }; else altas[AQUI] = { extra, techoAlto, base };
-  try { localStorage.setItem(CLAVE, JSON.stringify({ liviano, calidad, dia: hoy(), paginas, altas: liviano ? undefined : altas })); } catch { /* sigue sin recordar */ }
+  try { localStorage.setItem(CLAVE, JSON.stringify({ liviano, calidad, dia: hoy(), ed: EDICION, paginas, altas: liviano ? undefined : altas })); } catch { /* sigue sin recordar */ }
 }
 
 /* Decide en qué cuadros se dibuja y mide si el equipo llega. Lo usan los dos
@@ -98,7 +99,7 @@ export class Ritmo {
   }
 }
 
-export const G = { uT: { value: 0 }, uN: { value: null }, uLuz: { value: new T.Color(1, .8, .5) }, uLuzDir: { value: new T.Vector3(0, -.6, .8).normalize() }, uLuzK: { value: 0 } };
+export const G = { uT: { value: 0 }, uN: { value: null }, uNP: { value: null }, uLuz: { value: new T.Color(1, .8, .5) }, uLuzDir: { value: new T.Vector3(0, -.6, .8).normalize() }, uLuzK: { value: 0 } };
 
 // En el borde de una figura el valor puede pasarse apenas de su límite, y una potencia de un número negativo da un punto roto: el brillo lo agranda y queda una raya de luz.
 export const RUIDO = /* glsl */`
@@ -131,6 +132,15 @@ export async function texturaCapas(ruta) {
   for (const r of [2, 4]) for (let i = 0; i < 12; i++) xb.drawImage(a, Math.cos(i * Math.PI / 6) * r, Math.sin(i * Math.PI / 6) * r);
   xb.globalCompositeOperation = 'multiply'; xb.fillStyle = '#00f'; xb.fillRect(0, 0, b.width, b.height); x.drawImage(b, 0, 0, w, h);
   const t = new T.CanvasTexture(c); t.colorSpace = T.NoColorSpace; t.minFilter = T.LinearMipmapLinearFilter; t.anisotropy = EQUIPO.liviano ? 2 : 8; return t;
+}
+
+// El mismo ruido con su pendiente al lado (verde y azul), para el relieve de la piedra
+export const PENDIENTE = 16;
+export function conPendiente(t) {
+  const im = t.image, n = im.width, c = document.createElement('canvas'); c.width = c.height = n; const x = c.getContext('2d', { willReadFrequently: true }); x.drawImage(im, 0, 0, n, n); const d = x.getImageData(0, 0, n, n), D = d.data, h = new Float32Array(n * n), q = v => (v + n) % n;
+  for (let i = 0; i < n * n; i++) h[i] = D[i * 4] / 255;
+  const k = n / 2 / PENDIENTE * 255; for (let j = 0; j < n; j++) for (let i = 0; i < n; i++) { const o = (j * n + i) * 4; D[o + 1] = 128 + (h[j * n + q(i + 1)] - h[j * n + q(i - 1)]) * k; D[o + 2] = 128 + (h[q(j - 1) * n + i] - h[q(j + 1) * n + i]) * k; D[o + 3] = 255; }
+  x.putImageData(d, 0, 0); const r = new T.CanvasTexture(c); r.colorSpace = T.NoColorSpace; r.wrapS = r.wrapT = T.RepeatWrapping; r.minFilter = T.LinearMipmapLinearFilter; r.anisotropy = EQUIPO.liviano ? 2 : 8; return r;
 }
 
 const VERT_PLENO = `varying vec2 vUv;void main(){vUv=uv;gl_Position=vec4(position.xy,0.,1.);}`;
@@ -207,7 +217,7 @@ export class Motor {
       bordes = EQUIPO.calidad > piso() + .01 && Math.max(0, ...gl.getInternalformatParameter(gl.RENDERBUFFER, gl.R11F_G11F_B10F, gl.SAMPLES) ?? []) >= 4 ? 4 : 0;
     }
     this.rt = new T.WebGLRenderTarget(W, H, { ...op, depthBuffer: true, samples: bordes });
-    if (L) this.rtF = new T.WebGLRenderTarget(2, 2, { ...op, depthBuffer: true });
+    if (L || this.aparte) this.rtF = new T.WebGLRenderTarget(2, 2, { ...op, depthBuffer: true });
     this.niveles = [];
     // el brillo se calcula siempre del mismo tamaño: si no, al subir la resolución se achicaría
     let a = L ? W >> 1 : Math.round(W / EQUIPO.extra), b = L ? H >> 1 : Math.round(H / EQUIPO.extra);
@@ -236,12 +246,13 @@ export class Motor {
     this._pasa(this.liviano ? this.mFinL : this.mFin, null);
   }
   // los fondos cubren toda la pantalla y son lo más pesado, pero son humo, agua y cielo: chicos se ven casi igual (userData.fondo dice cuánto se achican)
+  // Una escena puede pedirlo siempre (`aparte`) y poner lo fino encima, a resolución completa, con su propio material (userData.encima)
   _conFondoAparte(escena) {
     const { r, cam } = this, F = []; escena.traverseVisible(o => { if (o.userData.fondo) F.push([o, o.material]); });
     if (F.length === 1) {
-      const [f, m] = F[0], k = f.userData.fondo === true ? .45 : f.userData.fondo, w = Math.max(2, Math.round(this.W * k)), h = Math.max(2, Math.round(this.H * k)); if (this.rtF.width !== w || this.rtF.height !== h) this.rtF.setSize(w, h);
+      const [f, m] = F[0], u = f.userData, k = this.liviano ? u.fondo === true ? .45 : u.fondo : u.pleno / EQUIPO.extra, copia = u.encima ?? this.mCopia, w = Math.max(2, Math.round(this.W * k)), h = Math.max(2, Math.round(this.H * k)); if (this.rtF.width !== w || this.rtF.height !== h) this.rtF.setSize(w, h);
       f.layers.enable(1); cam.layers.set(1); r.setRenderTarget(this.rtF); r.render(escena, cam); cam.layers.set(0);
-      this.mCopia.uniforms.t.value = this.rtF.texture; this.mCopia.transparent = m.transparent; this.mCopia.depthTest = m.depthTest; f.material = this.mCopia; r.setRenderTarget(this.rt); r.render(escena, cam); f.material = m;
+      copia.uniforms.t.value = this.rtF.texture; copia.transparent = m.transparent; copia.depthTest = m.depthTest; f.material = copia; r.setRenderTarget(this.rt); r.render(escena, cam); f.material = m;
     } else { r.setRenderTarget(this.rt); r.render(escena, cam); }
   }
   // resorte del dedo + vaivén suave cuando nadie toca
