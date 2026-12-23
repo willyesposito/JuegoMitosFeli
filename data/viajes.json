@@ -211,7 +211,7 @@
         "x": 53,
         "y": 53,
         "contexto": "Acá Teseo cruzó por tierra un camino lleno de peligros que asustaban a los viajeros, y lo dejó libre para todos.",
-        "ubicacionReferencia": "El camino del istmo, bordeando el golfo Sarónico desde Trecén hasta Atenas, en el este del Peloponeso.",
+        "ubicacionReferencia": "El camino del istmo, bordeando el golfo Sarónico desde Trecén, en el Peloponeso, hasta Atenas.",
         "lat": 37.94,
         "lon": 22.93
       },
@@ -426,7 +426,7 @@
         "lon": 13.42
       }
     ],
-    "porque": "El vuelo de Dédalo cruza el Egeo de este a oeste y deja una huella que todavía está en el mapa: un mar que se llama Icario por el chico que voló demasiado alto.",
+    "porque": "El vuelo de Dédalo va desde Creta hasta Sicilia y deja una huella que todavía está en el mapa: un mar que se llama Icario por el chico que voló demasiado alto.",
     "estado": "publicado"
   },
   {

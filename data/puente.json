@@ -42,7 +42,7 @@
     },
     {
       "titulo": "La otra orilla",
-      "texto": "Ya se ven las torres de Lanka. Faltan veintitrés yojanas, el tramo más largo de todos. Los vanaras trabajaron hasta de noche.",
+      "texto": "Ya se ven las torres de Lanka. Faltan veintitrés yojanas, el tramo más largo de todos. Los vanaras trabajaron sin descanso.",
       "logro": "¡Cien yojanas en cinco días! Los dioses se asoman para mirar.",
       "filas": 8,
       "yojanas": 23,
@@ -53,7 +53,7 @@
         "normal": 2,
         "dificil": 1
       },
-      "guia": "Los vanaras trabajaron de noche. Poné las piedras que faltan."
+      "guia": "Los vanaras no descansan. Poné las piedras que faltan."
     }
   ],
   "final": {

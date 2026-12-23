@@ -51,7 +51,7 @@
         "icono": "⛵"
       },
       {
-        "texto": "Jasón suelta una paloma para ver cómo y cuándo chocan las rocas.",
+        "texto": "Los Argonautas sueltan una paloma para ver cómo y cuándo chocan las rocas.",
         "icono": "🕊️"
       },
       {
@@ -66,7 +66,7 @@
       4,
       2
     ],
-    "porque": "Antes de arriesgarse, Jasón observa: manda la paloma para aprender el ritmo de las rocas. Ordenar esta cadena enseña que mirar bien primero, y actuar en el momento justo, vale más que lanzarse a lo loco.",
+    "porque": "Antes de arriesgarse, los Argonautas observan: mandan la paloma para aprender el ritmo de las rocas. Ordenar esta cadena enseña que mirar bien primero, y actuar en el momento justo, vale más que lanzarse a lo loco.",
     "estado": "publicado"
   },
   {
@@ -114,7 +114,7 @@
     "personaje": "heracles",
     "escenas": [
       {
-        "texto": "Hércules abre un camino nuevo y desvía un río entero hacia los establos.",
+        "texto": "Hércules abre un camino nuevo y desvía dos ríos hacia los establos.",
         "icono": "⛏️"
       },
       {
@@ -170,7 +170,7 @@
         "icono": "⚔️"
       },
       {
-        "texto": "Recibe unas sandalias aladas para moverse rápido y en silencio.",
+        "texto": "Recibe unas sandalias aladas para volar.",
         "icono": "🪽"
       },
       {
@@ -242,16 +242,16 @@
         "icono": "🔎"
       },
       {
-        "texto": "El pequeño Hermes se lleva sin permiso el ganado de su hermano Apolo.",
-        "icono": "🐮"
-      },
-      {
-        "texto": "Por el camino encuentra un caparazón de tortuga y con él inventa la lira.",
+        "texto": "El pequeño Hermes, recién nacido, encuentra un caparazón de tortuga y con él inventa la lira.",
         "icono": "🎵"
       },
       {
         "texto": "Para que no lo descubran, hace caminar a los animales al revés y confunde las huellas.",
         "icono": "👣"
+      },
+      {
+        "texto": "Después se lleva sin permiso el ganado de su hermano Apolo.",
+        "icono": "🐮"
       },
       {
         "texto": "Hermes le ofrece la lira a cambio de su perdón.",
@@ -274,7 +274,7 @@
     "personaje": "poseidon",
     "escenas": [
       {
-        "texto": "La gente compara los dos regalos y elige el olivo, por lo útil que es.",
+        "texto": "Los dioses comparan los dos regalos y eligen el olivo, por lo útil que es.",
         "icono": "⚖️"
       },
       {
@@ -294,7 +294,7 @@
         "icono": "🔱"
       },
       {
-        "texto": "Para decidir, cada uno le ofrece un regalo a la gente.",
+        "texto": "Para decidir, cada uno ofrece un regalo a la ciudad.",
         "icono": "🎁"
       }
     ],
@@ -854,23 +854,23 @@
     "personaje": "zeus",
     "escenas": [
       {
-        "texto": "El águila cruza montañas, mares y ciudades, mirándolo todo desde bien alto.",
+        "texto": "Las dos águilas vuelan una hacia la otra, cada una desde su lado.",
         "icono": "🏔️"
       },
       {
-        "texto": "Desde el Olimpo, Zeus siente que hay cosas del mundo que no alcanza a ver.",
+        "texto": "Zeus quiere saber dónde está el centro exacto de la tierra.",
         "icono": "☁️"
       },
       {
-        "texto": "Con esa vista de arriba, Zeus decide sin dejarse llevar por lo primero que apareció.",
+        "texto": "Desde entonces, a ese lugar lo llaman el ombligo del mundo.",
         "icono": "⚡"
       },
       {
-        "texto": "Suelta a su águila, la única que puede volar hasta la cima del cielo sin cansarse.",
+        "texto": "Suelta dos águilas, una desde cada extremo del mundo.",
         "icono": "🦅"
       },
       {
-        "texto": "Vuelve a Zeus y le trae la imagen completa: dónde hay guerra, dónde hay fiesta, dónde hay peligro.",
+        "texto": "Las águilas se encuentran en Delfos.",
         "icono": "🗺️"
       }
     ],
@@ -881,7 +881,7 @@
       4,
       2
     ],
-    "porque": "Un buen líder no decide con lo primero que aparece: primero mira el cuadro completo. Ordenar el vuelo del águila muestra por qué conviene subir bien alto y entender todo el sistema antes de actuar.",
+    "porque": "Para encontrar el centro no alcanza con mirar desde un solo lado. Ordenar el vuelo de las águilas muestra cómo Zeus compara dos recorridos, y por qué Delfos quedó como el ombligo del mundo.",
     "estado": "publicado"
   },
   {
@@ -893,7 +893,7 @@
         "icono": "🍷"
       },
       {
-        "texto": "Golpea muchas puertas, y en las casas más ricas nadie lo deja pasar.",
+        "texto": "Golpea muchas puertas, y en una casa tras otra nadie lo deja pasar.",
         "icono": "🚪"
       },
       {
@@ -901,7 +901,7 @@
         "icono": "⚡"
       },
       {
-        "texto": "Zeus baja a la tierra disfrazado de viajero pobre, para ver cómo tratan los humanos a un desconocido.",
+        "texto": "Zeus baja a la tierra disfrazado de viajero y busca un lugar donde descansar.",
         "icono": "🧙"
       },
       {
@@ -916,7 +916,7 @@
       0,
       2
     ],
-    "porque": "Los griegos llamaban xenia al deber de recibir bien a un desconocido. Ordenar la prueba de Zeus muestra que el valor de una persona no se mide por lo que tiene, sino por cómo trata a quien llega con las manos vacías.",
+    "porque": "Para los griegos, recibir bien a un desconocido era un deber que Zeus cuidaba. Ordenar la historia muestra que el valor de una persona no se mide por lo que tiene, sino por cómo trata a quien llega con las manos vacías.",
     "estado": "publicado"
   },
   {
@@ -959,7 +959,7 @@
     "personaje": "hades",
     "escenas": [
       {
-        "texto": "Hades acepta, pero con una regla estricta: dominar a Cerbero sin usar ninguna arma de acero.",
+        "texto": "Hades acepta, pero con una regla estricta: dominar a Cerbero sin usar ningún arma.",
         "icono": "🚫"
       },
       {
@@ -994,7 +994,7 @@
     "personaje": "aquiles",
     "escenas": [
       {
-        "texto": "Aquiles levanta el escudo y lleva a la guerra la imagen de todo lo que vale la pena cuidar.",
+        "texto": "Aquiles levanta el escudo y lleva a la guerra una imagen del mundo entero.",
         "icono": "✨"
       },
       {
@@ -1002,15 +1002,15 @@
         "icono": "🛡️"
       },
       {
-        "texto": "En el metal aparecen ciudades en paz, campos sembrados y gente trabajando.",
+        "texto": "En el metal aparecen dos ciudades: una está de fiesta y a la otra la rodean dos ejércitos.",
         "icono": "🏙️"
       },
       {
-        "texto": "Hefesto lo forja en su fragua, pero no graba en él ni espadas ni ejércitos.",
+        "texto": "Hefesto lo forja en su fragua y graba en él el mundo entero: la tierra, el mar y el cielo con sus estrellas.",
         "icono": "🔨"
       },
       {
-        "texto": "Alrededor dibuja bailes, fiestas y el cielo entero con sus estrellas.",
+        "texto": "También hay campos sembrados, viñas, rebaños y rondas de baile.",
         "icono": "💃"
       }
     ],
@@ -1021,7 +1021,7 @@
       4,
       0
     ],
-    "porque": "En el escudo no había armas: había ciudades en paz, campos y bailes. Ordenar lo que Hefesto graba muestra que la guerra es pasajera, y que lo que de verdad sostiene a un pueblo es todo eso que vale la pena proteger.",
+    "porque": "En el escudo está la vida entera: bodas, juicios, cosechas y bailes, pero también la guerra. Ordenar lo que Hefesto graba muestra que Aquiles lleva al combate un retrato de todo lo que se puede perder.",
     "estado": "publicado"
   },
   {
@@ -1064,11 +1064,11 @@
     "personaje": "aquiles",
     "escenas": [
       {
-        "texto": "Sin decir palabra, depone las armas y acepta el pedido.",
+        "texto": "Aquiles se conmueve, toma de la mano al anciano y acepta el pedido.",
         "icono": "🕊️"
       },
       {
-        "texto": "Después de tanta guerra, un rey anciano y rival entra de noche, solo, al campamento de Aquiles.",
+        "texto": "Después de tanta guerra, un rey anciano y rival cruza de noche al campamento de Aquiles y entra a verlo.",
         "icono": "🌙"
       },
       {
@@ -1126,7 +1126,7 @@
       3,
       1
     ],
-    "porque": "El tesoro no valía por ser de oro, sino por lo que había hecho antes: salvar a dos hermanos en peligro. Ordenar su origen muestra que a veces el valor de una cosa está en la historia que protegió, no en el material.",
+    "porque": "El tesoro no valía solo por ser de oro, sino por lo que había hecho antes: llevar a Frixo a salvo, aunque Hele cayó al mar en el camino. Ordenar su origen muestra que a veces el valor de una cosa está en su historia, no en el material.",
     "estado": "publicado"
   },
   {
@@ -1146,7 +1146,7 @@
         "icono": "🧴"
       },
       {
-        "texto": "Protegido por la química, domina a los toros sin quemarse y cumple la prueba.",
+        "texto": "Protegido por el ungüento, domina a los toros sin quemarse y cumple la prueba.",
         "icono": "✅"
       },
       {
@@ -1169,7 +1169,7 @@
     "personaje": "cronos",
     "escenas": [
       {
-        "texto": "Durante diez años el conflicto sacude el cielo y la tierra, con toda su fuerza y su magia en juego.",
+        "texto": "Durante diez años el conflicto sacude el cielo y la tierra, con toda su fuerza en juego.",
         "icono": "🌩️"
       },
       {
@@ -1185,7 +1185,7 @@
         "icono": "🔮"
       },
       {
-        "texto": "Reúne a los titanes y declara una guerra enorme contra los dioses jóvenes: la Titanomaquia.",
+        "texto": "Los titanes pelean del lado de Cronos en una guerra enorme contra los dioses jóvenes: la Titanomaquia.",
         "icono": "⚔️"
       }
     ],
@@ -1204,7 +1204,7 @@
     "personaje": "medea",
     "escenas": [
       {
-        "texto": "Medea, que conoce las hierbas desde chica, prepara una pócima especial.",
+        "texto": "Medea, que aprendió de Hécate a usar las hierbas, prepara una mezcla especial.",
         "icono": "🌿"
       },
       {
@@ -1220,7 +1220,7 @@
         "icono": "⚔️"
       },
       {
-        "texto": "Le da de beber la pócima al dragón, y por primera vez en su vida se queda dormido.",
+        "texto": "Le salpica los ojos al dragón con la mezcla mientras canta, y el dragón se queda dormido.",
         "icono": "😴"
       }
     ],
@@ -1274,7 +1274,7 @@
     "personaje": "freya",
     "escenas": [
       {
-        "texto": "Se lleva el collar puesto, y el Brisingamen se vuelve su marca en los nueve mundos.",
+        "texto": "Se lleva el collar puesto, y el Brisingamen se vuelve su marca.",
         "icono": "✨"
       },
       {
@@ -1301,7 +1301,7 @@
       3,
       0
     ],
-    "porque": "El collar más hermoso de los nueve mundos no estaba en manos de dioses: estaba en el taller de los que sabían fabricarlo. Ordenar la historia muestra que para conseguir algo de otro nivel hay que reconocer y tratar con quien realmente lo construye.",
+    "porque": "Ese collar tan hermoso no estaba en manos de dioses: estaba en el taller de los que sabían fabricarlo. Ordenar la historia muestra que para conseguir algo de otro nivel hay que reconocer y tratar con quien realmente lo construye.",
     "estado": "publicado"
   },
   {
@@ -1309,7 +1309,7 @@
     "personaje": "heimdall",
     "escenas": [
       {
-        "texto": "Se instala en la punta del puente, donde pasa todo el que va o viene entre los mundos.",
+        "texto": "Se instala en el extremo del cielo, donde llega el puente.",
         "icono": "🏰"
       },
       {
@@ -1317,15 +1317,15 @@
         "icono": "📯"
       },
       {
-        "texto": "Heimdall es el elegido: oye crecer el pasto y ve a cientos de leguas, de día y de noche.",
+        "texto": "Heimdall es el elegido: oye crecer el pasto y ve a cien leguas, de día y de noche.",
         "icono": "👁️"
       },
       {
-        "texto": "Asgard necesita a alguien que cuide el Bifröst, el puente de arcoíris que une los nueve mundos.",
+        "texto": "Asgard necesita a alguien que cuide el Bifröst, el puente de arcoíris que une la tierra con el cielo.",
         "icono": "🌈"
       },
       {
-        "texto": "Desde ahí registra cada cruce, sin dormir casi nunca, para que el flujo no se desborde.",
+        "texto": "Desde ahí vigila, casi sin dormir, para que los gigantes de la montaña no crucen.",
         "icono": "🔍"
       }
     ],
@@ -1344,7 +1344,7 @@
     "personaje": "sif",
     "escenas": [
       {
-        "texto": "De esa competencia salen el martillo de Thor, la lanza de Odín y otros tesoros.",
+        "texto": "De esa fragua salen el martillo de Thor, un anillo de oro y un jabalí dorado.",
         "icono": "🔨"
       },
       {
@@ -1383,11 +1383,11 @@
         "icono": "🛡️"
       },
       {
-        "texto": "La música es tan envolvente que, por primera vez, los cien ojos se cierran a la vez.",
+        "texto": "La música es tan envolvente que los cien ojos se cierran a la vez.",
         "icono": "😴"
       },
       {
-        "texto": "Hera necesita un guardián para lo que más valora y elige a Argos, un gigante con cien ojos por todo el cuerpo.",
+        "texto": "Hera necesita un guardián para vigilar a una ternera muy especial y elige a Argos, un gigante con cien ojos.",
         "icono": "👀"
       },
       {
@@ -1395,7 +1395,7 @@
         "icono": "🦚"
       },
       {
-        "texto": "Hermes se acerca disfrazado, sin armas, y empieza a tocar una melodía suave.",
+        "texto": "Hermes se acerca disfrazado de pastor y empieza a tocar una melodía suave.",
         "icono": "🎶"
       }
     ],
@@ -1418,7 +1418,7 @@
         "icono": "🌍"
       },
       {
-        "texto": "Una familia de campesinos, sin saber quién es, la recibe y comparte con ella lo poco que tiene.",
+        "texto": "En Eleusis, la familia de Céleo, sin saber quién es, la recibe en su casa.",
         "icono": "🏠"
       },
       {
@@ -1496,11 +1496,11 @@
         "icono": "🐢"
       },
       {
-        "texto": "Ajusta largos y tensiones hasta afinar cada nota en su lugar justo.",
+        "texto": "Toma la lira y prueba sus cuerdas una por una.",
         "icono": "🎵"
       },
       {
-        "texto": "Apolo descubre que las cuerdas suenan bien cuando guardan proporciones exactas entre sí.",
+        "texto": "Apolo oye esas cuerdas, se ríe de alegría y queda encantado con su sonido.",
         "icono": "📐"
       }
     ],
@@ -1511,7 +1511,7 @@
       3,
       1
     ],
-    "porque": "La música no es azar: es matemática que se escucha. Ordenar cómo llega la lira a Apolo muestra que detrás de algo que suena hermoso casi siempre hay una estructura exacta sosteniéndolo.",
+    "porque": "Un invento puede cambiar de manos y servir para hacer las paces. Ordenar cómo llega la lira a Apolo muestra que la música también puede arreglar lo que una travesura rompió.",
     "estado": "publicado"
   },
   {
@@ -1523,7 +1523,7 @@
         "icono": "⏳"
       },
       {
-        "texto": "Ares sale a enfrentarlos confiado, apostando todo a su fuerza.",
+        "texto": "Los dos hermanos van contra Ares, el dios de la guerra.",
         "icono": "⚔️"
       },
       {
@@ -1531,7 +1531,7 @@
         "icono": "🗝️"
       },
       {
-        "texto": "Los hermanos lo vencen con un plan y lo encierran dentro de una vasija de bronce.",
+        "texto": "Logran atarlo y lo encierran dentro de una vasija de bronce.",
         "icono": "🏺"
       },
       {
@@ -1546,7 +1546,7 @@
       0,
       2
     ],
-    "porque": "Ni el dios de la guerra se salva solo con fuerza. Ordenar el encierro de Ares muestra que cuando falta estrategia y faltan aliados, hasta el más poderoso queda atrapado — y que quien lo sacó lo hizo con astucia, no con más golpes.",
+    "porque": "Ni el dios de la guerra se salva solo con fuerza. Ordenar el encierro de Ares muestra que hasta el más poderoso puede quedar atrapado, y que lo sacaron a escondidas, no a los golpes.",
     "estado": "publicado"
   },
   {
@@ -1593,7 +1593,7 @@
         "icono": "🏞️"
       },
       {
-        "texto": "El rey Midas encuentra perdido a Sileno, el viejo maestro de Dioniso, y lo cuida durante días.",
+        "texto": "El rey Midas recibe a Sileno, el viejo maestro de Dioniso, que andaba perdido, y lo agasaja durante días.",
         "icono": "🍇"
       },
       {
@@ -1636,7 +1636,7 @@
         "icono": "🔥"
       },
       {
-        "texto": "Con el tiempo pasa Hércules, rompe las cadenas y lo libera: el progreso ya no tenía vuelta atrás.",
+        "texto": "Con el tiempo pasa Hércules, mata al águila y lo libera: el progreso ya no tenía vuelta atrás.",
         "icono": "💪"
       },
       {
@@ -1675,7 +1675,7 @@
         "icono": "😢"
       },
       {
-        "texto": "Andrómaca le pide que no salga, con el bebé Astianacte en brazos.",
+        "texto": "Andrómaca le pide que no salga; una nodriza lleva en brazos al bebé Astianacte.",
         "icono": "💗"
       }
     ],
@@ -1686,7 +1686,7 @@
       0,
       2
     ],
-    "porque": "El guerrero más grande de Troya no peleaba por gloria: peleaba por la gente que dejaba atrás. Ordenar la despedida muestra que el coraje y el amor por la familia no son opuestos — van juntos, y uno sostiene al otro.",
+    "porque": "El guerrero más grande de Troya peleaba por su honor, pero pensaba en la gente que dejaba atrás. Ordenar la despedida muestra que el coraje y el amor por la familia no son opuestos: van juntos.",
     "estado": "publicado"
   },
   {
@@ -1733,11 +1733,11 @@
         "icono": "☀️"
       },
       {
-        "texto": "Los dioses lo cuidan como cuidan a Balder: no por lo que conquistó, sino por lo que representa.",
+        "texto": "Así, su salón se parece a él: no habla de conquistas, sino de lo que Balder representa.",
         "icono": "🤍"
       },
       {
-        "texto": "Lo levanta con una condición: nada deshonesto ni malintencionado puede entrar ahí.",
+        "texto": "Lo levanta con una condición: nada impuro puede entrar ahí.",
         "icono": "🚫"
       },
       {
@@ -1764,7 +1764,7 @@
     "personaje": "njord",
     "escenas": [
       {
-        "texto": "Después de intentarlo en serio, deciden vivir cada uno en su propio lugar, sin dejar de respetarse.",
+        "texto": "Después de intentarlo en serio, deciden que cada uno viva en su propio lugar.",
         "icono": "🏔️"
       },
       {
@@ -1776,7 +1776,7 @@
         "icono": "🕊️"
       },
       {
-        "texto": "En la montaña, Njörd no logra dormir con los aullidos del viento y de los lobos.",
+        "texto": "En la montaña, Njörd no logra dormir con los aullidos de los lobos.",
         "icono": "🐺"
       },
       {
@@ -1799,11 +1799,11 @@
     "personaje": "ra",
     "escenas": [
       {
-        "texto": "Las mujeres de Heliópolis preparan miles de jarras de cerveza roja.",
+        "texto": "Las mujeres preparan miles de jarras de cerveza roja.",
         "icono": "🏺"
       },
       {
-        "texto": "La gente se ríe de Ra porque está viejo.",
+        "texto": "La gente murmura contra Ra porque está viejo.",
         "icono": "😏"
       },
       {
@@ -1815,11 +1815,11 @@
         "icono": "🦁"
       },
       {
-        "texto": "Al amanecer, derraman la cerveza sobre los campos.",
+        "texto": "De noche, derraman la cerveza sobre los campos.",
         "icono": "🌅"
       },
       {
-        "texto": "La diosa está tan furiosa que ni Ra puede frenarla.",
+        "texto": "La diosa está tan furiosa que Ra quiere proteger a la gente de ella.",
         "icono": "🔥"
       }
     ],
@@ -1831,7 +1831,7 @@
       4,
       2
     ],
-    "porque": "Cada paso nace del anterior: primero la burla, después el castigo, y recién cuando nadie puede frenarlo aparece el plan. La cerveza solo tiene sentido si antes la fuerza no alcanzó.",
+    "porque": "Cada paso nace del anterior: primero las quejas, después el castigo, y recién cuando Ra quiere salvar a la gente aparece el plan. La cerveza solo tiene sentido si antes la diosa salió furiosa.",
     "estado": "publicado"
   },
   {
@@ -1871,7 +1871,7 @@
       0,
       3
     ],
-    "porque": "El portazo parece un detalle, pero es lo que pone en marcha todo lo demás. Y el final vuelve sobre el principio: quien cerró la puerta termina llevando sus joyas a quien sí la abrió.",
+    "porque": "El portazo parece un detalle, pero es lo que pone en marcha todo lo demás. Y el final vuelve sobre el principio: quien cerró la puerta termina llevando sus bienes a quien sí la abrió.",
     "estado": "publicado"
   },
   {
@@ -1991,7 +1991,7 @@
       2,
       0
     ],
-    "porque": "El aviso llega antes de cada paso peligroso. El príncipe puede con la serpiente y con las cajas, pero no con el dueño del libro, que se entera después.",
+    "porque": "El aviso llega antes del viaje. El príncipe puede con la serpiente y con las cajas, pero no con el dueño del libro, que se entera después.",
     "estado": "publicado"
   },
   {
