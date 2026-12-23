@@ -235,7 +235,7 @@
   "huella": "a8ef75f97f4e6072"
  },
  "ordena:atenas_olivo": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Bulfinch, Mythology",
@@ -260,12 +260,22 @@
     "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
     "cita": "by means of which he produced earthquakes, raised up islands from the bottom of the sea, and caused wells to spring forth out of the earth",
     "respalda": "tridente hace brotar agua"
+   },
+   {
+    "obra": "Encyclopædia Britannica 1911, «Olive»",
+    "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Olive",
+    "cita": "the plant that yields the olive oil",
+    "respalda": "el olivo da aceite"
+   },
+   {
+    "obra": "Encyclopædia Britannica 1911, «Olive»",
+    "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Olive",
+    "cita": "is valued by the cabinetmaker and ornamental turner",
+    "respalda": "su madera se aprovecha"
    }
   ],
-  "sin_confirmar": [
-   "Que el olivo diera \"aceite, comida y madera\" es un dato general, sin cita."
-  ],
-  "huella": "203f9c868b4a68f7"
+  "sin_confirmar": [],
+  "huella": "03de602e4db75002"
  },
  "ordena:mjolnir": {
   "estado": "verificado",
@@ -891,7 +901,7 @@
   "huella": "906bb1bf3695b148"
  },
  "ordena:cerbero": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
@@ -922,12 +932,16 @@
     "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
     "cita": "he returned the hell-hound to the hero",
     "respalda": "vuelve a su lugar"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca 2.5.12 (trad. Frazer)",
+    "url": "https://www.theoi.com/Text/Apollodorus2.html",
+    "cita": "he never relaxed his grip and pressure till it yielded",
+    "respalda": "lo sujeta hasta que se rinde"
    }
   ],
-  "sin_confirmar": [
-   "Que Cerbero quede \"sin lastimar\" y que se \"calme\": no está en la fuente abierta."
-  ],
-  "huella": "6cf7b8a55494b861"
+  "sin_confirmar": [],
+  "huella": "38cd190bdad2ee96"
  },
  "ordena:escudo": {
   "estado": "verificado",
@@ -1238,7 +1252,7 @@
   "huella": "f05472555d77e89a"
  },
  "ordena:forja_enana": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Guerber, Myths of the Norsemen",
@@ -1263,12 +1277,22 @@
     "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
     "cita": "She has the necklace Brising",
     "respalda": "su marca"
+   },
+   {
+    "obra": "Guerber, Myths of the Norsemen",
+    "url": "https://www.gutenberg.org/cache/epub/28497/pg28497.txt",
+    "cita": "she was in Svart-alfa-heim, the underground kingdom",
+    "respalda": "taller bajo la tierra"
+   },
+   {
+    "obra": "Guerber, Myths of the Norsemen",
+    "url": "https://www.gutenberg.org/cache/epub/28497/pg28497.txt",
+    "cita": "her shining golden necklace, Brisinga-men",
+    "respalda": "collar de oro"
    }
   ],
-  "sin_confirmar": [
-   "Fuente secundaria (Guerber). \"Que ellos saben lo que vale\" es interpretación."
-  ],
-  "huella": "90cf6e8027d53c4f"
+  "sin_confirmar": [],
+  "huella": "62bbc06f27bf00f0"
  },
  "ordena:heimdall": {
   "estado": "verificado",
@@ -1401,7 +1425,7 @@
   "huella": "21b1aaa92a1b6e14"
  },
  "ordena:ciclo_natural": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
@@ -1414,11 +1438,21 @@
     "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
     "cita": "when the earth shall bloom with the fragrant flowers of spring in every kind, then from the realm of darkness and gloom thou shalt come up once more",
     "respalda": "vuelta en primavera"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "the temporary loss which mother earth sustains every year when the icy breath of winter robs her of her flowers and fruits and grain",
+    "respalda": "cada año, mientras falta Perséfone, llega el invierno"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "Demeter no longer smiled on the earth she was wont to bless",
+    "respalda": "Deméter deja de ocuparse de los campos"
    }
   ],
-  "sin_confirmar": [
-   "Que la tierra queda sin frutos mientras Perséfone está abajo cada año (invierno) es lectura posterior del himno; sin cita."
-  ],
+  "sin_confirmar": [],
   "huella": "2b8e4b89dad28a8d"
  },
  "ordena:armonia_lyra": {
@@ -1767,7 +1801,7 @@
   "huella": "b05bc3ca270bd959"
  },
  "ordena:cerveza_roja": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Budge, Legends of the Gods",
@@ -1804,11 +1838,15 @@
     "url": "https://www.gutenberg.org/cache/epub/15932/pg15932.txt",
     "cita": "she became very merry, and, the sleepy stage of drunkenness coming on her, she forgot all about men",
     "respalda": "bebe, se adormece, olvida"
+   },
+   {
+    "obra": "M. A. Murray, Ancient Egyptian Legends",
+    "url": "https://www.gutenberg.org/cache/epub/74354/pg74354.txt",
+    "cita": "Four palms deep it lay upon the ground, and its colour was the colour of blood",
+    "respalda": "la cerveza era roja"
    }
   ],
-  "sin_confirmar": [
-   "Que la cerveza fuera roja: las traducciones abiertas dicen que llevaba mandrágoras y sangre (la sangre está suavizada), no nombran el color."
-  ],
+  "sin_confirmar": [],
   "huella": "0887c70d6902d004"
  },
  "ordena:escorpiones_isis": {

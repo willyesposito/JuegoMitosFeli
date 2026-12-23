@@ -278,7 +278,7 @@
         "icono": "⚖️"
       },
       {
-        "texto": "Atenea planta el primer olivo, que da aceite, comida y madera.",
+        "texto": "Atenea planta el primer olivo, que da aceite y madera.",
         "icono": "🫒"
       },
       {
@@ -963,7 +963,7 @@
         "icono": "🚫"
       },
       {
-        "texto": "Hércules sujeta al perro solo con la fuerza de sus brazos, hasta que se calma, sin lastimarlo.",
+        "texto": "Hércules sujeta al perro solo con la fuerza de sus brazos, y no lo suelta hasta que se rinde.",
         "icono": "💪"
       },
       {
@@ -986,7 +986,7 @@
       1,
       3
     ],
-    "porque": "El que de verdad es capaz no necesita destruir para probarlo. Ordenar esta prueba muestra cómo Hades exige destreza en vez de armas: dominar sin lastimar es más difícil —y más valioso— que vencer a pura fuerza.",
+    "porque": "El que de verdad es capaz no necesita armas para probarlo. Ordenar esta prueba muestra cómo Hades exige destreza en vez de armas: dominar al guardián sin armas es más difícil —y más valioso— que llegar armado.",
     "estado": "publicado"
   },
   {
@@ -1286,7 +1286,7 @@
         "icono": "⛏️"
       },
       {
-        "texto": "Freya negocia con los cuatro, uno por uno, hasta llegar a un trato que a todos les cierra.",
+        "texto": "Freya negocia con los cuatro hasta llegar a un trato que a todos les cierra.",
         "icono": "🤝"
       },
       {

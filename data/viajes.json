@@ -83,7 +83,7 @@
         "x": 64,
         "y": 28,
         "contexto": "Acá un anciano ciego, molestado por unas aves ladronas, les enseñó el secreto para seguir adelante.",
-        "ubicacionReferencia": "La costa de Tracia, cerca de la entrada al mar Negro, en la actual frontera entre Bulgaria y Turquía.",
+        "ubicacionReferencia": "La costa de Tracia, cerca de la entrada al mar Negro.",
         "lat": 41.65,
         "lon": 28.1
       },
@@ -92,7 +92,7 @@
         "x": 68,
         "y": 24,
         "contexto": "Acá dos rocas gigantes marcaban la puerta entre el mar conocido y el mar desconocido.",
-        "ubicacionReferencia": "El estrecho del Bósforo, entre Europa y Asia, en la entrada al mar Negro, en la actual Estambul.",
+        "ubicacionReferencia": "El estrecho del Bósforo, entre Europa y Asia, en la entrada al mar Negro.",
         "lat": 41.2,
         "lon": 29.1
       },
@@ -101,7 +101,7 @@
         "x": 92,
         "y": 18,
         "contexto": "Acá estaba el vellocino de oro, guardado por un dragón que no dormía.",
-        "ubicacionReferencia": "Cólquida, en el extremo este del mar Negro, en la actual Georgia.",
+        "ubicacionReferencia": "Cólquida, en el extremo este del mar Negro.",
         "lat": 42.15,
         "lon": 41.67
       },
@@ -165,7 +165,7 @@
         "x": 60,
         "y": 25,
         "contexto": "Acá, en el norte, dominó a las yeguas de Diomedes, unos caballos feroces acostumbrados a comer carne.",
-        "ubicacionReferencia": "Tracia, al noreste de Grecia, en la actual frontera entre Grecia, Bulgaria y Turquía.",
+        "ubicacionReferencia": "Tracia, al noreste de Grecia.",
         "lat": 40.94,
         "lon": 24.97
       },
@@ -183,7 +183,7 @@
         "x": 3,
         "y": 60,
         "contexto": "Acá, todavía más al oeste, estaban las manzanas de oro, en el borde mismo del mundo conocido.",
-        "ubicacionReferencia": "El jardín de las Hespérides, ubicado por los griegos en el extremo occidental, cerca de la actual Marruecos.",
+        "ubicacionReferencia": "El jardín de las Hespérides, ubicado por los griegos en el extremo occidental.",
         "lat": 31.9,
         "lon": -9.4
       }
@@ -284,7 +284,7 @@
         "x": 80,
         "y": 62,
         "contexto": "Acá Perseo rescató a la princesa Andrómeda, encadenada a una roca frente al mar.",
-        "ubicacionReferencia": "Jope, la actual Jaffa (junto a Tel Aviv), en la costa del Levante, al este del Mediterráneo.",
+        "ubicacionReferencia": "Jope, la actual Jaffa, en la costa del Levante, al este del Mediterráneo.",
         "lat": 32.05,
         "lon": 34.75
       },
@@ -302,7 +302,7 @@
         "x": 51,
         "y": 57,
         "contexto": "Acá, ya en el continente, Perseo fundó su propia ciudad.",
-        "ubicacionReferencia": "Micenas, en la Argólide, en el Peloponeso; una ciudad real cuyas ruinas todavía se visitan.",
+        "ubicacionReferencia": "Micenas, en la Argólide, en el Peloponeso; una ciudad real, cuyos restos desenterraron los arqueólogos.",
         "lat": 37.73,
         "lon": 22.76
       }
@@ -394,7 +394,7 @@
         "x": 58,
         "y": 68,
         "contexto": "Acá Dédalo construyó, por encargo del rey Minos, el laberinto del que nadie salía.",
-        "ubicacionReferencia": "Cnosos, en la isla de Creta, en el sur del mar Egeo; el palacio real todavía se visita.",
+        "ubicacionReferencia": "Cnosos, en la isla de Creta, en el sur del mar Egeo.",
         "lat": 35.3,
         "lon": 25.16
       },
@@ -440,7 +440,7 @@
         "x": 52,
         "y": 54,
         "contexto": "Acá, junto a una fuente, Belerofonte logró domar al caballo alado Pegaso.",
-        "ubicacionReferencia": "La fuente Pirene, en Corinto, en el noreste del Peloponeso; la fuente todavía se puede ver.",
+        "ubicacionReferencia": "La fuente Pirene, en Corinto, en el noreste del Peloponeso; los arqueólogos la encontraron enterrada.",
         "lat": 37.906,
         "lon": 22.879
       },
@@ -467,12 +467,12 @@
         "x": 69,
         "y": 49,
         "contexto": "Acá Belerofonte, montado en Pegaso, venció a la Quimera, un monstruo que echaba fuego.",
-        "ubicacionReferencia": "El monte Quimera (Yanartaş), en Licia, donde todavía salen llamas naturales de la roca.",
+        "ubicacionReferencia": "El monte Quimera, en Licia, donde viajeros de tiempos modernos vieron salir fuego de la roca.",
         "lat": 36.43,
         "lon": 30.47
       }
     ],
-    "porque": "El viaje de Belerofonte va de Grecia a la costa de la actual Turquía, y termina en un lugar asombroso de verdad: una montaña de la que todavía sale fuego, igual que en el mito.",
+    "porque": "El viaje de Belerofonte va de Grecia a la costa de la actual Turquía, y termina en un lugar asombroso de verdad: una montaña donde sale fuego de la roca, igual que en el mito.",
     "estado": "publicado"
   },
   {
@@ -504,7 +504,7 @@
         "x": 53,
         "y": 49,
         "contexto": "Acá Deméter descansó, y los griegos levantaron un santuario para recordar su historia.",
-        "ubicacionReferencia": "Eleusis, cerca de Atenas, en el Ática; sus ruinas todavía se visitan.",
+        "ubicacionReferencia": "Eleusis, cerca de Atenas, en el Ática; los arqueólogos excavaron su santuario.",
         "lat": 38.04,
         "lon": 23.54
       }
@@ -523,7 +523,7 @@
         "x": 53,
         "y": 35,
         "contexto": "Acá Prometeo tomó una chispa de fuego de los dioses y se la regaló a los seres humanos.",
-        "ubicacionReferencia": "El monte Olimpo, la montaña más alta de Grecia, entre Tesalia y Macedonia.",
+        "ubicacionReferencia": "El monte Olimpo, una montaña altísima, entre Tesalia y Macedonia.",
         "lat": 40.09,
         "lon": 22.35
       },
@@ -537,7 +537,7 @@
         "lon": 44.52
       }
     ],
-    "porque": "La historia de Prometeo une el punto más alto de Grecia, el Olimpo, con el borde más lejano del este, el Cáucaso: los dos extremos del mundo que los griegos podían imaginar hacia arriba y hacia afuera.",
+    "porque": "La historia de Prometeo une el monte Olimpo, la casa de los dioses, con un borde lejano del este, el Cáucaso: dos extremos del mundo que los griegos podían imaginar, uno hacia arriba y otro hacia afuera.",
     "estado": "publicado"
   },
   {
@@ -671,7 +671,7 @@
         "x": 84,
         "y": 73,
         "contexto": "Acá Thot le da a Horus el poder de convertirse en un disco alado.",
-        "ubicacionReferencia": "Una ciudad del sur sobre el Nilo, entre Luxor y Asuán, con un gran templo de Horus.",
+        "ubicacionReferencia": "Una ciudad del sur, a orillas del Nilo, con un gran templo de Horus.",
         "lat": 24.98,
         "lon": 32.87
       },
@@ -680,7 +680,7 @@
         "x": 76,
         "y": 64,
         "contexto": "Acá Horus alcanza a los enemigos y después se levanta un santuario para recordarlo.",
-        "ubicacionReferencia": "La ciudad de Hathor, sobre el Nilo, al norte de Luxor.",
+        "ubicacionReferencia": "La ciudad de Hathor, sobre el Nilo, en el Alto Egipto.",
         "lat": 26.14,
         "lon": 32.67
       },
@@ -689,7 +689,7 @@
         "x": 62,
         "y": 24,
         "contexto": "Acá Horus toma forma de león con cara de persona y vuelve a vencer.",
-        "ubicacionReferencia": "Una fortaleza en el borde este del delta, en el camino hacia Asia.",
+        "ubicacionReferencia": "Una fortaleza en la frontera este de Egipto, del lado de Asia.",
         "lat": 30.86,
         "lon": 32.35
       },

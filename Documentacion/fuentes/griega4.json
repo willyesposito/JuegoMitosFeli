@@ -3263,7 +3263,7 @@
   "huella": "9e5f7bd6dcbb09c5"
  },
  "cap:casiopea|base": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Apolodoro, Biblioteca (trad. Frazer)",
@@ -3326,10 +3326,8 @@
     "respalda": "las cuatro constelaciones vecinas"
    }
   ],
-  "sin_confirmar": [
-   "Que desde el hemisferio sur la W apenas asoma o no se ve: sale de la declinación de la constelación, pero no abrí una obra que lo diga."
-  ],
-  "huella": "226233a597cc3aaf"
+  "sin_confirmar": [],
+  "huella": "8511560042754e2f"
  },
  "cap:casiopea|la_jactancia": {
   "estado": "verificado",
@@ -3418,7 +3416,7 @@
   "huella": "b687b65029925ea2"
  },
  "cap:orion|base": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Hesíodo, Himnos homéricos y Ciclo épico (trad. Evelyn-White)",
@@ -3487,10 +3485,8 @@
     "respalda": "distintos pueblos le dan nombres propios al cinturón"
    }
   ],
-  "sin_confirmar": [
-   "Que en los países de habla hispana el cinturón se llama «las Tres Marías»: no abrí una obra que lo diga."
-  ],
-  "huella": "69721a1b5c9139bc"
+  "sin_confirmar": [],
+  "huella": "e327f07f1474c115"
  },
  "cap:orion|escorpion": {
   "estado": "verificado",

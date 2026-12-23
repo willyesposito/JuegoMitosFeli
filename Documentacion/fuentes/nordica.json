@@ -49,7 +49,7 @@
   "huella": "58a1fdc6ad7cb705"
  },
  "cap:thor|base": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Snorri, Edda en prosa (trad. Anderson)",
@@ -116,11 +116,15 @@
     "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
     "cita": "The mountains burst, | earth burned with fire, And Othin’s son | sought Jotunheim",
     "respalda": "cuando pasa todo retumba"
+   },
+   {
+    "obra": "Webster's Unabridged Dictionary (etimología)",
+    "url": "https://www.gutenberg.org/cache/epub/29765/pg29765.txt",
+    "cita": "Thor, the god of thunder, is akin to AS.",
+    "respalda": "el nombre Thor está emparentado con la palabra «trueno»"
    }
   ],
-  "sin_confirmar": [
-   "Que el nombre Thor signifique literalmente «trueno» está apoyado solo de forma indirecta (diccionario: dios del trueno; thunor = trueno)"
-  ],
+  "sin_confirmar": [],
   "huella": "af30647e36943fa1"
  },
  "cap:thor|mjolnir": {
@@ -848,7 +852,7 @@
   "huella": "95e369665538c8ae"
  },
  "cap:loki|espejo_hermes": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
@@ -899,10 +903,8 @@
     "respalda": "ingenio de Loki"
    }
   ],
-  "sin_confirmar": [
-   "Que las travesuras de Hermes «casi siempre se arreglan con un trato» es una lectura general"
-  ],
-  "huella": "3da14014109542c3"
+  "sin_confirmar": [],
+  "huella": "95be7dec3d13c4b4"
  },
  "cap:loki|encrucijada_muralla": {
   "estado": "verificado",
@@ -1375,7 +1377,7 @@
   "huella": "e86244b27512bc6a"
  },
  "ficha:freya": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Snorri, Edda en prosa (trad. Anderson)",
@@ -1420,13 +1422,11 @@
     "respalda": "diosa del amor"
    }
   ],
-  "sin_confirmar": [
-   "Que Odín aprendiera el seidr de Freya en particular: la fuente dice que ella lo enseñó primero a los Ases y que Odín lo practicaba"
-  ],
-  "huella": "c91056677b791dae"
+  "sin_confirmar": [],
+  "huella": "0f084676dbd485f6"
  },
  "cap:freya|base": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Snorri, Edda en prosa (trad. Anderson)",
@@ -1489,10 +1489,8 @@
     "respalda": "diosa del amor"
    }
   ],
-  "sin_confirmar": [
-   "Que Odín aprendiera el seidr de Freya en particular: la fuente dice que ella lo enseñó primero a los Ases y que Odín lo practicaba"
-  ],
-  "huella": "b5f98af42a75e7f9"
+  "sin_confirmar": [],
+  "huella": "3f4f2e5c68361a10"
  },
  "cap:freya|forja_enana": {
   "estado": "verificado",
@@ -1562,7 +1560,7 @@
   "huella": "c708f209b88f9b84"
  },
  "cap:freya|espejo_afrodita": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
@@ -1611,11 +1609,15 @@
     "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
     "cita": "when she rides to the battle, one half of the slain belong to her, and the other half to Odin",
     "respalda": "Freya en la batalla"
+   },
+   {
+    "obra": "Homero, Ilíada 5 (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "thrown her two white arms about the body of her dear son. She protected him by covering him with a fold of her own fair garment",
+    "respalda": "Afrodita entra a la batalla a proteger a su hijo"
    }
   ],
-  "sin_confirmar": [
-   "Que Afrodita entrara a proteger a su hijo se apoya en la Ilíada 5, pero la cita copiada solo muestra la herida y la respuesta de Zeus"
-  ],
+  "sin_confirmar": [],
   "huella": "eff67659544926e8"
  },
  "ficha:heimdall": {
@@ -1967,7 +1969,7 @@
   "huella": "dd4f5b9b8b534e5c"
  },
  "cap:sif|espejo_demeter": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
@@ -1998,11 +2000,15 @@
     "url": "https://www.gutenberg.org/cache/epub/28497/pg28497.txt",
     "cita": "her hair was said to represent the long grass, or the golden grain covering the Northern harvest fields",
     "respalda": "la Sif del trigo es interpretación"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca 1 (trad. Frazer)",
+    "url": "https://www.theoi.com/Text/Apollodorus1.html",
+    "cita": "But for Triptolemus, the elder of Metanira's children, she made a chariot of winged dragons, and gave him wheat",
+    "respalda": "Triptólemo recibe el grano y el carro de serpientes aladas"
    }
   ],
-  "sin_confirmar": [
-   "Triptólemo recibiendo el grano y el carro de serpientes (Ovidio/Apolodoro): no quedó cita comprobada"
-  ],
+  "sin_confirmar": [],
   "huella": "80460aff2d3c16a8"
  },
  "ficha:tyr": {
@@ -2569,7 +2575,7 @@
   "huella": "c6c98f1c9767d26c"
  },
  "cap:balder|espejo_apolo": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
@@ -2612,11 +2618,21 @@
     "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
     "cita": "Hoder took the mistletoe and shot at Balder under the guidance of Loke. The dart pierced him and he fell dead to the ground",
     "respalda": "Balder muere"
+   },
+   {
+    "obra": "Homero, Ilíada 1 (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "with his bow and his quiver upon his shoulder, and the arrows rattled on his back",
+    "respalda": "arco y flechas de Apolo"
+   },
+   {
+    "obra": "Himno homérico a Hermes (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "vowing that he would love no other among the immortals, neither god nor man sprung from Zeus, better than Hermes",
+    "respalda": "Apolo es uno de los inmortales"
    }
   ],
-  "sin_confirmar": [
-   "El arco de Apolo y su inmortalidad no tienen cita propia"
-  ],
+  "sin_confirmar": [],
   "huella": "806b28a1ec2bb69d"
  },
  "ficha:njord": {
@@ -3833,7 +3849,7 @@
   "huella": "0875321dc0a7c975"
  },
  "cap:hel|espejo_hades": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Homero, Ilíada (trad. Butler)",
@@ -3888,11 +3904,15 @@
     "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
     "cita": "Modgud is the name of the may who guards the bridge",
     "respalda": "la doncella"
+   },
+   {
+    "obra": "Homero, Ilíada 23 (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "they will not yet suffer me to join those that are beyond the river, and I wander all desolate by the wide gates of the house of Hades",
+    "respalda": "el reino de Hades queda detrás de un río"
    }
   ],
-  "sin_confirmar": [
-   "Que el reino de Hades quede detrás de un río no tiene cita propia"
-  ],
+  "sin_confirmar": [],
   "huella": "78feee75d28c36ff"
  }
 }

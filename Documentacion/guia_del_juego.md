@@ -2,7 +2,7 @@
 
 Cómo funciona Mundo de Mitos hoy: qué desbloquea qué, cuándo hay premio, qué pasa al fallar y qué cambia con la dificultad.
 
-Al día con la versión **3.36.0** (23/12/2026). Describe lo que está publicado. Lo que está en borrador figura aparte, al final.
+Al día con la versión **3.36.1** (23/12/2026). Describe lo que está publicado. Lo que está en borrador figura aparte, al final.
 
 ## 1. El juego en un minuto
 
@@ -13,7 +13,7 @@ Al día con la versión **3.36.0** (23/12/2026). Describe lo que está publicado
 
 El círculo es: adivinar una carta → se abren juegos de ese personaje → terminarlos enciende capítulos y da sobres → con los sobres salen más cartas.
 
-**De dónde salen los textos.** Los textos se contrastan con obras y cada uno guarda la frase que lo respalda. Todavía hay algunos con puntos sin confirmar, anotados en `Documentacion/fuentes/pendientes/pendientes.md`. Un texto nuevo o cambiado no se publica sin esa comprobación.
+**De dónde salen los textos.** Los textos se contrastan con obras y cada uno guarda la frase que lo respalda. Quedan tres con puntos sin confirmar, anotados en `Documentacion/fuentes/pendientes/pendientes.md`. Un texto nuevo o cambiado no se publica sin esa comprobación.
 
 ### Cómo se juega: el recorrido de la portada
 

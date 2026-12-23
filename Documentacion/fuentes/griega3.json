@@ -102,7 +102,7 @@
   "huella": "56ac7df1bcc4ced0"
  },
  "cap:helios|espejo_ra": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
@@ -181,11 +181,15 @@
     "url": "https://www.gutenberg.org/cache/epub/2707/pg2707.txt",
     "cita": "at the city of Bubastis for Artemis",
     "respalda": "Heródoto usa nombres griegos"
+   },
+   {
+    "obra": "Lemprière, Classical Dictionary (cronología, año 447 a. C.)",
+    "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
+    "cita": "447 Herodotus reads his history to the council of Athens",
+    "respalda": "Heródoto es del siglo V antes de nuestra era"
    }
   ],
-  "sin_confirmar": [
-   "La fecha del viaje de Heródoto (siglo V antes de nuestra era): no se abrió una obra que la diga"
-  ],
+  "sin_confirmar": [],
   "huella": "7a86a0bbe3943573"
  },
  "ficha:selene": {
@@ -733,7 +737,7 @@
   "huella": "37fa6bc02b2fb130"
  },
  "ficha:aquiles": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Lemprière, Classical Dictionary",
@@ -752,15 +756,19 @@
     "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
     "cita": "fleet descendant of Aeacus",
     "respalda": "Aquiles, el veloz"
+   },
+   {
+    "obra": "Encyclopædia Britannica 1911, «Achilles»",
+    "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Achilles",
+    "cita": "whence the proverbial “heel of Achilles”",
+    "respalda": "la expresión «talón de Aquiles»"
    }
   ],
-  "sin_confirmar": [
-   "La expresión actual «talón de Aquiles» (no se abrió un diccionario que la recoja)"
-  ],
+  "sin_confirmar": [],
   "huella": "0ec6554f2831da4a"
  },
  "cap:aquiles|base": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Lemprière, Classical Dictionary",
@@ -797,13 +805,28 @@
     "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
     "cita": "directed his unerring arrow with a fatal right hand",
     "respalda": "Apolo guía la flecha de Paris"
+   },
+   {
+    "obra": "Encyclopædia Britannica 1911, «Achilles»",
+    "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Achilles",
+    "cita": "except that part of his heel by which she held him; whence the proverbial",
+    "respalda": "de ahí viene la expresión «talón de Aquiles»"
+   },
+   {
+    "obra": "Homero, Ilíada 21 (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "he grazed the elbow of Achilles’ right arm drawing dark blood",
+    "respalda": "en la Ilíada una lanza le raspa el codo"
+   },
+   {
+    "obra": "Encyclopædia Britannica 1911, «Achilles»",
+    "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Achilles",
+    "cita": "Post-Homeric sources add to the legend certain picturesque details",
+    "respalda": "los agregados sobre su infancia son posteriores a Homero"
    }
   ],
-  "sin_confirmar": [
-   "La expresión actual «talón de Aquiles» (no se abrió un diccionario que la recoja)",
-   "Que la Ilíada no habla del talón: es una ausencia, no hay frase que citar"
-  ],
-  "huella": "7076303554d07861"
+  "sin_confirmar": [],
+  "huella": "484be85de23619f8"
  },
  "cap:aquiles|escudo_cosmologico": {
   "estado": "verificado",
@@ -1440,7 +1463,7 @@
   "huella": "845821f4d5ee93c2"
  },
  "cap:jason|mapa_argonautas": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Apolonio de Rodas, Argonáuticas (trad. Seaton)",
@@ -1483,11 +1506,15 @@
     "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
     "cita": "=Colchis= and =Colchos=, a country of Asia, at the south of Asiatic Sarmatia, east of the Euxine sea, north of Armenia, and west of Iberia, now called _Mingrelia",
     "respalda": "Cólquida al este del mar Negro"
+   },
+   {
+    "obra": "Encyclopædia Britannica 1911, «Georgia»",
+    "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Georgia_(Russia)",
+    "cita": "though the latter placed Colchis also in the west of Georgia",
+    "respalda": "la Cólquida está en la actual Georgia"
    }
   ],
-  "sin_confirmar": [
-   "Que la Cólquida hoy forme parte de Georgia (Lemprière solo dice Mingrelia)"
-  ],
+  "sin_confirmar": [],
   "huella": "b61eab55958b728d"
  },
  "cap:jason|encrucijada_dientes": {
@@ -1546,7 +1573,7 @@
   "huella": "b52154cad8786a6c"
  },
  "cap:jason|reliquia_vellocino": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Apolodoro, Biblioteca (trad. Frazer)",
@@ -1613,13 +1640,16 @@
     "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
     "cita": "=Colchis= and =Colchos=, a country of Asia, at the south of Asiatic Sarmatia, east of the Euxine sea, north of Armenia, and west of Iberia, now called _Mingrelia",
     "respalda": "Cólquida al este del mar Negro"
+   },
+   {
+    "obra": "Encyclopædia Britannica 1911, «Georgia»",
+    "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Georgia_(Russia)",
+    "cita": "though the latter placed Colchis also in the west of Georgia",
+    "respalda": "la Cólquide está en la actual Georgia"
    }
   ],
-  "sin_confirmar": [
-   "Que la Cólquida hoy sea Georgia (Lemprière solo dice Mingrelia)",
-   "Que todavía se discuta si Estrabón tenía razón"
-  ],
-  "huella": "6d1f8a09e5066827"
+  "sin_confirmar": [],
+  "huella": "40969ccb96ce612d"
  },
  "ficha:orfeo": {
   "estado": "verificado",
@@ -1826,7 +1856,7 @@
   "huella": "bc9f54582fc78904"
  },
  "cap:orfeo|reliquia_lira": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
@@ -1901,10 +1931,8 @@
     "respalda": "De las primeras estrellas fotografiadas"
    }
   ],
-  "sin_confirmar": [
-   "Que desde Argentina Vega se busque en invierno, baja hacia el norte"
-  ],
-  "huella": "16b54f589594a101"
+  "sin_confirmar": [],
+  "huella": "50fdcab3205ffb3d"
  },
  "ficha:ariadna": {
   "estado": "verificado",
@@ -2045,7 +2073,7 @@
   "huella": "84350ae674db3d5d"
  },
  "cap:ariadna|reliquia_hilo": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Apolodoro, Epítome (trad. Frazer)",
@@ -2088,12 +2116,16 @@
     "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg002/tlg0548.tlg002.perseus-eng2.xml",
     "cita": "Theseus fastened it to the door, and, drawing it after him, entered in",
     "respalda": "El hilo atado en la puerta"
+   },
+   {
+    "obra": "Cervantes, Don Quijote",
+    "url": "https://www.gutenberg.org/cache/epub/2000/pg2000.txt",
+    "cita": "no interromperéis el hilo de mi triste historia",
+    "respalda": "en español se habla del «hilo» de una historia"
    }
   ],
-  "sin_confirmar": [
-   "Que en español se diga «perder el hilo» (uso del idioma, sin diccionario abierto)"
-  ],
-  "huella": "5d225503c2b1e0d7"
+  "sin_confirmar": [],
+  "huella": "2494e4742f39e026"
  },
  "ficha:atalanta": {
   "estado": "verificado",
@@ -2362,7 +2394,7 @@
   "huella": "c5ba98f6da1671d7"
  },
  "cap:belerofonte|mapa_belerofonte": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Píndaro, Odas (trad. Myers)",
@@ -2423,14 +2455,34 @@
     "url": "https://www.gutenberg.org/cache/epub/70857/pg70857.txt",
     "cita": "A huddle of mean ruins lay in the desolate clearing, which looked like the tailing of a furnace, and smelt of leaking coal gas",
     "respalda": "Llamas alimentadas por gas"
+   },
+   {
+    "obra": "Encyclopædia Britannica 1911, «Lycia»",
+    "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Lycia",
+    "cita": "a district in the S.W. of Asia Minor, occupying the coast between Caria and Pamphylia",
+    "respalda": "Licia, costa sur de Asia Menor"
+   },
+   {
+    "obra": "Encyclopædia Britannica 1911, «Anatolia»",
+    "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Anatolia",
+    "cita": "a division of the Turkish empire, practically coincident with Asia Minor",
+    "respalda": "Asia Menor es la actual Turquía"
+   },
+   {
+    "obra": "Encyclopædia Britannica (1911), «Lycia»",
+    "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Lycia",
+    "cita": "near a place called Deliktash, was the celebrated fiery source called the Chimaera, which gave rise to many fables",
+    "respalda": "el fuego, el lugar y el nombre Quimera"
+   },
+   {
+    "obra": "Encyclopædia Britannica (1911), «Lycia»",
+    "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Lycia",
+    "cita": "is merely a stream of inflammable gas issuing from crevices in the rocks",
+    "respalda": "que es un gas que sale de las grietas"
    }
   ],
-  "sin_confirmar": [
-   "Que las llamas sigan encendidas hoy (la fuente, Hogarth, es de comienzos del siglo XX)",
-   "Que «taş» sea «piedra» y el nombre turco completo Yanartaş",
-   "Que Licia corresponda hoy a la costa sur de Turquía (se citó Asia Menor)"
-  ],
-  "huella": "586aef141d6fb9ad"
+  "sin_confirmar": [],
+  "huella": "ce8b5245196b7f98"
  },
  "ficha:pandora": {
   "estado": "verificado",
@@ -2542,7 +2594,7 @@
   "huella": "51c4d24bee22ba66"
  },
  "cap:pandora|caja_esperanza": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
@@ -2591,11 +2643,21 @@
     "url": "https://www.gutenberg.org/cache/epub/4928/pg4928.txt",
     "cita": "Another story is that Pandora was sent in good faith, by Jupiter, to bless man; that she was furnished with a box, containing her marriage presents, into which every god had put some blessing",
     "respalda": "Versiones con una caja"
+   },
+   {
+    "obra": "Baikie, The Sea-Kings of Crete",
+    "url": "https://www.gutenberg.org/cache/epub/19328/pg19328.txt",
+    "cita": "magazines for the storage of oil, and perhaps of corn. They were occupied by rows of huge earthenware jars",
+    "respalda": "los pithoi guardaban aceite y grano"
+   },
+   {
+    "obra": "Baikie, The Sea-Kings of Crete",
+    "url": "https://www.gutenberg.org/cache/epub/19328/pg19328.txt",
+    "cita": "the actual grains of barley and the pease which were stored for future use still remain in the great jars",
+    "respalda": "grano dentro de las grandes tinajas"
    }
   ],
-  "sin_confirmar": [
-   "Que el pithos fuera la vasija donde se guardaba el grano o el aceite"
-  ],
+  "sin_confirmar": [],
   "huella": "7f97ba043cf9f5af"
  },
  "ficha:aracne": {
@@ -2876,7 +2938,7 @@
   "huella": "116a5b2c23ca51b6"
  },
  "ficha:pegaso": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Lemprière, Classical Dictionary",
@@ -2907,15 +2969,19 @@
     "url": "https://www.gutenberg.org/cache/epub/10717/pg10717.txt",
     "cita": "maiden Pallas brought to him a bit with head-band of gold",
     "respalda": "Atenea le da la brida de oro"
+   },
+   {
+    "obra": "Encyclopædia Britannica 1911, «Pegasus»",
+    "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Pegasus",
+    "cita": "hence as a symbol of poetry. But this is a modern attribute of Pegasus, not known to the ancients",
+    "respalda": "símbolo de la poesía, muy posterior a los antiguos"
    }
   ],
-  "sin_confirmar": [
-   "Que su imagen siga apareciendo hoy en logos, cuentos y películas"
-  ],
-  "huella": "4fd2e9a9fed307bd"
+  "sin_confirmar": [],
+  "huella": "e94976d657b4ed90"
  },
  "cap:pegaso|base": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Lemprière, Classical Dictionary",
@@ -2976,12 +3042,16 @@
     "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
     "cita": "brings to wise Zeus the thunder and lightning",
     "respalda": "Lleva los rayos a Zeus"
+   },
+   {
+    "obra": "Encyclopædia Britannica 1911, «Pegasus»",
+    "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Pegasus",
+    "cita": "hence as a symbol of poetry. But this is a modern attribute of Pegasus, not known to the ancients",
+    "respalda": "símbolo de la poesía, muy posterior a los antiguos"
    }
   ],
-  "sin_confirmar": [
-   "Que su imagen siga apareciendo hoy en logos, cuentos y películas"
-  ],
-  "huella": "11dd8dd4047e1bfa"
+  "sin_confirmar": [],
+  "huella": "106fe71055fea39f"
  },
  "cap:pegaso|caballo_alado": {
   "estado": "verificado",

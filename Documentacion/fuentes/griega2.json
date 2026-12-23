@@ -423,7 +423,7 @@
   "huella": "508bf60097e76af9"
  },
  "cap:poseidon|espejo_njord": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Snorri, Edda en prosa (trad. Anderson)",
@@ -472,12 +472,16 @@
     "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
     "cita": "The symbol of his power was the fisherman's fork or trident,[37] by means of which he produced earthquakes, raised up islands from the bottom of the sea, and caused wells to spring forth out of the earth.",
     "respalda": "tridente, terremotos, manantiales"
+   },
+   {
+    "obra": "Guerber, Myths of the Norsemen",
+    "url": "https://www.gutenberg.org/cache/epub/28497/pg28497.txt",
+    "cita": "Nioerd was given the palace of Noatun, near the seashore",
+    "respalda": "el palacio de Njörd junto al mar (el significado del nombre se quita)"
    }
   ],
-  "sin_confirmar": [
-   "Que el nombre Nóatún signifique 'lugar de los barcos'"
-  ],
-  "huella": "bb9ee48076a80fc2"
+  "sin_confirmar": [],
+  "huella": "2b04d4cc2cf30979"
  },
  "cap:poseidon|encrucijada_rival": {
   "estado": "verificado",
@@ -607,9 +611,28 @@
     "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
     "cita": "The trident resembled the arrow-headed pronged fork, used by the fishermen of the Mediterranean Sea in the eel-fishery.",
     "respalda": "parecido con la herramienta de pesca"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca 1 (trad. Frazer)",
+    "url": "https://www.theoi.com/Text/Apollodorus1.html",
+    "cita": "And the Cyclopes then gave Zeus thunder and lightning and a thunderbolt",
+    "respalda": "los Cíclopes hacen y regalan las armas"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca 1 (trad. Frazer)",
+    "url": "https://www.theoi.com/Text/Apollodorus1.html",
+    "cita": "and on Pluto they bestowed a helmet and on Poseidon a trident.",
+    "respalda": "a Poseidón, el tridente"
+   },
+   {
+    "obra": "Pausanias, Descripción de Grecia 1.26",
+    "url": "https://www.theoi.com/Text/Pausanias1B.html",
+    "cita": "On the rock is the outline of a trident.",
+    "respalda": "la marca del tridente en la roca, dentro del Erecteón"
    }
   ],
-  "huella": "f3d1ec00cfc232a8"
+  "sin_confirmar": [],
+  "huella": "e3ad839e53116f52"
  },
  "ficha:hades": {
   "estado": "verificado",
@@ -829,7 +852,7 @@
   "huella": "b470ac4791974694"
  },
  "cap:hades|espejo_hel": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Snorri, Edda en prosa (trad. Anderson)",
@@ -868,13 +891,11 @@
     "respalda": "reparto por sorteo entre los tres"
    }
   ],
-  "sin_confirmar": [
-   "Que Hel gobierne sola (sin pareja): ausencia, no hay pasaje que lo diga"
-  ],
-  "huella": "c50b3033ad3a1c7d"
+  "sin_confirmar": [],
+  "huella": "37fcd75405707865"
  },
  "cap:hades|encrucijada_silla": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Bulfinch, Mythology",
@@ -911,16 +932,37 @@
     "url": "https://www.gutenberg.org/cache/epub/68680/pg68680.txt",
     "cita": "but that the rock grew to them instead of fetters.",
     "respalda": "se quedan pegados al asiento"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca (trad. Frazer)",
+    "url": "https://www.theoi.com/Text/ApollodorusE.html",
+    "cita": "Hades bade them first be seated on the Chair of Forgetfulness, to which they grew and were held fast",
+    "respalda": "la silla del olvido, el ofrecimiento de Hades y que quedaron pegados"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca (trad. Frazer)",
+    "url": "https://www.theoi.com/Text/ApollodorusE.html",
+    "cita": "for, on the pretence that they were about to partake of good cheer",
+    "respalda": "Hades los recibe como a invitados"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca (trad. Frazer)",
+    "url": "https://www.theoi.com/Text/Apollodorus2.html",
+    "cita": "when they beheld Hercules, they stretched out their hands as if they should be raised from the dead by his might",
+    "respalda": "los dos le estiran las manos a Hércules"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca (trad. Frazer)",
+    "url": "https://www.theoi.com/Text/Apollodorus2.html",
+    "cita": "Theseus, indeed, he took by the hand and raised up, but when he would have brought up Pirithous, the earth quaked and he let go",
+    "respalda": "suelta a Teseo, la tierra tiembla con Pirítoo"
    }
   ],
-  "sin_confirmar": [
-   "El nombre 'silla del olvido' y que Hades los recibiera con cortesía y les ofreciera asiento (es de Apolodoro, que no se pudo abrir)",
-   "Que los dos le estiraran las manos a Hércules"
-  ],
+  "sin_confirmar": [],
   "huella": "b00ccde64337d0e2"
  },
  "cap:hades|reliquia_casco": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Lemprière, A Classical Dictionary",
@@ -975,13 +1017,16 @@
     "url": "https://www.gutenberg.org/cache/epub/1616/pg1616.txt",
     "cita": "People in general appear to imagine that the term Hades is connected with the invisible (aeides) and so they are led by their fears to call the God Pluto instead.",
     "respalda": "Hades = invisible; lo llaman Plutón, el rico"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca (trad. Frazer)",
+    "url": "https://www.theoi.com/Text/Apollodorus1.html",
+    "cita": "And Hermes, wearing the helmet of Hades,",
+    "respalda": "Hermes usa el casco contra los gigantes"
    }
   ],
-  "sin_confirmar": [
-   "Que Hermes usara el casco en la batalla contra los gigantes (Apolodoro, no se pudo abrir)",
-   "Que ningún poeta cuente quejas de Hades ni agradecimientos (afirmación de ausencia)"
-  ],
-  "huella": "a5fa2c60f910e506"
+  "sin_confirmar": [],
+  "huella": "1a582d1b7dffdd18"
  },
  "ficha:demeter": {
   "estado": "verificado",
@@ -1129,7 +1174,7 @@
   "huella": "47c6cd616ed5297b"
  },
  "cap:demeter|mapa_demeter": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Lemprière, A Classical Dictionary",
@@ -1178,16 +1223,19 @@
     "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
     "cita": "agreed that her daughter should go down for the third part of the circling year to darkness and gloom, but for the two parts should live with her mother and the other deathless gods.",
     "respalda": "vuelve parte del año"
+   },
+   {
+    "obra": "Encyclopaedia Britannica 1911, «Eleusis»",
+    "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Eleusis",
+    "cita": "Systematic excavations, begun in 1882 by D. Philios for the Greek Archaeological Society, have laid bare the whole of the sacred precinct.",
+    "respalda": "las ruinas del santuario fueron desenterradas"
    }
   ],
-  "sin_confirmar": [
-   "Que las ruinas de Eleusis se puedan visitar hoy",
-   "Que no se sepa ubicar el prado de Nisa"
-  ],
-  "huella": "ad73bf152990699b"
+  "sin_confirmar": [],
+  "huella": "b6c6e4aa7d359f1e"
  },
  "cap:demeter|espejo_sif": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Snorri, Edda en prosa (trad. Anderson)",
@@ -1220,10 +1268,8 @@
     "respalda": "Deméter esconde el grano"
    }
   ],
-  "sin_confirmar": [
-   "Que la Edda de Snorri no presente a Sif cuidando campos (es una ausencia)"
-  ],
-  "huella": "b8cb0514ea398490"
+  "sin_confirmar": [],
+  "huella": "367e9fb0d1ed75ef"
  },
  "cap:demeter|espejo_isis": {
   "estado": "verificado",
@@ -1425,7 +1471,7 @@
   "huella": "8c2fd5e9ef11096a"
  },
  "ficha:hestia": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
@@ -1456,16 +1502,37 @@
     "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
     "cita": "whom both Poseidon and Apollo sought to wed. But she was wholly unwilling, nay, stubbornly refused",
     "respalda": "Poseidón y Apolo la pretenden, ella se niega"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "and here too was the Hestia, or public hearth, with its fire, by means of which those meals were prepared.",
+    "respalda": "las ciudades tenían un hogar público con fuego, que llevaba su nombre"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "Her countenance is distinguished by a serene gravity of expression.",
+    "respalda": "rostro sereno; en el arte se la representa así"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "Hestia is generally represented standing",
+    "respalda": "se la representa de pie y vestida"
+   },
+   {
+    "obra": "Hesíodo, Teogonía / Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "a queenly maid whom both Poseidon and Apollo sought to wed",
+    "respalda": "la pretendieron Poseidón y Apolo y ella no quiso"
    }
   ],
-  "sin_confirmar": [
-   "Que Hestia sea 'la más serena' y no participe en peleas es una caracterización (no hay pasaje que lo afirme)",
-   "Que la ciudad mantuviera su fuego 'en nombre de ella' se apoya solo en la imagen de Vesta en el Pritaneo"
-  ],
-  "huella": "210b4219af01696f"
+  "sin_confirmar": [],
+  "huella": "ef7667391a21eba0"
  },
  "cap:hestia|base": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Hesíodo, Himnos homéricos y Homérica (trad. Evelyn-White)",
@@ -1502,13 +1569,34 @@
     "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
     "cita": "here also every kind and loving feeling was fostered, which even extended to the hunted and guilty stranger",
     "respalda": "refugio del forastero"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "and here too was the Hestia, or public hearth, with its fire, by means of which those meals were prepared.",
+    "respalda": "las ciudades tenían un hogar público con fuego, que llevaba su nombre"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "Her countenance is distinguished by a serene gravity of expression.",
+    "respalda": "rostro sereno; en el arte se la representa así"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "Hestia is generally represented standing",
+    "respalda": "se la representa de pie y vestida"
+   },
+   {
+    "obra": "Hesíodo, Teogonía / Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "a queenly maid whom both Poseidon and Apollo sought to wed",
+    "respalda": "la pretendieron Poseidón y Apolo y ella no quiso"
    }
   ],
-  "sin_confirmar": [
-   "Que no tenga aventuras en los mitos (ausencia)",
-   "Que el fuego de la ciudad se mantuviera encendido en nombre de todos"
-  ],
-  "huella": "abda64f63e8c78dc"
+  "sin_confirmar": [],
+  "huella": "aae44f1f4944d43b"
  },
  "cap:hestia|juramento": {
   "estado": "verificado",
@@ -1541,7 +1629,7 @@
   "huella": "cd13c20b9e8c6814"
  },
  "ficha:apolo": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
@@ -1578,15 +1666,19 @@
     "url": "https://www.gutenberg.org/cache/epub/10717/pg10717.txt",
     "cita": "for thy shafts soothe hearts divine by the cunning of Leto",
     "respalda": "la música de la lira calma"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "Artemis is the feminine counterpart of her brother, the glorious god of Light",
+    "respalda": "Artemisa como contraparte de Apolo"
    }
   ],
-  "sin_confirmar": [
-   "Que Artemisa 'represente la noche' y Apolo 'el día' es una simplificación tardía"
-  ],
-  "huella": "115b9579d8dc7fc6"
+  "sin_confirmar": [],
+  "huella": "137f773b3b39ae03"
  },
  "cap:apolo|base": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
@@ -1647,12 +1739,28 @@
     "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
     "cita": "none, not even the richest of them, dared receive Phoebus, until queenly Leto set foot on Delos",
     "respalda": "solo Delos la recibió"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "Artemis is the feminine counterpart of her brother, the glorious god of Light",
+    "respalda": "Artemisa como contraparte de Apolo"
+   },
+   {
+    "obra": "Hesíodo, Teogonía / Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "And Theia was subject in love to Hyperion and bare great Helius (Sun)",
+    "respalda": "el sol de los relatos viejos es Helios"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "Selene-Artemis, and in order fully to comprehend the worship of this divinity, we must consider her under each aspect. A",
+    "respalda": "con el tiempo a Artemisa se la unió con la luna (Selene-Artemisa)"
    }
   ],
-  "sin_confirmar": [
-   "Que en los relatos más viejos el sol sea Helios y no Apolo (se apoya en manuales, no en un pasaje antiguo)"
-  ],
-  "huella": "8786f8a39bd315da"
+  "sin_confirmar": [],
+  "huella": "3583a870d65d49b5"
  },
  "cap:apolo|armonia_lyra": {
   "estado": "verificado",
@@ -1685,7 +1793,7 @@
   "huella": "472162d8e3437237"
  },
  "cap:apolo|espejo_balder": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Snorri, Edda en prosa (trad. Anderson)",
@@ -1728,12 +1836,16 @@
     "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
     "cita": "Pythian games, celebrated in honour of the victory of Apollo over the Python, took place at Delphi every four years. At the first celebration of these games, gods, goddesses, and heroes contended for",
     "respalda": "la Pitia responde en nombre de Apolo"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "This is the greatest misfortune that has ever happened to gods and men.",
+    "respalda": "la muerte de Balder como la mayor desgracia"
    }
   ],
-  "sin_confirmar": [
-   "Que la muerte de Balder anuncie el fin de los tiempos (no se cargó el pasaje de la Völuspá)"
-  ],
-  "huella": "bdc2111dfcab25bc"
+  "sin_confirmar": [],
+  "huella": "5a83288d5bf4f9f2"
  },
  "cap:apolo|espejo_horus": {
   "estado": "verificado",
@@ -1773,7 +1885,7 @@
   "huella": "c5f3e2ec56a512da"
  },
  "ficha:artemisa": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
@@ -1810,15 +1922,25 @@
     "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
     "cita": "she ever remained a maiden-divinity. Art",
     "respalda": "libre, sin casarse"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "Artemis is the feminine counterpart of her brother, the glorious god of Light",
+    "respalda": "Artemisa como contraparte de Apolo"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "his sister the huntress Diana, patroness of wild beasts",
+    "respalda": "protege a los animales salvajes"
    }
   ],
-  "sin_confirmar": [
-   "Que proteja especialmente a los animales salvajes (no hay pasaje directo)"
-  ],
-  "huella": "8d6fa3c8a49a1241"
+  "sin_confirmar": [],
+  "huella": "526d5f61871b0273"
  },
  "cap:artemisa|base": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
@@ -1867,13 +1989,40 @@
     "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
     "cita": "obtained the permission of Jupiter to have for her attendants 60 of the Oceanides, and 20",
     "respalda": "compañeras propias"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "Artemis is the feminine counterpart of her brother, the glorious god of Light",
+    "respalda": "Artemisa como contraparte de Apolo"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "his sister the huntress Diana, patroness of wild beasts",
+    "respalda": "protege a los animales salvajes"
+   },
+   {
+    "obra": "Calímaco, Himno III a Artemisa (trad. Mair)",
+    "url": "https://www.theoi.com/Text/CallimachusHymns1.html",
+    "cita": "Give me to keep my maidenhood, Father, forever",
+    "respalda": "pide no casarse nunca"
+   },
+   {
+    "obra": "Calímaco, Himno III a Artemisa (trad. Mair)",
+    "url": "https://www.theoi.com/Text/CallimachusHymns1.html",
+    "cita": "And give to me all mountains",
+    "respalda": "pide todos los montes"
+   },
+   {
+    "obra": "Calímaco, Himno III a Artemisa (trad. Mair)",
+    "url": "https://www.theoi.com/Text/CallimachusHymns1.html",
+    "cita": "give me for handmaidens twenty nymphs of Amnisus",
+    "respalda": "pide compañeras"
    }
   ],
-  "sin_confirmar": [
-   "Que el relato de los deseos sea de Calímaco y que pidiera montes propios (no se pudo abrir Calímaco)",
-   "Que proteja a los animales salvajes"
-  ],
-  "huella": "e3cea1745db66b91"
+  "sin_confirmar": [],
+  "huella": "12eb3099efd0259c"
  },
  "cap:artemisa|metamorfosis": {
   "estado": "verificado",
@@ -2134,7 +2283,7 @@
   "huella": "21b299c69414a763"
  },
  "ficha:afrodita": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Hesíodo, Himnos homéricos y Homérica (trad. Evelyn-White)",
@@ -2159,16 +2308,25 @@
     "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
     "cita": "goddess of Love and Beauty. Di",
     "respalda": "diosa del amor y la belleza"
+   },
+   {
+    "obra": "Hesíodo, Teogonía / Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "came forth an awful and lovely goddess, and grass grew up about her beneath her shapely feet.",
+    "respalda": "la hierba creció bajo sus pies al llegar"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "the water-drops rolled down into the beautiful {60} sea-shell in which she stood",
+    "respalda": "hay relatos modernos que la imaginan sobre una concha"
    }
   ],
-  "sin_confirmar": [
-   "Que su presencia embellezca todo lo que la rodea",
-   "Que los artistas la imaginaran o pintaran sobre una concha (no se citó obra de arte)"
-  ],
-  "huella": "3a3031ddf2d712ed"
+  "sin_confirmar": [],
+  "huella": "13b55f953d88d7a5"
  },
  "cap:afrodita|base": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Hesíodo, Himnos homéricos y Homérica (trad. Evelyn-White)",
@@ -2211,12 +2369,22 @@
     "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
     "cita": "she beguiles even his wise heart whensoever she pleases",
     "respalda": "hasta Zeus cae"
+   },
+   {
+    "obra": "Hesíodo, Teogonía / Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "came forth an awful and lovely goddess, and grass grew up about her beneath her shapely feet.",
+    "respalda": "la hierba creció bajo sus pies al llegar"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "the water-drops rolled down into the beautiful {60} sea-shell in which she stood",
+    "respalda": "hay relatos modernos que la imaginan sobre una concha"
    }
   ],
-  "sin_confirmar": [
-   "Que las pinturas famosas de siglos después la muestren sobre una gran concha (no se citó obra)"
-  ],
-  "huella": "fc5eddbd5f506282"
+  "sin_confirmar": [],
+  "huella": "35d01ee20d0e0e57"
  },
  "cap:afrodita|manzana_dorada": {
   "estado": "verificado",
@@ -2693,7 +2861,7 @@
   "huella": "3f0174d0d27d8f83"
  },
  "cap:hermes|espejo_loki": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Snorri, Edda en prosa (trad. Anderson)",
@@ -2736,11 +2904,27 @@
     "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
     "cita": "Then went Loke to the dwarfs that are ca",
     "respalda": "los enredos terminan en tesoros"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Oku-Thor went on a journey with his goats and chariot, and with him went the asa who is called Loke.",
+    "respalda": "Loki viaja con Thor"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "how three asas, Odin, Loke and Honer, went on a journey",
+    "respalda": "Loki viaja con Odín"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "into which Loke cast himself in the likeness of a salmon",
+    "respalda": "Loki cambia de forma"
    }
   ],
-  "sin_confirmar": [
-   "Que Loki viaje con Odín y que cambie de forma (no se citó pasaje)"
-  ],
+  "sin_confirmar": [],
   "huella": "2b9cbd3bcf21e038"
  },
  "cap:hermes|espejo_thot": {
@@ -2793,7 +2977,7 @@
   "huella": "2d78cdc1640c3f07"
  },
  "cap:hermes|reliquia_sandalias": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Hesíodo, Himnos homéricos y Homérica (trad. Evelyn-White)",
@@ -2842,12 +3026,16 @@
     "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
     "cita": "Zeus laughed out loud to see his evil-plotting child well an",
     "respalda": "Zeus se ríe"
+   },
+   {
+    "obra": "Homero, Odisea (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/1727/pg1727.txt",
+    "cita": "he bound on his glittering golden sandals with which he could fly like the wind over land and sea.",
+    "respalda": "cómo describe Homero las sandalias: de oro, veloces como el viento"
    }
   ],
-  "sin_confirmar": [
-   "Que las alas las agregaran 'después' los artistas (Homero no las menciona; no hay pasaje que fecheolas)"
-  ],
-  "huella": "505783e7b85170a7"
+  "sin_confirmar": [],
+  "huella": "8c10aff64f4eec53"
  },
  "ficha:dioniso": {
   "estado": "verificado",
@@ -2880,7 +3068,7 @@
   "huella": "c4fac917f8fc7e99"
  },
  "cap:dioniso|base": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
@@ -2905,14 +3093,58 @@
     "url": "https://www.gutenberg.org/cache/epub/61901/pg61901.txt",
     "cita": "theatrical performances followed each other i",
     "respalda": "representaciones teatrales"
+   },
+   {
+    "obra": "Haigh, The Attic Theatre",
+    "url": "https://www.gutenberg.org/cache/epub/76555/pg76555.txt",
+    "cita": "the theatre of Dionysus was in the open air, and was capable of holding nearly twenty thousand spectators",
+    "respalda": "teatro al aire libre para miles"
+   },
+   {
+    "obra": "Haigh, The Attic Theatre",
+    "url": "https://www.gutenberg.org/cache/epub/76555/pg76555.txt",
+    "cita": "Immediately under the cliff of the Acropolis the seats were carved out of",
+    "respalda": "al pie de la Acrópolis, gradas en la roca"
+   },
+   {
+    "obra": "Haigh, The Attic Theatre",
+    "url": "https://www.gutenberg.org/cache/epub/76555/pg76555.txt",
+    "cita": "The interior of the auditorium consisted of a series of stone seats rising tier above tier",
+    "respalda": "gradas de piedra"
+   },
+   {
+    "obra": "Haigh, The Attic Theatre",
+    "url": "https://www.gutenberg.org/cache/epub/76555/pg76555.txt",
+    "cita": "excavations in the theatre of Dionysus",
+    "respalda": "el teatro fue excavado"
+   },
+   {
+    "obra": "Haigh, The Attic Theatre",
+    "url": "https://www.gutenberg.org/cache/epub/76555/pg76555.txt",
+    "cita": "the Greek actors invariably wore masks",
+    "respalda": "máscaras"
+   },
+   {
+    "obra": "Haigh, The Attic Theatre",
+    "url": "https://www.gutenberg.org/cache/epub/76555/pg76555.txt",
+    "cita": "poets and actors exhibited their plays in competition with one another. The victory was awarded by the decision of a carefully selected jury.",
+    "respalda": "competencia y jurado"
+   },
+   {
+    "obra": "Haigh, The Attic Theatre",
+    "url": "https://www.gutenberg.org/cache/epub/76555/pg76555.txt",
+    "cita": "a chorus danced and sang before the statues of the twelve gods",
+    "respalda": "el coro canta y baila"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "The former, highly disapproving of the wild revels which attended the worship of the wine-god, drove away his attendants",
+    "respalda": "algunos reyes rechazaron sus fiestas"
    }
   ],
-  "sin_confirmar": [
-   "Teatro en la ladera sur de la Acrópolis, con ruinas visitables hoy",
-   "Gradas de piedra para miles, máscaras, coro, competencia y jurado",
-   "La cautela de los griegos con el desborde de la fiesta"
-  ],
-  "huella": "62c4efd7e606d50f"
+  "sin_confirmar": [],
+  "huella": "0729f382ee70cb2e"
  },
  "cap:dioniso|don_midas": {
   "estado": "verificado",
@@ -2993,7 +3225,7 @@
   "huella": "d2d25640119cd417"
  },
  "ficha:nike": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Lemprière, A Classical Dictionary",
@@ -3012,16 +3244,25 @@
     "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
     "cita": "Sylla raised her a temple at Rome, and i",
     "respalda": "templos"
+   },
+   {
+    "obra": "Hesíodo, Teogonía / Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "trim-ankled Nike (Victory) in the house",
+    "respalda": "su nombre quiere decir victoria"
+   },
+   {
+    "obra": "Hyde, Olympic Victor Monuments and Greek Athletic Art",
+    "url": "https://www.gutenberg.org/cache/epub/61792/pg61792.txt",
+    "cita": "certain coins of Syracuse and Catania represent Nike",
+    "respalda": "Nike en monedas"
    }
   ],
-  "sin_confirmar": [
-   "Que se la grabara en monedas",
-   "La marca de zapatillas Nike lleva su nombre (dato actual, sin obra para citar)"
-  ],
-  "huella": "08210c712c9d4a25"
+  "sin_confirmar": [],
+  "huella": "3a579858a3989401"
  },
  "cap:nike|base": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Hesíodo, Himnos homéricos y Homérica (trad. Evelyn-White)",
@@ -3064,14 +3305,34 @@
     "url": "https://www.gutenberg.org/cache/epub/46063/pg46063.txt",
     "cita": "The Nike (Victory) of Samothrace. Greek Statue in the L",
     "respalda": "estatua famosa, en el Louvre"
+   },
+   {
+    "obra": "Hesíodo, Teogonía / Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "trim-ankled Nike (Victory) in the house",
+    "respalda": "su nombre quiere decir victoria"
+   },
+   {
+    "obra": "Hyde, Olympic Victor Monuments and Greek Athletic Art",
+    "url": "https://www.gutenberg.org/cache/epub/61792/pg61792.txt",
+    "cita": "certain coins of Syracuse and Catania represent Nike",
+    "respalda": "Nike en monedas"
+   },
+   {
+    "obra": "Tarbell, A History of Greek Art",
+    "url": "https://www.gutenberg.org/cache/epub/4390/pg4390.txt",
+    "cita": "The statue stood on a pedestal having the form of a ship's prow",
+    "respalda": "la Victoria de Samotracia sobre una proa"
+   },
+   {
+    "obra": "Walters, History of Ancient Pottery",
+    "url": "https://www.gutenberg.org/cache/epub/48155/pg48155.txt",
+    "cita": "Chrysos_ and _Ploutos_ as boys accompany Nike in her chariot",
+    "respalda": "Nike pintada en vasijas"
    }
   ],
-  "sin_confirmar": [
-   "Que la Victoria de Samotracia esté posándose en la proa de un barco, con el viento en la ropa",
-   "Que se la pintara en vasijas y pusiera en monedas",
-   "La marca deportiva que lleva su nombre"
-  ],
-  "huella": "ab876180aaefcb2d"
+  "sin_confirmar": [],
+  "huella": "00cc4197395a1dfb"
  },
  "cap:nike|primera_en_llegar": {
   "estado": "verificado",
@@ -3140,7 +3401,7 @@
   "huella": "751f5ae1829a29c9"
  },
  "cap:iris|base": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Hesíodo, Himnos homéricos y Homérica (trad. Evelyn-White)",
@@ -3201,11 +3462,15 @@
     "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
     "cita": "when he blows it it can be heard in all",
     "respalda": "cuerno"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Heimdal stands up, blows with all his might in the Gjallar-horn and awakens all the gods",
+    "respalda": "el cuerno de Heimdall suena en el Ragnarök"
    }
   ],
-  "sin_confirmar": [
-   "Que el cuerno de Heimdall sonará al fin del mundo (no se citó el pasaje del Ragnarök)"
-  ],
+  "sin_confirmar": [],
   "huella": "cc7ceac7292c3fb8"
  },
  "cap:iris|mandados_argo": {

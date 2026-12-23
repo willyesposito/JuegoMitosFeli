@@ -98,7 +98,7 @@
   "huella": "0a2ac16b1a5eba21"
  },
  "reliquia:hilo_ariadna": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Berens, Myths and Legends of Greece and Rome",
@@ -123,16 +123,31 @@
     "url": "https://www.gutenberg.org/cache/epub/29765/pg29765.txt",
     "cita": "That which guides or directs one in anything of a doubtful or intricate nature; that which gives a hint in the solution of a mystery. The clew, without which it was perilous to enter the vast and intricate maze of countinental politics, was in his hands.",
     "respalda": "clue como guía"
+   },
+   {
+    "obra": "Apolodoro, Epítome (trad. Frazer)",
+    "url": "https://www.theoi.com/Text/ApollodorusE.html",
+    "cita": "she besought Daedalus to disclose the way out of the labyrinth.",
+    "respalda": "Ariadna consulta a Dédalo"
+   },
+   {
+    "obra": "Apolodoro, Epítome (trad. Frazer)",
+    "url": "https://www.theoi.com/Text/ApollodorusE.html",
+    "cita": "And at his suggestion she gave Theseus a clue when he went in; Theseus fastened it to the door",
+    "respalda": "ovillo atado en la puerta"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca 3 (trad. Frazer)",
+    "url": "https://www.theoi.com/Text/Apollodorus3.html",
+    "cita": "in which he who entered could not find his way out",
+    "respalda": "del laberinto nadie salía"
    }
   ],
-  "sin_confirmar": [
-   "que Ariadna haya consultado a Dédalo (Apolodoro no se pudo abrir)",
-   "que todos en Creta conocieran el laberinto por afuera y que Ariadna creciera al lado (ambientación)"
-  ],
-  "huella": "3168f01b669dc7f0"
+  "sin_confirmar": [],
+  "huella": "aa172784cb469f67"
  },
  "reliquia:tridente": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Pausanias, Descripción de Grecia vol. 1 (trad. Shilleto)",
@@ -157,16 +172,31 @@
     "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
     "cita": "made for him by the Cyclops, which rendered the wearer invisible. This helmet he frequently lent to mortals and immortals. Aides, who was universally worshipped throughout Greece, had temples erected to his honour in Elis, Olympia, and also at Athens.",
     "respalda": "el casco de Hades hecho por los Cíclopes"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca 1 (trad. Frazer)",
+    "url": "https://www.theoi.com/Text/Apollodorus1.html",
+    "cita": "And the Cyclopes then gave Zeus thunder and lightning and a thunderbolt",
+    "respalda": "los Cíclopes hacen y regalan las armas"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca 1 (trad. Frazer)",
+    "url": "https://www.theoi.com/Text/Apollodorus1.html",
+    "cita": "and on Pluto they bestowed a helmet and on Poseidon a trident.",
+    "respalda": "a Poseidón, el tridente"
+   },
+   {
+    "obra": "Pausanias, Descripción de Grecia 1.26",
+    "url": "https://www.theoi.com/Text/Pausanias1B.html",
+    "cita": "On the rock is the outline of a trident.",
+    "respalda": "la marca del tridente en la roca, dentro del Erecteón"
    }
   ],
-  "sin_confirmar": [
-   "que los Cíclopes hicieran el tridente (Apolodoro no se pudo abrir)",
-   "que alrededor de la marca se construyera un templo dedicado a tapar o no tapar la marca (Pausanias habla del Erecteo sin decir que fue por Poseidón)"
-  ],
-  "huella": "4c91ad167b39c14b"
+  "sin_confirmar": [],
+  "huella": "7e7cbf6efe86c2c0"
  },
  "reliquia:rayo": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
@@ -203,15 +233,31 @@
     "url": "https://www.gutenberg.org/cache/epub/39250/pg39250.txt",
     "cita": "During ten long years the war raged incessantly, neither party wishing to submit to the dominion of the other, but at the end of that time the rebellious Titans were obliged to yield.",
     "respalda": "diez años de guerra"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca 1 (trad. Frazer)",
+    "url": "https://www.theoi.com/Text/Apollodorus1.html",
+    "cita": "They fought for ten years, and Earth prophesied victory",
+    "respalda": "Gea le anuncia la victoria"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca 1 (trad. Frazer)",
+    "url": "https://www.theoi.com/Text/Apollodorus1.html",
+    "cita": "to Zeus if he should have as allies those who had been hurled down to Tartarus.",
+    "respalda": "el consejo es sumar a los encerrados, entre ellos los Cíclopes"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca 1 (trad. Frazer)",
+    "url": "https://www.theoi.com/Text/Apollodorus1.html",
+    "cita": "So he slew their jailoress Campe, and loosed their bonds. And the Cyclopes then gave Zeus thunder and lightning and a thunderbolt",
+    "respalda": "Zeus los libera y le dan el rayo"
    }
   ],
-  "sin_confirmar": [
-   "que el consejo de Gea fuera específicamente liberar a los Cíclopes (en Hesíodo el consejo es sobre los de cien manos)"
-  ],
+  "sin_confirmar": [],
   "huella": "c68a15b7b899f3d0"
  },
  "reliquia:sandalias": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
@@ -248,11 +294,15 @@
     "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
     "cita": "god of thieves, and of all persons who live by their wits. [Illustration] As the patron of commerce, Hermes was naturally supposed to be the promoter of intercourse among nations;",
     "respalda": "dios de ladrones"
+   },
+   {
+    "obra": "Himno homérico a Hermes (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "But these others are not the footprints of man or woman or grey wolves or bears or lions",
+    "respalda": "las otras huellas no eran de hombre, mujer, lobo ni oso"
    }
   ],
-  "sin_confirmar": [
-   "el detalle de que las huellas no eran de hombre, mujer, lobo ni oso"
-  ],
+  "sin_confirmar": [],
   "huella": "eec614a0aca567b2"
  },
  "reliquia:egida": {
@@ -308,7 +358,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "5c421147d0795180"
+  "huella": "60e84439454a8896"
  },
  "reliquia:arco_odiseo": {
   "estado": "verificado",
@@ -363,10 +413,10 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "778f6a5e4fdb77a5"
+  "huella": "168ad4c8621b467e"
  },
  "reliquia:vellocino": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Apolonio de Rodas, Argonáuticas (trad. Seaton)",
@@ -397,15 +447,19 @@
     "url": "https://www.gutenberg.org/cache/epub/44885/pg44885.txt",
     "cita": "winter torrents are said to bring down even gold, which the Barbarians collect in troughs pierced with holes, and lined with fleeces; and hence the fable of the golden fleece.",
     "respalda": "Estrabón: oro recogido con vellones en la Cólquide"
+   },
+   {
+    "obra": "Encyclopædia Britannica (1911), Colchis",
+    "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Colchis",
+    "cita": "Armenia and part of Pontus, and W. by the Euxine.",
+    "respalda": "la Cólquide está en la costa este del mar Negro"
    }
   ],
-  "sin_confirmar": [
-   "que la Cólquide corresponda a la Georgia actual"
-  ],
-  "huella": "37df72534fc169f6"
+  "sin_confirmar": [],
+  "huella": "3b4faec992de21a4"
  },
  "reliquia:escudo_espejo": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Seemann, The Mythology of Greece and Rome",
@@ -430,15 +484,25 @@
     "url": "https://www.gutenberg.org/cache/epub/29765/pg29765.txt",
     "cita": "the ancient use of the metal in making mirrors, a mirror being still the astronomical symbol of the planet Venus. [Archaic] 4. (Zoöl.) Defn: Any one of numerous species of marine bivalve shells of the genus Venus or family Veneridæ.",
     "respalda": "en la antigüedad se hacían espejos de metal"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca 2 (trad. Frazer)",
+    "url": "https://www.theoi.com/Text/Apollodorus2.html",
+    "cita": "So Perseus stood over them as they slept, and while Athena guided his hand and he looked with averted gaze on a brazen shield",
+    "respalda": "Atenea le guía la mano; mira el escudo de bronce"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca 2 (trad. Frazer)",
+    "url": "https://www.theoi.com/Text/Apollodorus2.html",
+    "cita": "Hermes restored the aforesaid things to the nymphs",
+    "respalda": "Hermes devuelve las cosas"
    }
   ],
-  "sin_confirmar": [
-   "que Atenea le guiara la mano y que Hermes devolviera las cosas a sus dueñas (Apolodoro)"
-  ],
+  "sin_confirmar": [],
   "huella": "febd52f8c2364480"
  },
  "reliquia:lira": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
@@ -475,17 +539,25 @@
     "url": "https://www.gutenberg.org/cache/epub/39250/pg39250.txt",
     "cita": "Orpheus' lute; placed in heavens as a constellation, 80. Ma-cha´on. Celebrated leech; son of Æsculapius, 64; Philoctetes healed by, 331. Ma´ia. Goddess of the plains; mother of Mercury, 131; significance, 399. Ma´nes.",
     "respalda": "la lira puesta en el cielo"
+   },
+   {
+    "obra": "Higinio, Astronómica 2.7 (en Theoi)",
+    "url": "https://www.theoi.com/Ouranios/MousaKalliope.html",
+    "cita": "and as the greatest favour they could confer, they put as a memorial his lyre, pictures with stars, among the constellations. Apollo and Jove [Zeus] consented",
+    "respalda": "las musas ponen la lira en el cielo con permiso de Apolo y Zeus"
+   },
+   {
+    "obra": "Calístrato, Descripciones 7 (en Theoi)",
+    "url": "https://www.theoi.com/Ouranios/MousaKalliope.html",
+    "cita": "He was carrying the lyre, which was equipped with as many notes as the number of the Mousai.",
+    "respalda": "la lira tiene tantas notas como musas"
    }
   ],
-  "sin_confirmar": [
-   "que Orfeo agregara cuerdas hasta nueve",
-   "que las musas la pusieran en el cielo con permiso de Apolo y Zeus",
-   "visibilidad desde Argentina en invierno hacia el norte"
-  ],
-  "huella": "69e46de4c66b4c0a"
+  "sin_confirmar": [],
+  "huella": "ef23202ca8206d0d"
  },
  "reliquia:casco": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Berens, Myths and Legends of Greece and Rome",
@@ -510,11 +582,15 @@
     "url": "https://www.gutenberg.org/cache/epub/1616/pg1616.txt",
     "cita": "invisible. But the name Hades was really given him from his knowing (eidenai) all good things. Men in general are foolishly afraid of him, and talk with horror of the world below from which no one may return.",
     "respalda": "los griegos asociaban Hades con lo invisible"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca 1 (trad. Frazer)",
+    "url": "https://www.theoi.com/Text/Apollodorus1.html",
+    "cita": "And Hermes, wearing the helmet of Hades,",
+    "respalda": "Hermes usa el casco contra los gigantes"
    }
   ],
-  "sin_confirmar": [
-   "que Hermes lo usara contra los gigantes (Apolodoro)"
-  ],
+  "sin_confirmar": [],
   "huella": "6bb09faf11a4735a"
  },
  "reliquia:gleipnir": {
@@ -561,7 +637,7 @@
   "huella": "b00bd21a7e33999f"
  },
  "reliquia:piel_leon": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Teócrito (trad. Lang)",
@@ -580,16 +656,31 @@
     "url": "https://www.gutenberg.org/cache/epub/61901/pg61901.txt",
     "cita": "head of the lion as a helmet, and the impenetrable skin as a defence. _2. The Lernæan Hydra._—This was a great water-serpent, likewise the offspring of Typhon and Echidna.",
     "respalda": "usa la cabeza como casco"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca 2 (trad. Frazer)",
+    "url": "https://www.theoi.com/Text/Apollodorus2.html",
+    "cita": "They say, too, that in his fear he had a bronze jar made for himself to hide in under the earth",
+    "respalda": "Euristeo se esconde en una vasija de bronce tras el primer trabajo"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca 2 (trad. Frazer)",
+    "url": "https://www.theoi.com/Text/Apollodorus2.html",
+    "cita": "and that he sent his commands for the labours through a herald, Copreus,",
+    "respalda": "manda los trabajos por mensajero"
+   },
+   {
+    "obra": "Theoi, León de Nemea (resumen y arte antiguo)",
+    "url": "https://www.theoi.com/Ther/LeonNemeios.html",
+    "cita": "He then skinned its hide to make a lion-skin cape, one of his most distinctive attributes.",
+    "respalda": "la piel es una de sus señas más conocidas"
    }
   ],
-  "sin_confirmar": [
-   "que Euristeo se escondiera en una vasija tras el primer trabajo (las obras abiertas lo sitúan en otros trabajos)",
-   "la frecuencia de la piel en las vasijas"
-  ],
-  "huella": "a44c5c2737523ffb"
+  "sin_confirmar": [],
+  "huella": "0de0cd208b04aa43"
  },
  "reliquia:ojo_horus": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Murray, leyendas egipcias",
@@ -614,12 +705,16 @@
     "url": "https://www.gutenberg.org/cache/epub/14400/pg14400.txt",
     "cita": "sacred eye (fig. 213), tied to the wrist or the arm by a slender string, protected against the evil eye, against words spoken in envy or anger, and against the bites of serpents.",
     "respalda": "el ojo sagrado como amuleto atado"
+   },
+   {
+    "obra": "Maspero, History of Egypt (The Dawn of Civilization)",
+    "url": "https://www.gutenberg.org/cache/epub/19400/pg19400.txt",
+    "cita": "it was well--_uzait_--the sow again attacked and mutilated it",
+    "respalda": "uzait significa «bien, sano»"
    }
   ],
-  "sin_confirmar": [
-   "el significado de udyat como el que está sano otra vez"
-  ],
-  "huella": "73e96086267a0b60"
+  "sin_confirmar": [],
+  "huella": "7725fa93b4a5e775"
  },
  "reliquia:sistro": {
   "estado": "verificado",
@@ -665,7 +760,7 @@
   "huella": "35cba9ab8bdcbaa1"
  },
  "reliquia:barca_ra": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Budge, Legends of the Gods",
@@ -686,10 +781,8 @@
     "respalda": "Barca de los Millones de Años"
    }
   ],
-  "sin_confirmar": [
-   "la barca de cedro hallada junto a la pirámide de Keops"
-  ],
-  "huella": "cb3b867bed2048db"
+  "sin_confirmar": [],
+  "huella": "e045852a2661d459"
  },
  "reliquia:nudo_isis": {
   "estado": "verificado",
@@ -711,10 +804,16 @@
     "url": "https://www.gutenberg.org/cache/epub/14400/pg14400.txt",
     "cita": "blood of Isis, and washed away the sins of the wearer. The frog (fig. 211) was emblematic of renewed birth. The little lotus-flower column in green felspar (fig. 212) typified the divine gift of eternal youth. The \"Ûat,\" or sacred eye (fig.",
     "respalda": "piedra roja asociada a Isis"
+   },
+   {
+    "obra": "Petrie, Egyptian Decorative Art",
+    "url": "https://www.gutenberg.org/cache/epub/70049/pg70049.txt",
+    "cita": "the _ankh_, a girdle, or symbol of life; the _thet_, another form of girdle, with longer bow-tie in front, which, as always identified with Isis, may have been a primitive feminine girdle",
+    "respalda": "nombre thet/tyet, moño largo, parecido con el anj, origen incierto"
    }
   ],
   "sin_confirmar": [],
-  "huella": "2f7e84652132dfa0"
+  "huella": "4067136e898c0c81"
  },
  "reliquia:anillo_rama": {
   "estado": "verificado",
@@ -792,7 +891,7 @@
   "huella": "680f71101d2d690b"
  },
  "reliquia:flauta_krishna": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "A Study of the Bhagavata Purana",
@@ -823,15 +922,37 @@
     "url": "https://www.gutenberg.org/cache/epub/11924/pg11924.txt",
     "cita": "lift the mountain on his finger. He must clearly be someone much greater and they conclude that Krishna can only be Vishnu himself. They accordingly beseech him to show them the paradise of Vishnu. Krishna agrees, creates a paradise and shows it to them.",
     "respalda": "levanta una montaña"
+   },
+   {
+    "obra": "Bhagavata Purana 10.35 (trad. Tagare)",
+    "url": "https://www.wisdomlib.org/hinduism/book/the-bhagavata-purana/d/doc1128902.html",
+    "cita": "with his left cheek inclined to the joint of his left arm",
+    "respalda": "mejilla sobre el brazo"
+   },
+   {
+    "obra": "Bhagavata Purana 10.35 (trad. Tagare)",
+    "url": "https://www.wisdomlib.org/hinduism/book/the-bhagavata-purana/d/doc1128902.html",
+    "cita": "and begins to play on it with his tender fingers placed on its holes",
+    "respalda": "dedos en los agujeros"
+   },
+   {
+    "obra": "Bhagavata Purana 10.35 (trad. Tagare)",
+    "url": "https://www.wisdomlib.org/hinduism/book/the-bhagavata-purana/d/doc1128902.html",
+    "cita": "as if they are asleep or drawn in picture.",
+    "respalda": "las vacas quietas como en un cuadro"
+   },
+   {
+    "obra": "Bhagavata Purana 10.35 (trad. Tagare)",
+    "url": "https://www.wisdomlib.org/hinduism/book/the-bhagavata-purana/d/doc1128902.html",
+    "cita": "the boughs of the trees are bowing down low",
+    "respalda": "los árboles inclinan las ramas"
    }
   ],
-  "sin_confirmar": [
-   "la mejilla sobre el brazo, las vacas como en un cuadro y los árboles que inclinan ramas"
-  ],
+  "sin_confirmar": [],
   "huella": "67d818e4dad1319c"
  },
  "reliquia:espejo_humeante": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Spence, The Gods of Mexico",
@@ -856,13 +977,40 @@
     "url": "https://www.gutenberg.org/cache/epub/11029/pg11029.txt",
     "cita": "Well might they flee from me. How can a man remain among them filled as I am with foul sores, his face wrinkled and his aspect loathsome? I shall be seen no more; I shall no longer frighten my people.\"",
     "respalda": "Quetzalcóatl se ve y teme que su pueblo huya"
+   },
+   {
+    "obra": "Anales de Cuauhtitlan (trad. Jordan)",
+    "url": "https://pages.ucsd.edu/~dkjordan/nahuatl/ReadingQuetzalcoatl.html",
+    "cita": "For he had eyebrows completely puffed up, and eye sockets all pushed in;",
+    "respalda": "ojos hundidos"
+   },
+   {
+    "obra": "Anales de Cuauhtitlan (trad. Jordan)",
+    "url": "https://pages.ucsd.edu/~dkjordan/nahuatl/ReadingQuetzalcoatl.html",
+    "cita": "his face was covered with pockmarks.",
+    "respalda": "cara llena de marcas"
+   },
+   {
+    "obra": "Anales de Cuauhtitlan (trad. Jordan)",
+    "url": "https://pages.ucsd.edu/~dkjordan/nahuatl/ReadingQuetzalcoatl.html",
+    "cita": "And so the featherworker Coyotlinahual busied himself with Quetzalcöätl.",
+    "respalda": "un artista de plumas lo arregla"
+   },
+   {
+    "obra": "Anales de Cuauhtitlan (trad. Jordan)",
+    "url": "https://pages.ucsd.edu/~dkjordan/nahuatl/ReadingQuetzalcoatl.html",
+    "cita": "then he gave him a mask of turquoise.",
+    "respalda": "máscara de turquesa"
+   },
+   {
+    "obra": "Anales de Cuauhtitlan (trad. Jordan)",
+    "url": "https://pages.ucsd.edu/~dkjordan/nahuatl/ReadingQuetzalcoatl.html",
+    "cita": "departed from the place where they had been guarding him.",
+    "respalda": "estaba resguardado y recién entonces sale"
    }
   ],
-  "sin_confirmar": [
-   "que viviera encerrado en su casa",
-   "ojos hundidos, traje de plumas y máscara de turquesa hechos por un artista"
-  ],
-  "huella": "e83a51280c699dc3"
+  "sin_confirmar": [],
+  "huella": "784be165b0c98279"
  },
  "reliquia:caracola": {
   "estado": "parcial",
@@ -872,11 +1020,16 @@
     "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
     "cita": "Mictlantecutli, it would seem, is neither more nor less than a god of the dead, that is, his original conception was probably that of a prince of Hades, a ruler of the realm of the departed, who in time came to possess the terrific aspect and the punitive attributes of a deity",
     "respalda": "Mictlantecuhtli es el dios y señor de los muertos"
+   },
+   {
+    "obra": "Spence, The Gods of Mexico",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "an orchestra of trumpets, flutes, and conch-shells struck up",
+    "respalda": "las caracolas sonaban en las fiestas"
    }
   ],
   "sin_confirmar": [
-   "todo el episodio de la caracola, las cuatro vueltas, los gusanos y las abejas (Leyenda de los Soles no se pudo abrir)",
-   "que las caracolas sonaran como trompetas en las fiestas"
+   "Todo el episodio de la caracola sin agujeros, las cuatro vueltas, los gusanos y las abejas (la Leyenda de los Soles no se pudo abrir; la pieza entera se apoya en esto)"
   ],
   "huella": "c479f067d42c0af8"
  },
@@ -912,7 +1065,7 @@
   "huella": "30893796141873c2"
  },
  "reliquia:piedra_verde": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Bancroft, Native Races vol. 3",
@@ -925,14 +1078,22 @@
     "url": "https://www.gutenberg.org/cache/epub/43123/pg43123.txt",
     "cita": "small green stone to serve as a heart. These bundles were called _tlaquimilloli_, and each bore the name of that god whose memorial it was; and these things were more reverenced than the ordinary gods of stone and wood of the country.",
     "respalda": "piedra verde como corazón en los bultos de los dioses"
+   },
+   {
+    "obra": "Sahagún en náhuatl, con trad. de Jordan (Aztec Folio 5)",
+    "url": "https://pages.ucsd.edu/~dkjordan/nahuatl/aztecfolio/AztecFolio05-Mictlan.html",
+    "cita": "And when kings and nobles die, they put a piece of jade in their mouths, and for simple commoners, a green stone or a piece of obsidian; they say that this give them a heart.",
+    "respalda": "jade para nobles; piedra verde u obsidiana para los demás; iba a ser su corazón"
+   },
+   {
+    "obra": "Bancroft, Native Races vol. 2",
+    "url": "https://www.gutenberg.org/cache/epub/42808/pg42808.txt",
+    "cita": "because no man of the lower orders was allowed to possess this stone.",
+    "respalda": "el jade estaba reservado a los de alto rango"
    }
   ],
-  "sin_confirmar": [
-   "jade para nobles y obsidiana para otros",
-   "que la piedra fuera a ser el corazón del difunto",
-   "que el jade valiera más que el oro y el sentido del color verde"
-  ],
-  "huella": "4ce00584fb9ec775"
+  "sin_confirmar": [],
+  "huella": "97ebef1b6c5c5ef1"
  },
  "encrucijada:camino_bandidos": {
   "estado": "verificado",
@@ -969,7 +1130,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "b222da147a2aa709"
+  "huella": "492bf691ffbe48c4"
  },
  "encrucijada:dos_caminos": {
   "estado": "verificado",
@@ -1049,7 +1210,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "f9582caf979002dd"
+  "huella": "0ecd070b5dc47acb"
  },
  "encrucijada:frenar_pelea": {
   "estado": "verificado",
@@ -1077,7 +1238,7 @@
   "huella": "09b4d77c0557a15b"
  },
  "encrucijada:ojo_compartido": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
@@ -1102,16 +1263,19 @@
     "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
     "cita": "guided by Hermes and Pallas-Athene, arrived, after a long journey, in the far-off region, on the borders of Oceanus, where dwelt the Graeae, daughters of Phorcys and Ceto.",
     "respalda": "Hermes y Atenea lo guían"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca 2 (trad. Frazer)",
+    "url": "https://www.theoi.com/Text/Apollodorus2.html",
+    "cita": "When the Phorcides had shown him the way, he gave them back the tooth and the eye",
+    "respalda": "Perseo les devuelve el ojo y el diente"
    }
   ],
-  "sin_confirmar": [
-   "que Perseo les devolviera el ojo y el diente (Apolodoro)",
-   "la palabra kairós aplicada a este mito"
-  ],
-  "huella": "1098f2524420bb1c"
+  "sin_confirmar": [],
+  "huella": "e89a4ae5de42ef56"
  },
  "encrucijada:sostener": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Edda menor (trad. Anderson)",
@@ -1160,11 +1324,15 @@
     "url": "https://www.gutenberg.org/cache/epub/56168/pg56168.txt",
     "cita": "Thór fishing the serpent (Midgardsorm); the everlasting fight between Högni and Hédin",
     "respalda": "el escudo muestra a Thor pescando la serpiente"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca 2.5.11",
+    "url": "https://www.theoi.com/Text/Apollodorus2.html",
+    "cita": "when Atlas had received three apples from the Hesperides",
+    "respalda": "las tres manzanas"
    }
   ],
-  "sin_confirmar": [
-   "la piedra sueca donde se ve el pie de Thor bajo el barco"
-  ],
+  "sin_confirmar": [],
   "huella": "dd019d7c5c1251e1"
  },
  "encrucijada:muralla": {
@@ -1292,7 +1460,7 @@
   "huella": "6cd39432bc574976"
  },
  "encrucijada:intrusos": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Guerber, Myths of Greece and Rome",
@@ -1335,12 +1503,39 @@
     "url": "https://www.gutenberg.org/cache/epub/1727/pg1727.txt",
     "cita": "Ulysses was glad when he found he had a friend among the lookers-on, so he began to speak more pleasantly. “Young men,” said he, “come up to that throw if you can, and I will throw another disc as heavy or even heavier.",
     "respalda": "Ulises se alegra"
+   },
+   {
+    "obra": "Apolodoro, Epítome (trad. Frazer)",
+    "url": "https://www.theoi.com/Text/ApollodorusE.html",
+    "cita": "Hades bade them first be seated on the Chair of Forgetfulness, to which they grew and were held fast by coils of serpents.",
+    "respalda": "Hades les ofrece asiento: la silla del olvido"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca 2 (trad. Frazer)",
+    "url": "https://www.theoi.com/Text/Apollodorus2.html",
+    "cita": "but when he would have brought up Pirithous, the earth quaked and he let go.",
+    "respalda": "la tierra tiembla y suelta a Pirítoo"
+   },
+   {
+    "obra": "Apolodoro, Epítome 1.23",
+    "url": "https://www.theoi.com/Text/ApollodorusE.html",
+    "cita": "Having made a compact with Pirithous that they would marry daughters of Zeus",
+    "respalda": "promesa de Teseo y Pirítoo de casarse con hijas de Zeus"
+   },
+   {
+    "obra": "Apolodoro, Epítome 1.23",
+    "url": "https://www.theoi.com/Text/ApollodorusE.html",
+    "cita": "in the endeavor to win Persephone as a bride for Pirithous he went down to Hades",
+    "respalda": "Pirítoo elige a Perséfone y bajan"
+   },
+   {
+    "obra": "Homero, Odisea 18 (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/1727/pg1727.txt",
+    "cita": "they usually bring oxen and sheep to feast the friends of the lady, and they make her magnificent presents",
+    "respalda": "el discurso de Penélope sobre los regalos y la comida"
    }
   ],
-  "sin_confirmar": [
-   "la silla del olvido y que Hades les ofreciera asiento",
-   "que la tierra temblara al intentar soltar a Pirítoo (Apolodoro)"
-  ],
+  "sin_confirmar": [],
   "huella": "c025365aeaf84925"
  },
  "encrucijada:dos_destinos": {
@@ -1479,7 +1674,7 @@
   "huella": "3cb4c1150905de59"
  },
  "viaje:argonautas": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Estrabón, Geografía vol. 2",
@@ -1522,15 +1717,31 @@
     "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
     "cita": "blood-red vein; and this, with its issues of life and death, was covered by a thin skin. So the heroes, though outworn with toil, quickly backed their ship from the land in sore dismay.",
     "respalda": "su único punto débil"
+   },
+   {
+    "obra": "Encyclopædia Britannica (1911), Volo",
+    "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Volo",
+    "cita": "on which stood the ancient city of Iolcus",
+    "respalda": "Yolco junto a la actual Volos"
+   },
+   {
+    "obra": "Encyclopædia Britannica (1911), Colchis",
+    "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Colchis",
+    "cita": "Armenia and part of Pontus, and W. by the Euxine.",
+    "respalda": "Cólquida en el extremo este del mar Negro"
+   },
+   {
+    "obra": "Encyclopædia Britannica (1911), Constantinople",
+    "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Constantinople",
+    "cita": "The city stands at the southern extremity of the Bosporus",
+    "respalda": "el Bósforo en la entrada al mar Negro"
    }
   ],
-  "sin_confirmar": [
-   "las equivalencias modernas (Volos, Bulgaria y Turquía, Estambul, Georgia)"
-  ],
-  "huella": "ecdafcf0909bbe7b"
+  "sin_confirmar": [],
+  "huella": "ed1f9a61ebd11f26"
  },
  "viaje:heracles_doce_trabajos": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Berens, Myths and Legends of Greece and Rome",
@@ -1567,12 +1778,16 @@
     "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
     "cita": "The Hesperides, the daughters of Atlas, dwelt in an island in the far west, whence they derived their name.",
     "respalda": "jardín en el extremo oeste"
+   },
+   {
+    "obra": "Encyclopædia Britannica (1911), Hesperides",
+    "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Hesperides",
+    "cita": "They lived far away in the west at the borders of Ocean, where the sun sets.",
+    "respalda": "el jardín en el extremo occidental"
    }
   ],
-  "sin_confirmar": [
-   "la correspondencia moderna de Marruecos para el jardín"
-  ],
-  "huella": "28c718162353f677"
+  "sin_confirmar": [],
+  "huella": "748ab6bc10e8480f"
  },
  "viaje:teseo": {
   "estado": "verificado",
@@ -1655,10 +1870,16 @@
     "url": "https://www.gutenberg.org/cache/epub/39250/pg39250.txt",
     "cita": "took his bride to Seriphus. There, hearing that Polydectes had dared to ill treat his mother because she still refused to accede to his wishes and become his wife, he changed the importunate king into a rock by showing him his Medusa trophy, gave the kingdom",
     "respalda": "regreso y liberación de su madre"
+   },
+   {
+    "obra": "Encyclopaedia Britannica 1911, Mycenae",
+    "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Mycenae",
+    "cita": "It was within this circle that Dr H. Schliemann found the five graves",
+    "respalda": "arqueólogos excavaron Micenas"
    }
   ],
   "sin_confirmar": [],
-  "huella": "ddf7c23cf515964c"
+  "huella": "ce661518b6ae2518"
  },
  "viaje:eneas": {
   "estado": "verificado",
@@ -1710,7 +1931,7 @@
   "huella": "af826655cf73f566"
  },
  "viaje:dedalo": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Guerber, Myths of Greece and Rome",
@@ -1735,16 +1956,31 @@
     "url": "https://www.gutenberg.org/cache/epub/39250/pg39250.txt",
     "cita": "melted the wax on his wings; and Icarus, no longer supported by the light feathers, sank down faster and faster, until he fell into the sea, where he was drowned, and which, in memory of him, bears the name of Icarian to this day.",
     "respalda": "las alas de cera"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca 3 (trad. Frazer)",
+    "url": "https://www.theoi.com/Text/Apollodorus3.html",
+    "cita": "He had fled from Athens, because he had thrown down from the acropolis Talos",
+    "respalda": "Dédalo vivía en Atenas antes de ir a Creta"
+   },
+   {
+    "obra": "Apolodoro, Epítome (trad. Frazer)",
+    "url": "https://www.theoi.com/Text/ApollodorusE.html",
+    "cita": "But Daedalus made his way safely to Camicus in Sicily.",
+    "respalda": "llega a Camico, en Sicilia"
+   },
+   {
+    "obra": "Encyclopædia Britannica (1911), Cnossus",
+    "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Cnossus",
+    "cita": "the excavation of which by Arthur Evans dates from 1900",
+    "respalda": "el palacio de Cnosos"
    }
   ],
-  "sin_confirmar": [
-   "que Dédalo viviera en Atenas y que el rey de Sicilia lo protegiera (Apolodoro no se pudo abrir)",
-   "que el palacio de Cnosos todavía se visite"
-  ],
-  "huella": "7bf831473c26f6cd"
+  "sin_confirmar": [],
+  "huella": "050c2bc86f4242a2"
  },
  "viaje:belerofonte": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Guerber, Myths of Greece and Rome",
@@ -1781,16 +2017,31 @@
     "url": "https://www.gutenberg.org/cache/epub/44886/pg44886.txt",
     "cita": "fable of the Chimæra; and at no great distance is Chimæra, a sort of ravine, extending upwards from the shore. Below the Cragus in the interior is Pinara, which is one of the largest cities of Lycia.",
     "respalda": "Licia como escenario"
+   },
+   {
+    "obra": "Encyclopædia Britannica (1911), Corinth",
+    "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Corinth",
+    "cita": "the famous fountain Pirene, tallying exactly with the description of Pausanias",
+    "respalda": "la fuente Pirene apareció en las excavaciones"
+   },
+   {
+    "obra": "Encyclopædia Britannica (1911), Lycia",
+    "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Lycia",
+    "cita": "was the celebrated fiery source called the Chimaera, which gave rise to many fables. It has been visited in modern times by Captain F. Beaufort",
+    "respalda": "viajeros modernos vieron la fuente de fuego"
+   },
+   {
+    "obra": "Encyclopædia Britannica (1911), Lycia",
+    "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Lycia",
+    "cita": "and is merely a stream of inflammable gas issuing from crevices in the rocks",
+    "respalda": "sale fuego de la roca: gas"
    }
   ],
-  "sin_confirmar": [
-   "las llamas actuales en Yanartaş",
-   "que la fuente Pirene siga a la vista hoy"
-  ],
-  "huella": "ee72e0a209544111"
+  "sin_confirmar": [],
+  "huella": "64ba3d5b5d17e2b5"
  },
  "viaje:demeter_persefone": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Ovidio, Metamorfosis (trad. Riley)",
@@ -1815,12 +2066,16 @@
     "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
     "cita": "Zeus is forced to bring Persephone back from the lower world; but the goddess, by the contriving of Hades, still remains partly a deity of the lower world.",
     "respalda": "vuelta de Perséfone"
+   },
+   {
+    "obra": "Encyclopædia Britannica (1911), Eleusis",
+    "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Eleusis",
+    "cita": "Systematic excavations, begun in 1882 by D. Philios for the Greek Archaeological Society, have laid bare the whole of the sacred precinct.",
+    "respalda": "el santuario fue excavado"
    }
   ],
-  "sin_confirmar": [
-   "que las ruinas de Eleusis todavía se visiten"
-  ],
-  "huella": "08774ff55e392252"
+  "sin_confirmar": [],
+  "huella": "6425984a4001b7a1"
  },
  "viaje:prometeo": {
   "estado": "verificado",
@@ -1845,7 +2100,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "134ff5603468999e"
+  "huella": "3573ce99429c5ca8"
  },
  "viaje:atlas": {
   "estado": "verificado",
@@ -1953,7 +2208,7 @@
   "huella": "46620febd517d913"
  },
  "viaje:batallas_horus": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Budge, Legends of the Gods",
@@ -2008,12 +2263,34 @@
     "url": "https://www.gutenberg.org/cache/epub/9411/pg9411.txt",
     "cita": "in the form of two serpents, that they might make the enemies to quake in [all] their limbs when they were in the forms of crocodiles and hippopotami in every place wherein be came in the Land of the South and in the Land of the North.",
     "respalda": "disco con dos diosas serpiente"
+   },
+   {
+    "obra": "Encyclopædia Britannica (1911), Edfu",
+    "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Edfu",
+    "cita": "a town of Upper Egypt, 484 m. S.S.E. of Cairo by rail, on the W. bank of the Nile",
+    "respalda": "Edfu, ciudad del sur sobre el Nilo"
+   },
+   {
+    "obra": "Encyclopædia Britannica (1911), Dendera",
+    "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Dendera",
+    "cita": "the principal seat of the worship of Hathor",
+    "respalda": "Dendera, ciudad de Hathor"
+   },
+   {
+    "obra": "Maspero, History of Egypt",
+    "url": "https://www.gutenberg.org/cache/epub/19400/pg19400.txt",
+    "cita": "Near to Zalu he became incarnate as a human-headed lion",
+    "respalda": "el lugar del león con cara de persona (Tharu)"
+   },
+   {
+    "obra": "Maspero, Egyptian Archaeology",
+    "url": "https://www.gutenberg.org/cache/epub/14400/pg14400.txt",
+    "cita": "crossed the canal which separated the eastern frontier of Egypt from the desert regions of Arabia Petraea.",
+    "respalda": "fortaleza en la frontera este, del lado de Asia"
    }
   ],
-  "sin_confirmar": [
-   "las ubicaciones modernas de las paradas"
-  ],
-  "huella": "15373cc4c4d22fb1"
+  "sin_confirmar": [],
+  "huella": "6de083d786d7133c"
  },
  "constelacion:corona_boreal": {
   "estado": "verificado",
@@ -2067,18 +2344,22 @@
   "huella": "b861b3bc3b0af086"
  },
  "constelacion:leo": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Olcott, A Field Book of the Stars",
     "url": "https://www.gutenberg.org/cache/epub/20769/pg20769.txt",
     "cita": "LEO (le'o)--THE LION. (Face South.) LOCATION.--A line drawn from Pollux, in Gemini, to [g] in Cancer, and prolonged about 12[deg], strikes Regulus, the brilliant star in the heart of the Lion.",
     "respalda": "constelación del León"
+   },
+   {
+    "obra": "Theoi, León de Nemea (cita a Higinio, Astronómica 2.24)",
+    "url": "https://www.theoi.com/Ther/LeonNemeios.html",
+    "cita": "Hera afterwards placed the lion amongst the stars as the constellation Leo.",
+    "respalda": "Leo es el león de Nemea"
    }
   ],
-  "sin_confirmar": [
-   "el vínculo de Leo con el león de Nemea"
-  ],
+  "sin_confirmar": [],
   "huella": "5245dc7fbf581891"
  },
  "constelacion:andromeda": {
@@ -2159,18 +2440,22 @@
   "huella": "6fde2b0f6a4c176b"
  },
  "constelacion:escorpio": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Olcott, A Field Book of the Stars",
     "url": "https://www.gutenberg.org/cache/epub/20769/pg20769.txt",
     "cita": "SCORPIUS (sk[^o]r'-pi-us)--THE SCORPION. (Face South.) LOCATION.--Scorpius, one of the signs of the zodiac, is a beautiful star group, and one that is easily traced out. It lies just under the Serpent Bearer, between Sagittarius and Libra.",
     "respalda": "constelación del Escorpión"
+   },
+   {
+    "obra": "Theoi, Mitos de las estrellas (Higinio 2.26, Arato 634)",
+    "url": "https://www.theoi.com/greek-mythology/star-myths.html",
+    "cita": "The pair were placed amongst the stars as the constellations Scorpio and Orion.",
+    "respalda": "el escorpión del cielo es el de Orión"
    }
   ],
-  "sin_confirmar": [
-   "el vínculo del escorpión del cielo con Orión"
-  ],
+  "sin_confirmar": [],
   "huella": "032b43943b03042a"
  },
  "constelacion:sotis": {
@@ -2451,7 +2736,7 @@
   "huella": "95750154d49a3946"
  },
  "espejo:cosecha": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Berens, Myths and Legends of Greece and Rome",
@@ -2464,12 +2749,16 @@
     "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
     "cita": "her hair was like gold. Their son was Loride (Hloride), who was like his father; his son was Henrede; his son Vingethor (Vingthor); his son Vingener (Vingner); his son Moda (Mode); his son Magi (Magne); his son Kesfet; his son Bedvig;",
     "respalda": "Sif y su pelo de oro"
+   },
+   {
+    "obra": "Guerber, Myths of the Norsemen",
+    "url": "https://www.gutenberg.org/cache/epub/28497/pg28497.txt",
+    "cita": "her hair was said to represent the long grass, or the golden grain covering the Northern harvest fields.",
+    "respalda": "lectura moderna: el pelo de Sif es el grano maduro"
    }
   ],
-  "sin_confirmar": [
-   "que el pelo de Sif represente el trigo (lectura moderna)"
-  ],
-  "huella": "cdf69c34f1145af6"
+  "sin_confirmar": [],
+  "huella": "414bef98bd9f6845"
  },
  "espejo:invencible": {
   "estado": "verificado",
@@ -2599,7 +2888,7 @@
   "huella": "bfb1baf95948ad83"
  },
  "espejo:amor_egipto": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Budge, Legends of the Gods",
@@ -2612,11 +2901,21 @@
     "url": "https://www.gutenberg.org/cache/epub/14400/pg14400.txt",
     "cita": "have the form of the lion or of the cat; and inasmuch as the worship of these deities was more popular in the Delta than elsewhere, so there never passes a year when from amid the ruins of Bubastis, Tanis, Mendes, or some less famous city, there is not dug up",
     "respalda": "diosas con forma de leona (Sekhet)"
+   },
+   {
+    "obra": "Murray, Ancient Egyptian Legends",
+    "url": "https://www.gutenberg.org/cache/epub/74354/pg74354.txt",
+    "cita": "beside them stood Hathor, goddess of love, whom the Greeks call Aphrodite",
+    "respalda": "Hathor diosa del amor, igualada con Afrodita"
+   },
+   {
+    "obra": "Spence, Myths and Legends of Ancient Egypt",
+    "url": "https://www.gutenberg.org/cache/epub/43662/pg43662.txt",
+    "cita": "Hathor, patron of women, of love, and of pleasure",
+    "respalda": "amor y fiesta"
    }
   ],
-  "sin_confirmar": [
-   "que Hathor tenga cara de leona y el amor y la fiesta como su ámbito"
-  ],
+  "sin_confirmar": [],
   "huella": "d0dc1a074581f6ac"
  },
  "superporque:mentes_maestras": {
@@ -3044,7 +3343,7 @@
   "huella": "520907eaab860ebf"
  },
  "balanza:tehutinejt": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Budge, The Literature of the Ancient Egyptians",
@@ -3111,13 +3410,16 @@
     "url": "https://www.gutenberg.org/cache/epub/9411/pg9411.txt",
     "cita": "goddess of law, order, and truth, and in late times was held to be the female counterpart of Thoth, \"the heart of the god Ra.\"",
     "respalda": "Maat, verdad y ley"
+   },
+   {
+    "obra": "Spence, Myths and Legends of Ancient Egypt",
+    "url": "https://www.gutenberg.org/cache/epub/43662/pg43662.txt",
+    "cita": "Isis is identified with Maāt, the goddess of justice.",
+    "respalda": "Maat es también la justicia"
    }
   ],
-  "sin_confirmar": [
-   "que el cuento se copiara durante siglos",
-   "que Maat signifique también justicia con esas palabras"
-  ],
-  "huella": "c9d95f8efa9dbc2c"
+  "sin_confirmar": [],
+  "huella": "1ff83280506ecabe"
  },
  "balanza:setna": {
   "estado": "verificado",
@@ -3166,24 +3468,64 @@
   "estado": "sin_confirmar",
   "citas": [],
   "sin_confirmar": [
-   "todo el cuento de Verdad y Mentira (papiro Chester Beatty II; no se pudo abrir ninguna obra de dominio público que lo traiga)"
+   "Todo el cuento de Verdad y Mentira (papiro Chester Beatty II; no se pudo abrir ninguna obra que lo traiga; la pieza entera se apoya en esto)"
   ],
   "huella": "d50316e12e81df18"
  },
  "balanza:cierre": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Budge, The Book of the Dead (estudio)",
     "url": "https://www.gutenberg.org/cache/epub/7145/pg7145.txt",
     "cita": "Osiris is seen seated at one end of the Hall of Maati accompanied by the two goddesses of Law and Truth, and the Forty-Two gods who are there to assist him. Each of the Forty-Two gods represents one of the nomes of Egypt and has a symbolic name.",
     "respalda": "la sala del juicio con Osiris"
+   },
+   {
+    "obra": "Spence, Myths and Legends of Ancient Egypt",
+    "url": "https://www.gutenberg.org/cache/epub/43662/pg43662.txt",
+    "cita": "saw the body of a rich man being carried to the mountains for burial with great honour and loud wailing.",
+    "respalda": "entierro del rico con honores y llanto"
+   },
+   {
+    "obra": "Spence, Myths and Legends of Ancient Egypt",
+    "url": "https://www.gutenberg.org/cache/epub/43662/pg43662.txt",
+    "cita": "saw the body of a peasant borne along wrapped in a mat of straw and without a soul to mourn him.",
+    "respalda": "al pobre no lo sigue nadie"
+   },
+   {
+    "obra": "Spence, Myths and Legends of Ancient Egypt",
+    "url": "https://www.gutenberg.org/cache/epub/43662/pg43662.txt",
+    "cita": "may the fate of the poor man be thine, and not that of the rich one!",
+    "respalda": "la respuesta de Si-Osire"
+   },
+   {
+    "obra": "Spence, Myths and Legends of Ancient Egypt",
+    "url": "https://www.gutenberg.org/cache/epub/43662/pg43662.txt",
+    "cita": "Here there were seven great halls filled with people of all conditions.",
+    "respalda": "siete salas"
+   },
+   {
+    "obra": "Spence, Myths and Legends of Ancient Egypt",
+    "url": "https://www.gutenberg.org/cache/epub/43662/pg43662.txt",
+    "cita": "In the seventh hall was seated the great god Osiris on a golden throne, crowned with the plumed diadem. On his left was Anubis, and on his right the god Thoth. In the midst were the scales",
+    "respalda": "Osiris, Anubis, Thot y la balanza"
+   },
+   {
+    "obra": "Spence, Myths and Legends of Ancient Egypt",
+    "url": "https://www.gutenberg.org/cache/epub/43662/pg43662.txt",
+    "cita": "one of exalted rank and robed in the finest linen.",
+    "respalda": "el señor de lino al lado de Osiris"
+   },
+   {
+    "obra": "Spence, Myths and Legends of Ancient Egypt",
+    "url": "https://www.gutenberg.org/cache/epub/43662/pg43662.txt",
+    "cita": "all the honours that had been the share of the rich man were given to the peasant",
+    "respalda": "los honores del rico pasan al pobre"
    }
   ],
-  "sin_confirmar": [
-   "la historia de Si-Osire y los dos entierros (no se pudo abrir ninguna obra que la traiga)"
-  ],
-  "huella": "e4fa6e9ba1b57e4c"
+  "sin_confirmar": [],
+  "huella": "3460141d9921ea69"
  },
  "puente:1": {
   "estado": "verificado",
@@ -3285,19 +3627,23 @@
   "huella": "bb60035946bd8798"
  },
  "puente:4": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Ramayana, Yuddha Kanda (trad. M. N. Dutt)",
     "url": "https://www.gutenberg.org/cache/epub/60188/pg60188.txt",
     "cita": "two and twenty _yojanas_. And On the fifth day the fast-speeding monkeys accomplished three and twenty _yojanas_ reaching unto the fair shore.",
     "respalda": "22 el cuarto día: 77"
+   },
+   {
+    "obra": "Crooke, Popular Religion and Folk-Lore of Northern India, vol. 2",
+    "url": "https://www.gutenberg.org/cache/epub/43682/pg43682.txt",
+    "cita": "the squirrel helped by shaking dust from his tail, and the god stroked it on the back, hence the dark marks which it bears to the present day.",
+    "respalda": "la historia de la ardilla"
    }
   ],
-  "sin_confirmar": [
-   "la historia de la ardilla (tradición popular; no está en las traducciones abiertas)"
-  ],
-  "huella": "9cc339bd5044c641"
+  "sin_confirmar": [],
+  "huella": "d260a9b7547346c4"
  },
  "puente:5": {
   "estado": "verificado",
@@ -3325,7 +3671,7 @@
   "huella": "e4d0c6e4e0749c59"
  },
  "puente:cierre": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Ramayana, Yuddha Kanda (trad. M. N. Dutt)",
@@ -3356,11 +3702,15 @@
     "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
     "cita": "to this day it is called “Rama's Bridge”.[345] [345] Also “Adam's Bridge”. The green Celtic fairies are similarly credited with making island chains and long jutting promontories which stretch out from opposite shores of arms of the sea.",
     "respalda": "el puente de Rama entre India y Ceilán"
+   },
+   {
+    "obra": "Encyclopædia Britannica (1911), Adam’s Bridge",
+    "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Adam%27s_Bridge",
+    "cita": "a chain of sandbanks extending from the island of Manaar, near the N.W. coast of Ceylon",
+    "respalda": "hilera de bancos de arena llamada puente de Rama"
    }
   ],
-  "sin_confirmar": [
-   "la descripción actual como hilera de bancos de arena"
-  ],
+  "sin_confirmar": [],
   "huella": "d971e44fd2538947"
  },
  "mictlan:montanas": {
@@ -3440,7 +3790,7 @@
   "huella": "aae27befef2af834"
  },
  "mictlan:rio": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Bancroft, Native Races vol. 3",
@@ -3459,12 +3809,16 @@
     "url": "https://www.gutenberg.org/cache/epub/58359/pg58359.txt",
     "cita": "after four years of wandering, having passed the nine-fold stream of the underworld, go to find their rest in Chicunauhmictlan, the ninth pit. Nine \"Lords of the Night\" preside over its nine hours, and potently over the affairs of men.",
     "respalda": "cuatro años"
+   },
+   {
+    "obra": "Bancroft, Native Races vol. 3",
+    "url": "https://www.gutenberg.org/cache/epub/43123/pg43123.txt",
+    "cita": "could be crossed only upon the back of a dog of reddish color",
+    "respalda": "solo un perro bermejo sirve"
    }
   ],
-  "sin_confirmar": [
-   "que el perro blanco y el negro se nieguen a cruzar (Sahagún no se pudo abrir)"
-  ],
-  "huella": "8736455867620940"
+  "sin_confirmar": [],
+  "huella": "e8113c2666e66bfb"
  },
  "mictlan:cierre": {
   "estado": "verificado",

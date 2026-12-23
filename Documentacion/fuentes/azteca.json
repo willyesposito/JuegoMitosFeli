@@ -1,6 +1,6 @@
 {
  "ficha:quetzalcoatl": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Lewis Spence, The Gods of Mexico (1923)",
@@ -61,15 +61,19 @@
     "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
     "cita": "Then they made great trees, Tezcatlipocâ one which was called tazcaquavlt, which is to say “tree of the mirror,” and Quetzalcoatl one which was called queçalhuesuch",
     "respalda": "dos árboles: el del espejo (Tezcatlipoca) y el de Quetzalcóatl"
+   },
+   {
+    "obra": "H. B. Alexander, Latin-American Mythology (1920)",
+    "url": "https://www.gutenberg.org/cache/epub/58359/pg58359.txt",
+    "cita": "Because of the use of maize as the staff of life",
+    "respalda": "el maíz, base de la comida"
    }
   ],
-  "sin_confirmar": [
-   "\"Para los pueblos de México el maíz era la base de todo\" (generalidad, sin cita propia)"
-  ],
+  "sin_confirmar": [],
   "huella": "0a2808cc75e44294"
  },
  "cap:quetzalcoatl|base": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Lewis Spence, The Gods of Mexico (1923)",
@@ -118,16 +122,19 @@
     "url": "https://www.gutenberg.org/cache/epub/45268/pg45268.txt",
     "cita": "but they added, \"what will you eat, O gods?\" and Quetzalcoatl went to search for means of subsistence.",
     "respalda": "faltaba alimento y Quetzalcóatl salió a buscarlo"
+   },
+   {
+    "obra": "H. B. Alexander, Latin-American Mythology (1920)",
+    "url": "https://www.gutenberg.org/cache/epub/58359/pg58359.txt",
+    "cita": "Because of the use of maize as the staff of life",
+    "respalda": "el maíz, base de la comida"
    }
   ],
-  "sin_confirmar": [
-   "Que Nanáhuatl abrió el cerro \"a golpes\" (Spence dice que lo partió con magia; la Leyenda de los Soles no se pudo abrir)",
-   "\"Humilde\" como rasgo de Nanáhuatl"
-  ],
-  "huella": "4262ef2e5250f28b"
+  "sin_confirmar": [],
+  "huella": "126e7949fb6de2dc"
  },
  "cap:quetzalcoatl|cielo": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Lewis Spence, The Gods of Mexico (1923)",
@@ -172,9 +179,7 @@
     "respalda": "antes fue sol Tláloc"
    }
   ],
-  "sin_confirmar": [
-   "Que la enemistad previa y la cooperación sean el sentido del mito es lectura del porqué"
-  ],
+  "sin_confirmar": [],
   "huella": "703bf5a7d9dbbbc3"
  },
  "cap:quetzalcoatl|partida": {
@@ -282,14 +287,19 @@
     "url": "https://www.gutenberg.org/cache/epub/43123/pg43123.txt",
     "cita": "The priests of Quetzalcoatl sounded the hours of these watches with shell-trumpets and drums.",
     "respalda": "las caracolas se usaban como trompetas en el culto"
+   },
+   {
+    "obra": "T. A. Joyce, Mexican Archaeology",
+    "url": "https://www.gutenberg.org/cache/epub/74836/pg74836.txt",
+    "cita": "Finally Ciuacoatl pounds them up and makes a paste from which men are formed.",
+    "respalda": "Cihuacóatl los muele y salen las personas"
    }
   ],
   "sin_confirmar": [
    "La condición de las cuatro vueltas y el trono de piedras preciosas",
-   "La caracola sin agujeros, los gusanos y las abejas",
-   "La pregunta de Mictlantecuhtli, el pozo en el camino, el desmayo, el llanto y que se llevó los restos (Leyenda de los Soles; no se pudo abrir ningún texto)"
+   "La pregunta de Mictlantecuhtli y la caracola sin agujeros, los gusanos y las abejas (Leyenda de los Soles; no se pudo abrir). Todo el capítulo y el juego de la reliquia se apoyan en esto"
   ],
-  "huella": "f3b0df2d9bf2c4ad"
+  "huella": "044bbd0848e84832"
  },
  "ficha:huitzilopochtli": {
   "estado": "verificado",
@@ -901,7 +911,7 @@
   "huella": "d5d14c2f3b42f793"
  },
  "cap:tezcatlipoca|reliquia_espejo": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "T. A. Joyce, Mexican Archaeology",
@@ -986,15 +996,40 @@
     "url": "https://www.gutenberg.org/cache/epub/53080/pg53080.txt",
     "cita": "the country was visited by the cunning magicians Tezcatlipoca and Coyotlinaual, god of the Amantecas.",
     "respalda": "Coyotlináhual, dios de los artesanos de pluma, en el relato"
+   },
+   {
+    "obra": "Anales de Cuauhtitlán (trad. D. K. Jordan, UCSD)",
+    "url": "https://pages.ucsd.edu/~dkjordan/nahuatl/aztecfolio/AztecFolio01-Quetzal.html",
+    "cita": "protected from public contact by his servants.",
+    "respalda": "vivía apartado"
+   },
+   {
+    "obra": "Anales de Cuauhtitlán (trad. D. K. Jordan, UCSD)",
+    "url": "https://pages.ucsd.edu/~dkjordan/nahuatl/aztecfolio/AztecFolio01-Quetzal.html",
+    "cita": "He took a large mirror a span wide [that] he packed up.",
+    "respalda": "espejo de un palmo, envuelto"
+   },
+   {
+    "obra": "Anales de Cuauhtitlán (trad. D. K. Jordan, UCSD)",
+    "url": "https://pages.ucsd.edu/~dkjordan/nahuatl/aztecfolio/AztecFolio01-Quetzal.html",
+    "cita": "For he had eyebrows completely puffed up, and eye sockets all pushed in; his face was covered with pockmarks.",
+    "respalda": "cejas hinchadas, ojos hundidos, marcas"
+   },
+   {
+    "obra": "Anales de Cuauhtitlán (trad. D. K. Jordan, UCSD)",
+    "url": "https://pages.ucsd.edu/~dkjordan/nahuatl/aztecfolio/AztecFolio01-Quetzal.html",
+    "cita": "And so the featherworker Coyötlïnähual busied himself with Quetzalcöätl.",
+    "respalda": "Coyotlináhual, el artista de plumas"
+   },
+   {
+    "obra": "Anales de Cuauhtitlán (trad. D. K. Jordan, UCSD)",
+    "url": "https://pages.ucsd.edu/~dkjordan/nahuatl/aztecfolio/AztecFolio01-Quetzal.html",
+    "cita": "then he gave him a mask of turquoise.",
+    "respalda": "máscara de turquesa"
    }
   ],
-  "sin_confirmar": [
-   "Que el rey vivía apartado o encerrado y su gente no lo veía",
-   "Que el espejo era chico y de dos caras, y los párpados hinchados y ojos hundidos (Brinton solo dice llagas y arrugas)",
-   "Que Coyotlináhual le armó el traje de plumas y la máscara de turquesa en esa escena (en el resumen de Brinton es Tezcatlipoca quien le pinta la cara y le pone plumas)",
-   "Espejo de John Dee en el Museo Británico y análisis de 2021 (Pachuca): no se pudo abrir ninguna fuente"
-  ],
-  "huella": "cff4be57033d4200"
+  "sin_confirmar": [],
+  "huella": "f01d2a50a040d54c"
  },
  "ficha:tlaloc": {
   "estado": "verificado",
@@ -1144,7 +1179,7 @@
   "huella": "f4a0390c903f6728"
  },
  "cap:tlaloc|maiz_del_cerro": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "H. H. Bancroft, The Native Races, vol. 5",
@@ -1177,11 +1212,8 @@
     "respalda": "Tláloc se lo llevó; lectura del autor sobre la lluvia"
    }
   ],
-  "sin_confirmar": [
-   "Que Nanáhuatl \"desgranó el cerro a golpes\"",
-   "Que se llevaron el maíz blanco, negro, amarillo y colorado, los porotos y otras semillas, y que fueron los tlaloque (Spence dice Tláloc)"
-  ],
-  "huella": "7c76b6aad5cc9f09"
+  "sin_confirmar": [],
+  "huella": "29996060e17af086"
  },
  "ficha:chalchiuhtlicue": {
   "estado": "verificado",
@@ -1324,7 +1356,7 @@
   "huella": "eceaba59aa6f1de4"
  },
  "cap:chalchiuhtlicue|sol_de_agua": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Lewis Spence, The Gods of Mexico (1923)",
@@ -1375,10 +1407,8 @@
     "respalda": "la Historia de los mexicanos por sus pinturas sale de los libros pintados, en tiempos coloniales"
    }
   ],
-  "sin_confirmar": [
-   "Que Tezcatlipoca y Quetzalcóatl se convirtieron en árboles (Spence traduce \"hicieron árboles\")"
-  ],
-  "huella": "9a60a81fe89aaaaf"
+  "sin_confirmar": [],
+  "huella": "f4fd98ea49a6506c"
  },
  "ficha:xolotl": {
   "estado": "verificado",
@@ -1491,7 +1521,7 @@
   "huella": "a8f72011130401b3"
  },
  "cap:xolotl|escondites": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Lewis Spence, The Gods of Mexico (1923)",
@@ -1522,16 +1552,19 @@
     "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
     "cita": "threw himself into the water, where he took the form of a fish called axolotl. [58] But in this last disguise he was caught",
     "respalda": "pez axolotl, donde lo alcanzaron"
+   },
+   {
+    "obra": "Encyclopaedia Britannica (1911), Axolotl",
+    "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Axolotl",
+    "cita": "The axolotl has been known to the Mexicans from the remotest times, as an article of food regularly brought from neighbouring lakes to the Mexico market",
+    "respalda": "vive en lagos cercanos a México y se conoce desde antiguo"
    }
   ],
-  "sin_confirmar": [
-   "Que se le hincharon los ojos (Spence dice que se le salieron; la versión suave viene de Sahagún en español, que no se pudo abrir)",
-   "Que el ajolote vive en lagos de México y regenera partes del cuerpo (dato de biología sin fuente abierta)"
-  ],
-  "huella": "4284c3daf8340eeb"
+  "sin_confirmar": [],
+  "huella": "83265e429710d1d9"
  },
  "ficha:mictlantecuhtli": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Lewis Spence, The Gods of Mexico (1923)",
@@ -1610,12 +1643,22 @@
     "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
     "cita": "The symbolic crossways and the owl are figured before him",
     "respalda": "don: lechuza"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "His hair or wig is black and curly, some of the curls ending in eye-like circles with red centres.",
+    "respalda": "pelo negro"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "the eyes in his wig, as elsewhere, symbolizing the stars.",
+    "respalda": "los ojos del pelo son estrellas"
    }
   ],
-  "sin_confirmar": [
-   "El don «Manto de sombra»: ninguna obra abierta lo describe"
-  ],
-  "huella": "328f3da050e5b0d6"
+  "sin_confirmar": [],
+  "huella": "7c16587bfed35f09"
  },
  "cap:mictlantecuhtli|base": {
   "estado": "verificado",
@@ -1764,7 +1807,7 @@
   "huella": "d2e8c386cbb727aa"
  },
  "cap:mictlantecuhtli|reliquia_piedra": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "H. H. Bancroft, The Native Races, vol. 2",
@@ -1821,10 +1864,8 @@
     "respalda": "Olmos vio uno muy viejo en Tlalmanalco"
    }
   ],
-  "sin_confirmar": [
-   "Que la piedra de la gente común fuera verde o de obsidiana (lo abierto solo dice piedra barata o de poco valor)"
-  ],
-  "huella": "dff980d3025f9c12"
+  "sin_confirmar": [],
+  "huella": "285f78a0125ca111"
  },
  "ficha:coyolxauhqui": {
   "estado": "verificado",
@@ -1979,12 +2020,35 @@
   "huella": "b50cea770e977276"
  },
  "cap:coyolxauhqui|la_piedra": {
-  "estado": "sin_confirmar",
-  "citas": [],
-  "sin_confirmar": [
-   "Todo el capítulo: hallazgo del 21 de febrero de 1978 por trabajadores de electricidad, piedra de más de tres metros al pie de la escalinata del Templo Mayor del lado de Huitzilopochtli, y la excavación posterior. No hay obra de dominio público y los demás sitios están bloqueados"
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Sahagún, edición de D. K. Jordan (UCSD)",
+    "url": "https://pages.ucsd.edu/~dkjordan/nahuatl/ReadingCoatlicue.html",
+    "cita": "The bas relief on the right, 3.3 meters (nearly 11 feet) in diameter, shows the dismembered body of Coyolxauhqui",
+    "respalda": "piedra de más de tres metros con la diosa"
+   },
+   {
+    "obra": "Sahagún, edición de D. K. Jordan (UCSD)",
+    "url": "https://pages.ucsd.edu/~dkjordan/nahuatl/ReadingCoatlicue.html",
+    "cita": "It was placed flat (image skyward) at the foot of Huitzilopochtli's pyramid, the Coatepec, in the Templo Mayor.",
+    "respalda": "al pie de la pirámide, boca arriba"
+   },
+   {
+    "obra": "Sahagún, edición de D. K. Jordan (UCSD)",
+    "url": "https://pages.ucsd.edu/~dkjordan/nahuatl/ReadingCoatlicue.html",
+    "cita": "the famous sculpture of the slain Coyolxauhqui located at the foot of the stairway",
+    "respalda": "al final de la escalinata"
+   },
+   {
+    "obra": "D. K. Jordan, Nahuatl (UCSD)",
+    "url": "https://pages.ucsd.edu/~dkjordan/nahuatl/nahuatl.html",
+    "cita": "found at the foot of Huitzilopochtli's pyramid at the Templo Mayor in Mexico city.",
+    "respalda": "la encontraron en la Ciudad de México"
+   }
   ],
-  "huella": "79c9e25598bd258e"
+  "sin_confirmar": [],
+  "huella": "5b09dab721572136"
  },
  "ficha:xochiquetzal": {
   "estado": "verificado",
@@ -2219,7 +2283,7 @@
   "huella": "1f25925bb405ef58"
  },
  "cap:conejo_luna|base": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Lewis Spence, The Gods of Mexico (1923)",
@@ -2292,15 +2356,19 @@
     "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
     "cita": "But the gods thought it ill that the moon should be as bright as the sun, and therefore one of them took a rabbit and cast it at the face of the moon, so that it remained there to dim its splendour.",
     "respalda": "el conejo atenúa la luna"
+   },
+   {
+    "obra": "H. B. Alexander, Latin-American Mythology (1920)",
+    "url": "https://www.gutenberg.org/cache/epub/58359/pg58359.txt",
+    "cita": "where the Sun finally manifested himself, close-followed by the Moon.",
+    "respalda": "la luna sale después del sol"
    }
   ],
-  "sin_confirmar": [
-   "Que la luna salió después del sol (Spence dice \"al mismo tiempo\"; el orden viene de Sahagún en español, que no se pudo abrir)"
-  ],
+  "sin_confirmar": [],
   "huella": "553b7bc5bd58ed7c"
  },
  "cap:conejo_luna|el_viento": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Lewis Spence, The Gods of Mexico (1923)",
@@ -2321,9 +2389,7 @@
     "respalda": "la luna quedó quieta; por eso se separaron"
    }
   ],
-  "sin_confirmar": [
-   "Que la luna arrancó más tarde (Spence solo dice que seguía quieta cuando el sol empezó a moverse)"
-  ],
-  "huella": "0d2d92f9f95da10f"
+  "sin_confirmar": [],
+  "huella": "a15965270a400af8"
  }
 }

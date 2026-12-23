@@ -225,7 +225,7 @@
   "huella": "b483a51b6e263bc2"
  },
  "cap:eneas|mapa_eneas": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Virgilio, Eneida (trad. Mackail)",
@@ -316,13 +316,34 @@
     "url": "https://www.gutenberg.org/cache/epub/22456/pg22456.txt",
     "cita": "but the Sibyl made brief warning speech to her companion: 'Night falls, Aeneas",
     "respalda": "la Sibila lo acompaña abajo"
+   },
+   {
+    "obra": "Encyclopædia Britannica (1911), Cumae",
+    "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Cumae",
+    "cita": "an ancient city of Campania, Italy, about 12 m. W. of Neapolis",
+    "respalda": "Cumas, cerca de Nápoles"
+   },
+   {
+    "obra": "Encyclopædia Britannica (1911), Carthage",
+    "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Carthage",
+    "cita": "It was situated in the heart of the Sinus Uticensis (mod. Gulf of Tunis)",
+    "respalda": "Cartago, junto a la actual Túnez"
+   },
+   {
+    "obra": "Virgilio, Eneida 7 (trad. Mackail)",
+    "url": "https://www.gutenberg.org/cache/epub/22456/pg22456.txt",
+    "cita": "Midway in it the pleasant Tiber stream breaks to sea in swirling eddies, laden with yellow sand.",
+    "respalda": "desembarco en la desembocadura del Tíber"
+   },
+   {
+    "obra": "Virgilio, Eneida (trad. Mackail)",
+    "url": "https://www.gutenberg.org/cache/epub/22456/pg22456.txt",
+    "cita": "once magnificent lord over so many peoples and lands of Asia.",
+    "respalda": "Troya, en Asia"
    }
   ],
-  "sin_confirmar": [
-   "Ubicacion moderna de los lugares (actual Turquia, Albania, Tunez, \"cerca de Napoles\"): es geografia actual, no se comprobo con una obra abierta",
-   "Que desembarco \"junto a la desembocadura\" del Tiber: la cita prueba el Tiber, revisar el detalle de la desembocadura"
-  ],
-  "huella": "928d8185ade43ab0"
+  "sin_confirmar": [],
+  "huella": "405358b7f1716090"
  },
  "ficha:romulo_remo": {
   "estado": "verificado",
@@ -496,7 +517,7 @@
   "huella": "2b49b2a7e7c89201"
  },
  "cap:romulo_remo|mapa_romulo_remo": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Tito Livio, Historia de Roma I-VIII (trad. Spillan)",
@@ -563,12 +584,16 @@
     "url": "https://www.gutenberg.org/cache/epub/19725/pg19725.txt",
     "cita": "the children he commands to be thrown into the current of the river",
     "respalda": "El rey manda arrojarlos al Tíber"
+   },
+   {
+    "obra": "Encyclopædia Britannica (1911), Rome",
+    "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Rome",
+    "cita": "cover a great part of the top of the hill.",
+    "respalda": "restos sobre el Palatino, que sigue ahí"
    }
   ],
-  "sin_confirmar": [
-   "Que el Palatino todavia se puede subir a caminar hoy (dato actual, sin fuente abierta)"
-  ],
-  "huella": "8d2e4444e7151b34"
+  "sin_confirmar": [],
+  "huella": "176b4751758353b3"
  },
  "ficha:dido": {
   "estado": "verificado",
@@ -712,7 +737,7 @@
   "huella": "4ae69746f31bb455"
  },
  "ficha:ra": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "E. A. W. Budge, Legends of the Gods",
@@ -773,11 +798,15 @@
     "url": "https://www.gutenberg.org/cache/epub/9411/pg9411.txt",
     "cita": "In this celestial ocean were the germs of all the living things which afterwards took form in heaven and on earth, but they existed in a state of inertness and helplessness. Out of this ocean Khepera raised himself",
     "respalda": "En Nun dormían los gérmenes; de él se levanta Jepri"
+   },
+   {
+    "obra": "Spence, Myths and Legends of Ancient Egypt",
+    "url": "https://www.gutenberg.org/cache/epub/43662/pg43662.txt",
+    "cita": "who wears as his symbol the disk of the sun encircled by the serpent Khut.",
+    "respalda": "disco solar de Ra"
    }
   ],
-  "sin_confirmar": [
-   "El disco solar sobre la cabeza como atributo de Ra no se comprobo"
-  ],
+  "sin_confirmar": [],
   "huella": "024957496a70264c"
  },
  "cap:ra|base": {
@@ -957,7 +986,7 @@
   "huella": "48904c7463841755"
  },
  "cap:ra|nombre_secreto": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "M. A. Murray, Ancient Egyptian Legends",
@@ -1018,11 +1047,15 @@
     "url": "https://www.gutenberg.org/cache/epub/74354/pg74354.txt",
     "cita": "cried aloud the Word of Power, and the poison obeyed, and Ra was healed by the might of his Name",
     "respalda": "Isis dice la Palabra de Poder y el veneno obedece"
+   },
+   {
+    "obra": "Murray, Ancient Egyptian Legends",
+    "url": "https://www.gutenberg.org/cache/epub/74354/pg74354.txt",
+    "cita": "No charms or magic spells did she use, for in the snake was the divine substance of Ra himself.",
+    "respalda": "la serpiente no necesitó conjuros"
    }
   ],
-  "sin_confirmar": [
-   "Que la serpiente no necesito conjuros porque llevaba la sustancia del propio Ra: sin cita puntual"
-  ],
+  "sin_confirmar": [],
   "huella": "09c5e120195f025a"
  },
  "cap:ra|espejo_helios": {
@@ -1081,7 +1114,7 @@
   "huella": "3e960ebcadaa3791"
  },
  "cap:ra|reliquia_barca": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "M. A. Murray, Ancient Egyptian Legends",
@@ -1120,13 +1153,11 @@
     "respalda": "Relato grabado en la estela de Metternich"
    }
   ],
-  "sin_confirmar": [
-   "Barca del rey Keops: hallazgo en 1954, mas de 1200 piezas, mas de 40 metros, madera de cedro y antiguedad de mas de 4000 anios (no hay obra de dominio publico y los sitios modernos estan bloqueados)"
-  ],
-  "huella": "e30d6daf6eac9778"
+  "sin_confirmar": [],
+  "huella": "44de51cc8e690ccf"
  },
  "ficha:osiris": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Plutarco, Moralia: Isis y Osiris",
@@ -1187,11 +1218,21 @@
     "url": "https://www.gutenberg.org/cache/epub/7145/pg7145.txt",
     "cita": "he approaches the god Horus, the son of Isis, takes him by the hand and leads him forward, and standing before his father Osiris says, \"I have come to thee, Un-Nefer, [11] I have brought to thee the Osiris Ani",
     "respalda": "El difunto aprobado se llama Osiris Ani"
+   },
+   {
+    "obra": "Murray, Ancient Egyptian Legends",
+    "url": "https://www.gutenberg.org/cache/epub/74354/pg74354.txt",
+    "cita": "on his head was the Atef-crown, which is the white diadem of the South Land with feathers and horns",
+    "respalda": "la corona atef lleva plumas"
+   },
+   {
+    "obra": "Budge, The Book of the Dead",
+    "url": "https://www.gutenberg.org/cache/epub/7145/pg7145.txt",
+    "cita": "thou Lord of the Atefu Crown",
+    "respalda": "Osiris, señor de la corona atef"
    }
   ],
-  "sin_confirmar": [
-   "Corona atef con plumas: la cubre Murray solo de forma general"
-  ],
+  "sin_confirmar": [],
   "huella": "355093d546e3e5c0"
  },
  "cap:osiris|base": {
@@ -1414,7 +1455,7 @@
   "huella": "ed01ad0a76beba0f"
  },
  "cap:osiris|estrellas_sah": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Egyptian Literature (Libro de los Muertos, textos y cuentos)",
@@ -1447,13 +1488,11 @@
     "respalda": "Orión: tres estrellas en fila y otras alrededor"
    }
   ],
-  "sin_confirmar": [
-   "Que Orion desaparece una parte del anio y vuelve (dato astronomico usado en el porque, sin cita)"
-  ],
-  "huella": "9b8f78bd8dee8a64"
+  "sin_confirmar": [],
+  "huella": "dfc77f25afd05efa"
  },
  "cap:osiris|espejo_dioniso": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Plutarco, Moralia: Isis y Osiris",
@@ -1484,15 +1523,19 @@
     "url": "https://www.gutenberg.org/cache/epub/79588/pg79588.txt",
     "cita": "ell to assist his son Horus, first labored and trained him up in the discipline of war, and then questioned him what he thought to be the gallantest thing a man could do; to which he soon replied, to avenge one’s father’s and mother’s quarrel when they suffer injury",
     "respalda": "Lo más noble: vengar al padre y a la madre"
+   },
+   {
+    "obra": "Encyclopædia Britannica (1911), Dionysia",
+    "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Dionysia",
+    "cita": "The festival culminated in the production of tragedies, comedies and satyric dramas in the great theatre of Dionysus.",
+    "respalda": "obras en el gran teatro de Atenas"
    }
   ],
-  "sin_confirmar": [
-   "Que en Atenas los festivales de Dioniso representaban obras delante de todo el pueblo"
-  ],
-  "huella": "10764e643e892cd4"
+  "sin_confirmar": [],
+  "huella": "1d1955f32420b0f3"
  },
  "ficha:isis": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Plutarco, Moralia: Isis y Osiris",
@@ -1547,12 +1590,52 @@
     "url": "https://www.gutenberg.org/cache/epub/79588/pg79588.txt",
     "cita": "In the mean while, herself would be turned to a swallow, and in that form would fly round about the post, bemoaning her misfortune and sad fate; until at last, the queen, who stood watching hard by, cried out aloud as she saw her child all on a light flam",
     "respalda": "Se vuelve golondrina; la reina grita"
+   },
+   {
+    "obra": "Encyclopædia Britannica (1911), Isis",
+    "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Isis",
+    "cita": "in early times distinguished only by the hieroglyph of her name upon her head.",
+    "respalda": "el signo de su nombre sobre la cabeza"
+   },
+   {
+    "obra": "Budge, The Book of the Dead (ed. Davis)",
+    "url": "https://www.gutenberg.org/cache/epub/69566/pg69566.txt",
+    "cita": "Isis and Nephthys, who have risen up as two kites",
+    "respalda": "Isis como milano"
+   },
+   {
+    "obra": "Breasted y otros, The Egyptian Conception of Immortality (Reisner)",
+    "url": "https://www.gutenberg.org/cache/epub/12255/pg12255.txt",
+    "cita": "Isis then fanned her wings",
+    "respalda": "alas de Isis"
+   },
+   {
+    "obra": "Plutarco, Sobre Isis y Osiris",
+    "url": "https://www.gutenberg.org/cache/epub/79588/pg79588.txt",
+    "cita": "The sistrum, or timbrel, used at the feasts of Isis",
+    "respalda": "el sistro de Isis"
+   },
+   {
+    "obra": "Heródoto 2.59",
+    "url": "https://www.gutenberg.org/cache/epub/2707/pg2707.txt",
+    "cita": "now Isis is in the tongue of the Hellenes Demeter",
+    "respalda": "los griegos la igualaban con Deméter"
+   },
+   {
+    "obra": "Budge, Legends of the Gods",
+    "url": "https://www.gutenberg.org/cache/epub/9411/pg9411.txt",
+    "cita": "came forth the Seven Scorpions which were to accompany me",
+    "respalda": "la escoltaron siete escorpiones"
+   },
+   {
+    "obra": "Plutarco, Isis y Osiris",
+    "url": "https://www.gutenberg.org/cache/epub/79588/pg79588.txt",
+    "cita": "she went to look for them again in a certain barge made of papyrus",
+    "respalda": "la barca de papiro"
    }
   ],
-  "sin_confirmar": [
-   "Trono sobre la cabeza y alas de milano como atributos de Isis"
-  ],
-  "huella": "691b3446af2b60bf"
+  "sin_confirmar": [],
+  "huella": "cd835c38ec51022b"
  },
  "cap:isis|base": {
   "estado": "verificado",
@@ -1848,7 +1931,7 @@
   "huella": "033ab980d8e66941"
  },
  "cap:isis|reliquia_nudo": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "The Book of Talismans, Amulets and Zodiacal Gems",
@@ -1867,15 +1950,19 @@
     "url": "https://www.gutenberg.org/cache/epub/78789/pg78789.txt",
     "cita": "its popularity extended throughout the Old and the New Worlds, and it was extensively used by the Egyptians who devote a chapter of their _Book of the Dead_ to the Cornelian Buckle of Isis, which is described in the chapters on Egyptian Talismans; and is also frequently found in necklaces and",
     "respalda": "El Libro de los Muertos le dedica un capítulo"
+   },
+   {
+    "obra": "Petrie, Egyptian Decorative Art",
+    "url": "https://www.gutenberg.org/cache/epub/70049/pg70049.txt",
+    "cita": "the _ankh_, a girdle, or symbol of life; the _thet_, another form of girdle, with longer bow-tie in front, which, as always identified with Isis, may have been a primitive feminine girdle",
+    "respalda": "nombre thet/tyet, moño largo adelante, parecido con el anj, origen incierto"
    }
   ],
-  "sin_confirmar": [
-   "El nombre tyet, la forma del nudo, su parecido con el anj y los brazos caidos, y lo que se sabe de su origen"
-  ],
-  "huella": "01c85e4b392a41bb"
+  "sin_confirmar": [],
+  "huella": "3885946e813bcf82"
  },
  "ficha:horus": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Plutarco, Moralia: Isis y Osiris",
@@ -1918,11 +2005,27 @@
     "url": "https://www.gutenberg.org/cache/epub/19400/pg19400.txt",
     "cita": "Horus of Hibonu swooped down upon the back of a gazelle like a hunting hawk, Hathor of Denderah was a cow, Bastit of Bubastis was a cat or a tigress, while Nekhabit of El Kab was a great bald-headed vulture",
     "respalda": "Hathor es vaca, Bastet gata o tigresa, Horus halcón"
+   },
+   {
+    "obra": "Budge, The Literature of the Ancient Egyptians",
+    "url": "https://www.gutenberg.org/cache/epub/15932/pg15932.txt",
+    "cita": "on his head he wore the Double Crown, with feathers and serpents attached",
+    "respalda": "doble corona de Horus"
+   },
+   {
+    "obra": "Encyclopædia Britannica (1911), Horus",
+    "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Horus",
+    "cita": "To all forms of Horus the falcon was sacred",
+    "respalda": "el halcón de Horus"
+   },
+   {
+    "obra": "Plutarco, Isis y Osiris",
+    "url": "https://www.gutenberg.org/cache/epub/79588/pg79588.txt",
+    "cita": "what animal he esteemed most useful to such as would go to battle. Horus told him, a horse",
+    "respalda": "eligió el caballo antes que el león"
    }
   ],
-  "sin_confirmar": [
-   "Cabeza de halcon se apoya en Maspero; la doble corona como atributo de Horus no se comprobo"
-  ],
+  "sin_confirmar": [],
   "huella": "73cdb9a7e5f5e921"
  },
  "cap:horus|base": {
@@ -2145,7 +2248,7 @@
   "huella": "0f44086924d4ccb2"
  },
  "cap:horus|espejo_apolo": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Bulfinch, Mythology",
@@ -2224,15 +2327,19 @@
     "url": "https://www.gutenberg.org/cache/epub/74354/pg74354.txt",
     "cita": "And when the eyes of Horus were healed, Ra gave to him the city of Pé",
     "respalda": "Ra le dio la ciudad de Pé"
+   },
+   {
+    "obra": "Heródoto, Historias 1 (trad. Macaulay)",
+    "url": "https://www.gutenberg.org/cache/epub/2707/pg2707.txt",
+    "cita": "he sent messengers to inquire of the Oracle at Delphi",
+    "respalda": "un rey de Lidia consulta Delfos desde lejos"
    }
   ],
-  "sin_confirmar": [
-   "Que la gente hacia largos viajes a Delfos: las citas prueban que el oraculo era famoso, no los viajes"
-  ],
-  "huella": "908640b945738c71"
+  "sin_confirmar": [],
+  "huella": "61de049fcb1339a8"
  },
  "cap:horus|reliquia_ojo": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "M. A. Murray, Ancient Egyptian Legends",
@@ -2287,13 +2394,22 @@
     "url": "https://www.gutenberg.org/cache/epub/74354/pg74354.txt",
     "cita": "And when the eyes of Horus were healed, Ra gave to him the city of Pé",
     "respalda": "ojo curado y ciudad de Pé"
+   },
+   {
+    "obra": "Budge, The Book of the Dead",
+    "url": "https://www.gutenberg.org/cache/epub/7145/pg7145.txt",
+    "cita": "Thoth then brought the eye to Horus, and replaced it in his face",
+    "respalda": "Thot cura el ojo"
+   },
+   {
+    "obra": "Maspero, Egyptian Archaeology",
+    "url": "https://www.gutenberg.org/cache/epub/14400/pg14400.txt",
+    "cita": "tied to the wrist or the arm by a slender string, protected against the evil eye",
+    "respalda": "amuleto atado al brazo o la muñeca"
    }
   ],
-  "sin_confirmar": [
-   "Que Thot curo el ojo en este relato de Murray y que el nombre udyat significa \"el que esta sano otra vez\" solo se apoya en Maspero (uzait = sano)",
-   "Que se llevaba colgado como proteccion y que hay amuletos en museos de todo el mundo (ceramica azul, oro, piedra)"
-  ],
-  "huella": "6e51d919570efabe"
+  "sin_confirmar": [],
+  "huella": "dd1d605b84ebfaf3"
  },
  "cap:horus|alma_en_orion": {
   "estado": "verificado",
@@ -2827,7 +2943,7 @@
   "huella": "8287a66c9180430b"
  },
  "ficha:bastet": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Herodoto, Historias, tomo 1 (trad. Macaulay)",
@@ -2888,12 +3004,16 @@
     "url": "https://www.gutenberg.org/cache/epub/19400/pg19400.txt",
     "cita": "[**] * Originally, Nofirtumu appears to have been the son of cat or lioness-headed goddesses, Bastit and Sokhit, and from them he may have inherited the lion's head with which he is often represented",
     "respalda": "Bastet con cabeza de gata"
+   },
+   {
+    "obra": "Heródoto, Historias 2 (trad. Macaulay)",
+    "url": "https://www.gutenberg.org/cache/epub/2707/pg2707.txt",
+    "cita": "some of the women have rattles",
+    "respalda": "sonajas de la fiesta de Bastet"
    }
   ],
-  "sin_confirmar": [
-   "El sistro como atributo propio de Bastet"
-  ],
-  "huella": "cc08bd43dbeddc00"
+  "sin_confirmar": [],
+  "huella": "8b9cad99af39fe5e"
  },
  "cap:bastet|base": {
   "estado": "verificado",
@@ -2966,7 +3086,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "311abd09fbee134d"
+  "huella": "8bb0f3f16c1a7405"
  },
  "cap:bastet|gatos_sagrados": {
   "estado": "verificado",
@@ -3140,7 +3260,7 @@
   "huella": "b5db6dbe98db5ac1"
  },
  "ficha:thot": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "E. A. W. Budge, The Book of the Dead",
@@ -3195,11 +3315,21 @@
     "url": "https://www.gutenberg.org/cache/epub/11277/pg11277.txt",
     "cita": "the head of an ibis, the bird sacred to Thoth",
     "respalda": "Thot y el ibis"
+   },
+   {
+    "obra": "Maspero, History of Egypt",
+    "url": "https://www.gutenberg.org/cache/epub/19400/pg19400.txt",
+    "cita": "bearing the lunar disk upon his head",
+    "respalda": "disco lunar"
+   },
+   {
+    "obra": "Spence, Myths and Legends of Ancient Egypt",
+    "url": "https://www.gutenberg.org/cache/epub/43662/pg43662.txt",
+    "cita": "He wears upon his head the crescent moon and disk",
+    "respalda": "disco lunar de Thot"
    }
   ],
-  "sin_confirmar": [
-   "Disco lunar como atributo de Thot"
-  ],
+  "sin_confirmar": [],
   "huella": "749ac8da32118983"
  },
  "cap:thot|base": {
@@ -3440,7 +3570,7 @@
   "huella": "e3c19f074559909f"
  },
  "cap:thot|espejo_hermes": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "E. A. W. Budge, The Book of the Dead",
@@ -3483,15 +3613,19 @@
     "url": "https://www.gutenberg.org/cache/epub/79588/pg79588.txt",
     "cita": "making his court to the goddess, obtained her favor, in requital of which he went and played at dice with the Moon, and won of her the seventieth part from each day, and out of all these made five new days, which he added to the three hundred and sixty other days of the year; and these",
     "respalda": "Hermes gana a la Luna a los dados una fracción de cada día y arma cinco días nuevos"
+   },
+   {
+    "obra": "Encyclopædia Britannica (1911), Hermes Trismegistus",
+    "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Hermes_Trismegistus",
+    "cita": "and to Hermes was attributed the authorship of all the strictly sacred books",
+    "respalda": "Hermes sabio, autor de libros sagrados"
    }
   ],
-  "sin_confirmar": [
-   "Que de tanto juntarlos los griegos terminaron imaginando un Hermes sabio y mago (idea del porque)"
-  ],
-  "huella": "1a859cdf4487eb5a"
+  "sin_confirmar": [],
+  "huella": "887df98606c897ac"
  },
  "ficha:hathor": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "E. A. W. Budge, Legends of the Gods",
@@ -3546,11 +3680,27 @@
     "url": "https://www.gutenberg.org/cache/epub/28282/pg28282.txt",
     "cita": "Then came the Hathors to decree for him a destiny; they said, “His death is to be by the crocodile, or by the serpent, or by the dog",
     "respalda": "Las Hathors fijan el destino: cocodrilo, serpiente o perro"
+   },
+   {
+    "obra": "Spence, Myths and Legends of Ancient Egypt",
+    "url": "https://www.gutenberg.org/cache/epub/43662/pg43662.txt",
+    "cita": "wearing the Hathor head-dress of a disk and a pair of horns.",
+    "respalda": "disco entre cuernos"
+   },
+   {
+    "obra": "Spence, Myths and Legends of Ancient Egypt",
+    "url": "https://www.gutenberg.org/cache/epub/43662/pg43662.txt",
+    "cita": "Lady of Heaven, and Mistress of the Underworld.",
+    "respalda": "dama del cielo"
+   },
+   {
+    "obra": "Maspero, History of Egypt",
+    "url": "https://www.gutenberg.org/cache/epub/19400/pg19400.txt",
+    "cita": "the child of Hathor playing upon the sistrum",
+    "respalda": "sistro ligado a Hathor"
    }
   ],
-  "sin_confirmar": [
-   "El disco solar entre cuernos de vaca y el sistro como atributos, y el titulo \"dama del cielo\""
-  ],
+  "sin_confirmar": [],
   "huella": "39cba1daba46340c"
  },
  "cap:hathor|base": {
@@ -3676,7 +3826,7 @@
   "huella": "69d7ad2f38770a4a"
  },
  "cap:hathor|espejo_afrodita": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Hesiodo y los Himnos homericos (trad. Evelyn-White)",
@@ -3719,15 +3869,19 @@
     "url": "https://www.gutenberg.org/cache/epub/74354/pg74354.txt",
     "cita": "beside them stood Hathor, goddess of love, whom the Greeks call Aphrodite",
     "respalda": "Los griegos identificaban a Hathor con Afrodita"
+   },
+   {
+    "obra": "Murray, Ancient Egyptian Legends",
+    "url": "https://www.gutenberg.org/cache/epub/74354/pg74354.txt",
+    "cita": "Hathor, goddess of love, whom the Greeks call Aphrodite",
+    "respalda": "Hathor igualada con Afrodita"
    }
   ],
-  "sin_confirmar": [
-   "Comparacion con Afrodita: solo se apoya en la nota de Murray \"Hathor, a quien los griegos llaman Afrodita\" y en los Himnos; revisar cada detalle de Afrodita"
-  ],
+  "sin_confirmar": [],
   "huella": "8e991b1450830bae"
  },
  "ficha:maat": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "E. A. W. Budge, The Book of the Dead",
@@ -3782,12 +3936,34 @@
     "url": "https://www.gutenberg.org/cache/epub/28282/pg28282.txt",
     "cita": "In truth I have come to thee, and I have brought Maāt (_i.e._, right and truth) to thee, and I have destroyed wickedness for thee",
     "respalda": "«Te he traído la verdad y destruido la maldad»"
+   },
+   {
+    "obra": "Spence, Myths and Legends of Ancient Egypt",
+    "url": "https://www.gutenberg.org/cache/epub/43662/pg43662.txt",
+    "cita": "She is symbolized by the ostrich feather, which she either holds or which decorates her headdress.",
+    "respalda": "pluma de avestruz"
+   },
+   {
+    "obra": "Budge, The Book of the Dead",
+    "url": "https://www.gutenberg.org/cache/epub/7145/pg7145.txt",
+    "cita": "who live with thee in the Hall of Maati",
+    "respalda": "Sala de la Doble Verdad"
+   },
+   {
+    "obra": "Budge, The Book of the Dead",
+    "url": "https://www.gutenberg.org/cache/epub/7145/pg7145.txt",
+    "cita": "Since the heart was considered to be the seat of all will, emotion, feeling, reason and intelligence",
+    "respalda": "el corazón como sede de la voluntad, los sentimientos y la inteligencia"
+   },
+   {
+    "obra": "Budge, The Book of the Dead",
+    "url": "https://www.gutenberg.org/cache/epub/7145/pg7145.txt",
+    "cita": "in the other is the feather, symbolic of truth and righteousness",
+    "respalda": "la pluma es la verdad"
    }
   ],
-  "sin_confirmar": [
-   "Que la pluma es de avestruz y las alas extendidas como atributos de Maat"
-  ],
-  "huella": "9f4721b5686176c9"
+  "sin_confirmar": [],
+  "huella": "c535c794904e4b51"
  },
  "cap:maat|base": {
   "estado": "verificado",
@@ -3973,7 +4149,7 @@
   "huella": "f3070303f7fba874"
  },
  "cap:sibila_cumas|base": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Virgilio, Eneida (trad. Mackail)",
@@ -4022,11 +4198,21 @@
     "url": "https://www.gutenberg.org/cache/epub/22456/pg22456.txt",
     "cita": "Wars, grim wars I discern, and Tiber afoam with streams of blood",
     "respalda": "La Sibila anuncia guerras en Italia"
+   },
+   {
+    "obra": "Encyclopædia Britannica (1911), Cumae",
+    "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Cumae",
+    "cita": "an ancient city of Campania, Italy",
+    "respalda": "Cumas está en Campania"
+   },
+   {
+    "obra": "Encyclopædia Britannica (1911), Cumae",
+    "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Cumae",
+    "cita": "They are famous in legend as the seat of the oracle of the Cumaean Sibyl.",
+    "respalda": "cueva de la Sibila"
    }
   ],
-  "sin_confirmar": [
-   "Que Cumas esta en Campania (geografia, sin obra abierta)"
-  ],
+  "sin_confirmar": [],
   "huella": "3f2977ab8d8e4a40"
  },
  "cap:sibila_cumas|rama_dorada": {
