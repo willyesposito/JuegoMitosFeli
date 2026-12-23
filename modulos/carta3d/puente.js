@@ -246,7 +246,7 @@ export async function abrirMar(lienzo) {
     lista(id) { const o = E.piedra(id, [[0, 0]]); o.x = 0; o.z = 1 - E.desde; o.y = .5; o.g.position.set(0, 1.2, o.z); E.lista = o; },
     apunta(arco, pull) {
       if (!E.mira) { const g = bola(.075, 1), m = new T.ShaderMaterial({ transparent: true, depthTest: false, depthWrite: false, vertexShader: 'void main(){gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}', fragmentShader: 'void main(){gl_FragColor=vec4(2.2,1.5,.6,1.);}' }); E.mira = Array.from({ length: 12 }, () => { const q = malla(g, m); q.renderOrder = 30; E.esc.add(q); return q; }); }
-      E.mira.forEach((q, i) => { q.visible = !!arco; if (arco) q.position.set(arco[i].x - 1, .5 + arco[i].alto, -(arco[i].y + E.desde)); }); if (E.lista) { E.lista.x = pull ? pull.dx * .3 : 0; E.lista.z = 1 - E.desde + (pull ? pull.dy * .22 : 0); }
+      E.mira.forEach((q, i) => { q.visible = !!arco; if (arco) q.position.set(arco[i].x - 1, arco[i].base + arco[i].alto, -(arco[i].y + E.desde)); q.scale.setScalar(i === 11 ? 2.2 : 1); }); if (E.lista) { E.lista.x = pull ? pull.dx * .3 : 0; E.lista.z = 1 - E.desde + (pull ? pull.dy * .22 : 0); }
     },
     lanza(id, x, y, entra) { const o = E.piedra(id, [[0, 0]]), a = [o.g.position.x, o.g.position.z], b = [x - 1, -(y + E.desde)]; E.lista = null; return new Promise(ok => { const fin = () => { if (entra) return suelta(id, [[0, 0]], x, y, .3).then(ok); E.chapuzon(b[0], b[1], .7); E.s.temblor = .5; quita(id); ok(); }; if (M.reducido) return fin(); E.tiro = { t: v.t, d: .55 + Math.hypot(b[0] - a[0], b[1] - a[1]) * .07, o, a, b, f: fin }; }); },
     // día 4: los huecos que la ardilla ya llenó, en orden
