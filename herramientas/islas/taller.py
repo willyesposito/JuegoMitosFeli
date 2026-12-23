@@ -78,6 +78,17 @@ def material(clase, c):
         g = N.ruido(3.2, 7, .5); m = N.ruido(15, 6, .4); f = N.ruido(70, 4); hil = N.ruido(1, 5, .3, vec=N.n('Mapping', {0: N.pos(), 3: (1.2, 1.2, 9)}).outputs[0]); gasta = N.rampa(N.ruido(2.4, 6, .4), .38, .60)
         col = N.mezcla(N.rampa(g, .30, .70), tuple(x * .66 for x in c), tuple(min(1, x * 1.22) for x in c)); col = N.mezcla(N.rampa(hil, .5, .72, 0, .45), col, tuple(x * .6 for x in c)); pint = N.mezcla(N.rampa(N.ruido(1.7, 2), .45, .55), (.10, .26, .42), (.50, .14, .07))
         col = N.mezcla(N.mat('MULTIPLY', s_, .85), col, N.mezcla(gasta, tuple(x * .22 for x in c), pint)); col = N.mezcla(N.rampa(N.ao(.05), .85, .35, 0, .7), col, tuple(x * .2 for x in c)); N.cierra(col, N.mat('SUBTRACT', N.mat('ADD', N.mat('MULTIPLY', m, .7), N.mat('MULTIPLY', f, .3)), N.mat('MULTIPLY', s_, 1.6)), .7, .011)
+    elif clase == 'tallada':                       # piedra volcánica con dibujos tallados y restos de turquesa (tallas.png: rojo, lo hundido; verde, lo pintado)
+        im = N.n('TexImage', {'Vector': N.n('CombineXYZ', {0: N.n('Attribute', attribute_name='u').outputs['Fac'], 1: N.n('Attribute', attribute_name='v').outputs['Fac']}).outputs[0]}); im.image = bpy.data.images.load(f'{AQUI}/tallas.png', check_existing=True); im.image.colorspace_settings.name = 'Non-Color'; q = N.n('SeparateColor', {0: im.outputs[0]}).outputs
+        g = N.ruido(2.2, 7, .5); m = N.ruido(9, 6, .4); f = N.ruido(46, 4); poro = N.rampa(N.ruido(30, 3), .37, .28); gr = N.n('TexVoronoi', {'Scale': 2.1, 'Vector': N.n('VectorMath', {0: N.pos(), 1: N.n('VectorMath', {0: N.n('TexNoise', {'Scale': 3.1, 'Detail': 6, 'Vector': N.pos()}).outputs[1], 1: (.5, .5, .5)}, operation='MULTIPLY').outputs[0]}).outputs[0]}, feature='DISTANCE_TO_EDGE').outputs[0]
+        grieta = N.mat('MULTIPLY', N.rampa(gr, .016, .0), N.rampa(N.ruido(1.3, 3), .50, .62)); hondo = N.rampa(q[0], .2, .7); gasta = N.rampa(N.ruido(5, 6, .5), .34, .56)
+        col = N.mezcla(N.rampa(g, .30, .70), tuple(x * .62 for x in c), tuple(min(1, x * 1.25) for x in c)); col = N.mezcla(N.rampa(m, .54, .72, 0, .5), col, (c[0] * 1.35, c[1] * 1.15, c[2] * .85))
+        col = N.mezcla(N.mat('MULTIPLY', hondo, .72), col, tuple(x * .22 for x in c)); col = N.mezcla(N.mat('MULTIPLY', N.rampa(q[1], .3, .6), N.mat('ADD', .25, N.mat('MULTIPLY', gasta, .75))), col, (.05, .50, .47))
+        col = N.mezcla(N.mat('MULTIPLY', grieta, .85), col, tuple(x * .10 for x in c)); col = N.mezcla(N.rampa(N.ao(.07), .85, .3, 0, .8), col, tuple(x * .16 for x in c))
+        N.cierra(col, N.mat('SUBTRACT', N.mat('ADD', N.mat('MULTIPLY', m, .9), N.mat('MULTIPLY', f, .35)), N.mat('ADD', N.mat('ADD', N.mat('MULTIPLY', hondo, 1.5), N.mat('MULTIPLY', grieta, 1.6)), N.mat('MULTIPLY', poro, .5))), .75, .016)
+    elif clase == 'arena':                         # arena con las ondas que le deja el viento
+        g = N.ruido(1.4, 5, .5); d = N.n('VectorMath', {0: N.pos(), 1: N.n('VectorMath', {0: N.n('TexNoise', {'Scale': .9, 'Detail': 4, 'Vector': N.pos()}).outputs[1], 1: (.9, .9, .9)}, operation='MULTIPLY').outputs[0]}).outputs[0]; o_ = N.n('TexWave', {'Scale': 2.6, 'Distortion': 1.6, 'Detail': 2, 'Vector': d}, bands_direction='Y').outputs['Fac']; f = N.ruido(60, 3)
+        col = N.mezcla(N.rampa(g, .30, .70), tuple(x * .86 for x in c), tuple(min(1, x * 1.08) for x in c)); col = N.mezcla(N.mat('MULTIPLY', N.mat('SUBTRACT', 1, o_), .22), col, tuple(x * .55 for x in c)); col = N.mezcla(N.rampa(f, .60, .72, 0, .35), col, tuple(x * .5 for x in c)); N.cierra(N.mezcla(N.rampa(N.ao(.10), .85, .35, 0, .6), col, tuple(x * .35 for x in c)), N.mat('ADD', o_, N.mat('MULTIPLY', f, .25)), .55, .012)
     elif clase == 'barro':
         g = N.ruido(5, 6, .4); N.cierra(N.mezcla(N.rampa(N.ao(.08), .85, .35, 0, .6), N.mezcla(N.rampa(g, .32, .70), tuple(x * .72 for x in c), tuple(x * 1.25 for x in c)), tuple(x * .25 for x in c)), N.ruido(40, 4), .25, .006)
     elif clase == 'negro':                         # madera pintada de negro, lustrada
@@ -259,6 +270,12 @@ def despliega(no, ve, lv, vco, TAM, peso, vista=None, guia=None):
         print('util', ar.sum() / TAM ** 2, 'cajas', cajas / TAM ** 2, 'con margen', (np.maximum(1.5, t * lo * fina) + mg).prod(1).sum() / TAM ** 2);print('puntos', len(np.unique(F)), 'caras', len(F)); sys.exit()
     s = np.maximum(1.5, t * lo * fina) / np.maximum(t, 1e-6); out = np.full((len(no), 3, 2), -5.); out[q] = ((p - mi[ch][:, None]) * s[ch][:, None] + L[ch][:, None] + mg / 2) / TAM; return out
 
+def saca_motas(a):                               # los puntos sueltos que deja el cálculo toman el valor del medio de sus vecinos
+    for c in range(3):
+        for y in range(0, len(a), 512):
+            y0 = max(0, y - 1); q = a[y0:y + 513, :, c]; p = np.pad(q, 1, mode='edge'); me = np.median(np.stack([p[i:i + q.shape[0], j:j + q.shape[1]] for i in range(3) for j in range(3)]), axis=0); w = np.abs(q - me) > me * .22 + .01; r = np.where(w, me, q); a[y:y + 512, :, c] = r[y - y0:y - y0 + 512]
+    return a
+
 # Calcula todo y lo deja en <id>.bin y <id>.png. `luces(noche, propia)` prende cada juego de luces.
 # Desde dónde se mira: `dirs` (de lejos, siempre las mismas direcciones) o `ojos` (de adentro: puntos donde puede estar la cámara; lo de lejos recibe menos detalle)
 def hornear(luces, dirs=None, ojos=None, campo=None, E=3.2, pulido=False):
@@ -270,6 +287,7 @@ def hornear(luces, dirs=None, ojos=None, campo=None, E=3.2, pulido=False):
     for o in OBJ:
         me = o.data; N = INFO[me.materials[0].name]; me.attributes.new('cl', 'FLOAT', 'FACE').data.foreach_set('value', [float(CL.get(N[1], 0))] * len(me.polygons)); col = me.attributes.new('cc', 'FLOAT_COLOR', 'FACE'); c = list(N[2]); e = o.get('e', 0)
         col.data.foreach_set('color', (c + [e]) * len(me.polygons))
+    for o in OBJ: o.data.attributes.new('peso', 'FLOAT', 'FACE').data.foreach_set('value', [float(o.get('peso', 1))] * len(o.data.polygons))      # cuánto detalle merece
     bpy.ops.object.select_all(action='DESELECT')
     for o in OBJ: o.select_set(True)
     bpy.context.view_layer.objects.active = OBJ[0]; luces(1, 0); bpy.ops.object.join(); O = OBJ[0]; OBJ[:] = [O]; me = O.data
@@ -298,7 +316,7 @@ def hornear(luces, dirs=None, ojos=None, campo=None, E=3.2, pulido=False):
         guia = no.copy() if guia is None else guia; cm = np.empty(len(no), np.float32); me.attributes['cl'].data.foreach_get('value', cm); fr = (cm > 0) & (no[:, 1] < -.12); guia[fr] = (0, -1, 0)
     pv = np.zeros(len(me.vertices), bool); pv[lv[ve].ravel()] = True; ve = ve | (pv[lv].any(1) & (mira > .05))   # y las vecinas, para que no queden agujeros
     print(ID, 'visibles', int(ve.sum()), 'de', len(ve), round(time.time() - t0), 's', flush=True)
-    me.uv_layers.new(name='uv'); me.uv_layers.active = me.uv_layers['uv']; hj = np.array([m['clase'] == 'hoja' for m in me.materials]); mi_ = np.empty(len(me.polygons), np.int32); me.polygons.foreach_get('material_index', mi_); uv = despliega(no, ve, lv, vco, TAM, np.where(hj[mi_], .55, 1), None if ojos is None else (DI, di), guia); me.uv_layers['uv'].data.foreach_set('uv', uv.astype(np.float32).ravel()); print(ID, 'desplegada', round(time.time() - t0), 's', flush=True)
+    me.uv_layers.new(name='uv'); me.uv_layers.active = me.uv_layers['uv']; pe = np.empty(len(me.polygons), np.float32); me.attributes['peso'].data.foreach_get('value', pe); hj = np.array([m['clase'] == 'hoja' for m in me.materials]); mi_ = np.empty(len(me.polygons), np.int32); me.polygons.foreach_get('material_index', mi_); uv = despliega(no, ve, lv, vco, TAM, np.where(hj[mi_], .55, 1) * pe, None if ojos is None else (DI, di), guia); me.uv_layers['uv'].data.foreach_set('uv', uv.astype(np.float32).ravel()); print(ID, 'desplegada', round(time.time() - t0), 's', flush=True)
     cl = np.empty(len(me.polygons), np.float32); me.attributes['cl'].data.foreach_get('value', cl)
     if not os.environ.get('MALLA'):                # MALLA=1: vuelve a sacar solo la malla
         IM = {k: bpy.data.images.new(f'b{k}', TAM // k, TAM // k, float_buffer=True, alpha=False) for k in (1, 2)}; NI = []
@@ -314,14 +332,14 @@ def hornear(luces, dirs=None, ojos=None, campo=None, E=3.2, pulido=False):
             e = N.bsdf.inputs['Color']
             for l in list(e.links): N.t.links.remove(l)
             me_ = {'isla': (.16, .17, .16)}.get(cla, tuple(min(1, x * .85) for x in c)); e.default_value = (*me_, 1)
-        A = CO * hornea('DIFFUSE', SPP, {'DIRECT', 'INDIRECT'}); print(ID, 'noche', round(time.time() - t0), 's', flush=True)
+        A = CO * saca_motas(hornea('DIFFUSE', SPP, {'DIRECT', 'INDIRECT'})); print(ID, 'noche', round(time.time() - t0), 's', flush=True)
         me2 = 2 if TAM > 2048 else 1
         def luces2():                                  # ya unida, la luz propia se enciende por material
             luces(0, 1)
             for m in me.materials:
                 N = INFO.get(m.name)
                 if N and N[1] == 'luz': N[0].em.inputs['Strength'].default_value = max(N[2]) * 2.2
-        luces2(); P = CO * hornea('DIFFUSE', SPP * me2, {'DIRECT', 'INDIRECT'}, me2); print(ID, 'propia', round(time.time() - t0), 's', flush=True)
+        luces2(); P = CO * saca_motas(hornea('DIFFUSE', SPP * me2, {'DIRECT', 'INDIRECT'}, me2)); print(ID, 'propia', round(time.time() - t0), 's', flush=True)
         if pulido:                                     # lo que se refleja en lo pulido, visto desde donde está la cámara
             S.render.bake.view_from = 'ACTIVE_CAMERA'; Q = {'DIRECT', 'INDIRECT', 'COLOR'}
             P = P + hornea('GLOSSY', SPP * 4, Q, 2).clip(0, .35); luces(1, 0); A = A + hornea('GLOSSY', SPP * 2, Q, 2).clip(0, .35); print(ID, 'reflejos', round(time.time() - t0), 's', flush=True)

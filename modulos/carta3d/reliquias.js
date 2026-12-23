@@ -6,7 +6,8 @@ import { T, G, RUIDO } from './motor.js';
 import { Base, vivir, gsap } from './base.js';
 import { AMBIENTE } from './carta.js';
 import { Particulas, Humo, Haces, Anillo, Fondo } from './efectos.js';
-import { caja, cil, toro, bola, pieza, mueve, junta, columna, materialPiedra, malla, resplandor, rayo } from './formas.js';
+import { caja, cil, toro, bola, pieza, mueve, junta, columna, materialPiedra, malla, resplandor, rayo, fuego } from './formas.js';
+import { Relevo, quita, mallaLugar } from './islas-listas.js';
 import { RELIQUIAS, formaDe } from './reliquias-formas.js';
 
 const TAU = Math.PI * 2, ORO = [1, .70, .30], MARMOL = [.62, .58, .64], RADIO = 1.32, RADIO_VOL = 1.45, N = 80, ALTO = 2.75, VISTA = 70 /* desde acá la piedra ya se ve caída */, veces = (n, f) => Array.from({ length: n }, (_, i) => f(i, n)).flat();
@@ -113,7 +114,10 @@ class Tesoro extends Base {
   constructor(M) {
     super(M); M.cam.fov = 40; const { esc, s } = this; Object.assign(s, { vin: .50, brillo: .62, croma: .0010 }); this.luzD = [-.3, .7, .6]; this.luzC = [1, .9, .7]; this.flashC = [1, .95, .85]; this.co = [1.4, 1.0, .6]; this.coM = [...this.co];
     this.fondo = new Fondo(F_FONDO, { uK: { value: 0 }, uCo: { value: new T.Vector3 }, uLuzR: { value: 0 } }); Object.assign(this.fondo.material, { transparent: false, depthTest: true }); this.fondo.renderOrder = 1; esc.add(this.fondo);
-    this.uS = { uLp: { value: new T.Vector3(0, ALTO - .1, .5) }, uLc: { value: new T.Vector3(1, 1, 1) }, uK: { value: 1 }, uEsc: { value: 1 }, uFx: { value: 0 }, uLuna: { value: .55 } }; esc.add(malla(junta([...pedestal(), ...tesoro()]), materialPiedra(this.uS)));
+    this.uS = { uLp: { value: new T.Vector3(0, ALTO - .1, .5) }, uLc: { value: new T.Vector3(1, 1, 1) }, uK: { value: 1 }, uEsc: { value: 1 }, uFx: { value: 0 }, uLuna: { value: .55 } }; const simple = malla(junta([...pedestal(), ...tesoro()]), materialPiedra(this.uS)); esc.add(simple); this.uTinte = { value: new T.Vector3(1, 1, 1) }; this.lamparas = [];
+    // la cámara preparada en el taller: la luz de la reliquia viene blanca y acá toma el color de cada una; los pebeteros están siempre prendidos
+    this.relevo = new Relevo('camara', l => { quita(simple); esc.add(mallaLugar(l, { uK: this.uS.uK, uFx: this.uS.uFx, uTinte: this.uTinte }, { max: 14, noche: 1 }));
+      for (const x of [-1, 1]) for (const [X, z] of [[3.95, -3.9], [7.0, -4.2], [11.4, -4.2]]) { const f = fuego([2.6, .95, .28], .46, .85), h = resplandor([2.0, .95, .40], 2.6); f.position.set(x * X, 1.74, z); h.position.set(x * X, 2.05, z); esc.add(h, f); this.lamparas.push({ f, h, s: x * X }); } });
     // la mascarilla de lo ya limpio: un mapa chico, visto de frente
     this.datos = new Uint8Array(N * N); this.li = new T.DataTexture(this.datos, N, N, T.RedFormat); this.li.minFilter = this.li.magFilter = T.LinearFilter; this.li.needsUpdate = true;
     this.uR = { uT: G.uT, uN: G.uN, uLuz: G.uLuz, uLuzDir: G.uLuzDir, uLuzK: G.uLuzK, tLi: { value: this.li }, uCo: { value: new T.Vector3 }, uVer: { value: new T.Vector3 }, uPiedra: { value: 0 }, uToda: { value: 0 }, uVelo: { value: 1 }, uFx: { value: 0 }, uBri: { value: 0 }, uEspejo: { value: 0 }, uPulido: { value: 0 }, tVol: { value: VACIO } };
@@ -164,7 +168,7 @@ class Tesoro extends Base {
       .fromTo(v, { luz: 0 }, { luz: 1, duration: .3 }, p - .08).to(v, { luz: .35, duration: 1.6 }, p + .5).fromTo(v, { giro: 0 }, { giro: TAU, duration: 1.9, ease: 'power2.inOut' }, p - .1).fromTo(v, { sube: 0 }, { sube: .16, duration: .6, ease: 'back.out(2)' }, p).to(v, { sube: 0, duration: .8, ease: 'sine.inOut' }, p + .9); this.p0 = p; this.final = p + 2.0; this.va = t;
   }
   cada(t) {
-    const { M, s, v, g } = this, c = M.cam, q = M.reducido ? 0 : 1, dt = Math.min(.05, Math.max(0, t - (this.tA ?? t))), va = x => q ? 1 - Math.exp(-dt * x) : 1; this.tA = t; this.k += (1 - this.k) * va(2.6); this.entra += (1 - this.entra) * va(4.2); this.co.forEach((x, i) => { this.co[i] += (this.coM[i] - x) * va(3.5); });
+    const { M, s, v, g } = this, c = M.cam, q = M.reducido ? 0 : 1, dt = Math.min(.05, Math.max(0, t - (this.tA ?? t))), va = x => q ? 1 - Math.exp(-dt * x) : 1; this.tA = t; const kS = this.relevo.paso(dt, this.k); if (!this.relevo.espera) this.k += (1 - this.k) * va(2.6); this.entra += (1 - this.entra) * va(4.2); this.co.forEach((x, i) => { this.co[i] += (this.coM[i] - x) * va(3.5); });
     this.velo += ((this.estado === 'velada' ? 1 : 0) - this.velo) * va(4); const L = this.luz += (({ velada: 0, piedra: .28, entera: .75 })[this.estado] + v.luz * .9 - this.luz) * va(6);
     // la cámara se acomoda para que la reliquia llene el hueco que deja la pantalla
     const [cx, cy, alto, ancho] = this.zona(), Z = this.z ??= [cx, cy, alto, ancho]; [cx, cy, alto, ancho].forEach((b, i) => { Z[i] += (b - Z[i]) * va(5); }); const f = M.h / 2 / Math.tan(c.fov * Math.PI / 360), D = f * 2.75 / Math.max(120, Math.min(Z[2] * .94, Z[3] * .96)), j = s.temblor * s.temblor * .10;
@@ -175,7 +179,7 @@ class Tesoro extends Base {
     if (this.sola) this.sola(dt);
     const U = this.uR; U.uCo.value.set(...this.co); U.uVer.value.set(this.estado === 'entera' ? 1 : 0, 0, 0); U.uVelo.value = this.velo; U.uPiedra.value = this.estado === 'piedra' ? 1 : 0; U.uToda.value = v.toda; U.uBri.value = v.bri; U.uFx.value = this.k * this.entra;
     const p = t - this.va - (this.p0 ?? 0); this.chispas.u.uT.value = this.va < 1e8 && p > 0 ? p : -9; this.chispas.u.uC0.value.set(...this.co.map(x => x * 1.6 + .5)); this.anillo.pone(this.va < 1e8 && p > 0 ? v.an : 1); this.anillo.u.uC.value.set(...this.co.map(x => x * 1.4)); this.foco = [0, ALTO, 0];
-    const F = this.fondo.u; F.uK.value = this.k; F.uCo.value.set(...this.co).multiplyScalar(.62); F.uLuzR.value = L; this.fondo.prepara(M); this.uS.uFx.value = this.k * 1.1; this.uS.uK.value = .55 + L * .9; this.uS.uLc.value.set(...this.co.map(x => x * .7 + .5));
+    const F = this.fondo.u; F.uK.value = this.k; F.uCo.value.set(...this.co).multiplyScalar(.62); F.uLuzR.value = L; this.fondo.prepara(M); this.uS.uFx.value = this.k * kS * 1.1; this.uTinte.value.set(...this.co).multiplyScalar(.8).addScalar(.25); for (const { f, h, s: o } of this.lamparas) { const l = q ? 1 + .08 * Math.sin(t * 8.3 + o * 2) + .05 * Math.sin(t * 13.1 + o) : 1; f.material.uniforms.uK.value = .60 * l * this.k * kS; h.material.uniforms.uK.value = .26 * l * this.k * kS; } this.uS.uK.value = .55 + L * .9; this.uS.uLc.value.set(...this.co.map(x => x * .7 + .5));
     this.haces.position.set(0, ALTO, -1.2); this.haces.u.uC.value.set(...this.co); this.haces.u.uK.value = (.05 + L * .34) * this.k; this.brillo.position.set(0, ALTO, -.9); this.brillo.material.uniforms.uC.value.set(...this.co); this.brillo.material.uniforms.uK.value = (.10 + L * .30) * this.k; this.col.position.set(0, 1.3, -.8); this.col.material.uniforms.uC.value.set(...this.co); this.col.material.uniforms.uK.value = (.03 + L * .16 + v.luz * .25) * this.k;
     this.humo.u.uFocoC.value.set(...this.co).multiplyScalar(.12 + L * .25); this.humo.u.uK.value = .22 * this.k; G.uLuzK.value = .35 + L * .3;
   }
