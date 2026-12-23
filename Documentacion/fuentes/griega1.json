@@ -19,9 +19,21 @@
     "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
     "cita": "a monster, half-man, half-bull, whose lair was in the wonderful labyrinth, constructed by Daedalus for the Cretan king.",
     "respalda": "Minotauro mitad hombre mitad toro, en el laberinto de Dédalo"
+   },
+   {
+    "obra": "E. M. Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "at her command he rolled away the stone, and took possession of the sword and sandals which had lain there for sixteen years",
+    "respalda": "corre la piedra y toma la espada y las sandalias (pista)"
+   },
+   {
+    "obra": "E. M. Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "after depositing his sword and sandals under a huge rock",
+    "respalda": "la piedra era enorme y las cosas eran de su padre, Egeo (pista)"
    }
   ],
-  "huella": "348ed2c5a4d818ce"
+  "huella": "c3c199b2e2d8b799"
  },
  "cap:teseo|base": {
   "estado": "verificado",
@@ -1417,10 +1429,16 @@
     "url": "https://www.theoi.com/Text/ApollodorusE.html",
     "cita": "When the war had already lasted ten years",
     "respalda": "la guerra duró diez: quedan diez de regreso"
+   },
+   {
+    "obra": "Homero, Odisea (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/1727/pg1727.txt",
+    "cita": "that ingenious hero who travelled far and wide after he had sacked the famous town of Troy. Many cities did he visit",
+    "respalda": "ingenioso; recorrió muchas ciudades después de la guerra (pista 1)"
    }
   ],
   "sin_confirmar": [],
-  "huella": "01a797d080ea4ec6"
+  "huella": "a7f0166667f1d763"
  },
  "cap:odiseo|base": {
   "estado": "verificado",
@@ -2253,9 +2271,21 @@
     "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
     "cita": "stood with averted face before the sleepers, and caught on his bright metal shield their triple image.",
     "respalda": "no la mira: usa el reflejo"
+   },
+   {
+    "obra": "E. M. Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "Acrisius commanded the mother and child to be placed in a chest and thrown into the sea",
+    "respalda": "de muy chico, en un cofre al mar con su madre (pista)"
+   },
+   {
+    "obra": "E. M. Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "caused the chest to float safely to the island of Seriphus",
+    "respalda": "llegan a salvo a una isla (pista)"
    }
   ],
-  "huella": "a1320bf1896f810a"
+  "huella": "0ff73a7f04485a04"
  },
  "cap:perseo|base": {
   "estado": "verificado",
