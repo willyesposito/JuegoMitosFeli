@@ -29,6 +29,7 @@ ANCHO, ALTO = 768, 1024
 # Partes que el recorte automático deja afuera y se recuperan por profundidad:
 # (x0, x1, y0, y1, profundidad mínima), en fracciones de la imagen.
 ZONAS = {
+    "belerofonte": [(0.56, 0.78, 0.14, 0.40, 0.30), (0.27, 0.56, 0.10, 0.36, 0.38), (0.37, 0.56, 0.62, 0.80, 0.18)],
     "apolo": (0.54, 0.97, 0.38, 0.655, 0.30),
     "horus": (0.0, 0.46, 0.66, 0.92, 0.48),
     "isis": [(0.05, 0.75, 0.48, 0.90, 0.22), (0.17, 0.31, 0.26, 0.48, 0.20)],
