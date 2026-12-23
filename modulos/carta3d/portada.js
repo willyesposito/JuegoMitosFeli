@@ -3,37 +3,63 @@
    con el progreso real; la que todavía no se puede jugar está en gris y con
    andamios. Al tocar una, la cámara vuela hacia ella. Si el dispositivo no puede con el 3D, abrirPortada rechaza y
    queda la constelación de íconos. */
-import { T, G } from './motor.js';
+import { T, G, RUIDO } from './motor.js';
 import { Base, vivir } from './base.js';
 import { Particulas, Humo, Fondo } from './efectos.js';
 import { caja, cil, toro, bola, pieza, mueve, junta, isla, columna, cipres, escalones, nave, materialPiedra, malla, plano, resplandor, rayo, fuego } from './formas.js';
 import { ISLAS_LEJANAS, andamio } from './islas-lejanas.js';
+import { traeIsla, mallaIsla } from './islas-listas.js';
 
 const TAU = Math.PI * 2, NUBES = -7.5, CABECEO = -.10, N = 6 /* islas por grupo, como mucho */, VIAJE = 20 /* lo que separa un grupo del otro */, ORO = [1, .70, .30], BRONCE = [.80, .50, .28], MARMOL = [.74, .70, .68], por = (a, k) => a.map(x => x * k), rueda = (n, f) => Array.from({ length: n }, (_, i) => f(i / n * TAU, i)).flat();
 
+// El cielo va en dos partes. Lo suave (resplandor, vía láctea y mar de nubes) se dibuja más chico, que es lo que
+// deja lugar para lo demás; las estrellas y la luna van encima, a toda la definición de la pantalla.
 const F_CIELO = /* glsl */`
 uniform vec4 uLu[${N}];uniform vec3 uLuC[${N}];uniform float uF;uniform vec3 uLuna;
-float estrellas(vec2 p,float corte){vec2 i=floor(p),q=fract(p)-.5;float h=hash(i+3.1);q-=vec2(hash(i+7.7),hash(i+1.3))*.6-.3;return step(corte,h)*smoothstep(.16,.0,length(q))*(.35+.65*sin(uT*(.6+h*2.)+h*400.)*.5+.5)*(.4+h*h);}
 vec3 cielo(vec3 d){
   float h=max(d.y,0.);vec3 c=mix(vec3(.30,.17,.40),vec3(.060,.045,.20),smoothstep(0.,.20,h));c=mix(c,vec3(.018,.016,.080),smoothstep(.12,.42,h));
   c+=vec3(.75,.34,.30)*exp(-h*17.)*.34;
-  vec2 p=vec2(atan(d.x,-d.z),d.y);float vl=p.y*.8-p.x*.75-.20;float n=fb(p*.9+.3),m=fb(p*2.3+n*.3);
-  float via=exp(-pow(vl*4.6+(n-.5)*1.6,2.));c+=mix(vec3(.16,.12,.42),vec3(.42,.26,.46),m)*via*(.25+1.25*m*m)*smoothstep(-.02,.16,h);
-  c+=vec3(.85,.9,1.1)*(estrellas(p*70.,.90)*.9+estrellas(p*130.+9.,.86)*.5*(1.+via*2.))*smoothstep(.02,.14,h);
+  vec2 p=vec2(atan(d.x,-d.z),d.y);float vl=p.y*.8-p.x*.75-.20;float n=fb(p*.9+.3),m=fb(p*2.3+n*.3),f=fb(p*6.1+m*.4);
+  float via=exp(-pow(vl*4.6+(n-.5)*1.6,2.));m=m*.78+f*.22;c+=mix(vec3(.16,.12,.42),vec3(.42,.26,.46),m)*via*(.25+1.25*m*m)*smoothstep(-.02,.16,h);
+  // nubes finas y largas sobre el horizonte
+  float ci=fb(vec2(p.x*.55+uT*.0006,p.y*3.2))*.6+fb(vec2(p.x*1.7-uT*.0009,p.y*8.))*.4;c+=vec3(.52,.30,.46)*smoothstep(.50,.80,ci)*smoothstep(.0,.05,h)*smoothstep(.30,.08,h)*.42;
   float l=distance(d,uLuna);c+=vec3(.62,.66,.95)*(exp(-l*11.)*.30+exp(-l*42.)*.42);
-  float s=smoothstep(.0270,.0255,l);if(s>0.){vec2 q=(d.xy-uLuna.xy)*21.;float ma=smoothstep(.44,.60,fb(q*.42+.31));c=mix(c,vec3(1.45,1.38,1.26)*(1.-.34*ma)*(.86+.28*fb(q*1.6))*(1.-.42*smoothstep(.15,.75,length(q-vec2(-.14,.14)))),s);}
   return c;}
-vec3 nubes(vec3 o,vec3 d,float y,float e,out float a){
-  float t=(y-o.y)/d.y;vec3 p=o+d*t;vec2 q=p.xz*e+vec2(uT*.0022,uT*.0014)*(1.+e*6.);
-  float n=fb(q)*.62+fb(q*2.7+.37+uT*.001)*.27+fb(q*7.1)*.11;vec2 u=vec2(-.020,.016);float n2=fb(q+u)*.62+fb((q+u)*2.7+.37+uT*.001)*.27+fb((q+u)*7.1)*.11;
-  float al=clamp(.5+(n-n2)*5.2,0.,1.);vec3 c=mix(vec3(.052,.036,.125),vec3(.40,.38,.64),al*smoothstep(.28,.72,n));c+=vec3(.62,.62,.85)*pow(al,4.)*smoothstep(.45,.75,n)*.35;
-  for(int i=0;i<${N};i++){vec3 v=uLu[i].xyz-p;v.y*=.75;float r=dot(v,v);c+=uLuC[i]*uLu[i].w*(.35+1.1*al)*smoothstep(.2,.62,n)/(1.+r*.085);}
-  a=smoothstep(.30,.56,n);float le=1.-exp(-max(t-14.,0.)*.030);c=mix(c,cielo(vec3(d.x,0.,d.z))*1.05,le);a=mix(a,1.,le);return c;}
+const float ALTO=${(NUBES + 1.9).toFixed(1)},BAJO=${(NUBES - 1.3).toFixed(1)};
+float lomas(vec2 p,float lo){vec2 v=vec2(uT*.0022,uT*.0014);return textureLod(uN,p*.030+v,lo+1.4+LISO).r*.67+textureLod(uN,p*.083+.37+v*1.8,lo+2.2+LISO).r*.25+textureLod(uN,p*.19+.11+v*3.,lo+3.+LISO).r*.08;}
+float cima(vec2 p,float lo){return mix(BAJO,ALTO,smoothstep(.24-.16*LISO,.72+.16*LISO,lomas(p,lo)));}
+// el mar de nubes tiene relieve: el rayo camina hasta chocar con una loma. Los bordes se deshacen en bruma
+vec3 nubes(vec3 o,vec3 d){
+  float t0=(ALTO-o.y)/d.y,t1=(BAJO-o.y)/d.y,le0=1.-exp(-max(t0-14.,0.)*.030);vec3 le1=cielo(vec3(d.x,0.,d.z));if(le0>.985)return le1;
+  float lo=clamp(log2(t0*.05),0.,5.),dt=(t1-t0)/float(PASOS),t=t0,a=t0;vec3 p=o+d*t;
+  for(int i=0;i<PASOS;i++){t+=dt;p=o+d*t;if(p.y<cima(p.xz,lo))break;a=t;}
+  for(int i=0;i<4;i++){float m=(a+t)*.5;p=o+d*m;if(p.y<cima(p.xz,lo))t=m;else a=m;}
+  p=o+d*t;float e=.35+t*.012,n=cima(p.xz,lo);vec3 N=normalize(vec3(n-cima(p.xz+vec2(e,0.),lo),e*1.15,n-cima(p.xz+vec2(0.,e),lo)));
+  float al=clamp(dot(N,normalize(vec3(-.52,.62,.30)))*.5+.5,0.,1.),q=(p.y-BAJO)/(ALTO-BAJO),canto=pow(1.-max(dot(N,-d),0.),3.);
+  float so=smoothstep(-.9,.5,p.y-cima(p.xz+vec2(-1.5,.9),lo));
+  vec3 c=mix(vec3(.040,.027,.105),vec3(.44,.38,.68),pow(al,2.2)*(.22+.78*q)*(.45+.55*so));c+=vec3(.62,.50,.78)*canto*q*q*.42;c+=vec3(.70,.70,.95)*pow(al,9.)*q*so*.30;
+  c=mix(c,vec3(.27,.20,.42)*(.55+.45*q),smoothstep(.50,.95,1.-dot(N,-d))*.72);
+  float fi=textureLod(uN,p.xz*.21+p.y*.13+uT*.002,lo).r*.6+textureLod(uN,p.xz*.62-p.y*.2-uT*.003,lo).r*.4;c*=.62+.78*fi;
+  for(int i=0;i<${N};i++){vec3 v=uLu[i].xyz-p;v.y*=.75;float r=dot(v,v);c+=uLuC[i]*uLu[i].w*(.30+1.1*max(0.,dot(N,normalize(v))))*(.35+.65*q)/(1.+r*.085);}
+  return mix(c,le1*1.05,1.-exp(-max(t-13.,0.)*.030));}
 void main(){
   vec3 d=normalize(vR);vec3 c;
-  if(d.y>-.004)c=cielo(d);
-  else{float a;c=nubes(cameraPosition,d,${NUBES.toFixed(1)},.032,a);float b;vec3 k=nubes(cameraPosition,d,${(NUBES + 1.5).toFixed(1)},.046,b);c=mix(c*(1.-.35*b),k,smoothstep(.25,.95,b)*.72);c=mix(cielo(vec3(d.x,.0,d.z)),c,smoothstep(.0,.035,-d.y));}
+  if(d.y>-.004)c=cielo(d);else c=mix(cielo(vec3(d.x,.0,d.z)),nubes(cameraPosition,d),smoothstep(.0,.035,-d.y));
   gl_FragColor=vec4(c*uF,1.);}
+`;
+const V_ENCIMA = `varying vec2 vU;varying vec3 vR;uniform mat4 uInv;void main(){vU=position.xy*.5+.5;vec4 a=uInv*vec4(position.xy,1.,1.);vR=a.xyz/a.w-cameraPosition;gl_Position=vec4(position.xy,1.,1.);}`;
+const F_ENCIMA = RUIDO + /* glsl */`
+varying vec2 vU;varying vec3 vR;uniform sampler2D t,tLuna;uniform float uF;uniform vec3 uLuna;
+vec3 estrellas(vec2 p,float corte,float gr){vec2 i=floor(p),q=fract(p)-.5;float h=hash(i+3.1);if(h<corte)return vec3(0.);q-=vec2(hash(i+7.7),hash(i+1.3))*.6-.3;
+  float b=hash(i+5.9),r=length(q)/gr,k=exp(-r*r*90.)+exp(-r*17.)*.30;return mix(vec3(1.15,.88,.72),vec3(.72,.86,1.30),smoothstep(.1,.8,b))*k*(.45+.55*(sin(uT*(.6+b*2.)+b*400.)*.5+.5))*(.25+b*b*1.3);}
+void main(){
+  vec3 d=normalize(vR),c=texture2D(t,vU).rgb;
+  if(d.y<.0){vec2 e=DIFUSO/vec2(textureSize(t,0));c=c*.28+(texture2D(t,vU+e).rgb+texture2D(t,vU-e).rgb+texture2D(t,vU+vec2(e.x,-e.y)).rgb+texture2D(t,vU+vec2(-e.x,e.y)).rgb)*.18;}
+  if(d.y>.0){vec2 p=vec2(atan(d.x,-d.z),d.y);float vl=p.y*.8-p.x*.75-.20,via=exp(-pow(vl*4.6,2.));
+    vec3 e=estrellas(p*62.,.86,1.)*1.3+estrellas(p*120.+9.,.80,1.)*.75*(1.+via)+estrellas(p*210.+4.,.72,1.3)*.34*(.4+2.*via);
+    vec2 q=(d.xy-uLuna.xy)/.0268;float R=length(q);e*=smoothstep(1.,1.12,R);c+=e*uF*smoothstep(.02,.16,d.y);
+    if(R<1.02){vec4 l=texture2D(tLuna,vec2(q.x,q.y)*.5+.5);c=mix(c,(l.rgb*1.62+vec3(.05,.045,.09))*uF,l.a);}}
+  gl_FragColor=vec4(c,1.);}
 `;
 
 /* ---------- Los lugares. Cada uno: piezas fijas, luz (dónde y de qué color) y lo que se mueve. ---------- */
@@ -104,7 +130,9 @@ class Portada extends Base {
     super(M); const { esc, s, tl } = this; Object.assign(s, { vin: .42, brillo: .62, croma: .0010, viaje: 0 }); this.grupo = 0; this.p = this.p0 = 0; this.salio = -9; this.zona = () => []; this.destino = -1; this.va = 1e9; this.k = 0; this.quieta = true; // no se dibuja hasta que cada isla tenga su lugar
     this.hasta = 15; for (const x of ['pointerdown', 'focusin']) addEventListener(x, () => { this.hasta = this.tA + 15; });
     G.uLuz.value.setRGB(0, 0, 0); this.luzC = [0, 0, 0]; this.flashC = [.055, .035, .11];
-    this.fondo = new Fondo(F_CIELO, { uLu: { value: Array.from({ length: N }, () => new T.Vector4(0, -99, 0, 0)) }, uLuC: { value: Array.from({ length: N }, () => new T.Vector3) }, uF: { value: 0 }, uLuna: { value: new T.Vector3(-.098, .092, -1).normalize() } }); Object.assign(this.fondo.material, { transparent: false, depthTest: true }); this.fondo.renderOrder = 1; esc.add(this.fondo); // al final y solo donde no hay isla: es lo más caro de dibujar
+    this.fondo = new Fondo(F_CIELO, { uLu: { value: Array.from({ length: N }, () => new T.Vector4(0, -99, 0, 0)) }, uLuC: { value: Array.from({ length: N }, () => new T.Vector3) }, uF: { value: 0 }, uLuna: { value: new T.Vector3(-.098, .092, -1).normalize() } }); Object.assign(this.fondo.material, { transparent: false, depthTest: true, defines: M.liviano ? { PASOS: 14, LISO: '1.' } : { PASOS: 20, LISO: '0.' } }); this.fondo.renderOrder = 1; esc.add(this.fondo);
+    M.aparte = true; const { uT, uN, uInv, uF, uLuna } = this.fondo.u, luna = new T.TextureLoader().load(new URL('../../imagenes/islas/luna.webp', import.meta.url).href); luna.colorSpace = T.NoColorSpace; luna.anisotropy = 4;
+    Object.assign(this.fondo.userData, { fondo: .45, pleno: .5, encima: new T.ShaderMaterial({ vertexShader: V_ENCIMA, fragmentShader: F_ENCIMA, defines: { DIFUSO: M.liviano ? '2.3' : '1.6' }, uniforms: { uT, uN, uInv, uF, uLuna, t: { value: null }, tLuna: { value: luna } }, blending: T.NoBlending, depthWrite: false }) }); // al final y solo donde no hay isla: es lo más caro de dibujar
     const cuenta = [0, 0]; this.islas = orden.map(({ id, grupo }, i) => ({ id, grupo, lugar: cuenta[grupo]++, k: 0, meta: 0, gris: 0, obra: false, faroK: 0, faroM: 0, toca: 0, pos: new T.Vector3, lx: 0, e: 1, fase: i * 1.9 }));
     this.islas.forEach(x => { if (!x.grupo) this.arma(x); });
     this.humo = new Humo({ n: 40, semilla: 5, orden: 13, prof: true, nace: false, gen: (r, q, i) => ({ p: [0, 0, 0], v: [(r() - .5) * .10, .01, 0], t0: -r() * 24, vida: 24, tam: 1 }), arr: .01, bucle: 24, c0: [.045, .032, .10], c1: [.40, .37, .64], k: .22 }); esc.add(this.humo);
@@ -115,7 +143,7 @@ class Portada extends Base {
   arma(x) {
     if (x.g) return; const i = this.islas.indexOf(x), d = LUGARES[x.id](), g = new T.Group, vivos = [], u = { uLp: { value: new T.Vector3(...d.luz) }, uLc: { value: new T.Vector3(...d.color) }, uK: { value: 0 }, uEsc: { value: x.e }, uFx: { value: 0 }, uGris: { value: 0 } };
     const mat = (extra = {}) => materialPiedra({ ...u, ...extra }), base = mat();
-    g.add(malla(junta(d.L), base)); let partes = [], barco = null;
+    const mar = d.L.filter(q => q.m === 2), agua = mar.length ? junta(mar.map(q => ({ ...q, g: q.g.clone() }))) : null, fijas = malla(junta(d.L), base); g.add(fijas); let partes = [], barco = null;
     if (d.aros) { const c = new T.Group; c.position.y = d.y; partes = d.aros.map(a => malla(a.g, base)); c.add(...partes); g.add(c); }
     if (d.barco) { const m = mat(); m.side = T.DoubleSide; barco = malla(d.barco, m); g.add(barco); }
     if (d.tab) { partes = d.tab.map(x => { const q = malla(x.g, base); q.add(malla(x.m, mat({ uK: { value: 0 } }))); return q; }); g.add(...partes); }
@@ -124,7 +152,14 @@ class Portada extends Base {
     // el agua que se cae por el borde de la isla del barco
     if (d.cae) g.add(new Particulas({ tipo: 'polvo', n: 150, semilla: 31, orden: 20, gen: r => { const a = .55 + (r() - .5) * .5 + (r() < .4 ? 2.2 : 0), q = .93; return { p: [Math.sin(a) * q, -.04, Math.cos(a) * q], v: [Math.sin(a) * .10, -.02, Math.cos(a) * .10], t0: -r() * 2, vida: 1.5 + r() * .4, tam: .018 + r() * .030 }; }, arr: .2, grav: [0, -1.05, 0], bucle: 2, c0: [.30, .45, .75], c1: [.55, .70, 1.0] }));
     const faro = rayo([2.2, 1.6, .75], .9, 2.1); faro.material.uniforms.uK.value = 0; const obra = malla(junta(andamio()), base); obra.visible = false; g.add(faro, obra, ...vivos); g.scale.setScalar(x.e); this.esc.add(g);
-    Object.assign(x, { d, g, u, partes, barco, faro, andamio: obra, vivos });
+    Object.assign(x, { d, g, u, partes, barco, faro, andamio: obra, vivos, fijas, agua, base });
+    if (x.lista) this.viste(x);
+  }
+  // el equipo resultó lento: nubes más parejas, con menos cuentas
+  alLiviano() { const m = this.fondo.material, e = this.fondo.userData.encima; if (m.defines.LISO === '1.') return; m.defines = { PASOS: 14, LISO: '1.' }; e.defines = { DIFUSO: '2.3' }; m.needsUpdate = e.needsUpdate = true; }
+  // cambia las piezas simples por la isla ya calculada, cuando llega. El agua sigue viva
+  viste(x, lista = x.lista) {
+    x.lista = lista; if (!x.g || !x.fijas || !lista) return; const m = mallaIsla(lista, x.u); x.g.remove(x.fijas); x.fijas.geometry.dispose(); x.fijas = null; x.g.add(m); if (x.agua) { const a = malla(x.agua, x.base); a.scale.set(.94, 1, .94); x.g.add(a); } // la orilla nueva es irregular
   }
   // a pleno mientras la usan; a media marcha si nadie la toca por un rato
   get activa() { return !!this.fin || (this.tA ?? 0) < this.hasta; }
@@ -162,6 +197,9 @@ class Portada extends Base {
 /* Arranca la portada en `lienzo`. `orden` son los lugares, { id, grupo }, en el orden de `zona`. */
 export async function abrirPortada(lienzo, orden) {
   const v = await vivir(lienzo, M => new Portada(M, orden), { inclina: true }), { M, E } = v;
+  // las que se ven primero se esperan un rato; si alguna tarda más, entra cuando llega
+  const pide = x => traeIsla(x.id).then(l => E.viste(x, l)).catch(e => console.warn('Isla simple:', x.id, e.message));
+  await Promise.race([Promise.all(E.islas.filter(x => !x.grupo).map(pide)), new Promise(ok => setTimeout(ok, 3500))]); E.islas.filter(x => x.grupo).forEach(pide);
   const arma = () => { const x = E.islas.find(x => !x.g); if (!x) return; if (!E.quieta && v.t > 1.5) E.arma(x); setTimeout(arma, 260); }; setTimeout(arma, 900);
   return {
     alCortarse(f) { v.alCortarse(() => { const g = E.fin; E.fin = null; f(); g?.(); }); },
