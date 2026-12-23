@@ -33,10 +33,11 @@
 .con-portada .hub-cielo { display: none; }
 
 /* ----- Header ----- */
-.hub-header { position: relative; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: calc(14px + env(safe-area-inset-top)) 16px 0; }
+.hub-header { position: relative; z-index: 2; display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; padding: calc(14px + env(safe-area-inset-top)) 16px 0; }
 .hub-header-centro { text-align: center; text-shadow: 0 1px 3px #0b0720, 0 0 14px #0b0720cc; }
 .hub-wordmark { margin: 0; font-family: var(--inscripcion); font-size: clamp(1.35rem, 6.4vw, 1.9rem); line-height: 1.15; font-weight: 800; color: #ffd867; letter-spacing: .5px; }
 .hub-contador { margin: 2px 0 0; font-size: 1.0625rem; color: #e9e2ff; }
+.hub-header .bolsa { margin-top: 6px; }
 /* ----- Las islas: el enlace cubre la isla y el nombre va sobre su roca ----- */
 .hub-lugares { position: relative; z-index: 1; flex: 1; min-height: 0; }
 .hub-lugar { position: absolute; left: calc(var(--x) - var(--t) / 2); top: calc(var(--y) - var(--t) * .5); width: var(--t); height: calc(var(--t) * .7); color: #fff; text-decoration: none; outline: none; -webkit-tap-highlight-color: transparent; }
@@ -88,9 +89,10 @@
 
 /* Acostado: todo más bajo para que entren las islas */
 @media (max-height: 480px) and (orientation: landscape) {
-  .hub-header { padding-top: 8px; }
-  .hub-header-centro { display: flex; align-items: baseline; gap: 14px; }
+  .hub-header { padding-top: 8px; align-items: center; }
+  .hub-header-centro { display: flex; align-items: baseline; gap: 12px; margin-left: 52px; } /* el lugar del "?" */
   .hub-wordmark { font-size: 1.35rem; }
+  .hub-header .bolsa { margin-top: 0; }
   .hub-pie { display: flex; align-items: center; gap: 8px; padding: 0 12px 6px; }
   .hub-rumbos { flex: none; margin: 0 auto; }
   .hub-proxima { flex: 1; padding: 7px 16px; margin: 0; font-size: 1rem; line-height: 1.2; }

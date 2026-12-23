@@ -93,6 +93,7 @@ En partida difícil, cada capítulo encendido cierra con "¿Lo leíste? Respond�
 - **Qué aventuras se pueden jugar:** cada una se abre con la carta de su personaje, y solo las abiertas dan sobre. La Balanza de Maat, El Puente de Rama y El Viaje al Mictlán están abiertas desde el principio, así que siempre hay una para jugar.
 - **Héroe dorado de regalo:** al terminar entero cada uno de esos tres juegos, el Oráculo entrega un dorado al azar de esa mitología que todavía no se tenga, uno por juego y sin adivinar. Si esa mitología no tiene dorados publicados, queda guardado hasta que los haya.
 - **Errar:** no se pierde nada. El hilo se enreda y se suelta al abrir el próximo sobre, que hay que ganar: errar nunca da uno.
+- **El contador (Willy, 2026-12-23):** todas las pantallas muestran los sobres sin abrir y los hilos que se pueden responder ahora (`hilosParaIntentar()` en `nucleo.js`), y al tocarlo se va al Oráculo.
 - **El telar** tiene a la vez hasta 3 tapices de plata y 2 de oro. El deseo entra aunque esté lleno.
 - **El símbolo:** los hilos del destino son de los dos mundos (Ilíada, canto 24; Edda poética, primer canto de Helgi). El tapiz de cada héroe es una idea del juego, no un dato del mito.
 

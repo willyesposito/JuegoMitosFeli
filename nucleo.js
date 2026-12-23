@@ -387,6 +387,7 @@ function guardarEstado() {
   try {
     localStorage.setItem(CLAVE_GUARDADO, JSON.stringify(datos));
   } catch (e) { /* sin localStorage (modo incógnito): el juego sigue, sin persistir */ }
+  document.dispatchEvent(new Event("estado-guardado")); // el contador de sobres e hilos (pantalla.js) se pone al día
 }
 
 /* ---------- Copia de la partida ----------
@@ -458,6 +459,7 @@ async function cargarPersonajes() {
   personajes.forEach(p => { p.capitulos = p.capitulos.filter(c => c.estado === "publicado"); });
   cargarSuperPorques();
   await cargarTextosDificil();
+  document.dispatchEvent(new Event("personajes-listos"));
   return personajes;
 }
 
@@ -680,6 +682,12 @@ function sortear(tier) {
    último de un tapiz, a que estén los demás. */
 function sePuedeIntentar(cosa) {
   return !esHilo(cosa) || (!cosa.enredado && (!esUltimoHilo(cosa) || hilosGanados(cosa.id) === cosa.paso));
+}
+
+// un hilo se cuenta solo si ahora mismo se puede responder. La partida puede traer
+// personajes que ya no están publicados o que cambiaron de metal (ver ordenarSobres)
+function hilosParaIntentar() {
+  return estado.sobres.mesa.filter(c => esHilo(c) && porId(c.id) && hilosDe(porId(c.id)) && !estaDesbloqueada(c.id) && sePuedeIntentar(c)).length;
 }
 
 function quedaAlgoPorSalir() {
