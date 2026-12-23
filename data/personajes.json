@@ -34,7 +34,7 @@
       {
         "id": "hilo_ariadna",
         "titulo": "El hilo de Ariadna",
-        "texto": "Ariadna conocía el secreto del laberinto: no hacía falta un mapa, sino una forma de volver. Le dio a Teseo un ovillo de hilo para que lo desenrollara al entrar. Cuando venció al Minotauro, Teseo siguió el hilo en la oscuridad, paso a paso, hasta ver otra vez la luz.",
+        "texto": "Ariadna sabía qué hacía falta en el laberinto: no un mapa, sino una forma de volver. Le dio a Teseo un ovillo de hilo para que lo desenrollara al entrar. Cuando venció al Minotauro, Teseo siguió el hilo, paso a paso, hasta encontrar la salida.",
         "porque": "Los griegos guardaron esta idea en el cielo: la Corona Boreal es la corona de Ariadna. Un plan simple, pensado antes de la aventura, puede brillar más que cualquier espada.",
         "fuente": "cielo:corona_boreal",
         "estado": "publicado"
@@ -42,15 +42,15 @@
       {
         "id": "laberinto",
         "titulo": "El laberinto",
-        "texto": "Adentro, el laberinto era oscuridad y silencio. Teseo avanzaba desenrollando el hilo y guardando cada giro en la memoria: pasillo largo, vuelta cerrada, escalón que baja. En el centro lo esperaba el Minotauro, que conocía ese lugar mejor que nadie porque nunca había podido salir de él: el laberinto también era su encierro. Se enfrentaron en la sala más profunda, fuerza contra ingenio, y Teseo venció. Ese día terminaron dos encierros a la vez: el de la criatura que vivía atrapada en el centro, y el de Atenas, que nunca más tuvo que mandar a nadie a perderse en esos pasillos.",
-        "porque": "El laberinto es uno de los miedos más antiguos con forma de edificio: perderse y no poder volver. Puede que guarde el recuerdo del palacio de Cnosos, en Creta, tan enorme y lleno de salas que parecía no tener salida. Los griegos pusieron en el centro a una criatura que tampoco podía salir, porque sabían algo incómodo: a veces, lo que da miedo también está atrapado.",
+        "texto": "Teseo entró al laberinto y avanzó desenrollando el hilo, por pasillos que se cruzaban de mil maneras. Allá adentro lo esperaba el Minotauro, que tampoco podía irse: el laberinto era también su encierro. Se enfrentaron y Teseo venció. Ese día terminaron dos encierros a la vez: el de la criatura atrapada en el laberinto, y el de Atenas, que nunca más tuvo que mandar a nadie a perderse en esos pasillos.",
+        "porque": "El laberinto es un miedo con forma de edificio: perderse y no poder volver. Puede que guarde el recuerdo del palacio de Cnosos, en Creta, tan enorme y lleno de salas que parecía no tener salida. Los griegos pusieron adentro a una criatura que tampoco podía salir, como para decir algo incómodo: a veces, lo que da miedo también está atrapado.",
         "fuente": "ordena:laberinto",
         "estado": "publicado"
       },
       {
         "id": "despues_creta",
         "titulo": "Después de Creta",
-        "texto": "Antes de zarpar hacia Creta, Teseo le hizo una promesa a su padre, el rey Egeo: si volvía victorioso, cambiaría las velas negras del barco por velas blancas, para que desde lejos Atenas supiera la buena noticia. Teseo venció al Minotauro y emprendió el regreso, pero entre la alegría y el cansancio del viaje se olvidó de cambiar las velas. Egeo esperaba en lo alto de un acantilado, mirando el horizonte todos los días. Cuando vio aparecer el barco con las velas negras, creyó que su hijo no volvía. El dolor lo venció ahí mismo, frente a las olas. Desde entonces, ese mar lleva su nombre: el mar Egeo.",
+        "texto": "Antes de zarpar hacia Creta, Teseo le hizo una promesa a su padre, el rey Egeo: si volvía victorioso, cambiaría las velas negras del barco por velas blancas, para que desde lejos Atenas supiera la buena noticia. Teseo venció al Minotauro y emprendió el regreso, pero con la alegría de volver se olvidó de cambiar las velas. Egeo esperaba en lo alto de un acantilado, mirando el mar. Cuando vio aparecer el barco con las velas negras, creyó que su hijo no volvía. El dolor lo venció ahí mismo, frente a las olas. Desde entonces, ese mar lleva su nombre: el mar Egeo.",
         "porque": "Este mito explica un nombre real del mapa: el mar Egeo, el mismo que baña las costas de Grecia hasta hoy. Y guarda una advertencia que los griegos conocían bien: en un mundo donde las noticias viajaban en señales — una vela, una fogata, una bandera —, olvidar un detalle podía pesar tanto como perder una batalla. Las promesas se cumplen enteras, hasta el final del viaje.",
         "fuente": "ordena:teseo",
         "estado": "publicado"
@@ -58,7 +58,7 @@
       {
         "id": "mapa_teseo",
         "titulo": "El héroe que le dio nombre a un mar",
-        "texto": "Teseo empezó su viaje en Trecén, donde levantó una roca y encontró la espada de su padre. Cruzó el camino peligroso que bordea el golfo, llegó a Atenas y de ahí navegó al sur, hasta Creta, para entrar al laberinto. En el regreso, Ariadna quedó en la isla de Naxos. Pero faltaba una promesa: si volvía con bien, iba a cambiar las velas negras del barco por unas blancas. Se olvidó. Su padre, el rey Egeo, vio las velas oscuras a lo lejos y, de la tristeza, cayó al mar. Desde entonces, ese mar se llama Egeo.",
+        "texto": "Teseo empezó su viaje en Trecén, donde levantó una roca y encontró la espada de su padre. Recorrió por tierra un camino peligroso, llegó a Atenas y de ahí navegó al sur, hasta Creta, para entrar al laberinto. En el regreso, Ariadna quedó en la isla de Naxos. Pero le quedaba una promesa por cumplir: si volvía con bien, iba a cambiar las velas negras del barco por unas blancas. Se olvidó. Su padre, el rey Egeo, vio las velas oscuras a lo lejos y, de la tristeza, cayó al mar. Desde entonces, ese mar se llama Egeo.",
         "porque": "Los griegos tenían un mar enorme entre ellos y Asia, y quisieron explicar su nombre con una historia que no se olvida. Por eso el mar Egeo guarda el nombre de un rey. Así, cada vez que alguien miraba ese mar, el mapa le contaba un mito: la geografía y las historias eran la misma cosa.",
         "fuente": "mapa:teseo",
         "estado": "publicado"
@@ -66,8 +66,8 @@
       {
         "id": "encrucijada_camino",
         "titulo": "El camino que nadie quería",
-        "texto": "Cuando tuvo fuerza suficiente, Teseo levantó la roca donde su padre había escondido una espada y unas sandalias. Era la señal: ya podía ir a buscarlo a Atenas. Su mamá y su abuelo le rogaron que fuera en barco. Por tierra había un bandido en cada tramo, y su abuelo se los nombró uno por uno.\n\nTeseo pensó en Hércules, su héroe preferido, que limpiaba los caminos de gente así. Le dio vergüenza la idea de esquivar por mar lo que Hércules hubiera ido a buscar. Eligió la tierra. Se prometió no atacar a nadie que no lo atacara primero, y enfrentó a los bandidos de a uno. A cada uno lo venció con la misma trampa que ese bandido usaba contra los viajeros.\n\nCuando llegó a Atenas todavía no conocía a su padre. Pero la ciudad ya conocía su nombre, porque había vencido a los bandidos del camino.",
-        "porque": "Los atenienses contaban esta historia para explicar cómo se hace un héroe: no alcanza con ser hijo de un rey, hay que elegir algo difícil que les sirva a otros. También hablaban de su propia época. Un camino seguro cambia un país entero, porque permite comerciar, visitar y aprender. Para ellos, abrir una ruta era una hazaña tan grande como vencer a un monstruo.",
+        "texto": "Cuando tuvo fuerza suficiente, Teseo levantó la roca donde su padre había escondido una espada y unas sandalias. Era la señal: ya podía ir a buscarlo a Atenas. Su mamá y su abuelo le rogaron que fuera en barco. Por tierra había un bandido en cada tramo, y su abuelo se los nombró uno por uno.\n\nTeseo pensó en Hércules, su héroe preferido, que limpiaba los caminos de gente así. Le dio vergüenza la idea de esquivar por mar lo que Hércules hubiera ido a buscar. Eligió la tierra. Se prometió no atacar a nadie que no lo atacara primero, y enfrentó a los bandidos de a uno. A cada uno lo venció con la misma trampa que ese bandido usaba contra los viajeros.\n\nCuando llegó a Atenas todavía no conocía a su padre, pero atrás quedaban, vencidos, los bandidos que se le habían cruzado.",
+        "porque": "Los atenienses contaban esta historia para explicar cómo se hace un héroe: no alcanza con ser hijo de un rey, hay que elegir algo difícil que les sirva a otros. También hablaban de su propia época. Un camino seguro cambia un país entero, porque permite comerciar, visitar y aprender. Por eso abrir un camino también podía ser una hazaña de héroe.",
         "fuente": "encrucijada:camino_bandidos",
         "estado": "publicado"
       }
@@ -154,16 +154,16 @@
       {
         "id": "establos_augias",
         "titulo": "Los establos de Augías",
-        "texto": "El rey Augías tenía tres mil animales, y sus establos no se limpiaban hacía muchísimos años. A Hércules le dieron un solo día para dejarlos impecables: era una trampa, porque nadie podía lograrlo ni con mil palas. Hércules no agarró ninguna. Caminó el terreno, miró cómo bajaba el agua desde las montañas y se puso a cavar una zanja enorme. Después abrió un boquete en los cimientos de los establos, dejó otra salida y desvió el río Alfeo entero: el agua entró rugiendo por una punta, arrasó años de mugre y se la llevó por la otra. Cuentan que también sumó las aguas del río Peneo, por si una corriente no alcanzaba. Ese mismo día, el trabajo imposible estaba terminado — y Hércules casi no se ensució las manos.",
-        "porque": "Los griegos, que construían canales y desviaban agua para regar sus campos, admiraban a quien ponía a la naturaleza a trabajar a su favor. Por eso su héroe más fuerte gana este trabajo sin usar la fuerza contra nadie: la usa para cavar, que es fuerza al servicio de una idea. El mito guarda una lección de ingeniería: antes de empujar más fuerte, conviene preguntarse si el agua puede empujar por vos.",
+        "texto": "El rey Augías tenía tres mil animales, y sus establos no se limpiaban hacía muchísimos años. A Hércules le dieron un solo día para dejarlos impecables: era una trampa, porque nadie podía lograrlo ni con mil palas. Hércules no agarró ninguna. Caminó el terreno, pensó en el agua y se puso a cavar una zanja enorme. Después abrió un boquete en los cimientos de los establos, dejó otra salida y desvió el río Alfeo entero: el agua entró rugiendo por una punta, arrasó años de mugre y se la llevó por la otra. Cuentan que también sumó las aguas del río Peneo, por si una corriente no alcanzaba. Ese mismo día, el trabajo imposible estaba terminado, y Hércules no tuvo que cargar la mugre sobre sus hombros.",
+        "porque": "A Hércules le tocó un trabajo pensado para humillarlo, y lo resolvió poniendo al agua a trabajar. Por eso el héroe más famoso por su fuerza gana esta vez sin pelear contra nadie: la usa para cavar, que es fuerza al servicio de una idea. El mito guarda una lección: antes de empujar más fuerte, conviene preguntarse si el agua puede empujar por vos.",
         "fuente": "ordena:establos_augias",
         "estado": "publicado"
       },
       {
         "id": "doce_trabajos",
         "titulo": "Los doce trabajos",
-        "texto": "Para reparar un gran error, Hércules aceptó cumplir doce trabajos imposibles, uno detrás del otro, sin saltarse ninguno: vencer al león de Nemea, limpiar los establos de Augías, capturar animales que nadie podía atrapar, cruzar fronteras que nadie cruzaba. Cada trabajo parecía el más difícil de todos, hasta que llegaba el siguiente. No se rindió en ninguno, aunque algunos le tomaron años enteros. Cuando por fin completó el último, no lo esperaba una fiesta ni una medalla: lo esperaba la libertad de empezar de nuevo, sin la deuda que había estado cargando.",
-        "porque": "Los griegos no creían que un error grande se reparara con una sola disculpa: se repara con trabajo sostenido en el tiempo. Doce trabajos, uno por uno, sin atajos, es la manera antigua de decir que la constancia pesa más que la fuerza — y que a veces la prueba más dura no es un monstruo, es no abandonar en el trabajo número once.",
+        "texto": "Para reparar un gran error, Hércules aceptó cumplir doce trabajos imposibles, uno detrás del otro, sin saltarse ninguno: vencer al león de Nemea, limpiar los establos de Augías, capturar animales que nadie podía atrapar, cruzar fronteras que nadie cruzaba. Cada trabajo parecía el más difícil de todos, hasta que llegaba el siguiente. No se rindió en ninguno, aunque uno le llevó un año entero. Cuando por fin completó el último, no lo esperaba una fiesta ni una medalla: lo esperaba la libertad de empezar de nuevo, sin la deuda que había estado cargando.",
+        "porque": "En este mito, un error grande no se repara con una sola disculpa: se repara con trabajo sostenido en el tiempo. Doce trabajos, uno por uno, sin atajos, es una manera antigua de decir que la constancia pesa más que la fuerza, y que a veces la prueba más dura no es un monstruo, sino no abandonar en el trabajo número once.",
         "fuente": "ordena:heracles",
         "estado": "publicado"
       },
@@ -171,14 +171,14 @@
         "id": "mapa_heracles",
         "titulo": "Los trabajos que dibujaron el mundo",
         "texto": "Si unís con una línea los lugares adonde fue Hércules, te queda el mapa entero del mundo griego. Empezó en el Peloponeso, con el león de Nemea. Bajó al sur, a Creta, por el toro. Fue al este, hasta el mar Negro, por el cinturón de las Amazonas. Subió al norte, a Tracia, por las yeguas feroces de Diomedes. Y llegó al oeste del todo, hasta el estrecho de Gibraltar, donde dejó dos columnas para marcar el final del mar, y más allá buscó las manzanas de oro. Hércules no cumplió tareas sueltas: recorrió los cuatro rincones del mundo conocido.",
-        "porque": "Cada trabajo llevaba a Hércules a un límite distinto: el sur, el este, el norte, el oeste. Los griegos usaron sus doce hazañas para dibujar los bordes de su mundo, y todavía hoy el estrecho de Gibraltar guarda el nombre de sus columnas. Hércules era el héroe que había estado en todas partes.",
+        "porque": "Los trabajos llevaban a Hércules lejos: al sur, al este, al norte y al oeste. En el estrecho de Gibraltar quedó el recuerdo de sus columnas. Hércules era un héroe que había andado por todos lados.",
         "fuente": "mapa:heracles_doce_trabajos",
         "estado": "publicado"
       },
       {
         "id": "espejo_thor",
         "titulo": "El espejo de la fuerza",
-        "texto": "En el norte, el campeón de la fuerza es Thor: con su martillo enfrenta a los gigantes para proteger a dioses y humanos, igual que Hércules enfrentaba monstruos en sus trabajos. Los dos son puro coraje y músculo puesto al servicio de los demás. Dos héroes gigantes, la misma tarea de plantarse frente a lo temible.",
+        "texto": "En el norte, el campeón de la fuerza es Thor: con su martillo enfrenta a los gigantes para proteger a dioses y humanos, igual que Hércules enfrentaba monstruos en sus trabajos. Los dos son puro coraje y músculo puesto al servicio de los demás. Dos campeones enormes, la misma tarea de plantarse frente a lo temible.",
         "porque": "Comparar a Hércules con Thor muestra que las dos culturas quisieron un héroe de fuerza enorme que usara ese poder para proteger, no para abusar. La fuerza, en las dos historias, sirve para cuidar a los que no pueden defenderse solos.",
         "fuente": "espejo:thor",
         "estado": "publicado"
@@ -275,7 +275,7 @@
       {
         "id": "base",
         "titulo": "La reina del telar",
-        "texto": "Mientras su esposo Ulises tardaba años en volver de Troya, Penélope gobernaba en Ítaca rodeada de pretendientes que querían quedarse con el trono. Ella prometió que elegiría a uno cuando terminara de tejer un gran manto. Pero cada noche, en secreto, destejía lo que había tejido durante el día. Así ganó tiempo durante años, sin espadas y sin gritos, hasta que Ulises por fin volvió a casa.",
+        "texto": "Mientras su esposo Ulises tardaba años en volver de Troya, Penélope esperaba en Ítaca, rodeada de pretendientes que querían quedarse con el trono. Ella prometió que elegiría a uno cuando terminara de tejer un gran manto. Pero cada noche, en secreto, destejía lo que había tejido durante el día. Así ganó más de tres años, sin espadas y sin gritos, hasta que una de sus criadas contó el secreto. Aun así siguió esperando, y Ulises por fin volvió a casa.",
         "porque": "Penélope es la heroína que gana sin pelear: sus poderes son la constancia y la inteligencia. El mito muestra que la paciencia bien usada puede ser más fuerte que cualquier ejército.",
         "fuente": "descubrimiento",
         "estado": "publicado"
@@ -283,8 +283,8 @@
       {
         "id": "regreso_odiseo",
         "titulo": "El regreso de Ulises",
-        "texto": "Después de veinte años, un mendigo llegó al palacio de Ítaca contando historias de un rey perdido. Penélope, que había esperado sin rendirse ni un solo día, no se dejó engañar por lo fácil: antes de creer que era Ulises, le pidió a una sirvienta que moviera la cama de su cuarto fuera de la habitación. Era un secreto que casi nadie conocía: esa cama era imposible de mover: él mismo la había tallado, muchos años atrás, en el tronco vivo de un olivo que todavía tenía raíces en la tierra. Cuando el mendigo respondió furioso que nadie podía mover esa cama sin destruirla, Penélope supo, por fin, que había vuelto.",
-        "porque": "Los griegos admiraban a Penélope tanto como a Ulises, y este es el motivo exacto: ella no lo reconoció por amor ciego, lo reconoció con la misma inteligencia con la que él resolvía sus propios desafíos. Veinte años de espera terminan con una prueba, no con un abrazo automático — porque la astucia de los dos era, desde siempre, pareja.",
+        "texto": "Después de veinte años, un mendigo llegó al palacio de Ítaca contando historias de un rey perdido. Era Ulises disfrazado. Cuando por fin dejó el disfraz, Penélope, que había esperado durante todos esos años, no se dejó engañar por lo fácil: antes de creer que era él, le pidió a una sirvienta que sacara la cama fuera del cuarto. Casi nadie conocía el secreto. Esa cama era imposible de mover, porque Ulises mismo la había tallado, muchos años atrás, en el tronco vivo de un olivo que todavía tenía raíces en la tierra. Cuando él respondió furioso que nadie podía mover esa cama sin destruirla, Penélope supo, por fin, que había vuelto.",
+        "porque": "Penélope no reconoce a Ulises de golpe: primero lo pone a prueba, con la misma inteligencia con la que él resolvía sus propios desafíos. Veinte años de espera terminan con una pregunta astuta y no con un abrazo apurado, porque los dos sabían pensar antes de actuar.",
         "fuente": "vinculo:odiseo",
         "estado": "publicado"
       },
@@ -363,16 +363,16 @@
       {
         "id": "base",
         "titulo": "El titán que sostiene el cielo",
-        "texto": "Atlas era un titán que participó en la gran guerra entre los titanes y los dioses del Olimpo. Cuando la guerra terminó, recibió una tarea única en el mundo: sostener la bóveda celeste sobre sus hombros para siempre. Desde entonces carga el cielo entero, con sus estrellas, sus nubes y sus atardeceres, sin soltarlo jamás. Por eso, cuando los griegos miraban hacia arriba, sabían quién estaba haciendo el trabajo más pesado del universo.",
-        "porque": "Los griegos usaban este mito para explicar por qué el cielo no se cae: alguien tenía que estar sosteniéndolo. Los mitos eran su manera de entender el mundo antes de que existiera la ciencia.",
+        "texto": "Atlas era un titán que participó en la gran guerra entre los titanes y los dioses del Olimpo. Cuando la guerra terminó, recibió una tarea increíble: sostener la bóveda celeste sobre sus hombros para siempre. Desde entonces carga el cielo entero, con sus estrellas, sus nubes y sus atardeceres. Por eso, cuando los griegos miraban hacia arriba, sabían quién estaba haciendo un trabajo pesadísimo.",
+        "porque": "Los griegos usaban este mito para explicar por qué el cielo no se cae: alguien tenía que estar sosteniéndolo. Contar historias era una de sus maneras de entender el mundo.",
         "fuente": "descubrimiento",
         "estado": "publicado"
       },
       {
         "id": "boveda_celeste",
         "titulo": "La bóveda celeste",
-        "texto": "Hércules necesitaba unas manzanas de oro que crecían en un jardín en un lugar lejano, cerca de donde estaba Atlas. Como condena, Atlas sostenía el peso entero del cielo sobre sus hombros, sin descanso, desde hacía siglos. Hércules le propuso un trato: él sostendría el cielo un rato mientras Atlas iba a buscar las manzanas. Atlas aceptó, feliz de estirar los brazos después de tanto tiempo, y volvió con la fruta. Pero cuando quiso devolverle la carga a Hércules, este le pidió «un momentito» para acomodarse algo en la cabeza... y en ese momentito, agarró las manzanas y se fue, dejando a Atlas de nuevo bajo el peso del cielo.",
-        "porque": "Los griegos contaban este mito para reírse de algo serio: hasta la fuerza más enorme del mundo puede caer en un truco simple si baja la guardia. Atlas sostiene literalmente el peso del universo, y aun así el ingenio de Hércules, no su músculo, fue lo que resolvió el problema.",
+        "texto": "Hércules necesitaba unas manzanas de oro que crecían en un jardín en un lugar lejano, cerca de donde estaba Atlas. Como condena, Atlas sostenía el peso entero del cielo sobre sus hombros, sin descanso, desde hacía muchísimo tiempo. Hércules le propuso un trato: él sostendría el cielo un rato mientras Atlas iba a buscar las manzanas. Atlas aceptó, feliz de estirar los brazos después de tanto tiempo, y volvió con la fruta. Pero cuando quiso devolverle la carga a Hércules, este le pidió «un momentito» para acomodarse algo en la cabeza... y en ese momentito, agarró las manzanas y se fue, dejando a Atlas de nuevo bajo el peso del cielo.",
+        "porque": "Los griegos contaban este mito para reírse de algo serio: hasta alguien tan fuerte como para cargar el cielo puede caer en un truco simple si baja la guardia. El ingenio de Hércules, y no su músculo, fue lo que resolvió el problema.",
         "fuente": "vinculo:heracles",
         "estado": "publicado"
       },
@@ -451,8 +451,8 @@
       {
         "id": "base",
         "titulo": "El más astuto de los griegos",
-        "texto": "Ulises fue el más astuto de todos los griegos: a él se le ocurrió el famoso caballo de madera con el que entraron a Troya. Después de la guerra tardó diez años en volver a su casa en Ítaca, sorteando cíclopes, sirenas y tormentas. Cuando el cíclope Polifemo los encerró en su cueva, Ulises lo engañó con un truco ingenioso y escaparon escondidos entre las ovejas. Siempre pensaba primero y actuaba después, y así llegó a casa donde otros no lo habían logrado.",
-        "porque": "Ulises es el héroe que gana con la cabeza donde otros pierden con la espada. Los griegos admiraban tanto la astucia que le dedicaron un héroe entero y un viaje de diez años.",
+        "texto": "Ulises fue el más astuto de todos los griegos: a él se le ocurrió el famoso caballo de madera con el que entraron a Troya. Después de la guerra tardó diez años en volver a su casa en Ítaca, sorteando cíclopes, sirenas y tormentas. Cuando el cíclope Polifemo lo encerró en su cueva con sus compañeros, Ulises lo engañó con un truco ingenioso y escaparon escondidos entre las ovejas. Sabía pensar antes de actuar, y así logró volver a casa.",
+        "porque": "Ulises es un héroe que gana con la cabeza. A los griegos les gustaba tanto su astucia que contaron un viaje entero para verla en acción.",
         "fuente": "descubrimiento",
         "estado": "publicado"
       },
@@ -467,7 +467,7 @@
       {
         "id": "caballo_troya",
         "titulo": "El caballo de Troya",
-        "texto": "La guerra de Troya llevaba diez años, y las murallas de la ciudad seguían firmes: ningún ejército había podido cruzarlas. Entonces Ulises propuso el plan más famoso de la historia. Los griegos construyeron un caballo de madera gigante, escondieron adentro a sus mejores guerreros y fingieron irse en sus barcos. Los troyanos creyeron que el caballo era una ofrenda para los dioses y lo entraron ellos mismos a la ciudad, festejando. Esa noche, mientras Troya dormía, los guerreros salieron del caballo y abrieron las puertas desde adentro. La guerra que la fuerza no había podido terminar en diez años, la terminó una idea en una sola noche.",
+        "texto": "La guerra de Troya llevaba diez años, y las murallas de la ciudad seguían firmes: ningún ejército había podido cruzarlas. Entonces Ulises propuso su plan más famoso. Los griegos construyeron un caballo de madera gigante, escondieron adentro a sus mejores guerreros y fingieron irse en sus barcos. Los troyanos creyeron que el caballo era una ofrenda para los dioses y lo entraron ellos mismos a la ciudad, festejando. Esa noche, mientras Troya dormía, los guerreros salieron del caballo y abrieron las puertas desde adentro. La guerra que la fuerza no había podido terminar en diez años, la terminó una idea en una sola noche.",
         "porque": "Los griegos contaban esta historia porque les fascinaba una idea: que el pensamiento puede lograr lo que la fuerza no. Diez años de espadas no abrieron Troya; la abrió un plan. Por eso «caballo de Troya» se sigue usando hoy, miles de años después, para nombrar cualquier cosa que entra disfrazada de regalo. Un mito sobrevive tanto tiempo cuando guarda una advertencia útil: mirá bien lo que dejás entrar.",
         "fuente": "ordena:troya",
         "estado": "publicado"
@@ -476,7 +476,7 @@
         "id": "vuelta_itaca",
         "titulo": "La vuelta a Ítaca",
         "texto": "Después de veinte años, Ulises volvió a Ítaca disfrazado de mendigo, sin anunciarse: quería ver su reino con sus propios ojos. Cuando la verdad salió a la luz, los pretendientes que ocupaban el palacio ya no tuvieron lugar: el rey había vuelto. Pero Penélope, que había esperado tanto, no iba a abrazar a cualquiera que dijera ser su esposo. Le tendió una prueba: ordenó mover la cama del cuarto a otra parte. Ulises protestó: esa cama no podía moverse, porque él mismo la había tallado sobre un olivo vivo, con raíces en la tierra. Ese secreto lo conocían ellos dos y una sola sirvienta. Recién entonces Penélope corrió a abrazarlo: el más astuto de los griegos fue reconocido con una astucia igual a la suya.",
-        "porque": "Los griegos cerraron este viaje larguísimo no con una batalla sino con una prueba de memoria compartida. Después de veinte años, ¿cómo sabés que alguien sigue siendo quien era? El mito responde: por los secretos que solo dos personas construyeron juntas. La cama con raíces en la tierra es el símbolo de un vínculo que el tiempo no pudo mover.",
+        "porque": "Este viaje larguísimo no termina cuando se van los pretendientes: falta una prueba de memoria compartida. Después de veinte años, ¿cómo sabés que alguien sigue siendo quien era? El mito responde: por los secretos que solo esas dos personas conocen. La cama con raíces en la tierra es el símbolo de un vínculo que el tiempo no pudo mover.",
         "fuente": "vinculo:penelope",
         "estado": "publicado"
       },
@@ -499,7 +499,7 @@
       {
         "id": "reliquia_arco",
         "titulo": "El arco que cantó",
-        "texto": "Era un regalo de un amigo. Como era un recuerdo querido, Ulises no se lo llevó a Troya: lo dejó en Ítaca, guardado en su estuche, colgado de un clavo. Ahí esperó veinte años.\n\nPenélope lo bajó cuando ya no pudo demorar más a los pretendientes. Propuso una prueba: se casaría con quien tensara ese arco y pasara una flecha por el hueco de doce hachas en fila. Uno por uno lo intentaron. Lo calentaron al fuego, le pusieron grasa. No se dobló.\n\nUn mendigo pidió probar, y se rieron. Él lo dio vuelta despacio, mirando si los bichos lo habían comido. Después le puso la cuerda con la misma facilidad con que un músico cambia la cuerda de su lira. La probó con un dedo, y el arco cantó como una golondrina. La flecha pasó por las doce hachas. Ulises había vuelto a casa.",
+        "texto": "El arco de Ulises era un regalo de un amigo. Como era un recuerdo querido, Ulises no se lo llevó a Troya: lo dejó en Ítaca, guardado en su estuche, colgado de un clavo. Ahí esperó veinte años.\n\nPenélope lo bajó cuando ya no pudo demorar más a los pretendientes. Propuso una prueba: se casaría con quien tensara ese arco y pasara una flecha por el hueco de doce hachas en fila. Uno por uno lo intentaron. Lo calentaron al fuego, le pusieron grasa. No se dobló.\n\nUn mendigo pidió probar, y se rieron. Él lo dio vuelta despacio, mirando si los bichos lo habían comido. Después le puso la cuerda con la misma facilidad con que un músico cambia la cuerda de su lira. La probó con un dedo, y el arco cantó como una golondrina. La flecha pasó por las doce hachas. Ulises había vuelto a casa.",
         "porque": "El arco funciona como una cerradura, y las manos de Ulises son la llave. Podía cambiarse la ropa y la cara, pero no lo que sabía hacer. Homero compara al arquero con un músico a propósito: hay cosas que se aprenden con tanta paciencia que pasan a ser parte de uno, y nadie te las puede sacar ni copiar.",
         "fuente": "reliquia:arco_odiseo",
         "estado": "publicado"
@@ -571,8 +571,8 @@
       {
         "id": "base",
         "titulo": "La diosa de la sabiduría",
-        "texto": "Atenea nació de una manera única: salió de la cabeza de Zeus, ya con su armadura puesta. Es la diosa de la sabiduría y la estrategia, y protegió a héroes como Ulises y Perseo en sus aventuras. Una vez compitió con Poseidón por una ciudad griega: él ofreció un pozo de agua salada y ella ofreció el olivo, un árbol que daba comida, aceite y sombra. La ciudad la eligió a ella, y por eso hoy se llama Atenas.",
-        "porque": "Para los griegos, la sabiduría era uno de los poderes más grandes del Olimpo. Su ciudad más famosa eligió llamarse como la diosa que pensaba antes de actuar.",
+        "texto": "Atenea nació de una manera muy rara: salió de la cabeza de Zeus, ya con su armadura puesta. Es la diosa de la sabiduría y la estrategia, y protegió a héroes como Ulises y Perseo en sus aventuras. Una vez compitió con Poseidón por una ciudad griega: él ofreció un pozo de agua salada y ella ofreció el olivo, un árbol que daba comida, aceite y sombra. La ciudad la eligió a ella, y por eso hoy se llama Atenas.",
+        "porque": "Para los griegos, la sabiduría era un gran poder del Olimpo. Atenas, según el mito, eligió llevar el nombre de la diosa que pensaba antes de actuar.",
         "fuente": "descubrimiento",
         "estado": "publicado"
       },
@@ -603,7 +603,7 @@
       {
         "id": "reliquia_egida",
         "titulo": "La prenda de los cien flecos",
-        "texto": "Cuando Atenea se prepara para una batalla deja en el piso el vestido que ella misma bordó y se pone la égida sobre los hombros. Homero la describe como si la hubiera visto. Tiene cien flecos de oro trenzado, y cada uno vale lo que cien bueyes. En el centro lleva la cara de la Gorgona, para que cualquiera que quiera atacar lo piense dos veces.\n\nLo curioso es que no es un arma. No corta ni golpea. Atenea la sacude, y los que venían corriendo a pelear sienten de golpe que tienen algo que hacer en otro lado. A los que están de su lado, en cambio, les da coraje.\n\nTambién la prestó una vez. Cuando Aquiles se quedó sin armadura, le puso la égida encima de los hombros, como quien abriga a un amigo.",
+        "texto": "Cuando Atenea se prepara para una batalla deja en el piso el vestido que ella misma bordó y se pone la égida sobre los hombros. Homero la describe como si la hubiera visto. Tiene cien flecos de oro trenzado, y cada uno vale lo que cien bueyes. En el centro lleva la cara de la Gorgona, para que cualquiera que quiera atacar lo piense dos veces.\n\nLo curioso es que no es un arma. No corta ni golpea. Atenea la sacude, y los que venían corriendo a pelear sienten de golpe que tienen algo que hacer en otro lado. A los que están de su lado, en cambio, les da coraje.\n\nY también supo prestarla. Cuando Aquiles se quedó sin armadura, le puso la égida encima de los hombros, como quien abriga a un amigo.",
         "porque": "El historiador Heródoto cuenta que en el norte de África las mujeres usaban capas de cuero de cabra, teñidas de rojo y llenas de flecos. Le parecieron iguales a la égida, y hasta el nombre se parecía: «aix» quiere decir cabra. Pensó que los griegos la habían copiado.",
         "fuente": "reliquia:egida",
         "estado": "publicado"
@@ -676,7 +676,7 @@
       {
         "id": "base",
         "titulo": "El héroe del escudo espejo",
-        "texto": "A Perseo le encargaron una misión que parecía imposible: vencer a Medusa, cuya mirada convertía en piedra a cualquiera que la mirara de frente. Los dioses lo ayudaron con regalos mágicos: sandalias voladoras, un casco de invisibilidad y un escudo brillante como un espejo. Perseo la venció sin mirarla directo ni una sola vez: se guió únicamente por el reflejo en su escudo. Así resolvió el desafío que nadie más había podido resolver.",
+        "texto": "A Perseo le encargaron una misión que parecía imposible: vencer a Medusa, cuya mirada convertía en piedra a cualquiera que la mirara de frente. Los dioses lo ayudaron con regalos mágicos: sandalias voladoras, un casco de invisibilidad y un escudo brillante como un espejo. Perseo la venció sin mirarla directo ni una sola vez: se guió únicamente por el reflejo en su escudo. Así cumplió la misión que parecía imposible.",
         "porque": "A veces un problema no se enfrenta de frente, sino desde otro ángulo. Perseo ganó porque encontró una manera distinta de mirar.",
         "fuente": "descubrimiento",
         "estado": "publicado"
@@ -684,8 +684,8 @@
       {
         "id": "heroe_estrellas",
         "titulo": "El héroe en las estrellas",
-        "texto": "Perseo venció a Medusa sin mirarla de frente ni una sola vez: se guió por el reflejo de su escudo. Su figura quedó en el cielo cerca de Andrómeda, Casiopea y Pegaso: su ciclo completo, dibujado en estrellas.",
-        "porque": "Cuatro constelaciones de este cielo cuentan la historia de Perseo. Era tan querida que los griegos le dedicaron una región entera del cielo.",
+        "texto": "Perseo venció a Medusa sin mirarla de frente ni una sola vez: se guió por el reflejo de su escudo. Cuentan que después quedó en el cielo, cerca de Andrómeda, Casiopea y Pegaso, como si su aventura estuviera dibujada con estrellas.",
+        "porque": "En el cielo hay varias constelaciones que cuentan la historia de Perseo: él mismo, Andrómeda, Casiopea, Cefeo. Mirarlas juntas es como leer el cuento de noche.",
         "fuente": "cielo:perseo",
         "estado": "publicado"
       },
@@ -708,7 +708,7 @@
       {
         "id": "mapa_perseo",
         "titulo": "De una isla chica a los dos extremos del mundo",
-        "texto": "Perseo salió de Sérifos, una isla chiquita del mar Egeo, y llegó más lejos que casi cualquier héroe. Fue al oeste del todo, donde vivían las Gorgonas, en el borde del mundo conocido. Después voló al este, hasta la roca de Andrómeda, en la costa de Jaffa. Y volvió para fundar Micenas, una ciudad de piedra en el Peloponeso de la que todavía hay restos. Perseo tocó los dos extremos del mapa y dejó, al final, su marca en él.",
+        "texto": "Perseo salió de Sérifos, una isla chiquita del mar Egeo, y llegó muy, muy lejos. Fue al oeste del todo, donde vivían las Gorgonas, en el borde del mundo conocido. Después voló al este, hasta la roca de Andrómeda, en la costa de Jaffa. Y volvió para fundar Micenas, una ciudad de piedra en el Peloponeso de la que todavía hay restos. Perseo viajó de una punta a la otra del mapa y dejó, al final, su marca en él.",
         "porque": "La roca de Andrómeda no es solo un cuento: en la antigüedad se señalaba una roca de verdad en la costa de Jope. Y Micenas existió. El viaje de Perseo muestra que muchos mitos empezaban en lugares reales, y que una historia servía para acordarse de un sitio lejano al que alguna vez llegó un barco.",
         "fuente": "mapa:perseo",
         "estado": "publicado"
@@ -819,7 +819,7 @@
       {
         "id": "mapa_dedalo",
         "titulo": "El vuelo que bautizó un mar",
-        "texto": "Dédalo era un inventor de Atenas, y su ingenio lo llevó hasta Creta, donde construyó el laberinto más famoso del mundo. Para escapar de la isla hizo algo que nadie había hecho: unas alas de plumas y cera para él y para su hijo Ícaro. Volaron sobre el mar Egeo. Ícaro, entusiasmado, subió demasiado alto; el sol ablandó la cera y cayó al agua. Ese mar, todavía hoy, se llama Icario. Dédalo siguió volando y llegó a salvo hasta Sicilia. Su vuelo dejó su marca en el mapa de verdad.",
+        "texto": "Dédalo era un inventor de Atenas, y su ingenio lo llevó hasta Creta, donde construyó el laberinto más famoso del mundo. Para escapar de la isla hizo algo asombroso: unas alas de plumas y cera para él y para su hijo Ícaro. Volaron sobre el mar Egeo. Ícaro, entusiasmado, subió demasiado alto; el sol ablandó la cera y cayó al agua. Ese mar, todavía hoy, se llama Icario. Dédalo siguió volando y llegó a salvo hasta Sicilia. Su vuelo dejó su marca en el mapa de verdad.",
         "porque": "Cerca de la isla de Icaria, el mar lleva el nombre de Ícaro: un lugar real que guarda la memoria de un mito. Los griegos hacían esto seguido, le ponían a un mar o a una isla el nombre de una historia. Así, navegar era también acordarse de los cuentos, y el mapa se leía como un libro.",
         "fuente": "mapa:dedalo",
         "estado": "publicado"
@@ -901,7 +901,7 @@
         "id": "mjolnir",
         "titulo": "El cabello de Sif",
         "texto": "Cuando Loki, en una broma, le corta el pelo a Sif, la esposa de Thor, él lo obliga a conseguir un reemplazo. Loki termina apostando su propia cabeza a que dos hermanos enanos no pueden hacer nada tan bueno, y ellos forjan, entre otros tesoros, el martillo Mjölnir.",
-        "porque": "Algunas de las mejores herramientas nacen como reparación de un error propio. Thor recibe el arma que lo define gracias a una travesura ajena que salió mal.",
+        "porque": "A veces de un lío sale algo maravilloso. Thor recibió el martillo que lo hace famoso gracias a una travesura de Loki que salió mal.",
         "fuente": "ordena:mjolnir",
         "estado": "publicado"
       },
@@ -909,22 +909,22 @@
         "id": "jotunheim",
         "titulo": "El Viaje a Jotunheim",
         "texto": "Thor viaja con sus compañeros al castillo del gigante Útgarða-Loki, que los somete a una serie de pruebas humillantes. Loki pierde una competencia de comer contra un rival veloz; el sirviente de Thor pierde una carrera contra otro. Thor bebe de un cuerno gigante y apenas logra bajar su nivel; intenta levantar del piso a un gato gris y solo consigue despegarle una pata; lucha contra una anciana llamada Elli y termina de rodillas. Humillado, se retira a dormir. A la mañana siguiente, el gigante le revela la verdad completa: cada prueba escondía una fuerza imposible de vencer, disfrazada de algo cotidiano. El cuerno estaba conectado al océano entero — por eso ahora existen las mareas. El gato gris era la Serpiente que rodea el mundo, y Thor la había alzado tanto que casi tocó el cielo. Y la anciana Elli era la Vejez en persona: nadie, ni siquiera un dios, puede ganarle un pulso a la vejez.",
-        "porque": "Una derrota puede no ser lo que parece. Thor no sabía que estaba enfrentando al océano, al tiempo y a una serpiente que envuelve el mundo entero, y aun así logró moverlos un poco. Reconocer que existen fuerzas —el paso del tiempo, la naturaleza— que ni el más fuerte del panteón puede vencer no es debilidad: es la diferencia entre perder de verdad y no entender todavía contra qué se estaba peleando.",
+        "porque": "Una derrota puede no ser lo que parece. Thor no sabía que estaba enfrentando al mar, a la vejez y a una serpiente que rodea el mundo entero, y aun así logró moverlos un poco. Hay fuerzas, como el paso del tiempo, que ni el dios más fuerte puede vencer. Perder contra ellas no lo hace débil.",
         "fuente": "ordena:jotunheim",
         "estado": "publicado"
       },
       {
         "id": "companero_viajes",
         "titulo": "El compañero de viajes",
-        "texto": "Una mañana, Thor despertó y Mjölnir no estaba. El gigante Thrym lo había robado y pedía un rescate imposible: casarse con la diosa Freya. A Heimdall se le ocurrió una idea mejor... y peor: disfrazar a Thor de novia, con velo y vestido. Loki se ofreció a acompañarlo como dama de compañía. En pleno banquete de bodas, la «novia» se comió un buey entero y ocho salmones. Thrym desconfió, pero Loki explicaba todo: «Hace ocho días que no come, de los nervios». Cuando por fin trajeron a Mjölnir para bendecir la boda, Thor lo agarró, se arrancó el velo, y los gigantes entendieron demasiado tarde a quién habían invitado.",
-        "porque": "Los nórdicos admiraban la fuerza, pero se contaban este mito para reírse y recordar algo serio: la fuerza sola no recupera un martillo robado. Thor necesitó el ingenio de Loki, y Loki necesitó los músculos de Thor: los opuestos que se complementan hacen el mejor equipo. Y una cultura que puede reírse de su dios más fuerte es una cultura que lo quiere de verdad.",
+        "texto": "Una mañana, Thor despertó y Mjölnir no estaba. El gigante Thrym lo había robado y pedía un rescate imposible: casarse con la diosa Freya. A Heimdall se le ocurrió una idea buenísima... y vergonzosa para Thor: disfrazarlo de novia, con velo y vestido. Loki se ofreció a acompañarlo como dama de compañía. En pleno banquete de bodas, la «novia» se comió un buey entero y ocho salmones. Thrym desconfió, pero Loki explicaba todo: «Hace ocho noches que no come, de las ganas de venir». Cuando por fin trajeron a Mjölnir para bendecir la boda, Thor lo agarró, se arrancó el velo, y los gigantes entendieron demasiado tarde a quién habían invitado.",
+        "porque": "Los nórdicos admiraban la fuerza, pero se contaban este mito para reírse y recordar algo serio: la fuerza sola no recupera un martillo robado. Thor necesitó la idea de Heimdall y la labia de Loki, y ellos necesitaron los músculos de Thor: los opuestos que se complementan hacen el mejor equipo. Y una cultura que puede reírse de su dios más fuerte es una cultura que lo quiere de verdad.",
         "fuente": "vinculo:loki",
         "estado": "publicado"
       },
       {
         "id": "espejo_heracles",
         "titulo": "El espejo de la fuerza",
-        "texto": "Lejos del norte, los griegos tenían a Hércules: el héroe más fuerte de todos, que enfrentó leones, hidras y bestias imposibles en sus famosos trabajos. Thor comparte con él la fuerza descomunal y el trabajo de defender a la gente, aunque en vez de trabajos tenga gigantes y un martillo. Dos campeones que cargan el mundo al hombro.",
+        "texto": "Lejos del norte, los griegos tenían a Hércules: su héroe más famoso, que enfrentó leones, hidras y bestias imposibles en sus famosos trabajos. Thor comparte con él la fuerza descomunal y el trabajo de defender a la gente, aunque en vez de trabajos tenga gigantes y un martillo. Dos campeones que cargan el mundo al hombro.",
         "porque": "Ver a Thor junto a Hércules enseña que el héroe fortísimo que enfrenta monstruos existía en los dos mundos. Que los dos usen su fuerza para proteger, y no para dominar, cuenta qué esperaban esos pueblos de un verdadero héroe.",
         "fuente": "espejo:heracles",
         "estado": "publicado"
@@ -1021,8 +1021,8 @@
       {
         "id": "pelo_sif",
         "titulo": "La travesura del pelo de oro",
-        "texto": "Una noche, Loki vio el famoso cabello dorado de Sif y no pudo resistirse: se lo cortó entero, por pura travesura. La risa le duró poco. Thor exigió que lo arreglara, y Loki tuvo que viajar hasta los enanos, los mejores herreros de los nueve mundos, para conseguir un cabello nuevo de oro verdadero, que brilla al sol y crece como pelo real. Pero ni ahí paró: presumió tanto del regalo que apostó su propia cabeza a que dos hermanos enanos no podrían forjar nada mejor. Perdió — de esa competencia salió el martillo de Thor —, aunque zafó con un tecnicismo digno de él: había apostado la cabeza, sí... pero el cuello no, y nadie podía tocar una sin el otro.",
-        "porque": "Los nórdicos contaban esta historia para explicar de dónde salieron los tesoros de sus dioses: hasta el martillo de Thor nació de una broma que salió mal. Y el tecnicismo final no es trampa menor: en esa cultura la palabra dada era ley, y encontrarle el borde exacto a un pacto era una forma de inteligencia tan admirada como temida.",
+        "texto": "Un día, Loki vio el famoso cabello dorado de Sif y no pudo resistirse: se lo cortó entero, por pura travesura. La risa le duró poco. Thor exigió que lo arreglara, y Loki tuvo que ir a ver a los enanos, herreros maravillosos, para conseguir un cabello nuevo de oro verdadero, que crece como pelo real. Pero ni ahí paró: apostó su propia cabeza a que dos hermanos enanos no podrían forjar nada igual de bueno. Perdió, porque de esa competencia salió el martillo de Thor, aunque zafó con una trampa digna de él: había apostado la cabeza, sí, pero el cuello no, y nadie podía tocar una sin tocar el otro.",
+        "porque": "Los nórdicos contaban esta historia para explicar de dónde salieron los tesoros de sus dioses: hasta el martillo de Thor nació de una broma que salió mal. Y la salida de Loki muestra que, para escaparse de un apuro, él sabía buscarle la vuelta a cada palabra.",
         "fuente": "vinculo:sif",
         "estado": "publicado"
       },
@@ -1038,7 +1038,7 @@
         "id": "espejo_hermes",
         "titulo": "El espejo de la astucia",
         "texto": "Lejos del norte, los griegos tenían a Hermes: el mensajero veloz y astuto que cruza entre dioses y mortales. Loki comparte con él la rapidez y el ingenio, aunque sus travesuras a veces llegan más lejos. Dos espíritus inquietos, imposibles de encasillar.",
-        "porque": "Poner a Loki frente a Hermes enseña que el personaje ingenioso aparece en toda mitología. Es el que recuerda que ser vivo y rápido también mueve el mundo.",
+        "porque": "Loki y Hermes se parecen en algo: los dos son de lo más ingeniosos. En el norte y en Grecia contaron que la viveza y la rapidez también mueven el mundo.",
         "fuente": "espejo:hermes",
         "estado": "publicado"
       },
@@ -1118,15 +1118,15 @@
       {
         "id": "base",
         "titulo": "El Padre de Todos",
-        "texto": "Odín es el Padre de Todos, el más sabio de los dioses nórdicos. Tiene dos cuervos, Hugin y Munin, que vuelan por el mundo entero y vuelven cada mañana a contarle todo lo que vieron. Quería tanto la sabiduría que viajó hasta el pozo de Mimir, donde estaba el agua del conocimiento más profundo. El guardián le pidió algo muy valioso a cambio: uno de sus ojos. Odín aceptó el intercambio sin dudarlo, y desde entonces ve menos con los ojos... pero entiende mucho más con la mente.",
-        "porque": "El conocimiento tiene un precio: tiempo, esfuerzo, a veces algo que nos importa mucho. Para los nórdicos la sabiduría valía más que cualquier tesoro, y Odín lo demostró.",
+        "texto": "Odín es el Padre de Todos, el más sabio de los dioses nórdicos. Tiene dos cuervos, Hugin y Munin, que vuelan por el mundo entero y vuelven cada mañana a contarle todo lo que vieron. Quería tanto la sabiduría que viajó hasta el pozo de Mimir, donde estaba el agua del conocimiento más profundo. El guardián le pidió algo muy valioso a cambio: uno de sus ojos. Odín aceptó el intercambio, y desde entonces ve menos con los ojos... pero entiende mucho más con la mente.",
+        "porque": "El conocimiento tiene un precio: tiempo, esfuerzo, a veces algo que nos importa mucho. Para los nórdicos la sabiduría valía muchísimo, y Odín lo demostró.",
         "fuente": "descubrimiento",
         "estado": "publicado"
       },
       {
         "id": "ojo_pozo",
         "titulo": "El ojo en el pozo",
-        "texto": "En las raíces del árbol del mundo hay un pozo que guarda la sabiduría más antigua, y lo cuida un gigante llamado Mimir. Odín quiso beber de esa agua para ver más allá de lo que cualquier dios había visto. Mimir le puso una condición: nada se toma gratis, ni siquiera el conocimiento. Odín no dudó: se sacó su propio ojo y lo dejó caer en el pozo. Bebió, y desde ese día ve el mundo con un solo ojo — pero ve más lejos que cualquiera con dos.",
+        "texto": "En las raíces del árbol del mundo hay un pozo que guarda sabiduría y conocimiento, y lo cuida un gigante llamado Mimir. Odín quiso beber de esa agua para saber todavía más. Mimir le puso una condición: nada se toma gratis, ni siquiera el conocimiento. Odín aceptó: dejó uno de sus ojos como prenda, y el ojo quedó en el fondo del pozo. Bebió, y desde ese día ve el mundo con un solo ojo, pero entiende mucho más.",
         "porque": "Los nórdicos admiraban a Odín porque buscaba sabiduría de verdad, no la que se consigue fácil. Este mito dice algo que todavía suena cierto: el conocimiento que más vale siempre cuesta algo, y quien lo busca en serio está dispuesto a pagarlo sin poner excusas.",
         "fuente": "ordena:pozo_mimir",
         "estado": "publicado"
@@ -1134,8 +1134,8 @@
       {
         "id": "vinculo_frigg",
         "titulo": "Lo que Frigg sabe",
-        "texto": "Odín cruzó los nueve mundos buscando sabiduría: entregó un ojo en el pozo de Mimir, les hizo preguntas a gigantes, descifró secretos antiguos. Pero en su propio salón vivía alguien que no necesitaba viajar. Frigg, su esposa, conoce el destino de todos los seres — cómo empieza y cómo termina cada historia — y sin embargo no lo cuenta nunca. Él junta el saber pedazo por pedazo, pagando cada uno; ella lo guarda entero, en silencio. Y ninguno de los dos sabe más que el otro: saben distinto.",
-        "porque": "Para los nórdicos el destino ya estaba hilado y nadie podía cambiarlo, ni siquiera los dioses. Por eso imaginaron dos formas de sabiduría: la de Odín, que se sale a buscar y se paga cara, y la de Frigg, que se guarda porque decirla no cambiaría nada. Es la manera antigua de mostrar que saber y decir no son lo mismo — y que a veces callar también es sabiduría.",
+        "texto": "Odín salió a buscar sabiduría por todas partes: entregó un ojo en el pozo de Mimir, les hizo preguntas a gigantes, descifró secretos antiguos. Pero en su propio salón vivía alguien que no necesitaba viajar. Frigg, su esposa, conoce el destino de todos los seres y, sin embargo, no lo cuenta nunca. Él junta el saber pedazo por pedazo, pagando cada uno; ella lo guarda entero, en silencio. Son dos maneras distintas de saber.",
+        "porque": "Para los nórdicos el destino ya estaba hilado y nadie podía cambiarlo, ni siquiera los dioses. Por eso imaginaron dos formas de sabiduría: la de Odín, que se sale a buscar y se paga cara, y la de Frigg, que se guarda porque decirla no cambiaría nada. Es una manera antigua de mostrar que saber y decir no son lo mismo, y que a veces callar también es sabiduría.",
         "fuente": "vinculo:frigg",
         "estado": "publicado"
       },
@@ -1150,15 +1150,15 @@
       {
         "id": "encrucijada_duelo",
         "titulo": "La pregunta que nadie podía contestar",
-        "texto": "Odín oyó hablar de Vafthrúdnir, el gigante más sabio, y quiso medirse con él. Frigg le pidió que no fuera. Fue igual, disfrazado de viajero y con un nombre falso, Gagnrád.\n\nEl gigante le ofreció un asiento, pero Odín se quedó de pie, y así le tomaron examen: cómo se llama el caballo que trae el día, cuál es el río que separa a los gigantes de los dioses. Odín contestó todo, y recién ahí se sentó. Entonces preguntó él. De dónde vino la tierra. De dónde el viento, que nadie ve. Quiénes van a quedar cuando termine el mundo. El gigante no falló ni una sola vez.\n\nOdín hizo la última: «¿Qué le dijo Odín al oído a su hijo Balder?». Hubo un silencio largo. El gigante lo miró y por fin entendió con quién estaba hablando. «Eso no lo sabe nadie más que vos», respondió. «Me medí con Odín, y siempre vas a ser el más sabio.»",
-        "porque": "Este poema servía para dos cosas a la vez: era un cuento con suspenso y una manera de memorizar cómo creían que era el universo, pregunta por pregunta. Y el final deja una idea para pensar. Hay cosas que se aprenden estudiando y otras que solo sabe quien las vivió. Nunca nadie contó qué le dijo Odín a Balder. El secreto sigue guardado.",
+        "texto": "Odín oyó hablar de Vafthrúdnir, un gigante muy sabio, y quiso medirse con él. Frigg le pidió que no fuera. Fue igual, disfrazado de viajero y con un nombre falso, Gagnrád.\n\nEl gigante le ofreció un asiento, pero Odín se quedó de pie, y así le tomaron examen: cómo se llama el caballo que trae el día, cuál es el río que separa a los gigantes de los dioses. Odín contestó todo, y recién ahí se sentó. Entonces preguntó él. De dónde vino la tierra. De dónde el viento, que nadie ve. Quiénes van a quedar cuando termine el mundo. El gigante no falló ni una sola vez.\n\nOdín hizo la última: «¿Qué le dijo Odín al oído a su hijo Balder?». Hubo un silencio largo. El gigante lo miró y por fin entendió con quién estaba hablando. «Eso no lo sabe nadie más que vos», respondió. «Me medí con Odín, y siempre vas a ser el más sabio.»",
+        "porque": "Este poema servía para dos cosas a la vez: era un cuento con suspenso y una manera de memorizar cómo creían que era el universo, pregunta por pregunta. Y el final deja una idea para pensar. Hay cosas que se aprenden estudiando y otras que solo sabe quien las vivió. El poema nunca cuenta qué le dijo Odín a Balder. El secreto sigue guardado.",
         "fuente": "encrucijada:duelo_preguntas",
         "estado": "publicado"
       },
       {
         "id": "reliquia_gungnir",
         "titulo": "La lanza que no sabe errar",
-        "texto": "Gungnir la hicieron unos enanos, los hijos de Ivaldi, los mismos que tejieron el pelo de oro de Sif. Loki se la llevó a Odín como regalo y le explicó cómo funcionaba con una sola frase: esta lanza no erra nunca.\n\nPara un rey que se pasó la vida buscando saberlo todo, era un regalo raro. Con Gungnir no hacía falta puntería, ni fuerza, ni práctica. Había que estar completamente seguro antes de lanzarla, porque después no había manera de equivocarse, ni de arrepentirse.\n\nEn la punta tenía runas grabadas, las letras secretas del norte. Un poema antiguo cuenta los lugares donde se tallaban runas poderosas: en el escudo del sol, en la oreja de un caballo, en la garra del lobo, en el pico del águila. Y ahí, en la lista, está la punta de Gungnir.",
+        "texto": "Gungnir la hicieron unos enanos, los hijos de Ivaldi, los mismos que tejieron el pelo de oro de Sif. Loki se la llevó a Odín como regalo y le explicó cómo funcionaba con una sola frase: esta lanza no erra nunca.\n\nPara un rey que se pasó la vida buscando saberlo todo, era un regalo raro. Con Gungnir no hacía falta puntería ni práctica. Había que estar completamente seguro antes de lanzarla, porque después no había manera de equivocarse, ni de arrepentirse.\n\nEn la punta tenía runas grabadas, las letras secretas del norte. Un poema antiguo cuenta los lugares donde se tallaban runas poderosas: en el escudo del sol, en la oreja de un caballo, en la garra del lobo, en el pico del águila. Y ahí, en la lista, está la punta de Gungnir.",
         "porque": "Los pueblos del norte usaban runas para grabar letras en lanzas y espadas de verdad, y algunas todavía se leen. Creían que una palabra grabada le daba fuerza al objeto. Por eso el arma del dios más sabio no es la más grande ni la más pesada: es la que lleva algo escrito.",
         "fuente": "reliquia:gungnir",
         "estado": "publicado"
@@ -1232,7 +1232,7 @@
         "id": "base",
         "titulo": "La diosa de la magia",
         "texto": "Freya es la diosa nórdica del amor y de la magia seidr, la más poderosa de todas las magias. Viaja en un carro tirado por dos gatos y tiene una capa de plumas de halcón que le permite volar como un pájaro. Fue ella quien les enseñó magia a los propios dioses, y hasta Odín, el más sabio, la practicaba.",
-        "porque": "En los mitos nórdicos, la magia más poderosa la maneja una diosa. Y Freya muestra algo más: enseñar lo que uno sabe también es una forma de poder.",
+        "porque": "En los mitos nórdicos, la magia más poderosa la enseñó una diosa. Y Freya muestra algo más: enseñar lo que uno sabe también es una forma de poder.",
         "fuente": "descubrimiento",
         "estado": "publicado"
       },
@@ -1248,7 +1248,7 @@
         "id": "espejo_afrodita",
         "titulo": "El espejo del amor",
         "texto": "Lejos del norte, los griegos tenían a Afrodita: diosa del amor y la belleza que enciende el enamoramiento en dioses y mortales. Freya comparte con ella ese poder, y le agrega el coraje de la guerrera. Distintas, pero hermanas en lo que representan.",
-        "porque": "Poner a Freya frente a Afrodita revela que el amor tuvo diosa en todas partes. Que Freya además pelee enseña que cada cultura le agregó a la idea algo de sí misma.",
+        "porque": "En el norte y en Grecia imaginaron una diosa del amor. Pero Freya además cabalga a las batallas: cada pueblo le puso a la suya algo propio.",
         "fuente": "espejo:afrodita",
         "estado": "publicado"
       }
