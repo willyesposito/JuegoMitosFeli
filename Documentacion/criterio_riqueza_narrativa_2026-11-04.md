@@ -124,6 +124,17 @@ La puesta en escena es interpretación; el episodio sale de los capítulos del j
 | Hathor | La leona ve el campo rojo y se calma | La leona que bebió cerveza roja |
 | Maat | Pone su pluma frente al corazón | La pluma frente al corazón |
 
+Las últimas cuatro de la tanda:
+
+| Personaje | Episodio elegido | Fuente |
+|---|---|---|
+| Horus | Alza la lanza contra Set, hecho hipopótamo rojo | Capítulo «El hipopótamo rojo» |
+| Eco | Hera le quita la voz | La misma de la quinta tanda (Ovidio, *Metamorfosis* 3.356) |
+| Apolo | Apunta a la serpiente de Delfos | Himno homérico a Apolo 300-310: «with his strong bow the lord, the son of Zeus, killed the bloated, great she-dragon» (https://www.gutenberg.org/cache/epub/348/pg348.txt) |
+| Aquiles | El río se levanta contra él | Ilíada 21, trad. Butler: «the river raised a high wave and attacked him» y «beating on his shield» (https://www.gutenberg.org/cache/epub/2199/pg2199.txt) |
+
+Las escenas de Apolo y Aquiles no están contadas en los capítulos del juego. La figura del dios del río es interpretación.
+
 Si una carta trae a otro personaje del juego, se adjunta la carta de ese personaje al pedido (regla de Willy, 23/12/2026). Con ese criterio se igualaron Dioniso (en Midas), Eneas (en Sibila), Apolo (en Dafne) y las cabezas de Cerbero.
 
 ## Fuentes y límites de la investigación
