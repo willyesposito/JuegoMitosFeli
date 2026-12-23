@@ -29,6 +29,7 @@ let mano = [];          // ids de las cartas que se ofrecen
 let elegida = null;
 let fallidas = [];
 let cruce3d = null;
+const conError = new Set(); // empezar de cero no devuelve el "a la primera"
 
 const el = id => document.getElementById(id);
 
@@ -163,7 +164,7 @@ async function viaje(p, bien) {
 function acierto(d, p, respuesta) {
   const e = estadoCruce(), nueva = !yaFue(d, p.id), primera = !estaResuelto(d);
   if (nueva) e.completados.push(clave(d, p.id));
-  const deUna = fallidas.length === 0;
+  const deUna = !conError.has(d.id);
   if (nueva && deUna && !e.estrellas.includes(d.id)) e.estrellas.push(d.id);
   encenderCapitulo(p.id, respuesta.capitulo.id);
   guardarEstado();
@@ -189,6 +190,7 @@ function acierto(d, p, respuesta) {
 
 function error(d, p) {
   fallidas.push(p.id);
+  conError.add(d.id);
   elegida = null;
   fase = "eligiendo";
   document.body.classList.remove("viajando");
@@ -279,6 +281,7 @@ function mostrarVacio() {
   el("cruce").classList.remove("oculto");
   el("cruce-catalogo").classList.remove("oculto");
   el("cruce-mandar").addEventListener("click", mandar);
+  el("cruce-cero").addEventListener("click", () => { if (fase === "eligiendo") abrir(actual); });
   montarDeslizador(el("cruce-catalogo"));
   abrir(catalogo.find(d => !estaResuelto(d)) || catalogo[0]);
 })();

@@ -33,7 +33,7 @@
 .reliquia-placa h2 { font: 800 1.35rem/1.2 var(--inscripcion); color: var(--oro); text-wrap: balance; }
 .reliquia-placa > p { margin-top: 3px; font: 400 1.1875rem/1.36 var(--lectura); text-wrap: pretty; }
 .reliquia-placa .progreso { max-width: 320px; margin: 12px auto 0; }
-.reliquia-accion { display: grid; justify-items: center; margin-top: 12px; }
+.reliquia-accion { display: flex; justify-content: center; align-items: center; gap: 12px; margin-top: 12px; }
 .progreso:not(.oculto) + .reliquia-accion { margin: 4px 0 -8px; }
 
 /* Los nichos de abajo: cada reliquia en su medallón */

@@ -209,7 +209,12 @@ function render() {
   } else if (s === "piedra") {
     el("reliquia-nombre").textContent = "Una reliquia dormida";
     el("reliquia-texto").textContent = r.enigma;
-    accion.replaceChildren(boton("Que se limpie sola", "boton--llano", limpiarSola));
+    const cero = boton("", "", () => abrir(actual));
+    cero.className = "moneda";
+    cero.setAttribute("aria-label", "Empezar de cero");
+    cero.dataset.cero = "";
+    cero.innerHTML = iconoUI("reiniciar");
+    accion.replaceChildren(cero, boton("Que se limpie sola", "boton--llano", limpiarSola));
   } else {
     el("reliquias-guia").textContent = "Todavía está en sombras";
     el("reliquia-nombre").textContent = "¿Qué será?";

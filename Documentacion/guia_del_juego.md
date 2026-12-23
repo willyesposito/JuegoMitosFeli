@@ -2,7 +2,7 @@
 
 Cómo funciona Mundo de Mitos hoy: qué desbloquea qué, cuándo hay premio, qué pasa al fallar y qué cambia con la dificultad.
 
-Al día con la versión **3.40.5** (23/12/2026). Describe lo que está publicado. Lo que está en borrador figura aparte, al final.
+Al día con la versión **3.40.6** (23/12/2026). Describe lo que está publicado. Lo que está en borrador figura aparte, al final.
 
 ## 1. El juego en un minuto
 
@@ -163,6 +163,8 @@ No piden ninguna carta, así que siempre hay algo para jugar.
 | El Viaje al Mictlán | 5 etapas | Un sobre por etapa; capítulo de Mictlantecuhtli | Un héroe de oro azteca |
 
 El héroe de regalo se abre en el Oráculo **sin adivinar**, es al azar entre los que faltan y se da una sola vez por juego. Si el capítulo es de una carta que todavía no se tiene, queda guardado y se enciende al conseguirla.
+
+**Empezar de cero:** todos los juegos con tablero tienen el botón de la flecha circular. Reinicia solo lo que se está jugando y no quita nada ganado ni devuelve una ayuda ya usada. En las Reliquias aparece mientras se limpia una piedra; en Cielo y Mapa, al empezar a trazar. El Oráculo no lo tiene.
 
 **Si se falla:**
 
