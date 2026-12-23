@@ -6,6 +6,7 @@
 import { T, G, azar } from './motor.js';
 import { Base, vivir } from './base.js';
 import { Particulas, Humo, Fondo, Anillo } from './efectos.js';
+import { Relevo, quita, mallaLugar } from './islas-listas.js';
 import { caja, cil, toro, bola, pieza, mueve, junta, ruido, materialPiedra, malla, plano, resplandor, rayo, fuego } from './formas.js';
 
 const TAU = Math.PI * 2, ORO = [1, .70, .30], ARENA = [.66, .50, .36], AZUL = [.10, .24, .52], ROJO = [.52, .15, .09], VERDE = [.10, .36, .30], NEGRO = [.055, .05, .075];
@@ -115,7 +116,9 @@ class Sala extends Base {
     super(M); const { esc, s, tl } = this; Object.assign(s, { vin: .46, brillo: .62, croma: .0010 }); this.luzC = [1.7, 1.05, .5]; this.luzD = [0, .4, .7]; this.flashC = [1, .92, .74]; this.zona = () => null; this.k = 0; this.a = 0; this.va = 0; this.peso = 0; this.claro = 0; this.claroM = 0; this.cola = [];
     this.fondo = new Fondo(F_FONDO, { uK: { value: 0 } }); Object.assign(this.fondo.material, { transparent: false, depthTest: true }); this.fondo.renderOrder = 1; esc.add(this.fondo);
     const g = this.g = new T.Group; esc.add(g); const u = this.u = { uLp: { value: new T.Vector3(0, 1.1, .75) }, uLc: { value: new T.Vector3(1.9, 1.10, .52) }, uK: { value: 0 }, uEsc: { value: 1 }, uFx: { value: 0 }, uLuna: { value: .30 } }, mat = materialPiedra(u), cerca = materialPiedra({ ...u, uLuna: { value: .85 } });
-    g.add(malla(sala(), mat), malla(pie(), cerca));
+    const simple = [malla(sala(), mat), malla(pie(), cerca)]; g.add(...simple);
+    // la sala preparada en el taller trae seis pebeteros más, que alumbran las columnas del fondo
+    this.relevo = new Relevo('sala', l => { quita(...simple); g.add(mallaLugar(l, { uK: u.uK, uFx: u.uFx }, { max: 8, noche: 1.5, fin: 2.6 })); for (const x of [-1, 1]) for (const [X, z] of [[2.0, -1.40], [3.9, -.35], [5.4, -1.8]]) this.fuegos.push(this.fuego(x * X, .945, z)); });
     const w = new T.Mesh(new T.PlaneGeometry(3.0, 2.1), new T.ShaderMaterial({ vertexShader: 'varying vec2 vUv;void main(){vUv=uv;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}', fragmentShader: 'varying vec2 vUv;uniform sampler2D t,uN;uniform float uK,uT;void main(){float a=texture2D(t,vUv).r;float n=texture2D(uN,vUv*.5+vec2(uT*.006,-uT*.012)).r;float o=exp(-pow(abs(vUv.y-fract(uT*.05)*1.6+.3)*5.,2.));gl_FragColor=vec4(vec3(1.5,.86,.32)*a*uK*(.16+.42*n*n+.75*o),0.);}', uniforms: { t: { value: signos() }, uN: G.uN, uT: G.uT, uK: { value: 0 } }, transparent: true, depthWrite: false, blending: T.CustomBlending, blendSrc: T.OneFactor, blendDst: T.OneFactor })); w.position.set(0, 1.15, -3.48); w.renderOrder = 3; g.add(w); this.pared = w.material.uniforms;
     // la cruz y los dos platos, que siempre cuelgan derechos
     this.cruz = malla(cruz(), cerca); this.cruz.position.set(0, EJE, 0); g.add(this.cruz); const pl = plato(); this.platos = [-1, 1].map(() => { const q = new T.Group; q.add(malla(pl, cerca)); g.add(q); return q; });
@@ -123,7 +126,7 @@ class Sala extends Base {
     this.plu = new T.Group; const uP = { ...u, uK: { value: .55 }, uLuna: { value: .8 }, uLp: { value: new T.Vector3(0, .25, .40) }, uLc: { value: new T.Vector3(.75, .75, .8) } }; this.plu.add(malla(pluma(), materialPiedra(uP))); this.plu.position.y = -CADENA - .05; this.haloP = resplandor([.75, .85, 1.25], 1.1); this.haloP.position.y = -CADENA + .2; this.platos[1].add(this.plu, this.haloP);
     this.piedras = Array.from({ length: PIEDRAS }, (_, i) => { const m = malla(piedra(i + 1), cerca), a = i * 2.4 + .9; m.visible = false; m.userData = { x: Math.cos(a) * .150, z: Math.sin(a) * .125 + .02, y: -CADENA + .035 + (i > 3 ? .06 : 0), t: -1, s: -1, r: i }; this.platos[0].add(m); return m; });
     // fuegos, polvo dorado, humo del incienso
-    this.fuegos = [-1, 1].map(q => { const f = fuego([2.6, .95, .28], .34, .52), h = resplandor([2.0, .95, .40], 1.7); f.position.set(q * .98, .70, .10); h.position.set(q * .98, .86, .10); g.add(f, h); return { f, h }; });
+    this.fuego = (x, y, z) => { const f = fuego([2.6, .95, .28], .34, .52), h = resplandor([2.0, .95, .40], 1.7); f.position.set(x, y, z); h.position.set(x, y + .16, z); g.add(f, h); return { f, h }; }; this.fuegos = [-1, 1].map(q => this.fuego(q * .98, .70, .10));
     this.rayo = rayo([1.25, .85, .42], 2.0, 3.2); this.rayo.rotation.z = Math.PI; this.rayo.position.set(0, .05, -.4); g.add(this.rayo);
     g.add(this.motas = new Particulas({ tipo: 'polvo', n: 130, semilla: 12, orden: 22, gen: r => ({ p: [(r() - .5) * 2.6, r() * 2.6, (r() - .6) * 2.4], v: [(r() - .5) * .05, .015 + r() * .05, 0], t0: -r() * 11, vida: 11, tam: .004 + r() * .008 }), arr: .01, bucle: 11, turb: .35, c0: [1.6, 1.05, .42], c1: [1.1, .7, .5] }));
     g.add(this.humo = new Humo({ n: 22, semilla: 6, orden: 5, prof: true, nace: false, gen: r => ({ p: [(r() - .5) * 2.4, 0, -2.6 + r() * .8], v: [(r() - .5) * .10, .10 + r() * .14, 0], t0: -r() * 14, vida: 14, tam: .5 + r() * .7 }), arr: .03, bucle: 14, turb: .4, c0: [.07, .038, .030], c1: [.32, .19, .11], foco: [0, .9, -1.6], focoC: [.55, .30, .12], radio: 1.4, k: .26 }));
@@ -144,13 +147,13 @@ class Sala extends Base {
     this.d = Math.max(1.90 / (2 * tg) * M.h / z.alto, 2.0 / (2 * tg) * M.h / z.ancho); c.setViewOffset(M.w, M.h, M.w / 2 - z.x, M.h / 2 - z.y, M.w, M.h);
   }
   cada(t) {
-    const { M, u } = this, c = M.cam, q = M.reducido ? 0 : 1, dt = Math.min(.05, Math.max(0, t - (this.tA ?? t))); this.tA = t; this.k += (1 - this.k) * (q ? 1 - Math.exp(-dt * 2.2) : 1); this.claro += (this.claroM - this.claro) * (1 - Math.exp(-dt * 2.2));
+    const { M, u } = this, c = M.cam, q = M.reducido ? 0 : 1, dt = Math.min(.05, Math.max(0, t - (this.tA ?? t))); this.tA = t; const kS = this.relevo.paso(dt, this.k); if (!this.relevo.espera) this.k += (1 - this.k) * (q ? 1 - Math.exp(-dt * 2.2) : 1); this.claro += (this.claroM - this.claro) * (1 - Math.exp(-dt * 2.2));
     const d = this.d * (1 + (1 - this.k) * .22), n = Math.sin(t * 61) * Math.max(0, this.s.temblor) * .012; c.position.set(M.incl.x * .30 * q + n, 1.02 + M.incl.y * .14 * q, d); c.lookAt(M.incl.x * .04 * q, .86, 0); c.updateMatrixWorld();
     // la cruz: resorte con amortiguación, que se pasa un poco y vuelve
     const meta = Math.min(.36, this.peso * .095) - .0; this.va += ((meta - this.a) * 26 - this.va * 2.1) * dt; this.a += this.va * dt; if (!q) { this.a = meta; this.va = 0; }
     const A = this.a + Math.sin(t * .9) * .006 * q; this.cruz.rotation.z = A; this.platos.forEach((p, i) => { const s = i ? 1 : -1; p.position.set(Math.cos(A) * BRAZO * s, EJE + Math.sin(A) * BRAZO * s - .035, 0); p.rotation.z = -this.va * .10 * q; p.rotation.y = Math.sin(t * .4 + i * 2) * .05 * q; });
     const la = q ? 1 + .06 * Math.sin(t * 8.7) + .05 * Math.sin(t * 13.9 + 1) : 1, lat = Math.pow(.5 + .5 * Math.sin(t * 2.5), 6), osc = Math.min(1, this.peso / 4);
-    u.uK.value = (1.15 + this.claro * .75) * la; u.uFx.value = this.k; this.pared.uK.value = this.k * (.50 + this.claro * 1.1); this.uCor.uK.value = 1.05 - osc * .55 + lat * .35; this.halo.material.uniforms.uK.value = (.26 + lat * .16) * (1 - osc * .65) * this.k; this.haloP.material.uniforms.uK.value = (.20 + this.claro * .30) * this.k;
+    u.uK.value = (1.15 + this.claro * .75) * la; u.uFx.value = this.k * kS; this.pared.uK.value = this.k * (.50 + this.claro * 1.1); this.uCor.uK.value = 1.05 - osc * .55 + lat * .35; this.halo.material.uniforms.uK.value = (.26 + lat * .16) * (1 - osc * .65) * this.k; this.haloP.material.uniforms.uK.value = (.20 + this.claro * .30) * this.k;
     this.plu.rotation.set(0, Math.sin(t * .7) * .22 * q, Math.sin(t * 1.1) * .03 * q); this.cor.scale.setScalar(1 + lat * .022 * q);
     for (const { f, h } of this.fuegos) { f.material.uniforms.uK.value = .85 * la * this.k; h.material.uniforms.uK.value = .36 * la * this.k; } this.rayo.material.uniforms.uK.value = (.05 + this.claro * .26) * this.k;
     // las piedras caen al plato o se deshacen

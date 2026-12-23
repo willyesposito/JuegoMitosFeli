@@ -1,7 +1,7 @@
 /* Service worker: deja el juego disponible offline una vez cargado.
    Al cambiar cualquier archivo, subir la versión para que se actualice la caché. */
 
-const VERSION = "feli-mitos-v3.36.1";
+const VERSION = "feli-mitos-v3.37.0";
 const ARCHIVOS = [
   "./",
   "index.html",
@@ -212,6 +212,12 @@ const IMAGENES = [
   "imagenes/islas/reliquias.bin",
   "imagenes/islas/reliquias-noche.webp",
   "imagenes/islas/reliquias-luz.webp",
+  "imagenes/lugares/templo.bin",
+  "imagenes/lugares/templo-noche.webp",
+  "imagenes/lugares/templo-luz.webp",
+  "imagenes/lugares/sala.bin",
+  "imagenes/lugares/sala-noche.webp",
+  "imagenes/lugares/sala-luz.webp",
   "imagenes/reliquias/mjolnir.webp",
   "imagenes/reliquias/gungnir.webp",
   "imagenes/reliquias/hilo_ariadna.webp",
