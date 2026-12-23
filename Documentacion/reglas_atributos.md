@@ -8,7 +8,7 @@ Cada carta tiene seis atributos de 1 a 10. Son una decisión de diseño del jueg
 
 | Valor | Quiere decir |
 |---|---|
-| 10 | El mejor de su mitología en eso. Solo quien está en la lista de techo. |
+| 10 | De lo mejor de su mitología en eso. Solo quien está en la lista de techo. |
 | 8 o 9 | Es de lo que se lo conoce, y su ficha lo cuenta. |
 | 6 o 7 | Lo tiene y lo usa. |
 | 4 o 5 | Ni se destaca ni le falta. |
@@ -26,16 +26,16 @@ Cada carta tiene seis atributos de 1 a 10. Son una decisión de diseño del jueg
 
 ## Techo: quién puede tener 10
 
-Como mucho uno por mitología en cada atributo. Puede quedar vacante.
+Hasta tres por mitología en cada atributo, siempre anotados con nombre. No hace falta llenar los lugares.
 
 | Atributo | Griega | Romana | Nórdica | Egipcia | Hindú | Azteca |
 |---|---|---|---|---|---|---|
-| Fuerza | Heracles | | Thor | Set | Hanuman | Huitzilopochtli |
-| Astucia | Odiseo | | Loki | Thot | Ganesha | Tezcatlipoca |
-| Valentía | Heracles | Camila | Tyr | Horus | Rama | Huitzilopochtli |
-| Magia | Circe | Sibila de Cumas | Freya | Isis | Vishnu | Quetzalcóatl |
-| Liderazgo | Zeus | | Odín | Ra | Vishnu | Huitzilopochtli |
-| Bondad | Hestia | | Balder | Osiris | | |
+| Fuerza | Hércules, Atlas, Aquiles |  | Thor, Fenrir | Set | Hanuman, Shiva, Durga | Huitzilopochtli |
+| Astucia | Ulises, Atenea, Dédalo |  | Loki, Odín | Isis, Thot | Ganesha | Tezcatlipoca |
+| Valentía | Hércules, Aquiles, Héctor | Camila | Thor, Tyr, Sigurd | Horus | Rama, Durga | Huitzilopochtli |
+| Magia | Zeus, Circe, Fénix | La Sibila de Cumas | Odín, Freya | Ra, Isis, Thot | Vishnu, Shiva, Durga | Quetzalcóatl, Tezcatlipoca, Tláloc |
+| Liderazgo | Zeus |  | Odín | Ra, Osiris | Vishnu | Huitzilopochtli |
+| Bondad | Hestia |  | Balder | Osiris, Maat | Hanuman |  |
 
 ## Piso: quién tiene el mínimo
 
@@ -58,6 +58,6 @@ La suma de los seis no puede pasar de **48** en las doradas, **45** en las plate
 
 1. Anotar qué parte de su ficha justifica cada 8, 9 o 10.
 2. Compararla con dos o tres cartas parecidas, de otra mitología si las hay.
-3. Para darle un 10, sacárselo a quien lo tiene en su mitología, en el mismo cambio. Lo mismo vale para un mínimo: se suma a la lista a propósito.
+3. Para darle un 10 o un mínimo, sumarlo a la lista a propósito. Si su mitología ya tiene tres con 10 en ese atributo, uno sale en el mismo cambio.
 4. Si la pista de deducción habla de sus atributos, revisar que siga siendo verdad.
 5. Correr `python3 herramientas/validar_repo.py`.

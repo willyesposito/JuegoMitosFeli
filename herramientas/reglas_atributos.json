@@ -1,12 +1,12 @@
 {
  "topes_suma": {"dorado": 48, "plateado": 45, "normal": 42},
  "techo": {
-  "fuerza": ["heracles", "thor", "set", "hanuman", "huitzilopochtli"],
-  "astucia": ["odiseo", "loki", "thot", "ganesha", "tezcatlipoca"],
-  "valentia": ["heracles", "tyr", "camila", "horus", "rama", "huitzilopochtli"],
-  "magia": ["circe", "freya", "sibila_cumas", "isis", "vishnu", "quetzalcoatl"],
-  "liderazgo": ["zeus", "odin", "ra", "vishnu", "huitzilopochtli"],
-  "bondad": ["hestia", "balder", "osiris"]
+  "fuerza": ["heracles", "atlas", "aquiles", "thor", "fenrir", "set", "hanuman", "shiva", "durga", "huitzilopochtli"],
+  "astucia": ["odiseo", "atenea", "dedalo", "loki", "odin", "isis", "thot", "ganesha", "tezcatlipoca"],
+  "valentia": ["heracles", "aquiles", "hector", "thor", "tyr", "sigurd", "camila", "horus", "rama", "durga", "huitzilopochtli"],
+  "magia": ["zeus", "circe", "fenix", "odin", "freya", "sibila_cumas", "ra", "isis", "thot", "vishnu", "shiva", "durga", "quetzalcoatl", "tezcatlipoca", "tlaloc"],
+  "liderazgo": ["zeus", "odin", "ra", "osiris", "vishnu", "huitzilopochtli"],
+  "bondad": ["hestia", "balder", "osiris", "maat", "hanuman"]
  },
  "piso": {
   "fuerza": {"valor": 1, "quienes": ["helena", "ratatosk", "eco"]},

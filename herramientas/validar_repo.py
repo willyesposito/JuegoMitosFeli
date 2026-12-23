@@ -79,8 +79,8 @@ def validar_atributos(personajes: list) -> list[str]:
                 errores.append(f"{pid}: está en el piso de {k} y tiene {a[k]}")
     for k in ATRIBUTOS:
         usadas = [mitos.get(pid) for pid in reglas["techo"][k]]
-        for m in {m for m in usadas if usadas.count(m) > 1}:
-            errores.append(f"reglas_atributos.json: dos personajes de mitología {m} en el techo de {k}")
+        for m in {m for m in usadas if usadas.count(m) > 3}:
+            errores.append(f"reglas_atributos.json: más de tres personajes de mitología {m} en el techo de {k}")
     return errores
 
 
