@@ -22,7 +22,7 @@ La primera implementación aprobada es la carta en 3D, probada en dos páginas: 
 | Leer un capítulo | Marca de leído, sin ceremonia. | La marca y la galería de obras aparecen al leer lo ganado hasta el momento. |
 | Abrir un sobre en el Oráculo | El sobre flota delante del fuego, se rasga de lado a lado con luz y chispas, y lo de adentro sale volando a su lugar. | Dura unos 2 segundos. Lo que salió ya quedó guardado antes de empezar. |
 | Elegir una carta en el Oráculo | Las cartas cerradas y los hilos flotan alrededor del fuego sagrado. La carta elegida va al centro y lo demás se apaga. | Siempre muestran el dorso: nada delata al personaje. |
-| Ganar un hilo | El tapiz crece en el telar, con una línea de luz en el borde que se teje. | Antes del último hilo nunca se ve la cara. La tela va teñida de su metal. |
+| Ganar un hilo | El tapiz crece en el telar, con una línea de luz en el borde que se teje, y donde estaba la pregunta aparece la pista ganada. | Antes del último hilo nunca se ve la cara. La tela va teñida de su metal. |
 | Mirar una carta en la Colección | La carta flota en una vitrina, sigue al dedo y se da vuelta. | Lleva el metal que ganó. Con la historia completa queda **viva**, en el lugar de su personaje (ver 2 ter). |
 | Trazar en El Cielo | Las estrellas se unen con luz y, al terminar, aparece la figura sobre el cielo. | El cielo está vivo desde el principio. |
 | Recorrer un viaje en El Mapa | El Mediterráneo en relieve, con el mar en movimiento. Un haz de luz marca la próxima parada. | La geografía es real: la forma de las costas no se inventa. |

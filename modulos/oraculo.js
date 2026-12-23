@@ -63,8 +63,10 @@ async function encenderSala() {
 
 /* Pone el contenido de la pantalla y le avisa a la sala dónde quedó cada pieza:
    todo elemento con `data-pieza` (carta, hilo, sobre o tapiz). */
-function pintar(html, { calma = false, nuevas = true, delSobre = false } = {}) {
+function pintar(html, { calma = false, nuevas = true, delSobre = false, preguntando = false } = {}) {
   const main = document.getElementById("oraculo-main");
+  // Fácil o Difícil cambia cómo se dice quién es, no la pregunta de un hilo: ahí no va
+  document.getElementById("oraculo-dilema").classList.toggle("oraculo-dilema--fuera", preguntando);
   main.innerHTML = html;
   main.scrollTop = 0;
   document.getElementById("oraculo-cuenta").innerHTML = `${iconoUI("coleccion")}${personajes.length - candidatosSinDescubrir().length} de ${personajes.length}`;
@@ -326,15 +328,18 @@ function conectarEstante() {
   document.querySelectorAll("[data-tapiz]").forEach(b => b.addEventListener("click", () => pantallaTapiz(b.dataset.tapiz)));
 }
 
-const listaDePistas = (p, n) => { const pistas = pistasDelTapiz(p, n); return pistas.length ? `<ol>${pistas.map(x => `<li>${x}</li>`).join("")}</ol>` : ""; };
-
-// el telar arriba, y al lado lo que se sabe de quien se está tejiendo
-function telarCon(p, hilos, titulo, pistas, falta = "") {
+// el telar arriba, y al lado las pistas ya ganadas de quien se está tejiendo. No van
+// en una placa ni preguntan nada, para que no se confundan con lo que hay que contestar
+function telarCon(p, hilos, nota = "") {
   enElTelar = { p, hilos };
+  const pistas = pistasDelTapiz(p, hilos);
   return `
     <div class="oraculo-mesa oraculo-mesa--telar">
       ${dibujoTapiz(p, hilos, true)}
-      <div class="placa"><h2>${titulo}</h2>${listaDePistas(p, pistas)}${falta ? `<p class="falta">${falta}</p>` : ""}</div>
+      <div class="oraculo-ganadas">
+        ${pistas.length ? `<h2>Pistas para descubrir quién es</h2><ol>${pistas.map(x => `<li>${x}</li>`).join("")}</ol>` : ""}
+        ${nota ? `<p>${nota}</p>` : ""}
+      </div>
     </div>`;
 }
 
@@ -343,28 +348,27 @@ const faltanHilos = (p, n) => cuantos(hilosDe(p) - n, "hilo", "hilos");
 function pantallaTapiz(id) {
   const p = porId(id), n = hilosGanados(id);
   pintar(`
-    ${telarCon(p, n, "¿Quién será?", n, `Le ${hilosDe(p) - n === 1 ? "falta" : "faltan"} ${faltanHilos(p, n)}`)}
+    ${telarCon(p, n, `Le ${hilosDe(p) - n === 1 ? "falta" : "faltan"} ${faltanHilos(p, n)}`)}
     <button class="boton" id="oraculo-dejar">Volver</button>`, { calma: true });
   alTocar("oraculo-dejar", iniciarConsulta);
 }
 
-/* Un hilo trae una pista y un desafío. El último es decir quién es. */
+/* Un hilo hace una pregunta, y acertar da una pista. El último es decir quién es. */
 function pantallaHilo(cosa) {
   if (abriendo) return;
   const p = porId(cosa.id), n = hilosGanados(cosa.id), ultimo = esUltimoHilo(cosa);
   const suelta = ultimo ? null : preguntaDeHilo(cosa), pregunta = suelta && mezclarOpciones(suelta);
   const main = pintar(`
-    ${telarCon(p, n, ultimo ? "El último hilo" : "¿Quién será?", cosa.paso + 1, ultimo ? "Con este se completa el tapiz" : "")}
-    ${pregunta ? `
-      <div class="oraculo-guardian">
+    ${telarCon(p, n, ultimo ? "Con este hilo se completa el tapiz" : n ? "" : "Si acertás, ganás una pista para descubrir quién es")}
+    ${!ultimo ? `
+      <div class="oraculo-guardian">${pregunta ? `
         <div class="placa"><h2>El hilo te pregunta</h2><p>${pregunta.texto}</p></div>
         <div class="oraculo-opciones oraculo-opciones--una" id="oraculo-respuestas">
           ${pregunta.opciones.map((op, i) => `<button class="boton" data-i="${i}">${op}</button>`).join("")}
-        </div>
-      </div>` : ultimo ? `<button class="boton boton--oro oraculo-quien" id="oraculo-quien">Decir quién es</button>` : ""}
+        </div>` : ""}
+      </div>` : `<button class="boton boton--oro oraculo-quien" id="oraculo-quien">Decir quién es</button>`}
     <p class="guia oraculo-dicho" id="oraculo-dicho" aria-live="polite"></p>
-    <button class="boton boton--llano" id="oraculo-dejar">Dejarlo para después</button>`, { calma: true });
-  main.scrollTop = 0;
+    <button class="boton boton--llano" id="oraculo-dejar">Dejarlo para después</button>`, { calma: true, preguntando: !ultimo });
   alTocar("oraculo-dejar", iniciarConsulta);
   alTocar("oraculo-quien", () => adivinar(cosa.id));
   main.querySelectorAll("#oraculo-respuestas .boton").forEach(b => b.addEventListener("click", () => contestarHilo(cosa, Number(b.dataset.i) === pregunta.correcta, b)));
@@ -401,20 +405,26 @@ async function despejar(texto) {
   return boton.isConnected;
 }
 
+/* Acertar teje el hilo y, en el lugar de la pregunta, deja la pista que se ganó. */
 async function tejerHilo(cosa) {
-  const p = porId(cosa.id);
+  const p = porId(cosa.id), lugar = document.querySelector(".oraculo-guardian");
   ganarHilo(cosa);
-  const n = hilosGanados(p.id);
+  const n = hilosGanados(p.id), pista = pistasDelTapiz(p, n)[n - 1];
   sonar("correcto"); vibrar(30);
   document.getElementById("oraculo-dejar").classList.add("oculto");
   document.querySelector(".tapiz--grande").style.setProperty("--n", tejido(p, n));
-  const texto = hilosDe(p) - n === 1 ? "Solo falta un hilo: el que dice quién es" : `Le faltan ${faltanHilos(p, n)}`;
-  if (!await despejar(texto)) return;
+  if (lugar.childElementCount) await new Promise(ok => setTimeout(ok, 700)); // que se vea que estuvo bien
+  if (!lugar.isConnected) return; // cambió de pantalla mientras tejía
+  lugar.innerHTML = pista ? `<div class="placa oraculo-premio" data-espera><h2>Ganaste una pista</h2><p>${pista}</p></div>` : "";
+  document.querySelector(".oraculo-ganadas > p")?.remove();
+  document.getElementById("oraculo-main").scrollTop = 0;
+  if (sala) sala.mide();
   document.getElementById("oraculo-dicho").textContent = "El tapiz crece";
   await Promise.race([sala ? sala.teje(tejido(p, n)) : pausaConToque(1400), new Promise(ok => setTimeout(ok, 4000))]);
+  if (!lugar.isConnected) return;
   sonar("sello");
-  if (!document.querySelector(".tapiz--grande")) return; // cambió de pantalla mientras tejía
-  cerrarHilo(texto);
+  lugar.querySelector(".oraculo-premio")?.removeAttribute("data-espera");
+  cerrarHilo(hilosDe(p) - n === 1 ? "Solo falta un hilo: el que dice quién es" : `Le faltan ${faltanHilos(p, n)}`);
 }
 
 function cerrarHilo(texto, desliza = true) {
