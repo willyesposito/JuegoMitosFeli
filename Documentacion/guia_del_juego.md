@@ -2,7 +2,7 @@
 
 Cómo funciona Mundo de Mitos hoy: qué desbloquea qué, cuándo hay premio, qué pasa al fallar y qué cambia con la dificultad.
 
-Al día con la versión **3.34.2** (23/12/2026). Describe lo que está publicado. Lo que está en borrador figura aparte, al final.
+Al día con la versión **3.36.1** (23/12/2026). Describe lo que está publicado. Lo que está en borrador figura aparte, al final.
 
 ## 1. El juego en un minuto
 
@@ -14,6 +14,12 @@ Al día con la versión **3.34.2** (23/12/2026). Describe lo que está publicado
 El círculo es: adivinar una carta → se abren juegos de ese personaje → terminarlos enciende capítulos y da sobres → con los sobres salen más cartas.
 
 **De dónde salen los textos.** Los textos se contrastan con obras y cada uno guarda la frase que lo respalda. Quedan tres con puntos sin confirmar, anotados en `Documentacion/fuentes/pendientes/pendientes.md`. Un texto nuevo o cambiado no se publica sin esa comprobación.
+
+### Cómo se juega: el recorrido de la portada
+
+Con un usuario nuevo, la portada muestra sola un recorrido de cinco pasos: la bienvenida, el Oráculo, Héroes y Dioses, las demás islas y un botón para abrir el primer sobre. Se avanza tocando y se puede saltear. Arranca al crear un perfil, al abrir el juego por primera vez en un aparato y después de reiniciar un perfil. Los perfiles que ya existían no lo ven solos.
+
+El botón **?** de la portada lo vuelve a mostrar cuando se quiera.
 
 ## 2. Partidas y dificultad
 
@@ -52,6 +58,8 @@ Cambia cuánto exige cada juego, no a qué se puede acceder.
 ### Qué trae un sobre
 
 2 cartas de bronce, 2 hilos de plata y 1 hilo de oro. No hay repetidas. Si un metal se acabó, su lugar lo ocupa otro.
+
+**Cuánto hay para usar** se ve arriba en todas las pantallas: los sobres sin abrir y los hilos que se pueden responder en ese momento. Al tocarlo se va al Oráculo. No cuenta los hilos enredados, ni el último de un tapiz si todavía faltan los anteriores, ni las cartas de bronce que esperan en la mesa. Desaparece cuando ya no queda nada por conseguir.
 
 Todo queda en **la mesa** hasta que se lo adivina: nada se pierde al salir del juego.
 

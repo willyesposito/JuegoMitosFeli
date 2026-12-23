@@ -201,7 +201,8 @@ function perfilNuevo(nombre, dificultad) {
     oraculo: { fecha: "", modo: "facil", resueltas: [], deseo: null, abanicosSinDeseo: 0 },
     cielo: { completadas: [] },
     sets: { revelados: [] },
-    sobres: { tengo: SOBRES_DE_REGALO, mesa: [], telar: {} }
+    sobres: { tengo: SOBRES_DE_REGALO, mesa: [], telar: {} },
+    tutorial: "pendiente" // hasta que termina o saltea el recorrido de la portada (tutorial.js)
   };
 }
 
@@ -213,6 +214,8 @@ function normalizarPerfil(p) {
   if (!p || typeof p !== "object") return base;
   const g = p.global && typeof p.global === "object" ? p.global : {};
   if (typeof p.creado === "string") base.creado = p.creado;
+  // Las partidas de antes del recorrido no lo tienen: no se les abre solo.
+  if (p.tutorial !== "pendiente") delete base.tutorial;
   if (Array.isArray(g.descubiertos)) base.global.descubiertos = g.descubiertos;
   base.global.capitulos = g.capitulos && typeof g.capitulos === "object" ? g.capitulos : {};
   // "completas" reemplaza al viejo "doradas" (spec §0.1): personajes con
@@ -384,6 +387,7 @@ function guardarEstado() {
   try {
     localStorage.setItem(CLAVE_GUARDADO, JSON.stringify(datos));
   } catch (e) { /* sin localStorage (modo incógnito): el juego sigue, sin persistir */ }
+  document.dispatchEvent(new Event("estado-guardado")); // el contador de sobres e hilos (pantalla.js) se pone al día
 }
 
 /* ---------- Copia de la partida ----------
@@ -455,6 +459,7 @@ async function cargarPersonajes() {
   personajes.forEach(p => { p.capitulos = p.capitulos.filter(c => c.estado === "publicado"); });
   cargarSuperPorques();
   await cargarTextosDificil();
+  document.dispatchEvent(new Event("personajes-listos"));
   return personajes;
 }
 
@@ -677,6 +682,12 @@ function sortear(tier) {
    último de un tapiz, a que estén los demás. */
 function sePuedeIntentar(cosa) {
   return !esHilo(cosa) || (!cosa.enredado && (!esUltimoHilo(cosa) || hilosGanados(cosa.id) === cosa.paso));
+}
+
+// un hilo se cuenta solo si ahora mismo se puede responder. La partida puede traer
+// personajes que ya no están publicados o que cambiaron de metal (ver ordenarSobres)
+function hilosParaIntentar() {
+  return estado.sobres.mesa.filter(c => esHilo(c) && porId(c.id) && hilosDe(porId(c.id)) && !estaDesbloqueada(c.id) && sePuedeIntentar(c)).length;
 }
 
 function quedaAlgoPorSalir() {

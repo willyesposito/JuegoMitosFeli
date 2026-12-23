@@ -33,10 +33,11 @@
 .con-portada .hub-cielo { display: none; }
 
 /* ----- Header ----- */
-.hub-header { position: relative; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: calc(14px + env(safe-area-inset-top)) 16px 0; }
+.hub-header { position: relative; z-index: 2; display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; padding: calc(14px + env(safe-area-inset-top)) 16px 0; }
 .hub-header-centro { text-align: center; text-shadow: 0 1px 3px #0b0720, 0 0 14px #0b0720cc; }
 .hub-wordmark { margin: 0; font-family: var(--inscripcion); font-size: clamp(1.35rem, 6.4vw, 1.9rem); line-height: 1.15; font-weight: 800; color: #ffd867; letter-spacing: .5px; }
 .hub-contador { margin: 2px 0 0; font-size: 1.0625rem; color: #e9e2ff; }
+.hub-header .bolsa { margin-top: 6px; }
 /* ----- Las islas: el enlace cubre la isla y el nombre va sobre su roca ----- */
 .hub-lugares { position: relative; z-index: 1; flex: 1; min-height: 0; }
 .hub-lugar { position: absolute; left: calc(var(--x) - var(--t) / 2); top: calc(var(--y) - var(--t) * .5); width: var(--t); height: calc(var(--t) * .7); color: #fff; text-decoration: none; outline: none; -webkit-tap-highlight-color: transparent; }
@@ -88,15 +89,47 @@
 
 /* Acostado: todo más bajo para que entren las islas */
 @media (max-height: 480px) and (orientation: landscape) {
-  .hub-header { padding-top: 8px; }
-  .hub-header-centro { display: flex; align-items: baseline; gap: 14px; }
+  .hub-header { padding-top: 8px; align-items: center; }
+  .hub-header-centro { display: flex; align-items: baseline; gap: 12px; margin-left: 52px; } /* el lugar del "?" */
   .hub-wordmark { font-size: 1.35rem; }
+  .hub-header .bolsa { margin-top: 0; }
   .hub-pie { display: flex; align-items: center; gap: 8px; padding: 0 12px 6px; }
   .hub-rumbos { flex: none; margin: 0 auto; }
   .hub-proxima { flex: 1; padding: 7px 16px; margin: 0; font-size: 1rem; line-height: 1.2; }
 }
 
 @media (prefers-reduced-motion: reduce) { .hub-portada * { animation: none !important; transition: none !important; } }
+
+/* ---------- Cómo se juega: el botón "?" y el recorrido (tutorial.js) ---------- */
+.hub-ayuda { position: absolute; z-index: 3; left: 16px; top: calc(70px + env(safe-area-inset-top)); transition: opacity .25s; }
+.hub-volando .hub-ayuda { opacity: 0; pointer-events: none; }
+
+.tutorial { position: fixed; inset: 0; width: 100%; height: 100%; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; overflow: hidden; background: none; color: var(--marfil); }
+.tutorial::backdrop { background: none; }
+.tutorial[data-luz="nada"] { background: rgba(8, 5, 24, .78); }
+.tutorial[data-luz="suave"] { background: rgba(8, 5, 24, .3); }
+.tutorial-luz { position: absolute; display: none; border-radius: 28px; border: 2px solid var(--oro); box-shadow: 0 0 24px 4px rgba(255, 216, 103, .55), 0 0 0 200vmax rgba(8, 5, 24, .76); pointer-events: none; }
+.tutorial[data-luz="isla"] .tutorial-luz { display: block; }
+.tutorial-nota { position: absolute; left: 50%; translate: -50% 0; width: min(440px, 100vw - 32px); max-height: calc(100dvh - 24px); overflow-y: auto; text-align: center; }
+.tutorial-nota[data-lado="medio"] { top: 50%; translate: -50% -50%; }
+.tutorial-nota[data-lado="arriba"] { top: calc(12px + env(safe-area-inset-top)); }
+.tutorial-nota[data-lado="abajo"] { bottom: calc(12px + env(safe-area-inset-bottom)); }
+.tutorial-nota[data-lado="izquierda"], .tutorial-nota[data-lado="derecha"] { top: 50%; translate: 0 -50%; }
+.tutorial-nota[data-lado="izquierda"] { left: 16px; }
+.tutorial-nota[data-lado="derecha"] { left: auto; right: 16px; }
+.tutorial-nota h2 { font: 800 1.35rem/1.2 var(--inscripcion); color: var(--oro); }
+.tutorial-nota p { margin: 8px 0 14px; text-wrap: pretty; }
+.tutorial-nota .botones { margin-top: 14px; gap: 4px; }
+
+@media (max-height: 480px) and (orientation: landscape) {
+  .hub-ayuda { top: 8px; left: 72px; }
+  .tutorial-nota { padding: 12px 16px; font-size: 1rem; }
+  .tutorial-nota p { margin: 4px 0 8px; }
+  .tutorial-nota .botones { flex-flow: row wrap; justify-content: center; align-items: center; margin-top: 8px; }
+}
+@media (min-width: 600px) and (min-height: 600px) {
+  .hub-ayuda { left: 22px; top: calc(84px + env(safe-area-inset-top)); }
+}
 
 /* ---------- Perfiles y opciones ---------- */
 .perfil-fila { display: flex; align-items: center; gap: 10px; }

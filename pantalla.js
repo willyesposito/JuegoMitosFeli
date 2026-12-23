@@ -7,6 +7,7 @@
    hojaCapitulo(hoja, {...})       la hoja del capítulo que se acaba de encender
    fichaCatalogo({...})            un botón de la fila para elegir qué jugar
    llenarCatalogo(fila, fichas)    pone los botones y deja a la vista el elegido
+   (sin llamar a nada)             los sobres y los hilos que hay, arriba en toda pantalla
    Reemplazan a alert, confirm y prompt, que muestran la ventana del navegador. */
 
 /* Un equipo que ya se vio lento arranca sin los adornos que cuestan (ver Ritmo, en modulos/carta3d/motor.js). */
@@ -137,3 +138,28 @@ function llenarCatalogo(fila, fichas) {
   const i = fichas.findIndex(f => f.classList.contains("activo"));
   if (i !== -1 && i !== antes) fila.scrollTo({ left: fichas[i].offsetLeft - (fila.clientWidth - fichas[i].offsetWidth) / 2, behavior: antes === -1 ? "auto" : "smooth" });
 }
+
+/* ---------- Los sobres y los hilos que hay ----------
+   Va solo en toda pantalla: debajo de la cuenta de la barra o, en la portada,
+   debajo de los héroes descubiertos. Lleva al Oráculo; ahí adentro no es un enlace. */
+const bolsa = document.createElement(document.getElementById("oraculo-main") ? "span" : "a");
+bolsa.className = "bolsa oculto";
+if (bolsa.tagName === "A") bolsa.href = "oraculo.html"; else bolsa.setAttribute("role", "img");
+
+const cuentaDeBarra = document.querySelector(".barra > .barra-cuenta");
+if (cuentaDeBarra) {
+  const lado = document.createElement("div");
+  lado.className = "barra-lado";
+  cuentaDeBarra.replaceWith(lado);
+  lado.append(cuentaDeBarra, bolsa);
+} else document.querySelector(".hub-header-centro")?.append(bolsa);
+
+function contarBolsa() {
+  if (!estado || !personajes.length) return; // todavía está cargando
+  const sobres = estado.sobres.tengo, hilos = hilosParaIntentar();
+  bolsa.classList.toggle("oculto", !sobres && !hilos && !quedaAlgoPorSalir()); // ya salió todo: no hay nada que contar
+  bolsa.innerHTML = [["sobre", sobres], ["hilo", hilos]].map(([icono, n]) => `<span${n ? "" : ' class="nada"'}>${iconoUI(icono)}${n}</span>`).join("");
+  bolsa.setAttribute("aria-label", `${sobres} ${sobres === 1 ? "sobre" : "sobres"} para abrir y ${hilos} ${hilos === 1 ? "hilo" : "hilos"} para responder${bolsa.href ? ". Ir al Oráculo" : ""}`);
+}
+document.addEventListener("estado-guardado", contarBolsa);
+document.addEventListener("personajes-listos", contarBolsa);

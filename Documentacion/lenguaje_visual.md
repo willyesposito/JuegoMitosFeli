@@ -18,6 +18,7 @@ El juego pasa de noche, entre templos con fuego adentro. Entonces la interfaz es
 | Pieza | Clase | Cuándo |
 |---|---|---|
 | Barra de arriba | `.barra` con `.moneda` (volver), `.barra-titulo` y `.barra-cuenta` | En toda pantalla. Sin subtítulo: lo que hay que hacer lo dice la guía. |
+| Sobres e hilos | `.bolsa` | Lo pone solo `pantalla.js` en toda pantalla con `.barra` que tenga `.barra-cuenta`, y en la portada. Lleva al Oráculo. No se escribe en el HTML. |
 | Guía | `.guia` | Una frase con lo que toca hacer ahora. Cambia con el juego. |
 | Botón principal | `.boton.boton--oro` | La tablilla con asas de las inscripciones antiguas. **Uno solo por pantalla.** |
 | Botón | `.boton` | El resto de las acciones. |

@@ -74,7 +74,7 @@ body:not(.con-lienzo) .ordena-nombre { animation-delay: .35s; }
   .ordena-confirmar { align-self: flex-end; margin-right: 14%; }
   .ordena-tarjetas { padding-top: 6px; }
   .ordena-tarjetas::after { content: ""; margin-bottom: auto; }
-  [data-fase="capitulo"] .ordena :is(.barra-titulo, .barra-cuenta) { visibility: hidden; }
+  [data-fase="capitulo"] .ordena :is(.barra-titulo, .barra-lado) { visibility: hidden; }
   .ordena .hoja { left: 46%; top: 0; max-height: 100%; border-radius: 0; }
   .ordena-lamina { top: 0; left: 24%; width: auto; height: 100%; }
 }
