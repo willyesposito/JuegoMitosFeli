@@ -59,5 +59,5 @@ La suma de los seis no puede pasar de **48** en las doradas, **45** en las plate
 1. Anotar qué parte de su ficha justifica cada 8, 9 o 10.
 2. Compararla con dos o tres cartas parecidas, de otra mitología si las hay.
 3. Para darle un 10 o un mínimo, sumarlo a la lista a propósito. Si su mitología ya tiene tres con 10 en ese atributo, uno sale en el mismo cambio.
-4. Si la pista de deducción habla de sus atributos, revisar que siga siendo verdad.
+4. La segunda pista de deducción cuenta sus atributos en palabras, sin números ni cuentas. Revisar que siga siendo verdad. "De los más" de su mitología, solo con un 10.
 5. Correr `python3 herramientas/validar_repo.py`.
