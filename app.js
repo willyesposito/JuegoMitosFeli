@@ -283,13 +283,16 @@ function figuraAtributos(p) {
 }
 
 function caraDorsoHTML(p) {
-  const lugar = p.imagen ? `url(imagenes/carta3d/${p.id}-fondo.webp)` : "none";
+  // el lugar es premio de la historia completa, como el mundo vivo del frente
+  const premio = p.imagen && historiaCompleta(p);
+  const lugar = premio ? `url(imagenes/carta3d/${p.id}-fondo.webp)` : "none";
+  const fondo = premio ? lugar : "radial-gradient(circle at 50% 30%, #5a46c0, #2a1c66 75%)";
   return `
     ${barraDetalle(p.titulo)}
     <i class="dorso-lugar" style="background-image:${lugar}" aria-hidden="true"></i>
     <div class="abierta">
       <div class="abierta-lugar">
-        <div class="reverso" style="--marco:url(imagenes/pantallas/marco-${p.mitologia}-${metalDe(p)}.webp);--lugar:${lugar}">
+        <div class="reverso" style="--marco:url(imagenes/pantallas/marco-${p.mitologia}-${metalDe(p)}.webp);--lugar:${fondo}">
           <header>
             <h2 id="detalle-nombre">${p.nombre}</h2>
             <p class="reverso-emblema">${iconoUI(p.mitologia)}</p>
