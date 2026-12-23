@@ -1,0 +1,13 @@
+name: Fuentes de los textos
+on:
+  pull_request:
+  workflow_dispatch:
+jobs:
+  comprobar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Registro y validación del juego
+        run: python3 herramientas/validar_repo.py
+      - name: Las frases citadas están en las obras
+        run: python3 herramientas/fuentes.py --citas

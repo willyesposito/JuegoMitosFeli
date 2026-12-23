@@ -25,6 +25,8 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parent.parent
 DATOS = RAIZ / "data"
 REGISTRO = RAIZ / "Documentacion" / "fuentes"
+# Deuda que ya estaba publicada al instalar el control. No se le agregan entradas sin un OK de Willy.
+PENDIENTES = REGISTRO / "pendientes" / "pendientes.json"
 CACHE = Path(os.environ.get("CACHE_FUENTES", Path(tempfile.gettempdir()) / "fuentes-cache"))
 ESTADOS = {"verificado", "parcial", "sin_confirmar"}
 
@@ -129,6 +131,7 @@ def revisar(rutas=None, citas=False):
     rutas = rutas or sorted(REGISTRO.glob("*.json"))
     reg, errores = registros(rutas)
     u = unidades()
+    deuda = json.loads(PENDIENTES.read_text(encoding="utf-8")) if PENDIENTES.exists() else {}
     if completo:
         errores += [f"{k}: texto sin registro de fuentes" for k in u if k not in reg]
     for k, r in reg.items():
@@ -144,6 +147,8 @@ def revisar(rutas=None, citas=False):
             errores.append(f"{k}: figura como {estado} y no tiene ninguna cita")
         if estado in ("parcial", "sin_confirmar") and not r.get("sin_confirmar"):
             errores.append(f"{k}: falta anotar qué quedó sin confirmar")
+        if completo and estado != "verificado" and deuda.get(k) != huella(u[k]):
+            errores.append(f"{k}: texto nuevo o cambiado con puntos sin confirmar; no se publica")
         for c in r.get("citas", []):
             if len(c.get("cita", "")) < 25:
                 errores.append(f"{k}: cita demasiado corta para probar algo: {c.get('cita')!r}")

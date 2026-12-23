@@ -272,6 +272,10 @@ def main() -> int:
         print("Avisos:")
         for a in avisos:
             print(f"  - {a}")
+    # Fuentes: ningún texto entra o cambia sin revisión (Documentacion/fuentes/README.md)
+    import fuentes
+    errores.extend(f"fuentes: {e}" for e in fuentes.revisar()[1])
+
     if errores:
         print(f"ERRORES ({len(errores)}):")
         for e in errores:
