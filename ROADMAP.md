@@ -89,7 +89,7 @@ Nada de acá se construye sin instrucción explícita.
 **En evaluación:**
 
 * **Juegos motrices (Willy, 2026-12-22): "que no todo sea tan intelectual sino que aprenda a coordinar más dedos con mirada".** Tenerlo en cuenta en todo lo que se construya de acá en adelante. Lo primero ya está en Las Reliquias (SW v3.23.0). Ideas para módulos propios, sin construir:
-  1. *La lira de Orfeo:* tocar las cuerdas con varios dedos para que su música tape el canto de las sirenas (Apolonio de Rodas, *Argonáuticas* 4).
+  1. *La lira de Orfeo:* construida y en borrador (2026-12-23). Ver §4 ter.
   2. *El laberinto a dos manos:* un dedo lleva la luz y el otro a Teseo con el hilo (Ovidio, *Metamorfosis* 8; la luz es interpretación artística).
   3. *El vuelo de Dédalo e Ícaro:* mantener el vuelo entre el sol y el mar (Ovidio, *Metamorfosis* 8).
   Límites: sin reloj ni perder (`MEMORY.md` §2) y nunca más de dos dedos a la vez, porque con tres muchos teléfonos sacan una captura de pantalla.
@@ -153,6 +153,29 @@ Publicados el 22/12/2026 por pedido de Willy. Decisión final de Willy, del mism
 
 * **Fuente de capítulos:** `mictlan:final`, 1 capítulo: `guardian` de Mictlantecuhtli. Al terminar, un héroe dorado azteca.
 * **Excepciones:** si algo los alcanza, se vuelve un paso, o al último lugar firme en el viento y el río. "Olfatear" ayuda una vez por tablero. Hay un tablero por etapa y cambia cada vez. En Difícil no se marca el peligro del turno siguiente.
+
+## 4 ter. La Lira de Orfeo (en borrador, 2026-12-23)
+
+Willy pidió hacerla en las tres dificultades. No está en la portada. Se prueba en `lira.html?borrador`, `?borrador=facil` y `?borrador=dificil`.
+
+* **Objetivo:** coordinar uno y dos dedos con la mirada, tocando la lira de Orfeo en cuatro momentos de las *Argonáuticas*.
+* **Disparador:** sin decidir (ver "Falta decidir").
+* **Secuencia:**
+
+| Paso | Sistema/Dato | Acción de la jugadora | Resultado |
+|---|---|---|---|
+| 1. Los robles | `robles` | Seguir la luz de cuerda en cuerda | El bosque baja del monte y se ordena en la costa |
+| 2. La pelea | `pelea` | Dos cuerdas a la vez, sostenidas | La fogata se calma y aparece el cielo que canta Orfeo |
+| 3. Los remos | `remos` | Deslizar por todas las cuerdas; en Normal y Difícil, también con dos dedos hacia afuera | El Argo avanza y lo siguen los peces |
+| 4. Las sirenas | `sirenas` | Todo mezclado; en Normal y Difícil, una mano sostiene y la otra toca | La lira tapa las voces |
+
+* **Fuente de capítulos:** ninguna todavía. Orfeo ya tiene 4 capítulos, el tope de un plateado.
+* **Excepciones:** una cuerda equivocada suena apagada; la canción espera. Con mouse o pantalla de un solo toque, lo que va junto se toca de a uno.
+* **Archivos:** `lira.html`, `modulos/lira.js`, `modulos/lira-canciones.js` (reglas y melodías), `modulos/lira.css`, `modulos/carta3d/lira.js`, `data/lira.json`. Fuentes: `Documentacion/fuentes/lira.json`.
+* **Nota de suavizado:** de las sirenas se dice que a muchos les quitaron la vuelta a casa, no que los mataban. De Idas se omite el vino. Butes salta y Afrodita lo rescata, como en la obra.
+* **Interpretación artística:** las sirenas se ven como tres luces en las rocas; la fogata que se calma y el camino dorado del sol acompañan lo que cuenta la canción.
+* **Falta decidir (Willy):** si se abre desde el principio o con la carta de Orfeo, y qué premio da.
+* **Al publicar:** `"estado": "publicado"` en `data/lira.json`; sumar `lira` a `AVENTURAS`, `MODULOS_AVENTURA`, `cargarAventuras` y `normalizarPerfil` en `nucleo.js`; en `modulos/lira.js`, cambiar `terminadas` por `progresoAventura` y `completarAventura`; hacer su isla y registrarlo en `hub.js`.
 
 ## 5. Checklist antes de publicar algo en vivo
 

@@ -164,6 +164,45 @@ function espejo() {
   pide(new Set(pares.map(p => p.griego + "|" + (p.nordico || p.egipcio))).size === pares.length, "Espejo: hay un par repetido");
 }
 
+/* ---------- La Lira de Orfeo: cada canción se arma al azar ---------- */
+
+/* Se toca entera con las mismas reglas de la pantalla, con dos dedos y con uno.
+   Antes de cada paso se hacen toques equivocados: no tienen que trabar nada. */
+function lira() {
+  const { LIRA, componer, Canto } = cargar("modulos/lira-canciones.js")("({ LIRA, componer, Canto })");
+  const partes = datos("lira").partes;
+  partes.forEach(p => pide(p.antes && p.como && p.estrofas.length === 3 && p.final.titulo && p.final.texto.length && p.final.porque, `Lira, ${p.id}: le falta un texto`));
+  partes.forEach(({ id }) => NIVELES.forEach(nivel => {
+    const donde = `Lira, ${id} (${nivel})`, n = LIRA[nivel].cuerdas;
+    for (let v = 0; v < VUELTAS; v++) for (const pasos of componer(id, nivel)) for (const unDedo of [false, true]) {
+      const c = new Canto(pasos, nivel, unDedo); let vueltas = 0;
+      while (!c.termino && vueltas++ < 400) {
+        const p = c.paso, luces = c.luces();
+        pide(luces.length && luces.every(l => l.cuerda >= 0 && l.cuerda < n && l.alto > .1 && l.alto < .9), `${donde}: hay una luz fuera de la lira`);
+        if (p.tipo === "juntas") pide(Math.abs(p.cuerdas[0] - p.cuerdas[1]) >= 2, `${donde}: dos luces quedan demasiado juntas`);
+        if (p.tipo === "ancla") pide(p.notas.every(x => Math.abs(x.cuerda - p.cuerda) >= 2), `${donde}: la melodía choca con la mano que sostiene`);
+        // un dedo que se equivoca de cuerda y se levanta
+        const mala = [...Array(n).keys()].find(k => !luces.some(l => l.cuerda === k));
+        if (mala !== undefined) { pide(c.baja(9, mala, .5) !== "nota", `${donde}: suena una cuerda que no tiene luz`); c.sube(9); }
+        if (c.paso !== p) { pide(false, `${donde}: un toque equivocado hizo avanzar la canción`); break; }
+        if (p.tipo === "juntas") {
+          if (!unDedo) { c.baja(1, p.cuerdas[0], p.altos[0]); c.tic(5); pide(c.paso === p, `${donde}: alcanza con un solo dedo`); c.sube(1); }
+          p.cuerdas.forEach((k, j) => { c.baja(j, k, p.altos[j]); if (unDedo) { c.tic(5); c.sube(j); } });
+          c.tic(5); c.sube(0); c.sube(1);
+        } else if (p.tipo === "ancla") {
+          pide(c.baja(2, p.notas[0].cuerda, p.notas[0].alto) !== "nota", `${donde}: la melodía avanza sin sostener`);
+          c.baja(1, p.cuerda, p.alto); if (unDedo) c.sube(1);
+          for (const x of p.notas) { c.baja(2, x.cuerda, x.alto); c.sube(2); }
+          c.sube(1);
+        } else if (p.tipo === "toca") { c.baja(1, p.cuerda, p.alto); c.sube(1); }
+        else c.caminos.forEach((camino, k) => camino.forEach((x, j) => { if (j === 2) { c.sube(k); c.baja(k, x); } else j ? c.desliza(k, x) : c.baja(k, x); }));
+        [0, 1, 2].forEach(k => c.sube(k));
+      }
+      pide(c.termino, `${donde}: la canción no se puede terminar${unDedo ? " con un dedo" : ""}`);
+    }
+  }));
+}
+
 /* ---------- La Encrucijada, Las Reliquias, El Oráculo ---------- */
 
 function encrucijada() {
@@ -204,7 +243,7 @@ function botonDeCero(nombre) {
 
 /* ---------- Ningún juego sin control ---------- */
 
-const JUEGOS = { balanza, cielo, encrucijada, espejo, mapa, mictlan, ordena, oraculo, puente, reliquias };
+const JUEGOS = { balanza, cielo, encrucijada, espejo, lira, mapa, mictlan, ordena, oraculo, puente, reliquias };
 const SIN_TABLERO = ["index", "coleccion"];
 
 for (const a of fs.readdirSync(RAIZ).filter(a => a.endsWith(".html"))) {

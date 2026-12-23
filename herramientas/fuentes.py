@@ -65,6 +65,8 @@ def unidades():
         for i, x in enumerate(partes):
             u[f"{pref}:{x.get('id', i + 1)}"] = x
         u[f"{pref}:cierre"] = j.get("cierre") or j.get("final")
+    for x in leer("lira.json")["partes"]:
+        u[f"lira:{x['id']}"] = x
     for k, v in leer("datos_ola1.json")["superPorques"].items():
         u[f"superporque:{k}"] = v
     for x in leer("galeria_obras.json"):

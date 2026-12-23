@@ -1,7 +1,7 @@
 /* Service worker: deja el juego disponible offline una vez cargado.
    Al cambiar cualquier archivo, subir la versión para que se actualice la caché. */
 
-const VERSION = "feli-mitos-v3.41.1";
+const VERSION = "feli-mitos-v3.42.0";
 const ARCHIVOS = [
   "./",
   "index.html",
@@ -114,7 +114,13 @@ const ARCHIVOS = [
   "modulos/mictlan.js",
   "modulos/carta3d/mictlan.js",
   "data/mictlan.json",
-  "modulos/mictlan-reglas.js"
+  "modulos/mictlan-reglas.js",
+  "lira.html",
+  "modulos/lira.css",
+  "modulos/lira.js",
+  "modulos/lira-canciones.js",
+  "modulos/carta3d/lira.js",
+  "data/lira.json"
 ];
 
 // Ilustraciones de personaje. Van una por una y no por carpeta: el service

@@ -1,0 +1,35 @@
+/* La Lira de Orfeo: solo lo propio del módulo. Lo demás está en tema.css.
+   La lira y el mar los dibuja modulos/carta3d/lira.js; sin 3D queda este fondo
+   y la lira la dibuja modulos/lira.js debajo de las cuerdas. */
+
+:root { --luz: #ffcf70; --tinte: 14, 22, 52; }
+body { background: linear-gradient(#141b45, #4b3a6b 34%, #c9835a 40%, #1d3a5c 41%, #0a1230 90%) fixed; overflow: hidden; }
+
+.lira-zona { flex: 1; min-height: 150px; position: relative; display: grid; place-items: center; }
+#lira-cuerdas { position: absolute; inset: 0; width: 100%; height: 100%; touch-action: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
+.tocando { user-select: none; -webkit-user-select: none; }
+
+.lira-placa { z-index: 3; width: calc(100% - 28px); max-width: 34rem; max-height: 100%; overflow-y: auto; padding: 20px 22px; display: flex; flex-direction: column; gap: 14px; text-align: center; animation: tema-llega .42s ease-out both; }
+.lira-placa h2 { font: 800 1.4rem/1.2 var(--inscripcion); color: var(--oro); }
+.lira-placa .relato { font: 400 1.25rem/1.42 var(--lectura); text-align: left; margin: 0; max-width: none; text-wrap: pretty; }
+.lira-placa .lira-modo { font: 800 1.125rem/1.3 var(--voz); color: var(--luz); text-wrap: balance; }
+.lira-placa .boton { align-self: center; }
+
+/* Lo que cuenta cada estrofa: aparece sobre las cuerdas y un toque lo pasa */
+.lira-verso { position: relative; z-index: 2; pointer-events: none; max-width: 32rem; padding: 34px 26px; text-align: center; font: 700 1.5rem/1.3 var(--lectura); color: var(--marfil); text-wrap: balance; background: radial-gradient(closest-side, rgba(11, 7, 32, .86) 40%, transparent); animation: tema-llega .5s ease-out both; }
+
+.lira-pie { position: relative; z-index: 3; flex: none; display: grid; grid-template-columns: 74px 1fr 74px; align-items: center; gap: 8px; padding: 4px 14px calc(12px + env(safe-area-inset-bottom)); }
+.lira-pie p { text-align: center; font: 800 1.125rem/1.2 var(--voz); color: var(--luz); text-shadow: 0 1px 2px var(--noche-0), 0 0 10px var(--noche-0); text-wrap: balance; }
+.lira-pie .moneda { justify-self: end; }
+.lira-estrofas { display: flex; gap: 7px; }
+.lira-estrofas i { width: 18px; height: 6px; border-radius: 6px; background: linear-gradient(90deg, var(--oro) var(--va, 0%), rgba(255, 236, 179, .28) 0); }
+
+@media (min-width: 700px) and (min-height: 600px) { .lira-verso { font-size: 1.9rem; } .lira-pie p { font-size: 1.3rem; } .pantalla { max-width: 1000px; } }
+@media (max-height: 480px) and (orientation: landscape) {
+  .pantalla { max-width: none; }
+  .tocando .guia { display: none; }
+  .lira-placa { max-width: 44rem; padding: 12px 20px; gap: 8px; }
+  .lira-placa h2 { display: none; }
+  .lira-placa .relato { font-size: 1.125rem; }
+  .lira-pie { padding-block: 0 6px; }
+}
