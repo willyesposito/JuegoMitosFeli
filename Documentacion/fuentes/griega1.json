@@ -67,6 +67,12 @@
     "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
     "cita": "a king of Athens, and son of Ægeus by Æthra",
     "respalda": "Teseo, hijo del rey Egeo de Atenas"
+   },
+   {
+    "obra": "Plutarco, Vidas",
+    "url": "https://www.gutenberg.org/cache/epub/674/pg674.txt",
+    "cita": "wandering in the labyrinth, and finding no possible means of getting out",
+    "respalda": "nadie sabía salir"
    }
   ],
   "huella": "736afc94a403961b"
@@ -118,7 +124,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "f045267ecb123d6b"
+  "huella": "e73cffe96e1e523d"
  },
  "cap:teseo|laberinto": {
   "estado": "verificado",
@@ -158,10 +164,22 @@
     "url": "https://www.gutenberg.org/cache/epub/19328/pg19328.txt",
     "cita": "at once suggested that here was the source of the old tradition, and here the actual building, the Labyrinth",
     "respalda": "hipótesis moderna: Cnosos como origen del laberinto"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "an immense building, full of intricate passages, intersecting each other in such a manner",
+    "respalda": "pasillos que se cruzan"
+   },
+   {
+    "obra": "Lemprière, Classical Dictionary",
+    "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
+    "cita": "It was the place of confinement for Dædalus himself, and the prison of the Minotaur.",
+    "respalda": "el laberinto era el encierro del Minotauro"
    }
   ],
   "sin_confirmar": [],
-  "huella": "7e5efd4dbaee56fb"
+  "huella": "f8c7d15ba4bea709"
  },
  "cap:teseo|despues_creta": {
   "estado": "verificado",
@@ -207,9 +225,15 @@
     "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
     "cita": "His ascension on his father’s throne was universally applauded",
     "respalda": "Teseo llega a rey de Atenas"
+   },
+   {
+    "obra": "Plutarco, Vidas",
+    "url": "https://www.gutenberg.org/cache/epub/674/pg674.txt",
+    "cita": "so great was the joy for the happy success of their voyage",
+    "respalda": "se olvidó por la alegría del regreso"
    }
   ],
-  "huella": "699f9d186ecc1b5a"
+  "huella": "d7b39e49d545f288"
  },
  "cap:teseo|mapa_teseo": {
   "estado": "verificado",
@@ -275,7 +299,7 @@
     "respalda": "creció en Trecén"
    }
   ],
-  "huella": "fc31d3ce3358b95d"
+  "huella": "4819cc5af6e6b096"
  },
  "cap:teseo|encrucijada_camino": {
   "estado": "verificado",
@@ -357,10 +381,22 @@
     "url": "https://www.gutenberg.org/cache/epub/674/pg674.txt",
     "cita": "with a kick to send them down the rock into the sea",
     "respalda": "Escirón en las rocas sobre el mar"
+   },
+   {
+    "obra": "Plutarco, Vidas",
+    "url": "https://www.gutenberg.org/cache/epub/674/pg674.txt",
+    "cita": "Theseus displaying not only great strength of body, but equal bravery",
+    "respalda": "cuando tuvo fuerza suficiente"
+   },
+   {
+    "obra": "Plutarco, Vidas",
+    "url": "https://www.gutenberg.org/cache/epub/674/pg674.txt",
+    "cita": "that Hercules should go out everywhere, and purge both land and sea from wicked men",
+    "respalda": "Hércules limpiaba de gente mala"
    }
   ],
   "sin_confirmar": [],
-  "huella": "1e321c0acce73c68"
+  "huella": "2bac9751de20eed5"
  },
  "ficha:heracles": {
   "estado": "verificado",
@@ -577,10 +613,28 @@
     "url": "https://www.theoi.com/Text/DiodorusSiculus4A.html",
     "cita": "it was a spirit of insult which induced Eurystheus to lay upon him the command to clean out this dung.",
     "respalda": "Euristeo lo encargó para humillarlo"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca",
+    "url": "https://www.theoi.com/Text/Apollodorus2.html",
+    "cita": "having first made an outlet for the water through another opening",
+    "respalda": "dejó otra salida"
+   },
+   {
+    "obra": "Diodoro Sículo",
+    "url": "https://www.theoi.com/Text/DiodorusSiculus4A.html",
+    "cita": "it was a spirit of insult which induced Eurystheus to lay upon him the command",
+    "respalda": "trabajo para humillarlo"
+   },
+   {
+    "obra": "Diodoro Sículo, Biblioteca histórica, libro 4",
+    "url": "https://www.theoi.com/Text/DiodorusSiculus4A.html",
+    "cita": "Heracles declined as unworthy of him to carry this out upon his shoulders",
+    "respalda": "no cargó la mugre sobre los hombros"
    }
   ],
   "sin_confirmar": [],
-  "huella": "e8ea81cec42c87ea"
+  "huella": "6704fd4361c4acb3"
  },
  "cap:heracles|doce_trabajos": {
   "estado": "verificado",
@@ -617,7 +671,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "768890b1fd79ae10"
+  "huella": "04ea5fb571972676"
  },
  "cap:heracles|mapa_heracles": {
   "estado": "verificado",
@@ -681,10 +735,16 @@
     "url": "https://www.theoi.com/Text/Apollodorus2.html",
     "cita": "he was king of the Bistones, a very warlike Thracian people, and he owned man-eating mares",
     "respalda": "Diomedes, rey tracio dueño de las yeguas"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "dwelt in an island in the far west, whence they derived their name",
+    "respalda": "las manzanas, en el extremo oeste"
    }
   ],
   "sin_confirmar": [],
-  "huella": "57d882b864a661f6"
+  "huella": "783ddaf643472d06"
  },
  "cap:heracles|espejo_thor": {
   "estado": "verificado",
@@ -724,10 +784,22 @@
     "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
     "cita": "It was in reality the Midgard-serpent, which surrounds all lands.",
     "respalda": "el gato era la serpiente de Midgard"
+   },
+   {
+    "obra": "Edda poética (Bellows)",
+    "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+    "cita": "In anger smites | the warder of earth",
+    "respalda": "Thor protege a los humanos"
+   },
+   {
+    "obra": "Snorri, Edda menor",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "the greatest protection against the frost-giants",
+    "respalda": "su martillo protege a los dioses"
    }
   ],
   "sin_confirmar": [],
-  "huella": "1ced50bb1df98bb4"
+  "huella": "061917c16bb99819"
  },
  "cap:heracles|encrucijada_caminos": {
   "estado": "verificado",
@@ -791,6 +863,24 @@
     "url": "https://www.gutenberg.org/cache/epub/1177/pg1177.txt",
     "cita": "in his \"Education of Heracles by Virtue,\"",
     "respalda": "la otra mujer es la Virtud"
+   },
+   {
+    "obra": "Jenofonte, Recuerdos de Sócrates",
+    "url": "https://www.gutenberg.org/cache/epub/1177/pg1177.txt",
+    "cita": "how you shall pillow your limbs in softest slumber",
+    "respalda": "siestas largas"
+   },
+   {
+    "obra": "Jenofonte, Recuerdos de Sócrates",
+    "url": "https://www.gutenberg.org/cache/epub/1177/pg1177.txt",
+    "cita": "others shall labour, but you shall reap the fruit of their labours",
+    "respalda": "otros trabajarían por él"
+   },
+   {
+    "obra": "Jenofonte, Recuerdos de Sócrates",
+    "url": "https://www.gutenberg.org/cache/epub/1177/pg1177.txt",
+    "cita": "that composition of his about Heracles, which crowds have listened to",
+    "respalda": "Pródico lo contaba a su público"
    }
   ],
   "sin_confirmar": [],
@@ -975,7 +1065,7 @@
     "respalda": "los griegos la recordaban por su constancia"
    }
   ],
-  "huella": "a6f5c50330e58462"
+  "huella": "d6f05573f26289fa"
  },
  "cap:penelope|regreso_odiseo": {
   "estado": "verificado",
@@ -1021,10 +1111,16 @@
     "url": "https://www.gutenberg.org/cache/epub/1727/pg1727.txt",
     "cita": "which no human being has ever seen but you and I and a single maidservant, the daughter of Actor",
     "respalda": "el secreto de la cama lo conocían los dos y una sirvienta"
+   },
+   {
+    "obra": "Homero, Odisea (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/1727/pg1727.txt",
+    "cita": "He came from the bath looking like one of the immortals, and sat down opposite his wife on the seat he had left.",
+    "respalda": "ya sin disfraz en la prueba de la cama"
    }
   ],
   "sin_confirmar": [],
-  "huella": "0b8f9347744f24e9"
+  "huella": "7af00e64d9a84724"
  },
  "cap:penelope|encrucijada_regalos": {
   "estado": "verificado",
@@ -1082,6 +1178,12 @@
     "url": "https://www.gutenberg.org/cache/epub/1728/pg1728.txt",
     "cita": "that wise Odysseus should return to his own home",
     "respalda": "mismo adjetivo para Ulises"
+   },
+   {
+    "obra": "Homero, Odisea (Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/1727/pg1727.txt",
+    "cita": "king Pisander son of Polyctor gave her a necklace of the rarest workmanship",
+    "respalda": "gargantillas"
    }
   ],
   "sin_confirmar": [],
@@ -1153,7 +1255,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "9af8e6003931de84"
+  "huella": "6cd015f7112977fd"
  },
  "cap:atlas|boveda_celeste": {
   "estado": "verificado",
@@ -1208,7 +1310,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "3e4ef77cca98e2ad"
+  "huella": "13afc31ab3860fb1"
  },
  "cap:atlas|mapa_atlas": {
   "estado": "verificado",
@@ -1260,6 +1362,12 @@
     "url": "https://en.wikisource.org/wiki/Dictionary_of_Greek_and_Roman_Geography/Atlanticum_Mare",
     "cita": "and the latter on account of the position assigned to the mythical personage Atlas, and to the mountain of the same name",
     "respalda": "el océano Atlántico lleva el nombre por Atlas"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "dwelt in an island in the far west, whence they derived their name",
+    "respalda": "el borde oeste, junto a las Hespérides"
    }
   ],
   "sin_confirmar": [],
@@ -1364,10 +1472,16 @@
     "url": "https://www.theoi.com/Text/ApollodorusE.html",
     "cita": "When the war had already lasted ten years",
     "respalda": "la guerra duró diez: quedan diez de regreso"
+   },
+   {
+    "obra": "Homero, Odisea (Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/1727/pg1727.txt",
+    "cita": "you are the most accomplished counsellor and orator among all mankind",
+    "respalda": "el más astuto"
    }
   ],
   "sin_confirmar": [],
-  "huella": "11908d0ec370f7e5"
+  "huella": "98a88c65b2235136"
  },
  "cap:odiseo|ciclope": {
   "estado": "verificado",
@@ -1486,10 +1600,22 @@
     "url": "https://www.gutenberg.org/cache/epub/1727/pg1727.txt",
     "cita": "some of the Argives set fire to their tents and sailed away while others, hidden within the horse",
     "respalda": "queman el campamento y se van"
+   },
+   {
+    "obra": "Homero, Odisea (Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/1727/pg1727.txt",
+    "cita": "within which were all the bravest of the Argives",
+    "respalda": "sus mejores guerreros"
+   },
+   {
+    "obra": "Homero, Odisea (Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/1727/pg1727.txt",
+    "cita": "letting it remain as an offering and propitiation for the gods",
+    "respalda": "ofrenda para los dioses"
    }
   ],
   "sin_confirmar": [],
-  "huella": "5817d558dd1ac7d4"
+  "huella": "d718e7ed43c88dfb"
  },
  "cap:odiseo|vuelta_itaca": {
   "estado": "verificado",
@@ -1562,7 +1688,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "4e099b6c2bc6809a"
+  "huella": "c59ddb9dc69e0f8a"
  },
  "cap:odiseo|mapa_odisea": {
   "estado": "verificado",
@@ -1733,7 +1859,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "21e7e66abac758cf"
+  "huella": "4c17953d98481b3a"
  },
  "ficha:atenea": {
   "estado": "verificado",
@@ -1873,7 +1999,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "a4b184beb0f6f901"
+  "huella": "2b59507a2054b9b7"
  },
  "cap:atenea|red_soporte": {
   "estado": "verificado",
@@ -2041,6 +2167,12 @@
     "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
     "cita": "however angry a man may be, he must do as you",
     "respalda": "Aquiles obedece"
+   },
+   {
+    "obra": "Homero, Ilíada (Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "Then she went back to Olympus among the other gods",
+    "respalda": "Atenea volvió al Olimpo"
    }
   ],
   "sin_confirmar": [],
@@ -2093,7 +2225,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "ddeaa636dfd24935"
+  "huella": "ec28f18637f5cbda"
  },
  "ficha:perseo": {
   "estado": "verificado",
@@ -2195,7 +2327,7 @@
     "respalda": "hijo de Dánae"
    }
   ],
-  "huella": "7ed6a9c3131aa796"
+  "huella": "8b3b686f09164c53"
  },
  "cap:perseo|heroe_estrellas": {
   "estado": "verificado",
@@ -2247,10 +2379,22 @@
     "url": "https://www.gutenberg.org/cache/epub/36741/pg36741.txt",
     "cita": "Cassiopeia; Cepheus; Cetus, the Whale",
     "respalda": "Casiopea, Cefeo y Cetus son constelaciones"
+   },
+   {
+    "obra": "Olcott, Star Lore of All Ages",
+    "url": "https://www.gutenberg.org/cache/epub/36741/pg36741.txt",
+    "cita": "The four constellations to which I refer bear the names of Andromeda, Perseus, Cassiopeia, and Cepheus",
+    "respalda": "constelaciones vecinas del mismo cuento"
+   },
+   {
+    "obra": "Olcott, Star Lore of All Ages",
+    "url": "https://www.gutenberg.org/cache/epub/36741/pg36741.txt",
+    "cita": "does not belong to Pegasus, but to the constellation Andromeda",
+    "respalda": "Pegaso está junto a Andrómeda"
    }
   ],
   "sin_confirmar": [],
-  "huella": "1a4709edefacbaf5"
+  "huella": "67ada75c3b09eaf0"
  },
  "cap:perseo|inventario_critico": {
   "estado": "verificado",
@@ -2394,10 +2538,16 @@
     "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Mycenae",
     "cita": "It was within this circle that Dr H. Schliemann found the five graves",
     "respalda": "los arqueólogos excavaron Micenas"
+   },
+   {
+    "obra": "Hesíodo, Teogonía (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "Gorgons who dwell beyond glorious Ocean in the frontier land towards Night where are the clear-voiced Hesperides",
+    "respalda": "las Gorgonas, al oeste del todo"
    }
   ],
   "sin_confirmar": [],
-  "huella": "f9b943153d23b257"
+  "huella": "e51928685c2d7e6a"
  },
  "cap:perseo|encrucijada_grayas": {
   "estado": "verificado",
@@ -2516,6 +2666,12 @@
     "url": "https://www.theoi.com/Text/Apollodorus2.html",
     "cita": "Hermes restored the aforesaid things to the nymphs",
     "respalda": "Hermes las devuelve a las ninfas"
+   },
+   {
+    "obra": "Kingsley, The Heroes",
+    "url": "https://www.gutenberg.org/cache/epub/677/pg677.txt",
+    "cita": "a mighty shield of brass, polished like a mirror",
+    "respalda": "escudo de bronce pulido"
    }
   ],
   "sin_confirmar": [],
@@ -2821,7 +2977,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "2fcbd7a9f8b3f4ab"
+  "huella": "80ab9797327f75b3"
  },
  "ficha:zeus": {
   "estado": "verificado",
