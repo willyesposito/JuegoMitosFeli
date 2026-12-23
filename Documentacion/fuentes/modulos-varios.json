@@ -37,6 +37,12 @@
     "url": "https://www.gutenberg.org/cache/epub/56167/pg56167.txt",
     "cita": "hammer and chain of silver.—Bredsätra, Öland. Real size. ] There were men who did not believe in and did not worship Odin, as may be seen from the following example:— “Then came to Hrafnista, Framar, a viking king;",
     "respalda": "martillo con cadena de plata (hallazgo)"
+   },
+   {
+    "obra": "Craigie, The Religion of Ancient Scandinavia",
+    "url": "https://www.gutenberg.org/cache/epub/46118/pg46118.txt",
+    "cita": "small figures of it were apparently used as amulets, of which a number have been found in Denmark and Sweden",
+    "respalda": "martillitos usados como amuleto en Dinamarca y Suecia"
    }
   ],
   "sin_confirmar": [],
@@ -80,6 +86,12 @@
     "url": "https://www.gutenberg.org/cache/epub/56167/pg56167.txt",
     "cita": "Iron spear-point, with runes and figures inlaid with silver, discovered in a mound with burnt bones and weapons.—Müncheberg, Mark-Brandenburg. ½ real size. ] [Illustration: Fig.",
     "respalda": "lanzas reales con runas"
+   },
+   {
+    "obra": "Du Chaillu, The Viking Age",
+    "url": "https://www.gutenberg.org/cache/epub/56167/pg56167.txt",
+    "cita": "Part of sword blade with runes inlaid with gold.",
+    "respalda": "espadas con runas"
    }
   ],
   "sin_confirmar": [],
@@ -241,7 +253,7 @@
   "sin_confirmar": [
    "el detalle de que las huellas no eran de hombre, mujer, lobo ni oso"
   ],
-  "huella": "cdd1bc616e799426"
+  "huella": "eec614a0aca567b2"
  },
  "reliquia:egida": {
   "estado": "verificado",
@@ -281,6 +293,18 @@
     "url": "https://www.gutenberg.org/cache/epub/2707/pg2707.txt",
     "cita": "Libyan women; for except that the dress of the Libyan women is of leather, and the tassels which hang from their aigis are not formed of serpents but of leather thongs, in all other respects Athene is dressed like them.",
     "respalda": "Heródoto: capas de cabra teñidas de las libias"
+   },
+   {
+    "obra": "Heródoto, Historias 4.189",
+    "url": "https://www.gutenberg.org/cache/epub/2707/pg2707.txt",
+    "cita": "the Libyan women wear over their other garments bare goat-skins (aigeas) with tasselled fringes and coloured over with red madder, and from the name of these goat-skins the Hellenes formed the name aigis.",
+    "respalda": "capas de cabra rojas con flecos y el nombre aix"
+   },
+   {
+    "obra": "Homero, Ilíada 2 (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "urging them forward, and putting courage into the heart of each, so that he might fight and do battle without ceasing.",
+    "respalda": "a los propios les da coraje"
    }
   ],
   "sin_confirmar": [],
@@ -330,6 +354,12 @@
     "url": "https://www.gutenberg.org/cache/epub/1727/pg1727.txt",
     "cita": "twentieth year and that no one would know him; and now all this is coming true.” Eurymachus son of Polybus then said, “Go home, old man, and prophesy to your own children, or it may be worse for them. I can read these omens myself much better than you can;",
     "respalda": "veinte años"
+   },
+   {
+    "obra": "Homero, Odisea 21 (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/1727/pg1727.txt",
+    "cita": "This bow, then, given him by Iphitus, had not been taken with him by Ulysses when he sailed for Troy",
+    "respalda": "no se llevó el arco a Troya"
    }
   ],
   "sin_confirmar": [],
@@ -372,7 +402,7 @@
   "sin_confirmar": [
    "que la Cólquide corresponda a la Georgia actual"
   ],
-  "huella": "d6a2427e40a13726"
+  "huella": "37df72534fc169f6"
  },
  "reliquia:escudo_espejo": {
   "estado": "parcial",
@@ -499,12 +529,6 @@
    {
     "obra": "Edda menor (trad. Anderson)",
     "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
-    "cita": "Skirner’s Journey 101 CHAPTER XII. Life in Valhal 104 CHAPTER XIII. Odin’s Horse and Frey’s Ship 109 CHAPTER XIV. Thor’s Adventures 113 CHAPTER XV. The Death of Balder 131 CHAPTER XVI. Ragnarok 140 CHAPTER XVII.",
-    "respalda": "envían a Skirner a los enanos"
-   },
-   {
-    "obra": "Edda menor (trad. Anderson)",
-    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
     "cita": "footfall of cats, of the beard of woman, of the roots of the mountain, of the sinews of the bear, of the breath of the fish, and of the spittle of the birds.",
     "respalda": "las seis cosas"
    },
@@ -513,10 +537,28 @@
     "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
     "cita": "smooth and soft as a silken string. How strong and trusty it was you shall now hear. When the fetter was brought to the asas, they thanked the messenger for doing his errand so well.",
     "respalda": "suave como cinta de seda"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "to some dwarfs in Svartalfaheim, and had them make the fetter which is called Gleipner.",
+    "respalda": "mandan un mensajero a los enanos"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "the more he strained the tighter it got",
+    "respalda": "cuanto más tiraba, más dura"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "that a cat’s footfall cannot be heard, and that mountains have no roots",
+    "respalda": "la prueba: gatos sin ruido, montañas sin raíces"
    }
   ],
   "sin_confirmar": [],
-  "huella": "a64baeb002bff288"
+  "huella": "b00bd21a7e33999f"
  },
  "reliquia:piel_leon": {
   "estado": "parcial",
@@ -585,12 +627,6 @@
    {
     "obra": "Plutarco, Moralia vol. 4 (Isis y Osiris)",
     "url": "https://www.gutenberg.org/cache/epub/79588/pg79588.txt",
-    "cita": "sistrum, or timbrel, used at the feasts of Isis, 121. Isis and Osiris produce whatever is orderly and beneficial; Typhon is the cause of disorder and mischief, 122. These deities are not peculiar to Egypt; all mankind have them, 123.",
-    "respalda": "Plutarco: el sonajero despierta lo dormido y espanta a Tifón; la gata con cara humana y la luna"
-   },
-   {
-    "obra": "Plutarco, Moralia vol. 4 (Isis y Osiris)",
-    "url": "https://www.gutenberg.org/cache/epub/79588/pg79588.txt",
     "cita": "pupils of her eyes are observed to fill up and grow large upon the full of the moon, and again, to grow less upon its decrease. And the human face of the cat shows how the changes of the moon are governed by mind and reason. 64.",
     "respalda": "pupilas de gata y luna"
    },
@@ -601,10 +637,28 @@
     "respalda": "marco de metal con varillas"
    },
    {
-    "obra": "Heródoto, Historias vol. 1 (trad. Macaulay)",
+    "obra": "Plutarco, Isis y Osiris",
+    "url": "https://www.gutenberg.org/cache/epub/79588/pg79588.txt",
+    "cita": "the sistrum averts and frights away Typhon, insinuating hereby that, as corruption locks up and fixes",
+    "respalda": "el sonido espanta a Set"
+   },
+   {
+    "obra": "Plutarco, Isis y Osiris",
+    "url": "https://www.gutenberg.org/cache/epub/79588/pg79588.txt",
+    "cita": "and not to be suffered to rest from their motion, but be as it were roused up and awakened when they begin to grow drowsy",
+    "respalda": "sacudir lo que se duerme"
+   },
+   {
+    "obra": "Plutarco, Isis y Osiris",
+    "url": "https://www.gutenberg.org/cache/epub/79588/pg79588.txt",
+    "cita": "on the outside, they set the effigies of a cat carved with a human face",
+    "respalda": "gata con cara de persona arriba del arco"
+   },
+   {
+    "obra": "Heródoto, Historias 2.60",
     "url": "https://www.gutenberg.org/cache/epub/2707/pg2707.txt",
-    "cita": "Bubastis for Artemis, and next at Busiris for Isis; for in this last-named city there is a very great temple of Isis, and this city stands in the middle of the Delta of Egypt;",
-    "respalda": "fiesta de Bubastis en barcas con sonajas y flautas"
+    "cita": "some of the women have rattles and rattle with them, while some of the men play the flute during the whole time of the voyage",
+    "respalda": "barcas a Bubastis con sonajas y flautas"
    }
   ],
   "sin_confirmar": [],
@@ -972,20 +1026,26 @@
    {
     "obra": "Apolonio de Rodas, Argonáuticas (trad. Seaton)",
     "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
-    "cita": "Butes, son of brave Teleon, and Phalerus of the ashen spear. Alcon his father sent him forth; yet no other sons had he to care for his old age and livelihood.",
-    "respalda": "Butes salta y Cipris lo salva"
-   },
-   {
-    "obra": "Apolonio de Rodas, Argonáuticas (trad. Seaton)",
-    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
     "cita": "Orpheus whom once Calliope bare, it is said, wedded to Thracian Oeagrus, near the Pimpleian height. Men say that he by the music of his songs charmed the stubborn rocks upon the mountains and the course of rivers.",
     "respalda": "Orfeo toca y gana al canto"
    },
    {
-    "obra": "Platón, Protágoras",
+    "obra": "Apolonio, Argonáuticas 4 (trad. Seaton)",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "even Butes, his soul melted by the clear ringing voice of the Sirens; and he swam through the dark surge",
+    "respalda": "Butes salta al agua"
+   },
+   {
+    "obra": "Apolonio, Argonáuticas 4 (trad. Seaton)",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "Cypris, in pity snatched him away, while yet in the eddies",
+    "respalda": "Afrodita lo salva"
+   },
+   {
+    "obra": "Platón, Protágoras (trad. Jowett)",
     "url": "https://www.gutenberg.org/cache/epub/1591/pg1591.txt",
-    "cita": "gymnastic-masters, like Iccus of Tarentum, or the more recently celebrated Herodicus, now of Selymbria and formerly of Megara, who is a first-rate Sophist. Your own Agathocles pretended to be a musician, but was really an eminent Sophist;",
-    "respalda": "enseñaban música y gimnasia"
+    "cita": "they send him to teachers, and enjoin them to see to his manners even more than to his reading and music",
+    "respalda": "se enseñaba música junto con las letras"
    }
   ],
   "sin_confirmar": [],
@@ -1088,6 +1148,18 @@
     "url": "https://www.gutenberg.org/cache/epub/68946/pg68946.txt",
     "cita": "load of Atlas, and clearing the land of Elis of its dung. And above the chamber behind the doors he is robbing the Amazon of her belt, and there is the stag, and the Cretan Minotaur, and the Stymphalian birds, and the hydra, and the Nemean lion.",
     "respalda": "el relieve en Olimpia"
+   },
+   {
+    "obra": "Du Chaillu, The Viking Age, vol. 2",
+    "url": "https://www.gutenberg.org/cache/epub/56168/pg56168.txt",
+    "cita": "seems to have been divided into four sections, each containing a separate subject",
+    "respalda": "escudo descrito por un poeta"
+   },
+   {
+    "obra": "Du Chaillu, The Viking Age, vol. 2",
+    "url": "https://www.gutenberg.org/cache/epub/56168/pg56168.txt",
+    "cita": "Thór fishing the serpent (Midgardsorm); the everlasting fight between Högni and Hédin",
+    "respalda": "el escudo muestra a Thor pescando la serpiente"
    }
   ],
   "sin_confirmar": [
@@ -1269,7 +1341,7 @@
    "la silla del olvido y que Hades les ofreciera asiento",
    "que la tierra temblara al intentar soltar a Pirítoo (Apolodoro)"
   ],
-  "huella": "b642070148d04c16"
+  "huella": "c025365aeaf84925"
  },
  "encrucijada:dos_destinos": {
   "estado": "verificado",
@@ -1337,7 +1409,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "09ca26c22b77adef"
+  "huella": "7180e5b58ece6f47"
  },
  "viaje:odisea": {
   "estado": "verificado",
@@ -1869,6 +1941,12 @@
     "url": "https://www.gutenberg.org/cache/epub/79588/pg79588.txt",
     "cita": "the little island at Philae is at other times inaccessible and not to be approached to by any man, and that the very birds dare not venture to fly over it nor the fish to touch upon its banks;",
     "respalda": "File"
+   },
+   {
+    "obra": "Plutarco, Isis y Osiris",
+    "url": "https://www.gutenberg.org/cache/epub/79588/pg79588.txt",
+    "cita": "which stands there shaded over by a tree called methida, exceeding any olive in bigness.",
+    "respalda": "la tumba de File bajo un árbol"
    }
   ],
   "sin_confirmar": [],
@@ -2558,7 +2636,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "e802947d67c60b97"
+  "huella": "cd5917d809f9cca1"
  },
  "superporque:senores_clima": {
   "estado": "verificado",
@@ -2617,10 +2695,22 @@
     "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
     "cita": "she knows the fate of men, although she tells not thereof, as it is related that Odin himself said to Asa-Loke: Mad are you, Loke! And out of your senses; Why do you not stop?",
     "respalda": "Frigg sabe"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "ready for her sister Lachesis, who span out the thread of life",
+    "respalda": "Grecia: el destino como hilo"
+   },
+   {
+    "obra": "Edda poética, Helgakvitha Hundingsbana I (trad. Bellows)",
+    "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+    "cita": "Mightily wove they | the web of fate",
+    "respalda": "el norte: las nornas tejen el destino"
    }
   ],
   "sin_confirmar": [],
-  "huella": "c9f44e00e4299438"
+  "huella": "d194a8e4f411c701"
  },
  "superporque:guardianes": {
   "estado": "verificado",

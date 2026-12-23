@@ -283,7 +283,7 @@
       {
         "id": "regreso_odiseo",
         "titulo": "El regreso de Ulises",
-        "texto": "Después de veinte años, un mendigo llegó al palacio de Ítaca contando historias de un rey perdido. Penélope, que había esperado sin rendirse ni un solo día, no se dejó engañar por lo fácil: antes de creer que era Ulises, le pidió a una sirvienta que moviera la cama de su cuarto fuera de la habitación. Solo Ulises sabía que esa cama era imposible de mover: él mismo la había tallado, muchos años atrás, en el tronco vivo de un olivo que todavía tenía raíces en la tierra. Cuando el mendigo respondió furioso que nadie podía mover esa cama sin destruirla, Penélope supo, por fin, que había vuelto.",
+        "texto": "Después de veinte años, un mendigo llegó al palacio de Ítaca contando historias de un rey perdido. Penélope, que había esperado sin rendirse ni un solo día, no se dejó engañar por lo fácil: antes de creer que era Ulises, le pidió a una sirvienta que moviera la cama de su cuarto fuera de la habitación. Era un secreto que casi nadie conocía: esa cama era imposible de mover: él mismo la había tallado, muchos años atrás, en el tronco vivo de un olivo que todavía tenía raíces en la tierra. Cuando el mendigo respondió furioso que nadie podía mover esa cama sin destruirla, Penélope supo, por fin, que había vuelto.",
         "porque": "Los griegos admiraban a Penélope tanto como a Ulises, y este es el motivo exacto: ella no lo reconoció por amor ciego, lo reconoció con la misma inteligencia con la que él resolvía sus propios desafíos. Veinte años de espera terminan con una prueba, no con un abrazo automático — porque la astucia de los dos era, desde siempre, pareja.",
         "fuente": "vinculo:odiseo",
         "estado": "publicado"
@@ -292,7 +292,7 @@
         "id": "encrucijada_regalos",
         "titulo": "Los regalos de los pretendientes",
         "texto": "Más de cien pretendientes vivían en el palacio de Ítaca, comiéndose los animales y el vino de Ulises. El truco del telar ya lo habían descubierto. Penélope no tenía ejército, pero conocía las costumbres mejor que ellos.\n\nUna tarde bajó al salón y habló con voz tranquila. Qué raro, les dijo. En su tierra, cuando alguien pretende a una mujer, le trae regalos y su propia comida. No se come la de ella.\n\nLos pretendientes no se fueron, pero cada uno mandó a buscar un regalo: un vestido bordado con doce broches de oro, un collar de oro y ámbar que brillaba como el sol, aros con tres piedras brillantes, gargantillas. En un rincón, un mendigo sonreía sin que nadie lo notara. Era Ulises, disfrazado, contento de ver que su esposa les sacaba regalos mientras pensaba en otra cosa.",
-        "porque": "Homero usa para Penélope las mismas palabras que para Ulises: prudente, de mente rápida. Acá se ve por qué. Tenía poquísimo poder en un mundo donde mandaban los hombres, y encontró la herramienta que sí tenía a mano: conocer las reglas mejor que quienes las rompían. En una sola tarde recuperó parte de lo que le habían sacado en años.",
+        "porque": "Homero la pinta tan astuta como Ulises, y acá se ve por qué. Tenía poquísimo poder en un mundo donde mandaban los hombres, y encontró la herramienta que sí tenía a mano: conocer las reglas mejor que quienes las rompían. En una sola tarde recuperó parte de lo que le habían sacado en años.",
         "fuente": "encrucijada:intrusos",
         "estado": "publicado"
       }
@@ -475,7 +475,7 @@
       {
         "id": "vuelta_itaca",
         "titulo": "La vuelta a Ítaca",
-        "texto": "Después de veinte años, Ulises volvió a Ítaca disfrazado de mendigo, sin anunciarse: quería ver su reino con sus propios ojos. Cuando la verdad salió a la luz, los pretendientes que ocupaban el palacio ya no tuvieron lugar: el rey había vuelto. Pero Penélope, que había esperado tanto, no iba a abrazar a cualquiera que dijera ser su esposo. Le tendió una prueba: ordenó mover la cama del cuarto a otra parte. Ulises protestó: esa cama no podía moverse, porque él mismo la había tallado sobre un olivo vivo, con raíces en la tierra. Solo ellos dos conocían ese secreto. Recién entonces Penélope corrió a abrazarlo: el más astuto de los griegos fue reconocido con una astucia igual a la suya.",
+        "texto": "Después de veinte años, Ulises volvió a Ítaca disfrazado de mendigo, sin anunciarse: quería ver su reino con sus propios ojos. Cuando la verdad salió a la luz, los pretendientes que ocupaban el palacio ya no tuvieron lugar: el rey había vuelto. Pero Penélope, que había esperado tanto, no iba a abrazar a cualquiera que dijera ser su esposo. Le tendió una prueba: ordenó mover la cama del cuarto a otra parte. Ulises protestó: esa cama no podía moverse, porque él mismo la había tallado sobre un olivo vivo, con raíces en la tierra. Ese secreto lo conocían ellos dos y una sola sirvienta. Recién entonces Penélope corrió a abrazarlo: el más astuto de los griegos fue reconocido con una astucia igual a la suya.",
         "porque": "Los griegos cerraron este viaje larguísimo no con una batalla sino con una prueba de memoria compartida. Después de veinte años, ¿cómo sabés que alguien sigue siendo quien era? El mito responde: por los secretos que solo dos personas construyeron juntas. La cama con raíces en la tierra es el símbolo de un vínculo que el tiempo no pudo mover.",
         "fuente": "vinculo:penelope",
         "estado": "publicado"
@@ -1408,7 +1408,7 @@
         "id": "apuesta_enanos",
         "titulo": "La Apuesta de los Enanos",
         "texto": "Después de conseguirle a Sif su nuevo cabello de oro, Loki no pudo resistirse a presumir, y terminó apostando su propia cabeza a que dos hermanos enanos no podrían forjar nada mejor. Los hermanos crearon el martillo de Thor y otros tesoros — y ganaron la apuesta, aunque Loki logró escapar del castigo final con un tecnicismo ingenioso.",
-        "porque": "Una travesura que empieza mal puede terminar dándole a todo un panteón sus herramientas más importantes. La competencia técnica bajo presión, cuando es sana, produce resultados extraordinarios.",
+        "porque": "Una travesura que empieza mal puede terminar dándoles a los dioses sus tesoros más importantes. Y competir por hacer algo bien puede dar resultados extraordinarios.",
         "fuente": "ordena:apuesta_enanos",
         "estado": "publicado"
       },
@@ -1497,7 +1497,7 @@
         "id": "fenrir_paradoja",
         "titulo": "La Paradoja de Gleipnir",
         "texto": "Para encadenar a Fenrir con la cinta mágica (hecha de elementos imposibles), Tyr pone su mano como garantía en las fauces del lobo.",
-        "porque": "Sacrificio paramétrico. Para contener una amenaza global que colapsaría el sistema, un líder debe asumir y pagar un costo personal irreversible.",
+        "porque": "Para frenar un peligro que amenazaba a todos, alguien tenía que arriesgar algo propio. Tyr fue el que se animó.",
         "fuente": "ordena:fenrir_paradoja",
         "estado": "publicado"
       },
@@ -1609,7 +1609,7 @@
       {
         "id": "espejo_odin",
         "titulo": "El espejo del rey",
-        "texto": "En el norte reina Odín, el Padre de Todo: gobierna a los dioses igual que Zeus gobierna el Olimpo. Los dos son la máxima autoridad de su mundo, pero cada uno reina a su manera: Zeus con el rayo y la ley; Odín cambiando un ojo por sabiduría y mirando el futuro. Dos reyes del cielo, dos formas de mandar.",
+        "texto": "En el norte reina Odín, el Padre de Todo: gobierna a los dioses igual que Zeus gobierna el Olimpo. Los dos son la máxima autoridad de su mundo, pero cada uno reina a su manera: Zeus con el rayo y la ley; Odín cambiando un ojo por sabiduría. Dos reyes del cielo, dos formas de mandar.",
         "porque": "Comparar a Zeus con Odín muestra que las dos culturas necesitaron imaginar a alguien en la cima que ordenara todo lo demás. Que uno reine con fuerza y el otro con sabiduría dice qué valoraba cada pueblo en un buen rey.",
         "fuente": "espejo:odin",
         "estado": "publicado"
@@ -1804,7 +1804,7 @@
       {
         "id": "valor_olivo",
         "titulo": "El Valor del Olivo",
-        "texto": "Compite por ser el protector de una ciudad ofreciendo un manantial de agua salada (poder naval). La ciudad elige a su oponente, que ofrece un árbol de olivo.",
+        "texto": "Compite por ser el protector de una ciudad ofreciendo un manantial de agua salada (poder naval). Gana su oponente, que ofrece un árbol de olivo.",
         "porque": "Economía a largo plazo. Un recurso sostenible que provee alimento, aceite y madera (el olivo) garantiza la supervivencia de una civilización de manera mucho más eficiente que la capacidad de iniciar guerras.",
         "fuente": "ordena:atenas_olivo",
         "estado": "publicado"
@@ -1812,7 +1812,7 @@
       {
         "id": "espejo_njord",
         "titulo": "El espejo del mar",
-        "texto": "Los pueblos del norte, marineros como los griegos, imaginaron a Njörd: el dios del mar calmo, de la pesca y los viajes con buen viento. Poseidón es su pariente lejano, pero más bravo: puede levantar tormentas y temblores. Dos dioses del agua, uno tranquilo y otro poderoso.",
+        "texto": "Los pueblos del norte, marineros como los griegos, imaginaron a Njörd: el dios del mar calmo, de la pesca y los viajes con buen viento. Poseidón se le parece, pero es más bravo: puede levantar tormentas y temblores. Dos dioses del agua, uno tranquilo y otro poderoso.",
         "porque": "Comparar a Poseidón con Njörd muestra cómo cada pueblo vio el mar según cómo lo vivía: los griegos, temibles tormentas; los nórdicos, la costa que alimenta. El mismo mar, dos caras.",
         "fuente": "espejo:njord",
         "estado": "publicado"
@@ -1866,7 +1866,7 @@
     "pistas_deduccion": [
       "Asgard nunca fue su reino.",
       "Su fuerza es más del doble que su bondad, y su magia iguala a esa fuerza.",
-      "Los griegos decían que él inventó al caballo, el animal que más admiraban."
+      "Los griegos decían que él inventó al caballo, un animal muy importante para ellos."
     ],
     "pistas_historia": [
       "Repartió el mundo con sus hermanos y le tocó la parte que más se mueve.",
@@ -1925,7 +1925,7 @@
       {
         "id": "resolucion_parametrica",
         "titulo": "Resolución Paramétrica",
-        "texto": "Permite a Hércules llevarse temporalmente al guardián Cerbero bajo una condición estricta: dominarlo sin recurrir a las armas de acero.",
+        "texto": "Permite a Hércules llevarse temporalmente al guardián Cerbero bajo una condición estricta: dominarlo sin recurrir a ningún arma.",
         "porque": "Negociación diplomática. Un líder altamente competente no necesita la guerra para probar a sus oponentes; impone reglas que exigen habilidad e inteligencia en lugar de destrucción.",
         "fuente": "ordena:cerbero",
         "estado": "publicado"
@@ -2030,7 +2030,7 @@
       {
         "id": "triptolemo",
         "titulo": "El Regalo de Triptólemo",
-        "texto": "Mientras recorría el mundo buscando a su hija Perséfone, Deméter fue recibida con generosidad por una familia de campesinos. Como agradecimiento, le enseñó a su hijo Triptólemo el secreto de sembrar y cosechar la tierra, y le entregó un carro para que recorriera el mundo llevando ese conocimiento a todos los pueblos.",
+        "texto": "Mientras recorría el mundo buscando a su hija Perséfone, Deméter fue recibida con generosidad por una familia de Eleusis. Como agradecimiento, le enseñó a un joven de allí, Triptólemo, el secreto de sembrar y cosechar la tierra, y le entregó un carro para que recorriera el mundo llevando ese conocimiento a todos los pueblos.",
         "porque": "El conocimiento útil se comparte, no se guarda. Toda civilización que aprendió a cultivar la tierra le debe algo a una enseñanza que en algún momento alguien decidió transmitir.",
         "fuente": "ordena:triptolemo",
         "estado": "publicado"
@@ -2595,7 +2595,7 @@
       {
         "id": "espejo_hathor",
         "titulo": "La del amor en Egipto",
-        "texto": "En un relato egipcio, Hathor aparece presentada como la diosa del amor, «a la que los griegos llaman Afrodita». Afrodita despierta el amor con solo proponérselo y hace más bello todo lo que la rodea. A Hathor se la celebraba con música y con una cerveza especial.",
+        "texto": "Al contar un relato egipcio, la investigadora Margaret Murray presenta a Hathor como la diosa del amor, «a la que los griegos llaman Afrodita». Afrodita despierta el amor con solo proponérselo y hace más bello todo lo que la rodea. A Hathor se la celebraba con alegría y con una cerveza especial.",
         "porque": "El amor, la belleza y la fiesta van juntos en los dos pueblos: son cosas que hacen que la gente quiera reunirse.",
         "fuente": "espejo:hathor",
         "estado": "publicado"
@@ -2740,7 +2740,7 @@
       "El más veloz",
       "Mensajero de los dioses, protector de viajeros"
     ],
-    "historia": "Hermes es el mensajero de los dioses griegos: con sus sandalias aladas, es el más rápido de todo el Olimpo. Cuenta la leyenda que de bebé, recién nacido, se escapó de su cuna y escondió el ganado de su hermano Apolo como travesura. Cuando lo descubrieron, inventó la lira con el caparazón de una tortuga y se la regaló a Apolo para hacer las paces, y así lo perdonaron por su ingenio.",
+    "historia": "Hermes es el mensajero de los dioses griegos: con sus sandalias aladas, es el más rápido de todo el Olimpo. Cuenta la leyenda que de bebé, recién nacido, se escapó de su cuna y escondió el ganado de su hermano Apolo como travesura. Ese mismo día había inventado la lira con el caparazón de una tortuga, y cuando lo descubrieron se la regaló a Apolo para hacer las paces: así lo perdonaron por su ingenio.",
     "porque": "Hermes representa la rapidez de mente y de pies a la vez. Los griegos lo imaginaban como el dios que conecta todos los mundos: el de los dioses, el de los humanos y hasta el de los viajeros en el camino.",
     "atributos": {
       "fuerza": 5,
@@ -2757,7 +2757,7 @@
       {
         "id": "base",
         "titulo": "El mensajero de los dioses",
-        "texto": "Hermes es el mensajero de los dioses griegos: con sus sandalias aladas, es el más rápido de todo el Olimpo. Cuenta la leyenda que de bebé, recién nacido, se escapó de su cuna y escondió el ganado de su hermano Apolo como travesura. Cuando lo descubrieron, inventó la lira con el caparazón de una tortuga y se la regaló a Apolo para hacer las paces, y así lo perdonaron por su ingenio.",
+        "texto": "Hermes es el mensajero de los dioses griegos: con sus sandalias aladas, es el más rápido de todo el Olimpo. Cuenta la leyenda que de bebé, recién nacido, se escapó de su cuna y escondió el ganado de su hermano Apolo como travesura. Ese mismo día había inventado la lira con el caparazón de una tortuga, y cuando lo descubrieron se la regaló a Apolo para hacer las paces: así lo perdonaron por su ingenio.",
         "porque": "Hermes representa la rapidez de mente y de pies a la vez. Los griegos lo imaginaban como el dios que conecta todos los mundos: el de los dioses, el de los humanos y hasta el de los viajeros en el camino.",
         "fuente": "descubrimiento",
         "estado": "publicado"
@@ -2765,7 +2765,7 @@
       {
         "id": "robo_ganado",
         "titulo": "Negociación de Activos",
-        "texto": "Siendo un bebé, interviene en la propiedad de Apolo (el ganado) pero resuelve el conflicto inventando la lira con un caparazón de tortuga y entregándola como pago.",
+        "texto": "Siendo un bebé, interviene en la propiedad de Apolo (el ganado) pero resuelve el conflicto entregando como pago la lira que había inventado con un caparazón de tortuga.",
         "porque": "Resolución de conflictos por innovación. Un problema legal o territorial puede neutralizarse creando nueva tecnología que compense el valor del daño original.",
         "fuente": "ordena:robo_ganado",
         "estado": "publicado"
@@ -2789,7 +2789,7 @@
       {
         "id": "reliquia_sandalias",
         "titulo": "El primer par de sandalias",
-        "texto": "Hermes nació a la mañana y a la noche ya estaba robando vacas. Eran de su hermano Apolo, cincuenta, y las huellas iban a delatarlo. Entonces, con un día de vida, inventó dos trucos. A las vacas las hizo caminar para atrás, así las marcas apuntaban al lado contrario. Y para él trenzó unas sandalias con ramas de mirto y de tamarisco, con hojas y todo.\n\nCuando Apolo vio el suelo, no entendió nada. Las vacas parecían haber salido de donde tendrían que haber entrado. Y al lado había unas marcas que no eran de hombre, ni de mujer, ni de lobo, ni de oso.\n\nCuando los hermanos hicieron las paces, Hermes pasó a ser el mensajero de los dioses. Desde entonces usa sandalias de oro, que lo llevan sobre el mar y la tierra a la velocidad del viento. Ya no necesita borrar sus huellas: no pisa el suelo.",
+        "texto": "Hermes nació a la mañana y a la noche ya estaba robando vacas. Eran de su hermano Apolo, cincuenta, y las huellas iban a delatarlo. Entonces, con un día de vida, inventó dos trucos. A las vacas las hizo caminar para atrás, así las marcas apuntaban al lado contrario. Y para él trenzó unas sandalias con ramas de mirto y de tamarisco, con hojas y todo.\n\nCuando Apolo vio el suelo, no entendió nada. Las vacas parecían haber salido de donde tendrían que haber entrado. Y al lado había unas marcas que no eran de hombre, ni de mujer, ni de lobo, ni de oso.\n\nCuando los hermanos hicieron las paces, Hermes pasó a ser el mensajero de los dioses. En los poemas de Homero, ya mensajero, usa sandalias de oro que lo llevan sobre el mar y la tierra a la velocidad del viento. Ya no necesita borrar sus huellas: no pisa el suelo.",
         "porque": "Hermes es el dios de los viajeros, los comerciantes y también de los pícaros, y sus sandalias cuentan cómo un mismo talento puede usarse distinto. La cabeza que inventó un truco para esconderse es la misma que después lleva los mensajes de todos. A los griegos no les daba vergüenza que un dios hubiera empezado mal: les interesaba en qué se había convertido.",
         "fuente": "reliquia:sandalias",
         "estado": "publicado"
@@ -2797,7 +2797,7 @@
     ],
     "preguntas": [
       {
-        "texto": "¿Qué inventó este dios para hacer las paces con Apolo?",
+        "texto": "¿Qué le regaló este dios a Apolo para hacer las paces?",
         "opciones": [
           "La lira",
           "El arco",
@@ -2831,7 +2831,7 @@
     ],
     "pistas_historia": [
       "De bebé se escapó de la cuna y le escondió el ganado a su hermano.",
-      "Inventó un instrumento con el caparazón de una tortuga para pedir perdón."
+      "Inventó un instrumento con el caparazón de una tortuga, y terminó regalándolo para hacer las paces."
     ],
     "espejo": "loki"
   },
@@ -2932,7 +2932,7 @@
       "La victoria alada",
       "Vuela junto a quien está por ganar"
     ],
-    "historia": "Nike es la diosa griega de la victoria, y siempre se la representa con alas, lista para volar junto a quien está por ganar una competencia o una batalla. Los griegos la esculpían en templos y en monedas como símbolo de triunfo. Su nombre sigue tan presente hoy que una marca de zapatillas muy famosa se llama igual que ella.",
+    "historia": "Nike es la diosa griega de la victoria, y casi siempre se la representa con alas, lista para volar junto a quien está por ganar una competencia o una batalla. Los griegos la esculpían en templos y en monedas como símbolo de triunfo. Su nombre sigue tan presente hoy que una marca de zapatillas muy famosa se llama igual que ella.",
     "porque": "Nike encarna ese instante exacto del triunfo: los griegos la ponían en todos lados donde querían celebrar un logro, desde templos hasta monedas.",
     "atributos": {
       "fuerza": 4,
@@ -2949,7 +2949,7 @@
       {
         "id": "base",
         "titulo": "La victoria alada",
-        "texto": "Nike es la diosa griega de la victoria, y siempre se la representa con alas, lista para volar junto a quien está por ganar una competencia o una batalla. Los griegos la esculpían en templos y en monedas como símbolo de triunfo. Su nombre sigue tan presente hoy que una marca de zapatillas muy famosa se llama igual que ella.",
+        "texto": "Nike es la diosa griega de la victoria, y casi siempre se la representa con alas, lista para volar junto a quien está por ganar una competencia o una batalla. Los griegos la esculpían en templos y en monedas como símbolo de triunfo. Su nombre sigue tan presente hoy que una marca de zapatillas muy famosa se llama igual que ella.",
         "porque": "Nike encarna ese instante exacto del triunfo: los griegos la ponían en todos lados donde querían celebrar un logro, desde templos hasta monedas.",
         "fuente": "descubrimiento",
         "estado": "publicado"
@@ -2974,7 +2974,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Cómo se representa siempre a Nike?",
+        "texto": "¿Cómo se representa casi siempre a Nike?",
         "opciones": [
           "Con alas",
           "Con un casco dorado",
@@ -3194,7 +3194,7 @@
       {
         "id": "endimion",
         "titulo": "El secreto de la cueva de Latmos",
-        "texto": "Selene amaba a un joven muy hermoso llamado Endimión, y por las noches iba a verlo a una cueva del monte Latmos. Más de una vez las hechizas de Medea la habían obligado a irse, para que la noche quedara bien oscura y la maga pudiera hacer su magia. Por eso, la noche en que vio a Medea escapar de su casa por amor a Jasón, la Luna sonrió para sí: ahora la que tenía el corazón perdido era ella.",
+        "texto": "Selene amaba a un joven muy hermoso llamado Endimión, y por las noches iba a verlo a una cueva del monte Latmos. Más de una vez los hechizos de Medea la habían obligado a irse, para que la noche quedara bien oscura y la maga pudiera hacer su magia. Por eso, la noche en que vio a Medea escapar de su casa por amor a Jasón, la Luna sonrió para sí: ahora la que tenía el corazón perdido era ella.",
         "porque": "Para los antiguos la luna no era una lámpara: miraba, recordaba y sentía. Cuando una noche quedaba sin luna, imaginaban que tenía un motivo.",
         "fuente": "vinculo:medea",
         "estado": "publicado"
@@ -3659,7 +3659,7 @@
       {
         "id": "rocas_simplegades",
         "titulo": "Las Rocas Simplégades",
-        "texto": "Por consejo del adivino Fineo, sueltan una paloma antes de pasar: como el ave logra cruzar entre las dos rocas que chocan, reman con todas sus fuerzas y el barco pasa justo a tiempo.",
+        "texto": "Por consejo del adivino Fineo, los Argonautas sueltan una paloma antes de pasar: como el ave logra cruzar entre las dos rocas que chocan, reman con todas sus fuerzas y el barco pasa justo a tiempo.",
         "porque": "Antes de lanzarse, escucharon un buen consejo y miraron. Pensar antes de cruzar también es valentía.",
         "fuente": "ordena:simplegades",
         "estado": "publicado"
@@ -3675,7 +3675,7 @@
       {
         "id": "encrucijada_dientes",
         "titulo": "Una piedra contra un ejército",
-        "texto": "El rey Eetes le puso a Jasón una última prueba: arar un campo con dos toros de fuego, sembrar dientes de dragón y vencer a lo que creciera. Lo que creció fueron guerreros. Primero asomaron las puntas de las lanzas, después los cascos, y al rato todo el campo brillaba como un cielo lleno de estrellas.\n\nJasón se acordó de lo que Medea le había explicado. Levantó una piedra redonda, tan grande que cuatro muchachos no la hubieran movido, y la tiró bien lejos, en el medio de todos. Después se agachó atrás del escudo y esperó.\n\nLos guerreros recién nacidos no vieron quién la había tirado, y empezaron a pelear entre ellos. El rey se quedó mudo. Un solo hombre estaba ganando una batalla con una piedra, y ni siquiera se la había tirado a nadie.",
+        "texto": "El rey Eetes le puso a Jasón una prueba terrible: arar un campo con dos toros de fuego, sembrar dientes de dragón y vencer a lo que creciera. Lo que creció fueron guerreros. Primero asomaron las puntas de las lanzas, después los cascos, y al rato todo el campo brillaba como un cielo lleno de estrellas.\n\nJasón se acordó de lo que Medea le había explicado. Levantó una piedra redonda, tan grande que cuatro muchachos no la hubieran movido, y la tiró bien lejos, en el medio de todos. Después se agachó atrás del escudo y esperó.\n\nLos guerreros recién nacidos no vieron quién la había tirado, y empezaron a pelear entre ellos. El rey se quedó mudo. Un solo hombre estaba ganando una batalla con una piedra, y ni siquiera se la había tirado a nadie.",
         "porque": "El mito compara a los guerreros con una cosecha: nacen de semillas, todos juntos y sin historia. Son muchos, pero no son un equipo, porque nadie confía en nadie. Los Argonautas eran pocos y se conocían. Los griegos, que vivían en ciudades chicas frente a imperios enormes, pensaban seguido en esa diferencia entre ser muchos y estar unidos.",
         "fuente": "encrucijada:ejercito_brota",
         "estado": "publicado"
@@ -3684,7 +3684,7 @@
         "id": "reliquia_vellocino",
         "titulo": "Una nube colgada de un árbol",
         "texto": "Después de los toros, los guerreros y el dragón que nunca dormía, Jasón por fin lo vio. Colgaba de un roble enorme, y en la oscuridad del bosque parecía una nube cuando el sol recién sale y la tiñe de rojo.\n\nMientras Medea mantenía dormido al dragón, lo descolgó. Era grande como el cuero de un buey joven y pesaba, cargado de lana de oro. A cada paso, la luz del vellocino iba iluminando el suelo delante de sus pies. El poeta dice que Jasón estaba contento como una chica que juega a atrapar la luz de la luna en su vestido. Se lo ponía en un hombro, lo juntaba entre las manos: tenía miedo de que alguien se lo sacara.\n\nAl amanecer llegó al Argo. Todos se quedaron mirando, y todos quisieron tocarlo. Jasón les dijo que no, lo tapó con una manta nueva y les pidió que remaran.",
-        "porque": "El geógrafo Estrabón contó algo sobre la Cólquide, que hoy es Georgia. Los ríos de esas montañas arrastraban polvo de oro, y la gente ponía cueros de oveja en el agua para juntarlo: las pepitas se enganchaban en la lana. Él creía que de ahí salía el mito. Un cuero lleno de oro existió de verdad, y alguien que lo vio brillar empezó a contar.",
+        "porque": "El geógrafo Estrabón contó algo sobre la Cólquide, que hoy es Georgia. Los ríos de esas montañas arrastraban polvo de oro, y la gente ponía cueros de oveja en el agua para juntarlo: las pepitas se enganchaban en la lana. Él creía que de ahí salía el mito. Si tenía razón, atrás de ese tesoro hubo un cuero mojado, y alguien que lo vio brillar empezó a contar.",
         "fuente": "reliquia:vellocino",
         "estado": "publicado"
       }
@@ -4033,7 +4033,7 @@
         "id": "mapa_belerofonte",
         "titulo": "La montaña que todavía echa fuego",
         "texto": "Belerofonte domó a Pegaso junto a una fuente de Corinto que todavía existe. Después lo mandaron con una carta cerrada hasta Tirinto, y de ahí lo enviaron más lejos aún, a Licia, en la costa de la actual Turquía. Ahí lo esperaba la Quimera, un monstruo que echaba fuego por la boca. Belerofonte la venció desde el aire, montado en su caballo alado. Y lo más increíble es esto: en esa región hay una montaña, el Yanartaş, de la que salen llamas naturales de entre las piedras, todavía hoy.",
-        "porque": "Los griegos conocían esa montaña de fuego de verdad, y le pusieron un mito para explicarla: ahí vivía la Quimera. Cuando algo raro pasaba en el paisaje, un volcán, un fuego que no se apaga, un remolino, inventaban una historia para entenderlo. El mito era su manera de leer la geografía.",
+        "porque": "Es muy probable que los griegos conocieran ese fuego y lo unieran al mito: ahí habría vivido la Quimera. Cuando algo raro pasaba en el paisaje, un volcán, un fuego que no se apaga, un remolino, solían contar una historia para entenderlo. El mito era su manera de leer la geografía.",
         "fuente": "mapa:belerofonte",
         "estado": "publicado"
       }
@@ -4192,8 +4192,8 @@
       {
         "id": "concurso_telar",
         "titulo": "El concurso de telar",
-        "texto": "Aracne tejía tan bien que la gente empezó a decir que nadie, ni una diosa, podía superarla. Atenea, patrona del tejido entre tantas otras cosas, aceptó el desafío para demostrar que se equivocaban. El concurso fue real: dos telares, dos artistas, y un trabajo tan bueno de cada lado que resultaba imposible decidir quién había ganado. Furiosa por no poder superarla con claridad, Atenea transformó a Aracne en un animal que teje para siempre: una araña. Desde ese día, Aracne sigue tejiendo telas perfectas, colgada de cualquier rincón del mundo.",
-        "porque": "Los griegos contaban este mito para hablar de un talento tan grande que hasta incomodó a una diosa, y de un castigo que —mirado con otros ojos— también se volvió un don: Aracne nunca dejó de tejer, solo cambió de forma. Es una manera antigua de decir que el talento verdadero encuentra la forma de seguir existiendo, incluso después de un castigo.",
+        "texto": "Aracne tejía tan bien que ella misma empezó a decir que nadie, ni una diosa, podía superarla. Atenea, patrona del tejido entre tantas otras cosas, aceptó el desafío para demostrar que se equivocaban. El concurso fue real: dos telares, dos artistas, y un trabajo tan bueno de cada lado que resultaba imposible decidir quién había ganado. Furiosa por no poder superarla con claridad, Atenea transformó a Aracne en un animal que teje para siempre: una araña. Desde ese día, Aracne sigue tejiendo telas perfectas, colgada de cualquier rincón del mundo.",
+        "porque": "Este mito habla de un talento tan grande que hasta incomodó a una diosa, y de un castigo que —mirado con otros ojos— también se volvió un don: Aracne nunca dejó de tejer, solo cambió de forma. Es una manera antigua de decir que el talento verdadero encuentra la forma de seguir existiendo, incluso después de un castigo.",
         "fuente": "vinculo:atenea",
         "estado": "publicado"
       }
@@ -4619,8 +4619,8 @@
         "texto": "¿Cómo trató Hércules a Cerbero cuando lo llevó consigo?",
         "opciones": [
           "Sin usar armas",
-          "Encadenándolo con fuerza",
-          "Peleando contra sus tres cabezas"
+          "Con una espada",
+          "Con flechas"
         ],
         "correcta": 0
       }
@@ -4868,7 +4868,7 @@
     "pistas_deduccion": [
       "No nació entre los hielos nórdicos: vive encerrado en un rincón de los mitos griegos.",
       "Su fuerza es casi máxima, pero su liderazgo apenas alcanza el mínimo de la escala.",
-      "Solo Teseo, guiado por un hilo que jamás se rompió, logró encontrar la salida de su encierro."
+      "Solo Teseo, guiado por un hilo, logró encontrar la salida de su encierro."
     ],
     "pistas_historia": [
       "Vivía encerrado en un lugar que construyeron especialmente para él.",
@@ -4918,7 +4918,7 @@
       {
         "id": "espejo_hera",
         "titulo": "El espejo de la reina",
-        "texto": "Lejos del norte, los griegos tenían a Hera al lado de Zeus: reina del Olimpo, guardiana del matrimonio y la familia. Frigg comparte con ella el saber del hogar y el peso de reinar callando lo que conviene. Distintos nombres, la misma corona compartida.",
+        "texto": "Lejos del norte, los griegos tenían a Hera al lado de Zeus: reina del Olimpo, guardiana del matrimonio y la familia. Frigg comparte con ella el cuidado del hogar y el peso de reinar. Distintos nombres, la misma corona compartida.",
         "porque": "Ver a Frigg junto a Hera enseña que la figura de la reina sabia aparece en las dos mitologías. Sostener a una familia —divina o humana— siempre fue tarea de alguien con poder propio.",
         "fuente": "espejo:hera",
         "estado": "publicado"
@@ -5089,7 +5089,7 @@
         "id": "convivencia",
         "titulo": "Noatún y la Montaña",
         "texto": "Después de casarse con Skadi, intentaron vivir juntos, repartiendo el tiempo entre la costa de Njörd y las montañas de Skadi. Pero ninguno soportaba el hogar del otro: él no soportaba los aullidos de los lobos, ella no podía descansar con el griterío de las gaviotas. Decidieron vivir cada uno en su propio lugar.",
-        "porque": "Dos personas — o dos sistemas — pueden respetarse e incluso quererse sin que eso signifique que deban forzar una convivencia que no funciona. Reconocer una incompatibilidad no es un fracaso.",
+        "porque": "Dos personas pueden respetarse e incluso quererse sin que eso signifique que deban forzar una convivencia que no funciona. Reconocer una incompatibilidad no es un fracaso.",
         "fuente": "ordena:convivencia",
         "estado": "publicado"
       },
@@ -5331,7 +5331,7 @@
       "Eligen a los más valientes"
     ],
     "historia": "Las Valquirias son jinetes del cielo con armaduras brillantes que cabalgan sobre las batallas, eligiendo a los guerreros más valientes. A quienes eligen, los llevan al Valhalla, el gran salón de Odín reservado para los héroes.",
-    "porque": "En libros de mitología de hace más de cien años se cuenta que las auroras boreales eran el brillo de las armaduras de las Valquirias cruzando el cielo.",
+    "porque": "Se cuenta que las auroras boreales eran el brillo de las armaduras de las Valquirias cruzando el cielo.",
     "atributos": {
       "fuerza": 8,
       "astucia": 7,
@@ -5348,7 +5348,7 @@
         "id": "base",
         "titulo": "Las jinetes del cielo",
         "texto": "Las Valquirias son jinetes del cielo con armaduras brillantes que cabalgan sobre las batallas, eligiendo a los guerreros más valientes. A quienes eligen, los llevan al Valhalla, el gran salón de Odín reservado para los héroes.",
-        "porque": "En libros de mitología de hace más de cien años se cuenta que las auroras boreales eran el brillo de las armaduras de las Valquirias cruzando el cielo.",
+        "porque": "Se cuenta que las auroras boreales eran el brillo de las armaduras de las Valquirias cruzando el cielo.",
         "fuente": "descubrimiento",
         "estado": "publicado"
       },
@@ -5515,7 +5515,7 @@
       {
         "id": "cinta_imposible",
         "titulo": "La cinta imposible",
-        "texto": "Fenrir creció más rápido y más grande de lo que cualquiera esperaba, y ese crecimiento asustó a los dioses antes de que él hiciera nada malo. Rompió las dos cadenas que le pusieron, como si fuera un juego. Cuando llegó la cinta mágica —liviana, casi invisible—, Fenrir dudó: pidió una garantía antes de dejarse atar. De todos los dioses que lo rodeaban, solo Tyr estuvo dispuesto a poner algo propio en juego, en vez de pedirle confianza a cambio de nada.",
+        "texto": "Fenrir creció más rápido y más grande de lo que cualquiera esperaba, y ese crecimiento asustó a los dioses antes de que él hiciera nada malo. Rompió las dos cadenas que le pusieron, como si fuera un juego. Cuando llegó la cinta mágica —liviana, suave como la seda—, Fenrir dudó: pidió una garantía antes de dejarse atar. De todos los dioses que lo rodeaban, solo Tyr estuvo dispuesto a poner algo propio en juego, en vez de pedirle confianza a cambio de nada.",
         "porque": "Los nórdicos contaban esta historia desde el lado del miedo que Fenrir despertaba, pero también deja lugar para otra lectura: la de alguien que creció tanto que el mundo dejó de tolerarlo, sin que él hubiera hecho algo todavía. Tyr es el único que se hace cargo del engaño, y eso importa tanto como la cadena misma.",
         "fuente": "vinculo:tyr",
         "estado": "publicado"
@@ -5523,7 +5523,7 @@
       {
         "id": "reliquia_gleipnir",
         "titulo": "Seis cosas que no existen",
-        "texto": "Dos veces los dioses trajeron cadenas de hierro, cada una más gruesa que la anterior, y dos veces Fenrir las hizo volar en pedazos. Entonces mandaron un mensajero a los enanos del mundo subterráneo. Los enanos no usaron hierro. Pidieron seis ingredientes.\n\nEl ruido de los pasos de un gato. La barba de una mujer. Las raíces de una montaña. Los tendones de un oso. El aliento de un pez. La saliva de un pájaro.\n\nEl resultado parecía un moño. Fenrir lo miró con desconfianza, y tenía razón: si algo tan finito hacía falta con él, era porque tenía trampa. Cuanto más tiraba, más dura se ponía. El que cuenta la historia agrega, muy serio, la prueba de que es verdad: fijate que los gatos no hacen ruido al caminar, y que las montañas no tienen raíces. Se gastaron todas en la cinta.",
+        "texto": "Dos veces los dioses trajeron cadenas de hierro, cada una más gruesa que la anterior, y dos veces Fenrir las hizo volar en pedazos. Entonces mandaron un mensajero a los enanos del mundo subterráneo. Los enanos no usaron hierro. Pidieron seis ingredientes.\n\nEl ruido de los pasos de un gato. La barba de una mujer. Las raíces de una montaña. Los tendones de un oso. El aliento de un pez. La saliva de un pájaro.\n\nEl resultado parecía una cinta de seda. Fenrir lo miró con desconfianza, y tenía razón: si algo tan finito hacía falta con él, era porque tenía trampa. Cuanto más tiraba, más dura se ponía. El que cuenta la historia agrega, muy serio, la prueba de que es verdad: fijate que los gatos no hacen ruido al caminar, y que las montañas no tienen raíces. Se gastaron todas en la cinta.",
         "porque": "Es una broma y es una idea profunda a la vez. Lo que una cadena no puede, lo puede algo que no se entiende. Los nórdicos sabían que las cosas más fuertes suelen no verse: una promesa, una regla, la confianza. Por eso la historia duele un poco. A Fenrir no lo venció el hierro, lo venció algo hecho con un engaño.",
         "fuente": "reliquia:gleipnir",
         "estado": "publicado"
@@ -5579,7 +5579,7 @@
       "Gobernó el mundo antes que los dioses del Olimpo"
     ],
     "historia": "Cronos era el rey de los titanes y gobernó el mundo en una época muy anterior a los dioses del Olimpo. Una profecía le advirtió que algún día uno de sus propios hijos lo reemplazaría en el trono, y ese miedo lo acompañó todo el tiempo que gobernó. Por más que intentó evitarlo, no pudo escapar de lo que estaba destinado: con el tiempo, su hijo menor, Zeus, creció escondido y finalmente lo desafió y ocupó su lugar.",
-    "porque": "El mito de Cronos habla del miedo a ser reemplazado y de cómo ese miedo, cuando maneja las decisiones de alguien, termina provocando exactamente lo que se quería evitar. Los griegos también lo usaban para explicar el paso de una generación de dioses a la siguiente.",
+    "porque": "El mito de Cronos habla del miedo a ser reemplazado y de cómo ese miedo, cuando maneja las decisiones de alguien, termina provocando exactamente lo que se quería evitar. El mito también cuenta el paso de una generación de dioses a la siguiente.",
     "atributos": {
       "fuerza": 9,
       "astucia": 6,
@@ -5596,7 +5596,7 @@
         "id": "base",
         "titulo": "El titán que temía ser reemplazado",
         "texto": "Cronos era el rey de los titanes y gobernó el mundo en una época muy anterior a los dioses del Olimpo. Una profecía le advirtió que algún día uno de sus propios hijos lo reemplazaría en el trono, y ese miedo lo acompañó todo el tiempo que gobernó. Por más que intentó evitarlo, no pudo escapar de lo que estaba destinado: con el tiempo, su hijo menor, Zeus, creció escondido y finalmente lo desafió y ocupó su lugar.",
-        "porque": "El mito de Cronos habla del miedo a ser reemplazado y de cómo ese miedo, cuando maneja las decisiones de alguien, termina provocando exactamente lo que se quería evitar. Los griegos también lo usaban para explicar el paso de una generación de dioses a la siguiente.",
+        "porque": "El mito de Cronos habla del miedo a ser reemplazado y de cómo ese miedo, cuando maneja las decisiones de alguien, termina provocando exactamente lo que se quería evitar. El mito también cuenta el paso de una generación de dioses a la siguiente.",
         "fuente": "descubrimiento",
         "estado": "publicado"
       },
@@ -5727,7 +5727,7 @@
       }
     ],
     "pistas_deduccion": [
-      "El hielo del norte nunca fue su hogar: su magia nació en tierra griega.",
+      "El hielo del norte nunca fue su hogar: su magia viene de los mitos griegos.",
       "Su astucia es máxima, y su fuerza es una de las más bajas.",
       "Sin su ingenio, la búsqueda de un objeto dorado jamás habría tenido éxito."
     ],
@@ -5772,7 +5772,7 @@
         "id": "condicion_justa",
         "titulo": "La única condición",
         "texto": "Cuando Balder murió, Asgard entero quedó de luto. Hel dijo que lo dejaría volver con una sola condición: que absolutamente todo en el mundo llorara por él —cada persona, cada animal, cada piedra. Se mandaron mensajeros a comprobarlo, y casi todo el mundo lloró. Pero una sola giganta se negó a derramar una lágrima. Por esa única excepción, la condición no se cumplió del todo, y Hel, fiel a su palabra, no dejó ir a Balder.",
-        "porque": "Hel no cambió la regla ni hizo una excepción, ni siquiera para calmar el dolor de todo un mundo. Administrar un sistema con justicia significa aplicar la misma regla para todos, sin favoritismos — incluso cuando la respuesta que da duele.",
+        "porque": "Hel no cambió la regla ni hizo una excepción, ni siquiera para calmar el dolor de todo un mundo. Ser justa significa aplicar la misma regla para todos, sin favoritismos — incluso cuando la respuesta que da duele.",
         "fuente": "vinculo:balder",
         "estado": "publicado"
       },
@@ -6108,7 +6108,7 @@
         "id": "don_precio",
         "titulo": "El don y su precio",
         "texto": "Apolo, dios de la profecía, quiso conquistar el corazón de Casandra y le regaló algo que ningún mortal tenía: la capacidad de ver el futuro con total claridad. Pero Casandra no le correspondió, y Apolo no le quitó el don que ya le había dado. Dolido, le agregó una condición cruel: seguiría viendo el futuro exacto, pero nadie —nunca, por más que ella insistiera— le iba a creer una sola palabra. Desde ese día, Casandra ve con claridad lo que va a pasar y lo dice en voz alta, mientras todos a su alrededor sacuden la cabeza y siguen de largo.",
-        "porque": "La historia de Casandra cuenta algo que da mucho miedo: saber la verdad y no tener manera de que te crean. Es un don que se parece a un castigo porque separa el conocimiento del poder de actuar sobre él — y esa distancia, es una de las tragedias más silenciosas que existen.",
+        "porque": "La historia de Casandra cuenta algo que da mucho miedo: saber la verdad y no tener manera de que te crean. Es un don que se parece a un castigo porque separa el conocimiento del poder de actuar sobre él — y esa distancia es una de las tragedias más silenciosas que existen.",
         "fuente": "vinculo:apolo",
         "estado": "publicado"
       }
@@ -6188,7 +6188,7 @@
       {
         "id": "maga_isla",
         "titulo": "La maga de la isla",
-        "texto": "En su isla, Circe recibía a los marineros perdidos con un banquete espléndido... y una copa con hierbas mágicas que los transformaba en cerdos. Cuando Ulises llegó con su tripulación, varios de sus hombres cayeron en la misma trampa. Pero Hermes le había dado a Ulises una hierba protectora en el camino a su casa, y cuando Circe intentó su magia con él, no funcionó. Sorprendida —nadie había resistido su poder antes—, Circe entendió quién era: Ulises, de quien Hermes le había hablado. Él le hizo jurar que no le haría daño, y ella devolvió a los marineros su forma humana, dejando que Ulises y su gente se quedaran en la isla un tiempo, como huéspedes y no como prisioneros.",
+        "texto": "En su isla, Circe recibía a los marineros perdidos con un banquete espléndido... y una copa con hierbas mágicas que los transformaba en cerdos. Cuando Ulises llegó con su tripulación, varios de sus hombres cayeron en la misma trampa. Pero Hermes le había dado a Ulises una hierba protectora en el camino hacia la casa de la maga, y cuando Circe intentó su magia con él, no funcionó. Sorprendida —nadie había resistido su poder antes—, Circe entendió quién era: Ulises, de quien Hermes le había hablado. Él le hizo jurar que no le haría daño, y ella devolvió a los marineros su forma humana, dejando que Ulises y su gente se quedaran en la isla un tiempo, como huéspedes y no como prisioneros.",
         "porque": "Circe no es una villana en este mito: puede leerse como una maga que solo se frena ante quien llega preparado, y que después se vuelve aliada. La historia deja pensar que el poder de verdad no está en dominar siempre, sino en reconocer cuándo alguien merece un trato de igual a igual.",
         "fuente": "vinculo:odiseo",
         "estado": "publicado"
@@ -6277,7 +6277,7 @@
         "id": "mapa_romulo_remo",
         "titulo": "La colina donde empezó una ciudad de verdad",
         "texto": "Rómulo y Remo eran dos hermanos que, de bebés, quedaron solos a la orilla del río Tíber. Una loba los encontró y los cuidó hasta que crecieron. De grandes, quisieron fundar su propia ciudad, pero cada uno la imaginaba en un lugar distinto. Al final, la ciudad se levantó sobre el monte Palatino, una de las colinas junto al río, y tomó el nombre de Rómulo: Roma. Lo asombroso es que ese lugar no es un cuento: el Palatino sigue ahí, en el corazón de Roma, y todavía se puede subir a caminarlo.",
-        "porque": "Roma quiso contar su propio origen con un mito, pero lo puso en un lugar exacto: una colina junto al Tíber que cualquiera puede visitar. Por eso el mito de Rómulo y Remo no señala un mundo inventado, sino el punto justo del mapa donde, de verdad, empezó una de las ciudades más importantes de la historia.",
+        "porque": "Roma quiso contar su propio origen con un mito, pero lo puso en un lugar exacto: una colina junto al Tíber que cualquiera puede visitar. Por eso el mito de Rómulo y Remo no señala un mundo inventado, sino el punto del mapa donde, según los romanos, empezó una de las ciudades más importantes de la historia.",
         "fuente": "mapa:romulo_remo",
         "estado": "publicado"
       }
@@ -6515,7 +6515,7 @@
       {
         "id": "piel_de_toro",
         "titulo": "La ciudad que entraba en un cuero",
-        "texto": "Cuando Dido llegó al norte de África, compró un terreno con una condición curiosa: podía quedarse con lo que abarcara el cuero de un toro. Por eso la fortaleza se llamó Birsa, una palabra que quiere decir cuero. Se cuenta que Dido hizo cortar el cuero en tiras muy finas, las ató una con otra y con esa larga soga rodeó toda una colina. Allí empezó a crecer Cartago.",
+        "texto": "Cuando Dido llegó al norte de África, compró un terreno con una condición curiosa: podía quedarse con lo que abarcara el cuero de un toro. Por eso la fortaleza se llamó Birsa, una palabra que quiere decir cuero. Se cuenta que Dido hizo cortar el cuero en tiras muy finas, y con ellas rodeó un terreno enorme. Allí empezó a crecer Cartago.",
         "porque": "Es un problema de matemática hecho leyenda: con el mismo material se puede abarcar muchísimo más si se piensa en el borde y no en la superficie.",
         "fuente": "vinculo:eneas",
         "estado": "publicado"
@@ -6597,7 +6597,7 @@
         "id": "rescate",
         "titulo": "El rescate",
         "texto": "Andrómeda estaba encadenada a una roca frente al mar cuando Perseo pasó volando de regreso de su misión. La rescató del monstruo marino, y sus historias quedaron unidas para siempre.",
-        "porque": "Este capítulo trae el detalle que la versión corta se guarda: la roca, las cadenas, el monstruo. El mito no achica el peligro: el cielo guarda la escena entera, para que el rescate se viera todavía más grande.",
+        "porque": "La roca, las cadenas y el monstruo muestran qué grande era el peligro. El cielo guarda la escena entera, y así el rescate se ve todavía más grande.",
         "fuente": "cielo:andromeda",
         "estado": "publicado"
       }
@@ -6917,7 +6917,7 @@
         "id": "laurel_de_apolo",
         "titulo": "El árbol de Apolo",
         "texto": "Cuando Dafne ya era un árbol, Apolo abrazó sus ramas y entendió que no iba a ser su esposa. Entonces le prometió otra cosa: que sería su árbol. Dijo que el laurel adornaría su pelo, su lira y su carcaj, el estuche de las flechas. Que coronaría a los que volvieran victoriosos. Y que, así como él tenía el pelo siempre joven, el laurel tendría las hojas verdes todo el año.",
-        "porque": "Con este mito se explicaba dos cosas que la gente veía: que el laurel nunca queda pelado y que se usaba para coronar a los ganadores.",
+        "porque": "Con este mito se explicaban dos cosas que la gente veía: que el laurel nunca queda pelado y que se usaba para coronar a los ganadores.",
         "fuente": "vinculo:apolo",
         "estado": "publicado"
       }
@@ -7721,7 +7721,7 @@
     "pistas_deduccion": [
       "Su mundo gira entre las crecidas del río sagrado y el horizonte del oeste, donde los difuntos esperan un juicio.",
       "Tiene 10 en liderazgo y en bondad, y solo 5 en astucia: no sospechó de un regalo que había sido fabricado exactamente a su medida.",
-      "Enseñó a sembrar y a hacer leyes antes de un banquete y un cofre; hoy a todo difunto justificado se lo llama igual que a él."
+      "Enseñó a sembrar y a hacer leyes antes de un banquete y un cofre; en Egipto, a cada difunto aprobado se lo llamaba igual que a él."
     ],
     "preguntas": [
       {
@@ -7847,7 +7847,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Qué hizo esta diosa para que no la reconocieran en el palacio de Biblos?",
+        "texto": "¿Cómo consiguió esta diosa que la llamaran al palacio de Biblos?",
         "opciones": [
           "Se sentó junto a un pozo y trató bien a las sirvientas",
           "Se disfrazó de reina y entró por la puerta principal",
@@ -7856,7 +7856,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Con qué recitaba esta diosa los conjuros que curaban?",
+        "texto": "¿Con qué curaba esta diosa?",
         "opciones": [
           "Con palabras de poder",
           "Con hierbas del desierto",
@@ -8090,7 +8090,7 @@
       "Aguja de la balanza del juicio",
       "Perros guardianes"
     ],
-    "historia": "Neftis, la hermana de Isis, tuvo un hijo, y por miedo a su marido Set lo abandonó apenas nació. Isis se enteró y salió a buscarlo. Le costó mucho encontrarlo, pero la ayudaron unos perros que la guiaron hasta el niño. Lo crió como a un hijo, y con el tiempo se convirtió en su guardián y su compañero. Lo llamaron Anubis, y se decía de él que cuida a los dioses igual que los perros cuidan a las personas. En el juicio de los muertos tiene un papel de confianza: al pie de la gran balanza, la aguja que marca el resultado está a su cargo. Detrás de él, el escriba Thot anota lo que ve. Por eso se lo dibuja con cabeza de chacal y siempre cerca de la balanza, como el que vigila que cada corazón pese lo que tiene que pesar.",
+    "historia": "Neftis, la hermana de Isis, tuvo un hijo, y por miedo a su marido Set lo abandonó apenas nació. Isis se enteró y salió a buscarlo. Le costó mucho encontrarlo, pero la ayudaron unos perros que la guiaron hasta el niño. Lo crió como a un hijo, y con el tiempo se convirtió en su guardián y su compañero. Lo llamaron Anubis, y se decía de él que cuida a los dioses igual que los perros cuidan a las personas. En el juicio de los muertos tiene un papel de confianza: al pie de la gran balanza, la aguja que marca el resultado está a su cargo. Detrás de él, el escriba Thot anota lo que ve. Se lo dibuja con cabeza de chacal y junto a la balanza, como el que vigila que cada corazón pese lo que tiene que pesar.",
     "porque": "Anubis une dos ideas: un niño abandonado que encuentra familia y un guardián que acompaña a los difuntos. Plutarco explica que a ciertos dioses se los asocia con el perro por su vigilancia y por saber distinguir al amigo del enemigo. Anubis tiene esas dos cualidades: vigila el camino y comprueba quién puede pasar.",
     "atributos": {
       "fuerza": 8,
@@ -8108,7 +8108,7 @@
       {
         "id": "base",
         "titulo": "El hijo que encontraron los perros",
-        "texto": "Neftis, la hermana de Isis, tuvo un hijo, y por miedo a su marido Set lo abandonó apenas nació. Isis se enteró y salió a buscarlo. Le costó mucho encontrarlo, pero la ayudaron unos perros que la guiaron hasta el niño. Lo crió como a un hijo, y con el tiempo se convirtió en su guardián y su compañero. Lo llamaron Anubis, y se decía de él que cuida a los dioses igual que los perros cuidan a las personas. En el juicio de los muertos tiene un papel de confianza: al pie de la gran balanza, la aguja que marca el resultado está a su cargo. Detrás de él, el escriba Thot anota lo que ve. Por eso se lo dibuja con cabeza de chacal y siempre cerca de la balanza, como el que vigila que cada corazón pese lo que tiene que pesar.",
+        "texto": "Neftis, la hermana de Isis, tuvo un hijo, y por miedo a su marido Set lo abandonó apenas nació. Isis se enteró y salió a buscarlo. Le costó mucho encontrarlo, pero la ayudaron unos perros que la guiaron hasta el niño. Lo crió como a un hijo, y con el tiempo se convirtió en su guardián y su compañero. Lo llamaron Anubis, y se decía de él que cuida a los dioses igual que los perros cuidan a las personas. En el juicio de los muertos tiene un papel de confianza: al pie de la gran balanza, la aguja que marca el resultado está a su cargo. Detrás de él, el escriba Thot anota lo que ve. Se lo dibuja con cabeza de chacal y junto a la balanza, como el que vigila que cada corazón pese lo que tiene que pesar.",
         "porque": "Anubis une dos ideas: un niño abandonado que encuentra familia y un guardián que acompaña a los difuntos. Plutarco explica que a ciertos dioses se los asocia con el perro por su vigilancia y por saber distinguir al amigo del enemigo. Anubis tiene esas dos cualidades: vigila el camino y comprueba quién puede pasar.",
         "fuente": "descubrimiento",
         "estado": "publicado"
@@ -8198,7 +8198,7 @@
         "id": "gatos_sagrados",
         "titulo": "Los gatos de Bubastis",
         "texto": "Heródoto cuenta que en Egipto los gatos eran tan queridos que, cuando se declaraba un incendio, los egipcios se paraban a cuidarlos en lugar de apagar el fuego: los gatos parecían poseídos por algo divino, se escurrían entre la gente o saltaban por encima y se metían en las llamas, y entonces los egipcios hacían gran duelo. En la casa donde moría un gato por causas naturales, todos los que vivían allí se afeitaban solo las cejas en señal de pena. Si moría un perro, en cambio, se afeitaban todo el cuerpo y la cabeza. Los gatos muertos se llevaban a edificios sagrados de la ciudad de Bubastis, donde se los embalsamaba y se los enterraba. Los perros se enterraban en tumbas sagradas de su propia ciudad, y los ibis se llevaban a Hermópolis.",
-        "porque": "Heródoto muestra que los egipcios trataban a ciertos animales con ritos de duelo y de entierro, como si fueran de la familia. En ese pasaje no explica por qué.",
+        "porque": "Heródoto muestra que los egipcios trataban a ciertos animales con ritos de duelo y de entierro, como si fueran de la familia. Gracias a lo que anotó, hoy podemos imaginar cuánto se los cuidaba.",
         "fuente": "vinculo:ra",
         "estado": "publicado"
       },
@@ -8294,7 +8294,7 @@
       {
         "id": "cinco_dias",
         "titulo": "Los cinco días ganados a la luna",
-        "texto": "Cuenta Plutarco que el Sol descubrió que Rea (Nut) y Cronos (Geb) se habían encontrado en secreto, y la maldijo: no podría dar a luz en ningún mes ni en ningún año. Pero Hermes, que los egipcios llaman Thot, se hizo amigo de la diosa y, para ayudarla, fue a jugar a los dados con la luna. Le ganó la setentava parte de cada día, y con todas esas partes juntó cinco días nuevos que agregó a los trescientos sesenta del año. Los egipcios todavía los llaman los días añadidos y los celebran como los cumpleaños de sus dioses: en el primero nació Osiris, en el segundo el Horus mayor, en el tercero Set, en el cuarto Isis y en el quinto Neftis. Así los hijos de la diosa pudieron nacer, porque ese tiempo no pertenecía a ningún mes ni a ningún año.",
+        "texto": "Cuenta Plutarco que el Sol descubrió que Rea (Nut) y Cronos (Geb) se habían encontrado en secreto, y la maldijo: no podría dar a luz en ningún mes ni en ningún año. Pero Hermes, que los egipcios llaman Thot, se hizo amigo de la diosa y, para ayudarla, fue a jugar a los dados con la luna. Le ganó la setentava parte de cada día, y con todas esas partes juntó cinco días nuevos que agregó a los trescientos sesenta del año. En tiempos de Plutarco, los egipcios los llamaban los días añadidos y los celebraban como los cumpleaños de sus dioses: en el primero nació Osiris, en el segundo el Horus mayor, en el tercero Set, en el cuarto Isis y en el quinto Neftis. Así los hijos de la diosa pudieron nacer, porque ese tiempo no pertenecía a ningún mes ni a ningún año.",
         "porque": "El mito explica de dónde salen los cinco días extra de un calendario de trescientos sesenta días, y lo hace con una apuesta: la astucia de Thot consigue tiempo de la luna sin pelear. Para quien mira el cielo, la luna cambia y el calendario necesita ajustes; este relato le da a ese ajuste un origen en un juego de dados.",
         "fuente": "ordena:dados_thot",
         "estado": "publicado"
@@ -8392,7 +8392,7 @@
         "id": "siete_hathors",
         "titulo": "Las Hathors y el príncipe del destino",
         "texto": "Había un rey que no tenía hijos, y rezó a los dioses para que le dieran uno. Los dioses se lo concedieron. Cuando el niño nació, llegaron las Hathors para fijar su destino y dijeron que correría tres peligros: un cocodrilo, una serpiente y un perro. El rey, asustado, mandó construir una casa en el desierto para que el niño no saliera nunca. Un día, ya grande, el príncipe vio desde el techo a un perro que seguía a un hombre, y pidió uno igual. Su padre le dio un cachorro. Entonces el príncipe pidió salir a vivir lo que le tocara, y se fue con su perro. Conoció a la hija de un jefe de Naharaina, que vivía en una torre con setenta ventanas, y llegó hasta su ventana. Después su esposa lo salvó de la serpiente. El texto se corta cuando el cocodrilo le dice: «Yo soy tu destino». El papiro está dañado y no se sabe cómo termina.",
-        "porque": "Aquí las Hathors aparecen cuando nace un niño y fijan su destino. El cuento muestra que anunciar los peligros no basta para esquivarlos: el príncipe prefiere salir al mundo antes que vivir encerrado, y en el camino lo ayudan su perro, su esposa y su ingenio. Como el final se perdió, nadie sabe si el destino se cumplió.",
+        "porque": "Aquí las Hathors aparecen cuando nace un niño y fijan su destino. El cuento muestra que anunciar los peligros no basta para esquivarlos: el príncipe prefiere salir al mundo antes que vivir encerrado, y en el camino lo ayudan su esposa y su ingenio. Como el final se perdió, nadie sabe si el destino se cumplió.",
         "fuente": "ordena:principe_destino",
         "estado": "publicado"
       },
@@ -9790,7 +9790,7 @@
     ],
     "preguntas": [
       {
-        "texto": "¿Qué gobierna este dios?",
+        "texto": "¿De qué es dios?",
         "opciones": [
           "De la lluvia",
           "Del sol",
@@ -9987,7 +9987,7 @@
     "mitologia": "azteca",
     "titulo": "El señor del mundo de abajo",
     "dones": [
-      "Corona de papel",
+      "Adornos de papel",
       "Lechuza",
       "Manto de sombra"
     ],

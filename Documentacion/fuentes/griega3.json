@@ -262,8 +262,15 @@
     "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
     "cita": "glows with the light of her golden crown",
     "respalda": "Corona de oro"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca (trad. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "he chose to sleep for ever, remaining deathless and ageless",
+    "respalda": "Endimión quedó dormido para siempre, sin envejecer"
    }
   ],
+  "sin_confirmar": [],
   "huella": "9529c1546f537a8a"
  },
  "cap:selene|endimion": {
@@ -288,7 +295,8 @@
     "respalda": "La Luna se alegra al ver huir a Medea por amor"
    }
   ],
-  "huella": "b5dd2040f5b6bfa4"
+  "sin_confirmar": [],
+  "huella": "16ce087b1c4f597c"
  },
  "ficha:pan": {
   "estado": "verificado",
@@ -538,8 +546,15 @@
     "url": "https://www.gutenberg.org/cache/epub/8714/pg8714.txt",
     "cita": "Copper and iron, silver, gold withal",
     "respalda": "Los metales"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "he called this woman Pandora 1302, because all they who dwelt on Olympus gave each a gift",
+    "respalda": "Zeus manda a Pandora"
    }
   ],
+  "sin_confirmar": [],
   "huella": "fd6a2c73bf717d24"
  },
  "cap:prometeo|reparto": {
@@ -634,8 +649,27 @@
     "url": "https://www.gutenberg.org/cache/epub/8714/pg8714.txt",
     "cita": "Copper and iron, silver, gold withal",
     "respalda": "Los metales"
+   },
+   {
+    "obra": "Esquilo, Prometeo encadenado (trad. Morshead)",
+    "url": "https://www.gutenberg.org/cache/epub/8714/pg8714.txt",
+    "cita": "Nor knew to link their building, brick with brick",
+    "respalda": "Les enseñó a construir casas"
+   },
+   {
+    "obra": "Esquilo, Prometeo encadenado (trad. Morshead)",
+    "url": "https://www.gutenberg.org/cache/epub/8714/pg8714.txt",
+    "cita": "for seafarers wrought Their ocean-roaming canvas-wingèd cars",
+    "respalda": "Les enseñó a navegar"
+   },
+   {
+    "obra": "Esquilo, Prometeo encadenado (trad. Morshead)",
+    "url": "https://www.gutenberg.org/cache/epub/8714/pg8714.txt",
+    "cita": "visited after a while by a Chorus of sea nymphs who, from the distant depths of ocean",
+    "respalda": "Lo visitan las Oceánides"
    }
   ],
+  "sin_confirmar": [],
   "huella": "06705611af4e351a"
  },
  "cap:prometeo|mapa_prometeo": {
@@ -744,7 +778,7 @@
     "obra": "Estacio, Aquileida (latín)",
     "url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/master/data/phi1020/phi003/phi1020.phi003.perseus-lat2.xml",
     "cita": "si progenitum Stygos amne severo",
-    "respalda": "Estacio cuenta que Tetis lo sumergió en la Estigia"
+    "respalda": "Ya en la Antigüedad se contaba el baño en la Estigia (el pasaje no nombra el talón)"
    },
    {
     "obra": "Homero, Ilíada (trad. Butler)",
@@ -769,7 +803,7 @@
    "La expresión actual «talón de Aquiles» (no se abrió un diccionario que la recoja)",
    "Que la Ilíada no habla del talón: es una ausencia, no hay frase que citar"
   ],
-  "huella": "54fda32b2fa43cb5"
+  "huella": "7076303554d07861"
  },
  "cap:aquiles|escudo_cosmologico": {
   "estado": "verificado",
@@ -823,7 +857,8 @@
     "respalda": "Patroclo se pone las armas"
    }
   ],
-  "huella": "e1a909f2117d85f4"
+  "sin_confirmar": [],
+  "huella": "4c4ea9c600d03033"
  },
  "cap:aquiles|costo_impulsividad": {
   "estado": "verificado",
@@ -1099,7 +1134,8 @@
     "respalda": "Su esposa Andrómaca"
    }
   ],
-  "huella": "35f8602c270f1b55"
+  "sin_confirmar": [],
+  "huella": "4e01998f69418aa9"
  },
  "cap:hector|despedida": {
   "estado": "verificado",
@@ -1297,7 +1333,8 @@
     "respalda": "Serpiente que no duerme"
    }
   ],
-  "huella": "0948288a307b56a7"
+  "sin_confirmar": [],
+  "huella": "bd31b8234abffc74"
  },
  "cap:jason|alquimia_fuerza": {
   "estado": "verificado",
@@ -1399,7 +1436,8 @@
     "respalda": "Fineo, el adivino"
    }
   ],
-  "huella": "0a5db84dfe8a00e1"
+  "sin_confirmar": [],
+  "huella": "845821f4d5ee93c2"
  },
  "cap:jason|mapa_argonautas": {
   "estado": "parcial",
@@ -1450,7 +1488,7 @@
   "sin_confirmar": [
    "Que la Cólquida hoy forme parte de Georgia (Lemprière solo dice Mingrelia)"
   ],
-  "huella": "513339ad3a92334e"
+  "huella": "b61eab55958b728d"
  },
  "cap:jason|encrucijada_dientes": {
   "estado": "verificado",
@@ -1504,7 +1542,8 @@
     "respalda": "El ungüento de Medea"
    }
   ],
-  "huella": "6d18b7d295f5fd86"
+  "sin_confirmar": [],
+  "huella": "b52154cad8786a6c"
  },
  "cap:jason|reliquia_vellocino": {
   "estado": "parcial",
@@ -1580,7 +1619,7 @@
    "Que la Cólquida hoy sea Georgia (Lemprière solo dice Mingrelia)",
    "Que todavía se discuta si Estrabón tenía razón"
   ],
-  "huella": "ef727a1cf13c5a28"
+  "huella": "6d1f8a09e5066827"
  },
  "ficha:orfeo": {
   "estado": "verificado",
@@ -2072,12 +2111,6 @@
     "respalda": "Corredora imbatible; los perdedores morían"
    },
    {
-    "obra": "Virgilio, Eneida (trad. Mackail)",
-    "url": "https://www.gutenberg.org/cache/epub/22456/pg22456.txt",
-    "cita": "and sinks to earth with monstrous body outstretched, and sprawling huge over all his den. The warder overwhelmed, Aeneas makes entrance",
-    "respalda": "Cerbero se duerme y Eneas pasa"
-   },
-   {
     "obra": "Lemprière, Classical Dictionary",
     "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
     "cita": "While Atalanta, charmed at the sight, stopped to gather the apples, Hippomenes hastened on his course, arrived first at the goal, and obtained Atalanta in marriage",
@@ -2096,6 +2129,7 @@
     "respalda": "Según Apolonio, Jasón no la dejó embarcar"
    }
   ],
+  "sin_confirmar": [],
   "huella": "76ddbab31397627e"
  },
  "cap:atalanta|base": {
@@ -2118,12 +2152,6 @@
     "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
     "cita": "For my father was Megareus, Onchestius his;[57] Neptune was his grandsire; I am the great grandson of the king of the waves",
     "respalda": "Hipómenes, de Beocia"
-   },
-   {
-    "obra": "Virgilio, Eneida (trad. Mackail)",
-    "url": "https://www.gutenberg.org/cache/epub/22456/pg22456.txt",
-    "cita": "and sinks to earth with monstrous body outstretched, and sprawling huge over all his den. The warder overwhelmed, Aeneas makes entrance",
-    "respalda": "Cerbero se duerme y Eneas pasa"
    },
    {
     "obra": "Lemprière, Classical Dictionary",
@@ -2154,8 +2182,15 @@
     "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
     "cita": "Atalanta, daughter of Schoeneus, from",
     "respalda": "Según Apolodoro navegó en el Argo"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis VIII-XV (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
+    "cita": "I carried three golden apples, that I had plucked, in my hand",
+    "respalda": "La diosa del amor le da tres manzanas de oro"
    }
   ],
+  "sin_confirmar": [],
   "huella": "662b4df7973dbc03"
  },
  "cap:atalanta|jabali": {
@@ -2395,7 +2430,7 @@
    "Que «taş» sea «piedra» y el nombre turco completo Yanartaş",
    "Que Licia corresponda hoy a la costa sur de Turquía (se citó Asia Menor)"
   ],
-  "huella": "6e66001f6c98d61e"
+  "huella": "586aef141d6fb9ad"
  },
  "ficha:pandora": {
   "estado": "verificado",
@@ -2489,8 +2524,21 @@
     "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
     "cita": "Only Hope remained there in an unbreakable home within under the rim of the great jar, and did not fly out at the door; for ere that, the lid of the jar stopped her",
     "respalda": "La esperanza queda bajo el borde"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "and the divine Graces and queenly Persuasion put necklaces of gold upon her, and the rich-haired Hours crowned her head with spring flowers",
+    "respalda": "Gracias: joyas; Horas: flores"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "contrived within her lies and crafty words and a deceitful nature",
+    "respalda": "Hermes: palabras astutas y carácter engañoso"
    }
   ],
+  "sin_confirmar": [],
   "huella": "51c4d24bee22ba66"
  },
  "cap:pandora|caja_esperanza": {
@@ -2680,7 +2728,8 @@
     "respalda": "También sus descendientes"
    }
   ],
-  "huella": "be52b03c0ba6e61c"
+  "sin_confirmar": [],
+  "huella": "7224e18aa666bee6"
  },
  "ficha:midas": {
   "estado": "verificado",
@@ -3350,9 +3399,16 @@
     "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
     "cita": "A twelfth labour imposed on Hercules was to bring Cerberus from Hades",
     "respalda": "Duodécimo trabajo"
+   },
+   {
+    "obra": "Virgilio, Eneida (trad. Mackail)",
+    "url": "https://www.gutenberg.org/cache/epub/22456/pg22456.txt",
+    "cita": "He laid fettering hand on the warder of Tartarus",
+    "respalda": "Hércules encadenó a Cerbero: por eso se cambió una opción"
    }
   ],
-  "huella": "55a36d6a3e22dbee"
+  "sin_confirmar": [],
+  "huella": "6bee4bab85925bfd"
  },
  "cap:cerbero|base": {
   "estado": "verificado",

@@ -376,7 +376,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "8c4677bebb65e17d"
+  "huella": "351316679a6b09b1"
  },
  "cap:minotauro|base": {
   "estado": "verificado",
@@ -492,7 +492,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "770afdb99b2b217e"
+  "huella": "b9ecb6ffdf83b1a8"
  },
  "ficha:cronos": {
   "estado": "verificado",
@@ -541,7 +541,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "83667f1bc0e38dbc"
+  "huella": "9f03abc432c0e2c0"
  },
  "cap:cronos|base": {
   "estado": "verificado",
@@ -596,7 +596,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "3161fb01fef4c766"
+  "huella": "43d3a8687af552c6"
  },
  "cap:cronos|titanomaquia": {
   "estado": "verificado",
@@ -679,10 +679,16 @@
     "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
     "cita": "When the ship was brought into port, Jason repaired to Aeetes, and setting forth the charge laid on him by Pelias invited him to give him the fleece.",
     "respalda": "Jasón fue a la Cólquide a buscar el vellocino"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca (trad. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "Medea conceived a passion for him; now she was a witch, daughter of Aeetes",
+    "respalda": "Medea se enamora de Jasón"
    }
   ],
   "sin_confirmar": [],
-  "huella": "6a3c4f3cacf6278c"
+  "huella": "a1ab9e7369575d6f"
  },
  "cap:medea|base": {
   "estado": "verificado",
@@ -752,10 +758,16 @@
     "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
     "cita": "now she was a witch, daughter of Aeetes and Idyia, daughter of Ocean.",
     "respalda": "Medea era hija del rey y hechicera"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca (trad. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "Medea conceived a passion for him; now she was a witch, daughter of Aeetes",
+    "respalda": "Medea se enamora de Jasón"
    }
   ],
   "sin_confirmar": [],
-  "huella": "55143e274c085681"
+  "huella": "8b9a5c42118222c8"
  },
  "cap:medea|dragon_dormido": {
   "estado": "verificado",
@@ -804,7 +816,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "9eaaf9962a5a5602"
+  "huella": "86f53b536813d245"
  },
  "cap:medea|encrucijada_dientes": {
   "estado": "verificado",
@@ -862,10 +874,16 @@
     "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
     "cita": "And the day died, and Jason’s contest was ended.",
     "respalda": "Jasón superó la prueba"
+   },
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas (trad. Seaton)",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "but all day long was busied in Hecate’s temple, since she herself was the priestess of the goddess.",
+    "respalda": "Medea, sacerdotisa de Hécate"
    }
   ],
   "sin_confirmar": [],
-  "huella": "9fa34f5d0369e1b4"
+  "huella": "03dcf7e22ed7e416"
  },
  "ficha:edipo": {
   "estado": "verificado",
@@ -911,6 +929,12 @@
     "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
     "cita": "When many had perished, and last of all Creon's son Haemon, Creon made proclamation that to him who should read the riddle he would give both the kingdom and the wife of Laius.",
     "respalda": "Creonte prometió el trono a quien resolviera el acertijo"
+   },
+   {
+    "obra": "Sófocles, Edipo rey y otras (trad. Storr)",
+    "url": "https://www.gutenberg.org/cache/epub/31/pg31.txt",
+    "cita": "Art thou not he who coming to the town\nof Cadmus freed us from the tax we paid\nTo the fell songstress?",
+    "respalda": "Tebas lo recordaba como quien liberó la ciudad"
    }
   ],
   "sin_confirmar": [],
@@ -984,6 +1008,12 @@
     "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
     "cita": "So the Sphinx threw herself from the citadel, and Oedipus both succeeded to the kingdom and unwittingly married his mother, and begat sons by her, Polynices and Eteocles, and daughters, Ismene and",
     "respalda": "vencida, se arrojó desde lo alto"
+   },
+   {
+    "obra": "Sófocles, Edipo rey y otras (trad. Storr)",
+    "url": "https://www.gutenberg.org/cache/epub/31/pg31.txt",
+    "cita": "Art thou not he who coming to the town\nof Cadmus freed us from the tax we paid\nTo the fell songstress?",
+    "respalda": "Tebas lo recordaba como quien liberó la ciudad"
    }
   ],
   "sin_confirmar": [],
@@ -1306,7 +1336,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "a7b0e8aac023e792"
+  "huella": "5f1bc4191fd64ccd"
  },
  "ficha:circe": {
   "estado": "verificado",
@@ -1507,7 +1537,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "3d6bf271096f078c"
+  "huella": "e05233cf5170742b"
  },
  "ficha:agamenon": {
   "estado": "verificado",
@@ -1654,7 +1684,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "5c326c47f492a51d"
+  "huella": "e3712ff8e2d35486"
  },
  "ficha:eros": {
   "estado": "verificado",
@@ -1799,6 +1829,12 @@
     "url": "https://www.gutenberg.org/cache/epub/36741/pg36741.txt",
     "cita": "The four constellations to which I refer bear the names of Andromeda, Perseus, Cassiopeia, and Cepheus, and are sometimes called, collectively, the Royal Family.",
     "respalda": "las cuatro constelaciones vecinas"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca (trad. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "of which Cepheus was king, he found the king's daughter",
+    "respalda": "Perseo vuelve de matar a la Gorgona y enseguida llega a Etiopía"
    }
   ],
   "sin_confirmar": [],
@@ -1854,6 +1890,12 @@
     "url": "https://www.gutenberg.org/cache/epub/1727/pg1727.txt",
     "cita": "Now Neptune had gone off to the Ethiopians, who are at the world’s end, and lie in two halves, the one looking West and the other East.1 He had gone there to accept a hecatomb of sheep and oxen, and was enjoying himself at his",
     "respalda": "los etíopes, en el borde del mundo"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca (trad. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "of which Cepheus was king, he found the king's daughter",
+    "respalda": "Perseo vuelve de matar a la Gorgona y enseguida llega a Etiopía"
    }
   ],
   "sin_confirmar": [],
@@ -1906,7 +1948,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "4f781fb1db3f541a"
+  "huella": "57577864f60d22e8"
  },
  "ficha:nausicaa": {
   "estado": "verificado",
@@ -2172,6 +2214,12 @@
     "url": "https://www.gutenberg.org/cache/epub/1727/pg1727.txt",
     "cita": "and which turns round and round where it is, facing Orion, and alone never dipping into the stream of Oceanus—for Calypso had told him to keep this to his left.",
     "respalda": "con la Osa a la izquierda"
+   },
+   {
+    "obra": "Homero, Odisea (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/1727/pg1727.txt",
+    "cita": "there is an island far away in the sea which is called ‘the Ogygian.’ Here dwells the cunning and powerful goddess Calypso",
+    "respalda": "la isla es Ogigia"
    }
   ],
   "sin_confirmar": [],
@@ -2358,7 +2406,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "c3e9338758978e6c"
+  "huella": "78094c6b8ea7af25"
  },
  "cap:psique|semillas": {
   "estado": "verificado",
@@ -2505,7 +2553,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "85a5b0b57c3c452f"
+  "huella": "fdb6135c100972d9"
  },
  "cap:dafne|laurel_de_apolo": {
   "estado": "verificado",
@@ -2536,7 +2584,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "1dc8e12f488444c3"
+  "huella": "fbef9d2706c00206"
  },
  "ficha:eco": {
   "estado": "verificado",
@@ -2755,6 +2803,12 @@
     "url": "https://www.gutenberg.org/cache/epub/21765/pg21765.txt",
     "cita": "Rhamnusia[74] assented to a prayer so reasonable.",
     "respalda": "un rechazado rogó y Némesis lo escuchó"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis I-VII (trad. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/21765/pg21765.txt",
+    "cita": "the prophet, expounding destiny, said, “If he never recognizes himself.”",
+    "respalda": "la condición que puso Tiresias"
    }
   ],
   "sin_confirmar": [],
@@ -2872,6 +2926,12 @@
     "url": "https://www.gutenberg.org/cache/epub/658/pg658.txt",
     "cita": "To right, to left, from all sides hurrying thronged The Trojans, greatly marvelling, when they saw The tireless War-god's child, the mailed maid, Like to the Blessed Gods;",
     "respalda": "la ciudad salió a recibirla"
+   },
+   {
+    "obra": "Quinto de Esmirna, Posthoméricas (trad. Way)",
+    "url": "https://www.gutenberg.org/cache/epub/658/pg658.txt",
+    "cita": "Of murder's dread pollution thus to cleanse Her soul",
+    "respalda": "quería reparar la muerte de su hermana"
    }
   ],
   "sin_confirmar": [],
@@ -3269,7 +3329,7 @@
   "sin_confirmar": [
    "Que desde el hemisferio sur la W apenas asoma o no se ve: sale de la declinación de la constelación, pero no abrí una obra que lo diga."
   ],
-  "huella": "d9ee5f40ecaf2f9e"
+  "huella": "226233a597cc3aaf"
  },
  "cap:casiopea|la_jactancia": {
   "estado": "verificado",
@@ -3346,6 +3406,12 @@
     "url": "https://www.gutenberg.org/cache/epub/70382/pg70382.txt",
     "cita": "\"And so 'tis said that when the Scorpion comes Orion flies to the utmost ends of the earth.\"",
     "respalda": "Arato: cuando sale Escorpio, Orión huye"
+   },
+   {
+    "obra": "The Music of the Spheres (manual de astronomía)",
+    "url": "https://www.gutenberg.org/cache/epub/70382/pg70382.txt",
+    "cita": "the Belt is called the \"Ell and Yard,\" the \"Yard Wand\" and the \"Golden Yard,\" because its stars are equidistant like a measuring rod",
+    "respalda": "distintos pueblos le dan nombres propios al cinturón"
    }
   ],
   "sin_confirmar": [],
@@ -3413,6 +3479,12 @@
     "url": "https://www.gutenberg.org/cache/epub/20769/pg20769.txt",
     "cita": "The splendid first-magnitude star Rigel is diagonally opposite Betelgeuze, and the girdle and sword of the Hunter lie within the parallelogram, a very striking group.",
     "respalda": "el cinturón y la espada dentro de la figura, entre Betelgeuse y Rigel"
+   },
+   {
+    "obra": "The Music of the Spheres (manual de astronomía)",
+    "url": "https://www.gutenberg.org/cache/epub/70382/pg70382.txt",
+    "cita": "the Belt is called the \"Ell and Yard,\" the \"Yard Wand\" and the \"Golden Yard,\" because its stars are equidistant like a measuring rod",
+    "respalda": "distintos pueblos le dan nombres propios al cinturón"
    }
   ],
   "sin_confirmar": [
@@ -3452,6 +3524,12 @@
     "url": "https://www.gutenberg.org/cache/epub/1727/pg1727.txt",
     "cita": "So when rosy-fingered Dawn made love to Orion, you precious gods were all of you furious till Diana went and killed him in Ortygia.",
     "respalda": "en Homero lo mata Artemisa"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca (trad. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "some say he was shot by Artemis",
+    "respalda": "otra versión: lo alcanza Artemisa con sus flechas"
    }
   ],
   "sin_confirmar": [],

@@ -546,7 +546,8 @@
     "respalda": "algunos trabajos le llevaron mucho tiempo"
    }
   ],
-  "huella": "8741f84df76ac3ec"
+  "sin_confirmar": [],
+  "huella": "768890b1fd79ae10"
  },
  "cap:heracles|mapa_heracles": {
   "estado": "parcial",
@@ -634,7 +635,7 @@
   "huella": "1ced50bb1df98bb4"
  },
  "cap:heracles|encrucijada_caminos": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Jenofonte, Recuerdos de Sócrates",
@@ -677,13 +678,28 @@
     "url": "https://www.gutenberg.org/cache/epub/1656/pg1656.txt",
     "cita": "Prodicus of Ceos, and Hippias of Elis, who go the round of the cities",
     "respalda": "Pródico enseñaba cobrando"
+   },
+   {
+    "obra": "Jenofonte, Memorables 2.1 (trad. Dakyns)",
+    "url": "https://www.gutenberg.org/cache/epub/1177/pg1177.txt",
+    "cita": "This, Aristippus, in rough sketch is the theme which Prodicus pursues",
+    "respalda": "Sócrates le cuenta a Aristipo el relato de Pródico"
+   },
+   {
+    "obra": "Jenofonte, Memorables 2.1 (trad. Dakyns)",
+    "url": "https://www.gutenberg.org/cache/epub/1177/pg1177.txt",
+    "cita": "Vice broke in exclaiming: 'See you, Heracles, how hard and long the road is",
+    "respalda": "la otra mujer se llama Vicio e interrumpe"
+   },
+   {
+    "obra": "Jenofonte, Memorables 2.1 (trad. Dakyns)",
+    "url": "https://www.gutenberg.org/cache/epub/1177/pg1177.txt",
+    "cita": "in his \"Education of Heracles by Virtue,\"",
+    "respalda": "la otra mujer es la Virtud"
    }
   ],
-  "sin_confirmar": [
-   "El apodo «Pereza»: Jenofonte dice Vicio (Vice and Naughtiness); es adaptación nuestra",
-   "Que se llame Virtud el segundo personaje (no está en la cita)"
-  ],
-  "huella": "b9b0f740a7322965"
+  "sin_confirmar": [],
+  "huella": "4cd4bd4deada9d78"
  },
  "cap:heracles|encrucijada_cielo": {
   "estado": "verificado",
@@ -884,12 +900,19 @@
     "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
     "cita": "all the importuning suitors were put to death, and Ulysses restored to the peace and bosom of his family.",
     "respalda": "mueren los pretendientes y Ulises recupera su casa"
+   },
+   {
+    "obra": "Homero, Odisea 23 (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/1727/pg1727.txt",
+    "cita": "which no human being has ever seen but you and I and a single maidservant, the daughter of Actor",
+    "respalda": "el secreto de la cama lo conocían los dos y una sirvienta"
    }
   ],
-  "huella": "2352a38d423148a8"
+  "sin_confirmar": [],
+  "huella": "0b8f9347744f24e9"
  },
  "cap:penelope|encrucijada_regalos": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Homero, Odisea (trad. Butler)",
@@ -946,10 +969,8 @@
     "respalda": "mismo adjetivo para Ulises"
    }
   ],
-  "sin_confirmar": [
-   "Que Homero la llame también «de mente rápida» como a Ulises (las traducciones abiertas solo muestran «wise»)"
-  ],
-  "huella": "84497bdec6634020"
+  "sin_confirmar": [],
+  "huella": "fac3671395f07cf0"
  },
  "ficha:atlas": {
   "estado": "parcial",
@@ -1350,9 +1371,16 @@
     "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
     "cita": "all the importuning suitors were put to death, and Ulysses restored to the peace and bosom of his family.",
     "respalda": "mueren los pretendientes y Ulises recupera su casa"
+   },
+   {
+    "obra": "Homero, Odisea 23 (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/1727/pg1727.txt",
+    "cita": "which no human being has ever seen but you and I and a single maidservant, the daughter of Actor",
+    "respalda": "el secreto de la cama lo conocían los dos y una sirvienta"
    }
   ],
-  "huella": "e8357ebd10c96b97"
+  "sin_confirmar": [],
+  "huella": "4e099b6c2bc6809a"
  },
  "cap:odiseo|mapa_odisea": {
   "estado": "parcial",
@@ -1508,7 +1536,7 @@
   "huella": "8405a9abe29d53a6"
  },
  "ficha:atenea": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Hesíodo, Teogonía (trad. Evelyn-White)",
@@ -1545,11 +1573,21 @@
     "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
     "cita": "Athene accordingly called the city Athens, after herself, and it has ever since retained this name.",
     "respalda": "la ciudad se llama Atenas por ella"
+   },
+   {
+    "obra": "Agustín, La ciudad de Dios 18.9 (según Varrón)",
+    "url": "https://www.gutenberg.org/cache/epub/45305/pg45305.txt",
+    "cita": "Cecrops convoked all the citizens of either sex to give their vote",
+    "respalda": "según una versión, los ciudadanos votaron entre Atenea y Poseidón"
+   },
+   {
+    "obra": "Agustín, La ciudad de Dios 18.9 (según Varrón)",
+    "url": "https://www.gutenberg.org/cache/epub/45305/pg45305.txt",
+    "cita": "the men gave their votes for Neptune, the women for Minerva",
+    "respalda": "ganó Atenea por el voto de la ciudad"
    }
   ],
-  "sin_confirmar": [
-   "Que fuera «la ciudad» quien la eligiera (Berens dice que fueron los dioses y habla de un caballo de Poseidón)"
-  ],
+  "sin_confirmar": [],
   "huella": "fbffc9bd4c25e6bd"
  },
  "cap:atenea|base": {
@@ -1602,11 +1640,23 @@
     "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
     "cita": "Athene accordingly called the city Athens, after herself, and it has ever since retained this name.",
     "respalda": "la ciudad se llama Atenas por ella"
+   },
+   {
+    "obra": "Agustín, La ciudad de Dios 18.9 (según Varrón)",
+    "url": "https://www.gutenberg.org/cache/epub/45305/pg45305.txt",
+    "cita": "Cecrops convoked all the citizens of either sex to give their vote",
+    "respalda": "según una versión, los ciudadanos votaron entre Atenea y Poseidón"
+   },
+   {
+    "obra": "Agustín, La ciudad de Dios 18.9 (según Varrón)",
+    "url": "https://www.gutenberg.org/cache/epub/45305/pg45305.txt",
+    "cita": "the men gave their votes for Neptune, the women for Minerva",
+    "respalda": "ganó Atenea por el voto de la ciudad"
    }
   ],
   "sin_confirmar": [
    "Que Metis signifique «astucia» (Hesíodo trad. la glosa como «pensamiento») y el dolor de cabeza",
-   "Que Poseidón golpeara con el tridente y que el pueblo eligiera el olivo"
+   "Que Poseidón golpeara con el tridente"
   ],
   "huella": "9383489e89c5f82d"
  },
@@ -1953,13 +2003,18 @@
     "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
     "cita": "According to some it was from Vulcan, and not from Mercury, that he received the _herpe_",
     "respalda": "versión con Hefesto (espada/hoz)"
+   },
+   {
+    "obra": "Lemprière, Classical Dictionary",
+    "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
+    "cita": "According to some it was from Vulcan, and not from Mercury, that he received the _herpe_, which was in form like a scythe.",
+    "respalda": "según algunos la hoz se la dio Hefesto y no Hermes"
    }
   ],
   "sin_confirmar": [
-   "Que Hefesto sumara una daga además de la hoz (Lemprière dice que según algunos la hoz la dio Vulcano)",
    "El nombre «kibisis»"
   ],
-  "huella": "88fa9979799f6aef"
+  "huella": "16904d24c88e6382"
  },
  "cap:perseo|ventaja_aerea": {
   "estado": "parcial",
@@ -2412,7 +2467,7 @@
   "sin_confirmar": [
    "Que la atribución de la llegada a Sicilia sea de Apolodoro (obra no abierta)"
   ],
-  "huella": "e6712f1a3b93d12a"
+  "huella": "2fcbd7a9f8b3f4ab"
  },
  "ficha:zeus": {
   "estado": "verificado",
@@ -2560,10 +2615,15 @@
     "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
     "cita": "wherefore the gods carried him off to be Jove’s cup-bearer",
     "respalda": "Ganimedes copero"
+   },
+   {
+    "obra": "Virgilio, Eneida 5 (trad. Mackail)",
+    "url": "https://www.gutenberg.org/cache/epub/22456/pg22456.txt",
+    "cita": "him Jove's swooping armour-bearer hath caught up from Ida in his talons",
+    "respalda": "el águila, escudero de Júpiter, se lleva al joven troyano del Ida (Ganimedes)"
    }
   ],
   "sin_confirmar": [
-   "Que Zeus enviara al águila a buscar a Ganimedes (Ovidio dice que Júpiter se transformó; Eneida habla del escudero de Júpiter)",
    "El nombre «ónfalo»"
   ],
   "huella": "f945b6ebdf5fde80"
@@ -2655,13 +2715,12 @@
    }
   ],
   "sin_confirmar": [
-   "«Nueve mundos» desde el trono (la cita dice todo el mundo) y que Odín mire el futuro",
    "La comparación entre los dos es lectura nuestra"
   ],
-  "huella": "c6a28f2de881b538"
+  "huella": "eaa9450c1f4015f5"
  },
  "cap:zeus|encrucijada_balanza": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Homero, Ilíada (trad. Butler)",
@@ -2686,12 +2745,16 @@
     "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
     "cita": "till they came to two fair springs which feed the river Scamander. One of these two springs is warm, and steam rises from it as smoke from a burning fire, but the other even in summer is as cold as hail or snow, or the ice that forms on water.",
     "respalda": "dos manantiales, tibio y helado"
+   },
+   {
+    "obra": "Homero, Ilíada 22 (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "Would you pluck this mortal whose doom has long been decreed out of the jaws of death? Do as you will, but we others shall not be of a mind with you.",
+    "respalda": "respuesta de Atenea"
    }
   ],
-  "sin_confirmar": [
-   "La respuesta de Atenea (no citada) y la discusión antigua sobre Zeus y el destino"
-  ],
-  "huella": "cfa8a8c34d90f282"
+  "sin_confirmar": [],
+  "huella": "4c41996d8bb03210"
  },
  "cap:zeus|reliquia_rayo": {
   "estado": "parcial",

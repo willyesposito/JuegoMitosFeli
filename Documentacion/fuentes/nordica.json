@@ -495,6 +495,12 @@
     "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
     "cita": "Asa-Thor fells the Midgard-serpent with his Mjolner, but he retreats only nine paces when he himself falls dead",
     "respalda": "se reencuentran en el Ragnarök"
+   },
+   {
+    "obra": "Du Chaillu, The Viking Age, vol. 2",
+    "url": "https://www.gutenberg.org/cache/epub/56168/pg56168.txt",
+    "cita": "The shield of Bragi Boddason, presented to him as a gift by the famous Ragnar Lodbrók, seems to have been divided into four sections",
+    "respalda": "el poeta recibió el escudo como regalo"
    }
   ],
   "sin_confirmar": [],
@@ -1885,7 +1891,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "da30745cdc54a79b"
+  "huella": "41b9d140141f9544"
  },
  "cap:sif|apuesta_enanos": {
   "estado": "verificado",
@@ -1958,7 +1964,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "4e9996ce58215ba3"
+  "huella": "dd4f5b9b8b534e5c"
  },
  "cap:sif|espejo_demeter": {
   "estado": "parcial",
@@ -2192,7 +2198,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "de096e44c689f805"
+  "huella": "281af8109e9f2166"
  },
  "cap:tyr|espejo_ares": {
   "estado": "verificado",
@@ -2388,7 +2394,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "9fc50c7f4f8956a7"
+  "huella": "3c5d77e6e1d86a57"
  },
  "cap:frigg|espejo_hera": {
   "estado": "verificado",
@@ -2431,7 +2437,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "93cfd0a323ddae49"
+  "huella": "416771753bef80bc"
  },
  "ficha:balder": {
   "estado": "verificado",
@@ -2728,7 +2734,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "c0c3df4680859082"
+  "huella": "bbfb2d13b983cc40"
  },
  "cap:njord|espejo_poseidon": {
   "estado": "verificado",
@@ -3206,7 +3212,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "3747d75fdb5525fa"
+  "huella": "483c571dc4e6839d"
  },
  "cap:valquirias|base": {
   "estado": "verificado",
@@ -3267,7 +3273,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "a2efbc0ea2b8118c"
+  "huella": "9b1ef20d110f0529"
  },
  "cap:valquirias|salon_de_odin": {
   "estado": "verificado",
@@ -3580,7 +3586,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "5d2ee3ae33a85f5a"
+  "huella": "0b5c6ed65b080e59"
  },
  "cap:fenrir|reliquia_gleipnir": {
   "estado": "verificado",
@@ -3659,7 +3665,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "682b2cc35c2ed52f"
+  "huella": "56ee64908ff6e4c4"
  },
  "ficha:hel": {
   "estado": "verificado",
@@ -3824,7 +3830,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "caba918e97698dc0"
+  "huella": "0875321dc0a7c975"
  },
  "cap:hel|espejo_hades": {
   "estado": "parcial",

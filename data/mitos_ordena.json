@@ -478,7 +478,7 @@
         "icono": "🎯"
       },
       {
-        "texto": "Ata el hilo a una hormiga y pone una gota de miel del otro lado de la caracola.",
+        "texto": "Ata el hilo a una hormiga y hace un agujero en la punta de la caracola.",
         "icono": "🐜"
       },
       {
@@ -490,7 +490,7 @@
         "icono": "💡"
       },
       {
-        "texto": "La hormiga camina por adentro buscando la miel y arrastra el hilo hasta el final.",
+        "texto": "La hormiga camina por adentro y arrastra el hilo hasta salir por el agujero.",
         "icono": "🍯"
       },
       {
@@ -506,7 +506,7 @@
       4,
       0
     ],
-    "porque": "Dédalo no fuerza el hilo: busca quién sí puede pasar por la caracola y usa una hormiga y una gota de miel. Ordenar esta cadena enseña que un problema difícil a veces se resuelve con un ayudante inesperado y una idea simple.",
+    "porque": "Dédalo no fuerza el hilo: busca quién sí puede pasar por la caracola: una hormiga. Ordenar esta cadena enseña que un problema difícil a veces se resuelve con un ayudante inesperado y una idea simple.",
     "estado": "publicado"
   },
   {
@@ -1231,7 +1231,7 @@
       4,
       2
     ],
-    "porque": "La solución de Medea no fue la fuerza, fue el conocimiento: entender cómo funciona algo —una planta, un cuerpo— resuelve lo que ninguna espada podría. Ordenar la historia muestra por qué los griegos admiraban esa inteligencia tanto como el coraje.",
+    "porque": "La solución de Medea no fue la fuerza, fue el conocimiento: entender cómo funciona algo —una planta, un cuerpo— resuelve lo que ninguna espada podría. Ordenar la historia muestra que esa inteligencia vale tanto como el coraje.",
     "estado": "publicado"
   },
   {
@@ -1484,8 +1484,8 @@
     "personaje": "apolo",
     "escenas": [
       {
-        "texto": "Para arreglar una travesura con su hermano, Hermes le entrega el instrumento a Apolo.",
-        "icono": "🎁"
+        "texto": "Apolo oye esas cuerdas, se ríe de alegría y queda encantado con su sonido.",
+        "icono": "😄"
       },
       {
         "texto": "Con la lira afinada, la música ordena, calma y acompaña — y queda como su instrumento para siempre.",
@@ -1496,12 +1496,12 @@
         "icono": "🐢"
       },
       {
-        "texto": "Toma la lira y prueba sus cuerdas una por una.",
+        "texto": "Apolo toma la lira y prueba sus cuerdas una por una.",
         "icono": "🎵"
       },
       {
-        "texto": "Apolo oye esas cuerdas, se ríe de alegría y queda encantado con su sonido.",
-        "icono": "📐"
+        "texto": "Para arreglar una travesura con su hermano, Hermes le entrega el instrumento a Apolo.",
+        "icono": "🎁"
       }
     ],
     "ordenCorrecto": [
@@ -1527,7 +1527,7 @@
         "icono": "⚔️"
       },
       {
-        "texto": "Su madrastra revela el escondite y Hermes lo rescata en secreto, con maña en vez de fuerza.",
+        "texto": "La madrastra de los gigantes revela el escondite y Hermes lo rescata en secreto, con maña en vez de fuerza.",
         "icono": "🗝️"
       },
       {
@@ -1566,7 +1566,7 @@
         "icono": "👑"
       },
       {
-        "texto": "Cada diosa le ofrece algo a cambio de su voto: poder, sabiduría en la batalla, o amor.",
+        "texto": "Cada diosa le ofrece algo a cambio de su voto: poder, victoria en la guerra, o amor.",
         "icono": "🎁"
       },
       {

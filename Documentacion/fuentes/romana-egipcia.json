@@ -298,6 +298,24 @@
     "url": "https://www.gutenberg.org/cache/epub/22456/pg22456.txt",
     "cita": "Not far away, I think, are the faithful shores of thy brother Eryx, and the Sicilian haven",
     "respalda": "Desde Cartago vuelven a Sicilia"
+   },
+   {
+    "obra": "Virgilio, Eneida (trad. Mackail)",
+    "url": "https://www.gutenberg.org/cache/epub/22456/pg22456.txt",
+    "cita": "A land of vast plains lies apart, the home of Mavors, in Thracian tillage",
+    "respalda": "primera parada en Tracia"
+   },
+   {
+    "obra": "Virgilio, Eneida (trad. Mackail)",
+    "url": "https://www.gutenberg.org/cache/epub/22456/pg22456.txt",
+    "cita": "Not to these shores did the god at Delos counsel thee, or Apollo bid thee find rest in Crete.",
+    "respalda": "oráculo de Delos y error de Creta"
+   },
+   {
+    "obra": "Virgilio, Eneida (trad. Mackail)",
+    "url": "https://www.gutenberg.org/cache/epub/22456/pg22456.txt",
+    "cita": "but the Sibyl made brief warning speech to her companion: 'Night falls, Aeneas",
+    "respalda": "la Sibila lo acompaña abajo"
    }
   ],
   "sin_confirmar": [
@@ -550,7 +568,7 @@
   "sin_confirmar": [
    "Que el Palatino todavia se puede subir a caminar hoy (dato actual, sin fuente abierta)"
   ],
-  "huella": "f466bcbc7111ad37"
+  "huella": "8d2e4444e7151b34"
  },
  "ficha:dido": {
   "estado": "verificado",
@@ -651,13 +669,19 @@
     "url": "https://www.gutenberg.org/cache/epub/22456/pg22456.txt",
     "cita": "discloses treasures long hidden underground, an untold mass of silver and gold. Stirred thereby, Dido gathered a company for flight",
     "respalda": "Dido huye con sus seguidores y los tesoros"
+   },
+   {
+    "obra": "Lemprière, A Classical Dictionary",
+    "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
+    "cita": "After the agreement, she cut the hide in small thongs, and inclosed a large piece of territory, on which she built a citadel",
+    "respalda": "piel cortada en tiras que rodean un terreno grande"
    }
   ],
   "sin_confirmar": [],
-  "huella": "30177d0d23a901a3"
+  "huella": "19a508903fe4146c"
  },
  "cap:dido|piel_de_toro": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Virgilio, Eneida (trad. Mackail)",
@@ -676,12 +700,16 @@
     "url": "https://www.gutenberg.org/cache/epub/22456/pg22456.txt",
     "cita": "blind with lust of gold, and reckless of his sister's love, lays Sychaeus low",
     "respalda": "Pigmalión codicia el oro y mata a Siqueo a escondidas"
+   },
+   {
+    "obra": "Lemprière, A Classical Dictionary",
+    "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
+    "cita": "After the agreement, she cut the hide in small thongs, and inclosed a large piece of territory, on which she built a citadel",
+    "respalda": "tiras que rodean un terreno grande y fortaleza"
    }
   ],
-  "sin_confirmar": [
-   "Que las tiras se ataron una con otra para hacer una soga (Bulfinch solo dice que se corto en tiras)"
-  ],
-  "huella": "7e432b695e43c5c2"
+  "sin_confirmar": [],
+  "huella": "4ae69746f31bb455"
  },
  "ficha:ra": {
   "estado": "parcial",
@@ -808,6 +836,12 @@
     "url": "https://www.gutenberg.org/cache/epub/9411/pg9411.txt",
     "cita": "In this celestial ocean were the germs of all the living things which afterwards took form in heaven and on earth, but they existed in a state of inertness and helplessness. Out of this ocean Khepera raised himself",
     "respalda": "En Nun dormían los gérmenes; de él se levanta Jepri"
+   },
+   {
+    "obra": "E. A. W. Budge, Legends of the Gods",
+    "url": "https://www.gutenberg.org/cache/epub/9411/pg9411.txt",
+    "cita": "In this legend, however, she seems to play the part of Wisdom, as described in the Book of Proverbs",
+    "respalda": "Maat ayuda en la creación como Sabiduría"
    }
   ],
   "sin_confirmar": [],
@@ -911,6 +945,12 @@
     "url": "https://www.gutenberg.org/cache/epub/9411/pg9411.txt",
     "cita": "Addressing Nu, the personification of the World- ocean, Ra bade them to take notice of the fact that the men and women whom his Eye had created were murmuring against him",
     "respalda": "Nun, el océano primero"
+   },
+   {
+    "obra": "M. A. Murray, Ancient Egyptian Legends",
+    "url": "https://www.gutenberg.org/cache/epub/74354/pg74354.txt",
+    "cita": "But none could stop the ruthless goddess, not even the Majesty of Ra himself; of herself must she cease to slay, for neither gods nor men could compel her.",
+    "respalda": "ni Ra ni nadie podía detenerla"
    }
   ],
   "sin_confirmar": [],
@@ -1029,6 +1069,12 @@
     "url": "https://www.gutenberg.org/cache/epub/2707/pg2707.txt",
     "cita": "not once in the year but often, especially and with the greatest zeal and devotion 58 at the city of Bubastis for Artemis, and next at Busiris for Isis; for in this last-named city there is a very great temple of Isis, and this city stands in the middle of the Delta of Egypt; now Isis",
     "respalda": "Bubastis es Artemisa"
+   },
+   {
+    "obra": "Herodoto, Historias, tomo 1 (trad. Macaulay)",
+    "url": "https://www.gutenberg.org/cache/epub/2707/pg2707.txt",
+    "cita": "fourthly at Heliopolis for the Sun (Helios)",
+    "respalda": "los griegos llamaban Helios al sol adorado en Egipto"
    }
   ],
   "sin_confirmar": [],
@@ -1146,7 +1192,7 @@
   "sin_confirmar": [
    "Corona atef con plumas: la cubre Murray solo de forma general"
   ],
-  "huella": "91d5f5c2578f9279"
+  "huella": "355093d546e3e5c0"
  },
  "cap:osiris|base": {
   "estado": "verificado",
@@ -1356,6 +1402,12 @@
     "url": "https://www.gutenberg.org/cache/epub/11277/pg11277.txt",
     "cita": "On one side of the balance kneels the god Anubis, jackal-headed, who holds the weight of the tongue of the balance in his right hand, and behind him stands Thoth, the scribe of the gods, ibis-headed, holding in his hands a reed wherewith to write down the result",
     "respalda": "Anubis con cabeza de chacal"
+   },
+   {
+    "obra": "E. A. W. Budge, The Book of the Dead",
+    "url": "https://www.gutenberg.org/cache/epub/7145/pg7145.txt",
+    "cita": "He hath not sinned and [his name] doth not stink before us",
+    "respalda": "los dioses dicen que su nombre no huele mal"
    }
   ],
   "sin_confirmar": [],
@@ -1500,7 +1552,7 @@
   "sin_confirmar": [
    "Trono sobre la cabeza y alas de milano como atributos de Isis"
   ],
-  "huella": "42feca532ef19e81"
+  "huella": "691b3446af2b60bf"
  },
  "cap:isis|base": {
   "estado": "verificado",
@@ -1640,7 +1692,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "5276675c0ce0862f"
+  "huella": "a078d3c4bd882dd7"
  },
  "cap:isis|corona_cabeza_vaca": {
   "estado": "verificado",
@@ -2154,6 +2206,24 @@
     "url": "https://www.gutenberg.org/cache/epub/4928/pg4928.txt",
     "cita": "Delphi, so famous for its oracle",
     "respalda": "Delfos, famoso por su oráculo"
+   },
+   {
+    "obra": "M. A. Murray, Ancient Egyptian Legends",
+    "url": "https://www.gutenberg.org/cache/epub/74354/pg74354.txt",
+    "cita": "It came to the knowledge of Set that Ra would consult with Horus",
+    "respalda": "Ra quiso consultar a Horus"
+   },
+   {
+    "obra": "M. A. Murray, Ancient Egyptian Legends",
+    "url": "https://www.gutenberg.org/cache/epub/74354/pg74354.txt",
+    "cita": "And to this day men sacrifice the pig when the Moon is at the full",
+    "respalda": "sacrificio del cerdo en luna llena"
+   },
+   {
+    "obra": "M. A. Murray, Ancient Egyptian Legends",
+    "url": "https://www.gutenberg.org/cache/epub/74354/pg74354.txt",
+    "cita": "And when the eyes of Horus were healed, Ra gave to him the city of Pé",
+    "respalda": "Ra le dio la ciudad de Pé"
    }
   ],
   "sin_confirmar": [
@@ -2199,6 +2269,24 @@
     "url": "https://www.gutenberg.org/cache/epub/19400/pg19400.txt",
     "cita": "it was well--_uzait_--the sow again attacked and mutilated it, and the gods rescued and again revived it",
     "respalda": "Udyat: el ojo sano otra vez, curado por los dioses"
+   },
+   {
+    "obra": "M. A. Murray, Ancient Egyptian Legends",
+    "url": "https://www.gutenberg.org/cache/epub/74354/pg74354.txt",
+    "cita": "It came to the knowledge of Set that Ra would consult with Horus",
+    "respalda": "Set se enteró de la cita"
+   },
+   {
+    "obra": "M. A. Murray, Ancient Egyptian Legends",
+    "url": "https://www.gutenberg.org/cache/epub/74354/pg74354.txt",
+    "cita": "long and sharp his tushes, and his colour was the blackness of the thundercloud",
+    "respalda": "colmillos largos y color de nube de tormenta"
+   },
+   {
+    "obra": "M. A. Murray, Ancient Egyptian Legends",
+    "url": "https://www.gutenberg.org/cache/epub/74354/pg74354.txt",
+    "cita": "And when the eyes of Horus were healed, Ra gave to him the city of Pé",
+    "respalda": "ojo curado y ciudad de Pé"
    }
   ],
   "sin_confirmar": [
@@ -2312,6 +2400,12 @@
     "url": "https://www.gutenberg.org/cache/epub/19400/pg19400.txt",
     "cita": "Sit-Typhon was red-haired and white-skinned, of violent, gloomy, and jealous temper",
     "respalda": "Set-Tifón de pelo rojo"
+   },
+   {
+    "obra": "Plutarco, Moralia: Isis y Osiris",
+    "url": "https://www.gutenberg.org/cache/epub/79588/pg79588.txt",
+    "cita": "They say also that Nephthys was married unto Typhon",
+    "respalda": "Neftis se casó con Set"
    }
   ],
   "sin_confirmar": [],
@@ -2385,6 +2479,12 @@
     "url": "https://www.gutenberg.org/cache/epub/79588/pg79588.txt",
     "cita": "reported likewise that, as a great many went over daily unto Horus, Typhon’s own concubine Thueris deserted also; but that a certain serpent, pursuing her close at the heels, was cut in pieces by Horus’s men, and that for that reason they still fling a certain cord into the midst of the room",
     "respalda": "Muchos se pasan a Horus, incluso Tueris, compañera de Tifón"
+   },
+   {
+    "obra": "Plutarco, Moralia: Isis y Osiris",
+    "url": "https://www.gutenberg.org/cache/epub/79588/pg79588.txt",
+    "cita": "They say also that Nephthys was married unto Typhon",
+    "respalda": "Neftis se casó con Set"
    }
   ],
   "sin_confirmar": [],
@@ -2608,7 +2708,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "f994b6b56514d6e4"
+  "huella": "4404450d191f6704"
  },
  "cap:anubis|base": {
   "estado": "verificado",
@@ -2675,7 +2775,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "6dbdfdd288b269bd"
+  "huella": "62fb8dc5bb648a98"
  },
  "cap:anubis|puertas_nombres": {
   "estado": "verificado",
@@ -2845,10 +2945,28 @@
     "url": "https://www.gutenberg.org/cache/epub/2707/pg2707.txt",
     "cita": "In this city there is a temple very well worthy of mention, for though there are other temples which are larger and built with more cost, none more than this is a pleasure to the eyes",
     "respalda": "El templo más agradable de ver"
+   },
+   {
+    "obra": "Herodoto, Historias, tomo 1 (trad. Macaulay)",
+    "url": "https://www.gutenberg.org/cache/epub/2707/pg2707.txt",
+    "cita": "and the gateway has a height of ten fathoms, and it is adorned with figures six cubits high",
+    "respalda": "puerta de diez brazas y figuras de seis codos"
+   },
+   {
+    "obra": "Herodoto, Historias, tomo 1 (trad. Macaulay)",
+    "url": "https://www.gutenberg.org/cache/epub/2707/pg2707.txt",
+    "cita": "for since the city has been banked up to a height, while the temple has not been moved from the place where it was at the first built, it is possible to look down into it",
+    "respalda": "la ciudad se elevó y se mira el templo desde arriba"
+   },
+   {
+    "obra": "Herodoto, Historias, tomo 1 (trad. Macaulay)",
+    "url": "https://www.gutenberg.org/cache/epub/2707/pg2707.txt",
+    "cita": "within it there is a grove of very large trees planted round a large temple-house, within which is the image of the goddess",
+    "respalda": "bosque alrededor de la casa de la imagen"
    }
   ],
   "sin_confirmar": [],
-  "huella": "8dacc55f789a96ef"
+  "huella": "311abd09fbee134d"
  },
  "cap:bastet|gatos_sagrados": {
   "estado": "verificado",
@@ -2903,7 +3021,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "02f461aae8d0f61b"
+  "huella": "566c23eb4f8a3bf9"
  },
  "cap:bastet|espejo_artemisa": {
   "estado": "verificado",
@@ -2958,7 +3076,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "6175126778c6c9e8"
+  "huella": "9204d3ac7b24fe0e"
  },
  "cap:bastet|reliquia_sistro": {
   "estado": "verificado",
@@ -3164,6 +3282,12 @@
     "url": "https://www.gutenberg.org/cache/epub/74354/pg74354.txt",
     "cita": "the presence of Thoth, the twice great, god of magic, and Thoth gave him the power to change himself into a great winged disk, a disk that glowed like a ball of fire, with great wings on either side like the colours of the sky at sunset when the blue shades from dark to light, and is shot",
     "respalda": "Thot le da forma de gran disco alado"
+   },
+   {
+    "obra": "Herodoto, Historias, tomo 1 (trad. Macaulay)",
+    "url": "https://www.gutenberg.org/cache/epub/2707/pg2707.txt",
+    "cita": "the hawks they carry away to the city of Buto, and the ibises to Hermopolis",
+    "respalda": "los ibis se enterraban en Hermópolis"
    }
   ],
   "sin_confirmar": [],
@@ -3222,7 +3346,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "b2eeacf3e760886b"
+  "huella": "5f65f757f80b5434"
  },
  "cap:thot|libro_de_thot": {
   "estado": "verificado",
@@ -3549,7 +3673,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "04fe5b128b8e5464"
+  "huella": "69d7ad2f38770a4a"
  },
  "cap:hathor|espejo_afrodita": {
   "estado": "parcial",
@@ -4425,9 +4549,15 @@
     "url": "https://www.gutenberg.org/cache/epub/19725/pg19725.txt",
     "cita": "he so portioned it out by inserting intercalary months",
     "respalda": "Agrega meses intercalares para acompañar al sol"
+   },
+   {
+    "obra": "Plutarco, Vidas",
+    "url": "https://www.gutenberg.org/cache/epub/674/pg674.txt",
+    "cita": "Many will have it, that it was Numa, also, who added the two months of January and February; for in the beginning they had had a year of ten months",
+    "respalda": "año de diez meses; enero y febrero según muchos"
    }
   ],
   "sin_confirmar": [],
-  "huella": "2d82acf96476ce35"
+  "huella": "b7928846ff3ea68e"
  }
 }

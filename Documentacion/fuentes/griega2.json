@@ -261,7 +261,8 @@
     "respalda": "creó el caballo"
    }
   ],
-  "huella": "c746eddf1e16c156"
+  "sin_confirmar": [],
+  "huella": "afa8e328aeec7061"
  },
  "cap:poseidon|base": {
   "estado": "verificado",
@@ -375,7 +376,8 @@
     "respalda": "tridente, terremotos, manantiales"
    }
   ],
-  "huella": "cb5d612da5849951"
+  "sin_confirmar": [],
+  "huella": "3f52c41cd844d68a"
  },
  "cap:poseidon|valor_olivo": {
   "estado": "verificado",
@@ -417,7 +419,8 @@
     "respalda": "versión: inunda las tierras de Atenas"
    }
   ],
-  "huella": "06fd929089fb8b0d"
+  "sin_confirmar": [],
+  "huella": "508bf60097e76af9"
  },
  "cap:poseidon|espejo_njord": {
   "estado": "parcial",
@@ -474,7 +477,7 @@
   "sin_confirmar": [
    "Que el nombre Nóatún signifique 'lugar de los barcos'"
   ],
-  "huella": "14f3ba5234179291"
+  "huella": "bb9ee48076a80fc2"
  },
  "cap:poseidon|encrucijada_rival": {
   "estado": "verificado",
@@ -822,7 +825,8 @@
     "respalda": "Cerbero vuelve"
    }
   ],
-  "huella": "f7ee7fe93c035cf3"
+  "sin_confirmar": [],
+  "huella": "b470ac4791974694"
  },
  "cap:hades|espejo_hel": {
   "estado": "parcial",
@@ -974,7 +978,8 @@
    }
   ],
   "sin_confirmar": [
-   "Que Hermes usara el casco en la batalla contra los gigantes (Apolodoro, no se pudo abrir)"
+   "Que Hermes usara el casco en la batalla contra los gigantes (Apolodoro, no se pudo abrir)",
+   "Que ningún poeta cuente quejas de Hades ni agradecimientos (afirmación de ausencia)"
   ],
   "huella": "a5fa2c60f910e506"
  },
@@ -1120,7 +1125,8 @@
     "respalda": "llevó el grano a todos los pueblos"
    }
   ],
-  "huella": "bd04bd7dbf7cb152"
+  "sin_confirmar": [],
+  "huella": "47c6cd616ed5297b"
  },
  "cap:demeter|mapa_demeter": {
   "estado": "parcial",
@@ -1217,7 +1223,7 @@
   "sin_confirmar": [
    "Que la Edda de Snorri no presente a Sif cuidando campos (es una ausencia)"
   ],
-  "huella": "c9426333c0bed201"
+  "huella": "b8cb0514ea398490"
  },
  "cap:demeter|espejo_isis": {
   "estado": "verificado",
@@ -1373,7 +1379,8 @@
     "respalda": "reina"
    }
   ],
-  "huella": "be5ac0d4c66f1006"
+  "sin_confirmar": [],
+  "huella": "90733316956eb983"
  },
  "cap:persefone|ciclo_natural": {
   "estado": "verificado",
@@ -1557,14 +1564,20 @@
    {
     "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
     "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
-    "cita": "Pythian games, celebrated in honour of the victory of Apollo over the Python, took place at Delphi every four years. At the first celebration of these games, gods, goddesses, and heroes contended for",
+    "cita": "Selene represented the moon, and was supposed to drive her {87} chariot across the sky whilst her br",
+    "respalda": "día y noche: hermanos sol y luna"
+   },
+   {
+    "obra": "Lemprière, A Classical Dictionary",
+    "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
+    "cita": "the priestess of Apollo at Delphi. She delivered the answer of the god to such as came to consult the oracle",
     "respalda": "la Pitia responde en nombre de Apolo"
    },
    {
-    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
-    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
-    "cita": "Selene represented the moon, and was supposed to drive her {87} chariot across the sky whilst her br",
-    "respalda": "día y noche: hermanos sol y luna"
+    "obra": "Píndaro, Odas (trad. Myers)",
+    "url": "https://www.gutenberg.org/cache/epub/10717/pg10717.txt",
+    "cita": "for thy shafts soothe hearts divine by the cunning of Leto",
+    "respalda": "la música de la lira calma"
    }
   ],
   "sin_confirmar": [
@@ -1596,12 +1609,6 @@
    {
     "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
     "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
-    "cita": "Pythian games, celebrated in honour of the victory of Apollo over the Python, took place at Delphi every four years. At the first celebration of these games, gods, goddesses, and heroes contended for",
-    "respalda": "la Pitia responde en nombre de Apolo"
-   },
-   {
-    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
-    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
     "cita": "he is also able to alleviate suffering and cure disease",
     "respalda": "curación"
    },
@@ -1622,6 +1629,24 @@
     "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
     "cita": "=Phœbus=, a name given to Apollo, or the sun. This word expresses the brightness and splendour of that luminary (φοιβος). _See:_ Apollo. =Phœmos=, a l",
     "respalda": "Febo"
+   },
+   {
+    "obra": "Lemprière, A Classical Dictionary",
+    "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
+    "cita": "the priestess of Apollo at Delphi. She delivered the answer of the god to such as came to consult the oracle",
+    "respalda": "la Pitia responde en nombre de Apolo"
+   },
+   {
+    "obra": "Píndaro, Odas (trad. Myers)",
+    "url": "https://www.gutenberg.org/cache/epub/10717/pg10717.txt",
+    "cita": "for thy shafts soothe hearts divine by the cunning of Leto",
+    "respalda": "la música de la lira calma"
+   },
+   {
+    "obra": "Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "none, not even the richest of them, dared receive Phoebus, until queenly Leto set foot on Delos",
+    "respalda": "solo Delos la recibió"
    }
   ],
   "sin_confirmar": [
@@ -1738,12 +1763,13 @@
     "respalda": "ojos azules de Horus, futuro"
    },
    {
-    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
-    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
-    "cita": "Pythian games, celebrated in honour of the victory of Apollo over the Python, took place at Delphi every four years. At the first celebration of these games, gods, goddesses, and heroes contended for",
+    "obra": "Lemprière, A Classical Dictionary",
+    "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
+    "cita": "the priestess of Apollo at Delphi. She delivered the answer of the god to such as came to consult the oracle",
     "respalda": "la Pitia responde en nombre de Apolo"
    }
   ],
+  "sin_confirmar": [],
   "huella": "c5f3e2ec56a512da"
  },
  "ficha:artemisa": {
@@ -2136,12 +2162,13 @@
    }
   ],
   "sin_confirmar": [
-   "Que su presencia embellezca todo lo que la rodea"
+   "Que su presencia embellezca todo lo que la rodea",
+   "Que los artistas la imaginaran o pintaran sobre una concha (no se citó obra de arte)"
   ],
   "huella": "3a3031ddf2d712ed"
  },
  "cap:afrodita|base": {
-  "estado": "verificado",
+  "estado": "parcial",
   "citas": [
    {
     "obra": "Hesíodo, Himnos homéricos y Homérica (trad. Evelyn-White)",
@@ -2186,6 +2213,9 @@
     "respalda": "hasta Zeus cae"
    }
   ],
+  "sin_confirmar": [
+   "Que las pinturas famosas de siglos después la muestren sobre una gran concha (no se citó obra)"
+  ],
   "huella": "fc5eddbd5f506282"
  },
  "cap:afrodita|manzana_dorada": {
@@ -2216,7 +2246,8 @@
     "respalda": "Helena, esposa de Menelao; Paris la lleva y empieza la guerra"
    }
   ],
-  "huella": "81c1c30ab46eef4c"
+  "sin_confirmar": [],
+  "huella": "069f114ed0fa692e"
  },
  "cap:afrodita|espejo_freya": {
   "estado": "verificado",
@@ -2258,10 +2289,11 @@
     "respalda": "Afrodita no es para la guerra"
    }
   ],
-  "huella": "a763bb288d676963"
+  "sin_confirmar": [],
+  "huella": "4309e3da0e88bf4e"
  },
  "cap:afrodita|espejo_hathor": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "M. Murray, Ancient Egyptian Legends",
@@ -2292,12 +2324,22 @@
     "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
     "cita": "who stirs up sweet passion in the gods and subdues the tribes of mortal men",
     "respalda": "despierta amor en dioses y mortales"
+   },
+   {
+    "obra": "M. Murray, Ancient Egyptian Legends",
+    "url": "https://www.gutenberg.org/cache/epub/74354/pg74354.txt",
+    "cita": "sacred to Hathor, goddess of love and joy",
+    "respalda": "Hathor unida a la alegría"
+   },
+   {
+    "obra": "Budge, Legends of the Egyptian Gods",
+    "url": "https://www.gutenberg.org/cache/epub/15932/pg15932.txt",
+    "cita": "At every festival of Hathor ever after",
+    "respalda": "cerveza de sueño en las fiestas de Hathor"
    }
   ],
-  "sin_confirmar": [
-   "Que a Hathor se la celebrara con música (no hay pasaje en lo abierto)"
-  ],
-  "huella": "1f3622cb9187fd2c"
+  "sin_confirmar": [],
+  "huella": "29a65fd0e51b5078"
  },
  "ficha:hefesto": {
   "estado": "verificado",
@@ -2531,7 +2573,8 @@
     "respalda": "lira por el ganado; rebaños, mensajero, guía de almas"
    }
   ],
-  "huella": "af7d1cf6e44bde2e"
+  "sin_confirmar": [],
+  "huella": "8649caa635b8ca7e"
  },
  "cap:hermes|base": {
   "estado": "verificado",
@@ -2585,7 +2628,8 @@
     "respalda": "almas"
    }
   ],
-  "huella": "7eaba4bcca6c41f6"
+  "sin_confirmar": [],
+  "huella": "dd7756fc51f16033"
  },
  "cap:hermes|robo_ganado": {
   "estado": "verificado",
@@ -2645,7 +2689,8 @@
     "respalda": "jura inocencia"
    }
   ],
-  "huella": "c609f1345582ed05"
+  "sin_confirmar": [],
+  "huella": "3f0174d0d27d8f83"
  },
  "cap:hermes|espejo_loki": {
   "estado": "parcial",
@@ -2699,7 +2744,7 @@
   "huella": "2b9cbd3bcf21e038"
  },
  "cap:hermes|espejo_thot": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Plutarco, Isis y Osiris (Morals vol. 4, ed. Goodwin)",
@@ -2744,10 +2789,8 @@
     "respalda": "Thot escribe"
    }
   ],
-  "sin_confirmar": [
-   "Que Thot sea autor de conjuros y de un libro con 'toda' la magia del mundo (solo se citó el Libro de Thot)"
-  ],
-  "huella": "69fc5ec92ea2ca46"
+  "sin_confirmar": [],
+  "huella": "2d78cdc1640c3f07"
  },
  "cap:hermes|reliquia_sandalias": {
   "estado": "parcial",
@@ -2804,7 +2847,7 @@
   "sin_confirmar": [
    "Que las alas las agregaran 'después' los artistas (Homero no las menciona; no hay pasaje que fecheolas)"
   ],
-  "huella": "45e81be7577607e6"
+  "huella": "505783e7b85170a7"
  },
  "ficha:dioniso": {
   "estado": "verificado",
@@ -2975,7 +3018,7 @@
    "Que se la grabara en monedas",
    "La marca de zapatillas Nike lleva su nombre (dato actual, sin obra para citar)"
   ],
-  "huella": "e06e38c92d66be8d"
+  "huella": "08210c712c9d4a25"
  },
  "cap:nike|base": {
   "estado": "parcial",
@@ -3028,7 +3071,7 @@
    "Que se la pintara en vasijas y pusiera en monedas",
    "La marca deportiva que lleva su nombre"
   ],
-  "huella": "18987105886454cf"
+  "huella": "ab876180aaefcb2d"
  },
  "cap:nike|primera_en_llegar": {
   "estado": "verificado",

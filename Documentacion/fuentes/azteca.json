@@ -124,7 +124,7 @@
    "Que Nanáhuatl abrió el cerro \"a golpes\" (Spence dice que lo partió con magia; la Leyenda de los Soles no se pudo abrir)",
    "\"Humilde\" como rasgo de Nanáhuatl"
   ],
-  "huella": "f88fe79a513611dd"
+  "huella": "4262ef2e5250f28b"
  },
  "cap:quetzalcoatl|cielo": {
   "estado": "parcial",
@@ -712,6 +712,12 @@
     "url": "https://www.gutenberg.org/cache/epub/53080/pg53080.txt",
     "cita": "Disguised as an aged man with white hair, he presented himself at the palace of Quetzalcoatl, where he said to the pages-in-waiting",
     "respalda": "anciano de pelo blanco en el palacio"
+   },
+   {
+    "obra": "Spence, The Gods of Mexico",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "In the left hand he carries an atlatl, or spear-thrower",
+    "respalda": "don: lanzadardos"
    }
   ],
   "sin_confirmar": [],
@@ -1034,13 +1040,19 @@
     "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
     "cita": "all four gods joined together and made Tlaloc and his wife Chalchihuitlicue.",
     "respalda": "los cuatro dioses crearon a Tláloc y su esposa"
+   },
+   {
+    "obra": "Spence, The Gods of Mexico",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "resulted in his case in the survival of a mere ring about the eye",
+    "respalda": "don: anteojeras redondas"
    }
   ],
   "sin_confirmar": [],
-  "huella": "5794cef021c70fb2"
+  "huella": "e2ccc8a5129e2ec2"
  },
  "cap:tlaloc|base": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Lewis Spence, The Myths of Mexico and Peru (1913)",
@@ -1079,10 +1091,8 @@
     "respalda": "la Historia de los mexicanos por sus pinturas sale de los libros pintados, en tiempos coloniales"
    }
   ],
-  "sin_confirmar": [
-   "Que las otras tres aguas \"sirven menos o dañan\" (la traducción abierta solo describe la buena)"
-  ],
-  "huella": "ac9d0fc9654eb220"
+  "sin_confirmar": [],
+  "huella": "7057c285483aac6a"
  },
  "cap:tlaloc|tlalocan": {
   "estado": "verificado",
@@ -1229,6 +1239,12 @@
     "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
     "cita": "created as the sun his wife Chalchihuitlicue. She was the sun for three hundred and twelve years.",
     "respalda": "Quetzalcóatl la puso como sol; 312 años"
+   },
+   {
+    "obra": "Spence, The Gods of Mexico",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "On her shield is painted the emblem of a water flower",
+    "respalda": "don: flor de agua"
    }
   ],
   "sin_confirmar": [],
@@ -1305,7 +1321,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "3a0c26779a1c8519"
+  "huella": "eceaba59aa6f1de4"
  },
  "cap:chalchiuhtlicue|sol_de_agua": {
   "estado": "parcial",
@@ -1515,7 +1531,7 @@
   "huella": "4284c3daf8340eeb"
  },
  "ficha:mictlantecuhtli": {
-  "estado": "verificado",
+  "estado": "parcial",
   "citas": [
    {
     "obra": "Lewis Spence, The Gods of Mexico (1923)",
@@ -1582,10 +1598,24 @@
     "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
     "cita": "the earth-gods chose Xolotl [53] as their messenger to the place of the dead",
     "respalda": "Xólotl enviado"
+   },
+   {
+    "obra": "Spence, The Gods of Mexico",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "At the nape of the neck he has a paper rosette",
+    "respalda": "don: adornos de papel"
+   },
+   {
+    "obra": "Spence, The Gods of Mexico",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "The symbolic crossways and the owl are figured before him",
+    "respalda": "don: lechuza"
    }
   ],
-  "sin_confirmar": [],
-  "huella": "f2ab84b1d5e99e9e"
+  "sin_confirmar": [
+   "El don «Manto de sombra»: ninguna obra abierta lo describe"
+  ],
+  "huella": "328f3da050e5b0d6"
  },
  "cap:mictlantecuhtli|base": {
   "estado": "verificado",
@@ -1794,7 +1824,7 @@
   "sin_confirmar": [
    "Que la piedra de la gente común fuera verde o de obsidiana (lo abierto solo dice piedra barata o de poco valor)"
   ],
-  "huella": "f5f3daf1f5f402aa"
+  "huella": "dff980d3025f9c12"
  },
  "ficha:coyolxauhqui": {
   "estado": "verificado",
@@ -1852,6 +1882,12 @@
     "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
     "cita": "Coyolxauhqui’s insignia, as seen in the stone head of her from the great Temple of Mexico, is unquestionably that of a lunar goddess.",
     "respalda": "relación con la luna"
+   },
+   {
+    "obra": "Spence, The Gods of Mexico",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "Her headdress is a small, close-fitting cap, the front of which is embroidered in a downy feather-ball pattern.",
+    "respalda": "don: tocado de plumas"
    }
   ],
   "sin_confirmar": [],
@@ -1994,6 +2030,18 @@
     "url": "https://www.gutenberg.org/cache/epub/14993/pg14993.txt",
     "cita": "Ceremonial bathing was carried on at the same festival",
     "respalda": "baños rituales"
+   },
+   {
+    "obra": "Spence, The Gods of Mexico",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "on her head is the wreath of flowers with two feather tufts",
+    "respalda": "don: corona de flores"
+   },
+   {
+    "obra": "Spence, The Gods of Mexico",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "the quetzal-bird is held under her arm",
+    "respalda": "don: ave quetzal"
    }
   ],
   "sin_confirmar": [],
@@ -2064,7 +2112,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "ed6fd5f0952a5e34"
+  "huella": "e004171075ee5578"
  },
  "cap:xochiquetzal|jardin_sobre_los_cielos": {
   "estado": "verificado",

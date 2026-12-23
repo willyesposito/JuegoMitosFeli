@@ -404,19 +404,35 @@
   "huella": "7630cd1b71d1b4fe"
  },
  "ordena:desafio_minos": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Heródoto, Historias vol. 2 (trad. Macaulay)",
     "url": "https://www.gutenberg.org/cache/epub/2456/pg2456.txt",
     "cita": "For the story goes that Minos, having come to Sicania, which is now called Sicily, in search of Daidalos",
     "respalda": "Minos busca a Dédalo"
+   },
+   {
+    "obra": "Apolodoro, Epítome (trad. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg002/tlg0548.tlg002.perseus-eng2.xml",
+    "cita": "in every country that he searched he carried a spiral shell and promised to give a great reward to him who should pass a thread through the shell",
+    "respalda": "el desafío de la caracola"
+   },
+   {
+    "obra": "Apolodoro, Epítome (trad. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg002/tlg0548.tlg002.perseus-eng2.xml",
+    "cita": "and Daedalus fastened a thread to an ant, and, having bored a hole in the spiral shell, allowed the ant to pass through it.",
+    "respalda": "hilo atado a una hormiga, agujero en la caracola"
+   },
+   {
+    "obra": "Apolodoro, Epítome (trad. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg002/tlg0548.tlg002.perseus-eng2.xml",
+    "cita": "But when Minos found the thread passed through the shell, he perceived that Daedalus was with Cocalus",
+    "respalda": "así descubre a Dédalo"
    }
   ],
-  "sin_confirmar": [
-   "El desafío del hilo por la caracola, la hormiga, la miel y que así Minos descubre a Dédalo: es de Apolodoro, Epítome 1 (dicho de memoria, no se pudo abrir)."
-  ],
-  "huella": "04df1e67b737537d"
+  "sin_confirmar": [],
+  "huella": "7faad0926ba98eb3"
  },
  "ordena:talos": {
   "estado": "verificado",
@@ -1105,7 +1121,7 @@
   "huella": "b6ec6fbede3bd7ac"
  },
  "ordena:titanomaquia": {
-  "estado": "parcial",
+  "estado": "verificado",
   "citas": [
    {
     "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
@@ -1136,11 +1152,15 @@
     "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
     "cita": "bound them in bitter chains when they had conquered them by their strength",
     "respalda": "ganan los hijos de Cronos y aliados"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "This war was called the Titanomachia, and is most graphically described by the old classic poets.",
+    "respalda": "el nombre Titanomaquia"
    }
   ],
-  "sin_confirmar": [
-   "El nombre \"Titanomaquia\" es el término usual para esa guerra; no figura en las obras abiertas."
-  ],
+  "sin_confirmar": [],
   "huella": "c84aff6eeb8a3cb5"
  },
  "ordena:dragon_dormido": {
@@ -1172,7 +1192,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "ffdc8bf35d4e542a"
+  "huella": "3f9f67a0852a41db"
  },
  "ordena:vuelo_icaro": {
   "estado": "verificado",
@@ -1427,10 +1447,22 @@
     "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
     "cita": "Hermes by the gift of the lyre wins Apollo’s friendship",
     "respalda": "regalo para hacer las paces"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "he held out the lyre: and Phoebus Apollo took it",
+    "respalda": "Hermes le da la lira después de que Apolo la oyó"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "the lord far-working Apollo, took the lyre upon his left arm and tried each string with the key.",
+    "respalda": "Apolo toma la lira y prueba las cuerdas"
    }
   ],
   "sin_confirmar": [],
-  "huella": "02048b85615cfc95"
+  "huella": "02467be7c0ed26cc"
  },
  "ordena:aloadas": {
   "estado": "verificado",
@@ -1461,7 +1493,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "9569fde65b242566"
+  "huella": "1ebd19b6b31e1edb"
  },
  "ordena:manzana_dorada": {
   "estado": "verificado",
@@ -1492,7 +1524,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "5fbc969799620b99"
+  "huella": "108012afe6ae2982"
  },
  "ordena:midas": {
   "estado": "verificado",
