@@ -15,8 +15,8 @@ function elemento(etiqueta, clase, html = "") {
 function repintar() { dibujarBandeja(); dibujarTablero(); contar(); }
 
 /* ---------- Día 2: lanzar rocas ----------
-   Se tira hacia atrás y se suelta, como una honda: cuanto más atrás, más lejos. En
-   Fácil se ve dónde cae; en Normal, la mitad del arco; en Difícil, además, hay viento. */
+   Se tira hacia atrás y se suelta, como una honda: cuanto más atrás, más lejos. El arco
+   termina donde cae la roca; en Difícil, además, el viento la corre de ahí. */
 const lanzar = {
   costa: true,
   HUECOS: { facil: 4, normal: 6, dificil: 7 },
@@ -47,13 +47,13 @@ const lanzar = {
   dibujo({ Y }) {
     let s = this.hechas.map(([x, y]) => `<rect class="piedra" x="${x}" y="${Y(y)}" width="1" height="1"/>`).join("");
     s += `<circle class="piedra" cx="${1.5 - (this.pull?.dx ? -this.pull.dx * .3 : 0)}" cy="${hoy().filas + .9 + Math.min(.4, (this.pull?.dy || 0) * .2)}" r=".4"/>`;
-    if (this.pull) this.arco().forEach(q => { s += `<circle class="mira" cx="${q.x + .5}" cy="${Y(q.y) + .5 - q.alto * .6}" r=".09"/>`; });
+    if (this.pull) this.arco().forEach((q, i) => { s += `<circle class="mira" cx="${q.x + .5}" cy="${Y(q.y) + .5 - q.alto * .6}" r="${i === 11 ? .2 : .09}"/>`; });
     return s;
   },
-  // los puntos del arco que se dejan ver
+  // los puntos del arco, por donde vuela la roca: el último queda en el agua, donde cae
   arco() {
-    const d = this.destino(), ve = { facil: 1, normal: .55, dificil: .45 }[dificultadActual()];
-    return Array.from({ length: 12 }, (_, i) => { const f = (i + 1) / 12 * ve; return { x: 1 + (d.x - 1) * f, y: -1 + (d.y + 1) * f, alto: Math.sin(f * Math.PI) * 1.7 }; });
+    const d = this.destino();
+    return Array.from({ length: 12 }, (_, i) => { const f = (i + 1) / 12; return { x: 1 + (d.x - 1) * f, y: -1 + (d.y + 1) * f, alto: Math.sin(f * Math.PI) * 1.7, base: .5 * (1 - f) }; });
   },
   // una casilla de dedo es el ancho del tablero en pantalla dividido tres, o menos si
   // desde donde se apoyó el dedo no alcanza la pantalla para llegar al hueco más lejano

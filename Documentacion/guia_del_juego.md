@@ -2,7 +2,7 @@
 
 Cómo funciona Mundo de Mitos hoy: qué desbloquea qué, cuándo hay premio, qué pasa al fallar y qué cambia con la dificultad.
 
-Al día con la versión **3.40.3** (23/12/2026). Describe lo que está publicado. Lo que está en borrador figura aparte, al final.
+Al día con la versión **3.40.4** (23/12/2026). Describe lo que está publicado. Lo que está en borrador figura aparte, al final.
 
 ## 1. El juego en un minuto
 
@@ -175,7 +175,7 @@ El héroe de regalo se abre en el Oráculo **sin adivinar**, es al azar entre lo
 | | Fácil | Normal | Difícil |
 |---|---|---|---|
 | Día 1: piedras ya puestas | 1 | 0 | 0, y sobra una piedra |
-| Día 2: huecos para tirar rocas | 4, se ve todo el arco | 6, se ve la mitad | 7, se ve menos y hay viento |
+| Día 2: huecos para tirar rocas | 4, el arco marca dónde cae | 6, el arco marca dónde cae | 7, el arco marca dónde cae, pero hay viento que la corre |
 | Día 3: varas | 5 para elegir, cualquier cantidad | 7, hay que usar 4 | 8, usar 4, sin decir cuánto falta |
 | Día 4: huecos del recorrido de la ardilla | 11 | 16 | 22 |
 | Día 5: piedras ya puestas | 3 | 2 | 1, y sobra una piedra |
