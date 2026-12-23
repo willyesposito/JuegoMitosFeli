@@ -1096,9 +1096,15 @@
     "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
     "cita": "straightway made fruit to spring up from the rich lands, so that the whole wide earth was laden with leaves and flowers.",
     "respalda": "vuelve a dar frutos"
+   },
+   {
+    "obra": "Himnos homéricos, A Deméter (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "for nine days queenly Deo wandered over the earth with flaming torches in her hands",
+    "respalda": "los nueve días con antorchas buscando a su hija (pista 1)"
    }
   ],
-  "huella": "8a5e742a6e57539e"
+  "huella": "ddffa7e1cd941297"
  },
  "cap:demeter|base": {
   "estado": "verificado",
@@ -3129,9 +3135,15 @@
     "url": "https://www.gutenberg.org/cache/epub/46063/pg46063.txt",
     "cita": "Bacchus (Dionysus). The Lesser Divinities of Earth. CHAPTER IV. THE GODS OF THE UNDERWORLD 47 The Un",
     "respalda": "dios del vino"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "Seated in a chariot drawn by panthers, and accompanied by thousands of enthusiastic followers, Dionysus made a triumphal",
+    "respalda": "el carro de panteras y el viaje por Siria, Egipto, Arabia e India (pista 1)"
    }
   ],
-  "huella": "c4fac917f8fc7e99"
+  "huella": "3010dbb2767da6d6"
  },
  "cap:dioniso|base": {
   "estado": "verificado",

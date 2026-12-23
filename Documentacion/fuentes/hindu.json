@@ -696,10 +696,16 @@
     "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
     "cita": "kept Vasudeva and Devaki in secret confinement",
     "respalda": "el rey que lo perseguía; Devaki es la madre de nacimiento"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "garlands of forest flowers and musical instruments of reeds and leaves",
+    "respalda": "guirnaldas de flores e instrumentos de caña (pista 1)"
    }
   ],
   "sin_confirmar": [],
-  "huella": "428b36a8d0140f75"
+  "huella": "f0146ea3c2351152"
  },
  "cap:krishna|noche_nacimiento": {
   "estado": "verificado",
@@ -1487,10 +1493,16 @@
     "url": "https://www.wisdomlib.org/definition/hanuman",
     "cita": "brandishing his favourite weapon the club or Gadā.",
     "respalda": "la maza"
+   },
+   {
+    "obra": "D. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "so that the Vanar forces might be enabled to pass over to Lanka, but these proved to be unavailing",
+    "respalda": "el ejército de los vanara no lograba cruzar el mar (pista 1)"
    }
   ],
   "sin_confirmar": [],
-  "huella": "bb31513a41347225"
+  "huella": "3283457b8535005b"
  },
  "cap:hanuman|salto_al_sol": {
   "estado": "verificado",
