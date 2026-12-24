@@ -2,7 +2,7 @@
 
 Cómo funciona Mundo de Mitos hoy: qué desbloquea qué, cuándo hay premio, qué pasa al fallar y qué cambia con la dificultad.
 
-Al día con la versión **3.42.1** (23/12/2026). Describe lo que está publicado. Lo que está en borrador figura aparte, al final.
+Al día con la versión **3.43.0** (24/12/2026). Describe lo que está publicado. Lo que está en borrador figura aparte, al final.
 
 ## 1. El juego en un minuto
 
@@ -33,7 +33,8 @@ Cambia cuánto exige cada juego, no a qué se puede acceder.
 |---|---|---|---|
 | Oráculo (adivinar) | Siempre el modo fácil | Se elige en cada carta | Siempre el modo difícil |
 | Textos de los capítulos | Comunes | Comunes | Más largos y densos |
-| Preguntas de lectura, arcoíris y galería | No | No | Sí |
+| Preguntas de lectura y arcoíris | No | Sí, sobre el texto común | Sí, sobre el texto largo |
+| Galería "Cómo lo imaginaron otros" | Con la historia completa | Con la historia completa | Con la historia completa y leída |
 | El Cielo de los Mitos | Pista a los 3 errores seguidos | Igual que Fácil | 5 estrellas falsas más; pista a los 5 |
 | Ordená el Mito | Marca las escenas bien puestas | Igual que Fácil | No marca: se confirma el orden y dice cuántas están bien |
 | El Mapa del Héroe | Resalta la próxima parada | Igual que Fácil | Da nombre y ubicación; marca recién a los 3 errores |
@@ -113,8 +114,9 @@ Cada capítulo se enciende de una manera fija, y la carta dice cuál:
 Los premios que se ven en la carta:
 
 1. **Historia completa:** con todos sus capítulos encendidos, la carta lleva el sello. Las de plata y oro además **cambian de marco** (las doradas, dentro del mundo de su personaje), con una animación que aparece en el momento, en el mismo juego que encendió el último capítulo (si el equipo no tiene 3D, en la Colección). Hasta entonces se ven con marco de bronce. El metal ganado no se pierde: si más adelante la carta suma capítulos, sigue de plata u oro y dice "Hay historia nueva". Las de bronce no cambian de marco: tienen un cierre corto. Desde ahí, al abrir en la Colección cualquier carta con todos sus capítulos, **queda viva**: atrás se ve un lugar de su personaje en movimiento (en equipos muy lentos se ve la vitrina de siempre). Al darla vuelta también aparece ese lugar detrás de sus atributos; sin completar, el dorso es violeta liso.
-2. **Leída** (solo Difícil): cada capítulo tiene una pregunta sobre su texto. Con todos los encendidos contestados bien, la carta lleva un libro y abre "Cómo lo imaginaron otros" si tiene obras cargadas (hoy, 14 personajes).
-3. **Arcoíris** (solo Difícil): historia completa **y** leída.
+2. **Leída** (Normal y Difícil): cada capítulo tiene una pregunta sobre su texto. Con todos los encendidos contestados bien, la carta lleva un libro.
+3. **Arcoíris** (Normal y Difícil): historia completa **y** leída.
+4. **Cómo lo imaginaron otros** (en las tres dificultades): con la historia completa, la carta muestra obras reales de otros artistas, si tiene cargadas (hoy, 14 personajes). En Difícil hay que tenerla además leída.
 
 Errar una pregunta de lectura no muestra la respuesta: vuelve la próxima vez que se abre la historia.
 
