@@ -324,13 +324,15 @@ function iconoCapituloVelado(capitulo, destino) {
 
 /* Un capítulo velado con destino conocido es un botón que lleva al módulo que lo
    enciende. Los encendidos son <details>. */
-/* ---------- Preguntas de lectura (solo partida difícil) ----------
+/* ---------- Preguntas de lectura (partidas normal y difícil) ----------
    Cada capítulo encendido tiene una pregunta sobre lo que dice su texto
    (preguntas_lectura.json; solo se usan las publicadas). Acertar lo marca
    como leído; una carta queda "leída" cuando todos sus capítulos ganados que
    tienen pregunta están leídos. Errar no castiga: la pregunta se cierra sin
    decir cuál era la correcta y vuelve a ofrecerse la próxima vez que se abra
-   la historia, para que haya que releer en vez de probar opciones. */
+   la historia, para que haya que releer en vez de probar opciones.
+   En normal se lee el texto corto: si la pregunta pide algo que solo está en el
+   texto denso, trae una versión propia en `corto`. */
 
 let preguntasLectura = {}; // "personaje|capitulo" → pregunta publicada
 let falladasEnEstaApertura = new Set();
@@ -340,12 +342,13 @@ async function cargarPreguntasLectura() {
     const todas = await (await fetch("data/preguntas_lectura.json")).json();
     preguntasLectura = {};
     todas.filter(q => q.estado === "publicado")
-      .forEach(q => { preguntasLectura[q.personaje + "|" + q.capitulo] = q; });
+      .forEach(q => { preguntasLectura[q.personaje + "|" + q.capitulo] = dificultadActual() === "dificil" ? q : { ...q, ...q.corto }; });
   } catch (e) { preguntasLectura = {}; }
 }
 
 /* ---------- Galería "Cómo lo imaginaron otros" ----------
-   Obras de otros artistas (dominio público) que se ven desde una carta leída.
+   Obras de otros artistas (dominio público) que se ven con la historia completa
+   y, en partida difícil, además con la carta leída (decisión de Willy, 2026-12-24).
    Vive en galeria_obras.json; solo se usan las publicadas. Cada obra lleva su
    crédito (artista, año, obra de origen y fuente). */
 let obrasGaleria = {}; // personaje → [obra]
@@ -360,7 +363,8 @@ async function cargarGaleriaObras() {
 }
 
 function obrasDe(p) {
-  return cartaLeida(p) ? (obrasGaleria[p.id] || []) : [];
+  const abierta = historiaCompleta(p) && (dificultadActual() !== "dificil" || cartaLeida(p));
+  return abierta ? (obrasGaleria[p.id] || []) : [];
 }
 
 function abrirGaleriaObras(p) {
@@ -392,7 +396,7 @@ function abrirGaleriaObras(p) {
 }
 
 function lecturaActiva() {
-  return dificultadActual() === "dificil";
+  return dificultadActual() !== "facil";
 }
 
 function estadoLectura() {
@@ -424,8 +428,7 @@ function cartaLeida(p) {
 }
 
 /* El arcoíris es el último escalón de la carta: pide la historia completa Y
-   leída. Leer lo ganado hasta el momento deja la marca de leída y abre la galería de
-   obras, pero el arcoíris recién llega cuando no queda ningún capítulo por
+   leída. Leer lo ganado hasta el momento deja la marca de leída, pero el arcoíris recién llega cuando no queda ningún capítulo por
    descubrir ni por leer (decisión de Willy, 2026-12-21). */
 function cartaArcoiris(p) {
   return historiaCompleta(p) && cartaLeida(p);
