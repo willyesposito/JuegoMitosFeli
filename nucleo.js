@@ -242,6 +242,7 @@ function normalizarPerfil(p) {
   // próxima guardarEstado() los borra: el progreso de esos módulos desaparece
   // en el siguiente reload. Mismo criterio que cielo/sets arriba.
   if (p.mapa && Array.isArray(p.mapa.completados)) base.mapa = p.mapa;
+  if (p.arbol && Array.isArray(p.arbol.vistos)) base.arbol = p.arbol;
   if (p.ordena && Array.isArray(p.ordena.completados)) base.ordena = p.ordena;
   if (p.espejo && Array.isArray(p.espejo.completados)) base.espejo = p.espejo;
   if (p.reliquias && Array.isArray(p.reliquias.completados)) base.reliquias = p.reliquias;

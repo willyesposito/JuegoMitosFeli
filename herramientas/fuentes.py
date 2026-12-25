@@ -67,6 +67,12 @@ def unidades():
         u[f"{pref}:cierre"] = j.get("cierre") or j.get("final")
     for x in leer("lira.json")["partes"]:
         u[f"lira:{x['id']}"] = x
+    # el árbol: cada parentesco, con el nombre de los que no tienen carta
+    for a in leer("arbol.json"):
+        for x in a["uniones"]:
+            quienes = {i: {k: v for k, v in a["personas"][i].items() if k in ("nombre", "que")}
+                       for i in x["padres"] + x["hijos"]}
+            u[f"arbol:{a['mitologia']}:{x['id']}"] = {**x, "quienes": quienes}
     for k, v in leer("datos_ola1.json")["superPorques"].items():
         u[f"superporque:{k}"] = v
     for x in leer("musica.json"):

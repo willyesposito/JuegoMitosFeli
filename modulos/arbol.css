@@ -1,0 +1,75 @@
+/* El Árbol de los Dioses. Lo común está en tema.css */
+.arbol-pantalla { max-width: none; }
+.arbol-area { position: relative; flex: 1; min-height: 0; overflow: hidden; touch-action: none; cursor: grab; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
+.arbol-area:active { cursor: grabbing; }
+#arbol-ramas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.arbol-mundo { position: absolute; left: 0; top: 0; width: 0; height: 0; transform-origin: 0 0; }
+
+.arbol-nodo { position: absolute; width: 0; height: 0; color: var(--marfil); transition: opacity .25s; }
+.arbol-medalla { position: absolute; left: -46px; top: -46px; width: 92px; height: 92px; display: grid; place-items: center; border-radius: 50%; border: 4px solid transparent; background: linear-gradient(180deg, var(--noche-2), var(--noche-0)) padding-box, var(--metal-canto) border-box; box-shadow: 0 6px 16px rgba(4, 2, 14, .7), inset 0 0 0 2px rgba(11, 7, 32, .6); transition: scale .18s, box-shadow .2s; }
+.arbol-medalla img { position: absolute; inset: 0; width: 100%; height: 100%; border-radius: 50%; object-fit: cover; object-position: 50% 8%; -webkit-user-drag: none; pointer-events: none; }
+.arbol-nodo.dorado .arbol-medalla { left: -56px; top: -56px; width: 112px; height: 112px; border-width: 6px; }
+.arbol-nodo.plateado .arbol-medalla { background: linear-gradient(180deg, var(--noche-2), var(--noche-0)) padding-box, linear-gradient(145deg, #fff, #8d97b4 32%, #eef2fb 52%, #656e8d 74%, #dbe2f2) border-box; }
+.arbol-nodo.normal .arbol-medalla { background: linear-gradient(180deg, var(--noche-2), var(--noche-0)) padding-box, linear-gradient(145deg, #ffc99a, #8a4a22 32%, #e79a62 52%, #6b3515 74%, #d98c55) border-box; }
+/* el nombre va sobre una cintita oscura: abajo pasan ramas */
+.arbol-nodo b { position: absolute; top: 42px; left: 0; translate: -50% 0; width: max-content; max-width: 196px; padding: 4px 12px 5px; border-radius: 9px; corner-shape: scoop; background: rgba(var(--tinte), .92); border: 1px solid rgba(255, 216, 103, .42); font: 800 1.125rem/1.1 var(--inscripcion); color: var(--oro-claro); text-align: center; }
+.arbol-nodo b.largo { font-size: 1rem; }
+.arbol-nodo.dorado b { top: 52px; }
+/* parientes sin carta: un brote chico */
+.arbol-nodo.brote .arbol-medalla { left: -27px; top: -27px; width: 54px; height: 54px; border-width: 2.5px; color: var(--laurel); background: radial-gradient(circle at 50% 30%, #2c5140, #10231f) padding-box, linear-gradient(145deg, #d9f2b4, #5b8a4a 50%, #b9dc8a) border-box; }
+.arbol-nodo.brote .icono-ui { width: 28px; height: 28px; }
+.arbol-nodo.brote b { top: 25px; font: 800 1.0625rem/1.1 var(--voz); color: #e3f5d2; border-color: rgba(143, 224, 168, .4); }
+/* por descubrir: gris y sin nombre */
+.arbol-nodo.dormido .arbol-medalla { left: -34px; top: -34px; width: 68px; height: 68px; border: 2px dashed rgba(170, 160, 210, .55); background: rgba(24, 17, 54, .92); color: #a9a0cf; font: 800 1.7rem/1 var(--inscripcion); box-shadow: none; }
+.arbol-nodo.ajeno { opacity: .34; }
+.arbol-nodo.elegido { z-index: 3; }
+.arbol-nodo.elegido .arbol-medalla { scale: 1.12; box-shadow: 0 0 0 4px rgba(255, 236, 179, .9), 0 0 34px 8px rgba(255, 200, 90, .6); }
+.arbol-nodo:active .arbol-medalla { scale: .95; }
+.arbol-nodo:focus-visible { outline: 0; }
+.arbol-nodo:focus-visible .arbol-medalla { outline: 4px solid var(--oro-claro); outline-offset: 4px; }
+.por-nacer { opacity: 0; }
+.nace { animation: arbol-nace .6s cubic-bezier(.2, 1.5, .4, 1) both; }
+@keyframes arbol-nace { from { opacity: 0; transform: scale(.2); } }
+.arbol-sueltos { position: absolute; translate: -50% 0; width: max-content; font: 500 1.25rem/1.2 var(--voz); color: var(--marfil-suave); text-shadow: 0 1px 3px var(--noche-0); pointer-events: none; }
+
+/* de lejos, el nombre crece para seguir leyéndose; de muy lejos quedan las caras */
+.medio .arbol-nodo b { scale: min(1.45, calc(.62 / var(--k))); transform-origin: 50% 0; }
+.lejos .arbol-nodo b, .lejos .arbol-sueltos { display: none; }
+.lejos .arbol-nodo.carta .arbol-medalla { scale: 1.12; }
+
+.arbol-lupa { position: absolute; right: calc(12px + env(safe-area-inset-right)); bottom: 8px; z-index: 4; display: grid; gap: 10px; cursor: auto; }
+.arbol-lupa .moneda--letra { font: 800 1.7rem/1 var(--voz); }
+.con-hoja .arbol-lupa { visibility: hidden; }
+
+.arbol-hoja { max-height: 58%; }
+.arbol-hoja.quieta { animation: none; }
+.arbol-hoja .hoja-cabeza { padding-inline: 64px; }
+.arbol-hoja .hoja-cabeza .greca { margin-block: 8px 2px; }
+.arbol-hoja .hoja-pie { padding-top: 8px; }
+.arbol-cerrar { position: absolute; right: 12px; top: 12px; }
+.arbol-bloque { max-width: 40em; margin: 0 auto; padding: 14px 0 16px; }
+.arbol-bloque + .arbol-bloque { border-top: 1px solid rgba(255, 216, 103, .26); }
+.arbol-bloque h3 { margin-bottom: 7px; font: 800 1.0625rem/1.2 var(--voz); color: var(--oro); }
+.arbol-fila { display: flex; flex-wrap: wrap; gap: 9px; margin-bottom: 13px; }
+.arbol-ficha { min-height: 48px; }
+.arbol-ficha.dormido { padding-right: 6px; border-style: dashed; color: #a9a0cf; }
+.arbol-ficha.dormido .ficha-dibujo { color: #a9a0cf; font: 800 1.2rem/1 var(--inscripcion); }
+.arbol-ficha .ficha-dibujo .icono-ui { width: 24px; height: 24px; color: var(--laurel); }
+.arbol-bloque .porque { margin-top: 12px; }
+.arbol-fuente, .arbol-falta { margin-top: 9px; font: 500 1rem/1.3 var(--voz); color: var(--marfil-suave); }
+.arbol-centro { text-align: center; }
+
+/* acostado: el árbol de un lado y el relato del otro */
+@media (orientation: landscape) {
+  .arbol-hoja { left: auto; top: calc(66px + env(safe-area-inset-top)); width: min(46%, 34rem); max-height: none; margin: 0; border: 0; border-left: 2px solid var(--oro); border-radius: 26px 0 0 0; padding-right: env(safe-area-inset-right); animation-name: arbol-entra; }
+  .con-hoja .arbol-pantalla .guia { visibility: hidden; }
+  @keyframes arbol-entra { from { transform: translateX(102%); } }
+}
+@media (max-height: 480px) and (orientation: landscape) {
+  .arbol-hoja { top: 0; z-index: 12; }
+  .con-hoja .arbol-pantalla .barra { width: 54%; }
+  .con-hoja .barra-lado { display: none; }
+  .arbol-lupa { grid-auto-flow: column; }
+  .arbol-pantalla .guia { display: none; }
+  .arbol-pantalla .catalogo { padding-bottom: calc(6px + env(safe-area-inset-bottom)); }
+}

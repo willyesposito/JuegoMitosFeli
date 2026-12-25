@@ -1,7 +1,7 @@
 /* Service worker: deja el juego disponible offline una vez cargado.
    Al cambiar cualquier archivo, subir la versión para que se actualice la caché. */
 
-const VERSION = "feli-mitos-v3.44.0";
+const VERSION = "feli-mitos-v3.45.0";
 const ARCHIVOS = [
   "./",
   "index.html",
@@ -122,7 +122,12 @@ const ARCHIVOS = [
   "modulos/lira-canciones.js",
   "modulos/carta3d/lira.js",
   "data/lira.json",
-  "data/musica.json"
+  "data/musica.json",
+  "arbol.html",
+  "modulos/arbol.css",
+  "modulos/arbol.js",
+  "modulos/carta3d/arbol.js",
+  "data/arbol.json"
 ];
 
 // Ilustraciones de personaje. Van una por una y no por carpeta: el service
@@ -529,6 +534,7 @@ const IMAGENES = [
   "imagenes/carta3d/comun/marco-hindu.webp",
   "imagenes/carta3d/comun/marco-azteca.webp",
   "imagenes/pantallas/dorso.webp",
+  "imagenes/pantallas/arbol.webp",
   "imagenes/pantallas/cielo.webp",
   "imagenes/pantallas/coleccion.webp",
   "imagenes/pantallas/espejo.webp",
