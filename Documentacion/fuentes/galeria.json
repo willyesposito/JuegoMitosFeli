@@ -1,0 +1,1600 @@
+{
+ "galeria:heracles-1": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Wikimedia Commons, ficha de «Herakles lion Louvre F33.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1296717923%7C1134351446%7C1304290053%7C1054178565%7C1187009351%7C1143631318%7C792048606%7C1320907760%7C1065268422%7C1305170977%7C1151467778%7C1137051784%7C1183419140%7C1260531859%7C1254606590%7C1296694094%7C1237038017%7C1267878979%7C1299078035%7C1295737790%7C1125607739%7C1267172024%7C1296717529%7C1059459493%7C1181639846",
+    "cita": "Group of London B 174}}\\n{{fr|Groupe de Londres",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Herakles lion Louvre F33.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1296717923%7C1134351446%7C1304290053%7C1054178565%7C1187009351%7C1143631318%7C792048606%7C1320907760%7C1065268422%7C1305170977%7C1151467778%7C1137051784%7C1183419140%7C1260531859%7C1254606590%7C1296694094%7C1237038017%7C1267878979%7C1299078035%7C1295737790%7C1125607739%7C1267172024%7C1296717529%7C1059459493%7C1181639846",
+    "cita": "Heracles and the Nemean Lion. Side B from an black-figure Attic amphora, ca. 540 BC.",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Herakles lion Louvre F33.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1296717923%7C1134351446%7C1304290053%7C1054178565%7C1187009351%7C1143631318%7C792048606%7C1320907760%7C1065268422%7C1305170977%7C1151467778%7C1137051784%7C1183419140%7C1260531859%7C1254606590%7C1296694094%7C1237038017%7C1267878979%7C1299078035%7C1295737790%7C1125607739%7C1267172024%7C1296717529%7C1059459493%7C1181639846",
+    "cita": "gallery          = {{:Museum:Louvre}}",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "0704315f8d42fd7c"
+ },
+ "galeria:odiseo-1": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Wikimedia Commons, ficha de «Odysseus Sirens BM E440.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1296717923%7C1134351446%7C1304290053%7C1054178565%7C1187009351%7C1143631318%7C792048606%7C1320907760%7C1065268422%7C1305170977%7C1151467778%7C1137051784%7C1183419140%7C1260531859%7C1254606590%7C1296694094%7C1237038017%7C1267878979%7C1299078035%7C1295737790%7C1125607739%7C1267172024%7C1296717529%7C1059459493%7C1181639846",
+    "cita": "Siren Painter (eponymous vase)",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Odysseus Sirens BM E440.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1296717923%7C1134351446%7C1304290053%7C1054178565%7C1187009351%7C1143631318%7C792048606%7C1320907760%7C1065268422%7C1305170977%7C1151467778%7C1137051784%7C1183419140%7C1260531859%7C1254606590%7C1296694094%7C1237038017%7C1267878979%7C1299078035%7C1295737790%7C1125607739%7C1267172024%7C1296717529%7C1059459493%7C1181639846",
+    "cita": "Odysseus and the Sirens. Attic red-figured stamnos, ca. 480-470 BC.",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Odysseus Sirens BM E440.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1296717923%7C1134351446%7C1304290053%7C1054178565%7C1187009351%7C1143631318%7C792048606%7C1320907760%7C1065268422%7C1305170977%7C1151467778%7C1137051784%7C1183419140%7C1260531859%7C1254606590%7C1296694094%7C1237038017%7C1267878979%7C1299078035%7C1295737790%7C1125607739%7C1267172024%7C1296717529%7C1059459493%7C1181639846",
+    "cita": "gallery          = {{:Museum:British Museum}}",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "b0eaea1d9a8cc9ef"
+ },
+ "galeria:odiseo-2": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Wikimedia Commons, ficha de «John William Waterhouse - Ulysses and the Sirens (1891).jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1296717923%7C1134351446%7C1304290053%7C1054178565%7C1187009351%7C1143631318%7C792048606%7C1320907760%7C1065268422%7C1305170977%7C1151467778%7C1137051784%7C1183419140%7C1260531859%7C1254606590%7C1296694094%7C1237038017%7C1267878979%7C1299078035%7C1295737790%7C1125607739%7C1267172024%7C1296717529%7C1059459493%7C1181639846",
+    "cita": "John William Waterhouse - Ulysses and the Sirens (1891)",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «John William Waterhouse - Ulysses and the Sirens (1891).jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1296717923%7C1134351446%7C1304290053%7C1054178565%7C1187009351%7C1143631318%7C792048606%7C1320907760%7C1065268422%7C1305170977%7C1151467778%7C1137051784%7C1183419140%7C1260531859%7C1254606590%7C1296694094%7C1237038017%7C1267878979%7C1299078035%7C1295737790%7C1125607739%7C1267172024%7C1296717529%7C1059459493%7C1181639846",
+    "cita": "Technique = {{Oil on canvas}}\\n",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "d1cd42580d865a2c"
+ },
+ "galeria:penelope-1": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Wikimedia Commons, ficha de «Angelica Kaufmann - Penelope at her Loom.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1296717923%7C1134351446%7C1304290053%7C1054178565%7C1187009351%7C1143631318%7C792048606%7C1320907760%7C1065268422%7C1305170977%7C1151467778%7C1137051784%7C1183419140%7C1260531859%7C1254606590%7C1296694094%7C1237038017%7C1267878979%7C1299078035%7C1295737790%7C1125607739%7C1267172024%7C1296717529%7C1059459493%7C1181639846",
+    "cita": "Angelica Kaufmann - Penelope at her Loom",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Angelica Kaufmann - Penelope at her Loom.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1296717923%7C1134351446%7C1304290053%7C1054178565%7C1187009351%7C1143631318%7C792048606%7C1320907760%7C1065268422%7C1305170977%7C1151467778%7C1137051784%7C1183419140%7C1260531859%7C1254606590%7C1296694094%7C1237038017%7C1267878979%7C1299078035%7C1295737790%7C1125607739%7C1267172024%7C1296717529%7C1059459493%7C1181639846",
+    "cita": "artist = {{creator:Angelica Kauffman}}",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Angelica Kaufmann - Penelope at her Loom.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1296717923%7C1134351446%7C1304290053%7C1054178565%7C1187009351%7C1143631318%7C792048606%7C1320907760%7C1065268422%7C1305170977%7C1151467778%7C1137051784%7C1183419140%7C1260531859%7C1254606590%7C1296694094%7C1237038017%7C1267878979%7C1299078035%7C1295737790%7C1125607739%7C1267172024%7C1296717529%7C1059459493%7C1181639846",
+    "cita": "date=1764\\n|description={{en|1=",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Angelica Kaufmann - Penelope at her Loom.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1296717923%7C1134351446%7C1304290053%7C1054178565%7C1187009351%7C1143631318%7C792048606%7C1320907760%7C1065268422%7C1305170977%7C1151467778%7C1137051784%7C1183419140%7C1260531859%7C1254606590%7C1296694094%7C1237038017%7C1267878979%7C1299078035%7C1295737790%7C1125607739%7C1267172024%7C1296717529%7C1059459493%7C1181639846",
+    "cita": "The woman depicted in the painting is Penelope, wife of Odysseus.",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "abeb3cbc150f7fa7"
+ },
+ "galeria:atenea-1": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Wikimedia Commons, ficha de «Athena owl Met 09.221.43.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1296717923%7C1134351446%7C1304290053%7C1054178565%7C1187009351%7C1143631318%7C792048606%7C1320907760%7C1065268422%7C1305170977%7C1151467778%7C1137051784%7C1183419140%7C1260531859%7C1254606590%7C1296694094%7C1237038017%7C1267878979%7C1299078035%7C1295737790%7C1125607739%7C1267172024%7C1296717529%7C1059459493%7C1181639846",
+    "cita": "Attributed to the Brygos Painter",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Athena owl Met 09.221.43.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1296717923%7C1134351446%7C1304290053%7C1054178565%7C1187009351%7C1143631318%7C792048606%7C1320907760%7C1065268422%7C1305170977%7C1151467778%7C1137051784%7C1183419140%7C1260531859%7C1254606590%7C1296694094%7C1237038017%7C1267878979%7C1299078035%7C1295737790%7C1125607739%7C1267172024%7C1296717529%7C1059459493%7C1181639846",
+    "cita": "Athena holding a helmet and a spear, with an owl. Attic red-figure lekythos.",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Athena owl Met 09.221.43.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1296717923%7C1134351446%7C1304290053%7C1054178565%7C1187009351%7C1143631318%7C792048606%7C1320907760%7C1065268422%7C1305170977%7C1151467778%7C1137051784%7C1183419140%7C1260531859%7C1254606590%7C1296694094%7C1237038017%7C1267878979%7C1299078035%7C1295737790%7C1125607739%7C1267172024%7C1296717529%7C1059459493%7C1181639846",
+    "cita": "{{other date|ca|490|480|era=BC}}",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Athena owl Met 09.221.43.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1296717923%7C1134351446%7C1304290053%7C1054178565%7C1187009351%7C1143631318%7C792048606%7C1320907760%7C1065268422%7C1305170977%7C1151467778%7C1137051784%7C1183419140%7C1260531859%7C1254606590%7C1296694094%7C1237038017%7C1267878979%7C1299078035%7C1295737790%7C1125607739%7C1267172024%7C1296717529%7C1059459493%7C1181639846",
+    "cita": "gallery          = {{Institution:Metropolitan Museum of Art}}",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "a61519ea843397b8"
+ },
+ "galeria:perseo-1": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Wikimedia Commons, ficha de «The Arming of Perseus - Edward Burne-Jones, 1885.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1296717923%7C1134351446%7C1304290053%7C1054178565%7C1187009351%7C1143631318%7C792048606%7C1320907760%7C1065268422%7C1305170977%7C1151467778%7C1137051784%7C1183419140%7C1260531859%7C1254606590%7C1296694094%7C1237038017%7C1267878979%7C1299078035%7C1295737790%7C1125607739%7C1267172024%7C1296717529%7C1059459493%7C1181639846",
+    "cita": "The Arming of Perseus - Edward Burne-Jones, 1885",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «The Arming of Perseus - Edward Burne-Jones, 1885.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1296717923%7C1134351446%7C1304290053%7C1054178565%7C1187009351%7C1143631318%7C792048606%7C1320907760%7C1065268422%7C1305170977%7C1151467778%7C1137051784%7C1183419140%7C1260531859%7C1254606590%7C1296694094%7C1237038017%7C1267878979%7C1299078035%7C1295737790%7C1125607739%7C1267172024%7C1296717529%7C1059459493%7C1181639846",
+    "cita": "institution={{Institution:Southampton City Art Gallery}}",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «The Arming of Perseus - Edward Burne-Jones, 1885.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1296717923%7C1134351446%7C1304290053%7C1054178565%7C1187009351%7C1143631318%7C792048606%7C1320907760%7C1065268422%7C1305170977%7C1151467778%7C1137051784%7C1183419140%7C1260531859%7C1254606590%7C1296694094%7C1237038017%7C1267878979%7C1299078035%7C1295737790%7C1125607739%7C1267172024%7C1296717529%7C1059459493%7C1181639846",
+    "cita": "medium={{oil on canvas}}\\n|inst",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "3e813537718bb117"
+ },
+ "galeria:bastet-1": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Wikimedia Commons, ficha de «Ancient Egyptian bronze cat.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1296717923%7C1134351446%7C1304290053%7C1054178565%7C1187009351%7C1143631318%7C792048606%7C1320907760%7C1065268422%7C1305170977%7C1151467778%7C1137051784%7C1183419140%7C1260531859%7C1254606590%7C1296694094%7C1237038017%7C1267878979%7C1299078035%7C1295737790%7C1125607739%7C1267172024%7C1296717529%7C1059459493%7C1181639846",
+    "cita": "The so called 'Gayer Anderson' cat. A late period bronze cat in the form of the goddess Bastet.",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Ancient Egyptian bronze cat.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1296717923%7C1134351446%7C1304290053%7C1054178565%7C1187009351%7C1143631318%7C792048606%7C1320907760%7C1065268422%7C1305170977%7C1151467778%7C1137051784%7C1183419140%7C1260531859%7C1254606590%7C1296694094%7C1237038017%7C1267878979%7C1299078035%7C1295737790%7C1125607739%7C1267172024%7C1296717529%7C1059459493%7C1181639846",
+    "cita": "author      = Jon Bodsworth\\n|t",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Ancient Egyptian bronze cat.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1296717923%7C1134351446%7C1304290053%7C1054178565%7C1187009351%7C1143631318%7C792048606%7C1320907760%7C1065268422%7C1305170977%7C1151467778%7C1137051784%7C1183419140%7C1260531859%7C1254606590%7C1296694094%7C1237038017%7C1267878979%7C1299078035%7C1295737790%7C1125607739%7C1267172024%7C1296717529%7C1059459493%7C1181639846",
+    "cita": "gallery     = {{:Museum:British Museum}}",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Ancient Egyptian bronze cat.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1296717923%7C1134351446%7C1304290053%7C1054178565%7C1187009351%7C1143631318%7C792048606%7C1320907760%7C1065268422%7C1305170977%7C1151467778%7C1137051784%7C1183419140%7C1260531859%7C1254606590%7C1296694094%7C1237038017%7C1267878979%7C1299078035%7C1295737790%7C1125607739%7C1267172024%7C1296717529%7C1059459493%7C1181639846",
+    "cita": "{{Copyrighted free use}}\\n\\n[[Ca",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "579f9b2498286c92"
+ },
+ "galeria:shiva-1": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Wikimedia Commons, ficha de «Shiva as Lord of the Dance (Nataraja).jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1296717923%7C1134351446%7C1304290053%7C1054178565%7C1187009351%7C1143631318%7C792048606%7C1320907760%7C1065268422%7C1305170977%7C1151467778%7C1137051784%7C1183419140%7C1260531859%7C1254606590%7C1296694094%7C1237038017%7C1267878979%7C1299078035%7C1295737790%7C1125607739%7C1267172024%7C1296717529%7C1059459493%7C1181639846",
+    "cita": "Shiva as Lord of the Dance (Nataraja). Chola period, about 10th/11th century. Tamil Nadu, India. Bronze.",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Shiva as Lord of the Dance (Nataraja).jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1296717923%7C1134351446%7C1304290053%7C1054178565%7C1187009351%7C1143631318%7C792048606%7C1320907760%7C1065268422%7C1305170977%7C1151467778%7C1137051784%7C1183419140%7C1260531859%7C1254606590%7C1296694094%7C1237038017%7C1267878979%7C1299078035%7C1295737790%7C1125607739%7C1267172024%7C1296717529%7C1059459493%7C1181639846",
+    "cita": "{{Institution:Art Institute of Chicago}}",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "3c7f9695641894c3"
+ },
+ "galeria:zeus-1": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Wikimedia Commons, ficha de «Zeus Louvre G204.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1296717923%7C1134351446%7C1304290053%7C1054178565%7C1187009351%7C1143631318%7C792048606%7C1320907760%7C1065268422%7C1305170977%7C1151467778%7C1137051784%7C1183419140%7C1260531859%7C1254606590%7C1296694094%7C1237038017%7C1267878979%7C1299078035%7C1295737790%7C1125607739%7C1267172024%7C1296717529%7C1059459493%7C1181639846",
+    "cita": "artist           = {{Creator:Berlin Painter}}",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Zeus Louvre G204.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1296717923%7C1134351446%7C1304290053%7C1054178565%7C1187009351%7C1143631318%7C792048606%7C1320907760%7C1065268422%7C1305170977%7C1151467778%7C1137051784%7C1183419140%7C1260531859%7C1254606590%7C1296694094%7C1237038017%7C1267878979%7C1299078035%7C1295737790%7C1125607739%7C1267172024%7C1296717529%7C1059459493%7C1181639846",
+    "cita": "Zeus wielding the thunderbold in his right hand",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Zeus Louvre G204.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1296717923%7C1134351446%7C1304290053%7C1054178565%7C1187009351%7C1143631318%7C792048606%7C1320907760%7C1065268422%7C1305170977%7C1151467778%7C1137051784%7C1183419140%7C1260531859%7C1254606590%7C1296694094%7C1237038017%7C1267878979%7C1299078035%7C1295737790%7C1125607739%7C1267172024%7C1296717529%7C1059459493%7C1181639846",
+    "cita": "Detail of an Attic red-figure amphora.",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Zeus Louvre G204.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1296717923%7C1134351446%7C1304290053%7C1054178565%7C1187009351%7C1143631318%7C792048606%7C1320907760%7C1065268422%7C1305170977%7C1151467778%7C1137051784%7C1183419140%7C1260531859%7C1254606590%7C1296694094%7C1237038017%7C1267878979%7C1299078035%7C1295737790%7C1125607739%7C1267172024%7C1296717529%7C1059459493%7C1181639846",
+    "cita": "{{Other date|-|480|470|era=BC}}",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Zeus Louvre G204.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1296717923%7C1134351446%7C1304290053%7C1054178565%7C1187009351%7C1143631318%7C792048606%7C1320907760%7C1065268422%7C1305170977%7C1151467778%7C1137051784%7C1183419140%7C1260531859%7C1254606590%7C1296694094%7C1237038017%7C1267878979%7C1299078035%7C1295737790%7C1125607739%7C1267172024%7C1296717529%7C1059459493%7C1181639846",
+    "cita": "gallery          = {{Institution:Louvre}}",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "2d9d94f7bd9f3ca0"
+ },
+ "galeria:zeus-2": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Wikimedia Commons, ficha de «Zeus Naucratis Painter Louvre E668.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1296717923%7C1134351446%7C1304290053%7C1054178565%7C1187009351%7C1143631318%7C792048606%7C1320907760%7C1065268422%7C1305170977%7C1151467778%7C1137051784%7C1183419140%7C1260531859%7C1254606590%7C1296694094%7C1237038017%7C1267878979%7C1299078035%7C1295737790%7C1125607739%7C1267172024%7C1296717529%7C1059459493%7C1181639846",
+    "cita": "Naucratis Painter}}\\n{{fr|Peintre",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Zeus Naucratis Painter Louvre E668.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1296717923%7C1134351446%7C1304290053%7C1054178565%7C1187009351%7C1143631318%7C792048606%7C1320907760%7C1065268422%7C1305170977%7C1151467778%7C1137051784%7C1183419140%7C1260531859%7C1254606590%7C1296694094%7C1237038017%7C1267878979%7C1299078035%7C1295737790%7C1125607739%7C1267172024%7C1296717529%7C1059459493%7C1181639846",
+    "cita": "Zeus with eagle. Tondo from a black-figured Laconian cup, ca. 560 BC.",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Zeus Naucratis Painter Louvre E668.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1296717923%7C1134351446%7C1304290053%7C1054178565%7C1187009351%7C1143631318%7C792048606%7C1320907760%7C1065268422%7C1305170977%7C1151467778%7C1137051784%7C1183419140%7C1260531859%7C1254606590%7C1296694094%7C1237038017%7C1267878979%7C1299078035%7C1295737790%7C1125607739%7C1267172024%7C1296717529%7C1059459493%7C1181639846",
+    "cita": "gallery          = {{:Museum:Louvre}}",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "09ad066daaac80d1"
+ },
+ "galeria:hera-1": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Wikimedia Commons, ficha de «Hera Staatliche Antikensammlungen 2685.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1296717923%7C1134351446%7C1304290053%7C1054178565%7C1187009351%7C1143631318%7C792048606%7C1320907760%7C1065268422%7C1305170977%7C1151467778%7C1137051784%7C1183419140%7C1260531859%7C1254606590%7C1296694094%7C1237038017%7C1267878979%7C1299078035%7C1295737790%7C1125607739%7C1267172024%7C1296717529%7C1059459493%7C1181639846",
+    "cita": "Sabouroff Painter}}\\n{{fr|Peintre",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Hera Staatliche Antikensammlungen 2685.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1296717923%7C1134351446%7C1304290053%7C1054178565%7C1187009351%7C1143631318%7C792048606%7C1320907760%7C1065268422%7C1305170977%7C1151467778%7C1137051784%7C1183419140%7C1260531859%7C1254606590%7C1296694094%7C1237038017%7C1267878979%7C1299078035%7C1295737790%7C1125607739%7C1267172024%7C1296717529%7C1059459493%7C1181639846",
+    "cita": "Hera (according to inscription). Tondo of an Attic white-ground kylix, ca. 470 BC.",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Hera Staatliche Antikensammlungen 2685.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1296717923%7C1134351446%7C1304290053%7C1054178565%7C1187009351%7C1143631318%7C792048606%7C1320907760%7C1065268422%7C1305170977%7C1151467778%7C1137051784%7C1183419140%7C1260531859%7C1254606590%7C1296694094%7C1237038017%7C1267878979%7C1299078035%7C1295737790%7C1125607739%7C1267172024%7C1296717529%7C1059459493%7C1181639846",
+    "cita": "gallery          = {{:Museum:Staatliche Antikensammlungen}}",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "0c4f8f8e82c780f7"
+ },
+ "galeria:poseidon-1": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Wikimedia Commons, ficha de «Poseidon Polybotes Cdm Paris 573.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1296717923%7C1134351446%7C1304290053%7C1054178565%7C1187009351%7C1143631318%7C792048606%7C1320907760%7C1065268422%7C1305170977%7C1151467778%7C1137051784%7C1183419140%7C1260531859%7C1254606590%7C1296694094%7C1237038017%7C1267878979%7C1299078035%7C1295737790%7C1125607739%7C1267172024%7C1296717529%7C1059459493%7C1181639846",
+    "cita": "Painter of the Paris Gigantomachy (eponymous vase)",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Poseidon Polybotes Cdm Paris 573.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1296717923%7C1134351446%7C1304290053%7C1054178565%7C1187009351%7C1143631318%7C792048606%7C1320907760%7C1065268422%7C1305170977%7C1151467778%7C1137051784%7C1183419140%7C1260531859%7C1254606590%7C1296694094%7C1237038017%7C1267878979%7C1299078035%7C1295737790%7C1125607739%7C1267172024%7C1296717529%7C1059459493%7C1181639846",
+    "cita": "Gigantomachy scene: Poseidon fighting Polybotes. Tondo of an Attic red-figure kylix, ca. 475-470 BC.",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Poseidon Polybotes Cdm Paris 573.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1296717923%7C1134351446%7C1304290053%7C1054178565%7C1187009351%7C1143631318%7C792048606%7C1320907760%7C1065268422%7C1305170977%7C1151467778%7C1137051784%7C1183419140%7C1260531859%7C1254606590%7C1296694094%7C1237038017%7C1267878979%7C1299078035%7C1295737790%7C1125607739%7C1267172024%7C1296717529%7C1059459493%7C1181639846",
+    "cita": "gallery          = {{:Museum:Cabinet des Médailles}}",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "27486a3d4af88d2c"
+ },
+ "galeria:hades-1": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Wikimedia Commons, ficha de «Persephone Hades BM Vase E82.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1296717923%7C1134351446%7C1304290053%7C1054178565%7C1187009351%7C1143631318%7C792048606%7C1320907760%7C1065268422%7C1305170977%7C1151467778%7C1137051784%7C1183419140%7C1260531859%7C1254606590%7C1296694094%7C1237038017%7C1267878979%7C1299078035%7C1295737790%7C1125607739%7C1267172024%7C1296717529%7C1059459493%7C1181639846",
+    "cita": "artist           = {{peintre Codrus}}\\n |title",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Persephone Hades BM Vase E82.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1296717923%7C1134351446%7C1304290053%7C1054178565%7C1187009351%7C1143631318%7C792048606%7C1320907760%7C1065268422%7C1305170977%7C1151467778%7C1137051784%7C1183419140%7C1260531859%7C1254606590%7C1296694094%7C1237038017%7C1267878979%7C1299078035%7C1295737790%7C1125607739%7C1267172024%7C1296717529%7C1059459493%7C1181639846",
+    "cita": "Persephone and Hades. Tondo of an Attic red-figured kylix, ca. 440-430 BC.",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Persephone Hades BM Vase E82.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1296717923%7C1134351446%7C1304290053%7C1054178565%7C1187009351%7C1143631318%7C792048606%7C1320907760%7C1065268422%7C1305170977%7C1151467778%7C1137051784%7C1183419140%7C1260531859%7C1254606590%7C1296694094%7C1237038017%7C1267878979%7C1299078035%7C1295737790%7C1125607739%7C1267172024%7C1296717529%7C1059459493%7C1181639846",
+    "cita": "gallery          = {{:Museum:British Museum}}",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "7bd112787caf726b"
+ },
+ "galeria:persefone-1": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Wikimedia Commons, ficha de «Frederic Leighton - The Return of Persephone (1891).jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1296717923%7C1134351446%7C1304290053%7C1054178565%7C1187009351%7C1143631318%7C792048606%7C1320907760%7C1065268422%7C1305170977%7C1151467778%7C1137051784%7C1183419140%7C1260531859%7C1254606590%7C1296694094%7C1237038017%7C1267878979%7C1299078035%7C1295737790%7C1125607739%7C1267172024%7C1296717529%7C1059459493%7C1181639846",
+    "cita": "Frederic Leighton - The Return of Persephone (1891)",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Frederic Leighton - The Return of Persephone (1891).jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1296717923%7C1134351446%7C1304290053%7C1054178565%7C1187009351%7C1143631318%7C792048606%7C1320907760%7C1065268422%7C1305170977%7C1151467778%7C1137051784%7C1183419140%7C1260531859%7C1254606590%7C1296694094%7C1237038017%7C1267878979%7C1299078035%7C1295737790%7C1125607739%7C1267172024%7C1296717529%7C1059459493%7C1181639846",
+    "cita": "Leighton depicts Hermes helping Persephone to return to her mother Demeter",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Frederic Leighton - The Return of Persephone (1891).jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1296717923%7C1134351446%7C1304290053%7C1054178565%7C1187009351%7C1143631318%7C792048606%7C1320907760%7C1065268422%7C1305170977%7C1151467778%7C1137051784%7C1183419140%7C1260531859%7C1254606590%7C1296694094%7C1237038017%7C1267878979%7C1299078035%7C1295737790%7C1125607739%7C1267172024%7C1296717529%7C1059459493%7C1181639846",
+    "cita": "Category:1891 oil on canvas paintings",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "b8a72994502fe1b1"
+ },
+ "galeria:afrodita-1": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Wikimedia Commons, ficha de «Aphrodite swan BM D2.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1296717923%7C1134351446%7C1304290053%7C1054178565%7C1187009351%7C1143631318%7C792048606%7C1320907760%7C1065268422%7C1305170977%7C1151467778%7C1137051784%7C1183419140%7C1260531859%7C1254606590%7C1296694094%7C1237038017%7C1267878979%7C1299078035%7C1295737790%7C1125607739%7C1267172024%7C1296717529%7C1059459493%7C1181639846",
+    "cita": "Pistoxenos Painter}}\\n{{fr|Peintre",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Aphrodite swan BM D2.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1296717923%7C1134351446%7C1304290053%7C1054178565%7C1187009351%7C1143631318%7C792048606%7C1320907760%7C1065268422%7C1305170977%7C1151467778%7C1137051784%7C1183419140%7C1260531859%7C1254606590%7C1296694094%7C1237038017%7C1267878979%7C1299078035%7C1295737790%7C1125607739%7C1267172024%7C1296717529%7C1059459493%7C1181639846",
+    "cita": "Aphrodite on a swan. Tondo from an Attic white-ground red-figured kylix.",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Aphrodite swan BM D2.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1296717923%7C1134351446%7C1304290053%7C1054178565%7C1187009351%7C1143631318%7C792048606%7C1320907760%7C1065268422%7C1305170977%7C1151467778%7C1137051784%7C1183419140%7C1260531859%7C1254606590%7C1296694094%7C1237038017%7C1267878979%7C1299078035%7C1295737790%7C1125607739%7C1267172024%7C1296717529%7C1059459493%7C1181639846",
+    "cita": "{{other date|ca|460||era=BC}}\\n",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Aphrodite swan BM D2.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1296717923%7C1134351446%7C1304290053%7C1054178565%7C1187009351%7C1143631318%7C792048606%7C1320907760%7C1065268422%7C1305170977%7C1151467778%7C1137051784%7C1183419140%7C1260531859%7C1254606590%7C1296694094%7C1237038017%7C1267878979%7C1299078035%7C1295737790%7C1125607739%7C1267172024%7C1296717529%7C1059459493%7C1181639846",
+    "cita": "gallery          = {{:Museum:British Museum}}",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "09eaaa9202d526c0"
+ },
+ "galeria:hefesto-1": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Wikimedia Commons, ficha de «Hephaistos Thetis at Kylix by the Foundry Painter Antikensammlung Berlin F2294.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1296717923%7C1134351446%7C1304290053%7C1054178565%7C1187009351%7C1143631318%7C792048606%7C1320907760%7C1065268422%7C1305170977%7C1151467778%7C1137051784%7C1183419140%7C1260531859%7C1254606590%7C1296694094%7C1237038017%7C1267878979%7C1299078035%7C1295737790%7C1125607739%7C1267172024%7C1296717529%7C1059459493%7C1181639846",
+    "cita": "Hephaistos Thetis at Kylix by the Foundry Painter Antikensammlung Berlin",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Hephaistos Thetis at Kylix by the Foundry Painter Antikensammlung Berlin F2294.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1296717923%7C1134351446%7C1304290053%7C1054178565%7C1187009351%7C1143631318%7C792048606%7C1320907760%7C1065268422%7C1305170977%7C1151467778%7C1137051784%7C1183419140%7C1260531859%7C1254606590%7C1296694094%7C1237038017%7C1267878979%7C1299078035%7C1295737790%7C1125607739%7C1267172024%7C1296717529%7C1059459493%7C1181639846",
+    "cita": "Hephaestus hands in the new Achilles' armor to Thetis",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Hephaistos Thetis at Kylix by the Foundry Painter Antikensammlung Berlin F2294.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1296717923%7C1134351446%7C1304290053%7C1054178565%7C1187009351%7C1143631318%7C792048606%7C1320907760%7C1065268422%7C1305170977%7C1151467778%7C1137051784%7C1183419140%7C1260531859%7C1254606590%7C1296694094%7C1237038017%7C1267878979%7C1299078035%7C1295737790%7C1125607739%7C1267172024%7C1296717529%7C1059459493%7C1181639846",
+    "cita": "Attic red-figure Kylix, 490–480 BC.",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "138adbb1ef27a0bf"
+ },
+ "galeria:dioniso-1": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Wikimedia Commons, ficha de «Exekias Dionysos Staatliche Antikensammlungen 2044.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1296717923%7C1134351446%7C1304290053%7C1054178565%7C1187009351%7C1143631318%7C792048606%7C1320907760%7C1065268422%7C1305170977%7C1151467778%7C1137051784%7C1183419140%7C1260531859%7C1254606590%7C1296694094%7C1237038017%7C1267878979%7C1299078035%7C1295737790%7C1125607739%7C1267172024%7C1296717529%7C1059459493%7C1181639846",
+    "cita": "artist           = {{Creator:Exekias}}\\n |title",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Exekias Dionysos Staatliche Antikensammlungen 2044.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1296717923%7C1134351446%7C1304290053%7C1054178565%7C1187009351%7C1143631318%7C792048606%7C1320907760%7C1065268422%7C1305170977%7C1151467778%7C1137051784%7C1183419140%7C1260531859%7C1254606590%7C1296694094%7C1237038017%7C1267878979%7C1299078035%7C1295737790%7C1125607739%7C1267172024%7C1296717529%7C1059459493%7C1181639846",
+    "cita": "Dionysos in a ship, sailing among dolphins. Attic black-figure kylix, ca. 530 BC.",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Exekias Dionysos Staatliche Antikensammlungen 2044.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1296717923%7C1134351446%7C1304290053%7C1054178565%7C1187009351%7C1143631318%7C792048606%7C1320907760%7C1065268422%7C1305170977%7C1151467778%7C1137051784%7C1183419140%7C1260531859%7C1254606590%7C1296694094%7C1237038017%7C1267878979%7C1299078035%7C1295737790%7C1125607739%7C1267172024%7C1296717529%7C1059459493%7C1181639846",
+    "cita": "gallery          = {{Institution:Staatliche Antikensammlungen}}",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "0f44ae4a1a33062e"
+ },
+ "galeria:nike-1": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Wikimedia Commons, ficha de «Nike of Samothrake Louvre Ma2369 n4.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1296717923%7C1134351446%7C1304290053%7C1054178565%7C1187009351%7C1143631318%7C792048606%7C1320907760%7C1065268422%7C1305170977%7C1151467778%7C1137051784%7C1183419140%7C1260531859%7C1254606590%7C1296694094%7C1237038017%7C1267878979%7C1299078035%7C1295737790%7C1125607739%7C1267172024%7C1296717529%7C1059459493%7C1181639846",
+    "cita": "Winged Nike of Samothrace. Parian marble, ca. 190 BC? Found in Samothrace in 1863.",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Nike of Samothrake Louvre Ma2369 n4.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1296717923%7C1134351446%7C1304290053%7C1054178565%7C1187009351%7C1143631318%7C792048606%7C1320907760%7C1065268422%7C1305170977%7C1151467778%7C1137051784%7C1183419140%7C1260531859%7C1254606590%7C1296694094%7C1237038017%7C1267878979%7C1299078035%7C1295737790%7C1125607739%7C1267172024%7C1296717529%7C1059459493%7C1181639846",
+    "cita": "gallery          = {{:Museum:Louvre}}",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "d1d511c4a38dff42"
+ },
+ "galeria:helios-1": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Wikimedia Commons, ficha de «Ilion---metopa.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1296717923%7C1134351446%7C1304290053%7C1054178565%7C1187009351%7C1143631318%7C792048606%7C1320907760%7C1065268422%7C1305170977%7C1151467778%7C1137051784%7C1183419140%7C1260531859%7C1254606590%7C1296694094%7C1237038017%7C1267878979%7C1299078035%7C1295737790%7C1125607739%7C1267172024%7C1296717529%7C1059459493%7C1181639846",
+    "cita": "Relief showing Helios, sun god in the Greco-Roman mythology.",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Ilion---metopa.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1296717923%7C1134351446%7C1304290053%7C1054178565%7C1187009351%7C1143631318%7C792048606%7C1320907760%7C1065268422%7C1305170977%7C1151467778%7C1137051784%7C1183419140%7C1260531859%7C1254606590%7C1296694094%7C1237038017%7C1267878979%7C1299078035%7C1295737790%7C1125607739%7C1267172024%7C1296717529%7C1059459493%7C1181639846",
+    "cita": "Between the first quarter of the 3rd century BC and 390 BC. Marble",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Ilion---metopa.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1296717923%7C1134351446%7C1304290053%7C1054178565%7C1187009351%7C1143631318%7C792048606%7C1320907760%7C1065268422%7C1305170977%7C1151467778%7C1137051784%7C1183419140%7C1260531859%7C1254606590%7C1296694094%7C1237038017%7C1267878979%7C1299078035%7C1295737790%7C1125607739%7C1267172024%7C1296717529%7C1059459493%7C1181639846",
+    "cita": "jetzt im Pergamon-Museum in Berlin",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "997feeea19bd404c"
+ },
+ "galeria:hector-1": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Wikimedia Commons, ficha de «Hector Astyanax MN Jatta.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1296717923%7C1134351446%7C1304290053%7C1054178565%7C1187009351%7C1143631318%7C792048606%7C1320907760%7C1065268422%7C1305170977%7C1151467778%7C1137051784%7C1183419140%7C1260531859%7C1254606590%7C1296694094%7C1237038017%7C1267878979%7C1299078035%7C1295737790%7C1125607739%7C1267172024%7C1296717529%7C1059459493%7C1181639846",
+    "cita": "Hector's last visit to his family before his duel with Achilles: Astyanax, on Andromache's knees, stretches to touch his father's helmet. Apulian red-figure column-crater, ca. 370–360 BC.",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Hector Astyanax MN Jatta.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1296717923%7C1134351446%7C1304290053%7C1054178565%7C1187009351%7C1143631318%7C792048606%7C1320907760%7C1065268422%7C1305170977%7C1151467778%7C1137051784%7C1183419140%7C1260531859%7C1254606590%7C1296694094%7C1237038017%7C1267878979%7C1299078035%7C1295737790%7C1125607739%7C1267172024%7C1296717529%7C1059459493%7C1181639846",
+    "cita": "Museo Nazionale of the Palazzo Jatta",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "27965f960c3755e7"
+ },
+ "galeria:orfeo-1": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Wikimedia Commons, ficha de «Orpheus Charming the Animals with His Music by Roelant Savery Mauritshuis 157.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1296717923%7C1134351446%7C1304290053%7C1054178565%7C1187009351%7C1143631318%7C792048606%7C1320907760%7C1065268422%7C1305170977%7C1151467778%7C1137051784%7C1183419140%7C1260531859%7C1254606590%7C1296694094%7C1237038017%7C1267878979%7C1299078035%7C1295737790%7C1125607739%7C1267172024%7C1296717529%7C1059459493%7C1181639846",
+    "cita": "Orpheus Charming the Animals with His Music by Roelant Savery Mauritshuis",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Orpheus Charming the Animals with His Music by Roelant Savery Mauritshuis 157.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1296717923%7C1134351446%7C1304290053%7C1054178565%7C1187009351%7C1143631318%7C792048606%7C1320907760%7C1065268422%7C1305170977%7C1151467778%7C1137051784%7C1183419140%7C1260531859%7C1254606590%7C1296694094%7C1237038017%7C1267878979%7C1299078035%7C1295737790%7C1125607739%7C1267172024%7C1296717529%7C1059459493%7C1181639846",
+    "cita": "date               =1627\\n |medium",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Orpheus Charming the Animals with His Music by Roelant Savery Mauritshuis 157.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1296717923%7C1134351446%7C1304290053%7C1054178565%7C1187009351%7C1143631318%7C792048606%7C1320907760%7C1065268422%7C1305170977%7C1151467778%7C1137051784%7C1183419140%7C1260531859%7C1254606590%7C1296694094%7C1237038017%7C1267878979%7C1299078035%7C1295737790%7C1125607739%7C1267172024%7C1296717529%7C1059459493%7C1181639846",
+    "cita": "{{ucfirst: {{oil on panel}} }}",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "fbbf58e49da8a00b"
+ },
+ "galeria:belerofonte-1": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Wikimedia Commons, ficha de «Bellerophon killing Chimaera (mosaic from Rhodes).jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1296717923%7C1134351446%7C1304290053%7C1054178565%7C1187009351%7C1143631318%7C792048606%7C1320907760%7C1065268422%7C1305170977%7C1151467778%7C1137051784%7C1183419140%7C1260531859%7C1254606590%7C1296694094%7C1237038017%7C1267878979%7C1299078035%7C1295737790%7C1125607739%7C1267172024%7C1296717529%7C1059459493%7C1181639846",
+    "cita": "Pebble mosaic depicting Bellerophon killing Chimaera, in Rhodes archaeological museum",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Bellerophon killing Chimaera (mosaic from Rhodes).jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1296717923%7C1134351446%7C1304290053%7C1054178565%7C1187009351%7C1143631318%7C792048606%7C1320907760%7C1065268422%7C1305170977%7C1151467778%7C1137051784%7C1183419140%7C1260531859%7C1254606590%7C1296694094%7C1237038017%7C1267878979%7C1299078035%7C1295737790%7C1125607739%7C1267172024%7C1296717529%7C1059459493%7C1181639846",
+    "cita": "{{other date|ca|300|270|era=BC}}",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "325aedf805879c98"
+ },
+ "galeria:cerbero-1": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Wikimedia Commons, ficha de «Herakles Kerberos Eurystheus Louvre E701.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1296717923%7C1134351446%7C1304290053%7C1054178565%7C1187009351%7C1143631318%7C792048606%7C1320907760%7C1065268422%7C1305170977%7C1151467778%7C1137051784%7C1183419140%7C1260531859%7C1254606590%7C1296694094%7C1237038017%7C1267878979%7C1299078035%7C1295737790%7C1125607739%7C1267172024%7C1296717529%7C1059459493%7C1181639846",
+    "cita": "en=Eagle Painter\\n|fr=Artiste inconnu",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Herakles Kerberos Eurystheus Louvre E701.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1296717923%7C1134351446%7C1304290053%7C1054178565%7C1187009351%7C1143631318%7C792048606%7C1320907760%7C1065268422%7C1305170977%7C1151467778%7C1137051784%7C1183419140%7C1260531859%7C1254606590%7C1296694094%7C1237038017%7C1267878979%7C1299078035%7C1295737790%7C1125607739%7C1267172024%7C1296717529%7C1059459493%7C1181639846",
+    "cita": "Side A: Herakles, Cerberus and Eurystheus.",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Herakles Kerberos Eurystheus Louvre E701.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1296717923%7C1134351446%7C1304290053%7C1054178565%7C1187009351%7C1143631318%7C792048606%7C1320907760%7C1065268422%7C1305170977%7C1151467778%7C1137051784%7C1183419140%7C1260531859%7C1254606590%7C1296694094%7C1237038017%7C1267878979%7C1299078035%7C1295737790%7C1125607739%7C1267172024%7C1296717529%7C1059459493%7C1181639846",
+    "cita": "{{Other date|~|525|era=BCE}}\\n",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Herakles Kerberos Eurystheus Louvre E701.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1296717923%7C1134351446%7C1304290053%7C1054178565%7C1187009351%7C1143631318%7C792048606%7C1320907760%7C1065268422%7C1305170977%7C1151467778%7C1137051784%7C1183419140%7C1260531859%7C1254606590%7C1296694094%7C1237038017%7C1267878979%7C1299078035%7C1295737790%7C1125607739%7C1267172024%7C1296717529%7C1059459493%7C1181639846",
+    "cita": "gallery          = {{Institution:Louvre}}",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "efae1a9215d842d3"
+ },
+ "galeria:eneas-1": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Wikimedia Commons, ficha de «Aineias Ankhises Louvre F118.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1296717923%7C1134351446%7C1304290053%7C1054178565%7C1187009351%7C1143631318%7C792048606%7C1320907760%7C1065268422%7C1305170977%7C1151467778%7C1137051784%7C1183419140%7C1260531859%7C1254606590%7C1296694094%7C1237038017%7C1267878979%7C1299078035%7C1295737790%7C1125607739%7C1267172024%7C1296717529%7C1059459493%7C1181639846",
+    "cita": "Aineias Ankhises Louvre F118.j",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Aineias Ankhises Louvre F118.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1296717923%7C1134351446%7C1304290053%7C1054178565%7C1187009351%7C1143631318%7C792048606%7C1320907760%7C1065268422%7C1305170977%7C1151467778%7C1137051784%7C1183419140%7C1260531859%7C1254606590%7C1296694094%7C1237038017%7C1267878979%7C1299078035%7C1295737790%7C1125607739%7C1267172024%7C1296717529%7C1059459493%7C1181639846",
+    "cita": "Aeneas carrying Anchises. Attic black-figure oinochoe, ca. 520–510 BC.",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "f40ef7dfa2b35a85"
+ },
+ "galeria:paris-1": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Wikimedia Commons, ficha de «Judgement of Paris Met 98.8.11 cca2 img by Marie-Lan Nguyen edited by K Vail.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1296717923%7C1134351446%7C1304290053%7C1054178565%7C1187009351%7C1143631318%7C792048606%7C1320907760%7C1065268422%7C1305170977%7C1151467778%7C1137051784%7C1183419140%7C1260531859%7C1254606590%7C1296694094%7C1237038017%7C1267878979%7C1299078035%7C1295737790%7C1125607739%7C1267172024%7C1296717529%7C1059459493%7C1181639846",
+    "cita": "Judgement of Paris Met 98.8.11 cca2 img by Marie-Lan Nguyen edited by K Vail",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Judgement of Paris Met 98.8.11 cca2 img by Marie-Lan Nguyen edited by K Vail.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1296717923%7C1134351446%7C1304290053%7C1054178565%7C1187009351%7C1143631318%7C792048606%7C1320907760%7C1065268422%7C1305170977%7C1151467778%7C1137051784%7C1183419140%7C1260531859%7C1254606590%7C1296694094%7C1237038017%7C1267878979%7C1299078035%7C1295737790%7C1125607739%7C1267172024%7C1296717529%7C1059459493%7C1181639846",
+    "cita": "Attic Black-Figure Neck Amphora by Swing Painter c. 540-530 BCE now in the Metropolitan Museum of Art.",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "42e16893a2b5b6a1"
+ },
+ "galeria:cronos-1": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Wikimedia Commons, ficha de «Rhea handing a swaddled stone to Cronus, Attic terracotta pelike, c. 460–450 BC, Met 06.1021.144.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1187318198%7C1126978310%7C970612064%7C1169418906%7C1108902077%7C1304789404%7C1323615848%7C1322421676%7C1017153676%7C958851330%7C1261897635%7C1006702271%7C1132571733%7C896945476%7C1273448598%7C1229387842%7C1262629322%7C1230763017%7C1147524078%7C1289096014%7C1123870243%7C1302343972%7C949765753%7C1317556360%7C1293260317",
+    "cita": "The Titan Rhea is shown handing her husband, Cronus, a stone wrapped in swaddled clothes for him to swallow.\\n\\nAttic terracotta pelike, attributed to the Nausicaä Painter, produced c. 460–450 BC.\\n\\nMetropolitan Museum of Art",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "312b275167e86026"
+ },
+ "galeria:circe-1": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Wikimedia Commons, ficha de «Odysseus Circe Met 41.83.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1187318198%7C1126978310%7C970612064%7C1169418906%7C1108902077%7C1304789404%7C1323615848%7C1322421676%7C1017153676%7C958851330%7C1261897635%7C1006702271%7C1132571733%7C896945476%7C1273448598%7C1229387842%7C1262629322%7C1230763017%7C1147524078%7C1289096014%7C1123870243%7C1302343972%7C949765753%7C1317556360%7C1293260317",
+    "cita": "Attributed to the Persephone Painter",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Odysseus Circe Met 41.83.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1187318198%7C1126978310%7C970612064%7C1169418906%7C1108902077%7C1304789404%7C1323615848%7C1322421676%7C1017153676%7C958851330%7C1261897635%7C1006702271%7C1132571733%7C896945476%7C1273448598%7C1229387842%7C1262629322%7C1230763017%7C1147524078%7C1289096014%7C1123870243%7C1302343972%7C949765753%7C1317556360%7C1293260317",
+    "cita": "Odysseus chasing Circe. Lower tier of an Attic red-figure calyx-krater.",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Odysseus Circe Met 41.83.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1187318198%7C1126978310%7C970612064%7C1169418906%7C1108902077%7C1304789404%7C1323615848%7C1322421676%7C1017153676%7C958851330%7C1261897635%7C1006702271%7C1132571733%7C896945476%7C1273448598%7C1229387842%7C1262629322%7C1230763017%7C1147524078%7C1289096014%7C1123870243%7C1302343972%7C949765753%7C1317556360%7C1293260317",
+    "cita": "{{other date|ca|440|era=BC}}\\n|",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Odysseus Circe Met 41.83.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1187318198%7C1126978310%7C970612064%7C1169418906%7C1108902077%7C1304789404%7C1323615848%7C1322421676%7C1017153676%7C958851330%7C1261897635%7C1006702271%7C1132571733%7C896945476%7C1273448598%7C1229387842%7C1262629322%7C1230763017%7C1147524078%7C1289096014%7C1123870243%7C1302343972%7C949765753%7C1317556360%7C1293260317",
+    "cita": "gallery          = {{Institution:Metropolitan Museum of Art}}",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "833c69316501459c"
+ },
+ "galeria:midas-1": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Wikimedia Commons, ficha de «Midas gold2.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1187318198%7C1126978310%7C970612064%7C1169418906%7C1108902077%7C1304789404%7C1323615848%7C1322421676%7C1017153676%7C958851330%7C1261897635%7C1006702271%7C1132571733%7C896945476%7C1273448598%7C1229387842%7C1262629322%7C1230763017%7C1147524078%7C1289096014%7C1123870243%7C1302343972%7C949765753%7C1317556360%7C1293260317",
+    "cita": "King Midas with his daughter, from ''A Wonder Book for Boys and Girls'' by Nathaniel Hawthorne",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Midas gold2.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1187318198%7C1126978310%7C970612064%7C1169418906%7C1108902077%7C1304789404%7C1323615848%7C1322421676%7C1017153676%7C958851330%7C1261897635%7C1006702271%7C1132571733%7C896945476%7C1273448598%7C1229387842%7C1262629322%7C1230763017%7C1147524078%7C1289096014%7C1123870243%7C1302343972%7C949765753%7C1317556360%7C1293260317",
+    "cita": "Date=Edition published 1893\\n|Author={{Creator:Walter Crane}}",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "13f2f2fa35f9489d"
+ },
+ "galeria:medea-1": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Wikimedia Commons, ficha de «De Morgan Medea.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1187318198%7C1126978310%7C970612064%7C1169418906%7C1108902077%7C1304789404%7C1323615848%7C1322421676%7C1017153676%7C958851330%7C1261897635%7C1006702271%7C1132571733%7C896945476%7C1273448598%7C1229387842%7C1262629322%7C1230763017%7C1147524078%7C1289096014%7C1123870243%7C1302343972%7C949765753%7C1317556360%7C1293260317",
+    "cita": "Category:Paintings by Evelyn de Morgan|Medea",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «De Morgan Medea.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1187318198%7C1126978310%7C970612064%7C1169418906%7C1108902077%7C1304789404%7C1323615848%7C1322421676%7C1017153676%7C958851330%7C1261897635%7C1006702271%7C1132571733%7C896945476%7C1273448598%7C1229387842%7C1262629322%7C1230763017%7C1147524078%7C1289096014%7C1123870243%7C1302343972%7C949765753%7C1317556360%7C1293260317",
+    "cita": "Category:Williamson Art Gallery & Museum",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «De Morgan Medea.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1187318198%7C1126978310%7C970612064%7C1169418906%7C1108902077%7C1304789404%7C1323615848%7C1322421676%7C1017153676%7C958851330%7C1261897635%7C1006702271%7C1132571733%7C896945476%7C1273448598%7C1229387842%7C1262629322%7C1230763017%7C1147524078%7C1289096014%7C1123870243%7C1302343972%7C949765753%7C1317556360%7C1293260317",
+    "cita": "[[Category:1889 paintings]]\\n[[",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "294302408dca1803"
+ },
+ "galeria:aracne-1": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Wikimedia Commons, ficha de «Velázquez, Diego - The Fable of Arachne (Las Hilanderas) - c. 1657.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1187318198%7C1126978310%7C970612064%7C1169418906%7C1108902077%7C1304789404%7C1323615848%7C1322421676%7C1017153676%7C958851330%7C1261897635%7C1006702271%7C1132571733%7C896945476%7C1273448598%7C1229387842%7C1262629322%7C1230763017%7C1147524078%7C1289096014%7C1123870243%7C1302343972%7C949765753%7C1317556360%7C1293260317",
+    "cita": "{{other date|~|1655|1660}}\\n|me",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Velázquez, Diego - The Fable of Arachne (Las Hilanderas) - c. 1657.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1187318198%7C1126978310%7C970612064%7C1169418906%7C1108902077%7C1304789404%7C1323615848%7C1322421676%7C1017153676%7C958851330%7C1261897635%7C1006702271%7C1132571733%7C896945476%7C1273448598%7C1229387842%7C1262629322%7C1230763017%7C1147524078%7C1289096014%7C1123870243%7C1302343972%7C949765753%7C1317556360%7C1293260317",
+    "cita": "Velázquez, Diego - The Fable of Arachne (Las Hilanderas) - c. 1657",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Velázquez, Diego - The Fable of Arachne (Las Hilanderas) - c. 1657.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1187318198%7C1126978310%7C970612064%7C1169418906%7C1108902077%7C1304789404%7C1323615848%7C1322421676%7C1017153676%7C958851330%7C1261897635%7C1006702271%7C1132571733%7C896945476%7C1273448598%7C1229387842%7C1262629322%7C1230763017%7C1147524078%7C1289096014%7C1123870243%7C1302343972%7C949765753%7C1317556360%7C1293260317",
+    "cita": "Institution = {{Institution:Museo del Prado}}",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "35a5602a637ee7e1"
+ },
+ "galeria:dafne-1": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Wikimedia Commons, ficha de «Pollaiolo, Piero del - Apollo and Daphne.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1187318198%7C1126978310%7C970612064%7C1169418906%7C1108902077%7C1304789404%7C1323615848%7C1322421676%7C1017153676%7C958851330%7C1261897635%7C1006702271%7C1132571733%7C896945476%7C1273448598%7C1229387842%7C1262629322%7C1230763017%7C1147524078%7C1289096014%7C1123870243%7C1302343972%7C949765753%7C1317556360%7C1293260317",
+    "cita": "The nymph Daphne prayed for rescue when she was pursued by the god Apollo. When he touched her, she was turned into a laurel.",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Pollaiolo, Piero del - Apollo and Daphne.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1187318198%7C1126978310%7C970612064%7C1169418906%7C1108902077%7C1304789404%7C1323615848%7C1322421676%7C1017153676%7C958851330%7C1261897635%7C1006702271%7C1132571733%7C896945476%7C1273448598%7C1229387842%7C1262629322%7C1230763017%7C1147524078%7C1289096014%7C1123870243%7C1302343972%7C949765753%7C1317556360%7C1293260317",
+    "cita": "Category:Apollo and Daphne attributed to Piero del Pollaiolo",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "6f2cde55b81b8ba1"
+ },
+ "galeria:dido-1": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Wikimedia Commons, ficha de «Turner Dido Building Carthage.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1187318198%7C1126978310%7C970612064%7C1169418906%7C1108902077%7C1304789404%7C1323615848%7C1322421676%7C1017153676%7C958851330%7C1261897635%7C1006702271%7C1132571733%7C896945476%7C1273448598%7C1229387842%7C1262629322%7C1230763017%7C1147524078%7C1289096014%7C1123870243%7C1302343972%7C949765753%7C1317556360%7C1293260317",
+    "cita": "title= {{title|en=Dido Building Carthage}}",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Turner Dido Building Carthage.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1187318198%7C1126978310%7C970612064%7C1169418906%7C1108902077%7C1304789404%7C1323615848%7C1322421676%7C1017153676%7C958851330%7C1261897635%7C1006702271%7C1132571733%7C896945476%7C1273448598%7C1229387842%7C1262629322%7C1230763017%7C1147524078%7C1289096014%7C1123870243%7C1302343972%7C949765753%7C1317556360%7C1293260317",
+    "cita": "Date= 1815\\n|object type = painting \\n|medium = {{oil on canvas}}",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Turner Dido Building Carthage.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1187318198%7C1126978310%7C970612064%7C1169418906%7C1108902077%7C1304789404%7C1323615848%7C1322421676%7C1017153676%7C958851330%7C1261897635%7C1006702271%7C1132571733%7C896945476%7C1273448598%7C1229387842%7C1262629322%7C1230763017%7C1147524078%7C1289096014%7C1123870243%7C1302343972%7C949765753%7C1317556360%7C1293260317",
+    "cita": "artist={{Creator:Joseph Mallord William Turner}}",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "b153e4f9fdf3cfb1"
+ },
+ "galeria:calipso-1": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Wikimedia Commons, ficha de «Telemachus and the Nymphs of Calypso MET DP169393.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1187318198%7C1126978310%7C970612064%7C1169418906%7C1108902077%7C1304789404%7C1323615848%7C1322421676%7C1017153676%7C958851330%7C1261897635%7C1006702271%7C1132571733%7C896945476%7C1273448598%7C1229387842%7C1262629322%7C1230763017%7C1147524078%7C1289096014%7C1123870243%7C1302343972%7C949765753%7C1317556360%7C1293260317",
+    "cita": "Telemachus and the Nymphs of Calypso MET",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Telemachus and the Nymphs of Calypso MET DP169393.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1187318198%7C1126978310%7C970612064%7C1169418906%7C1108902077%7C1304789404%7C1323615848%7C1322421676%7C1017153676%7C958851330%7C1261897635%7C1006702271%7C1132571733%7C896945476%7C1273448598%7C1229387842%7C1262629322%7C1230763017%7C1147524078%7C1289096014%7C1123870243%7C1302343972%7C949765753%7C1317556360%7C1293260317",
+    "cita": "artist             = {{Creator:Angelica Kauffmann}}",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Telemachus and the Nymphs of Calypso MET DP169393.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1187318198%7C1126978310%7C970612064%7C1169418906%7C1108902077%7C1304789404%7C1323615848%7C1322421676%7C1017153676%7C958851330%7C1261897635%7C1006702271%7C1132571733%7C896945476%7C1273448598%7C1229387842%7C1262629322%7C1230763017%7C1147524078%7C1289096014%7C1123870243%7C1302343972%7C949765753%7C1317556360%7C1293260317",
+    "cita": "date               = 1782\\n |medium             = {{technique|oil|canvas}}",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Telemachus and the Nymphs of Calypso MET DP169393.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1187318198%7C1126978310%7C970612064%7C1169418906%7C1108902077%7C1304789404%7C1323615848%7C1322421676%7C1017153676%7C958851330%7C1261897635%7C1006702271%7C1132571733%7C896945476%7C1273448598%7C1229387842%7C1262629322%7C1230763017%7C1147524078%7C1289096014%7C1123870243%7C1302343972%7C949765753%7C1317556360%7C1293260317",
+    "cita": "institution        = {{Institution:Metropolitan Museum of Art}}",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "5fe9dad2217f4049"
+ },
+ "galeria:narciso-1": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Wikimedia Commons, ficha de «Tapestry- Narcissus - Google Art Project.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1187318198%7C1126978310%7C970612064%7C1169418906%7C1108902077%7C1304789404%7C1323615848%7C1322421676%7C1017153676%7C958851330%7C1261897635%7C1006702271%7C1132571733%7C896945476%7C1273448598%7C1229387842%7C1262629322%7C1230763017%7C1147524078%7C1289096014%7C1123870243%7C1302343972%7C949765753%7C1317556360%7C1293260317",
+    "cita": "title = Tapestry: Narcissus\\n|t",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Tapestry- Narcissus - Google Art Project.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1187318198%7C1126978310%7C970612064%7C1169418906%7C1108902077%7C1304789404%7C1323615848%7C1322421676%7C1017153676%7C958851330%7C1261897635%7C1006702271%7C1132571733%7C896945476%7C1273448598%7C1229387842%7C1262629322%7C1230763017%7C1147524078%7C1289096014%7C1123870243%7C1302343972%7C949765753%7C1317556360%7C1293260317",
+    "cita": "facet_cultural = France or Flanders",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Tapestry- Narcissus - Google Art Project.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1187318198%7C1126978310%7C970612064%7C1169418906%7C1108902077%7C1304789404%7C1323615848%7C1322421676%7C1017153676%7C958851330%7C1261897635%7C1006702271%7C1132571733%7C896945476%7C1273448598%7C1229387842%7C1262629322%7C1230763017%7C1147524078%7C1289096014%7C1123870243%7C1302343972%7C949765753%7C1317556360%7C1293260317",
+    "cita": "facet_medium = Wool and silk tapestry",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Tapestry- Narcissus - Google Art Project.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1187318198%7C1126978310%7C970612064%7C1169418906%7C1108902077%7C1304789404%7C1323615848%7C1322421676%7C1017153676%7C958851330%7C1261897635%7C1006702271%7C1132571733%7C896945476%7C1273448598%7C1229387842%7C1262629322%7C1230763017%7C1147524078%7C1289096014%7C1123870243%7C1302343972%7C949765753%7C1317556360%7C1293260317",
+    "cita": "collection_display_name = Museum of Fine Arts, Boston",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Tapestry- Narcissus - Google Art Project.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1187318198%7C1126978310%7C970612064%7C1169418906%7C1108902077%7C1304789404%7C1323615848%7C1322421676%7C1017153676%7C958851330%7C1261897635%7C1006702271%7C1132571733%7C896945476%7C1273448598%7C1229387842%7C1262629322%7C1230763017%7C1147524078%7C1289096014%7C1123870243%7C1302343972%7C949765753%7C1317556360%7C1293260317",
+    "cita": "earliest_date_display = about 1500",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "56d1081105d519d5"
+ },
+ "galeria:fenix-1": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Wikimedia Commons, ficha de «Phoenix detail from Aberdeen Bestiary.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1187318198%7C1126978310%7C970612064%7C1169418906%7C1108902077%7C1304789404%7C1323615848%7C1322421676%7C1017153676%7C958851330%7C1261897635%7C1006702271%7C1132571733%7C896945476%7C1273448598%7C1229387842%7C1262629322%7C1230763017%7C1147524078%7C1289096014%7C1123870243%7C1302343972%7C949765753%7C1317556360%7C1293260317",
+    "cita": "Phoenix detail from Aberdeen Bestiary",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Phoenix detail from Aberdeen Bestiary.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1187318198%7C1126978310%7C970612064%7C1169418906%7C1108902077%7C1304789404%7C1323615848%7C1322421676%7C1017153676%7C958851330%7C1261897635%7C1006702271%7C1132571733%7C896945476%7C1273448598%7C1229387842%7C1262629322%7C1230763017%7C1147524078%7C1289096014%7C1123870243%7C1302343972%7C949765753%7C1317556360%7C1293260317",
+    "cita": "The phoenix turns to face the sun, beats its wings to fan the flames and is consumed.",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Phoenix rising from its ashes.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1285643692%7C1302782269%7C978815781%7C687286526%7C1319675518%7C1117997758%7C1321683446%7C1292048177%7C1292043679%7C1287093543%7C1118696954%7C1307518269%7C1177137973%7C1275555373%7C1038192965%7C1038198913%7C1301265509%7C1225620449%7C650113260",
+    "cita": "date={{other date|century|12}}",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "742126eade4870a7"
+ },
+ "galeria:frigg-1": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Wikimedia Commons, ficha de «FriggSpinning.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1187318198%7C1126978310%7C970612064%7C1169418906%7C1108902077%7C1304789404%7C1323615848%7C1322421676%7C1017153676%7C958851330%7C1261897635%7C1006702271%7C1132571733%7C896945476%7C1273448598%7C1229387842%7C1262629322%7C1230763017%7C1147524078%7C1289096014%7C1123870243%7C1302343972%7C949765753%7C1317556360%7C1293260317",
+    "cita": "Frigga Spinning the Clouds''' (the title given to the work",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «FriggSpinning.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1187318198%7C1126978310%7C970612064%7C1169418906%7C1108902077%7C1304789404%7C1323615848%7C1322421676%7C1017153676%7C958851330%7C1261897635%7C1006702271%7C1132571733%7C896945476%7C1273448598%7C1229387842%7C1262629322%7C1230763017%7C1147524078%7C1289096014%7C1123870243%7C1302343972%7C949765753%7C1317556360%7C1293260317",
+    "cita": "author             = {{Creator:John Charles Dollman}}",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «FriggSpinning.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1187318198%7C1126978310%7C970612064%7C1169418906%7C1108902077%7C1304789404%7C1323615848%7C1322421676%7C1017153676%7C958851330%7C1261897635%7C1006702271%7C1132571733%7C896945476%7C1273448598%7C1229387842%7C1262629322%7C1230763017%7C1147524078%7C1289096014%7C1123870243%7C1302343972%7C949765753%7C1317556360%7C1293260317",
+    "cita": "{{Date context|published|1909}}",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «FriggSpinning.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1187318198%7C1126978310%7C970612064%7C1169418906%7C1108902077%7C1304789404%7C1323615848%7C1322421676%7C1017153676%7C958851330%7C1261897635%7C1006702271%7C1132571733%7C896945476%7C1273448598%7C1229387842%7C1262629322%7C1230763017%7C1147524078%7C1289096014%7C1123870243%7C1302343972%7C949765753%7C1317556360%7C1293260317",
+    "cita": "Myths of the Norsemen from the Eddas and Sagas",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "7af5ec3c5a0ca17b"
+ },
+ "galeria:sif-1": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Wikimedia Commons, ficha de «Sif by Dollman.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1187318198%7C1126978310%7C970612064%7C1169418906%7C1108902077%7C1304789404%7C1323615848%7C1322421676%7C1017153676%7C958851330%7C1261897635%7C1006702271%7C1132571733%7C896945476%7C1273448598%7C1229387842%7C1262629322%7C1230763017%7C1147524078%7C1289096014%7C1123870243%7C1302343972%7C949765753%7C1317556360%7C1293260317",
+    "cita": "''Sif''' (the title given to the work in the list of illustrations",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Sif by Dollman.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1187318198%7C1126978310%7C970612064%7C1169418906%7C1108902077%7C1304789404%7C1323615848%7C1322421676%7C1017153676%7C958851330%7C1261897635%7C1006702271%7C1132571733%7C896945476%7C1273448598%7C1229387842%7C1262629322%7C1230763017%7C1147524078%7C1289096014%7C1123870243%7C1302343972%7C949765753%7C1317556360%7C1293260317",
+    "cita": "author             = {{Creator:John Charles Dollman}}",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Sif by Dollman.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1187318198%7C1126978310%7C970612064%7C1169418906%7C1108902077%7C1304789404%7C1323615848%7C1322421676%7C1017153676%7C958851330%7C1261897635%7C1006702271%7C1132571733%7C896945476%7C1273448598%7C1229387842%7C1262629322%7C1230763017%7C1147524078%7C1289096014%7C1123870243%7C1302343972%7C949765753%7C1317556360%7C1293260317",
+    "cita": "Myths of the Norsemen from the Eddas and Sagas",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "bd9f70cd0d1d2a61"
+ },
+ "galeria:orion-1": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Wikimedia Commons, ficha de «Sidney Hall - Urania's Mirror - Orion (best currently available version - 2014).jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1187318198%7C1126978310%7C970612064%7C1169418906%7C1108902077%7C1304789404%7C1323615848%7C1322421676%7C1017153676%7C958851330%7C1261897635%7C1006702271%7C1132571733%7C896945476%7C1273448598%7C1229387842%7C1262629322%7C1230763017%7C1147524078%7C1289096014%7C1123870243%7C1302343972%7C949765753%7C1317556360%7C1293260317",
+    "cita": "plate 29 in ''Urania's Mirror'', a set of celestial cards",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Sidney Hall - Urania's Mirror - Orion (best currently available version - 2014).jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1187318198%7C1126978310%7C970612064%7C1169418906%7C1108902077%7C1304789404%7C1323615848%7C1322421676%7C1017153676%7C958851330%7C1261897635%7C1006702271%7C1132571733%7C896945476%7C1273448598%7C1229387842%7C1262629322%7C1230763017%7C1147524078%7C1289096014%7C1123870243%7C1302343972%7C949765753%7C1317556360%7C1293260317",
+    "cita": "Date=1825\\n|Author={{Creator:Sidney Hall}}",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "290537331952afd3"
+ },
+ "galeria:calisto-1": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Wikimedia Commons, ficha de «Sidney Hall - Urania's Mirror - Ursa Major.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1187318198%7C1126978310%7C970612064%7C1169418906%7C1108902077%7C1304789404%7C1323615848%7C1322421676%7C1017153676%7C958851330%7C1261897635%7C1006702271%7C1132571733%7C896945476%7C1273448598%7C1229387842%7C1262629322%7C1230763017%7C1147524078%7C1289096014%7C1123870243%7C1302343972%7C949765753%7C1317556360%7C1293260317",
+    "cita": "plate 9 in ''Urania's Mirror'', a set of celestial cards",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Sidney Hall - Urania's Mirror - Ursa Major.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1187318198%7C1126978310%7C970612064%7C1169418906%7C1108902077%7C1304789404%7C1323615848%7C1322421676%7C1017153676%7C958851330%7C1261897635%7C1006702271%7C1132571733%7C896945476%7C1273448598%7C1229387842%7C1262629322%7C1230763017%7C1147524078%7C1289096014%7C1123870243%7C1302343972%7C949765753%7C1317556360%7C1293260317",
+    "cita": "Date=1825\\n|Author={{Creator:Sidney Hall}}",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "28dfd076eed5ac01"
+ },
+ "galeria:castor_polux-1": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Wikimedia Commons, ficha de «Sidney Hall - Urania's Mirror - Gemini.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1187318198%7C1126978310%7C970612064%7C1169418906%7C1108902077%7C1304789404%7C1323615848%7C1322421676%7C1017153676%7C958851330%7C1261897635%7C1006702271%7C1132571733%7C896945476%7C1273448598%7C1229387842%7C1262629322%7C1230763017%7C1147524078%7C1289096014%7C1123870243%7C1302343972%7C949765753%7C1317556360%7C1293260317",
+    "cita": "plate 18 in ''Urania's Mirror'', a set of celestial cards",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Sidney Hall - Urania's Mirror - Gemini.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1187318198%7C1126978310%7C970612064%7C1169418906%7C1108902077%7C1304789404%7C1323615848%7C1322421676%7C1017153676%7C958851330%7C1261897635%7C1006702271%7C1132571733%7C896945476%7C1273448598%7C1229387842%7C1262629322%7C1230763017%7C1147524078%7C1289096014%7C1123870243%7C1302343972%7C949765753%7C1317556360%7C1293260317",
+    "cita": "Date=1825\\n|Author={{Creator:Sidney Hall}}",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "4245efd85ad9003e"
+ },
+ "galeria:pandora-1": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Wikimedia Commons, ficha de «John William Waterhouse - Pandora, 1896.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1187318198%7C1126978310%7C970612064%7C1169418906%7C1108902077%7C1304789404%7C1323615848%7C1322421676%7C1017153676%7C958851330%7C1261897635%7C1006702271%7C1132571733%7C896945476%7C1273448598%7C1229387842%7C1262629322%7C1230763017%7C1147524078%7C1289096014%7C1123870243%7C1302343972%7C949765753%7C1317556360%7C1293260317",
+    "cita": "artist           = {{Creator:John William Waterhouse}}\\n|title            = {{title|Pandora}}",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «John William Waterhouse - Pandora, 1896.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1187318198%7C1126978310%7C970612064%7C1169418906%7C1108902077%7C1304789404%7C1323615848%7C1322421676%7C1017153676%7C958851330%7C1261897635%7C1006702271%7C1132571733%7C896945476%7C1273448598%7C1229387842%7C1262629322%7C1230763017%7C1147524078%7C1289096014%7C1123870243%7C1302343972%7C949765753%7C1317556360%7C1293260317",
+    "cita": "date             = 1896\\n|medium           = {{Oil on canvas}}",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "d6c150de963520f5"
+ },
+ "galeria:agamenon-1": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Wikimedia Commons, ficha de «The mask of agamemnon.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1187318198%7C1126978310%7C970612064%7C1169418906%7C1108902077%7C1304789404%7C1323615848%7C1322421676%7C1017153676%7C958851330%7C1261897635%7C1006702271%7C1132571733%7C896945476%7C1273448598%7C1229387842%7C1262629322%7C1230763017%7C1147524078%7C1289096014%7C1123870243%7C1302343972%7C949765753%7C1317556360%7C1293260317",
+    "cita": "1600-1500 BC.\\nNational Archaeological Museum, Athens.\\n\\nGold death-mask known as the",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "9c241e753bc8aac7"
+ },
+ "galeria:osiris-1": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Wikimedia Commons, ficha de «The judgement of the dead in the presence of Osiris.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1187318198%7C1126978310%7C970612064%7C1169418906%7C1108902077%7C1304789404%7C1323615848%7C1322421676%7C1017153676%7C958851330%7C1261897635%7C1006702271%7C1132571733%7C896945476%7C1273448598%7C1229387842%7C1262629322%7C1230763017%7C1147524078%7C1289096014%7C1123870243%7C1302343972%7C949765753%7C1317556360%7C1293260317",
+    "cita": "many fine vignettes (illustrations) from the ''Book of the Dead'' of Hunefer",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «The judgement of the dead in the presence of Osiris.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1187318198%7C1126978310%7C970612064%7C1169418906%7C1108902077%7C1304789404%7C1323615848%7C1322421676%7C1017153676%7C958851330%7C1261897635%7C1006702271%7C1132571733%7C896945476%7C1273448598%7C1229387842%7C1262629322%7C1230763017%7C1147524078%7C1289096014%7C1123870243%7C1302343972%7C949765753%7C1317556360%7C1293260317",
+    "cita": "Osiris is shown seated under a canopy, with his sisters Isis and Nephthys.",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «The judgement of the dead in the presence of Osiris.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1187318198%7C1126978310%7C970612064%7C1169418906%7C1108902077%7C1304789404%7C1323615848%7C1322421676%7C1017153676%7C958851330%7C1261897635%7C1006702271%7C1132571733%7C896945476%7C1273448598%7C1229387842%7C1262629322%7C1230763017%7C1147524078%7C1289096014%7C1123870243%7C1302343972%7C949765753%7C1317556360%7C1293260317",
+    "cita": "date               = {{circa|1275 BCE}}\\n |medium",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «The judgement of the dead in the presence of Osiris.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1187318198%7C1126978310%7C970612064%7C1169418906%7C1108902077%7C1304789404%7C1323615848%7C1322421676%7C1017153676%7C958851330%7C1261897635%7C1006702271%7C1132571733%7C896945476%7C1273448598%7C1229387842%7C1262629322%7C1230763017%7C1147524078%7C1289096014%7C1123870243%7C1302343972%7C949765753%7C1317556360%7C1293260317",
+    "cita": "source             = http://www.britishmuseum.org/explore/highlights",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "ef79fb2a3b9e950e"
+ },
+ "galeria:osiris-2": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Wikimedia Commons, ficha de «Osiris-tomb-of-Nefertari.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1187318198%7C1126978310%7C970612064%7C1169418906%7C1108902077%7C1304789404%7C1323615848%7C1322421676%7C1017153676%7C958851330%7C1261897635%7C1006702271%7C1132571733%7C896945476%7C1273448598%7C1229387842%7C1262629322%7C1230763017%7C1147524078%7C1289096014%7C1123870243%7C1302343972%7C949765753%7C1317556360%7C1293260317",
+    "cita": "Detail of a frieze on a wall of tomb QV66, the burial place of Nefertari (c. 1295-1255 B.C.)",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "ca4658aeb10fc1e3"
+ },
+ "galeria:jason-1": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Wikimedia Commons, ficha de «Lorenzo Costa 001.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1187318198%7C1126978310%7C970612064%7C1169418906%7C1108902077%7C1304789404%7C1323615848%7C1322421676%7C1017153676%7C958851330%7C1261897635%7C1006702271%7C1132571733%7C896945476%7C1273448598%7C1229387842%7C1262629322%7C1230763017%7C1147524078%7C1289096014%7C1123870243%7C1302343972%7C949765753%7C1317556360%7C1293260317",
+    "cita": "DEFAULTSORT:Costa, Argonauts}}",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Lorenzo Costa 001.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1187318198%7C1126978310%7C970612064%7C1169418906%7C1108902077%7C1304789404%7C1323615848%7C1322421676%7C1017153676%7C958851330%7C1261897635%7C1006702271%7C1132571733%7C896945476%7C1273448598%7C1229387842%7C1262629322%7C1230763017%7C1147524078%7C1289096014%7C1123870243%7C1302343972%7C949765753%7C1317556360%7C1293260317",
+    "cita": "Category:Italian Renaissance tempera on panel paintings",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Lorenzo Costa 001.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1187318198%7C1126978310%7C970612064%7C1169418906%7C1108902077%7C1304789404%7C1323615848%7C1322421676%7C1017153676%7C958851330%7C1261897635%7C1006702271%7C1132571733%7C896945476%7C1273448598%7C1229387842%7C1262629322%7C1230763017%7C1147524078%7C1289096014%7C1123870243%7C1302343972%7C949765753%7C1317556360%7C1293260317",
+    "cita": "Category:1500 paintings]]\\n[[Ca",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Lorenzo Costa 001.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1187318198%7C1126978310%7C970612064%7C1169418906%7C1108902077%7C1304789404%7C1323615848%7C1322421676%7C1017153676%7C958851330%7C1261897635%7C1006702271%7C1132571733%7C896945476%7C1273448598%7C1229387842%7C1262629322%7C1230763017%7C1147524078%7C1289096014%7C1123870243%7C1302343972%7C949765753%7C1317556360%7C1293260317",
+    "cita": "Category:Mythological paintings by Lorenzo Costa",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Lorenzo Costa 001.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1187318198%7C1126978310%7C970612064%7C1169418906%7C1108902077%7C1304789404%7C1323615848%7C1322421676%7C1017153676%7C958851330%7C1261897635%7C1006702271%7C1132571733%7C896945476%7C1273448598%7C1229387842%7C1262629322%7C1230763017%7C1147524078%7C1289096014%7C1123870243%7C1302343972%7C949765753%7C1317556360%7C1293260317",
+    "cita": "Category:Paintings in the Museo Civico (Padua)",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "fdebbdfd6cd5a5e9"
+ },
+ "galeria:pentesilea-1": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Wikimedia Commons, ficha de «Amazone Staatliche Antikensammlungen 2342.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1187318198%7C1126978310%7C970612064%7C1169418906%7C1108902077%7C1304789404%7C1323615848%7C1322421676%7C1017153676%7C958851330%7C1261897635%7C1006702271%7C1132571733%7C896945476%7C1273448598%7C1229387842%7C1262629322%7C1230763017%7C1147524078%7C1289096014%7C1123870243%7C1302343972%7C949765753%7C1317556360%7C1293260317",
+    "cita": "Riding Amazone. Side B of an Attic red-figure neck-amphora, ca. 420 BC.",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Amazone Staatliche Antikensammlungen 2342.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1187318198%7C1126978310%7C970612064%7C1169418906%7C1108902077%7C1304789404%7C1323615848%7C1322421676%7C1017153676%7C958851330%7C1261897635%7C1006702271%7C1132571733%7C896945476%7C1273448598%7C1229387842%7C1262629322%7C1230763017%7C1147524078%7C1289096014%7C1123870243%7C1302343972%7C949765753%7C1317556360%7C1293260317",
+    "cita": "gallery          = {{:Museum:Staatliche Antikensammlungen}}",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "33d2c476a83ce4a6"
+ },
+ "galeria:horus-1": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Wikimedia Commons, ficha de «God Horus Protecting King Nectanebo II MET DP152087.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1187318198%7C1126978310%7C970612064%7C1169418906%7C1108902077%7C1304789404%7C1323615848%7C1322421676%7C1017153676%7C958851330%7C1261897635%7C1006702271%7C1132571733%7C896945476%7C1273448598%7C1229387842%7C1262629322%7C1230763017%7C1147524078%7C1289096014%7C1123870243%7C1302343972%7C949765753%7C1317556360%7C1293260317",
+    "cita": "God Horus Protecting King Nectanebo II",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «God Horus Protecting King Nectanebo II MET DP152087.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1187318198%7C1126978310%7C970612064%7C1169418906%7C1108902077%7C1304789404%7C1323615848%7C1322421676%7C1017153676%7C958851330%7C1261897635%7C1006702271%7C1132571733%7C896945476%7C1273448598%7C1229387842%7C1262629322%7C1230763017%7C1147524078%7C1289096014%7C1123870243%7C1302343972%7C949765753%7C1317556360%7C1293260317",
+    "cita": "360–343 B.C.\\n* Period: Late Pe",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «God Horus Protecting King Nectanebo II MET DP152087.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1187318198%7C1126978310%7C970612064%7C1169418906%7C1108902077%7C1304789404%7C1323615848%7C1322421676%7C1017153676%7C958851330%7C1261897635%7C1006702271%7C1132571733%7C896945476%7C1273448598%7C1229387842%7C1262629322%7C1230763017%7C1147524078%7C1289096014%7C1123870243%7C1302343972%7C949765753%7C1317556360%7C1293260317",
+    "cita": "institution        = {{Institution:Metropolitan Museum of Art}}",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "b7a395d68e3eb6ad"
+ },
+ "galeria:anubis-1": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Wikimedia Commons, ficha de «Statuette of Anubis MET 38.5 EGDP022862.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1187318198%7C1126978310%7C970612064%7C1169418906%7C1108902077%7C1304789404%7C1323615848%7C1322421676%7C1017153676%7C958851330%7C1261897635%7C1006702271%7C1132571733%7C896945476%7C1273448598%7C1229387842%7C1262629322%7C1230763017%7C1147524078%7C1289096014%7C1123870243%7C1302343972%7C949765753%7C1317556360%7C1293260317",
+    "cita": "title              = {{en|Statuette of Anubis}}",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Statuette of Anubis MET 38.5 EGDP022862.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1187318198%7C1126978310%7C970612064%7C1169418906%7C1108902077%7C1304789404%7C1323615848%7C1322421676%7C1017153676%7C958851330%7C1261897635%7C1006702271%7C1132571733%7C896945476%7C1273448598%7C1229387842%7C1262629322%7C1230763017%7C1147524078%7C1289096014%7C1123870243%7C1302343972%7C949765753%7C1317556360%7C1293260317",
+    "cita": "{{en|Plastered and painted wood}}",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Statuette of Anubis MET 38.5 EGDP022862.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1187318198%7C1126978310%7C970612064%7C1169418906%7C1108902077%7C1304789404%7C1323615848%7C1322421676%7C1017153676%7C958851330%7C1261897635%7C1006702271%7C1132571733%7C896945476%7C1273448598%7C1229387842%7C1262629322%7C1230763017%7C1147524078%7C1289096014%7C1123870243%7C1302343972%7C949765753%7C1317556360%7C1293260317",
+    "cita": "332–30 B.C.\\n* Period: Ptolemai",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Statuette of Anubis MET 38.5 EGDP022862.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1187318198%7C1126978310%7C970612064%7C1169418906%7C1108902077%7C1304789404%7C1323615848%7C1322421676%7C1017153676%7C958851330%7C1261897635%7C1006702271%7C1132571733%7C896945476%7C1273448598%7C1229387842%7C1262629322%7C1230763017%7C1147524078%7C1289096014%7C1123870243%7C1302343972%7C949765753%7C1317556360%7C1293260317",
+    "cita": "institution        = {{Institution:Metropolitan Museum of Art}}",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "58de73215d72a31b"
+ },
+ "galeria:thot-1": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Wikimedia Commons, ficha de «Inlay depicting Thoth as the ibis with a maat feather MET DP234740 crop.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1187318198%7C1126978310%7C970612064%7C1169418906%7C1108902077%7C1304789404%7C1323615848%7C1322421676%7C1017153676%7C958851330%7C1261897635%7C1006702271%7C1132571733%7C896945476%7C1273448598%7C1229387842%7C1262629322%7C1230763017%7C1147524078%7C1289096014%7C1123870243%7C1302343972%7C949765753%7C1317556360%7C1293260317",
+    "cita": "Inlay depicting Thoth as the ibis with a maat feather",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Inlay depicting Thoth as the ibis with a maat feather MET DP234740 crop.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1187318198%7C1126978310%7C970612064%7C1169418906%7C1108902077%7C1304789404%7C1323615848%7C1322421676%7C1017153676%7C958851330%7C1261897635%7C1006702271%7C1132571733%7C896945476%7C1273448598%7C1229387842%7C1262629322%7C1230763017%7C1147524078%7C1289096014%7C1123870243%7C1302343972%7C949765753%7C1317556360%7C1293260317",
+    "cita": "date               = {{en|4th century B.C.",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Inlay depicting Thoth as the ibis with a maat feather MET DP234740 crop.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1187318198%7C1126978310%7C970612064%7C1169418906%7C1108902077%7C1304789404%7C1323615848%7C1322421676%7C1017153676%7C958851330%7C1261897635%7C1006702271%7C1132571733%7C896945476%7C1273448598%7C1229387842%7C1262629322%7C1230763017%7C1147524078%7C1289096014%7C1123870243%7C1302343972%7C949765753%7C1317556360%7C1293260317",
+    "cita": "medium             = {{en|Faience}}\\n |dimensions",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Inlay depicting Thoth as the ibis with a maat feather MET DP234740 crop.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1187318198%7C1126978310%7C970612064%7C1169418906%7C1108902077%7C1304789404%7C1323615848%7C1322421676%7C1017153676%7C958851330%7C1261897635%7C1006702271%7C1132571733%7C896945476%7C1273448598%7C1229387842%7C1262629322%7C1230763017%7C1147524078%7C1289096014%7C1123870243%7C1302343972%7C949765753%7C1317556360%7C1293260317",
+    "cita": "institution        = {{Institution:Metropolitan Museum of Art}}",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "864380e077455354"
+ },
+ "galeria:hathor-1": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Wikimedia Commons, ficha de «Head of a Cow Goddess (Hathor or Mehetweret) MET DP317925.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1187318198%7C1126978310%7C970612064%7C1169418906%7C1108902077%7C1304789404%7C1323615848%7C1322421676%7C1017153676%7C958851330%7C1261897635%7C1006702271%7C1132571733%7C896945476%7C1273448598%7C1229387842%7C1262629322%7C1230763017%7C1147524078%7C1289096014%7C1123870243%7C1302343972%7C949765753%7C1317556360%7C1293260317",
+    "cita": "Head of a Cow Goddess (Hathor or Mehetweret)",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Head of a Cow Goddess (Hathor or Mehetweret) MET DP317925.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1187318198%7C1126978310%7C970612064%7C1169418906%7C1108902077%7C1304789404%7C1323615848%7C1322421676%7C1017153676%7C958851330%7C1261897635%7C1006702271%7C1132571733%7C896945476%7C1273448598%7C1229387842%7C1262629322%7C1230763017%7C1147524078%7C1289096014%7C1123870243%7C1302343972%7C949765753%7C1317556360%7C1293260317",
+    "cita": "{{other date|circa|1390}}–1352 B.C.",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Head of a Cow Goddess (Hathor or Mehetweret) MET DP317925.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1187318198%7C1126978310%7C970612064%7C1169418906%7C1108902077%7C1304789404%7C1323615848%7C1322421676%7C1017153676%7C958851330%7C1261897635%7C1006702271%7C1132571733%7C896945476%7C1273448598%7C1229387842%7C1262629322%7C1230763017%7C1147524078%7C1289096014%7C1123870243%7C1302343972%7C949765753%7C1317556360%7C1293260317",
+    "cita": "medium             = {{en|Porphyritic diorite}}",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Head of a Cow Goddess (Hathor or Mehetweret) MET DP317925.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1187318198%7C1126978310%7C970612064%7C1169418906%7C1108902077%7C1304789404%7C1323615848%7C1322421676%7C1017153676%7C958851330%7C1261897635%7C1006702271%7C1132571733%7C896945476%7C1273448598%7C1229387842%7C1262629322%7C1230763017%7C1147524078%7C1289096014%7C1123870243%7C1302343972%7C949765753%7C1317556360%7C1293260317",
+    "cita": "institution        = {{Institution:Metropolitan Museum of Art}}",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "22f28463143160c9"
+ },
+ "galeria:maat-1": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Wikimedia Commons, ficha de «BD Weighing of the Heart.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1285643692%7C1302782269%7C978815781%7C687286526%7C1319675518%7C1117997758%7C1321683446%7C1292048177%7C1292043679%7C1287093543%7C1118696954%7C1307518269%7C1177137973%7C1275555373%7C1038192965%7C1038198913%7C1301265509%7C1225620449%7C650113260",
+    "cita": "The Weighing of the Heart from the Book of the Dead of Ani.",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «BD Weighing of the Heart.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1285643692%7C1302782269%7C978815781%7C687286526%7C1319675518%7C1117997758%7C1321683446%7C1292048177%7C1292043679%7C1287093543%7C1118696954%7C1307518269%7C1177137973%7C1275555373%7C1038192965%7C1038198913%7C1301265509%7C1225620449%7C650113260",
+    "cita": "Anubis weighs Ani's heart against the feather of Maat",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «BD Weighing of the Heart.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1285643692%7C1302782269%7C978815781%7C687286526%7C1319675518%7C1117997758%7C1321683446%7C1292048177%7C1292043679%7C1287093543%7C1118696954%7C1307518269%7C1177137973%7C1275555373%7C1038192965%7C1038198913%7C1301265509%7C1225620449%7C650113260",
+    "cita": "Date=Photograph published 2001; artwork created c. 1300 BC",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «BD Weighing of the Heart.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1285643692%7C1302782269%7C978815781%7C687286526%7C1319675518%7C1117997758%7C1321683446%7C1292048177%7C1292043679%7C1287093543%7C1118696954%7C1307518269%7C1177137973%7C1275555373%7C1038192965%7C1038198913%7C1301265509%7C1225620449%7C650113260",
+    "cita": "gallery     = {{:Museum:British Museum}}",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "ef930f986ed74f0e"
+ },
+ "galeria:set-1": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Wikimedia Commons, ficha de «Horus and Seth crowning Ramesses III.JPG»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1285643692%7C1302782269%7C978815781%7C687286526%7C1319675518%7C1117997758%7C1321683446%7C1292048177%7C1292043679%7C1287093543%7C1118696954%7C1307518269%7C1177137973%7C1275555373%7C1038192965%7C1038198913%7C1301265509%7C1225620449%7C650113260",
+    "cita": "Statue of Horus and Seth placing the crown of Upper Egypt on the head of Ramesses III. Twentieth Dynasty, early 12th century BC.",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Horus and Seth crowning Ramesses III.JPG»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1285643692%7C1302782269%7C978815781%7C687286526%7C1319675518%7C1117997758%7C1321683446%7C1292048177%7C1292043679%7C1287093543%7C1118696954%7C1307518269%7C1177137973%7C1275555373%7C1038192965%7C1038198913%7C1301265509%7C1225620449%7C650113260",
+    "cita": "[[User:A. Parrot|A. Parrot]]\\n|",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "0a7410b7ba7c9f85"
+ },
+ "galeria:vishnu-1": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Wikimedia Commons, ficha de «The Hindu God Vishnu on His Mount Garuda LACMA M.77.65.2 (1 of 2).jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1285643692%7C1302782269%7C978815781%7C687286526%7C1319675518%7C1117997758%7C1321683446%7C1292048177%7C1292043679%7C1287093543%7C1118696954%7C1307518269%7C1177137973%7C1275555373%7C1038192965%7C1038198913%7C1301265509%7C1225620449%7C650113260",
+    "cita": "The Hindu God Vishnu on His Mount Garuda LACMA",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «The Hindu God Vishnu on His Mount Garuda LACMA M.77.65.2 (1 of 2).jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1285643692%7C1302782269%7C978815781%7C687286526%7C1319675518%7C1117997758%7C1321683446%7C1292048177%7C1292043679%7C1287093543%7C1118696954%7C1307518269%7C1177137973%7C1275555373%7C1038192965%7C1038198913%7C1301265509%7C1225620449%7C650113260",
+    "cita": "Indonesia, Central Java, circa 800-850",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «The Hindu God Vishnu on His Mount Garuda LACMA M.77.65.2 (1 of 2).jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1285643692%7C1302782269%7C978815781%7C687286526%7C1319675518%7C1117997758%7C1321683446%7C1292048177%7C1292043679%7C1287093543%7C1118696954%7C1307518269%7C1177137973%7C1275555373%7C1038192965%7C1038198913%7C1301265509%7C1225620449%7C650113260",
+    "cita": "Sculpture\\n:Copper alloy\\n:Indian Art Special",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "28266a5a8de89e9d"
+ },
+ "galeria:vishnu-2": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Wikimedia Commons, ficha de «Matsya Avatar of Vishnu LACMA M.79.252.8.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1285643692%7C1302782269%7C978815781%7C687286526%7C1319675518%7C1117997758%7C1321683446%7C1292048177%7C1292043679%7C1287093543%7C1118696954%7C1307518269%7C1177137973%7C1275555373%7C1038192965%7C1038198913%7C1301265509%7C1225620449%7C650113260",
+    "cita": "Matsya Avatar of Vishnu LACMA",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Matsya Avatar of Vishnu LACMA M.79.252.8.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1285643692%7C1302782269%7C978815781%7C687286526%7C1319675518%7C1117997758%7C1321683446%7C1292048177%7C1292043679%7C1287093543%7C1118696954%7C1307518269%7C1177137973%7C1275555373%7C1038192965%7C1038198913%7C1301265509%7C1225620449%7C650113260",
+    "cita": "{{other date|circa|1700|1725}} or later",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Matsya Avatar of Vishnu LACMA M.79.252.8.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1285643692%7C1302782269%7C978815781%7C687286526%7C1319675518%7C1117997758%7C1321683446%7C1292048177%7C1292043679%7C1287093543%7C1118696954%7C1307518269%7C1177137973%7C1275555373%7C1038192965%7C1038198913%7C1301265509%7C1225620449%7C650113260",
+    "cita": "Ink and opaque watercolor on paper",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "ba07cea802b9d208"
+ },
+ "galeria:krishna-1": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Wikimedia Commons, ficha de «Krishna Holding Mount Govardhan.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1285643692%7C1302782269%7C978815781%7C687286526%7C1319675518%7C1117997758%7C1321683446%7C1292048177%7C1292043679%7C1287093543%7C1118696954%7C1307518269%7C1177137973%7C1275555373%7C1038192965%7C1038198913%7C1301265509%7C1225620449%7C650113260",
+    "cita": "Krishna Holding Mount Govardhan",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Krishna Holding Mount Govardhan.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1285643692%7C1302782269%7C978815781%7C687286526%7C1319675518%7C1117997758%7C1321683446%7C1292048177%7C1292043679%7C1287093543%7C1118696954%7C1307518269%7C1177137973%7C1275555373%7C1038192965%7C1038198913%7C1301265509%7C1225620449%7C650113260",
+    "cita": "[[Category:Mola Ram]]\\n[[Category:1790s paintings from India]]",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Krishna Holding Mount Govardhan.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1285643692%7C1302782269%7C978815781%7C687286526%7C1319675518%7C1117997758%7C1321683446%7C1292048177%7C1292043679%7C1287093543%7C1118696954%7C1307518269%7C1177137973%7C1275555373%7C1038192965%7C1038198913%7C1301265509%7C1225620449%7C650113260",
+    "cita": "Category:Paintings from India in the Freer Gallery of Art",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "ab76c00ed712b7e9"
+ },
+ "galeria:rama-1": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Wikimedia Commons, ficha de «Rama, Sita, and Lakshmana at the Hermitage of Bharadvaja Page from a dispersed Ramayana (Story of King Rama), ca. 1780.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1285643692%7C1302782269%7C978815781%7C687286526%7C1319675518%7C1117997758%7C1321683446%7C1292048177%7C1292043679%7C1287093543%7C1118696954%7C1307518269%7C1177137973%7C1275555373%7C1038192965%7C1038198913%7C1301265509%7C1225620449%7C650113260",
+    "cita": "title=Rama, Sita, and Lakshmana at the Hermitage of Bharadvaja: Page from a dispersed Ramayana (Story of King Rama), ca. 1780",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Rama, Sita, and Lakshmana at the Hermitage of Bharadvaja Page from a dispersed Ramayana (Story of King Rama), ca. 1780.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1285643692%7C1302782269%7C978815781%7C687286526%7C1319675518%7C1117997758%7C1321683446%7C1292048177%7C1292043679%7C1287093543%7C1118696954%7C1307518269%7C1177137973%7C1275555373%7C1038192965%7C1038198913%7C1301265509%7C1225620449%7C650113260",
+    "cita": "Here Rama and his companions are seen consulting the sage Bharadvaja",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Rama, Sita, and Lakshmana at the Hermitage of Bharadvaja Page from a dispersed Ramayana (Story of King Rama), ca. 1780.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1285643692%7C1302782269%7C978815781%7C687286526%7C1319675518%7C1117997758%7C1321683446%7C1292048177%7C1292043679%7C1287093543%7C1118696954%7C1307518269%7C1177137973%7C1275555373%7C1038192965%7C1038198913%7C1301265509%7C1225620449%7C650113260",
+    "cita": "artist=Kangra workshop \\n|title",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "6987404c4d97fb12"
+ },
+ "galeria:durga-1": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Wikimedia Commons, ficha de «Painting of Durga riding a tiger in battle with demons, a page from a Devi Mahatmya series, Pahari, perhaps Guler, ca.1840.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1285643692%7C1302782269%7C978815781%7C687286526%7C1319675518%7C1117997758%7C1321683446%7C1292048177%7C1292043679%7C1287093543%7C1118696954%7C1307518269%7C1177137973%7C1275555373%7C1038192965%7C1038198913%7C1301265509%7C1225620449%7C650113260",
+    "cita": "Painting of Durga riding a tiger in battle with demons, a page from a Devi Mahatmya series",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Painting of Durga riding a tiger in battle with demons, a page from a Devi Mahatmya series, Pahari, perhaps Guler, ca.1840.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1285643692%7C1302782269%7C978815781%7C687286526%7C1319675518%7C1117997758%7C1321683446%7C1292048177%7C1292043679%7C1287093543%7C1118696954%7C1307518269%7C1177137973%7C1275555373%7C1038192965%7C1038198913%7C1301265509%7C1225620449%7C650113260",
+    "cita": "date={{other date|~|1840}}\\n|so",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "db3f52394390bdca"
+ },
+ "galeria:hanuman-1": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Wikimedia Commons, ficha de «Hanuman fetches the herb-bearing mountain, in a print from the Ravi Varma Press, 1910's.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1285643692%7C1302782269%7C978815781%7C687286526%7C1319675518%7C1117997758%7C1321683446%7C1292048177%7C1292043679%7C1287093543%7C1118696954%7C1307518269%7C1177137973%7C1275555373%7C1038192965%7C1038198913%7C1301265509%7C1225620449%7C650113260",
+    "cita": "Hanuman fetches the herb-bearing mountain, in a print from the Ravi Varma Press, 1910s",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "7c3fc1c908bd5b5e"
+ },
+ "galeria:hanuman-2": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Wikimedia Commons, ficha de «Hanuman, The Divine Monkey LACMA M.85.291.1 (1 of 7).jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1285643692%7C1302782269%7C978815781%7C687286526%7C1319675518%7C1117997758%7C1321683446%7C1292048177%7C1292043679%7C1287093543%7C1118696954%7C1307518269%7C1177137973%7C1275555373%7C1038192965%7C1038198913%7C1301265509%7C1225620449%7C650113260",
+    "cita": "Hanuman, The Divine Monkey LACMA",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Hanuman, The Divine Monkey LACMA M.85.291.1 (1 of 7).jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1285643692%7C1302782269%7C978815781%7C687286526%7C1319675518%7C1117997758%7C1321683446%7C1292048177%7C1292043679%7C1287093543%7C1118696954%7C1307518269%7C1177137973%7C1275555373%7C1038192965%7C1038198913%7C1301265509%7C1225620449%7C650113260",
+    "cita": "India, Tamil Nadu, circa 1600\\n",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Hanuman, The Divine Monkey LACMA M.85.291.1 (1 of 7).jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1285643692%7C1302782269%7C978815781%7C687286526%7C1319675518%7C1117997758%7C1321683446%7C1292048177%7C1292043679%7C1287093543%7C1118696954%7C1307518269%7C1177137973%7C1275555373%7C1038192965%7C1038198913%7C1301265509%7C1225620449%7C650113260",
+    "cita": "date={{other date|~|1600}}\\n|di",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "4d1d982b2f35403a"
+ },
+ "galeria:lakshmi-1": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Wikimedia Commons, ficha de «Raja Ravi Varma, Goddess Lakshmi, 1896.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1285643692%7C1302782269%7C978815781%7C687286526%7C1319675518%7C1117997758%7C1321683446%7C1292048177%7C1292043679%7C1287093543%7C1118696954%7C1307518269%7C1177137973%7C1275555373%7C1038192965%7C1038198913%7C1301265509%7C1225620449%7C650113260",
+    "cita": "Raja Ravi Varma, Goddess Lakshmi, 1896",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Raja Ravi Varma, Goddess Lakshmi, 1896.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1285643692%7C1302782269%7C978815781%7C687286526%7C1319675518%7C1117997758%7C1321683446%7C1292048177%7C1292043679%7C1287093543%7C1118696954%7C1307518269%7C1177137973%7C1275555373%7C1038192965%7C1038198913%7C1301265509%7C1225620449%7C650113260",
+    "cita": "medium={{Oil on canvas}}\\n|dimensions",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Raja Ravi Varma, Goddess Lakshmi, 1896.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1285643692%7C1302782269%7C978815781%7C687286526%7C1319675518%7C1117997758%7C1321683446%7C1292048177%7C1292043679%7C1287093543%7C1118696954%7C1307518269%7C1177137973%7C1275555373%7C1038192965%7C1038198913%7C1301265509%7C1225620449%7C650113260",
+    "cita": "Maharaja Fateh Singh Museum, {",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "c7a7f0a6ce9aaa6b"
+ },
+ "galeria:saraswati-1": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Wikimedia Commons, ficha de «Raja Ravi Varma, Goddess Saraswati.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1285643692%7C1302782269%7C978815781%7C687286526%7C1319675518%7C1117997758%7C1321683446%7C1292048177%7C1292043679%7C1287093543%7C1118696954%7C1307518269%7C1177137973%7C1275555373%7C1038192965%7C1038198913%7C1301265509%7C1225620449%7C650113260",
+    "cita": "This print from the Ravi Varma Press derived from a painting by Raja Ravi Varma",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Raja Ravi Varma, Goddess Saraswati.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1285643692%7C1302782269%7C978815781%7C687286526%7C1319675518%7C1117997758%7C1321683446%7C1292048177%7C1292043679%7C1287093543%7C1118696954%7C1307518269%7C1177137973%7C1275555373%7C1038192965%7C1038198913%7C1301265509%7C1225620449%7C650113260",
+    "cita": "date={{Other date|ca|1930}}\\n|medium=Oleograph print",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "1cf91459965af77b"
+ },
+ "galeria:brahma-1": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Wikimedia Commons, ficha de «The Hindu Gods Vishnu, Shiva, and Brahma LACMA M.86.337 (3 of 12).jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1285643692%7C1302782269%7C978815781%7C687286526%7C1319675518%7C1117997758%7C1321683446%7C1292048177%7C1292043679%7C1287093543%7C1118696954%7C1307518269%7C1177137973%7C1275555373%7C1038192965%7C1038198913%7C1301265509%7C1225620449%7C650113260",
+    "cita": "The Hindu Gods Vishnu, Shiva, and Brahma LACMA",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «The Hindu Gods Vishnu, Shiva, and Brahma LACMA M.86.337 (3 of 12).jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1285643692%7C1302782269%7C978815781%7C687286526%7C1319675518%7C1117997758%7C1321683446%7C1292048177%7C1292043679%7C1287093543%7C1118696954%7C1307518269%7C1177137973%7C1275555373%7C1038192965%7C1038198913%7C1301265509%7C1225620449%7C650113260",
+    "cita": "India, Bihar, Terai region, 10th century",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "b24356e63c836a84"
+ },
+ "galeria:huitzilopochtli-1": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Wikimedia Commons, ficha de «Huitzilopochtli telleriano.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1285643692%7C1302782269%7C978815781%7C687286526%7C1319675518%7C1117997758%7C1321683446%7C1292048177%7C1292043679%7C1287093543%7C1118696954%7C1307518269%7C1177137973%7C1275555373%7C1038192965%7C1038198913%7C1301265509%7C1225620449%7C650113260",
+    "cita": "(Mexica) god [[Huitzilopochtli]], from the recto of the folio 5 of the [[Codex Telleriano-Remensis]] (16th century).",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "dab881d2ad0ff249"
+ },
+ "galeria:quetzalcoatl-1": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Wikimedia Commons, ficha de «Quetzalcoatl 1.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1285643692%7C1302782269%7C978815781%7C687286526%7C1319675518%7C1117997758%7C1321683446%7C1292048177%7C1292043679%7C1287093543%7C1118696954%7C1307518269%7C1177137973%7C1275555373%7C1038192965%7C1038198913%7C1301265509%7C1225620449%7C650113260",
+    "cita": "Published in the [[Codex Borbonicus]], 16th century, author unknown.",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "011375b88c7f1d83"
+ },
+ "galeria:tezcatlipoca-1": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Wikimedia Commons, ficha de «Black Tezcatlipoca.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1285643692%7C1302782269%7C978815781%7C687286526%7C1319675518%7C1117997758%7C1321683446%7C1292048177%7C1292043679%7C1287093543%7C1118696954%7C1307518269%7C1177137973%7C1275555373%7C1038192965%7C1038198913%7C1301265509%7C1225620449%7C650113260",
+    "cita": "A drawing of '''Tezcatlipoca''', one of the deities described in the [[Codex Borgia]]",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "a2e6ce9d67322f5a"
+ },
+ "galeria:mictlantecuhtli-1": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Wikimedia Commons, ficha de «Mictlantecuhtli 1.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1285643692%7C1302782269%7C978815781%7C687286526%7C1319675518%7C1117997758%7C1321683446%7C1292048177%7C1292043679%7C1287093543%7C1118696954%7C1307518269%7C1177137973%7C1275555373%7C1038192965%7C1038198913%7C1301265509%7C1225620449%7C650113260",
+    "cita": "one of the deities described in the [[Codex Borgia]]",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "6931bd078aa26de1"
+ },
+ "galeria:xolotl-1": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Wikimedia Commons, ficha de «Xolotl 1.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1285643692%7C1302782269%7C978815781%7C687286526%7C1319675518%7C1117997758%7C1321683446%7C1292048177%7C1292043679%7C1287093543%7C1118696954%7C1307518269%7C1177137973%7C1275555373%7C1038192965%7C1038198913%7C1301265509%7C1225620449%7C650113260",
+    "cita": "Originally published in the Codex Fejervary-Mayer, 15th century, author unknown.",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "43cc9e58ffe6f461"
+ },
+ "galeria:chalchiuhtlicue-1": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Wikimedia Commons, ficha de «Water Deity (Chalchiuhtlicue) MET DT1257.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1285643692%7C1302782269%7C978815781%7C687286526%7C1319675518%7C1117997758%7C1321683446%7C1292048177%7C1292043679%7C1287093543%7C1118696954%7C1307518269%7C1177137973%7C1275555373%7C1038192965%7C1038198913%7C1301265509%7C1225620449%7C650113260",
+    "cita": "title              = Water Deity (Chalchiuhtlicue)",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Water Deity (Chalchiuhtlicue) MET DT1257.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1285643692%7C1302782269%7C978815781%7C687286526%7C1319675518%7C1117997758%7C1321683446%7C1292048177%7C1292043679%7C1287093543%7C1118696954%7C1307518269%7C1177137973%7C1275555373%7C1038192965%7C1038198913%7C1301265509%7C1225620449%7C650113260",
+    "cita": "15th–early 16th century\\n |medi",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   },
+   {
+    "obra": "Wikimedia Commons, ficha de «Water Deity (Chalchiuhtlicue) MET DT1257.jpg»",
+    "url": "https://commons.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&revids=1285643692%7C1302782269%7C978815781%7C687286526%7C1319675518%7C1117997758%7C1321683446%7C1292048177%7C1292043679%7C1287093543%7C1118696954%7C1307518269%7C1177137973%7C1275555373%7C1038192965%7C1038198913%7C1301265509%7C1225620449%7C650113260",
+    "cita": "institution        = {{Institution:Metropolitan Museum of Art}}",
+    "respalda": "autor, tema, fecha o museo de la obra"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "5e1da7e413a97012"
+ }
+}

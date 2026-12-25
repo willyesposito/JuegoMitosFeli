@@ -178,7 +178,7 @@ button.carta:active { scale: .965; }
 .renglon:disabled { cursor: default; opacity: .72; }
 
 /* Cómo lo imaginaron otros */
-.obras { display: flex; flex-direction: column; padding: 0; background: rgba(8, 5, 24, .94); }
+.obras { display: flex; flex-direction: column; padding: 0; background: rgb(8, 5, 24); }
 .obras .barra { width: 100%; max-width: 640px; margin: 0 auto; }
 .obras-lista { flex: 1; min-height: 0; display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
 .obras-lista figure { flex: 0 0 100%; scroll-snap-align: center; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 14px; padding: 8px 20px; min-height: 0; }
