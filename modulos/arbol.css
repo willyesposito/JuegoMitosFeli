@@ -15,6 +15,10 @@
 .arbol-nodo b { position: absolute; top: 42px; left: 0; translate: -50% 0; width: max-content; max-width: 196px; padding: 4px 12px 5px; border-radius: 9px; corner-shape: scoop; background: rgba(var(--tinte), .92); border: 1px solid rgba(255, 216, 103, .42); font: 800 1.125rem/1.1 var(--inscripcion); color: var(--oro-claro); text-align: center; }
 .arbol-nodo b.largo { font-size: 1rem; }
 .arbol-nodo.dorado b { top: 52px; }
+/* qué es de quien se eligió: padre, hija, hermano */
+.arbol-papel { position: absolute; bottom: 38px; left: 0; translate: -50% 0; width: max-content; max-width: 170px; padding: 3px 12px 4px; border-radius: 99px; background: var(--oro-claro); font: 800 1.0625rem/1.1 var(--voz); color: #2a1a4a; text-align: center; box-shadow: 0 2px 8px rgba(4, 2, 14, .6); }
+.arbol-nodo.dorado .arbol-papel { bottom: 48px; }
+.arbol-nodo.brote .arbol-papel { bottom: 22px; }
 /* parientes sin carta: un brote chico */
 .arbol-nodo.brote .arbol-medalla { left: -27px; top: -27px; width: 54px; height: 54px; border-width: 2.5px; color: var(--laurel); background: radial-gradient(circle at 50% 30%, #2c5140, #10231f) padding-box, linear-gradient(145deg, #d9f2b4, #5b8a4a 50%, #b9dc8a) border-box; }
 .arbol-nodo.brote .icono-ui { width: 28px; height: 28px; }
@@ -34,6 +38,7 @@
 
 /* de lejos, el nombre crece para seguir leyéndose; de muy lejos quedan las caras */
 .medio .arbol-nodo b { scale: min(1.45, calc(.62 / var(--k))); transform-origin: 50% 0; }
+.medio .arbol-papel { scale: min(1.45, calc(.62 / var(--k))); transform-origin: 50% 100%; }
 .lejos .arbol-nodo b, .lejos .arbol-sueltos { display: none; }
 .lejos .arbol-nodo.carta .arbol-medalla { scale: 1.12; }
 
@@ -52,6 +57,7 @@
 .arbol-bloque h3 { margin-bottom: 7px; font: 800 1.0625rem/1.2 var(--voz); color: var(--oro); }
 .arbol-fila { display: flex; flex-wrap: wrap; gap: 9px; margin-bottom: 13px; }
 .arbol-ficha { min-height: 48px; }
+.arbol-ficha small { display: block; font: 500 1rem/1.1 var(--voz); color: var(--oro-claro); }
 .arbol-ficha.dormido { padding-right: 6px; border-style: dashed; color: #a9a0cf; }
 .arbol-ficha.dormido .ficha-dibujo { color: #a9a0cf; font: 800 1.2rem/1 var(--inscripcion); }
 .arbol-ficha .ficha-dibujo .icono-ui { width: 24px; height: 24px; color: var(--laurel); }

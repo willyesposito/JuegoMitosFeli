@@ -185,19 +185,19 @@ Willy pidió hacerla en las tres dificultades. No está en la portada. Se prueba
 * **Melodías reales:** la de Sícilo (partitura de Monro, 1894, con su corrección de la p. 145) y el ritmo de sílabas del canto XVIII de Brinton. Lo demás es composición propia y se cuenta así.
 * **Idea abierta:** para el norte, "Drømde mik en drøm i nat" (Codex Runicus). Falta una transcripción que se pueda abrir desde acá para comprobarla.
 
-## 4 quinquies. El Árbol de los Dioses (en borrador, 2026-12-25)
+## 4 quinquies. El Árbol de los Dioses (publicado el 2026-12-24)
 
-Pedido por Willy el 2026-12-24. Se prueba en `arbol.html?borrador` y, con pocas cartas, en `arbol.html?borrador=nueva`.
+Pedido por Willy el 2026-12-24 y publicado ese día, con los parentescos dichos con todas las letras (padre, madre, hijo, hermana, pareja). Se prueba sin tocar la partida en `arbol.html?borrador` y, con pocas cartas, en `arbol.html?borrador=nueva`.
 
 * **Objetivo:** ver quién es hijo de quién en un árbol que crece con cada carta.
-* **Disparador:** botón en Héroes y Dioses (`boton-arbol`), oculto hasta que haya un árbol publicado.
+* **Disparador:** botón en Héroes y Dioses (`boton-arbol`).
 * **Secuencia:**
 
 | Paso | Sistema/Dato | Acción de la jugadora | Resultado |
 |---|---|---|---|
 | 1 | `data/arbol.json`, uno por mitología | Elige un árbol en la fila de abajo | El árbol crece desde la raíz; si hay cartas nuevas, brotan solo sus ramas |
 | 2 | `personas` | Lo arrastra y lo agranda | Recorre la familia |
-| 3 | `uniones` | Toca a alguien | Se prenden sus ramas y se lee de quién viene, quién lo cuenta y, si hay, la otra versión |
+| 3 | `uniones` | Toca a alguien | Se prenden sus ramas y cada pariente muestra qué es (`parentescos()`, con el género en `es` y, si hay hijos de distinto padre, `de`); se lee quién lo cuenta y, si hay, la otra versión |
 
 * **Fuente de capítulos:** ninguna. No da sobres ni capítulos.
 * **Excepciones:** no hay forma de fallar. Un personaje sin descubrir no muestra el nombre, y un relato espera a que estén descubiertos todos los que nombra (`nombra` en el dato; lo controla `validar_repo.py`).
@@ -205,7 +205,6 @@ Pedido por Willy el 2026-12-24. Se prueba en `arbol.html?borrador` y, con pocas 
 * **Nota de suavizado:** los amores se cuentan con «tuvo con» y sin detalle; de Urano se dice que «algo del Cielo cayó al mar»; de Rea Silvia, solo que tuvo mellizos; de Pasífae, que se enamoró del toro por un castigo; de Medusa, que Perseo la venció. Que Edipo se casó con su madre no figura en el árbol.
 * **Interpretación artística:** el árbol, las hojas y flores de cada cultura, los aros enlazados de las parejas y el paisaje de fondo.
 * **Archivos:** `arbol.html`, `modulos/arbol.js`, `modulos/arbol.css`, `modulos/carta3d/arbol.js`, `data/arbol.json`, `imagenes/pantallas/arbol.webp`. Una carta nueva del roster tiene que sumarse a `personas` y `uniones`, o a `sueltos`.
-* **Al publicar:** `"estado": "publicado"` en cada árbol de `data/arbol.json`. El botón aparece solo.
 
 ## 4 sexies. El Duelo de Cartas (en borrador, 2026-12-25)
 
