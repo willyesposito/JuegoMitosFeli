@@ -247,6 +247,7 @@ function normalizarPerfil(p) {
   if (p.espejo && Array.isArray(p.espejo.completados)) base.espejo = p.espejo;
   if (p.reliquias && Array.isArray(p.reliquias.completados)) base.reliquias = p.reliquias;
   if (p.encrucijada && Array.isArray(p.encrucijada.completados)) base.encrucijada = p.encrucijada;
+  if (p.duelo && Number.isInteger(p.duelo.jugados)) base.duelo = p.duelo;
   // Minijuegos de las mitologías nuevas (modulos/aventura.js, progresoAventura()).
   // `pagados`: las partes que ya dieron su sobre. Volver a jugar borra `completos`, no esto.
   for (const id of ["balanza", "puente", "mictlan"]) if (p[id] && Array.isArray(p[id].completos)) {
@@ -742,7 +743,10 @@ function pistasDelTapiz(p, cuantas) {
 
 /* ---------- Cómo se ganan los sobres ----------
    Uno por cada aventura terminada por primera vez. Si no queda ninguna nueva,
-   repetir también da, así nunca se traba. */
+   repetir también da, así nunca se traba.
+   El Duelo de Cartas queda afuera de esta lista a propósito: hace falta otra persona,
+   y si contara como aventura pendiente, repetir las demás no daría sobre hasta jugarlo.
+   El suyo lo da modulos/duelo.js, al terminar el primero. */
 
 const MODULOS_AVENTURA = {
   cielo:  { nombre: "El Cielo de los Mitos", href: id => `cielo.html?const=${id}` },

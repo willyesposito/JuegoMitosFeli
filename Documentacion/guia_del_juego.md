@@ -2,7 +2,7 @@
 
 Cómo funciona Mundo de Mitos hoy: qué desbloquea qué, cuándo hay premio, qué pasa al fallar y qué cambia con la dificultad.
 
-Al día con la versión **3.47.0** (25/12/2026). Describe lo que está publicado. Lo que está en borrador figura aparte, al final.
+Al día con la versión **3.48.0** (24/12/2026). Describe lo que está publicado. Lo que está en borrador figura aparte, al final.
 
 ## 1. El juego en un minuto
 
@@ -53,6 +53,7 @@ Cambia cuánto exige cada juego, no a qué se puede acceder.
   - cada constelación, mito ordenado, viaje o par del Espejo;
   - cada encrucijada (la primera respuesta) y cada reliquia rescatada;
   - cada caso de la Balanza, cada día del Puente y cada etapa del Mictlán.
+- **1 por el primer Duelo de Cartas** terminado, gane quien gane.
 - **Repetir** da sobre solo cuando no queda ninguna aventura nueva disponible. Los pares del Espejo y las reliquias no se repiten. En el Puente y el Mictlán, repitiendo, solo cuenta el recorrido entero.
 - Cuando ya no queda nada por salir, no se dan más.
 
@@ -190,6 +191,19 @@ En Fácil, además, las piedras de los días 1 y 5 ya vienen giradas como van.
 
 **Dificultad en el Mictlán:** en Difícil no se marca dónde va a haber peligro y la serpiente queda siempre a oscuras (en Fácil hay un destello cada 2 pasos y en Normal cada 4). El viento da menos tiempo y el río empuja más rápido cuanto más alta la dificultad.
 
+### Para jugar de a dos
+
+**El Duelo de Cartas.** Un juego para dos personas en la misma pantalla, el Sol y la Luna, con las cartas descubiertas en la partida abierta. Está en la portada, entre las islas lejanas. Con pocas cartas la isla dice "faltan cartas".
+
+- **Reparto:** seis cartas para cada uno, al azar y parejas en oro, plata y bronce. Hacen falta unas 14 cartas descubiertas.
+- **Rondas:** son seis, una por atributo. Uno elige el atributo y pone una carta, y el otro responde. Gana el número más alto. Se turnan para abrir, y cada carta y cada atributo se usan una sola vez.
+- **Todo a la vista:** al tocar un atributo, las doce cartas muestran su número. Quien abre puede cambiar de idea hasta que le responden; quien responde, hasta tocar "¡Duelo!".
+- **Empate:** cada uno sigue una luz con un dedo y gana quien la pierde menos veces. Si quedan igualados hay una segunda vuelta, y si vuelven a igualar es un punto para cada uno. La velocidad de la luz es la misma para los dos y depende de la dificultad de la partida.
+- **Asientos:** se elige si están enfrentados (las cartas de la Luna se ven dadas vuelta) o del mismo lado. Con el celular acostado es siempre del mismo lado.
+- Nadie pierde cartas y no hay reloj. En el duelo siguiente arranca el otro.
+
+El primer duelo que se termina en cada partida da un sobre, gane quien gane. Los siguientes no dan. No enciende capítulos ni cuenta como aventura pendiente, así que quien juega sola no se pierde nada.
+
 ## 6. Opciones para quien administra
 
 En la portada, en el botón de opciones: sonido, música de fondo, de dónde sale la música, perfiles, **guardar y recuperar una copia** de la partida (un archivo, no se manda a ningún lado), **cargar el mazo inicial** (suma cartas sin pasar por el Oráculo) y **reiniciar** el perfil (se pierde todo).
@@ -234,17 +248,6 @@ Falta decidir antes de publicarlo: si se abre desde el principio o al conseguir 
 - Es para mirar y leer: no da sobres ni capítulos, no se puede perder y es igual en las tres dificultades.
 
 Al publicarlo, aparece un botón con un arbolito en Héroes y Dioses, al lado del buscador.
-
-**El Duelo de Cartas.** Un juego para dos personas en la misma pantalla, el Sol y la Luna, con las cartas descubiertas en la partida abierta. No está en la portada ni guarda nada: se prueba agregando `duelo.html?borrador` a la dirección del juego.
-
-- **Reparto:** seis cartas para cada uno, al azar y parejas en oro, plata y bronce. Hacen falta unas 14 cartas descubiertas.
-- **Rondas:** son seis, una por atributo. Uno elige el atributo y pone una carta, y el otro responde. Gana el número más alto. Se turnan para abrir, y cada carta y cada atributo se usan una sola vez.
-- **Todo a la vista:** al tocar un atributo, las doce cartas muestran su número. Quien abre puede cambiar de idea hasta que le responden; quien responde, hasta tocar "¡Duelo!".
-- **Empate:** cada uno sigue una luz con un dedo y gana quien la pierde menos veces. Si quedan igualados hay una segunda vuelta, y si vuelven a igualar es un punto para cada uno. La velocidad de la luz es la misma para los dos y depende de la dificultad de la partida.
-- **Asientos:** se elige si están enfrentados (las cartas de la Luna se ven dadas vuelta) o del mismo lado. Con el celular acostado es siempre del mismo lado.
-- Nadie pierde cartas y no hay reloj. En el duelo siguiente arranca el otro.
-
-Al publicarlo, el primer duelo terminado da un sobre, gane quien gane. En la prueba todavía no lo da.
 
 ## 8. Cosas para revisar
 

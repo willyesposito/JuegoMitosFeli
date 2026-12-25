@@ -16,15 +16,16 @@ const MODULOS = [
   { id: "ordena",    nombre: "Ordená el Mito",  icono: "ordena",    href: "ordena.html",    alto: [.25, .845, .38, 13],  ancho: [.395, .52, .40, 13] },
   { id: "mapa",      nombre: "El Mapa",         icono: "mapa",      href: "mapa.html",      alto: [-.22, .870, .42, 12.5], ancho: [-.40, .66, .42, 12.5] },
   { id: "espejo",    nombre: "El Espejo",       icono: "espejo",    href: "espejo.html",    alto: [.27, .555, .37, 15],  ancho: [.285, .68, .40, 15] },
-  { id: "balanza",     nombre: "La Balanza de Maat", icono: "balanza",     href: "balanza.html",     grupo: 1, alto: [-.18, .300, .48, 14.5], ancho: [-.365, .62, .46, 13.5] },
-  { id: "puente",      nombre: "El Puente de Rama",  icono: "puente",      href: "puente.html",      grupo: 1, alto: [.20, .575, .46, 14],   ancho: [-.185, .48, .44, 15],
+  { id: "balanza",     nombre: "La Balanza de Maat", icono: "balanza",     href: "balanza.html",     grupo: 1, alto: [-.18, .300, .48, 14.5], ancho: [-.385, .64, .42, 13.5] },
+  { id: "puente",      nombre: "El Puente de Rama",  icono: "puente",      href: "puente.html",      grupo: 1, alto: [.26, .545, .42, 14],   ancho: [-.235, .47, .40, 15],
     espera: "Vas a encajar piedras para cruzar el mar hasta Lanka. Se abre cuando llegue la carta de Rama." },
-  { id: "mictlan",     nombre: "El Viaje al Mictlán", icono: "mictlan",    href: "mictlan.html",     grupo: 1, alto: [-.20, .840, .46, 12.5], ancho: [.015, .66, .50, 12.5],
+  { id: "mictlan",     nombre: "El Viaje al Mictlán", icono: "mictlan",    href: "mictlan.html",     grupo: 1, alto: [-.20, .840, .46, 12.5], ancho: [-.055, .67, .48, 12.5],
     espera: "Vas a guiar a un perro por el camino más largo de los mitos aztecas. Se abre cuando llegue la carta de Mictlantecuhtli." },
-  { id: "encrucijada", nombre: "La Encrucijada",     icono: "encrucijada", href: "encrucijada.html", grupo: 1, alto: [.29, .195, .33, 18],  ancho: [.205, .46, .40, 16],
+  { id: "encrucijada", nombre: "La Encrucijada",     icono: "encrucijada", href: "encrucijada.html", grupo: 1, alto: [.29, .195, .33, 18],  ancho: [.105, .43, .36, 16],
     espera: "Cada desafío va a ser un problema sacado de un mito. Vas a elegir cuál de tus héroes puede resolverlo." },
-  { id: "reliquias",   nombre: "Las Reliquias",      icono: "reliquia",   href: "reliquias.html",   grupo: 1, alto: [.27, .885, .34, 14.5], ancho: [.385, .60, .42, 14],
+  { id: "reliquias",   nombre: "Las Reliquias",      icono: "reliquia",   href: "reliquias.html",   grupo: 1, alto: [.27, .885, .34, 14.5], ancho: [.405, .52, .39, 14],
     espera: "Van a ser objetos de los mitos que quedaron bajo tierra. Vas a limpiarlos y descubrir de quién era cada uno." },
+  { id: "duelo",       nombre: "El Duelo de Cartas", icono: "duelo",      href: "duelo.html",       grupo: 1, alto: [-.24, .595, .36, 14.5], ancho: [.255, .69, .40, 14] },
 ];
 const GRUPOS = ["Islas cercanas", "Islas lejanas"];
 const CLAVE_GRUPO = "mitos-grupo-de-islas"; // al volver de un juego se ve el mismo grupo
@@ -117,6 +118,13 @@ async function progresoReliquias() {
   return fraccion(disponibles.filter(r => (estado.reliquias?.completados || []).includes(r.id)).length, disponibles.length, "por abrir");
 }
 
+// el Duelo no se completa: su isla brilla entera desde que se jugó el primero
+async function progresoDuelo() {
+  if (DUELO.estado !== "publicado") return null;
+  if (!repartirDuelo(personajes.filter(p => estaDesbloqueada(p.id)))) return { texto: "faltan cartas", luz: 0 };
+  return { texto: "para jugar de a dos", luz: estado.duelo ? 1 : .3 };
+}
+
 // los tres minijuegos de modulos/aventura.js: "final" vale por todas las etapas,
 // porque al volver a jugar se empiezan de nuevo
 async function progresoEtapas(id, campo) {
@@ -130,7 +138,7 @@ async function progresoEtapas(id, campo) {
 const PROGRESO_POR_MODULO = {
   oraculo: progresoOraculo, coleccion: progresoColeccion, cielo: progresoCielo,
   mapa: progresoMapa, ordena: progresoOrdena, espejo: progresoEspejo,
-  encrucijada: progresoEncrucijada, reliquias: progresoReliquias,
+  encrucijada: progresoEncrucijada, reliquias: progresoReliquias, duelo: progresoDuelo,
   balanza: () => progresoEtapas("balanza", "casos"),
   puente: () => progresoEtapas("puente", "dias"),
   mictlan: () => progresoEtapas("mictlan", "etapas"),

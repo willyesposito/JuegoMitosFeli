@@ -62,6 +62,26 @@ export const ISLAS_LEJANAS = {
     const s = resplandor([2.2, 1.3, .55], 1.2); s.position.set(.62, .42, -.30);
     return { L, luz: [.34, .66, .16], color: [2.0, 1.15, .75], vivo: [s], aros: sueltas, y: 0, mueve(t, k, P) { P.forEach((m, i) => { m.position.set(sueltas[i].x, -.012 + Math.sin(t * .9 + i * 2) * .012, sueltas[i].z); m.rotation.set(Math.sin(t * .7 + i) * .06, i, Math.sin(t * .8 + i * 3) * .06); }); s.material.uniforms.uK.value = .14 + .40 * k; } };
   },
+  // La mesa del duelo: el sol de un lado, la luna del otro y dos cartas que se miden en el aire
+  duelo() {
+    const PLATA = [.72, .80, .95], L = [isla({ semilla: 53, hondo: 1.5, pasto: [.17, .19, .20] }), ...escalones(3, .60, .055)], oro = { c: ORO, m: 1 }, plata = { c: PLATA, m: 1 };
+    // `g`: el grosor. La luna se recorta de un círculo con otro corrido
+    const luna = (r, g, o) => { const s = new T.Shape(), a = .5; s.absarc(0, 0, r, a, TAU - a, false); s.absarc(r * .35, 0, r * .713, TAU - .737, .737, true); return pieza(new T.ExtrudeGeometry(s, { depth: g, bevelEnabled: false, curveSegments: 40 }), o); };
+    const sol = (r, g, o) => [pieza(cil(r * .56, r * .56, g, 32), { ...o, r: [Math.PI / 2, 0, 0], p: [0, 0, g / 2] }), ...veces(12, i => { const a = i * TAU / 12, q = i % 2 ? .82 : 1; return [pieza(new T.ConeGeometry(r * .13, r * .40 * q, 4), { ...o, r: [0, 0, a - Math.PI / 2], p: [Math.cos(a) * r * (.60 + .20 * q), Math.sin(a) * r * (.60 + .20 * q), g / 2] })]; })];
+    // la mesa: un aro mitad de oro y mitad de plata
+    L.push(...[[0, oro], [Math.PI, plata]].map(([a, o]) => pieza(new T.TorusGeometry(.43, .018, 8, 40, Math.PI), { ...o, r: [Math.PI / 2, 0, a + Math.PI / 2], p: [0, .168, 0] })), pieza(cil(.12, .15, .05, 32), { c: por(MARMOL, .85), p: [0, .19, 0] }), pieza(toro(.12, .012), { ...oro, r: [Math.PI / 2, 0, 0], p: [0, .215, 0] }));
+    // dos columnas, cada una con su astro
+    L.push(...mueve(columna(.50, .068), { p: [-.76, -.03, -.12] }), ...mueve(columna(.50, .068), { p: [.76, -.03, -.12] }));
+    L.push(...mueve(sol(.19, .04, { c: [2.0, 1.15, .36], e: .7 }), { p: [-.76, .82, -.12], r: [0, .12, 0] }), pieza(cil(.02, .035, .08, 12), { ...oro, p: [-.76, .64, -.10] }), ...mueve([luna(.17, .045, { c: [1.0, 1.25, 1.9], e: .7 })], { p: [.76, .82, -.12], r: [0, -.12, 0] }), pieza(cil(.02, .035, .08, 12), { ...plata, p: [.76, .64, -.10] }));
+    L.push(...cipres(.46, -.34, -.74, 0, 14), ...cipres(.40, .36, -.76, 0, 15), pieza(bola(.07, 1), { c: VOLCAN, p: [.60, .02, .52], s: [1, .7, 1] }));
+    const carta = (tela, marco, dibujo) => junta([pieza(caja(.40, .58, .022), marco), pieza(caja(.35, .53, .030), { c: tela, e: .22 }), ...[-1, 1].flatMap(s => mueve(dibujo(), { p: [0, 0, .015], r: [0, s < 0 ? Math.PI : 0, 0] }))]);
+    const C = [{ g: carta([.46, .10, .10], oro, () => sol(.135, .012, { c: [2.4, 1.35, .40], e: 1.2 })) }, { g: carta([.08, .13, .42], plata, () => [luna(.115, .012, { c: [1.2, 1.6, 2.5], e: 1.2 })]) }];
+    const s = resplandor([1.7, 1.35, 1.6], 1.5); s.position.y = .66;
+    return { L, luz: [0, .66, .22], color: [1.6, 1.25, 1.35], vivo: [s], aros: C, y: .66, mueve(t, k, P) {
+      // se acercan despacio, casi se tocan y vuelven
+      const q = .5 + .5 * Math.sin(t * .9), z = q * q * (3 - 2 * q); P.forEach((m, i) => { const l = i * 2 - 1; m.position.set(l * (.335 - .10 * z), Math.sin(t * 1.1 + i * 2) * .018, 0); m.rotation.set(0, -l * (.30 + .22 * z), l * (.10 + .10 * z)); });
+      s.material.uniforms.uK.value = .06 + (.12 + .30 * z) * k; } };
+  },
   // La entrada al Mictlán: un templo escalonado con la puerta encendida y flores de cempasúchil
   mictlan() {
     const L = [isla({ semilla: 47, hondo: 1.75, pasto: [.20, .17, .20], piedra: [.27, .23, .29] })], h = .135, n = 5, NARANJA = [1.35, .52, .08];
