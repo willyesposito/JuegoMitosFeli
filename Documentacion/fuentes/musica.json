@@ -1,0 +1,123 @@
+{
+ "musica:mundo": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Monro, The Modes of Ancient Greek Music",
+    "url": "https://www.gutenberg.org/cache/epub/40288/pg40288.txt",
+    "cita": "ancient lyre, with its fixed and conventional number of strings",
+    "respalda": "Los griegos tocaban la lira; la melodía es propia y así se dice"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "d4fe13125eedb2ed"
+ },
+ "musica:griega": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Monro, The Modes of Ancient Greek Music",
+    "url": "https://www.gutenberg.org/cache/epub/40288/pg40288.txt",
+    "cita": "so-called Seikelos inscription from Tralles",
+    "respalda": "Es una inscripción de Tralles y se la conoce por Sícilo"
+   },
+   {
+    "obra": "Monro, The Modes of Ancient Greek Music",
+    "url": "https://www.gutenberg.org/cache/epub/40288/pg40288.txt",
+    "cita": "which gives a musical setting of four short gnomic sentences",
+    "respalda": "Cuatro versos cortos con música"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "b99b59c77e19b4aa"
+ },
+ "musica:nordica": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Edda prosaica (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "He has a trumpet called the Gjallarhorn, and when he blows it it can be heard in all the worlds",
+    "respalda": "El cuerno de Heimdall se oye en todos los mundos"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "c4e1c55b8e845a13"
+ },
+ "musica:romana": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Tito Livio, Historia de Roma, IX 30",
+    "url": "https://www.gutenberg.org/cache/epub/10907/pg10907.txt",
+    "cita": "went off in a body to Tibur; so that there was not one left in the city to play at the sacrifices",
+    "respalda": "Los flautistas se fueron todos y tocaban en las ceremonias"
+   },
+   {
+    "obra": "Tito Livio, Historia de Roma, IX 30",
+    "url": "https://www.gutenberg.org/cache/epub/10907/pg10907.txt",
+    "cita": "they sent envoys to Tibur to endeavour that these men might be sent back to Rome",
+    "respalda": "Roma los hizo volver"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "1ad93fcbfeceb35c"
+ },
+ "musica:egipcia": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Heródoto, Historias II 60 (trad. Macaulay)",
+    "url": "https://www.gutenberg.org/cache/epub/2707/pg2707.txt",
+    "cita": "some of the women have rattles and rattle with them, while some of the men play the flute during the whole time of the voyage, and the rest, both women and men, sing and clap their hands",
+    "respalda": "Sonajeros, flautas, canto y palmas en el viaje a Bubastis"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "4538a5da0b5137e0"
+ },
+ "musica:hindu": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Ramayana (trad. Griffith), libro I",
+    "url": "https://www.gutenberg.org/cache/epub/24869/pg24869.txt",
+    "cita": "In every street is heard the lute, The drum, the tabret, and the flute",
+    "respalda": "La música en las calles de Ayodhya"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "e349baac7c088231"
+ },
+ "musica:azteca": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Brinton, Ancient Nahuatl Poetry",
+    "url": "https://www.gutenberg.org/cache/epub/12219/pg12219.txt",
+    "cita": "Tico, tico, toco, toto, and as the song approaches the end, tiqui, titi, tito, titi",
+    "respalda": "El ritmo anotado con sílabas"
+   },
+   {
+    "obra": "Brinton, Ancient Nahuatl Poetry",
+    "url": "https://www.gutenberg.org/cache/epub/12219/pg12219.txt",
+    "cita": "The end was covered with tanned deerskin, firmly stretched",
+    "respalda": "El huehuetl tiene parche de cuero"
+   },
+   {
+    "obra": "Brinton, Ancient Nahuatl Poetry",
+    "url": "https://www.gutenberg.org/cache/epub/12219/pg12219.txt",
+    "cita": "The teponaztli, he states, could yield but two notes",
+    "respalda": "El teponaztli da dos notas"
+   },
+   {
+    "obra": "Brinton, Ancient Nahuatl Poetry",
+    "url": "https://www.gutenberg.org/cache/epub/12219/pg12219.txt",
+    "cita": "The _teponaztli_ was a cylindrical block of wood hollowed out below",
+    "respalda": "El teponaztli es de madera"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "f5d9c86714252b32"
+ }
+}

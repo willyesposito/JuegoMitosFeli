@@ -28,7 +28,7 @@
   <link rel="stylesheet" href="tema.css">
   <link rel="stylesheet" href="hub.css">
 </head>
-<body class="hub-body">
+<body class="hub-body" data-ambiente="mundo">
 
   <main class="hub-portada">
     <div class="hub-cielo" id="hub-cielo" aria-hidden="true"></div>
@@ -89,6 +89,8 @@
       <i class="greca" aria-hidden="true"></i>
       <div class="renglones">
         <button class="renglon" id="boton-sonido"><i data-icono="sonido"></i><span>Sonido</span><i class="interruptor"></i></button>
+        <button class="renglon" id="boton-musica"><i data-icono="lira"></i><span>Música de fondo</span><i class="interruptor"></i></button>
+        <button class="renglon" id="boton-origen-musica"><i data-icono="libro"></i><span>De dónde sale la música</span></button>
         <button class="renglon" id="boton-perfiles-config"><i data-icono="perfiles"></i><span>Perfiles</span></button>
       </div>
       <p class="ventana-aparte">Zona para personas grandes</p>
@@ -106,6 +108,7 @@
   <script src="nucleo.js"></script>
   <script src="iconos-ui.js"></script>
   <script src="pantalla.js"></script>
+  <script src="ambiente.js"></script>
   <script src="tutorial.js"></script>
   <script src="hub.js"></script>
 </body>

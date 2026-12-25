@@ -69,6 +69,8 @@ def unidades():
         u[f"lira:{x['id']}"] = x
     for k, v in leer("datos_ola1.json")["superPorques"].items():
         u[f"superporque:{k}"] = v
+    for x in leer("musica.json"):
+        u[f"musica:{x['id']}"] = x
     for x in leer("galeria_obras.json"):
         u[f"galeria:{Path(x['archivo']).stem}"] = x
     return u

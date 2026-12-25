@@ -29,7 +29,7 @@
   <link rel="stylesheet" href="estilos.css">
   <link rel="stylesheet" href="modulos/carta3d/carta3d.css">
 </head>
-<body>
+<body data-ambiente="mundo">
   <img class="lamina" src="imagenes/pantallas/coleccion.webp" alt="" aria-hidden="true">
 
   <div class="pantalla" id="pantalla">
@@ -102,6 +102,8 @@
       <h2 id="titulo-config">Opciones</h2><i class="greca" aria-hidden="true"></i>
       <div class="renglones">
         <button class="renglon" id="boton-sonido"><i data-icono="sonido"></i><span>Sonido</span><i class="interruptor"></i></button>
+        <button class="renglon" id="boton-musica"><i data-icono="lira"></i><span>Música de fondo</span><i class="interruptor"></i></button>
+        <button class="renglon" id="boton-origen-musica"><i data-icono="libro"></i><span>De dónde sale la música</span></button>
       </div>
       <p class="ventana-aparte">Zona para personas grandes</p>
       <div class="renglones">
@@ -116,6 +118,7 @@
   <script src="nucleo.js"></script>
   <script src="iconos-ui.js"></script>
   <script src="pantalla.js"></script>
+  <script src="ambiente.js"></script>
   <script src="festejo.js"></script>
   <script src="app.js"></script>
 </body>

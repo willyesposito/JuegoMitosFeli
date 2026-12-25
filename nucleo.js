@@ -1206,6 +1206,7 @@ function sonar(nombre, extra) {
 function alternarSonido() {
   sonidoActivo = !sonidoActivo;
   localStorage.setItem("feli-sonido", sonidoActivo ? "on" : "off");
+  dispatchEvent(new Event("mitos-sonido")); // la música de fondo (ambiente.js) también obedece
   return sonidoActivo;
 }
 

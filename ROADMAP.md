@@ -168,6 +168,7 @@ Willy pidió hacerla en las tres dificultades. No está en la portada. Se prueba
 | 2. La pelea | `pelea` | Dos cuerdas a la vez, sostenidas | La fogata se calma y aparece el cielo que canta Orfeo |
 | 3. Los remos | `remos` | Deslizar por todas las cuerdas; en Normal y Difícil, también con dos dedos hacia afuera | El Argo avanza y lo siguen los peces |
 | 4. Las sirenas | `sirenas` | Todo mezclado; en Normal y Difícil, una mano sostiene y la otra toca | La lira tapa las voces |
+| 5. Una canción de verdad | `sicilo` | Tocar los cuatro versos de la canción de Sícilo, de a una nota | Se enciende un renglón de la columna por verso, y al final suena entera con su ritmo |
 
 * **Fuente de capítulos:** ninguna todavía. Orfeo ya tiene 4 capítulos, el tope de un plateado.
 * **Excepciones:** una cuerda equivocada suena apagada; la canción espera. En la compu se sostiene con el número del teclado que muestra la luz azul y se toca con el mouse (Willy, 2026-12-23). En una pantalla de un solo toque, lo que va junto se toca de a uno.
@@ -176,6 +177,13 @@ Willy pidió hacerla en las tres dificultades. No está en la portada. Se prueba
 * **Interpretación artística:** las sirenas se ven como tres luces en las rocas; la fogata que se calma y el camino dorado del sol acompañan lo que cuenta la canción.
 * **Falta decidir (Willy):** si se abre desde el principio o con la carta de Orfeo, y qué premio da.
 * **Al publicar:** `"estado": "publicado"` en `data/lira.json`; sumar `lira` a `AVENTURAS`, `MODULOS_AVENTURA`, `cargarAventuras` y `normalizarPerfil` en `nucleo.js`; en `modulos/lira.js`, cambiar `terminadas` por `progresoAventura` y `completarAventura`; hacer su isla y registrarlo en `hub.js`.
+
+## 4 quater. Música de fondo (publicada el 2026-12-24, a pedido de Willy)
+
+* **Objetivo:** que cada mitología suene distinta y se sepa qué es antiguo y qué es nuevo.
+* **Archivos:** `ambiente.js` (sin archivos de audio, todo WebAudio), `data/musica.json`, `Documentacion/fuentes/musica.json`. Cada HTML dice su lugar en `<body data-ambiente>`; los módulos lo cambian con `ambiente(mitologia)`.
+* **Melodías reales:** la de Sícilo (partitura de Monro, 1894, con su corrección de la p. 145) y el ritmo de sílabas del canto XVIII de Brinton. Lo demás es composición propia y se cuenta así.
+* **Idea abierta:** para el norte, "Drømde mik en drøm i nat" (Codex Runicus). Falta una transcripción que se pueda abrir desde acá para comprobarla.
 
 ## 5. Checklist antes de publicar algo en vivo
 

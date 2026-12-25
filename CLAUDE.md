@@ -131,7 +131,7 @@ Cuando diseñes o documentes un módulo nuevo, usá esta estructura en `ROADMAP.
 
 ## 6. Mapa de Archivos
 
-**En la raíz:** los HTML de entrada (`index.html`, `coleccion.html`, `oraculo.html`, `cielo.html`, `mapa.html`, `ordena.html`, `espejo.html`, `encrucijada.html`, `reliquias.html`), `nucleo.js` (estado y persistencia compartidos, key `feli-mitos-v2`, 5 perfiles), `app.js` y `estilos.css` (Colección), `hub.js` y `hub.css` (portada), `tema.css` y `pantalla.js` (lenguaje visual común de todas las pantallas), `festejo.js` (la carta que completa su historia cambia de metal en el momento, en cualquier juego), `iconos.js`, `iconos-ui.js`, `sw.js` y `fonts/`. Las librerías (Three.js y GSAP) viven en `lib/`.
+**En la raíz:** los HTML de entrada (`index.html`, `coleccion.html`, `oraculo.html`, `cielo.html`, `mapa.html`, `ordena.html`, `espejo.html`, `encrucijada.html`, `reliquias.html`), `nucleo.js` (estado y persistencia compartidos, key `feli-mitos-v2`, 5 perfiles), `app.js` y `estilos.css` (Colección), `hub.js` y `hub.css` (portada), `tema.css` y `pantalla.js` (lenguaje visual común de todas las pantallas), `ambiente.js` (la música de fondo de cada lugar; textos en `data/musica.json`), `festejo.js` (la carta que completa su historia cambia de metal en el momento, en cualquier juego), `iconos.js`, `iconos-ui.js`, `sw.js` y `fonts/`. Las librerías (Three.js y GSAP) viven en `lib/`.
 
 **Minijuegos de las mitologías nuevas (diciembre 2026):** `balanza.html`, `puente.html` y `mictlan.html`, con sus archivos del mismo nombre en `modulos/`, `modulos/carta3d/` y `data/`. Comparten `modulos/aventura.js`. Ver `ROADMAP.md` §4 bis.
 

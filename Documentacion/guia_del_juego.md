@@ -2,7 +2,7 @@
 
 Cómo funciona Mundo de Mitos hoy: qué desbloquea qué, cuándo hay premio, qué pasa al fallar y qué cambia con la dificultad.
 
-Al día con la versión **3.43.0** (24/12/2026). Describe lo que está publicado. Lo que está en borrador figura aparte, al final.
+Al día con la versión **3.44.0** (24/12/2026). Describe lo que está publicado. Lo que está en borrador figura aparte, al final.
 
 ## 1. El juego en un minuto
 
@@ -192,15 +192,21 @@ En Fácil, además, las piedras de los días 1 y 5 ya vienen giradas como van.
 
 ## 6. Opciones para quien administra
 
-En la portada, en el botón de opciones: sonido, perfiles, **guardar y recuperar una copia** de la partida (un archivo, no se manda a ningún lado), **cargar el mazo inicial** (suma cartas sin pasar por el Oráculo) y **reiniciar** el perfil (se pierde todo).
+En la portada, en el botón de opciones: sonido, música de fondo, de dónde sale la música, perfiles, **guardar y recuperar una copia** de la partida (un archivo, no se manda a ningún lado), **cargar el mazo inicial** (suma cartas sin pasar por el Oráculo) y **reiniciar** el perfil (se pierde todo).
 
 El progreso vive en cada aparato: el celular y la tablet no comparten partida salvo que se pase la copia.
 
+### La música de fondo
+
+Suena bajito en todas las pantallas desde el primer toque, y cambia según el lugar: Grecia, el norte, Roma, Egipto, India y los aztecas tienen la suya. En la Colección cambia al abrir una carta; en Ordená, Mapa y Reliquias, según de quién sea la historia. Tiene su propio botón en Opciones (portada y Colección) y también se calla al apagar el sonido o al salir del juego.
+
+La de Grecia es antigua de verdad: la canción de Sícilo, nota por nota. El ritmo azteca sale de un canto antiguo que lo anota con sílabas. Las demás melodías son nuevas, porque no hay una antigua para copiar entre las fuentes consultadas, y el juego lo dice en "De dónde sale la música".
+
 ## 7. Cargado pero todavía no publicado
 
-**La Lira de Orfeo.** Un juego de coordinar los dedos con la mirada. No está en la portada ni guarda nada: se prueba agregando `lira.html?borrador` a la dirección del juego (`?borrador=facil` y `?borrador=dificil` para las otras dificultades).
+**La Lira de Orfeo.** Un juego de coordinar los dedos con la mirada, con cinco canciones. La quinta, "Una canción de verdad", es la de Sícilo: se toca la melodía antigua completa, siempre igual, en una lira de ocho cuerdas. No está en la portada ni guarda nada: se prueba agregando `lira.html?borrador` a la dirección del juego (`?borrador=facil` y `?borrador=dificil` para las otras dificultades).
 
-Son cuatro canciones, cada una de un momento del viaje de Orfeo con los argonautas, y cada una se toca distinto. La melodía cambia cada vez.
+Las primeras cuatro canciones son, cada una, de un momento del viaje de Orfeo con los argonautas, y cada una se toca distinto. La melodía cambia cada vez.
 
 - **Los robles:** seguir la luz, de cuerda en cuerda.
 - **La pelea:** tocar dos cuerdas a la vez y sostenerlas.

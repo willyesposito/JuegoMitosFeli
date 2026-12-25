@@ -71,6 +71,7 @@ function situacion(r) {
 function abrir(r) {
   if (ocupada) return;
   actual = r;
+  ambiente(porId(r.personaje).mitologia);
   limpio = 0;
   el("reliquias-hoja").className = "oculto";
   camara?.pon(r.id, situacion(r));

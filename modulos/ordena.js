@@ -260,6 +260,7 @@ function elegir(id) {
   const i = catalogo.findIndex(m => m.id === id);
   if (i === -1) return;
   idx = i;
+  ambiente(porId(actual().personaje).mitologia);
   prepararMito();
   ponerIlustracion();
   render();
