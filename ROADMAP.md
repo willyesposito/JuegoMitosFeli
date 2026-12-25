@@ -207,7 +207,29 @@ Pedido por Willy el 2026-12-24. Se prueba en `arbol.html?borrador` y, con pocas 
 * **Archivos:** `arbol.html`, `modulos/arbol.js`, `modulos/arbol.css`, `modulos/carta3d/arbol.js`, `data/arbol.json`, `imagenes/pantallas/arbol.webp`. Una carta nueva del roster tiene que sumarse a `personas` y `uniones`, o a `sueltos`.
 * **Al publicar:** `"estado": "publicado"` en cada árbol de `data/arbol.json`. El botón aparece solo.
 
-## 4 sexies. Galería de obras reales (ampliada el 2026-12-24, a pedido de Willy)
+## 4 sexies. El Duelo de Cartas (en borrador, 2026-12-25)
+
+Willy aprobó las reglas el 2026-12-24. Se prueba en `duelo.html?borrador` (también `=facil`, `=dificil`, y `=nueva` para ver el aviso de que faltan cartas).
+
+* **Objetivo:** que dos personas jueguen juntas en la misma pantalla y usen los atributos de las cartas.
+* **Disparador:** al publicarlo, su isla en la portada.
+* **Secuencia:**
+
+| Paso | Sistema/Dato | Acción de la jugadora | Resultado |
+|---|---|---|---|
+| 1 | `repartirDuelo` | Eligen quién arranca y cómo están sentados | Seis cartas para cada uno, de a pares del mismo tier |
+| 2 | `Duelo`, seis rondas | Uno elige atributo y carta, el otro responde | Las cartas chocan en 3D y gana el número más alto |
+| 3 | `reliquias-gestos.js` | Si empatan, cada uno sigue su luz con un dedo | Gana quien la pierde menos veces |
+| 4 | Final | Ven las seis rondas | Quién ganó; el próximo lo abre el otro |
+
+* **Fuente de capítulos:** ninguna. El primer duelo da un sobre (decidido por Willy).
+* **Excepciones:** con menos de 14 cartas puede no alcanzar para repartir parejo: la pantalla lo avisa y lleva al Oráculo. Dos empates seguidos con la luz dan un punto a cada uno, así nunca queda trabado. Sin 3D chocan las cartas planas.
+* **Medido:** con las 118 cartas y los dos pensando, quien abre gana 41%, el otro 34% y el resto empata, contando los empates de ronda como cero puntos.
+* **Interpretación artística:** la mesa del sol y la luna es decorativa. Que dos personajes choquen es del juego, no de un mito.
+* **Falta probar:** dos personas a la vez en la tablet de verdad, sobre todo la luz.
+* **Al publicar:** `estado: "publicado"` en `modulos/duelo-reglas.js`; sumar `duelo` a `AVENTURAS`, `MODULOS_AVENTURA` y `normalizarPerfil` en `nucleo.js`; en `terminar()` de `modulos/duelo.js`, llamar a `completarAventura`; hacer su isla y registrarlo en `hub.js`.
+
+## 4 septies. Galería de obras reales (ampliada el 2026-12-24, a pedido de Willy)
 
 * **Estado:** 86 obras de 77 personajes en `data/galeria_obras.json`, con cita en `Documentacion/fuentes/galeria.json`. Las direcciones apuntan a una versión fija de cada ficha de Wikimedia Commons, para que un cambio allá no rompa el control.
 * **Qué entra:** dominio público, CC0 o CC BY con crédito a quien sacó la foto. En esculturas y vasijas se mira también la licencia de la **foto**, no solo la de la obra. Nada de desnudos evidentes ni escenas crudas.
