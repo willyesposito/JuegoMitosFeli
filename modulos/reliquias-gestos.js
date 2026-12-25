@@ -44,15 +44,16 @@ const FRASES = {
 };
 
 /* `gesto` es "acorde" o "<tipo>:<recorrido>". Devuelve con qué pasarle los dedos.
-   alAvanzar(0 a 1, puntos en pantalla) y alGuiar(frase) avisan lo que pasa. */
-function crearGesto({ escena, gesto, nivel, alAvanzar, alGuiar }) {
+   alAvanzar(0 a 1, puntos en pantalla) y alGuiar(frase) avisan lo que pasa.
+   alPerder() avisa que la luz se escapó del dedo que la venía siguiendo (lo cuenta el Duelo). */
+function crearGesto({ escena, gesto, nivel, alAvanzar, alGuiar, alPerder = () => {} }) {
   const N = G_NIVEL[nivel], [tipo, nombre] = gesto.split(":"), dedos = new Map(), acorde = tipo === "acorde";
   const capa = document.createElement("div");
   capa.className = "gesto";
   escena.append(capa);
   let unDedo = navigator.maxTouchPoints < 2;
   let caja, unidad, luces = [], camino = null, cuadro = 0, antes = 0;
-  let avance = 0, impulso = 0, sostenido = 0, hechos = 0, par = null, ganados = [false, false], solos = 0, frase = "", tocado = false;
+  let avance = 0, impulso = 0, sostenido = 0, hechos = 0, par = null, ganados = [false, false], solos = 0, firme = 0, frase = "", tocado = false;
 
   function medir() {
     caja = escena.getBoundingClientRect();
@@ -142,6 +143,8 @@ function crearGesto({ escena, gesto, nivel, alAvanzar, alGuiar }) {
     return mejor;
   }
 
+  function escapa() { if (firme > .3 && avance < 1) alPerder(); firme = 0; }
+
   function vuelta(ahora) {
     cuadro = 0;
     const dt = Math.min(.05, (ahora - antes) / 1000);
@@ -159,6 +162,8 @@ function crearGesto({ escena, gesto, nivel, alAvanzar, alGuiar }) {
       avance = Math.min(1, avance + dt * impulso * N.paso / camino.largo);
       if (avance > antesDe) alAvanzar(avance, lugares().map(enPantalla));
     }
+    // un temblor en el borde de la luz no cuenta como otra vez que se escapó
+    if (todas) firme += dt; else escapa();
     // la ayuda llega de a poco: primero se deja probar
     solos = todas || !tocado ? 0 : solos + dt;
     if (todas) consigna();
@@ -186,7 +191,7 @@ function crearGesto({ escena, gesto, nivel, alAvanzar, alGuiar }) {
       seguir();
     },
     mueve(e) { const d = dedos.get(e.pointerId); if (d) { d.x = e.clientX; d.y = e.clientY; } },
-    sube(e) { dedos.delete(e.pointerId); impulso = 0; seguir(); },
+    sube(e) { dedos.delete(e.pointerId); impulso = 0; if (!dedos.size) escapa(); seguir(); },
     quitar() { cancelAnimationFrame(cuadro); alCambiar.disconnect(); dedos.clear(); capa.remove(); }
   };
 }

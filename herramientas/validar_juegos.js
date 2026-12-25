@@ -203,6 +203,40 @@ function lira() {
   }));
 }
 
+/* ---------- El Duelo de Cartas ---------- */
+
+/* Duelos enteros jugados al azar, con mazos de distinto tamaño y toques fuera de
+   turno en el medio: siempre se llega a la sexta ronda. */
+function duelo() {
+  const j = cargar("nucleo.js", "modulos/reliquias-gestos.js", "modulos/duelo-reglas.js");
+  const { DUELO, ATRIBUTOS_DUELO, repartirDuelo, Duelo, mezclar } = j("({ DUELO, ATRIBUTOS_DUELO, repartirDuelo, Duelo, mezclar })");
+  pide(ATRIBUTOS_DUELO.length === DUELO.cartas, "Duelo: tiene que haber una ronda por atributo");
+  pide(personajes.every(p => ATRIBUTOS_DUELO.every(a => p.atributos[a.clave] >= 1)), "Duelo: a una carta le falta un atributo");
+  const caminos = leer("modulos/duelo.js").match(/const CAMINOS = (\[.*?\]);/), existen = j("Object.keys(RECORRIDOS)");
+  pide(caminos && JSON.parse(caminos[1]).every(c => existen.includes(c)), "Duelo: el desempate usa un recorrido que no existe");
+  const alguno = l => l[Math.floor(Math.random() * l.length)];
+  for (let v = 0; v < VUELTAS * 5; v++) {
+    const mazo = mezclar(personajes).slice(0, 14 + v % (personajes.length - 13)), manos = repartirDuelo(mazo);
+    if (!manos) { pide(false, "Duelo: con 14 cartas no alcanza para repartir"); return; }
+    pide(new Set(manos.flat().map(c => c.id)).size === 12, "Duelo: una carta se repartió dos veces");
+    const niveles = m => m.map(c => c.tier).sort().join(); pide(niveles(manos[0]) === niveles(manos[1]), "Duelo: el reparto no es parejo");
+    const d = new Duelo(manos, v % 2); let puntos = 0;
+    for (let r = 0; r < DUELO.cartas; r++) {
+      const abre = d.abre, otro = 1 - abre;
+      pide(d.turno === abre && !d.poner(abre, d.manos[abre][0].id), "Duelo: se puede poner una carta sin elegir atributo");
+      if (d.historia.length) pide(!d.elegir(d.historia[0].atributo), "Duelo: se puede repetir un atributo");
+      pide(d.elegir(alguno(d.libres)) && !d.poner(otro, d.manos[otro][0].id), "Duelo: responde antes de que abran");
+      pide(d.poner(abre, alguno(d.manos[abre]).id) && d.elegir(alguno(d.libres)) && d.poner(abre, alguno(d.manos[abre]).id), "Duelo: quien abre no puede cambiar de idea");
+      pide(d.turno === otro && d.poner(otro, alguno(d.manos[otro]).id) && !d.elegir(alguno(d.libres)) && !d.poner(abre, d.manos[abre][0].id), "Duelo: quien abre cambia después de la respuesta");
+      pide(d.poner(otro, alguno(d.manos[otro]).id) && d.listo, "Duelo: quien responde no puede cambiar de idea");
+      const [a, b] = d.valores, g = d.gana, luz = [0, 1, null][v % 3]; pide(g === (a === b ? null : a > b ? 0 : 1), "Duelo: gana quien no tiene el número más alto");
+      d.cerrar(luz); puntos += g === null && luz === null ? 2 : 1;
+      pide(d.puntos[0] + d.puntos[1] === puntos && d.abre === otro, "Duelo: los puntos o los turnos no cierran");
+    }
+    pide(d.termino && d.turno === null && !d.libres.length && !d.manos.flat().length, "Duelo: no termina en la sexta ronda");
+  }
+}
+
 /* ---------- La Encrucijada, Las Reliquias, El Oráculo ---------- */
 
 function encrucijada() {
@@ -243,7 +277,7 @@ function botonDeCero(nombre) {
 
 /* ---------- Ningún juego sin control ---------- */
 
-const JUEGOS = { balanza, cielo, encrucijada, espejo, lira, mapa, mictlan, ordena, oraculo, puente, reliquias };
+const JUEGOS = { balanza, cielo, duelo, encrucijada, espejo, lira, mapa, mictlan, ordena, oraculo, puente, reliquias };
 const SIN_TABLERO = ["index", "coleccion", "arbol"]; // se recorren y se leen: no hay nada que resolver
 
 for (const a of fs.readdirSync(RAIZ).filter(a => a.endsWith(".html"))) {
