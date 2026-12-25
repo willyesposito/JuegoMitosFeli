@@ -6,7 +6,8 @@
    atributo, las doce cartas muestran su número. Si empatan, cada uno sigue una luz
    con el dedo (modulos/reliquias-gestos.js) y gana el que menos veces la pierde.
    Escena: modulos/carta3d/duelo.js. No hay reloj y nadie pierde cartas.
-   En borrador: solo se ve con `?borrador` y no guarda nada (modulos/ensayo.js). */
+   El primer duelo que se termina da un sobre, gane quien gane. Con `?borrador` se
+   prueba con todas las cartas y sin guardar nada (modulos/ensayo.js). */
 
 const $d = id => document.getElementById("duelo-" + id);
 const QUIEN = [{ nombre: "Sol", el: "el Sol", icono: "sol" }, { nombre: "Luna", el: "la Luna", icono: "luna" }];
@@ -195,13 +196,23 @@ function empezar() {
   repartirEnMesa(duelo.manos); verMesa(); sonar("arpegio");
 }
 
+// cuenta el duelo en la partida; solo el primero da sobre
+function anotarDuelo() {
+  if (esEnsayo) return;
+  const jugados = estado.duelo?.jugados || 0;
+  estado.duelo = { jugados: jugados + 1 }; guardarEstado();
+  ganarSobre(!jugados);
+}
+
 function terminar() {
   const { ganador: g, puntos, historia } = duelo;
+  anotarDuelo();
   sonar("fanfarria"); arranca = 1 - arranca; // el próximo lo abre el otro
   mostrarPlaca(`
     <div class="duelo-gana">${(g === null ? [0, 1] : [g]).map(j => iconoUI(QUIEN[j].icono, "de-" + QUIEN[j].icono)).join("")}</div>
     <h2>${g === null ? "Empataron" : `Ganó ${QUIEN[g].el}`}, ${Math.max(...puntos)} a ${Math.min(...puntos)}</h2><i class="greca" aria-hidden="true"></i>
     <ul class="duelo-rondas">${historia.map(h => `<li>${iconoUI(h.atributo)}${[0, 1].map(j => `<span class="${h.gana === j || h.gana === null ? "gano de-" + QUIEN[j].icono : ""}">${h.puestas[j].nombre} <b>${h.valores[j]}</b></span>`).join("")}</li>`).join("")}</ul>
+    ${avisoDeSobre()}
     <button class="boton boton--oro" type="button" id="duelo-otra">Jugar otra vez</button>
     <a class="boton" href="index.html">Volver al inicio</a>`);
   escena?.turno(g ?? 0); escena?.festeja();

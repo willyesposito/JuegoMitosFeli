@@ -1,7 +1,7 @@
 /* Service worker: deja el juego disponible offline una vez cargado.
    Al cambiar cualquier archivo, subir la versión para que se actualice la caché. */
 
-const VERSION = "feli-mitos-v3.48.0";
+const VERSION = "feli-mitos-v3.49.0";
 const ARCHIVOS = [
   "./",
   "index.html",
@@ -231,6 +231,9 @@ const IMAGENES = [
   "imagenes/islas/reliquias.bin",
   "imagenes/islas/reliquias-noche.webp",
   "imagenes/islas/reliquias-luz.webp",
+  "imagenes/islas/duelo.bin",
+  "imagenes/islas/duelo-noche.webp",
+  "imagenes/islas/duelo-luz.webp",
   "imagenes/lugares/templo.bin",
   "imagenes/lugares/templo-noche.webp",
   "imagenes/lugares/templo-luz.webp",

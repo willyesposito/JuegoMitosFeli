@@ -206,12 +206,12 @@ Pedido por Willy el 2026-12-24 y publicado ese día, con los parentescos dichos 
 * **Interpretación artística:** el árbol, las hojas y flores de cada cultura, los aros enlazados de las parejas y el paisaje de fondo.
 * **Archivos:** `arbol.html`, `modulos/arbol.js`, `modulos/arbol.css`, `modulos/carta3d/arbol.js`, `data/arbol.json`, `imagenes/pantallas/arbol.webp`. Una carta nueva del roster tiene que sumarse a `personas` y `uniones`, o a `sueltos`.
 
-## 4 sexies. El Duelo de Cartas (en borrador, 2026-12-25)
+## 4 sexies. El Duelo de Cartas (publicado el 2026-12-24)
 
-Willy aprobó las reglas el 2026-12-24. Se prueba en `duelo.html?borrador` (también `=facil`, `=dificil`, y `=nueva` para ver el aviso de que faltan cartas).
+Willy aprobó las reglas el 2026-12-24 y lo mandó publicar el mismo día. Con todas las cartas y sin guardar nada, se prueba en `duelo.html?borrador` (también `=facil`, `=dificil`, y `=nueva` para ver el aviso de que faltan cartas).
 
 * **Objetivo:** que dos personas jueguen juntas en la misma pantalla y usen los atributos de las cartas.
-* **Disparador:** al publicarlo, su isla en la portada.
+* **Disparador:** su isla en la portada, entre las lejanas.
 * **Secuencia:**
 
 | Paso | Sistema/Dato | Acción de la jugadora | Resultado |
@@ -226,7 +226,7 @@ Willy aprobó las reglas el 2026-12-24. Se prueba en `duelo.html?borrador` (tamb
 * **Medido:** con las 118 cartas y los dos pensando, quien abre gana 41%, el otro 34% y el resto empata, contando los empates de ronda como cero puntos.
 * **Interpretación artística:** la mesa del sol y la luna es decorativa. Que dos personajes choquen es del juego, no de un mito.
 * **Falta probar:** dos personas a la vez en la tablet de verdad, sobre todo la luz.
-* **Al publicar:** `estado: "publicado"` en `modulos/duelo-reglas.js`; sumar `duelo` a `AVENTURAS`, `MODULOS_AVENTURA` y `normalizarPerfil` en `nucleo.js`; en `terminar()` de `modulos/duelo.js`, llamar a `completarAventura`; hacer su isla y registrarlo en `hub.js`.
+* **Cómo se guarda:** `estado.duelo.jugados` cuenta los duelos terminados. El primero llama a `ganarSobre`. No está en `AVENTURAS` ni en la lista de aventuras de `nucleo.js` a propósito: hace falta otra persona, y si contara como pendiente, repetir las demás no daría sobre hasta jugarlo.
 
 ## 4 septies. Galería de obras reales (ampliada el 2026-12-24, a pedido de Willy)
 

@@ -6,7 +6,7 @@
    el número más alto. Se turnan para abrir, y cada carta y cada atributo se usan
    una sola vez. */
 
-const DUELO = { estado: "borrador", cartas: 6 };
+const DUELO = { estado: "publicado", cartas: 6 };
 const ATRIBUTOS_DUELO = [
   { clave: "fuerza", nombre: "Fuerza" }, { clave: "astucia", nombre: "Astucia" }, { clave: "valentia", nombre: "Valentía" },
   { clave: "magia", nombre: "Magia" }, { clave: "liderazgo", nombre: "Liderazgo" }, { clave: "bondad", nombre: "Bondad" }
