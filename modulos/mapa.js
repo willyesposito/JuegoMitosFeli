@@ -346,6 +346,7 @@ function elegir(id) {
   if (i === -1) return;
   idx = i;
   const v = actual();
+  ambiente(porId(v.personajeAsociado).mitologia);
   const hecho = completados().includes(v.id);
   if (hecho) motor.marcarCompleto(v.paradas.length);
   else motor.reiniciar();

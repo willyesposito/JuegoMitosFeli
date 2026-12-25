@@ -347,6 +347,7 @@ function crecer(nuevos, primera) {
 /* ---------- De un árbol a otro ---------- */
 
 function mostrar(mito) {
+  ambiente(mito);
   soltar(); brote = null; viaje = null; arrastre.v = [0, 0]; arbol = arboles.find(a => a.mitologia === mito); if (!arbol.lugares) armarForma(arbol);
   prepararVista(); ponerPersonajes();
   const cartas = cartasDe(arbol), tengo = cartas.filter(estaDesbloqueada);

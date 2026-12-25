@@ -1,0 +1,44 @@
+[
+ {
+  "id": "mundo",
+  "icono": "lira",
+  "titulo": "En la portada y la Colección",
+  "texto": "Se oye el mar y, de a ratos, una lira o un cuerno lejano. Es música nueva, hecha para este juego."
+ },
+ {
+  "id": "griega",
+  "icono": "griega",
+  "titulo": "Grecia",
+  "texto": "Esta melodía es antigua de verdad. Es la canción de Sícilo: alguien la grabó en una inscripción de la ciudad de Tralles, con la letra y los signos de la música. La lira la toca nota por nota."
+ },
+ {
+  "id": "nordica",
+  "icono": "nordica",
+  "titulo": "El norte",
+  "texto": "El cuerno largo recuerda al de Heimdall, el Gjallarhorn: la Edda cuenta que, cuando lo hace sonar, se oye en todos los mundos. La melodía es nueva, hecha para este juego."
+ },
+ {
+  "id": "romana",
+  "icono": "romana",
+  "titulo": "Roma",
+  "texto": "Se oyen dos flautas y, a ratos, unas cuerdas. En Roma, los flautistas tocaban en las ceremonias. Tito Livio cuenta que una vez se ofendieron y se fueron todos a otra ciudad. No quedó nadie en Roma que tocara en las ceremonias, así que los hicieron volver. La melodía es nueva, hecha para este juego."
+ },
+ {
+  "id": "egipcia",
+  "icono": "egipcia",
+  "titulo": "Egipto",
+  "texto": "Se oyen sonajeros, una flauta, un golpe corto como de palmas y, a ratos, unas cuerdas. Heródoto cuenta que así viajaba la gente en barco a la fiesta de Bubastis: unas agitaban sonajeros, otros tocaban la flauta y los demás cantaban y aplaudían. La melodía es nueva, hecha para este juego."
+ },
+ {
+  "id": "hindu",
+  "icono": "hindu",
+  "titulo": "India",
+  "texto": "Se oyen una flauta y un instrumento de cuerdas. El Ramayana cuenta que en cada calle de Ayodhya, la ciudad de Rama, sonaban el laúd, el tambor y la flauta. La melodía es nueva, hecha para este juego."
+ },
+ {
+  "id": "azteca",
+  "icono": "azteca",
+  "titulo": "Los aztecas",
+  "texto": "Suenan dos tambores: el huehuetl, con un parche de cuero, y el teponaztli, todo de madera, que da solo dos notas. El ritmo sale de un canto antiguo que lo anota con sílabas: «tico, tico, toco, toto». Qué golpe va con cada sílaba lo elegimos para este juego."
+ }
+]

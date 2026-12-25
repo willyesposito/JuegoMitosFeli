@@ -4,6 +4,7 @@
      pelea     la fogata furiosa se calma, y sobre la playa aparece el cielo que canta Orfeo
      remos     el Argo avanza con cada nota, y al final lo siguen los peces
      sirenas   las voces, tres luces en las rocas, se van apagando a medida que el barco pasa
+     sicilo    una columna de piedra frente al mar: con cada verso se enciende un renglón
    Las cuerdas las dibuja modulos/lira.js encima; la lira de acá se acomoda a ellas.
    Si el dispositivo no puede con el 3D, abrirLira rechaza y se juega igual. */
 import { T } from './motor.js';
@@ -133,6 +134,29 @@ const LUGARES = {
       for (const { q, y, i } of this.voces) { q.position.y = y + Math.sin(t * 1.3 + i * 2) * .10; q.material.uniforms.uK.value = k * (1 + .35 * Math.sin(t * 2.1 + i * 2.2)) * 1.1; }
       this.canto.u.uK.value = k * 1.1; this.viento.u.uK.value = suave((va - .6) * 4); const x = mezcla(an ? -1.6 : -.55, an ? 1.6 : .40, va);
       this.barco.position.set(x, SU + .02 + Math.sin(t * 1.5) * .04, -3.9); this.nave.rotation.set(Math.sin(t * 1.3) * .05, .30, Math.sin(t * 1.7) * .04); this.espuma.u.uK.value = .25 + va * .7; E.fondo.u.uG.value = .12 + E.pulso * .6;
+    },
+  },
+  // la columna y su lugar son interpretación artística: la fuente habla solo de una inscripción
+  sicilo: {
+    luz: [1.7, 1.1, .7],
+    fondo: () => mundo({ suelo: 'agua', horizonte: [.72, .42, .30], alto: [.09, .13, .36], piso: [.02, .10, .16], sube: .32, luz: [1.7, 1.0, .5], nubes: { c0: [.24, .17, .30], c1: [1.0, .62, .44], k: .6, de: .48 }, disco: { p: [.09, .07], c: [1.8, 1.05, .5], r: .024, halo: 7 }, lejos: 16, niebla: .04 }),
+    arma(g) {
+      const color = (x, y) => { const v = .8 + .35 * ruido(x * 2, y * 3, 4); return [.52 * v, .43 * v, .30 * v]; }, z = -4.2, e = this.ancha ? 1.25 : 1;
+      this.tinta = [0, 1, 2, 3].map(() => new T.MeshBasicMaterial({ color: 0xffc860, transparent: true, opacity: 0, blending: T.AdditiveBlending, depthWrite: false }));
+      const costa = solido([terreno(-9, 9, -6.4, 2, (x, q) => .10 + .10 * ruido(x * .7, 2, q * .8) - .4 * suave((-q - 4.9) / 1.5), color, 90, 50)], [2, 3, -2], [2.6, 1.6, .9], 1.6); costa.position.y = SU - .08; g.add(costa);
+      const col = solido([pieza(cil(.50, .56, 2.7, 40), { c: MARFIL, p: [0, 1.5, 0] }), pieza(cil(.66, .72, .16, 40), { c: MARFIL, p: [0, .16, 0] }), pieza(cil(.60, .52, .14, 40), { c: MARFIL, p: [0, 2.9, 0] })], [2.2, 3.2, -1.5], [2.8, 1.9, 1.1], 1.5, 1.4);
+      col.position.set(0, SU, z); col.scale.setScalar(e); g.add(col);
+      // cada renglón es una tirita curva pegada a la columna, cortada en letras de luz
+      this.renglones = [7, 9, 10, 10].map((letras, i) => {
+        const partes = Array.from({ length: letras }, (_, k) => { const a = (k - (letras - 1) / 2) * .165, R = .56; return new T.PlaneGeometry(.052, .13).rotateY(a).translate(Math.sin(a) * R, 0, Math.cos(a) * R); });
+        const h = new T.Group; partes.forEach(q => h.add(new T.Mesh(q, this.tinta[i])));
+        h.scale.setScalar(e); h.position.set(0, SU + (2.3 - i * .42) * e, z); h.traverse(o => { o.renderOrder = 7; }); g.add(h); return h;
+      });
+      this.polvo = new Particulas({ tipo: 'polvo', n: 90, semilla: 5, orden: 9, gen: r => ({ p: [(r() - .5) * 2.4, SU + .4 + r() * 2.6, z + .7], v: [(r() - .5) * .3, .16 + r() * .3, .1], t0: -r() * 5, vida: 2.5 + r() * 2.5, tam: .008 + r() * .014 }), arr: .05, bucle: 5, turb: .6, c0: [1.8, 1.2, .5], c1: [1.2, .7, .3] }); g.add(this.polvo);
+    },
+    cada(t, va, E) {
+      this.tinta.forEach((m, i) => { m.opacity = .10 + suave(va * 4 - i) * (.62 + E.pulso * .28 + .06 * Math.sin(t * 2 + i)); });
+      this.polvo.u.uK.value = .2 + va * .8 + E.pulso * .4; E.fondo.u.uG.value = .15 + E.pulso * .5;
     },
   },
 };

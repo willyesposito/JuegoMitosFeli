@@ -236,5 +236,60 @@
   ],
   "sin_confirmar": [],
   "huella": "46941db9e283dcd0"
+ },
+ "lira:sicilo": {
+  "estado": "verificado",
+  "citas": [
+   {
+    "obra": "Monro, The Modes of Ancient Greek Music",
+    "url": "https://www.gutenberg.org/cache/epub/40288/pg40288.txt",
+    "cita": "so-called Seikelos inscription from Tralles",
+    "respalda": "Es una inscripción de Tralles y se la conoce por Sícilo"
+   },
+   {
+    "obra": "Monro, The Modes of Ancient Greek Music",
+    "url": "https://www.gutenberg.org/cache/epub/40288/pg40288.txt",
+    "cita": "which gives a musical setting of four short gnomic sentences",
+    "respalda": "Cuatro versos cortos con música"
+   },
+   {
+    "obra": "Monro, The Modes of Ancient Greek Music",
+    "url": "https://www.gutenberg.org/cache/epub/40288/pg40288.txt",
+    "cita": "hos-on zês phai-nou. mê-den hol-ôs sy ly-pou. pros o-li-gon es-ti to zên. to te-los ho chro-nos a-pai-tei.",
+    "respalda": "Los cuatro versos en griego, que el juego traduce"
+   },
+   {
+    "obra": "Monro, The Modes of Ancient Greek Music",
+    "url": "https://www.gutenberg.org/cache/epub/40288/pg40288.txt",
+    "cita": "The notes for the voice are obviously derived from the letters of the ordinary Ionic alphabet",
+    "respalda": "La música se escribía con letras"
+   },
+   {
+    "obra": "Monro, The Modes of Ancient Greek Music",
+    "url": "https://www.gutenberg.org/cache/epub/40288/pg40288.txt",
+    "cita": "the last note of the melody has been misread",
+    "respalda": "El final se había leído mal y se corrigió"
+   },
+   {
+    "obra": "Monro, The Modes of Ancient Greek Music",
+    "url": "https://www.gutenberg.org/cache/epub/40288/pg40288.txt",
+    "cita": "signified that the vowel was sounded with a rise in the pitch of the voice",
+    "respalda": "La voz subía en algunas sílabas"
+   },
+   {
+    "obra": "Monro, The Modes of Ancient Greek Music",
+    "url": "https://www.gutenberg.org/cache/epub/40288/pg40288.txt",
+    "cita": "the music follows the accents as closely as possible",
+    "respalda": "La música sube casi siempre donde sube la voz"
+   },
+   {
+    "obra": "Monro, The Modes of Ancient Greek Music",
+    "url": "https://www.gutenberg.org/cache/epub/40288/pg40288.txt",
+    "cita": "the musical notes represent a kind of recitative, or imitation of spoken words",
+    "respalda": "Opinión de Monro: imita las palabras dichas"
+   }
+  ],
+  "sin_confirmar": [],
+  "huella": "5b236fbd69ab8c15"
  }
 }

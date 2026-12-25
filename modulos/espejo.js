@@ -439,6 +439,7 @@ function renderMundos() {
 function elegirMundo(id) {
   mundo = id;
   document.body.dataset.mundo = id;
+  ambiente(id);
   catalogo = delMundo(jugables, id);
   selG = null; selN = null; parEnCurso = null; idx = 0;
   document.getElementById("espejo-lamina").src = `imagenes/pantallas/${MUNDOS[id].lamina}.webp`;

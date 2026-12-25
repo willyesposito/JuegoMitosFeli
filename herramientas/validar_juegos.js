@@ -169,13 +169,13 @@ function espejo() {
 /* Se toca entera con las mismas reglas de la pantalla, con dos dedos y con uno.
    Antes de cada paso se hacen toques equivocados: no tienen que trabar nada. */
 function lira() {
-  const { LIRA, componer, Canto } = cargar("modulos/lira-canciones.js")("({ LIRA, componer, Canto })");
+  const { cuerdasDe, componer, Canto } = cargar("ambiente.js", "modulos/lira-canciones.js")("({ cuerdasDe, componer, Canto })");
   const partes = datos("lira").partes;
-  partes.forEach(p => pide(p.antes && p.como && p.estrofas.length === 3 && p.final.titulo && p.final.texto.length && p.final.porque, `Lira, ${p.id}: le falta un texto`));
+  partes.forEach(p => pide(p.antes && p.como && p.estrofas.length === componer(p.id, "normal").length && p.final.titulo && p.final.texto.length && p.final.porque, `Lira, ${p.id}: le falta un texto`));
   partes.forEach(({ id }) => NIVELES.forEach(nivel => {
-    const donde = `Lira, ${id} (${nivel})`, n = LIRA[nivel].cuerdas;
+    const donde = `Lira, ${id} (${nivel})`, n = cuerdasDe(id, nivel);
     for (let v = 0; v < VUELTAS; v++) for (const pasos of componer(id, nivel)) for (const unDedo of [false, true]) {
-      const c = new Canto(pasos, nivel, unDedo); let vueltas = 0;
+      const c = new Canto(pasos, nivel, unDedo, n); let vueltas = 0;
       while (!c.termino && vueltas++ < 400) {
         const p = c.paso, luces = c.luces();
         pide(luces.length && luces.every(l => l.cuerda >= 0 && l.cuerda < n && l.alto > .1 && l.alto < .9), `${donde}: hay una luz fuera de la lira`);

@@ -76,6 +76,26 @@
         ],
         "porque": "Orfeo no hizo callar a las sirenas: ellas nunca pararon de cantar. Lo que cambió fue lo que escuchaban los héroes. A una música que los llamaba, Orfeo le puso otra encima."
       }
+    },
+    {
+      "id": "sicilo",
+      "nombre": "Una canción de verdad",
+      "antes": "Esta canción no es de Orfeo: es una canción griega real. Alguien la grabó en una inscripción, en la ciudad de Tralles, con las palabras y también con los signos de la música. Se conoce como la canción de Sícilo. Por eso hoy podés tocarla nota por nota.",
+      "como": "Tocá cada cuerda donde está la luz. Son ocho cuerdas, una por cada nota de la canción.",
+      "estrofas": [
+        "Mientras vivas, brillá.",
+        "No estés triste por nada.",
+        "La vida dura poco.",
+        "El tiempo pide el final."
+      ],
+      "final": {
+        "titulo": "La música que quedó escrita",
+        "texto": [
+          "Acabás de tocar una melodía de la Grecia antigua. Los griegos escribían la música con letras: cada signo, arriba de una sílaba, decía qué nota cantar. Los estudiosos aprendieron a leer esos signos y los pasaron a las notas de hoy.",
+          "Al principio leyeron mal el final. Después revisaron la inscripción de nuevo y descubrieron que la última nota era otra. La que tocaste es la corregida."
+        ],
+        "porque": "En griego antiguo, la voz subía en algunas sílabas al hablar. En esta canción, la música sube casi siempre en esos mismos lugares. El estudioso David Monro pensó que la melodía imita la manera de decir las palabras."
+      }
     }
   ]
 }
