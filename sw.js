@@ -1,7 +1,7 @@
 /* Service worker: deja el juego disponible offline una vez cargado.
    Al cambiar cualquier archivo, subir la versión para que se actualice la caché. */
 
-const VERSION = "feli-mitos-v3.45.0";
+const VERSION = "feli-mitos-v3.46.0";
 const ARCHIVOS = [
   "./",
   "index.html",
@@ -127,7 +127,13 @@ const ARCHIVOS = [
   "modulos/arbol.css",
   "modulos/arbol.js",
   "modulos/carta3d/arbol.js",
-  "data/arbol.json"
+  "data/arbol.json",
+  "duelo.html",
+  "modulos/duelo.css",
+  "modulos/duelo-reglas.js",
+  "modulos/duelo.js",
+  "modulos/carta3d/duelo.js",
+  "modulos/reliquias-gestos.css"
 ];
 
 // Ilustraciones de personaje. Van una por una y no por carpeta: el service
