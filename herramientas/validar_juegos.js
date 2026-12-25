@@ -208,7 +208,7 @@ function lira() {
 /* Duelos enteros jugados al azar, con mazos de distinto tamaño y toques fuera de
    turno en el medio: siempre se llega a la sexta ronda. */
 function duelo() {
-  const j = cargar("nucleo.js", "modulos/reliquias-gestos.js", "modulos/duelo-reglas.js");
+  const j = cargar("nucleo.js", "modulos/reliquias-gestos.js", "modulos/duelo-reglas.js", "modulos/duelo-luna.js");
   const { DUELO, ATRIBUTOS_DUELO, repartirDuelo, Duelo, mezclar } = j("({ DUELO, ATRIBUTOS_DUELO, repartirDuelo, Duelo, mezclar })");
   pide(ATRIBUTOS_DUELO.length === DUELO.cartas, "Duelo: tiene que haber una ronda por atributo");
   pide(personajes.every(p => ATRIBUTOS_DUELO.every(a => p.atributos[a.clave] >= 1)), "Duelo: a una carta le falta un atributo");
@@ -234,6 +234,29 @@ function duelo() {
       pide(d.puntos[0] + d.puntos[1] === puntos && d.abre === otro, "Duelo: los puntos o los turnos no cierran");
     }
     pide(d.termino && d.turno === null && !d.libres.length && !d.manos.flat().length, "Duelo: no termina en la sexta ronda");
+  }
+  // jugando sola: la Luna siempre tiene una jugada válida, explica la verdad y se le puede ganar
+  const { pensarLuna, cuentaLuna } = j("({ pensarLuna, cuentaLuna })");
+  for (const nivel of ["facil", "normal", "dificil"]) {
+    let ganadas = 0; const partidas = nivel === "dificil" ? Math.ceil(VUELTAS / 5) : VUELTAS; // en difícil piensa todo el duelo y tarda más
+    for (let v = 0; v < partidas; v++) {
+      const d = new Duelo(repartirDuelo(mezclar(personajes).slice(0, 14 + v % (personajes.length - 13))), v % 2);
+      while (!d.termino) for (const lado of [d.abre, 1 - d.abre]) {
+        if (lado) { const { atributo, carta, distraida } = pensarLuna(d, nivel); if (d.abre === 1) pide(d.elegir(atributo), "Duelo: la Luna elige un atributo usado"); pide(d.poner(1, carta.id), "Duelo: la Luna pone una carta que no puede"); d.distraida = distraida; }
+        else { // ella gana la ronda con lo justo cuando puede, y si no entrega la peor
+          const at = d.atributo ?? alguno(d.libres); if (d.abre === 0) d.elegir(at);
+          const suma = c => ATRIBUTOS_DUELO.reduce((s, x) => s + c.atributos[x.clave], 0), l = [...d.manos[0]].sort((a, b) => suma(a) - suma(b));
+          d.poner(0, (d.puestas[1] ? l.find(c => c.atributos[at] > d.puestas[1].atributos[at]) || l[0] : l.sort((a, b) => b.atributos[at] - a.atributos[at])[0]).id);
+        }
+        if (!d.listo) continue;
+        const dice = cuentaLuna(d, d.distraida), [ella, yo] = d.valores;
+        pide(dice && !/undefined|null|NaN/.test(dice), `Duelo: la Luna dice algo roto: ${dice}`);
+        if (/te ganaba$|^Podía ganarte/.test(dice)) pide(yo <= ella && d.manos[1].some(c => c.atributos[d.atributo] > ella), `Duelo: la Luna dice algo que no es cierto: ${dice}`);
+        d.cerrar(0); break;
+      }
+      if (d.ganador === 0) ganadas++;
+    }
+    pide(ganadas > partidas * .1, `Duelo: en ${nivel} casi nunca se le puede ganar a la Luna (${ganadas} de ${partidas})`);
   }
 }
 

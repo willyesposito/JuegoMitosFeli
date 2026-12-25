@@ -744,8 +744,9 @@ function pistasDelTapiz(p, cuantas) {
 /* ---------- Cómo se ganan los sobres ----------
    Uno por cada aventura terminada por primera vez. Si no queda ninguna nueva,
    repetir también da, así nunca se traba.
-   El Duelo de Cartas queda afuera de esta lista a propósito: hace falta otra persona,
-   y si contara como aventura pendiente, repetir las demás no daría sobre hasta jugarlo.
+   El Duelo de Cartas queda afuera de esta lista a propósito: no cuenta
+   ninguna historia, y si fuera aventura pendiente, repetir las demás no daría sobre
+   hasta jugarlo.
    El suyo lo da modulos/duelo.js, al terminar el primero. */
 
 const MODULOS_AVENTURA = {

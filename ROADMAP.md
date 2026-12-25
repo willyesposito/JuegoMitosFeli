@@ -210,7 +210,7 @@ Pedido por Willy el 2026-12-24 y publicado ese día, con los parentescos dichos 
 
 Willy aprobó las reglas el 2026-12-24 y lo mandó publicar el mismo día. Con todas las cartas y sin guardar nada, se prueba en `duelo.html?borrador` (también `=facil`, `=dificil`, y `=nueva` para ver el aviso de que faltan cartas).
 
-* **Objetivo:** que dos personas jueguen juntas en la misma pantalla y usen los atributos de las cartas.
+* **Objetivo:** usar los atributos de las cartas en un juego de estrategia, sola contra la Luna o de a dos en la misma pantalla.
 * **Disparador:** su isla en la portada, entre las lejanas.
 * **Secuencia:**
 
@@ -226,7 +226,8 @@ Willy aprobó las reglas el 2026-12-24 y lo mandó publicar el mismo día. Con t
 * **Medido:** con las 118 cartas y los dos pensando, quien abre gana 41%, el otro 34% y el resto empata, contando los empates de ronda como cero puntos.
 * **Interpretación artística:** la mesa del sol y la luna es decorativa. Que dos personajes choquen es del juego, no de un mito.
 * **Falta probar:** dos personas a la vez en la tablet de verdad, sobre todo la luz.
-* **Cómo se guarda:** `estado.duelo.jugados` cuenta los duelos terminados. El primero llama a `ganarSobre`. No está en `AVENTURAS` ni en la lista de aventuras de `nucleo.js` a propósito: hace falta otra persona, y si contara como pendiente, repetir las demás no daría sobre hasta jugarlo.
+* **Para jugar sola** (pedido y aprobado por Willy el 2026-12-24): la Luna la maneja `modulos/duelo-luna.js`, con tres maneras de jugar según la dificultad. Medido contra una jugadora que mira bien cada ronda: ella gana 82% en Fácil, 67% en Normal y 49% en Difícil. Contra una que juega a medias: 60%, 38% y 21%. Las frases que dice la Luna salen de lo que hay en la mesa y el control comprueba que sean ciertas.
+* **Cómo se guarda:** `estado.duelo.jugados` cuenta los duelos terminados, solos o de a dos. El primero llama a `ganarSobre`. No está en `AVENTURAS` ni en la lista de aventuras de `nucleo.js` a propósito: si contara como pendiente, repetir las demás no daría sobre hasta jugarlo.
 
 ## 4 septies. Galería de obras reales (ampliada el 2026-12-24, a pedido de Willy)
 
