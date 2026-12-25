@@ -244,7 +244,7 @@ function botonDeCero(nombre) {
 /* ---------- Ningún juego sin control ---------- */
 
 const JUEGOS = { balanza, cielo, encrucijada, espejo, lira, mapa, mictlan, ordena, oraculo, puente, reliquias };
-const SIN_TABLERO = ["index", "coleccion"];
+const SIN_TABLERO = ["index", "coleccion", "arbol"]; // se recorren y se leen: no hay nada que resolver
 
 for (const a of fs.readdirSync(RAIZ).filter(a => a.endsWith(".html"))) {
   const nombre = a.slice(0, -5);

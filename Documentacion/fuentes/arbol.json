@@ -1,0 +1,2494 @@
+{
+ "arbol:griega:gea-urano": {
+  "estado": "verificado",
+  "huella": "077c5ee90a4045ee",
+  "citas": [
+   {
+    "obra": "Hesíodo e himnos homéricos (trad. H. G. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "she lay with Heaven and bare deep-swirling Oceanus, Coeus and Crius and Hyperion and Iapetus, Theia and Rhea, Themis and Mnemosyne",
+    "respalda": "los hijos de Gea y Urano"
+   },
+   {
+    "obra": "Hesíodo e himnos homéricos (trad. H. G. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "After them was born Cronos the wily, youngest and most terrible of her children",
+    "respalda": "Cronos, el menor y más temible"
+   },
+   {
+    "obra": "Hesíodo e himnos homéricos (trad. H. G. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "great Heaven used to call Titans",
+    "respalda": "titanes"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:griega:urano-afrodita": {
+  "estado": "verificado",
+  "huella": "42c912e9ee4a712c",
+  "citas": [
+   {
+    "obra": "Hesíodo e himnos homéricos (trad. H. G. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "a white foam spread around them from the immortal flesh, and in it there grew a maiden",
+    "respalda": "nace de la espuma, de una parte de Urano que cayó al mar"
+   },
+   {
+    "obra": "Hesíodo e himnos homéricos (trad. H. G. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "Her gods and men call Aphrodite, and the foam-born goddess",
+    "respalda": "la doncella es Afrodita"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. S. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "Venus flung herself on to the lap of her mother Dione",
+    "respalda": "otra versión: hija de Dione"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:griega:cronos-rea": {
+  "estado": "verificado",
+  "huella": "81781ee93f49289d",
+  "citas": [
+   {
+    "obra": "Hesíodo e himnos homéricos (trad. H. G. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "Rhea was subject in love to Cronos and bare splendid children, Hestia",
+    "respalda": "hijos de Cronos y Rea"
+   },
+   {
+    "obra": "Hesíodo e himnos homéricos (trad. H. G. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "Demeter, and gold-shod Hera and strong Hades, pitiless in heart, who dwells under the earth, and the loud-crashing Earth-Shaker, and wise Zeus, father of gods and men",
+    "respalda": "los otros cinco; el que sacude la tierra es Poseidón"
+   },
+   {
+    "obra": "Hesíodo e himnos homéricos (trad. H. G. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "when she was ready to bear great Zeus, the youngest of her children",
+    "respalda": "Zeus, el menor"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:griega:cronos-filira": {
+  "estado": "verificado",
+  "huella": "fbb6c6d6366422a5",
+  "citas": [
+   {
+    "obra": "Apolodoro, Biblioteca (trad. J. G. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "was born Chiron, a centaur of double form",
+    "respalda": "Quirón, hijo de Cronos y Fílira (la frase sigue a «to Cronus and Philyra»)"
+   },
+   {
+    "obra": "Hesíodo e himnos homéricos (trad. H. G. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "Cheiron the son of Philyra brought up in the mountains",
+    "respalda": "Quirón, hijo de Fílira"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:griega:japeto": {
+  "estado": "verificado",
+  "huella": "9d1ff177ed965999",
+  "citas": [
+   {
+    "obra": "Hesíodo e himnos homéricos (trad. H. G. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "took to wife the neat-ankled mad Clymene, daughter of Ocean",
+    "respalda": "Jápeto y Clímene, hija de Océano"
+   },
+   {
+    "obra": "Hesíodo e himnos homéricos (trad. H. G. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "she bare him a stout-hearted son, Atlas: also she bare very glorious Menoetius and clever Prometheus, full of various wiles, and scatter-brained Epimetheus",
+    "respalda": "los hijos y cómo era cada uno"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:griega:epimeteo-pandora": {
+  "estado": "verificado",
+  "huella": "ffdc1a0550e5e3d0",
+  "citas": [
+   {
+    "obra": "Hesíodo e himnos homéricos (trad. H. G. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "Epimetheus did not think on what Prometheus had said to him, bidding him never take a gift of Olympian Zeus",
+    "respalda": "el aviso olvidado"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca (trad. J. G. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "the daughter of Epimetheus and Pandora, the first woman fashioned by the gods",
+    "respalda": "Epimeteo y Pandora fueron pareja"
+   },
+   {
+    "obra": "Hesíodo e himnos homéricos (trad. H. G. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "he called this woman Pandora",
+    "respalda": "el regalo es Pandora"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:griega:hiperion": {
+  "estado": "verificado",
+  "huella": "11827fb973c0f393",
+  "citas": [
+   {
+    "obra": "Hesíodo e himnos homéricos (trad. H. G. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "Theia was subject in love to Hyperion and bare great Helius (Sun) and clear Selene (Moon) and Eos (Dawn)",
+    "respalda": "los hijos de Hiperión y Tea"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:griega:zeus-metis": {
+  "estado": "verificado",
+  "huella": "8149b8b6b05e5179",
+  "citas": [
+   {
+    "obra": "Hesíodo e himnos homéricos (trad. H. G. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "made Metis his wife first, and she was wisest among gods and mortal men",
+    "respalda": "Metis, primera esposa y la más sabia"
+   },
+   {
+    "obra": "Hesíodo e himnos homéricos (trad. H. G. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "Zeus himself gave birth from his own head to bright-eyed Tritogeneia",
+    "respalda": "Atenea nace de la cabeza de Zeus"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:griega:zeus-demeter": {
+  "estado": "verificado",
+  "huella": "5a4e4e534eedbe12",
+  "citas": [
+   {
+    "obra": "Hesíodo e himnos homéricos (trad. H. G. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "came to the bed of all-nourishing Demeter, and she bare white-armed Persephone whom Aidoneus carried off from her mother",
+    "respalda": "Perséfone, hija de Zeus y Deméter, llevada por Hades"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:griega:hades-persefone": {
+  "estado": "verificado",
+  "huella": "fa26ac4bd6e0c0b0",
+  "citas": [
+   {
+    "obra": "Hesíodo e himnos homéricos (trad. H. G. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "whom Aidoneus carried off from her mother; but wise Zeus gave her to him",
+    "respalda": "Hades se la lleva y Zeus la entrega"
+   },
+   {
+    "obra": "Hesíodo e himnos homéricos (trad. H. G. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "strong Hades, and of awful Persephone",
+    "respalda": "los dos, dueños de la casa de abajo"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:griega:zeus-mnemosine": {
+  "estado": "verificado",
+  "huella": "ca459fc9013ce95c",
+  "citas": [
+   {
+    "obra": "Hesíodo e himnos homéricos (trad. H. G. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "of her the nine gold-crowned Muses were born",
+    "respalda": "las nueve musas, hijas de Mnemósine"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca (trad. J. G. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "the Muses, first Calliope",
+    "respalda": "Calíope, la primera"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:griega:orfeo": {
+  "estado": "verificado",
+  "huella": "15d91ccff693843b",
+  "citas": [
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas (trad. R. C. Seaton)",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "whom once Calliope bare, it is said, wedded to Thracian Oeagrus",
+    "respalda": "Orfeo, hijo de Calíope y Eagro"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca (trad. J. G. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "Now Calliope bore to Oeagrus or, nominally, to Apollo",
+    "respalda": "otra versión: Apolo"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:griega:zeus-leto": {
+  "estado": "verificado",
+  "huella": "c1a949ba0c651a8e",
+  "citas": [
+   {
+    "obra": "Hesíodo e himnos homéricos (trad. H. G. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "was joined in love with Zeus who holds the aegis, and bare Apollo and Artemis delighting in arrows",
+    "respalda": "Apolo y Artemisa, hijos de Zeus y Leto"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:griega:zeus-hera": {
+  "estado": "verificado",
+  "huella": "b7ab8e896caa097e",
+  "citas": [
+   {
+    "obra": "Hesíodo e himnos homéricos (trad. H. G. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "brought forth Hebe and Ares and Eileithyia",
+    "respalda": "Ares, hijo de Zeus y Hera"
+   },
+   {
+    "obra": "Hesíodo e himnos homéricos (trad. H. G. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "Lastly, he made Hera his blooming wife",
+    "respalda": "Hera, la última esposa"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. S. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "Vulcan began to try and pacify his mother Juno",
+    "respalda": "Hefesto, hijo de Hera"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. S. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "make friends with my dear father Jove",
+    "respalda": "Hefesto llama padre a Zeus"
+   },
+   {
+    "obra": "Hesíodo e himnos homéricos (trad. H. G. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "Hera without union with Zeus",
+    "respalda": "otra versión: Hefesto, hijo de Hera sola"
+   },
+   {
+    "obra": "Hesíodo e himnos homéricos (trad. H. G. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "Queen of the immortals is she",
+    "respalda": "reina"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:griega:atlas-maya": {
+  "estado": "verificado",
+  "huella": "f247c3684022551b",
+  "citas": [
+   {
+    "obra": "Hesíodo e himnos homéricos (trad. H. G. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "the daughter of Atlas, bare to Zeus glorious Hermes",
+    "respalda": "Maya, hija de Atlas"
+   },
+   {
+    "obra": "Homero, Odisea (trad. S. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/1727/pg1727.txt",
+    "cita": "a goddess lives there, daughter of the magician Atlas",
+    "respalda": "Calipso, hija de Atlas, en su isla"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca (trad. J. G. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "daughter of Atlas. They had a son Glaucus",
+    "respalda": "Mérope, hija de Atlas, mujer de Sísifo"
+   },
+   {
+    "obra": "Hesíodo e himnos homéricos (trad. H. G. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "Atlas through hard constraint upholds the wide heaven",
+    "respalda": "sostiene el cielo"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca (trad. J. G. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "had seven daughters called the Pleiades",
+    "respalda": "muchas hijas"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:griega:zeus-maya": {
+  "estado": "verificado",
+  "huella": "f243717d8a12eb91",
+  "citas": [
+   {
+    "obra": "Hesíodo e himnos homéricos (trad. H. G. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "bare to Zeus glorious Hermes, the herald of the deathless gods",
+    "respalda": "Hermes, hijo de Zeus y Maya"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:griega:hermes-pan": {
+  "estado": "verificado",
+  "huella": "3c37cfc6086828ca",
+  "citas": [
+   {
+    "obra": "Hesíodo e himnos homéricos (trad. H. G. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "Muse, tell me about Pan, the dear son of Hermes, with his goat’s feet and two horns",
+    "respalda": "Pan, hijo de Hermes"
+   },
+   {
+    "obra": "Hesíodo e himnos homéricos (trad. H. G. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "when the nurse saw his uncouth face and full beard, she was afraid and sprang up and fled and left the child",
+    "respalda": "la nodriza se asusta"
+   },
+   {
+    "obra": "Hesíodo e himnos homéricos (trad. H. G. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "very glad in his heart was the god",
+    "respalda": "la alegría de Hermes"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:griega:hermes-autolico": {
+  "estado": "verificado",
+  "huella": "40e7b1f792f71c47",
+  "citas": [
+   {
+    "obra": "Apolodoro, Biblioteca (trad. J. G. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "Autolycus, son of Hermes; Atalanta, daughter of Schoeneus",
+    "respalda": "Autólico, hijo de Hermes"
+   },
+   {
+    "obra": "Hesíodo e himnos homéricos (trad. H. G. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "of many shifts, blandly cunning",
+    "respalda": "Hermes, el ingenioso"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:griega:autolico": {
+  "estado": "verificado",
+  "huella": "96c9e8a0d18f506d",
+  "citas": [
+   {
+    "obra": "Homero, Odisea (trad. S. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/1727/pg1727.txt",
+    "cita": "Anticlea, daughter to Autolycus",
+    "respalda": "Anticlea, hija de Autólico"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca (trad. J. G. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "by Polymede, daughter of Autolycus",
+    "respalda": "Polímede, hija de Autólico"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:griega:odiseo": {
+  "estado": "verificado",
+  "huella": "464900d2ac088f89",
+  "citas": [
+   {
+    "obra": "Homero, Ilíada (trad. S. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "a man of great craft, son of Laertes",
+    "respalda": "Ulises, hijo de Laertes"
+   },
+   {
+    "obra": "Homero, Odisea (trad. S. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/1727/pg1727.txt",
+    "cita": "Anticlea, daughter to Autolycus",
+    "respalda": "Anticlea, hija de Autólico"
+   },
+   {
+    "obra": "Homero, Odisea (trad. S. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/1727/pg1727.txt",
+    "cita": "the ghost of my dead mother Anticlea, daughter to Autolycus",
+    "respalda": "Anticlea, madre de Ulises"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:griega:odiseo-penelope": {
+  "estado": "verificado",
+  "huella": "eac99a56ddc8b113",
+  "citas": [
+   {
+    "obra": "Apolodoro, Biblioteca (trad. J. G. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "a daughter Penelope, whom Ulysses married",
+    "respalda": "Penélope, casada con Ulises"
+   },
+   {
+    "obra": "Homero, Odisea (trad. S. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/1727/pg1727.txt",
+    "cita": "he should come home again in the twentieth year",
+    "respalda": "vuelve a los veinte años"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:griega:jason": {
+  "estado": "verificado",
+  "huella": "cbcc29ffd5438e50",
+  "citas": [
+   {
+    "obra": "Apolodoro, Biblioteca (trad. J. G. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "son of Cretheus, had a son Jason by Polymede, daughter of Autolycus",
+    "respalda": "Jasón, hijo de Esón y Polímede"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:griega:zeus-semele": {
+  "estado": "verificado",
+  "huella": "1ab522c231ae8fd4",
+  "citas": [
+   {
+    "obra": "Hesíodo e himnos homéricos (trad. H. G. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "daughter of Cadmus was joined with him in love and bare him a splendid son, joyous Dionysus,—a mortal woman an immortal son",
+    "respalda": "Dioniso, hijo inmortal de una mortal"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:griega:dioniso-ariadna": {
+  "estado": "verificado",
+  "huella": "edcc406bbb145c9c",
+  "citas": [
+   {
+    "obra": "Hesíodo e himnos homéricos (trad. H. G. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "golden-haired Dionysus made brown-haired Ariadne, the daughter of Minos, his buxom wife: and the son of Cronos made her deathless and unageing for him",
+    "respalda": "el casamiento y la inmortalidad"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:griega:alcmena": {
+  "estado": "verificado",
+  "huella": "0aaf9f06539daa75",
+  "citas": [
+   {
+    "obra": "Apolodoro, Biblioteca (trad. J. G. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "and begat a daughter Alcmena",
+    "respalda": "Alcmena, hija de Electrión"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca (trad. J. G. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "Alcaeus and Sthenelus and Heleus and Mestor and Electryon",
+    "respalda": "Electrión, hijo de Perseo"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:griega:zeus-alcmena": {
+  "estado": "verificado",
+  "huella": "f80527bd9fc77f79",
+  "citas": [
+   {
+    "obra": "Hesíodo e himnos homéricos (trad. H. G. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "was joined in love with Zeus who drives the clouds and bare mighty Heracles",
+    "respalda": "Hércules, hijo de Zeus y Alcmena"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca (trad. J. G. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "and begat a daughter Alcmena",
+    "respalda": "Alcmena, hija de Electrión, hijo de Perseo"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:griega:nike": {
+  "estado": "verificado",
+  "huella": "a6a2165d7fe00d84",
+  "citas": [
+   {
+    "obra": "Hesíodo e himnos homéricos (trad. H. G. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "the daughter of Ocean was joined to Pallas and bare Zelus (Emulation) and trim-ankled Nike (Victory) in the house",
+    "respalda": "Nike, hija de Estigia y Palante"
+   },
+   {
+    "obra": "Hesíodo e himnos homéricos (trad. H. G. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "deathless Styx came first to Olympus with her children",
+    "respalda": "Estigia llega primera"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:griega:iris": {
+  "estado": "verificado",
+  "huella": "54287230a95f9ec0",
+  "citas": [
+   {
+    "obra": "Hesíodo e himnos homéricos (trad. H. G. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "Thaumas wedded Electra the daughter of deep-flowing Ocean, and she bare him swift Iris and the long-haired Harpies",
+    "respalda": "Iris y las harpías"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. S. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "Iris the messenger of the gods",
+    "respalda": "mensajera"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:griega:oceano": {
+  "estado": "verificado",
+  "huella": "e0f8b76d146e9dcb",
+  "citas": [
+   {
+    "obra": "Hesíodo e himnos homéricos (trad. H. G. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "Tethys bare to Ocean eddying rivers",
+    "respalda": "los ríos, hijos de Océano (la lista incluye a Peneo)"
+   },
+   {
+    "obra": "Hesíodo e himnos homéricos (trad. H. G. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "Heptaporus, Granicus, and Aesepus, and holy Simois, and Peneus",
+    "respalda": "Peneo está en la lista"
+   },
+   {
+    "obra": "Hesíodo e himnos homéricos (trad. H. G. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "Styx the daughter of Ocean",
+    "respalda": "Estigia"
+   },
+   {
+    "obra": "Hesíodo e himnos homéricos (trad. H. G. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "Electra the daughter of deep-flowing Ocean",
+    "respalda": "Electra"
+   },
+   {
+    "obra": "Hesíodo e himnos homéricos (trad. H. G. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "the daughter of Ocean, bare to unwearying Helios Circe",
+    "respalda": "Perseis"
+   },
+   {
+    "obra": "Hesíodo e himnos homéricos (trad. H. G. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "three thousand neat-ankled daughters of Ocean",
+    "respalda": "miles de hijas"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:griega:dafne": {
+  "estado": "verificado",
+  "huella": "2667e4e4774179e5",
+  "citas": [
+   {
+    "obra": "Ovidio, Metamorfosis (trad. H. T. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/21765/pg21765.txt",
+    "cita": "Daphne, the daughter of the river Peneus",
+    "respalda": "Dafne, hija del río Peneo"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis (trad. H. T. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/21765/pg21765.txt",
+    "cita": "Give me, my father, thy aid",
+    "respalda": "le pide ayuda a su padre"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:griega:medusa": {
+  "estado": "verificado",
+  "huella": "2bf0da2b7701e2c9",
+  "citas": [
+   {
+    "obra": "Hesíodo e himnos homéricos (trad. H. G. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "Ceto bare to Phorcys the fair-cheeked Graiae",
+    "respalda": "hijas de Ceto y Forcis"
+   },
+   {
+    "obra": "Hesíodo e himnos homéricos (trad. H. G. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "Sthenno, and Euryale, and Medusa who suffered a woeful fate: she was mortal, but the two were undying",
+    "respalda": "las tres gorgonas y la mortal"
+   },
+   {
+    "obra": "Hesíodo e himnos homéricos (trad. H. G. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "he got great Thaumas and proud Phorcys, being mated with Earth, and fair-cheeked Ceto",
+    "respalda": "Forcis y Ceto, hijos del Mar"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:griega:pegaso": {
+  "estado": "verificado",
+  "huella": "71beeec68ce8af9a",
+  "citas": [
+   {
+    "obra": "Hesíodo e himnos homéricos (trad. H. G. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "there sprang forth great Chrysaor and the horse Pegasus",
+    "respalda": "Pegaso sale de Medusa vencida por Perseo"
+   },
+   {
+    "obra": "Hesíodo e himnos homéricos (trad. H. G. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "With her lay the Dark-haired One",
+    "respalda": "el de cabello oscuro es Poseidón"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca (trad. J. G. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "these she had by Poseidon",
+    "respalda": "Pegaso y Crisaor, hijos de Poseidón"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca (trad. J. G. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "there sprang from the Gorgon the winged horse Pegasus",
+    "respalda": "con alas"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:griega:cerbero": {
+  "estado": "verificado",
+  "huella": "55b5e79203b97590",
+  "citas": [
+   {
+    "obra": "Hesíodo e himnos homéricos (trad. H. G. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "Cerberus who eats raw flesh, the brazen-voiced hound of Hades",
+    "respalda": "Cerbero, hijo de Equidna"
+   },
+   {
+    "obra": "Hesíodo e himnos homéricos (trad. H. G. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "Typhaon the terrible, outrageous and lawless, was joined in love to her",
+    "respalda": "Tifón y Equidna"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:griega:gea-tifon": {
+  "estado": "verificado",
+  "huella": "80be5926e42754d2",
+  "citas": [
+   {
+    "obra": "Hesíodo e himnos homéricos (trad. H. G. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "huge Earth bare her youngest child Typhoeus",
+    "respalda": "Tifón, el hijo menor de Gea"
+   },
+   {
+    "obra": "Hesíodo e himnos homéricos (trad. H. G. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "From his shoulders grew an hundred heads of a snake",
+    "respalda": "las cien cabezas"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:griega:esfinge": {
+  "estado": "verificado",
+  "huella": "1724cd3aee1d0abe",
+  "citas": [
+   {
+    "obra": "Hesíodo e himnos homéricos (trad. H. G. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "was subject in love to Orthus and brought forth the deadly Sphinx",
+    "respalda": "la Esfinge, hija de Equidna y Ortro"
+   },
+   {
+    "obra": "Hesíodo e himnos homéricos (trad. H. G. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "Orthus the hound of Geryones",
+    "respalda": "Ortro es un perro"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:griega:helios-perseis": {
+  "estado": "verificado",
+  "huella": "dc541990257ff8bc",
+  "citas": [
+   {
+    "obra": "Hesíodo e himnos homéricos (trad. H. G. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "bare to unwearying Helios Circe and Aeetes the king",
+    "respalda": "Circe y Eetes"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca (trad. J. G. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "and brother of Circe and Pasiphae",
+    "respalda": "Pasífae, hermana de Circe y Eetes"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:griega:medea": {
+  "estado": "verificado",
+  "huella": "a2bc4d9d444497ac",
+  "citas": [
+   {
+    "obra": "Hesíodo e himnos homéricos (trad. H. G. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "bare him neat-ankled Medea",
+    "respalda": "Medea, hija de Eetes e Idía"
+   },
+   {
+    "obra": "Hesíodo e himnos homéricos (trad. H. G. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "Aeetes, the son of Helios who shows light to men, took to wife fair-cheeked Idyia",
+    "respalda": "Eetes, hijo de Helios"
+   },
+   {
+    "obra": "Hesíodo e himnos homéricos (trad. H. G. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "bare to unwearying Helios Circe and Aeetes the king",
+    "respalda": "Circe y Eetes, hermanos"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:griega:jason-medea": {
+  "estado": "verificado",
+  "huella": "aa9049a379cf45ce",
+  "citas": [
+   {
+    "obra": "Hesíodo e himnos homéricos (trad. H. G. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "bringing the coy-eyed girl with him on his swift ship, and made her his buxom wife",
+    "respalda": "Jasón y Medea"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:griega:minos": {
+  "estado": "verificado",
+  "huella": "b7a879262f953307",
+  "citas": [
+   {
+    "obra": "Apolodoro, Biblioteca (trad. J. G. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "There Zeus bedded with her, and she bore Minos, Sarpedon, and Rhadamanthys",
+    "respalda": "los hijos de Zeus y Europa"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:griega:ariadna": {
+  "estado": "verificado",
+  "huella": "b3e98aea7f38fe91",
+  "citas": [
+   {
+    "obra": "Apolodoro, Biblioteca (trad. J. G. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "passed laws, and married Pasiphae, daughter of the Sun",
+    "respalda": "Minos legisla en Creta y se casa con Pasífae, hija del Sol"
+   },
+   {
+    "obra": "Apolodoro, Epítome (trad. J. G. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg002/tlg0548.tlg002.perseus-eng2.xml",
+    "cita": "Ariadne, daughter of Minos, being amorously disposed to him",
+    "respalda": "Ariadna, hija de Minos"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca (trad. J. G. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "Xenodice, Ariadne, Phaedra",
+    "respalda": "las hijas de Minos y Pasífae"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:griega:minotauro": {
+  "estado": "verificado",
+  "huella": "df6baeae1c58150c",
+  "citas": [
+   {
+    "obra": "Apolodoro, Biblioteca (trad. J. G. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "gave birth to Asterius, who was called the Minotaur",
+    "respalda": "Asterio, el Minotauro"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca (trad. J. G. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "He had the face of a bull, but the rest of him was human",
+    "respalda": "cómo era"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca (trad. J. G. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "angry at him for not sacrificing the bull",
+    "respalda": "Poseidón, enojado con Minos"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:griega:harmonia": {
+  "estado": "verificado",
+  "huella": "aeba2e575d8dbe65",
+  "citas": [
+   {
+    "obra": "Hesíodo e himnos homéricos (trad. H. G. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "Harmonia whom high-spirited Cadmus made his wife",
+    "respalda": "Harmonía, hija de Ares y Afrodita, casada con Cadmo"
+   },
+   {
+    "obra": "Hesíodo e himnos homéricos (trad. H. G. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "Harmonia, the daughter of golden Aphrodite",
+    "respalda": "Harmonía, hija de Afrodita"
+   },
+   {
+    "obra": "Hesíodo e himnos homéricos (trad. H. G. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "Cytherea bare to Ares the shield-piercer Panic and Fear",
+    "respalda": "los hijos de Afrodita y Ares"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:griega:eros": {
+  "estado": "verificado",
+  "huella": "17a636423eca9f75",
+  "citas": [
+   {
+    "obra": "Bulfinch, The Age of Fable",
+    "url": "https://www.gutenberg.org/cache/epub/4928/pg4928.txt",
+    "cita": "Cupid (Eros), the god of love, was the son of Venus",
+    "respalda": "Eros, hijo de Afrodita"
+   },
+   {
+    "obra": "Hesíodo e himnos homéricos (trad. H. G. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "and Eros (Love), fairest among the deathless gods",
+    "respalda": "otra versión: Eros al principio de todo"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:griega:eros-psique": {
+  "estado": "verificado",
+  "huella": "516eb924f0977e1f",
+  "citas": [
+   {
+    "obra": "Apuleyo, El asno de oro (trad. W. Adlington)",
+    "url": "https://www.gutenberg.org/cache/epub/1666/pg1666.txt",
+    "cita": "to the end thou maist be immortall, and that Cupid may be thine everlasting husband",
+    "respalda": "la copa de inmortalidad"
+   },
+   {
+    "obra": "Apuleyo, El asno de oro (trad. W. Adlington)",
+    "url": "https://www.gutenberg.org/cache/epub/1666/pg1666.txt",
+    "cita": "delivered of a child whom we call Pleasure",
+    "respalda": "la hija"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:griega:cadmo": {
+  "estado": "verificado",
+  "huella": "f83dff679bf11e8a",
+  "citas": [
+   {
+    "obra": "Hesíodo e himnos homéricos (trad. H. G. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "bare to Cadmus Ino and Semele and fair-cheeked Agave and Autonoe",
+    "respalda": "Sémele, hija de Cadmo y Harmonía"
+   },
+   {
+    "obra": "Hesíodo e himnos homéricos (trad. H. G. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "and Polydorus also in rich-crowned Thebe",
+    "respalda": "Polidoro, en Tebas"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:griega:labdaco": {
+  "estado": "verificado",
+  "huella": "29cb3fea6797672c",
+  "citas": [
+   {
+    "obra": "Apolodoro, Biblioteca (trad. J. G. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "Polydorus, having become king of",
+    "respalda": "Polidoro, rey de Tebas"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca (trad. J. G. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "having left a year -old son, Laius",
+    "respalda": "Lábdaco, padre de Layo"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:griega:layo": {
+  "estado": "verificado",
+  "huella": "7012499590ac28b3",
+  "citas": [
+   {
+    "obra": "Apolodoro, Biblioteca (trad. J. G. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "having left a year -old son, Laius",
+    "respalda": "Layo, de un año"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:griega:edipo": {
+  "estado": "verificado",
+  "huella": "27f3302c7c0df46e",
+  "citas": [
+   {
+    "obra": "Sófocles, Edipo rey (trad. F. Storr)",
+    "url": "https://www.gutenberg.org/cache/epub/31/pg31.txt",
+    "cita": "an oracle foretold that the child born to him by his queen Jocasta would slay his father",
+    "respalda": "hijo de Layo y Yocasta"
+   },
+   {
+    "obra": "Sófocles, Edipo rey (trad. F. Storr)",
+    "url": "https://www.gutenberg.org/cache/epub/31/pg31.txt",
+    "cita": "a shepherd found the babe and tended him",
+    "respalda": "criado lejos"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:griega:perseo-danae": {
+  "estado": "verificado",
+  "huella": "e892704801f4e386",
+  "citas": [
+   {
+    "obra": "Apolodoro, Biblioteca (trad. J. G. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "in the shape of a stream of gold which poured through the roof into Danae's lap",
+    "respalda": "la lluvia de oro"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca (trad. J. G. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "learned that she had got a child Perseus",
+    "respalda": "nace Perseo"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca (trad. J. G. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "Fearing that, Acrisius built a brazen chamber",
+    "respalda": "el cuarto de bronce"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:griega:andromeda": {
+  "estado": "verificado",
+  "huella": "454a32bed655f257",
+  "citas": [
+   {
+    "obra": "Apolodoro, Biblioteca (trad. J. G. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "the wife of Cepheus, vied with the Nereids in beauty",
+    "respalda": "Casiopea, mujer de Cefeo"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca (trad. J. G. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "Cassiepea's daughter Andromeda",
+    "respalda": "Andrómeda, hija de Casiopea"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:griega:perseo-andromeda": {
+  "estado": "verificado",
+  "huella": "8bb2784605e2845f",
+  "citas": [
+   {
+    "obra": "Apolodoro, Biblioteca (trad. J. G. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "And he had sons by Andromeda: before he came to",
+    "respalda": "los hijos de Perseo y Andrómeda"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca (trad. J. G. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "Alcaeus and Sthenelus and Heleus and Mestor and Electryon",
+    "respalda": "Electrión"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:griega:eaco": {
+  "estado": "verificado",
+  "huella": "537bda3d26627a1d",
+  "citas": [
+   {
+    "obra": "Apolodoro, Biblioteca (trad. J. G. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "cohabited with her and begot a son Aeacus on her",
+    "respalda": "Éaco, hijo de Zeus y Egina"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:griega:peleo": {
+  "estado": "verificado",
+  "huella": "8bc48caacabe0fac",
+  "citas": [
+   {
+    "obra": "Apolodoro, Biblioteca (trad. J. G. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "by whom he had two sons, Peleus and Telamon",
+    "respalda": "Peleo, hijo de Éaco"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:griega:aquiles": {
+  "estado": "verificado",
+  "huella": "b17ddb815be27a67",
+  "citas": [
+   {
+    "obra": "Hesíodo e himnos homéricos (trad. H. G. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "was subject to Peleus and brought forth lion-hearted Achilles",
+    "respalda": "Aquiles, hijo de Peleo y Tetis"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:griega:leda": {
+  "estado": "verificado",
+  "huella": "ff4f16ddd58a3f84",
+  "citas": [
+   {
+    "obra": "Apolodoro, Biblioteca (trad. J. G. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "and Castor and Clytaemnestra to Tyndareus",
+    "respalda": "Cástor y Clitemnestra, de Tindáreo; Pólux y Helena, de Zeus"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:griega:agamenon": {
+  "estado": "verificado",
+  "huella": "0715610754cd4494",
+  "citas": [
+   {
+    "obra": "Homero, Ilíada (trad. S. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "most noble son of Atreus, king of men, Agamemnon",
+    "respalda": "Agamenón, hijo de Atreo"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca (trad. J. G. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "Plisthenes, who begat Agamemnon and Menelaus",
+    "respalda": "otra versión: Plístenes"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:griega:agamenon-clitemnestra": {
+  "estado": "verificado",
+  "huella": "877c17c1bd0495b2",
+  "citas": [
+   {
+    "obra": "Apolodoro, Biblioteca (trad. J. G. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "Clytaemnestra, whom Agamemnon married",
+    "respalda": "la pareja"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca (trad. J. G. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "and Castor and Clytaemnestra to Tyndareus",
+    "respalda": "Clitemnestra, hija de Leda, como Helena"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:griega:penelope": {
+  "estado": "verificado",
+  "huella": "4e9480f742f550d4",
+  "citas": [
+   {
+    "obra": "Apolodoro, Biblioteca (trad. J. G. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "a daughter Penelope, whom Ulysses married",
+    "respalda": "Penélope, hija de Icario"
+   },
+   {
+    "obra": "Homero, Odisea (trad. S. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/1727/pg1727.txt",
+    "cita": "Penelope, daughter of Icarius",
+    "respalda": "Penélope, hija de Icario"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca (trad. J. G. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "Tyndareus, Icarius, Aphareus, and Leucippus",
+    "respalda": "Icario y Tindáreo, hermanos"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:griega:priamo": {
+  "estado": "verificado",
+  "huella": "042ca0b6a5ff502c",
+  "citas": [
+   {
+    "obra": "Apolodoro, Biblioteca (trad. J. G. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "The first son born to her was Hector",
+    "respalda": "Héctor, primer hijo de Hécuba"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. S. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "Cassandra, the fairest of Priam’s daughters",
+    "respalda": "Casandra, hija de Príamo"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca (trad. J. G. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "Helenus and Cassandra are said to have acquired their prophetic power",
+    "respalda": "Casandra y el don de ver el futuro"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. S. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "his brother Alexandrus with him",
+    "respalda": "Paris (Alejandro), hermano de Héctor"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca (trad. J. G. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "After him Hecuba gave birth to daughters, Creusa",
+    "respalda": "las hijas de Hécuba, una de ellas Casandra"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca (trad. J. G. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "was about to be born Hecuba dreamed she had brought forth a firebrand",
+    "respalda": "el segundo hijo es Paris"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:griega:paris-helena": {
+  "estado": "verificado",
+  "huella": "89892f8fc7d3fef9",
+  "citas": [
+   {
+    "obra": "Homero, Ilíada (trad. S. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "I am wife to Alexandrus who brought me hither to Troy",
+    "respalda": "Helena y Paris (Alejandro)"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. S. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "for whose sake so many of the Achaeans have died at Troy, far from their homes",
+    "respalda": "la guerra por Helena"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:griega:glauco": {
+  "estado": "verificado",
+  "huella": "c13463f261c37379",
+  "citas": [
+   {
+    "obra": "Apolodoro, Biblioteca (trad. J. G. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "daughter of Atlas. They had a son Glaucus",
+    "respalda": "Glauco, hijo de Sísifo y Mérope"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:griega:belerofonte": {
+  "estado": "verificado",
+  "huella": "697365711ab9cf5a",
+  "citas": [
+   {
+    "obra": "Apolodoro, Biblioteca (trad. J. G. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "who had by Eurymede a son Bellerophon",
+    "respalda": "Belerofonte, hijo de Glauco"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca (trad. J. G. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "daughter of Atlas. They had a son Glaucus",
+    "respalda": "Glauco, nieto de Atlas"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:griega:nausitoo": {
+  "estado": "verificado",
+  "huella": "0132d9b92d7293ff",
+  "citas": [
+   {
+    "obra": "Homero, Odisea (trad. S. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/1727/pg1727.txt",
+    "cita": "Neptune, who was father to Nausithous",
+    "respalda": "Nausítoo, hijo de Poseidón"
+   },
+   {
+    "obra": "Homero, Odisea (trad. S. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/1727/pg1727.txt",
+    "cita": "reigned over the Phaeacians",
+    "respalda": "rey de los feacios"
+   },
+   {
+    "obra": "Homero, Odisea (trad. S. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/1727/pg1727.txt",
+    "cita": "the Phaeacians are the best sailors in the world",
+    "respalda": "grandes navegantes"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:griega:alcinoo": {
+  "estado": "verificado",
+  "huella": "7127bf67f1f050dd",
+  "citas": [
+   {
+    "obra": "Homero, Odisea (trad. S. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/1727/pg1727.txt",
+    "cita": "Nausithous had two sons Rhexenor and Alcinous",
+    "respalda": "Alcínoo, hijo de Nausítoo"
+   },
+   {
+    "obra": "Homero, Odisea (trad. S. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/1727/pg1727.txt",
+    "cita": "he was dead and gone to the house of Hades, and King Alcinous",
+    "respalda": "Alcínoo reina después"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:griega:nausicaa": {
+  "estado": "verificado",
+  "huella": "b3723e3b87ccbb86",
+  "citas": [
+   {
+    "obra": "Homero, Odisea (trad. S. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/1727/pg1727.txt",
+    "cita": "Nausicaa, daughter to King Alcinous",
+    "respalda": "Nausícaa, hija de Alcínoo"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:griega:orion": {
+  "estado": "verificado",
+  "huella": "e6a56ee8823f0808",
+  "citas": [
+   {
+    "obra": "Apolodoro, Biblioteca (trad. J. G. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "says that he was a son of Poseidon and Euryale",
+    "respalda": "Orión, hijo de Poseidón y Euríale"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca (trad. J. G. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "the power of striding across the sea",
+    "respalda": "caminar sobre el mar"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca (trad. J. G. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "They say that he was of gigantic stature and born of the earth",
+    "respalda": "otra versión: nacido de la tierra"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:griega:pentesilea": {
+  "estado": "verificado",
+  "huella": "53d2b3c5887ceeb5",
+  "citas": [
+   {
+    "obra": "Apolodoro, Epítome (trad. J. G. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg002/tlg0548.tlg002.perseus-eng2.xml",
+    "cita": "daughter of Otrere and Ares",
+    "respalda": "Pentesilea, hija de Otrere y Ares"
+   },
+   {
+    "obra": "Apolodoro, Epítome (trad. J. G. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg002/tlg0548.tlg002.perseus-eng2.xml",
+    "cita": "daughter of Otrere and Ares, accidentally killed Hippolyte",
+    "respalda": "la amazona"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:griega:teseo": {
+  "estado": "verificado",
+  "huella": "3976ae1f88da06c5",
+  "citas": [
+   {
+    "obra": "Apolodoro, Biblioteca (trad. J. G. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "But in the same night Poseidon also had connexion with her",
+    "respalda": "la misma noche, Poseidón"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca (trad. J. G. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "Aegeus charged Aethra that, if she gave birth to a male child",
+    "respalda": "Teseo, hijo de Egeo"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca (trad. J. G. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "if she gave birth to a male child, she should rear it",
+    "respalda": "el pedido de Egeo"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:griega:narciso": {
+  "estado": "verificado",
+  "huella": "802f882c4b1414f3",
+  "citas": [
+   {
+    "obra": "Ovidio, Metamorfosis (trad. H. T. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/21765/pg21765.txt",
+    "cita": "was the mother of the youth Narcissus, by the river Cephisus",
+    "respalda": "Narciso, hijo de Liríope y Cefiso"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis (trad. H. T. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/21765/pg21765.txt",
+    "cita": "whom once Cephisus encircled in his winding stream",
+    "respalda": "Liríope y el río Cefiso, en el texto de Ovidio"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:griega:calisto": {
+  "estado": "verificado",
+  "huella": "a762d9d571c9dadb",
+  "citas": [
+   {
+    "obra": "Apolodoro, Biblioteca (trad. J. G. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "Eumelus and some others say that Lycaon had also a daughter Callisto",
+    "respalda": "Calisto, hija de Licaón"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca (trad. J. G. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "reigning over the Arcadians",
+    "respalda": "rey de Arcadia"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:griega:atalanta": {
+  "estado": "verificado",
+  "huella": "a0302ee47d29c68a",
+  "citas": [
+   {
+    "obra": "Apolodoro, Biblioteca (trad. J. G. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "Atalanta, daughter of Schoeneus",
+    "respalda": "Atalanta, hija de Esqueneo"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca (trad. J. G. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "by Clymene, daughter of Minyas",
+    "respalda": "otra versión: hija de Íaso y Clímene"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:griega:aracne": {
+  "estado": "verificado",
+  "huella": "10b6b7c25baa7724",
+  "citas": [
+   {
+    "obra": "Ovidio, Metamorfosis (trad. H. T. Riley)",
+    "url": "https://www.gutenberg.org/cache/epub/21765/pg21765.txt",
+    "cita": "her father, used to dye the soaking wool in Phocæan",
+    "respalda": "Idmón, el padre, teñía lana"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:griega:dedalo": {
+  "estado": "verificado",
+  "huella": "fc61f399c5178fb8",
+  "citas": [
+   {
+    "obra": "Lemprière, Classical Dictionary",
+    "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
+    "cita": "an Athenian, son of Eupalamus, descended from Erechtheus",
+    "respalda": "Dédalo, hijo de Eupálamo"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:griega:midas": {
+  "estado": "verificado",
+  "huella": "4f8d30d52019bd38",
+  "citas": [
+   {
+    "obra": "Bulfinch, The Age of Fable",
+    "url": "https://www.gutenberg.org/cache/epub/4928/pg4928.txt",
+    "cita": "the son of Gordius, a poor countryman",
+    "respalda": "Midas, hijo de Gordias"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:romana:eneas": {
+  "estado": "verificado",
+  "huella": "484e0be1eb965b4b",
+  "citas": [
+   {
+    "obra": "Virgilio, Eneida (trad. J. W. Mackail)",
+    "url": "https://www.gutenberg.org/cache/epub/22456/pg22456.txt",
+    "cita": "Venus the bountiful bore to Dardanian Anchises by the wave of Phrygian Simoïs",
+    "respalda": "Eneas, hijo de Venus y Anquises"
+   },
+   {
+    "obra": "Hesíodo e himnos homéricos (trad. H. G. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "was joined in sweet love with the hero Anchises and bare Aeneas on the peaks of Ida",
+    "respalda": "Eneas, hijo de Afrodita"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:romana:ascanio": {
+  "estado": "verificado",
+  "huella": "6e05616f3eb4546e",
+  "citas": [
+   {
+    "obra": "Tito Livio, Historia de Roma (trad. D. Spillan)",
+    "url": "https://www.gutenberg.org/cache/epub/19725/pg19725.txt",
+    "cita": "Ascanius, the son of Æneas",
+    "respalda": "Ascanio, hijo de Eneas"
+   },
+   {
+    "obra": "Tito Livio, Historia de Roma (trad. D. Spillan)",
+    "url": "https://www.gutenberg.org/cache/epub/19725/pg19725.txt",
+    "cita": "from its situation, called Longa Alba",
+    "respalda": "Alba Longa, fundada por Ascanio"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:romana:numitor": {
+  "estado": "verificado",
+  "huella": "c8d90aae24bbe0b2",
+  "citas": [
+   {
+    "obra": "Tito Livio, Historia de Roma (trad. D. Spillan)",
+    "url": "https://www.gutenberg.org/cache/epub/19725/pg19725.txt",
+    "cita": "he begets Numitor and Amulius",
+    "respalda": "Numitor, al final de la lista de reyes de Alba"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:romana:rea-silvia": {
+  "estado": "verificado",
+  "huella": "729991359b6c1865",
+  "citas": [
+   {
+    "obra": "Tito Livio, Historia de Roma (trad. D. Spillan)",
+    "url": "https://www.gutenberg.org/cache/epub/19725/pg19725.txt",
+    "cita": "his brother's daughter, Rhea Sylvia",
+    "respalda": "Rea Silvia, sobrina de Amulio"
+   },
+   {
+    "obra": "Tito Livio, Historia de Roma (trad. D. Spillan)",
+    "url": "https://www.gutenberg.org/cache/epub/19725/pg19725.txt",
+    "cita": "Amulius, having expelled his brother, seizes the kingdom",
+    "respalda": "el hermano le saca el trono"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:romana:romulo": {
+  "estado": "verificado",
+  "huella": "8e02f887158aa21b",
+  "citas": [
+   {
+    "obra": "Tito Livio, Historia de Roma (trad. D. Spillan)",
+    "url": "https://www.gutenberg.org/cache/epub/19725/pg19725.txt",
+    "cita": "when she had brought forth twins, declares Mars to be the father",
+    "respalda": "los mellizos y Marte"
+   },
+   {
+    "obra": "Tito Livio, Historia de Roma (trad. D. Spillan)",
+    "url": "https://www.gutenberg.org/cache/epub/19725/pg19725.txt",
+    "cita": "either because she believed it to be so, or because a god was a more creditable author of her offence",
+    "respalda": "la duda de Livio"
+   },
+   {
+    "obra": "Tito Livio, Historia de Roma (trad. D. Spillan)",
+    "url": "https://www.gutenberg.org/cache/epub/19725/pg19725.txt",
+    "cita": "other Sylvian kings. Romulus and Remus born",
+    "respalda": "los nombres"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:romana:dido": {
+  "estado": "verificado",
+  "huella": "61c63e4670b01738",
+  "citas": [
+   {
+    "obra": "Virgilio, Eneida (trad. J. W. Mackail)",
+    "url": "https://www.gutenberg.org/cache/epub/22456/pg22456.txt",
+    "cita": "Belus my father even then ravaged rich Cyprus",
+    "respalda": "Dido, hija de Belo"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:romana:sibila": {
+  "estado": "verificado",
+  "huella": "7ccd22da2eb6e008",
+  "citas": [
+   {
+    "obra": "Virgilio, Eneida (trad. J. W. Mackail)",
+    "url": "https://www.gutenberg.org/cache/epub/22456/pg22456.txt",
+    "cita": "Deïphobe daughter of Glaucus",
+    "respalda": "la Sibila, hija de Glauco"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:romana:camila": {
+  "estado": "verificado",
+  "huella": "b85bd3a13849fcbe",
+  "citas": [
+   {
+    "obra": "Virgilio, Eneida (trad. J. W. Mackail)",
+    "url": "https://www.gutenberg.org/cache/epub/22456/pg22456.txt",
+    "cita": "her mother Casmilla's name, with a little change, Camilla",
+    "respalda": "el nombre"
+   },
+   {
+    "obra": "Virgilio, Eneida (trad. J. W. Mackail)",
+    "url": "https://www.gutenberg.org/cache/epub/22456/pg22456.txt",
+    "cita": "Metabus left ancient Privernum town, and bore his infant with him",
+    "respalda": "Métabo, el padre"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:romana:tacia": {
+  "estado": "verificado",
+  "huella": "66a7e50a6c5d7541",
+  "citas": [
+   {
+    "obra": "Plutarco, Vidas (trad. Dryden y Clough)",
+    "url": "https://www.gutenberg.org/cache/epub/674/pg674.txt",
+    "cita": "gave him his only daughter",
+    "respalda": "la única hija de Tacio"
+   },
+   {
+    "obra": "Plutarco, Vidas (trad. Dryden y Clough)",
+    "url": "https://www.gutenberg.org/cache/epub/674/pg674.txt",
+    "cita": "never had any other wife than Tatia",
+    "respalda": "se llama Tacia"
+   },
+   {
+    "obra": "Plutarco, Vidas (trad. Dryden y Clough)",
+    "url": "https://www.gutenberg.org/cache/epub/674/pg674.txt",
+    "cita": "Tatius, the colleague of Romulus, chose him for his son-in-law",
+    "respalda": "compañero de Rómulo"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:romana:numa": {
+  "estado": "verificado",
+  "huella": "7817860a0114b88d",
+  "citas": [
+   {
+    "obra": "Plutarco, Vidas (trad. Dryden y Clough)",
+    "url": "https://www.gutenberg.org/cache/epub/674/pg674.txt",
+    "cita": "chose him for his son-in-law, and gave him his only daughter",
+    "respalda": "el casamiento"
+   },
+   {
+    "obra": "Plutarco, Vidas (trad. Dryden y Clough)",
+    "url": "https://www.gutenberg.org/cache/epub/674/pg674.txt",
+    "cita": "preferred the private condition of her husband before the honors and splendor",
+    "respalda": "la vida tranquila"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:nordica:bor": {
+  "estado": "verificado",
+  "huella": "3d315b5cdce71fe4",
+  "citas": [
+   {
+    "obra": "Edda menor (trad. R. B. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Bestla, the daughter of the giant Bolthorn; they had three sons,--the one hight Odin, the other Vile, and the third Ve",
+    "respalda": "Odín, Vili y Ve"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:nordica:frigg": {
+  "estado": "verificado",
+  "huella": "9c6b227515315034",
+  "citas": [
+   {
+    "obra": "Edda menor (trad. R. B. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "His wife hight Frigg, and she was the daughter of Fjorgvin",
+    "respalda": "Frigg, hija de Fjörgvin"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:nordica:balder": {
+  "estado": "verificado",
+  "huella": "77573d88eafe6b95",
+  "citas": [
+   {
+    "obra": "Edda menor (trad. R. B. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "His wife hight Frigg, and she was the daughter of Fjorgvin",
+    "respalda": "Frigg, mujer de Odín"
+   },
+   {
+    "obra": "Edda menor (trad. R. B. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Odin’s second son is Balder",
+    "respalda": "Balder, hijo de Odín"
+   },
+   {
+    "obra": "Edda menor (trad. R. B. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "BALDER. Son of Odin and Frigg",
+    "respalda": "hijo de los dos"
+   },
+   {
+    "obra": "Edda menor (trad. R. B. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "He is the best, and all praise him",
+    "respalda": "el más querido"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:nordica:balder-nanna": {
+  "estado": "verificado",
+  "huella": "f12fd1a760eea6ae",
+  "citas": [
+   {
+    "obra": "Edda menor (trad. R. B. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Forsete is a son of Balder and Nanna, Nep’s daughter",
+    "respalda": "Forseti, hijo de Balder y Nanna"
+   },
+   {
+    "obra": "Edda menor (trad. R. B. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "All who come to him with disputes go away perfectly reconciled",
+    "respalda": "hace las paces"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:nordica:thor": {
+  "estado": "verificado",
+  "huella": "f01eb875481c581f",
+  "citas": [
+   {
+    "obra": "Edda menor (trad. R. B. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Jord (earth) was his daughter and his wife; with her he begat his first son, and that is Asa-Thor",
+    "respalda": "Thor, primer hijo de Odín, con la Tierra"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:nordica:thor-sif": {
+  "estado": "verificado",
+  "huella": "657f24496d29ca76",
+  "citas": [
+   {
+    "obra": "Edda poética (trad. H. A. Bellows)",
+    "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+    "cita": "a son of Thor’s wife, Sif, by another marriage",
+    "respalda": "la pareja; el hijo es Ull"
+   },
+   {
+    "obra": "Edda menor (trad. R. B. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "to make for Sif a hair of gold that should grow like other hair",
+    "respalda": "el pelo de oro"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:nordica:ull": {
+  "estado": "verificado",
+  "huella": "5072508f2b98628a",
+  "citas": [
+   {
+    "obra": "Edda menor (trad. R. B. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "a son of Sif, and a step-son of Thor",
+    "respalda": "Ull, hijo de Sif e hijastro de Thor"
+   },
+   {
+    "obra": "Edda menor (trad. R. B. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "He is so good an archer, and so fast on his skees, that no one can contend with him",
+    "respalda": "arquero y esquiador"
+   },
+   {
+    "obra": "Edda poética (trad. H. A. Bellows)",
+    "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+    "cita": "a son of Thor’s wife, Sif, by another marriage",
+    "respalda": "de otra pareja"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:nordica:loki": {
+  "estado": "verificado",
+  "huella": "e434d4d953ee809a",
+  "citas": [
+   {
+    "obra": "Edda menor (trad. R. B. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "His father is the giant Farbaute, but his mother’s name is Laufey, or Nal",
+    "respalda": "los padres de Loki"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:nordica:loki-hijos": {
+  "estado": "verificado",
+  "huella": "6866e9b9046ad3f5",
+  "citas": [
+   {
+    "obra": "Edda menor (trad. R. B. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "With her he begat three children. The first was the Fenris-wolf; the second, Jormungand, that is, the Midgard-serpent, and the third, Hel",
+    "respalda": "los tres hijos"
+   },
+   {
+    "obra": "Edda menor (trad. R. B. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Hel he cast into Niflheim, and gave her power over nine worlds",
+    "respalda": "Hel gobierna"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:nordica:njord": {
+  "estado": "verificado",
+  "huella": "b1ef6ffeb722a752",
+  "citas": [
+   {
+    "obra": "Edda menor (trad. R. B. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "afterward begat two children: a son, by name Frey, and a daughter, by name Freyja",
+    "respalda": "Frey y Freya"
+   },
+   {
+    "obra": "Edda menor (trad. R. B. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "He rules the course of the wind and checks the fury of the sea",
+    "respalda": "viento y mar"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:nordica:skadi": {
+  "estado": "verificado",
+  "huella": "4671aee4f78ce88b",
+  "citas": [
+   {
+    "obra": "Edda menor (trad. R. B. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Skade, a daughter of the giant Thjasse",
+    "respalda": "Skadi, hija de Thjazi"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:nordica:njord-skadi": {
+  "estado": "verificado",
+  "huella": "b84d18f694078ebc",
+  "citas": [
+   {
+    "obra": "Edda menor (trad. R. B. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Njord took to wife Skade, a daughter of the giant Thjasse",
+    "respalda": "la pareja"
+   },
+   {
+    "obra": "Edda menor (trad. R. B. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "She wished to live where her father had dwelt, that is, on the mountains in Thrymheim; Njord, on the other hand, preferred to be near the sea",
+    "respalda": "el desacuerdo"
+   },
+   {
+    "obra": "Edda menor (trad. R. B. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "They therefore agreed to pass nine nights in Thrymheim and three in Noatun",
+    "respalda": "el acuerdo"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:nordica:heimdall": {
+  "estado": "verificado",
+  "huella": "10eda5636357c161",
+  "citas": [
+   {
+    "obra": "Edda menor (trad. R. B. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "born of nine maidens, all of whom were sisters",
+    "respalda": "las nueve madres"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:nordica:tyr": {
+  "estado": "verificado",
+  "huella": "0426f91b6751aea3",
+  "citas": [
+   {
+    "obra": "Edda poética (trad. H. A. Bellows)",
+    "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+    "cita": "Tyr, who is elsewhere spoken of as a son of Othin",
+    "respalda": "Tyr, hijo de Odín"
+   },
+   {
+    "obra": "Edda poética (trad. H. A. Bellows)",
+    "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+    "cita": "should here call Hymir his father",
+    "respalda": "otra versión: Hymir"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:nordica:sigi": {
+  "estado": "verificado",
+  "huella": "bb5049abac62ebce",
+  "citas": [
+   {
+    "obra": "Saga de los volsungos (trad. Morris y Magnússon)",
+    "url": "https://www.gutenberg.org/cache/epub/1152/pg1152.txt",
+    "cita": "a man who was named Sigi, and called of men the son of Odin",
+    "respalda": "Sigi, hijo de Odín"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:nordica:rerir": {
+  "estado": "verificado",
+  "huella": "49a8071f00f2deed",
+  "citas": [
+   {
+    "obra": "Saga de los volsungos (trad. Morris y Magnússon)",
+    "url": "https://www.gutenberg.org/cache/epub/1152/pg1152.txt",
+    "cita": "the Son of Rerir, who was the Son of Sigi",
+    "respalda": "Rerir, hijo de Sigi"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:nordica:volsung": {
+  "estado": "verificado",
+  "huella": "78bf9e3a3f3c7f1f",
+  "citas": [
+   {
+    "obra": "Saga de los volsungos (trad. Morris y Magnússon)",
+    "url": "https://www.gutenberg.org/cache/epub/1152/pg1152.txt",
+    "cita": "the Son of Rerir, who was the Son of Sigi",
+    "respalda": "Volsung, hijo de Rerir"
+   },
+   {
+    "obra": "Saga de los volsungos (trad. Morris y Magnússon)",
+    "url": "https://www.gutenberg.org/cache/epub/1152/pg1152.txt",
+    "cita": "the fairest of the children of Volsung the king",
+    "respalda": "sus hijos"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:nordica:sigmund": {
+  "estado": "verificado",
+  "huella": "b572854e55f63e03",
+  "citas": [
+   {
+    "obra": "Saga de los volsungos (trad. Morris y Magnússon)",
+    "url": "https://www.gutenberg.org/cache/epub/1152/pg1152.txt",
+    "cita": "They had ten sons and one daughter, and their eldest son was hight Sigmund",
+    "respalda": "Sigmund, el mayor"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:nordica:sigurd": {
+  "estado": "verificado",
+  "huella": "7614b2c9efc10fab",
+  "citas": [
+   {
+    "obra": "Saga de los volsungos (trad. Morris y Magnússon)",
+    "url": "https://www.gutenberg.org/cache/epub/1152/pg1152.txt",
+    "cita": "brought forth a man-child, who was straightly borne before King Hjalprek",
+    "respalda": "nace Sigurd"
+   },
+   {
+    "obra": "Saga de los volsungos (trad. Morris y Magnússon)",
+    "url": "https://www.gutenberg.org/cache/epub/1152/pg1152.txt",
+    "cita": "Then was Sigmund wedded to Hjordis",
+    "respalda": "Sigmund y Hjördis"
+   },
+   {
+    "obra": "Saga de los volsungos (trad. Morris y Magnússon)",
+    "url": "https://www.gutenberg.org/cache/epub/1152/pg1152.txt",
+    "cita": "keep well withal the shards of the sword",
+    "respalda": "la espada rota"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:egipcia:ra": {
+  "estado": "verificado",
+  "huella": "2d55f2af7a33a4a8",
+  "citas": [
+   {
+    "obra": "Budge, Legends of the Gods",
+    "url": "https://www.gutenberg.org/cache/epub/9411/pg9411.txt",
+    "cita": "he was Khepera in the morning, Ra at noon, and Temu in the evening",
+    "respalda": "Khepera es Ra"
+   },
+   {
+    "obra": "Budge, Legends of the Gods",
+    "url": "https://www.gutenberg.org/cache/epub/9411/pg9411.txt",
+    "cita": "I it was who emitted Shu, and I it was who emitted Tefnut",
+    "respalda": "Shu y Tefnut salen de él"
+   },
+   {
+    "obra": "Budge, Legends of the Gods",
+    "url": "https://www.gutenberg.org/cache/epub/9411/pg9411.txt",
+    "cita": "I was [then] one by myself",
+    "respalda": "estaba solo"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:egipcia:shu": {
+  "estado": "verificado",
+  "huella": "531227766cbc1a41",
+  "citas": [
+   {
+    "obra": "Budge, Legends of the Gods",
+    "url": "https://www.gutenberg.org/cache/epub/9411/pg9411.txt",
+    "cita": "Shu and Tefnut brought forth [Seb and] Nut",
+    "respalda": "Geb y Nut"
+   },
+   {
+    "obra": "Murray, Ancient Egyptian Legends",
+    "url": "https://www.gutenberg.org/cache/epub/74354/pg74354.txt",
+    "cita": "Geb the earth-god, and Nut the sky-goddess",
+    "respalda": "qué es cada uno"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:egipcia:nut": {
+  "estado": "verificado",
+  "huella": "4366fa7f7a2637e4",
+  "citas": [
+   {
+    "obra": "Budge, Legends of the Gods",
+    "url": "https://www.gutenberg.org/cache/epub/9411/pg9411.txt",
+    "cita": "Seb and Nut brought forth Osiris, and Heru-",
+    "respalda": "los hijos de Geb y Nut"
+   },
+   {
+    "obra": "Budge, Legends of the Gods",
+    "url": "https://www.gutenberg.org/cache/epub/9411/pg9411.txt",
+    "cita": "and Set, and Isis, and Nephthys",
+    "respalda": "Set, Isis y Neftis"
+   },
+   {
+    "obra": "Plutarco, Isis y Osiris (trad. C. W. King)",
+    "url": "https://www.gutenberg.org/cache/epub/79588/pg79588.txt",
+    "cita": "were begot by the Sun, Isis by Hermes, and Typhon and Nephthys by Saturn",
+    "respalda": "otra versión"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:egipcia:horus": {
+  "estado": "verificado",
+  "huella": "d115bfdde8766f3a",
+  "citas": [
+   {
+    "obra": "Plutarco, Isis y Osiris (trad. C. W. King)",
+    "url": "https://www.gutenberg.org/cache/epub/79588/pg79588.txt",
+    "cita": "War between Typhon and Horus, the son of Osiris",
+    "respalda": "Horus, hijo de Osiris"
+   },
+   {
+    "obra": "Plutarco, Isis y Osiris (trad. C. W. King)",
+    "url": "https://www.gutenberg.org/cache/epub/79588/pg79588.txt",
+    "cita": "Isis had a lawful son called Horus",
+    "respalda": "Horus, hijo de Isis"
+   },
+   {
+    "obra": "Plutarco, Isis y Osiris (trad. C. W. King)",
+    "url": "https://www.gutenberg.org/cache/epub/79588/pg79588.txt",
+    "cita": "Isis and Osiris were in love with one another before they were born",
+    "respalda": "el amor"
+   },
+   {
+    "obra": "Murray, Ancient Egyptian Legends",
+    "url": "https://www.gutenberg.org/cache/epub/74354/pg74354.txt",
+    "cita": "Horus, the son of Isis, with the far-seeing eyes of the hawk",
+    "respalda": "el halcón"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:egipcia:set-neftis": {
+  "estado": "verificado",
+  "huella": "9e7afda423d3f62c",
+  "citas": [
+   {
+    "obra": "Plutarco, Isis y Osiris (trad. C. W. King)",
+    "url": "https://www.gutenberg.org/cache/epub/79588/pg79588.txt",
+    "cita": "They say also that Nephthys was married unto Typhon",
+    "respalda": "Tifón es el nombre griego de Set"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:egipcia:anubis": {
+  "estado": "verificado",
+  "huella": "5278c4434675e518",
+  "citas": [
+   {
+    "obra": "Plutarco, Isis y Osiris (trad. C. W. King)",
+    "url": "https://www.gutenberg.org/cache/epub/79588/pg79588.txt",
+    "cita": "and Nephthys a bastard called Anubis",
+    "respalda": "Anubis, hijo de Neftis"
+   },
+   {
+    "obra": "Murray, Ancient Egyptian Legends",
+    "url": "https://www.gutenberg.org/cache/epub/74354/pg74354.txt",
+    "cita": "Anubis, son of Nephthys, the faithful guardian of Isis",
+    "respalda": "guardián de Isis"
+   },
+   {
+    "obra": "Plutarco, Isis y Osiris (trad. C. W. King)",
+    "url": "https://www.gutenberg.org/cache/epub/79588/pg79588.txt",
+    "cita": "by means of certain dogs which conducted her to it, she brought it up",
+    "respalda": "Isis lo encuentra y lo cría"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:egipcia:hathor": {
+  "estado": "verificado",
+  "huella": "be892fd65114c481",
+  "citas": [
+   {
+    "obra": "Spence, Myths and Legends of Ancient Egypt",
+    "url": "https://www.gutenberg.org/cache/epub/43662/pg43662.txt",
+    "cita": "When she was born as the daughter of Ra (her mother was Nut, the sky-goddess)",
+    "respalda": "Hathor, hija de Ra y Nut"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:egipcia:maat": {
+  "estado": "verificado",
+  "huella": "1604c0b082c4091f",
+  "citas": [
+   {
+    "obra": "Spence, Myths and Legends of Ancient Egypt",
+    "url": "https://www.gutenberg.org/cache/epub/43662/pg43662.txt",
+    "cita": "In this capacity she is called the 'daughter of Ra' and the 'eye of Ra.'",
+    "respalda": "Maat, hija de Ra"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:egipcia:bastet": {
+  "estado": "verificado",
+  "huella": "7a4a8ae5daaf5152",
+  "citas": [
+   {
+    "obra": "Heródoto, Historias (trad. G. C. Macaulay)",
+    "url": "https://www.gutenberg.org/cache/epub/2707/pg2707.txt",
+    "cita": "Apollo is Oros, Demeter is Isis, and Artemis is Bubastis",
+    "respalda": "Bubastis (Bastet) es la Ártemis egipcia"
+   },
+   {
+    "obra": "Heródoto, Historias (trad. G. C. Macaulay)",
+    "url": "https://www.gutenberg.org/cache/epub/2707/pg2707.txt",
+    "cita": "children of Dionysos and of Isis",
+    "respalda": "hija de Isis y de Dioniso, que es Osiris"
+   },
+   {
+    "obra": "Heródoto, Historias (trad. G. C. Macaulay)",
+    "url": "https://www.gutenberg.org/cache/epub/2707/pg2707.txt",
+    "cita": "Osiris in the tongue of Hellas is Dionysos",
+    "respalda": "Dioniso es Osiris"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:hindu:brahma": {
+  "estado": "verificado",
+  "huella": "f1a49d24931474c9",
+  "citas": [
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "Brahmā originated from the lotus springing from thy navel for the purpose of creation",
+    "respalda": "Brahma y el loto"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:hindu:brahma-saraswati": {
+  "estado": "verificado",
+  "huella": "601f9e21aec81234",
+  "citas": [
+   {
+    "obra": "Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "became the wife of Brahma, the supreme god",
+    "respalda": "la pareja"
+   },
+   {
+    "obra": "Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "the goddess of poetry and eloquence",
+    "respalda": "poesía y palabras"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:hindu:vishnu-lakshmi": {
+  "estado": "verificado",
+  "huella": "096f5c7105f74210",
+  "citas": [
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "and became the spouse of Vishnu",
+    "respalda": "la pareja"
+   },
+   {
+    "obra": "Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "the goddess of beauty, love, and prosperity",
+    "respalda": "buena fortuna"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:hindu:lakshmi": {
+  "estado": "verificado",
+  "huella": "acfa9935dafc3587",
+  "citas": [
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "Lakshmi was born of Bhrigu and Ky",
+    "respalda": "Lakshmi, hija de Bhrigu y Khyati"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "then from the water arose the exalted Sri, endowed with excellent grace,—seated on a blown lotus",
+    "respalda": "otra versión: el océano"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:hindu:ganesha": {
+  "estado": "verificado",
+  "huella": "cec55ba3700f28dc",
+  "citas": [
+   {
+    "obra": "Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "the four-armed, elephant-headed god of wisdom, is the son of Shiva and Parvati",
+    "respalda": "Ganesha"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:hindu:durga": {
+  "estado": "verificado",
+  "huella": "2641c6c4f268ffec",
+  "citas": [
+   {
+    "obra": "Markandeya Purana (trad. F. E. Pargiter)",
+    "url": "https://www.wisdomlib.org/hinduism/book/the-markandeya-purana/d/doc117157.html",
+    "cita": "gathering into one became a female. By what was Śiva’s energy her face was developed",
+    "respalda": "la luz y la cara (el libro la llama Chandika, otro nombre de Durga)"
+   },
+   {
+    "obra": "Markandeya Purana (trad. F. E. Pargiter)",
+    "url": "https://www.wisdomlib.org/hinduism/book/the-markandeya-purana/d/doc117157.html",
+    "cita": "her arms by Viṣṇu’s energy",
+    "respalda": "los brazos"
+   },
+   {
+    "obra": "Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "The goddess Durga rivalled Indra as a deity of war",
+    "respalda": "Durga, la diosa guerrera"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:hindu:hanuman": {
+  "estado": "verificado",
+  "huella": "9fd8544f8281ff0e",
+  "citas": [
+   {
+    "obra": "Ramayana (trad. R. T. H. Griffith)",
+    "url": "https://www.gutenberg.org/cache/epub/24869/pg24869.txt",
+    "cita": "Of Hanumán the Wind-God’s son",
+    "respalda": "Hanuman, hijo del viento"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:hindu:rama-vishnu": {
+  "estado": "verificado",
+  "huella": "1c68a633dbc08d51",
+  "citas": [
+   {
+    "obra": "Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "Vishnu was born among men as Ramachandra, Krishna, Balarama, and Buddha",
+    "respalda": "Vishnu nace entre los hombres"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "was born for the protection of the world, as the four sons of Dasaratha",
+    "respalda": "para proteger al mundo"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:hindu:rama": {
+  "estado": "verificado",
+  "huella": "e25ec5be8d046e7b",
+  "citas": [
+   {
+    "obra": "Ramayana (trad. R. T. H. Griffith)",
+    "url": "https://www.gutenberg.org/cache/epub/24869/pg24869.txt",
+    "cita": "bore an infant blest With heavenly marks of grace impressed",
+    "respalda": "Kausalya tiene a Rama"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "as the four sons of Dasaratha",
+    "respalda": "Rama, hijo de Dasaratha"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:hindu:krishna": {
+  "estado": "verificado",
+  "huella": "e5ffbd7c6b462150",
+  "citas": [
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "and Krishna his sons by Devaki",
+    "respalda": "Krishna, hijo de Vasudeva y Devaki"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "conveyed by Vasudeva to Mathura and exchanged with the new-born daughter of Yasoda",
+    "respalda": "el cambio"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "reached his house unperceived and placed the child in the bed of Devaki",
+    "respalda": "el cambio de bebés"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "for Kansa will surely destroy me when he will know that thou hast descended",
+    "respalda": "el peligro del rey Kansa"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:azteca:cuatro": {
+  "estado": "verificado",
+  "huella": "d14ccf812000da86",
+  "citas": [
+   {
+    "obra": "Spence, The Gods of Mexico",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "They had four sons, the eldest of whom was",
+    "respalda": "los cuatro hijos"
+   },
+   {
+    "obra": "Spence, The Gods of Mexico",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "The third was Quetzalcoatl",
+    "respalda": "Quetzalcóatl, el tercero"
+   },
+   {
+    "obra": "Spence, The Gods of Mexico",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "who had existed from the beginning",
+    "respalda": "antes que nada"
+   },
+   {
+    "obra": "Spence, The Gods of Mexico",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "he was the fourth and youngest son of Tonacatecutli and Tonacaciuatl, his elder brothers being the Red Tezcatlipoc",
+    "respalda": "los cuatro"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:azteca:coatlicue": {
+  "estado": "verificado",
+  "huella": "a1216c857b58f267",
+  "citas": [
+   {
+    "obra": "Spence, The Gods of Mexico",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "Daughter of Coatlicue, sister of Uitzilopochtli and the Centzonuitznaua",
+    "respalda": "Coyolxauhqui y sus hermanos"
+   },
+   {
+    "obra": "Spence, The Gods of Mexico",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "when Huitzilopochtli was born, with a shield in his left hand, a spear in his right",
+    "respalda": "nace armado"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:azteca:mictlan": {
+  "estado": "verificado",
+  "huella": "857b1561b9466098",
+  "citas": [
+   {
+    "obra": "Spence, The Gods of Mexico",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "man and wife, to be the gods of the infernal regions",
+    "respalda": "los señores del Mictlán"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:azteca:agua": {
+  "estado": "verificado",
+  "huella": "58b553f946c5ff11",
+  "citas": [
+   {
+    "obra": "Spence, The Gods of Mexico",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "In order to create the gods of water, all four gods joined together and made Tlaloc and his wife",
+    "respalda": "los dioses del agua"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:azteca:xochiquetzal": {
+  "estado": "verificado",
+  "huella": "831b789d08238273",
+  "citas": [
+   {
+    "obra": "Spence, The Gods of Mexico",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "wife of Tlaloc, abducted by Tezcatlip",
+    "respalda": "Xochiquetzal y Tláloc"
+   }
+  ],
+  "sin_confirmar": []
+ },
+ "arbol:azteca:xolotl": {
+  "estado": "verificado",
+  "huella": "2201afec7f3db361",
+  "citas": [
+   {
+    "obra": "Spence, The Myths of Mexico and Peru",
+    "url": "https://www.gutenberg.org/cache/epub/53080/pg53080.txt",
+    "cita": "who were regarded as twins",
+    "respalda": "los mellizos"
+   }
+  ],
+  "sin_confirmar": []
+ }
+}

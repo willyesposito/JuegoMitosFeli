@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#0b0720">
+  <title>El Árbol de los Dioses — Mundo de Mitos</title>
+  <meta name="description" content="Cartas, juegos e historias de seis mitologías: griega, romana, nórdica, egipcia, hindú y azteca.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Mundo de Mitos">
+  <meta property="og:title" content="El Árbol de los Dioses — Mundo de Mitos">
+  <meta property="og:description" content="Cartas, juegos e historias de seis mitologías: griega, romana, nórdica, egipcia, hindú y azteca.">
+  <meta property="og:image" content="https://willyesposito.github.io/JuegoMitosFeli/og-image.jpg?v=2">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:url" content="https://willyesposito.github.io/JuegoMitosFeli/arbol.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="El Árbol de los Dioses — Mundo de Mitos">
+  <meta name="twitter:description" content="Cartas, juegos e historias de seis mitologías: griega, romana, nórdica, egipcia, hindú y azteca.">
+  <meta name="twitter:image" content="https://willyesposito.github.io/JuegoMitosFeli/og-image.jpg?v=2">
+  <link rel="icon" href="icono.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="imagenes/icono/icono-180.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="Mitos">
+  <link rel="stylesheet" href="tema.css">
+  <link rel="stylesheet" href="modulos/arbol.css">
+</head>
+<body>
+
+  <img class="lamina" src="imagenes/pantallas/arbol.webp" alt="" aria-hidden="true">
+  <canvas class="lienzo" id="arbol-lienzo" aria-hidden="true"></canvas>
+
+  <div class="pantalla arbol-pantalla">
+
+    <header class="barra">
+      <a class="moneda" href="coleccion.html" aria-label="Volver a Héroes y Dioses"><i data-icono="volver"></i></a>
+      <h1 class="barra-titulo" id="arbol-titulo">El Árbol de los Dioses</h1>
+      <span class="barra-cuenta" id="arbol-cuenta" aria-live="polite"></span>
+    </header>
+
+    <p class="guia" id="arbol-guia" aria-live="polite"></p>
+
+    <!-- El árbol se arrastra y se agranda con los dedos: las ramas van en el lienzo y cada personaje es un botón -->
+    <div class="arbol-area" id="arbol-area">
+      <canvas id="arbol-ramas" aria-hidden="true"></canvas>
+      <div class="arbol-mundo" id="arbol-mundo" role="group" aria-label="El árbol, con un botón por personaje"></div>
+      <div class="arbol-lupa" role="group" aria-label="Tamaño del árbol">
+        <button class="moneda moneda--letra" id="arbol-acercar" aria-label="Agrandar">+</button>
+        <button class="moneda moneda--letra" id="arbol-alejar" aria-label="Achicar">−</button>
+        <button class="moneda" id="arbol-todo" aria-label="Ver el árbol entero"><i data-icono="arbol"></i></button>
+      </div>
+    </div>
+
+    <div class="vacio placa oculto" id="arbol-vacio">
+      <i data-icono="arbol"></i>
+      <h2>Todavía es una semilla</h2>
+      <p>Cada carta que descubras hace brotar una rama</p>
+      <a class="boton boton--oro" href="oraculo.html">Ir al Oráculo</a>
+    </div>
+
+    <nav class="catalogo" id="arbol-catalogo" aria-label="Elegir de quiénes es el árbol"></nav>
+
+    <section class="hoja arbol-hoja oculto" id="arbol-hoja" role="dialog" aria-labelledby="arbol-hoja-nombre"></section>
+  </div>
+
+  <script src="nucleo.js"></script>
+  <script src="iconos-ui.js"></script>
+  <script src="pantalla.js"></script>
+  <script src="modulos/ensayo.js"></script>
+  <script src="modulos/arbol.js"></script>
+</body>
+</html>
