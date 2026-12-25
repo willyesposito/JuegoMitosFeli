@@ -51,7 +51,7 @@ def unidades():
             u[f"cap:{k}"] = {
                 "corto": {x: c.get(x) for x in ("titulo", "texto", "porque")},
                 "dificil": dificil.get(k),
-                "pregunta": q and {x: q[x] for x in ("texto", "opciones", "correcta")},
+                "pregunta": q and {x: q[x] for x in ("texto", "opciones", "correcta", "corto") if x in q},
             }
     for pref, archivo in (("ordena", "mitos_ordena.json"), ("reliquia", "reliquias.json"),
                           ("encrucijada", "encrucijadas.json"), ("viaje", "viajes.json"),

@@ -911,7 +911,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "8706833fd5064ace"
+  "huella": "64b05910c183bf82"
  },
  "cap:aquiles|costo_impulsividad": {
   "estado": "verificado",
@@ -1139,7 +1139,7 @@
     "respalda": "Aquiles recibe con cariño a la embajada"
    }
   ],
-  "huella": "d670771c316ecf41"
+  "huella": "22b89e9ec7907c7f"
  },
  "ficha:hector": {
   "estado": "verificado",
@@ -1709,7 +1709,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "40969ccb96ce612d"
+  "huella": "682b7305719d95ce"
  },
  "ficha:orfeo": {
   "estado": "verificado",
@@ -1847,7 +1847,7 @@
     "respalda": "Condición: no mirar; mira atrás"
    }
   ],
-  "huella": "fa79ad0a1a4dee2e"
+  "huella": "57d64260f45e21b8"
  },
  "cap:orfeo|encrucijada_sirenas": {
   "estado": "verificado",
@@ -2851,7 +2851,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "7224e18aa666bee6"
+  "huella": "6a705eecde7376bc"
  },
  "ficha:midas": {
   "estado": "verificado",

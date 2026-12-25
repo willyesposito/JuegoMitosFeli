@@ -64,7 +64,7 @@ La carta abierta tiene **tres caras**, y se muestra una por vez. El botón "← 
    - `"plateado"` → clase `.card-silver`: marco metálico plateado, de menor intensidad que el dorado.
    - `"normal"` → sin clase de material.
 3. **Sello "Historia completa":** aparece en toda carta completa, en los tres tiers. Es el reconocimiento universal; el material es la jerarquía.
-4. **Arcoíris (solo partida Difícil):** aparece cuando la historia está completa **y** todos sus capítulos están leídos, en los tres tiers.
+4. **Arcoíris (partidas Normal y Difícil):** aparece cuando la historia está completa **y** todos sus capítulos están leídos, en los tres tiers.
 
 La conversión a plata, oro o arcoíris es una sola animación; ver `Documentacion/direccion_visual_juego.md` §2.
 
@@ -78,9 +78,11 @@ El álbum. Muestra, filtra (Todas / Griega / Nórdica / Romana — confirmado, 3
 - Vitrina de sets revelados (ver punto 6).
 - Contador de historias completas junto al de descubiertas.
 
-### Preguntas de lectura (partida difícil)
+### Preguntas de lectura (partidas Normal y Difícil)
 
-En partida difícil, cada capítulo encendido cierra con "¿Lo leíste? Respondé una pregunta": una pregunta de opción múltiple que se contesta con el texto de ese capítulo (`preguntas_lectura.json`). Acertar marca el capítulo como leído; el encabezado de la historia cuenta los leídos y la carta con todos sus capítulos ganados leídos lleva 📖 en la grilla. El arcoíris pide además la historia completa. Errar no revela la correcta ni castiga: la pregunta se cierra con una invitación a releer y vuelve la próxima vez que se abre la historia. Las opciones se mezclan en cada intento. Fácil y Normal no muestran preguntas.
+En partida Normal y Difícil (Willy, 2026-12-24), cada capítulo encendido cierra con "¿Lo leíste? Respondé una pregunta": una pregunta de opción múltiple que se contesta con el texto de ese capítulo (`preguntas_lectura.json`). Acertar marca el capítulo como leído; el encabezado de la historia cuenta los leídos y la carta con todos sus capítulos ganados leídos lleva 📖 en la grilla. El arcoíris pide además la historia completa. Errar no revela la correcta ni castiga: la pregunta se cierra con una invitación a releer y vuelve la próxima vez que se abre la historia. Las opciones se mezclan en cada intento. Fácil no muestra preguntas. En Normal se lee el texto común: si la pregunta pide algo que solo está en el texto largo, la entrada trae una versión propia en `corto` (`{ texto, opciones, correcta }`).
+
+**Galería "Cómo lo imaginaron otros":** se abre con la historia completa en las tres dificultades; en Difícil pide además la carta leída (Willy, 2026-12-24).
 
 ## 3. Módulo Oráculo de Delfos (descubrimiento)
 
