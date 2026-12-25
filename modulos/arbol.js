@@ -10,7 +10,7 @@
    Las citas están en Documentacion/fuentes/arbol.json.
    Las ramas y las hojas van en un lienzo; los personajes son botones encima, y los
    dos se mueven juntos. Fondo: modulos/carta3d/arbol.js. No da capítulos ni sobres.
-   En borrador: solo se ve con `?borrador` y no guarda nada (modulos/ensayo.js). */
+   Con `?borrador` se prueba sin tocar la partida (modulos/ensayo.js). */
 
 const $a = id => document.getElementById("arbol-" + id);
 const PASO_Y = 186, ESCALA_MAX = 1.35;
@@ -23,10 +23,10 @@ const FOLLAJE = {
   egipcia: ["#7f8a35", "#dccb62", "#58b4e6"], hindu: ["#3d8246", "#a6dc74", "#ff8fb8"], azteca: ["#2e8553", "#86dc84", "#ff6a3d"]
 };
 const NOMBRES = { griega: "Los griegos", romana: "Los romanos", nordica: "Los nórdicos", egipcia: "Los egipcios", hindu: "La India", azteca: "Los aztecas" };
-// cómo se dice cada parentesco: mirando hacia atrás, hacia adelante y al costado
+// los que no son padres e hijos: cómo se dice mirando hacia atrás, hacia adelante y al costado
 const DICHO = {
-  hijos: ["De dónde viene", "Los que vinieron después"], pareja: ["", "", "Su pareja"], mellizos: ["", "", "Su mellizo"],
-  creados: ["De dónde salió", "Dio origen a"], avatar: ["De quién es una forma", "Bajó a la tierra como"], descendencia: ["De quién desciende", "Muchas generaciones después"]
+  pareja: ["", "", "Su pareja"], mellizos: ["", "", "Su mellizo"], creados: ["Quién le dio origen", "Dio origen a"],
+  avatar: ["De quién es una forma", "Bajó a la tierra como"], descendencia: ["Su antepasado", "Su descendiente, muchas generaciones después"]
 };
 
 let arboles = [], arbol = null, vista = null, elegido = null, escenaArbol = null;
@@ -279,21 +279,53 @@ function gestos() {
 
 /* ---------- Un personaje elegido ---------- */
 
-function chapita(id) {
+function chapita(id, papel) {
   const c = porId(id);
   if (!conocido(id)) return `<span class="ficha arbol-ficha dormido" role="img" aria-label="Alguien que todavía no descubriste"><span class="ficha-dibujo">?</span></span>`;
-  return `<button class="ficha arbol-ficha" type="button" data-ir="${id}">${c?.imagen ? `<img src="imagenes/mini/${id}.jpg" alt="">` : `<span class="ficha-dibujo">${iconoUI("arbol")}</span>`}<span>${nombreDe(id)}</span></button>`;
+  return `<button class="ficha arbol-ficha" type="button" data-ir="${id}">${c?.imagen ? `<img src="imagenes/mini/${id}.jpg" alt="">` : `<span class="ficha-dibujo">${iconoUI("arbol")}</span>`}<span>${nombreDe(id)}${papel ? `<small>${papel}</small>` : ""}</span></button>`;
+}
+// los parentescos con sus nombres. `es` en el dato: ella, ellos o ellas; si falta, es él
+const genero = id => arbol.personas[id]?.es || "el";
+const segun = (id, raiz, ella) => ({ el: raiz, ella, ellos: raiz + "s", ellas: ella + "s" })[genero(id)];
+const PALABRA = { padres: ["padre", "madre"], hijos: ["hijo", "hija"], hermanos: ["hermano", "hermana"] };
+const palabra = (id, que) => segun(id, ...PALABRA[que]);
+// "Su madre", "Sus padres", "Sus hermanas". De quien falta descubrir no se adelanta nada
+function titulo(ids, que) {
+  if (ids.length === 1) return !conocido(ids[0]) ? "Sus " + que : (/^ell[oa]s$/.test(genero(ids[0])) ? "Sus " : "Su ") + palabra(ids[0], que);
+  return "Sus " + (ids.every(id => conocido(id) && /^ella/.test(genero(id))) ? PALABRA[que][1] + "s" : que);
+}
+// en una misma unión puede haber hijos de distinto padre (Leda): `de` dice de quién es cada uno
+const padresDe = (u, h) => u.de?.[h] || u.padres, hijosDe = (u, p) => u.hijos.filter(h => h !== p && !u.padres.includes(h) && padresDe(u, h).includes(p));
+// qué son los demás de quien se eligió: { zeus: ["padre"], hera: ["madre"] }. Hermanos: los que comparten a los mismos padres
+function parentescos(yo) {
+  const son = {}, suma = (id, que) => { if (id !== yo && !(son[id] ??= []).includes(que)) son[id].push(que); }, tuvo = {};
+  for (const u of arbol.uniones) {
+    const { tipo, padres, hijos } = u;
+    const soyHijo = hijos.includes(yo) && !padres.includes(yo), soyPadre = padres.includes(yo), suyos = hijos.filter(h => !padres.includes(h));
+    if (tipo === "hijos" && soyHijo) { padresDe(u, yo).forEach(p => suma(p, palabra(p, "padres"))); suyos.forEach(h => suma(h, palabra(h, "hermanos"))); }
+    if (tipo === "hijos" && soyPadre) { const mios = hijosDe(u, yo); mios.forEach(h => suma(h, palabra(h, "hijos"))); padres.forEach(p => { const nuestros = mios.filter(h => padresDe(u, h).includes(p)); if (p !== yo && nuestros.length) (tuvo[p] ??= []).push(...nuestros); }); }
+    if ((tipo === "pareja" || tipo === "mellizos") && soyPadre) padres.forEach(p => suma(p, tipo === "pareja" ? "pareja" : "mellizo"));
+    if (tipo === "descendencia") { if (soyHijo) padres.forEach(p => suma(p, "antepasado")); if (soyPadre) suyos.forEach(h => suma(h, "descendiente")); }
+  }
+  for (const [p, suyos] of Object.entries(tuvo)) if (!son[p]?.includes("pareja")) suma(p, genero(p) === genero(yo) ? "el otro padre" : `${palabra(p, "padres")} de ${titulo(suyos, "hijos").toLowerCase()}`);
+  return son;
 }
 const seCuenta = u => [...u.padres, ...u.hijos, ...(u.nombra || [])].every(id => !esCarta(id) || estaDesbloqueada(id));
 
 function bloque(u) {
-  const dicho = DICHO[u.tipo], atras = u.hijos.includes(elegido), junto = u.padres.filter(p => p !== elegido), hijos = u.hijos.filter(h => h !== elegido && !u.padres.includes(h));
-  const fila = (titulo, ids) => ids.length ? `<h3>${titulo}</h3><div class="arbol-fila">${ids.map(chapita).join("")}</div>` : "";
-  const filas = atras ? fila(dicho[0], u.padres) + (u.tipo === "hijos" ? fila("En la misma rama", hijos) : "")
-    : fila(dicho[2] || "Junto con", junto) + fila(dicho[1], hijos);
+  const atras = u.hijos.includes(elegido), junto = u.padres.filter(p => p !== elegido), hijos = atras ? u.hijos.filter(h => h !== elegido && !u.padres.includes(h)) : hijosDe(u, elegido);
+  const fila = (nombre, ids, que) => ids.length ? `<h3>${nombre}</h3><div class="arbol-fila">${ids.map(id => chapita(id, que && conocido(id) && ids.length > 1 ? palabra(id, que) : "")).join("")}</div>` : "";
+  const familia = (ids, que) => ids.length ? fila(titulo(ids, que), ids, que) : "", dicho = DICHO[u.tipo];
+  const filas = !dicho ? (atras ? familia(padresDe(u, elegido), "padres") + familia(hijos, "hermanos") : fila("Tuvo hijos con", junto.filter(p => genero(p) !== genero(elegido))) + fila("El otro padre", junto.filter(p => genero(p) === genero(elegido))) + familia(hijos, "hijos"))
+    : atras ? fila(dicho[0], u.padres) : fila(dicho[2] || "Junto con", junto) + fila(dicho[1], hijos);
   return `<article class="arbol-bloque">${filas}${seCuenta(u)
     ? `<p class="relato">${u.texto}</p>${u.otra ? `<div class="porque"><h4>${iconoUI("libro")}Otra versión</h4><p>${u.otra}</p></div>` : ""}<p class="arbol-fuente">${iconoUI("capitulo", "icono-ui--inline")}Lo cuenta: ${u.fuente}</p>`
     : `<p class="arbol-falta">Este relato se abre cuando descubras a todos los que están adentro.</p>`}</article>`;
+}
+
+function rotular(nodo, papeles) {
+  nodo.querySelector(".arbol-papel")?.remove(); if (!papeles) return;
+  const r = document.createElement("i"); r.className = "arbol-papel"; r.textContent = papeles.join(" y "); nodo.append(r);
 }
 
 function elegir(id) {
@@ -302,12 +334,13 @@ function elegir(id) {
   const suyas = arbol.uniones.filter(u => u.padres.includes(id) || u.hijos.includes(id));
   const cerca = new Set([id]); // con quiénes tiene que ver: los demás se atenúan
   for (const u of suyas) { u.padres.forEach(p => cerca.add(p)); if (u.padres.includes(id)) u.hijos.forEach(h => cerca.add(h)); }
-  for (const [i, n] of Object.entries(vista.nodos)) n.classList.toggle("ajeno", !!elegido && !cerca.has(i));
+  const son = elegido ? parentescos(id) : {}; Object.keys(son).forEach(i => cerca.add(i)); // y qué es cada uno, escrito en su lugar del árbol
+  for (const [i, n] of Object.entries(vista.nodos)) { n.classList.toggle("ajeno", !!elegido && !cerca.has(i)); rotular(n, conocido(i) && son[i]); }
   vista.caminos = null; sucio = true; sonar("estrella", 1);
   const orden = [...suyas.filter(u => u.hijos.includes(id)), ...suyas.filter(u => !u.hijos.includes(id))];
   hoja.innerHTML = !elegido ? `
     <div class="hoja-cabeza"><h2 id="arbol-hoja-nombre">Alguien que todavía no descubriste</h2><i class="greca" aria-hidden="true"></i></div>
-    <div class="hoja-cuerpo"><p class="relato arbol-centro">Cuando consigas su carta, va a ocupar este lugar y vas a ver de quién viene.</p></div>
+    <div class="hoja-cuerpo"><p class="relato arbol-centro">Cuando consigas su carta, va a ocupar este lugar y vas a ver quiénes son sus parientes.</p></div>
     <div class="hoja-pie botones"><a class="boton boton--oro" href="oraculo.html">Ir al Oráculo</a></div>` : `
     <div class="hoja-cabeza"><h2 id="arbol-hoja-nombre">${nombreDe(id)}</h2>${arbol.personas[id]?.que || carta ? `<small>${arbol.personas[id]?.que || carta.titulo}</small>` : ""}<i class="greca" aria-hidden="true"></i></div>
     <div class="hoja-cuerpo" tabindex="0">${orden.length ? orden.map(bloque).join("") : `<p class="relato arbol-centro">No tiene parientes en este árbol. Su historia está en su carta.</p>`}</div>
@@ -319,7 +352,7 @@ function elegir(id) {
 }
 function soltar() {
   if ($a("hoja").classList.contains("oculto")) return; $a("hoja").classList.add("oculto"); document.body.classList.remove("con-hoja");
-  elegido = null; for (const n of Object.values(vista.nodos)) n.classList.remove("elegido", "ajeno"); vista.caminos = null; sucio = true;
+  elegido = null; for (const n of Object.values(vista.nodos)) { n.classList.remove("elegido", "ajeno"); rotular(n); } vista.caminos = null; sucio = true;
 }
 
 /* ---------- Crecer ---------- */
@@ -353,7 +386,7 @@ function mostrar(mito) {
   const cartas = cartasDe(arbol), tengo = cartas.filter(estaDesbloqueada);
   $a("titulo").textContent = arbol.titulo; $a("cuenta").innerHTML = `${iconoUI("carta")}${tengo.length} de ${cartas.length}`; $a("cuenta").setAttribute("aria-label", `${tengo.length} de ${cartas.length} personajes en este árbol`);
   const nuevos = tengo.filter(id => !vistos().includes(id)), primera = !tengo.some(id => vistos().includes(id));
-  $a("guia").textContent = !tengo.length ? "Todavía duerme: despierta con tu primera carta" : nuevos.length && !primera ? (nuevos.length > 1 ? `Brotaron ${nuevos.length} ramas nuevas` : `Brotó la rama de ${nombreDe(nuevos[0])}`) : "Tocá a alguien para ver de quién viene";
+  $a("guia").textContent = !tengo.length ? "Todavía duerme: despierta con tu primera carta" : nuevos.length && !primera ? (nuevos.length > 1 ? `Brotaron ${nuevos.length} ramas nuevas` : `Brotó la rama de ${nombreDe(nuevos[0])}`) : "Tocá a alguien para ver su familia";
   document.body.dataset.mito = mito; llenarFichas(); medir();
   // de entrada: todo si entra legible; si no, cerca de la carta nueva o del que tiene más parientes a la vista
   const e = encuadre(), lazos = id => arbol.uniones.filter(u => u.padres.concat(u.hijos).includes(id)).length, foco = (!primera && nuevos.at(-1)) || [...tengo].filter(id => arbol.personas[id]).sort((a, b) => lazos(b) - lazos(a))[0];

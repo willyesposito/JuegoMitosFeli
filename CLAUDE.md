@@ -137,7 +137,7 @@ Cuando diseñes o documentes un módulo nuevo, usá esta estructura en `ROADMAP.
 
 **La Lira de Orfeo (en borrador):** `lira.html`, `modulos/lira.*`, `modulos/lira-canciones.js`, `modulos/carta3d/lira.js` y `data/lira.json`. Ver `ROADMAP.md` §4 ter.
 
-**El Árbol de los Dioses (en borrador):** `arbol.html`, `modulos/arbol.*`, `modulos/carta3d/arbol.js` y `data/arbol.json`. Toda carta nueva se suma ahí. Ver `ROADMAP.md` §4 quinquies.
+**El Árbol de los Dioses:** `arbol.html`, `modulos/arbol.*`, `modulos/carta3d/arbol.js` y `data/arbol.json`. Toda carta nueva se suma ahí. Ver `ROADMAP.md` §4 quinquies.
 
 **El Duelo de Cartas:** `duelo.html`, `modulos/duelo.*`, `modulos/duelo-reglas.js` y `modulos/carta3d/duelo.js`. Las luces que se siguen con el dedo son las de Las Reliquias (`reliquias-gestos.js` y `.css`). Ver `ROADMAP.md` §4 sexies.
 

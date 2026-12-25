@@ -2,7 +2,7 @@
 
 Cómo funciona Mundo de Mitos hoy: qué desbloquea qué, cuándo hay premio, qué pasa al fallar y qué cambia con la dificultad.
 
-Al día con la versión **3.48.0** (24/12/2026). Describe lo que está publicado. Lo que está en borrador figura aparte, al final.
+Al día con la versión **3.49.0** (24/12/2026). Describe lo que está publicado. Lo que está en borrador figura aparte, al final.
 
 ## 1. El juego en un minuto
 
@@ -131,6 +131,19 @@ Errar una pregunta de lectura no muestra la respuesta: vuelve la próxima vez qu
 | Guardianes | Heimdall, Cerbero, Atlas, Esfinge |
 | Mensajeros | Hermes, Iris, Ratatosk |
 
+### El Árbol de los Dioses
+
+Una pantalla para ver quién es hijo de quién, que crece con las cartas. Se abre con el botón del arbolito en Héroes y Dioses, al lado del buscador, desde la primera carta.
+
+- Hay un árbol por mitología. Los más antiguos están en la raíz, y las ramas suben hacia los que vinieron después.
+- Cada carta descubierta ocupa su lugar y prende sus ramas. Junto a ella brotan los parientes que no tienen carta, como Rea o Leto.
+- Al tocar a alguien, cada pariente del árbol muestra qué es: **padre, madre, hijo, hija, hermano, hermana o pareja**. La ficha los separa en «Sus padres», «Sus hermanos», «Su pareja», «Tuvo hijos con» y «Sus hijos», cuenta el relato y dice qué autor lo cuenta. Si otro autor lo cuenta distinto, aparece como **Otra versión**.
+- Figuran como hermanos los que nacieron de la misma unión. Los que comparten solo al padre o a la madre (por ejemplo, los muchos hijos de Zeus) no se marcan como hermanos.
+- Algunos no nacieron de nadie: se dice «Quién le dio origen» (Durga) o «De quién es una forma» (Rama y Krishna, que son Vishnu en la tierra).
+- Los que faltan descubrir se ven en gris, con un signo de pregunta y sin nombre. Un relato aparece cuando están descubiertos todos los que nombra.
+- Los que no tienen parientes en el árbol (el Fénix, Eco, las Valquirias, Ratatosk, Thot y el Conejo de la Luna) están al pie.
+- Es para mirar y leer: no da sobres ni capítulos, no se puede perder y es igual en las tres dificultades.
+
 ## 5. Los juegos, uno por uno
 
 ### Los que se abren con cartas
@@ -237,17 +250,6 @@ Las primeras cuatro canciones son, cada una, de un momento del viaje de Orfeo co
 No hay reloj ni forma de perder: una cuerda equivocada suena apagada y la canción espera. En la compu, una mano sostiene con el teclado (la luz azul muestra el número de la tecla) y la otra toca con el mouse. El botón de empezar de cero vuelve al principio de la canción.
 
 Falta decidir antes de publicarlo: si se abre desde el principio o al conseguir la carta de Orfeo, y qué premio da.
-
-**El Árbol de los Dioses.** Una pantalla para ver quién es hijo de quién, que crece con las cartas. No está en ningún menú ni guarda nada todavía: se prueba agregando `arbol.html?borrador` a la dirección del juego (con `?borrador=nueva` se ve cómo es con pocas cartas).
-
-- Hay un árbol por mitología. Los más antiguos están en la raíz, y las ramas suben hacia los que vinieron después.
-- Cada carta descubierta ocupa su lugar y prende sus ramas. Junto a ella brotan los parientes que no tienen carta, como Rea o Leto.
-- Los que faltan descubrir se ven en gris, con un signo de pregunta y sin nombre. Un relato aparece cuando están descubiertos todos los que nombra.
-- Al tocar a alguien se ve de dónde viene, con quién y quiénes vinieron después, y qué autor lo cuenta. Si otro autor lo cuenta distinto, aparece como **Otra versión**.
-- Los que no tienen parientes en el árbol (el Fénix, Eco, las Valquirias, Ratatosk, Thot y el Conejo de la Luna) están al pie.
-- Es para mirar y leer: no da sobres ni capítulos, no se puede perder y es igual en las tres dificultades.
-
-Al publicarlo, aparece un botón con un arbolito en Héroes y Dioses, al lado del buscador.
 
 ## 8. Cosas para revisar
 
