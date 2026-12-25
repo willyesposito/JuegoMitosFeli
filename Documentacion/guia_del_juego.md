@@ -2,7 +2,7 @@
 
 Cómo funciona Mundo de Mitos hoy: qué desbloquea qué, cuándo hay premio, qué pasa al fallar y qué cambia con la dificultad.
 
-Al día con la versión **3.49.0** (24/12/2026). Describe lo que está publicado. Lo que está en borrador figura aparte, al final.
+Al día con la versión **3.50.0** (24/12/2026). Describe lo que está publicado. Lo que está en borrador figura aparte, al final.
 
 ## 1. El juego en un minuto
 
@@ -204,18 +204,32 @@ En Fácil, además, las piedras de los días 1 y 5 ya vienen giradas como van.
 
 **Dificultad en el Mictlán:** en Difícil no se marca dónde va a haber peligro y la serpiente queda siempre a oscuras (en Fácil hay un destello cada 2 pasos y en Normal cada 4). El viento da menos tiempo y el río empuja más rápido cuanto más alta la dificultad.
 
-### Para jugar de a dos
+### El Duelo de Cartas
 
-**El Duelo de Cartas.** Un juego para dos personas en la misma pantalla, el Sol y la Luna, con las cartas descubiertas en la partida abierta. Está en la portada, entre las islas lejanas. Con pocas cartas la isla dice "faltan cartas".
+El Sol contra la Luna, con las cartas descubiertas en la partida abierta. Está en la portada, entre las islas lejanas. Con pocas cartas la isla dice "faltan cartas".
+
+Al empezar se elige:
+
+- **Sola:** ella es el Sol y a la Luna la maneja el juego.
+- **De a dos:** cada persona es un lado, en la misma pantalla.
+
+Las reglas son las mismas:
 
 - **Reparto:** seis cartas para cada uno, al azar y parejas en oro, plata y bronce. Hacen falta unas 14 cartas descubiertas.
 - **Rondas:** son seis, una por atributo. Uno elige el atributo y pone una carta, y el otro responde. Gana el número más alto. Se turnan para abrir, y cada carta y cada atributo se usan una sola vez.
 - **Todo a la vista:** al tocar un atributo, las doce cartas muestran su número. Quien abre puede cambiar de idea hasta que le responden; quien responde, hasta tocar "¡Duelo!".
 - **Empate:** cada uno sigue una luz con un dedo y gana quien la pierde menos veces. Si quedan igualados hay una segunda vuelta, y si vuelven a igualar es un punto para cada uno. La velocidad de la luz es la misma para los dos y depende de la dificultad de la partida.
-- **Asientos:** se elige si están enfrentados (las cartas de la Luna se ven dadas vuelta) o del mismo lado. Con el celular acostado es siempre del mismo lado.
+- **Asientos (de a dos):** se elige si están enfrentados (las cartas de la Luna se ven dadas vuelta) o del mismo lado. Con el celular acostado es siempre del mismo lado.
 - Nadie pierde cartas y no hay reloj. En el duelo siguiente arranca el otro.
 
-El primer duelo que se termina en cada partida da un sobre, gane quien gane. Los siguientes no dan. No enciende capítulos ni cuenta como aventura pendiente, así que quien juega sola no se pierde nada.
+**Cuando juega sola:**
+
+- **Cómo juega la Luna:** ve las mismas doce cartas y no sabe qué va a elegir ella. En Fácil, la mitad de las veces pone una carta cualquiera. En Normal, una de cada cinco, y el resto gana la ronda gastando lo menos posible. En Difícil calcula todas las rondas que faltan.
+- **La Luna cuenta por qué:** después de cada choque dice en una frase por qué puso esa carta, por ejemplo "Con Tyr alcanzaba. Me guardo a Osiris para Liderazgo". Si se distrajo, también lo dice.
+- **Cuando abre ella,** la Luna responde recién al tocar "¡Duelo!": hasta ahí puede cambiar la carta.
+- **Empate:** sigue la luz ella sola. El punto es suyo si se le escapa hasta 3 veces en Fácil, 2 en Normal o 1 en Difícil. Si se escapa más, es un punto para cada una.
+
+El primer duelo que se termina en cada partida, sola o de a dos, da un sobre, gane quien gane. Los siguientes no dan. No enciende capítulos ni cuenta como aventura pendiente.
 
 ## 6. Opciones para quien administra
 

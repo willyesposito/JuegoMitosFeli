@@ -99,6 +99,12 @@ body:not(.enfrentados) .chocando .lado--luna .dice { bottom: auto; top: 0; }
 .zona-luz.hecha { border-color: rgb(var(--c)); box-shadow: inset 0 0 50px rgba(var(--c), .4); }
 .zona-luz.hecha p { top: 0; bottom: 0; display: grid; place-content: center; font-size: 1.35rem; }
 
+/* Sola: lo que cuenta la Luna puede ocupar dos renglones, y en el empate hay una sola luz */
+.sola .lado--luna .dice { min-height: 2.5em; display: grid; align-content: center; }
+.sola .zona-luz--luna, .duelo-placa .solo-sola, .sola .duelo-eleccion:has(#duelo-asiento) { display: none; }
+.sola .duelo-placa .solo-sola { display: block; }
+.sola .cifras b + b { top: calc(4.5% + 2.2rem); }
+
 /* Antes y después del duelo */
 .duelo-placa { margin: auto; width: calc(100% - 28px); max-width: 34rem; max-height: calc(100% - 90px); overflow-y: auto; padding: 22px 20px; display: flex; flex-direction: column; gap: 12px; text-align: center; animation: tema-llega .42s ease-out both; }
 .duelo-placa h2 { font: 800 1.45rem/1.2 var(--inscripcion); color: var(--oro); text-wrap: balance; }
@@ -113,6 +119,21 @@ body:not(.enfrentados) .chocando .lado--luna .dice { bottom: auto; top: 0; }
 .duelo-rondas li { display: grid; grid-template-columns: 26px 1fr 1fr; align-items: center; gap: 8px; padding: 5px 0; border-bottom: 1px solid rgba(255, 216, 103, .18); font: 500 1rem/1.15 var(--voz); text-align: left; color: var(--marfil-suave); }
 .duelo-rondas li > .icono-ui { color: var(--oro); }
 .duelo-rondas .gano { font-weight: 800; }
+
+/* Celular chico parado: todo un poco más bajo para que entre */
+@media (max-width: 699px) and (max-height: 780px) and (orientation: portrait) {
+  .mesa { gap: 2px; padding-bottom: calc(6px + env(safe-area-inset-bottom)); }
+  .naipe { height: 68px; padding: 3px; }
+  .naipe > img, .naipe-dibujo { height: 42px; }
+  .naipe.largo > img, .naipe.largo > .naipe-dibujo { height: 32px; }
+  .naipe-numero { font-size: 1.8rem; }
+  .mano { gap: 5px; }
+  .dice { margin: 3px 0; }
+  .centro, .pruebas { gap: 5px; }
+  .prueba { min-height: 40px; }
+  .arena-medio { gap: 6px; }
+  .duelo-placa { padding: 14px 16px; gap: 9px; }
+}
 
 /* Tablet: las cartas enteras, en una sola fila */
 @media (min-width: 700px) and (min-height: 600px) {
@@ -167,9 +188,18 @@ body:not(.enfrentados) .chocando .lado--luna .dice { bottom: auto; top: 0; }
   .arena { flex: 0 1 112px; }
   .desempate { grid-template-columns: 1fr 1fr; }
   .zona-luz--sol { order: -1; }
+  .sola .desempate { grid-template-columns: 1fr; }
   .duelo-placa { max-width: 46rem; max-height: calc(100% - 62px); padding: 12px 20px; gap: 8px; }
   .chocando .lado .dice, body:not(.enfrentados) .chocando .lado--luna .dice { top: auto; bottom: 0; }
+  .sola .cifras b + b { top: 50%; }
+  .duelo-placa:has(#duelo-modo) { display: grid; grid-template-columns: 1fr 1fr; justify-items: center; }
+  .duelo-placa:has(#duelo-modo) > :not(.duelo-eleccion) { grid-column: 1 / -1; order: 2; }
+  .duelo-placa:has(#duelo-modo) > h2:not(.duelo-eleccion) { order: 0; }
+  .duelo-placa .duelo-eleccion { order: 1; width: 100%; }
+  .duelo-placa .duelo-eleccion .dilema { margin-inline: auto; }
   .duelo-gana { display: none; }
   .duelo-rondas { grid-template-columns: 1fr 1fr; column-gap: 22px; }
   .duelo-placa .greca, .duelo-placa .duelo-eleccion:has(#duelo-asiento) { display: none; } /* acostado se juega siempre del mismo lado */
 }
+/* Celular chico acostado: las dos cartas puestas no llegan a las manos */
+@media (max-height: 599px) and (max-width: 760px) and (orientation: landscape) { .mesa { gap: 6px; } .puesto { max-height: 88px; } .arena-medio .boton { padding-inline: 4px; } }

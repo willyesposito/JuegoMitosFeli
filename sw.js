@@ -1,7 +1,7 @@
 /* Service worker: deja el juego disponible offline una vez cargado.
    Al cambiar cualquier archivo, subir la versión para que se actualice la caché. */
 
-const VERSION = "feli-mitos-v3.49.0";
+const VERSION = "feli-mitos-v3.50.0";
 const ARCHIVOS = [
   "./",
   "index.html",
@@ -131,6 +131,7 @@ const ARCHIVOS = [
   "duelo.html",
   "modulos/duelo.css",
   "modulos/duelo-reglas.js",
+  "modulos/duelo-luna.js",
   "modulos/duelo.js",
   "modulos/carta3d/duelo.js",
   "modulos/reliquias-gestos.css"

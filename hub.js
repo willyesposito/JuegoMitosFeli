@@ -122,7 +122,7 @@ async function progresoReliquias() {
 async function progresoDuelo() {
   if (DUELO.estado !== "publicado") return null;
   if (!repartirDuelo(personajes.filter(p => estaDesbloqueada(p.id)))) return { texto: "faltan cartas", luz: 0 };
-  return { texto: "para jugar de a dos", luz: estado.duelo ? 1 : .3 };
+  return { texto: "sola o de a dos", luz: estado.duelo ? 1 : .3 };
 }
 
 // los tres minijuegos de modulos/aventura.js: "final" vale por todas las etapas,

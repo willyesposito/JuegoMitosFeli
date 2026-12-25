@@ -1,6 +1,7 @@
-/* El Duelo de Cartas: dos personas en la misma pantalla, el Sol y la Luna, con las
-   cartas que ya están descubiertas en la partida abierta. Las reglas están en
-   modulos/duelo-reglas.js; acá va lo que se ve y se toca.
+/* El Duelo de Cartas: el Sol contra la Luna, con las cartas que ya están descubiertas
+   en la partida abierta. Se juega de a dos en la misma pantalla, o sola: entonces ella
+   es el Sol y a la Luna la maneja el juego (modulos/duelo-luna.js). Las reglas están
+   en modulos/duelo-reglas.js; acá va lo que se ve y se toca.
 
    Todo está a la vista: no hay que taparse ni pasarse el aparato. Al tocar un
    atributo, las doce cartas muestran su número. Si empatan, cada uno sigue una luz
@@ -16,6 +17,8 @@ const ponerNumero = (e, n) => { e.textContent = n; e.classList.toggle("seis-nuev
 const veces = n => n === 1 ? "1 vez" : `${n} veces`;
 let mazo = [], duelo = null, escena = null, ocupado = false, turno = 0;
 let arranca = 0, enfrentados = true;
+let sola = true, asiento = 0, distraida = false, dijo = ""; // `dijo`: lo último que contó la Luna
+const LUZ_SOLA = { facil: 3, normal: 2, dificil: 1 }; // cuántas veces se puede escapar la luz jugando sola
 let gestos = [];
 
 /* ---------- La mesa ---------- */
@@ -46,7 +49,7 @@ function verMesa() {
     b.type = "button"; b.dataset.atributo = a.clave;
     b.className = "prueba" + (a.clave === atributo ? " activo" : "") + (hecha ? " hecha" : "");
     b.innerHTML = `${iconoUI(a.clave)}<span>${a.nombre}</span>${hecha ? `<i>${(hecha.gana === null ? [0, 1] : [hecha.gana]).map(j => iconoUI(QUIEN[j].icono, "de-" + QUIEN[j].icono)).join("")}</i>` : ""}`;
-    b.disabled = !!hecha || !!puestas[responde] || ocupado;
+    b.disabled = !!hecha || !!puestas[responde] || ocupado || sola && abre === 1;
     b.setAttribute("aria-pressed", String(a.clave === atributo));
     if (hecha) b.setAttribute("aria-label", `${a.nombre}: ${hecha.gana === null ? "un punto para cada uno" : "lo ganó " + QUIEN[hecha.gana].el}`);
     b.addEventListener("click", () => { if (!ocupado && duelo.elegir(a.clave)) { sonar("estrella", ATRIBUTOS_DUELO.indexOf(a)); verMesa(); } });
@@ -54,7 +57,7 @@ function verMesa() {
   }));
 
   [0, 1].forEach(j => {
-    const lado = $d("lado-" + j), puede = duelo.puede(j) && !ocupado;
+    const lado = $d("lado-" + j), puede = duelo.puede(j) && !ocupado && !(sola && j === 1);
     lado.classList.toggle("toca", !ocupado && (toca === j || duelo.listo && j === responde));
     lado.querySelectorAll(".naipe").forEach(b => {
       const carta = duelo.manos[j].find(c => c.id === b.dataset.id), puesta = puestas[j]?.id === b.dataset.id;
@@ -65,24 +68,53 @@ function verMesa() {
     if (p.dataset.id !== (carta?.id || "")) { p.dataset.id = carta?.id || ""; p.innerHTML = carta ? dibujoDe(carta) + '<b class="naipe-numero"></b>' : iconoUI(QUIEN[j].icono); p.classList.toggle("lleno", !!carta); }
     if (carta) ponerNumero(p.querySelector("b"), carta.atributos[atributo]);
   });
-  $d("chocar").disabled = !duelo.listo || ocupado;
+  const lista = sola ? !!puestas[0] : duelo.listo; // sola, la Luna responde recién al tocar ¡Duelo!
+  $d("chocar").disabled = !lista || ocupado;
   escena?.turno(toca ?? responde);
   if (ocupado || duelo.termino) return;
 
+  if (sola) {
+    if (abre === 1 && !atributo) return; // enseguida juega la Luna: abreLaLuna
+    decir(0, puestas[0] ? "Podés cambiarla, o tocar ¡Duelo!" : abre === 1 ? `La Luna eligió ${nombreAtributo(atributo)}. Respondé con una carta` : !atributo ? "Te toca abrir: elegí un atributo" : `${nombreAtributo(atributo)}. Ahora poné tu carta`);
+    return decir(1, dijo || "Soy la Luna. Te espero");
+  }
   const yo = !atributo ? "Elegí un atributo: las cartas muestran su número" : !puestas[abre] ? `${nombreAtributo(atributo)}. Ahora poné tu carta` : !duelo.listo ? "Ya está. Podés cambiarla hasta que te respondan" : "Todo listo";
   const otro = !atributo ? `${QUIEN[abre].nombre} elige el atributo` : !puestas[abre] ? `Van por ${nombreAtributo(atributo).toLowerCase()}` : !duelo.listo ? "Te toca: respondé con una carta" : "Podés cambiarla, o tocar ¡Duelo!";
   decir(abre, yo); decir(responde, otro);
 }
 
 function ponerCarta(j, id) {
-  if (ocupado || !duelo.poner(j, id)) return;
+  if (ocupado || sola && j === 1 || !duelo.poner(j, id)) return;
   sonar("sello"); vibrar(10); verMesa(); escena?.prepara(j, duelo.puestas[j]); escena?.toca(j);
+}
+
+/* ---------- La Luna, cuando se juega sola ---------- */
+
+const espera = ms => new Promise(ok => setTimeout(ok, ms));
+function poneLaLuna() {
+  const j = pensarLuna(duelo, dificultadActual()); distraida = j.distraida;
+  if (duelo.abre === 1) duelo.elegir(j.atributo);
+  duelo.poner(1, j.carta.id);
+  sonar("sello"); escena?.prepara(1, j.carta); escena?.toca(1);
+}
+// si a la Luna le toca abrir, piensa un momento y juega
+async function abreLaLuna() {
+  if (!sola || duelo.termino || duelo.abre !== 1) return;
+  const mio = turno; ocupado = true; verMesa();
+  decir(0, "La Luna está pensando"); decir(1, dijo || "Empiezo yo");
+  await espera(1300); if (mio !== turno) return;
+  poneLaLuna(); ocupado = false; verMesa();
 }
 
 /* ---------- El choque ---------- */
 
 async function chocar() {
-  if (ocupado || !duelo.listo) return;
+  if (ocupado) return;
+  if (sola && duelo.puestas[0] && !duelo.listo) {
+    const este = turno; ocupado = true; poneLaLuna(); verMesa(); decir(0, `La Luna responde con ${duelo.puestas[1].nombre}`); decir(1, "");
+    await espera(900); if (este !== turno) return; ocupado = false;
+  }
+  if (!duelo.listo) return;
   const mio = turno, gana = duelo.gana, valores = duelo.valores, [a, b] = duelo.puestas;
   ocupado = true; verMesa(); decir(0, ""); decir(1, "");
   $d("mesa").classList.add("chocando");
@@ -106,12 +138,14 @@ async function chocar() {
     const q = duelo.puestas[gana], r = duelo.puestas[1 - gana];
     decir(gana, `¡Punto! ${q.nombre} le ganó a ${r.nombre}`); decir(1 - gana, `${q.nombre} tenía ${valores[gana]} y ${r.nombre}, ${valores[1 - gana]}`);
   }
-  await pausaConToque(2600); if (mio !== turno) return;
+  // la Luna cuenta por qué jugó esa carta, y hay más tiempo para leerlo
+  if (sola) { dijo = cuentaLuna(duelo, distraida); decir(1, dijo); }
+  await pausaConToque(sola ? 5200 : 2600); if (mio !== turno) return;
   $d("mesa").classList.remove("chocando", "plano"); $d("cifras").classList.add("oculto"); escena?.guarda();
   [0, 1].forEach(j => $d("puesto-" + j).classList.remove("pierde"));
   const luz = gana === null ? await desempatar(mio) : null; if (mio !== turno) return;
   duelo.cerrar(luz); ocupado = false; verMesa();
-  if (duelo.termino) terminar();
+  if (duelo.termino) terminar(); else abreLaLuna();
 }
 
 /* ---------- El empate: una luz para cada uno ---------- */
@@ -119,12 +153,23 @@ async function chocar() {
 const CAMINOS = ["circulo", "ocho", "onda", "rayo", "espiral"];
 function soltarLuces() { gestos.forEach(g => g?.quitar()); gestos = []; $d("desempate").classList.add("oculto"); }
 
+// sola: el punto es de ella si la luz se le escapa pocas veces; si no, uno para cada una
+async function luzSola(mio, camino) {
+  const puede = LUZ_SOLA[dificultadActual()], [perdidas] = await seguirLuces(camino, 0, `Seguí la luz con un dedo. Si se escapa ${veces(puede)} o menos, el punto es tuyo`);
+  if (mio !== turno) return null;
+  const bien = perdidas <= puede;
+  $d("luz-0").querySelector("p").textContent = bien ? "¡Punto para vos! La cuidaste muy bien" : `Se escapó ${veces(perdidas)}: un punto para cada una`;
+  sonar(bien ? "correcto" : "dosNotas"); await pausaConToque(2600);
+  return bien ? 0 : null;
+}
+
 // si pierden la luz la misma cantidad de veces hay una segunda vuelta, y después un punto para cada uno
 async function desempatar(mio) {
   const caminos = mezclar(CAMINOS);
   $d("desempate").classList.remove("oculto"); $d("mesa").classList.add("oculto");
   let gana = null;
-  for (let vuelta = 0; vuelta < 2 && gana === null; vuelta++) {
+  if (sola) { gana = await luzSola(mio, caminos[0]); if (mio !== turno) return null; }
+  else for (let vuelta = 0; vuelta < 2 && gana === null; vuelta++) {
     const perdidas = await seguirLuces(caminos[vuelta], vuelta); if (mio !== turno) return null;
     if (perdidas[0] !== perdidas[1]) gana = perdidas[0] < perdidas[1] ? 0 : 1;
     [0, 1].forEach(j => { $d("luz-" + j).querySelector("p").textContent = gana === null ? vuelta ? "Igualados otra vez: un punto para cada uno" : "¡Igualados! Va otra vuelta" : gana === j ? "¡Punto para vos! La cuidaste mejor" : `Se te escapó ${veces(perdidas[j])}, y a ${QUIEN[1 - j].el}, ${perdidas[1 - j] ? veces(perdidas[1 - j]) : "ninguna"}`; });
@@ -134,14 +179,15 @@ async function desempatar(mio) {
   return gana;
 }
 
-function seguirLuces(camino, vuelta) {
+function seguirLuces(camino, vuelta, frase) {
+  const van = sola ? [0] : [0, 1];
   return new Promise(listo => {
-    const perdidas = [0, 0], hechas = [false, false];
+    const perdidas = [0, 0], hechas = [false, sola];
     gestos.forEach(g => g?.quitar());
-    gestos = [0, 1].map(j => {
+    gestos = van.map(j => {
       const zona = $d("luz-" + j), p = zona.querySelector("p");
       zona.classList.remove("hecha");
-      p.textContent = vuelta ? "Otra vuelta: seguí la luz con un dedo" : "Seguí la luz. Gana quien la pierda menos veces";
+      p.textContent = frase || (vuelta ? "Otra vuelta: seguí la luz con un dedo" : "Seguí la luz. Gana quien la pierda menos veces");
       return crearGesto({
         escena: zona, gesto: "seguir:" + camino, nivel: dificultadActual(), alGuiar() {},
         alPerder() { perdidas[j]++; vibrar(20); sonar("error"); p.textContent = `Se escapó ${veces(perdidas[j])}. Te espera ahí`; },
@@ -179,21 +225,25 @@ function alElegir(id, f) {
 
 function presentar() {
   mostrarPlaca(`
-    <h2>Un juego de a dos</h2><i class="greca" aria-hidden="true"></i>
-    <p>Seis cartas para cada uno y seis atributos. Por turnos, uno elige el atributo y pone una carta, y el otro responde. Gana el número más alto.</p>
-    <p>Cada carta y cada atributo se usan una sola vez. A veces conviene entregar una ronda y guardar la mejor.</p>
+    <h2>El Sol contra la Luna</h2><i class="greca" aria-hidden="true"></i>
+    ${dilema("modo", "¿Cómo querés jugar?", ["Sola", "De a dos"], sola ? 0 : 1)}
+    <p>Seis cartas de cada lado y seis atributos, que se usan una sola vez. Por turnos, uno elige el atributo y pone una carta, y el otro responde. Gana el número más alto. A veces conviene entregar una ronda y guardar la mejor.</p>
+    <p class="solo-sola">Vos sos el Sol. Después de cada ronda, la Luna te cuenta por qué puso esa carta.</p>
     ${dilema("arranca", "¿Quién arranca?", QUIEN.map(q => iconoUI(q.icono) + q.nombre), arranca)}
-    ${dilema("asiento", "¿Cómo están sentados?", ["Enfrentados", "Del mismo lado"], enfrentados ? 0 : 1)}
+    ${dilema("asiento", "¿Cómo están sentados?", ["Enfrentados", "Del mismo lado"], asiento)}
     <button class="boton boton--oro" type="button" id="duelo-repartir">Repartir</button>`);
-  alElegir("arranca", i => { arranca = i; }); alElegir("asiento", i => { enfrentados = !i; });
+  alElegir("arranca", i => { arranca = i; }); alElegir("asiento", i => { asiento = i; });
+  const verModo = () => document.body.classList.toggle("sola", sola); verModo();
+  alElegir("modo", i => { sola = !i; verModo(); });
   $d("repartir").addEventListener("click", empezar);
 }
 
 function empezar() {
   turno++; duelo = new Duelo(repartirDuelo(mazo), arranca); ocupado = false;
+  dijo = ""; enfrentados = !sola && !asiento;
   $d("placa").classList.add("oculto"); $d("mesa").className = "mesa reparte";
   document.body.classList.toggle("enfrentados", enfrentados);
-  repartirEnMesa(duelo.manos); verMesa(); sonar("arpegio");
+  repartirEnMesa(duelo.manos); verMesa(); sonar("arpegio"); abreLaLuna();
 }
 
 // cuenta el duelo en la partida; solo el primero da sobre
@@ -210,7 +260,7 @@ function terminar() {
   sonar("fanfarria"); arranca = 1 - arranca; // el próximo lo abre el otro
   mostrarPlaca(`
     <div class="duelo-gana">${(g === null ? [0, 1] : [g]).map(j => iconoUI(QUIEN[j].icono, "de-" + QUIEN[j].icono)).join("")}</div>
-    <h2>${g === null ? "Empataron" : `Ganó ${QUIEN[g].el}`}, ${Math.max(...puntos)} a ${Math.min(...puntos)}</h2><i class="greca" aria-hidden="true"></i>
+    <h2>${g === null ? "Empataron" : sola && !g ? "¡Le ganaste a la Luna!" : `Ganó ${QUIEN[g].el}`}${sola && g === 0 ? "" : ","} ${Math.max(...puntos)} a ${Math.min(...puntos)}</h2><i class="greca" aria-hidden="true"></i>
     <ul class="duelo-rondas">${historia.map(h => `<li>${iconoUI(h.atributo)}${[0, 1].map(j => `<span class="${h.gana === j || h.gana === null ? "gano de-" + QUIEN[j].icono : ""}">${h.puestas[j].nombre} <b>${h.valores[j]}</b></span>`).join("")}</li>`).join("")}</ul>
     ${avisoDeSobre()}
     <button class="boton boton--oro" type="button" id="duelo-otra">Jugar otra vez</button>
@@ -228,7 +278,7 @@ async function iniciar() {
   if (!seMuestra(DUELO)) return vacio("El duelo todavía se está preparando", "Este juego va a estar listo pronto.", "index.html", "Volver al inicio");
   await cargarPersonajes().catch(() => {}); cargarEstado(); if (esEnsayo) prepararEnsayo();
   mazo = personajes.filter(p => estaDesbloqueada(p.id)); if (ENSAYO === "nueva") mazo = mazo.slice(0, 8);
-  if (!repartirDuelo(mazo)) return vacio("Todavía faltan cartas", "Para que jueguen dos hacen falta unas 14 cartas, y cada una que descubras se suma a la mesa.", "oraculo.html", "Ir al Oráculo");
+  if (!repartirDuelo(mazo)) return vacio("Todavía faltan cartas", "Para repartir seis de cada lado hacen falta unas 14 cartas, y cada una que descubras se suma a la mesa.", "oraculo.html", "Ir al Oráculo");
   $d("chocar").addEventListener("click", chocar);
   $d("cero").addEventListener("click", async () => {
     const empezado = duelo.historia.length || duelo.puestas.some(Boolean);

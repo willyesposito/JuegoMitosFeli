@@ -1,7 +1,7 @@
 /* Las reglas del Duelo de cartas, sin nada de pantalla: así las prueba también
    herramientas/validar_juegos.js.
 
-   Juegan el Sol (0) y la Luna (1). Son seis rondas, una por atributo. Quien abre
+   Juegan el Sol (0) y la Luna (1); a la Luna la puede manejar el juego (duelo-luna.js). Son seis rondas, una por atributo. Quien abre
    la ronda elige el atributo y pone una carta; el otro responde con una suya. Gana
    el número más alto. Se turnan para abrir, y cada carta y cada atributo se usan
    una sola vez. */
