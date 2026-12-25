@@ -18,7 +18,9 @@ import os
 import re
 import sys
 import tempfile
+import time
 import unicodedata
+import urllib.error
 import urllib.request
 from pathlib import Path
 
@@ -110,8 +112,16 @@ def obra(url):
     destino = CACHE / hashlib.sha256(url.encode()).hexdigest()[:20]
     if not destino.exists():
         pedido = urllib.request.Request(url, headers={"User-Agent": "control-de-fuentes"})
-        with urllib.request.urlopen(pedido, timeout=90) as r:
-            texto = r.read().decode("utf-8", "replace")
+        for intento in range(5):
+            try:
+                with urllib.request.urlopen(pedido, timeout=90) as r:
+                    texto = r.read().decode("utf-8", "replace")
+                break
+            except urllib.error.HTTPError as e:  # el sitio está saturado: esperar y volver a pedir
+                if e.code not in (429, 503) or intento == 4:
+                    raise
+                espera = e.headers.get("retry-after") or ""
+                time.sleep(min(int(espera) if espera.isdigit() else 5 * (intento + 1), 30))
         if "<html" in texto[:2000].lower():
             texto = re.sub(r"(?is)<(script|style).*?</\1>", " ", texto)
             texto = html.unescape(re.sub(r"(?s)<[^>]+>", " ", texto))

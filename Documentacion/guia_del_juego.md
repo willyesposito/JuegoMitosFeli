@@ -2,7 +2,7 @@
 
 Cómo funciona Mundo de Mitos hoy: qué desbloquea qué, cuándo hay premio, qué pasa al fallar y qué cambia con la dificultad.
 
-Al día con la versión **3.45.0** (25/12/2026). Describe lo que está publicado. Lo que está en borrador figura aparte, al final.
+Al día con la versión **3.46.0** (25/12/2026). Describe lo que está publicado. Lo que está en borrador figura aparte, al final.
 
 ## 1. El juego en un minuto
 
@@ -116,7 +116,7 @@ Los premios que se ven en la carta:
 1. **Historia completa:** con todos sus capítulos encendidos, la carta lleva el sello. Las de plata y oro además **cambian de marco** (las doradas, dentro del mundo de su personaje), con una animación que aparece en el momento, en el mismo juego que encendió el último capítulo (si el equipo no tiene 3D, en la Colección). Hasta entonces se ven con marco de bronce. El metal ganado no se pierde: si más adelante la carta suma capítulos, sigue de plata u oro y dice "Hay historia nueva". Las de bronce no cambian de marco: tienen un cierre corto. Desde ahí, al abrir en la Colección cualquier carta con todos sus capítulos, **queda viva**: atrás se ve un lugar de su personaje en movimiento (en equipos muy lentos se ve la vitrina de siempre). Al darla vuelta también aparece ese lugar detrás de sus atributos; sin completar, el dorso es violeta liso.
 2. **Leída** (Normal y Difícil): cada capítulo tiene una pregunta sobre su texto. Con todos los encendidos contestados bien, la carta lleva un libro.
 3. **Arcoíris** (Normal y Difícil): historia completa **y** leída.
-4. **Cómo lo imaginaron otros** (en las tres dificultades): con la historia completa, la carta muestra obras reales de otros artistas, si tiene cargadas (hoy, 14 personajes). En Difícil hay que tenerla además leída.
+4. **Cómo lo imaginaron otros** (en las tres dificultades): con la historia completa, la carta muestra obras reales de otros artistas, si tiene cargadas (hoy, 86 obras de 77 personajes: vasijas griegas, papiros, esculturas, códices y pinturas, con su autor, fecha y museo cuando se conocen). En Difícil hay que tenerla además leída.
 
 Errar una pregunta de lectura no muestra la respuesta: vuelve la próxima vez que se abre la historia.
 

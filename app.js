@@ -384,7 +384,7 @@ function abrirGaleriaObras(p) {
         <img src="${o.archivo}" alt="${o.titulo}, de ${o.artista}" loading="lazy">
         <figcaption>
           <strong>${o.titulo}</strong>
-          <span>${o.artista}, ${o.anio}</span>
+          <span>${[o.artista, o.anio].filter(Boolean).join(", ")}</span>
           <small>${o.obra}. ${o.licencia}. Fuente: ${o.fuente}.</small>
         </figcaption>
       </figure>`).join("")}</div>

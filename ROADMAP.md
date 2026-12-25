@@ -207,6 +207,12 @@ Pedido por Willy el 2026-12-24. Se prueba en `arbol.html?borrador` y, con pocas 
 * **Archivos:** `arbol.html`, `modulos/arbol.js`, `modulos/arbol.css`, `modulos/carta3d/arbol.js`, `data/arbol.json`, `imagenes/pantallas/arbol.webp`. Una carta nueva del roster tiene que sumarse a `personas` y `uniones`, o a `sueltos`.
 * **Al publicar:** `"estado": "publicado"` en cada árbol de `data/arbol.json`. El botón aparece solo.
 
+## 4 sexies. Galería de obras reales (ampliada el 2026-12-24, a pedido de Willy)
+
+* **Estado:** 86 obras de 77 personajes en `data/galeria_obras.json`, con cita en `Documentacion/fuentes/galeria.json`. Las direcciones apuntan a una versión fija de cada ficha de Wikimedia Commons, para que un cambio allá no rompa el control.
+* **Qué entra:** dominio público, CC0 o CC BY con crédito a quien sacó la foto. En esculturas y vasijas se mira también la licencia de la **foto**, no solo la de la obra. Nada de desnudos evidentes ni escenas crudas.
+* **Sin obra apta todavía:** Teseo, Andrómeda, Casiopea, Isis, Tláloc, Deméter, Ganesha, Aquiles y el Minotauro, entre otros. Las encontradas tenían desnudos, escenas crudas o una foto con otra licencia.
+
 ## 5. Checklist antes de publicar algo en vivo
 
 1. El contenido pasó de `"borrador"` a `"publicado"` **solo con instrucción textual de Willy**.
