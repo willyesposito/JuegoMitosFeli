@@ -2,7 +2,7 @@
 
 Cómo funciona Mundo de Mitos hoy: qué desbloquea qué, cuándo hay premio, qué pasa al fallar y qué cambia con la dificultad.
 
-Al día con la versión **3.45.0** (25/12/2026). Describe lo que está publicado. Lo que está en borrador figura aparte, al final.
+Al día con la versión **3.46.0** (25/12/2026). Describe lo que está publicado. Lo que está en borrador figura aparte, al final.
 
 ## 1. El juego en un minuto
 
@@ -234,6 +234,17 @@ Falta decidir antes de publicarlo: si se abre desde el principio o al conseguir 
 - Es para mirar y leer: no da sobres ni capítulos, no se puede perder y es igual en las tres dificultades.
 
 Al publicarlo, aparece un botón con un arbolito en Héroes y Dioses, al lado del buscador.
+
+**El Duelo de Cartas.** Un juego para dos personas en la misma pantalla, el Sol y la Luna, con las cartas descubiertas en la partida abierta. No está en la portada ni guarda nada: se prueba agregando `duelo.html?borrador` a la dirección del juego.
+
+- **Reparto:** seis cartas para cada uno, al azar y parejas en oro, plata y bronce. Hacen falta unas 14 cartas descubiertas.
+- **Rondas:** son seis, una por atributo. Uno elige el atributo y pone una carta, y el otro responde. Gana el número más alto. Se turnan para abrir, y cada carta y cada atributo se usan una sola vez.
+- **Todo a la vista:** al tocar un atributo, las doce cartas muestran su número. Quien abre puede cambiar de idea hasta que le responden; quien responde, hasta tocar "¡Duelo!".
+- **Empate:** cada uno sigue una luz con un dedo y gana quien la pierde menos veces. Si quedan igualados hay una segunda vuelta, y si vuelven a igualar es un punto para cada uno. La velocidad de la luz es la misma para los dos y depende de la dificultad de la partida.
+- **Asientos:** se elige si están enfrentados (las cartas de la Luna se ven dadas vuelta) o del mismo lado. Con el celular acostado es siempre del mismo lado.
+- Nadie pierde cartas y no hay reloj. En el duelo siguiente arranca el otro.
+
+Al publicarlo, el primer duelo terminado da un sobre, gane quien gane. En la prueba todavía no lo da.
 
 ## 8. Cosas para revisar
 
