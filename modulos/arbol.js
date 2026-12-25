@@ -40,8 +40,9 @@ const conocido = id => esCarta(id) ? estaDesbloqueada(id) : vista.brotados.has(i
 const nombreDe = id => arbol.personas[id]?.nombre || porId(id)?.nombre;
 const cartasDe = a => [...Object.keys(a.personas), ...a.sueltos].filter(esCarta);
 
-// un pariente sin carta brota junto a una carta descubierta, o si une a dos que ya están
+// un pariente sin carta brota junto a una carta descubierta, o si une a dos que ya están. Con todas las cartas, están todos
 function brotados(a) {
+  if (cartasDe(a).every(estaDesbloqueada)) return new Set(Object.keys(a.personas).filter(id => !esCarta(id)));
   const s = new Set(), sabida = id => esCarta(id) && estaDesbloqueada(id), arriba = {}, abajo = {};
   for (const u of a.uniones) {
     const todos = [...u.padres, ...u.hijos];
@@ -355,7 +356,7 @@ function mostrar(mito) {
   document.body.dataset.mito = mito; llenarFichas(); medir();
   // de entrada: todo si entra legible; si no, cerca de la carta nueva o del que tiene más parientes a la vista
   const e = encuadre(), lazos = id => arbol.uniones.filter(u => u.padres.concat(u.hijos).includes(id)).length, foco = (!primera && nuevos.at(-1)) || [...tengo].filter(id => arbol.personas[id]).sort((a, b) => lazos(b) - lazos(a))[0];
-  if (e.k >= .48 || !foco) Object.assign(camara, e);
+  if (e.k >= .42 || !foco) Object.assign(camara, e);
   else { const k = innerWidth < 600 ? .66 : .74, l = lugar(foco); Object.assign(camara, { k, x: area.w / 2 - l.x * k, y: area.h * .5 - l.y * k }); }
   limites(); mover(); escenaArbol?.lugar(mito); crecer(nuevos, primera);
   if (nuevos.length) { estado.arbol = { ...estado.arbol, vistos: [...vistos(), ...nuevos] }; guardarEstado(); }

@@ -954,6 +954,8 @@ async function cargarNombresConstelaciones() {
 async function iniciar() {
   try {
     await cargarPersonajes();
+    // el árbol de los dioses tiene su botón recién cuando está publicado
+    fetch("data/arbol.json").then(r => r.json()).then(l => document.getElementById("boton-arbol").classList.toggle("oculto", !l.some(x => x.estado === "publicado"))).catch(() => {});
   } catch (e) {
     document.getElementById("galeria").innerHTML = `<div class="vacio"><h2>No se pudieron cargar las cartas</h2><p>Fijate si hay conexión y volvé a entrar</p></div>`;
     return;

@@ -292,6 +292,9 @@ def validar() -> tuple[list[str], list[str]]:
     for img in faltan_img_sw:
         errores.append(f"Imagen en disco no listada en sw.js IMAGENES: {img}")
 
+    # El árbol: todos existen, cada carta está una vez y nadie es su propio antepasado
+    errores.extend(validar_arbol(personajes))
+
     # 6. Validar URLs viejas en HTML de raíz
     for html in sorted(RAIZ.glob("*.html")):
         contenido = html.read_text(encoding="utf-8")
@@ -299,6 +302,32 @@ def validar() -> tuple[list[str], list[str]]:
             errores.append(f"{html.name}: contiene URL vieja `MundodeMitos`")
 
     return errores, avisos
+
+
+def validar_arbol(personajes) -> list:
+    errores = []
+    cartas = {p["id"]: p for p in personajes}
+    for a in json.loads((RAIZ / "data" / "arbol.json").read_text(encoding="utf-8")):
+        donde, gente = f"arbol.json, {a['mitologia']}", a["personas"]
+        for i, p in gente.items():
+            if i not in cartas and not p.get("nombre"):
+                errores.append(f"{donde}: `{i}` no es una carta y no tiene nombre")
+        faltan = {i for i, p in cartas.items() if p["mitologia"] == a["mitologia"]} - set(gente) - set(a["sueltos"])
+        errores.extend(f"{donde}: falta la carta `{i}` (en `personas` o en `sueltos`)" for i in sorted(faltan))
+        for u in a["uniones"]:
+            for i in u["padres"] + u["hijos"]:
+                if i not in gente:
+                    errores.append(f"{donde}, {u['id']}: `{i}` no tiene lugar en el árbol")
+            # los hijos van siempre más arriba que sus padres: así no puede haber una vuelta
+            for h in set(u["hijos"]) - set(u["padres"]):
+                if h in gente and any(gente[p]["y"] >= gente[h]["y"] for p in u["padres"] if p in gente):
+                    errores.append(f"{donde}, {u['id']}: `{h}` tiene que ir más arriba que sus padres")
+            # un relato no puede nombrar a alguien sin descubrir: lo que nombra se declara
+            dicho = f"{u['texto']} {u.get('otra', '')}"
+            for i, p in cartas.items():
+                if len(p["nombre"]) > 2 and i not in u["padres"] + u["hijos"] + u.get("nombra", []) and re.search(rf"\b{re.escape(p['nombre'])}\b", dicho):
+                    errores.append(f"{donde}, {u['id']}: nombra a {p['nombre']} y falta en `nombra`")
+    return errores
 
 
 def main() -> int:
