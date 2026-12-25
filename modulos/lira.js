@@ -1,4 +1,4 @@
-/* La Lira de Orfeo — se toca con uno o dos dedos, siguiendo la luz. Cuatro partes,
+/* La Lira de Orfeo — se toca con uno o dos dedos, siguiendo la luz. Cinco partes,
    cada una con su manera de tocar (ver modulos/lira-canciones.js, que tiene las
    reglas). Acá están las cuerdas que se ven, el sonido y la secuencia.
 
@@ -25,6 +25,7 @@ const COMO = {
 /* ---------- El sonido: una cuerda pulsada, sin archivos ---------- */
 
 const ESCALA = [220, 261.63, 293.66, 329.63, 392, 440, 523.25]; // cinco notas que siempre suenan bien juntas
+const afinacion = () => parte?.id === "sicilo" ? CUERDAS_SICILO.map(n => NOTAS_SICILO[n]) : ESCALA;
 const cuerdasGrabadas = new Map();
 function grabarCuerda(freq) {
   if (cuerdasGrabadas.has(freq)) return cuerdasGrabadas.get(freq);
@@ -37,7 +38,7 @@ function pulsar(cuerda, volumen = .5, apagada = false) {
   if (!sonidoActivo) return;
   try {
     const c = audioCtx(), f = c.createBufferSource(), g = c.createGain(), t = c.currentTime;
-    f.buffer = grabarCuerda(ESCALA[cuerda]); g.gain.setValueAtTime(apagada ? volumen * .4 : volumen, t);
+    f.buffer = grabarCuerda(afinacion()[cuerda]); g.gain.setValueAtTime(apagada ? volumen * .4 : volumen, t);
     g.gain.exponentialRampToValueAtTime(.001, t + (apagada ? .09 : 1.9)); f.connect(g).connect(c.destination); f.start(); f.stop(t + 2);
   } catch (e) { /* sin audio: no pasa nada */ }
 }
@@ -63,10 +64,10 @@ document.addEventListener("visibilitychange", () => bajarVoces(avance()));
 
 const lienzo = $l("cuerdas"), pincel = lienzo.getContext("2d");
 let medida = { w: 1, h: 1, x0: 0, paso: 1, arriba: 0, abajo: 1 };
-const vibra = Array.from({ length: 7 }, () => ({ k: 0, t: 0, apagada: false }));
+const vibra = Array.from({ length: 8 }, () => ({ k: 0, t: 0, apagada: false }));
 let chispas = [], reloj = 0;
 
-const cuantas = () => LIRA[NIVEL()].cuerdas;
+const cuantas = () => cuerdasDe(parte?.id, NIVEL());
 const xDe = c => medida.x0 + c * medida.paso;
 const yDe = alto => medida.arriba + alto * (medida.abajo - medida.arriba);
 
@@ -141,12 +142,12 @@ const dedos = new Map();
 const enJuego = () => canto && !canto.termino && canto.turno === turno;
 
 function tocarCon(e, cuerda, alto, primera) {
-  const antes = canto.i, luces = canto.luces(), quien = primera ? canto.baja(e.pointerId, cuerda, alto) : canto.desliza(e.pointerId, cuerda);
+  const antes = canto.i, dura = canto.paso?.dura, luces = canto.luces(), quien = primera ? canto.baja(e.pointerId, cuerda, alto) : canto.desliza(e.pointerId, cuerda);
   if (quien === null) return;
   if (quien === "nota") {
     const l = luces.find(l => l.cuerda === cuerda) || { alto };
     mover(cuerda); pulsar(cuerda); destello(cuerda, l.alto, l.ancla); escena?.nota(cuerda / (cuantas() - 1));
-    sonadas.push({ cuerda, ligada: l.forma === "pasa" });
+    sonadas.push({ cuerda, ligada: l.forma === "pasa", dura });
   } else if (primera) {
     mover(cuerda, true); pulsar(cuerda, .5, true);
     if (quien === "falta") $l("como").textContent = COMPU ? `Primero mantené apretada la tecla ${canto.paso.cuerda + 1}` : "Primero apoyá un dedo en la azul y no lo sueltes";
@@ -177,15 +178,15 @@ addEventListener("keydown", e => {
   if (l) tocarCon({ pointerId: "tecla" + cuerda }, cuerda, l.alto, true); else { mover(cuerda, true); pulsar(cuerda, .5, true); }
 });
 addEventListener("keyup", e => canto?.sube("tecla" + (Number(e.key) - 1)));
-addEventListener("blur", () => { if (canto) for (let c = 0; c < 7; c++) canto.sube("tecla" + c); });
+addEventListener("blur", () => { if (canto) for (let c = 0; c < 8; c++) canto.sube("tecla" + c); });
 
 /* ---------- La canción ---------- */
 
-const avance = () => parte ? Math.min(1, (estrofa + (canto && canto.pasos.length ? canto.i / canto.pasos.length : 0)) / 3) : 0;
+const avance = () => parte ? Math.min(1, (estrofa + (canto && canto.pasos.length ? canto.i / canto.pasos.length : 0)) / parte.estrofas.length) : 0;
 
 function mostrarPie() {
-  $l("estrofas").innerHTML = [0, 1, 2].map(i => `<i style="--va:${i < estrofa ? 100 : i > estrofa ? 0 : canto.i / canto.pasos.length * 100}%"></i>`).join("");
-  $l("estrofas").setAttribute("aria-label", `Estrofa ${Math.min(3, estrofa + 1)} de 3`);
+  $l("estrofas").innerHTML = parte.estrofas.map((_, i) => `<i style="--va:${i < estrofa ? 100 : i > estrofa ? 0 : canto.i / canto.pasos.length * 100}%"></i>`).join("");
+  $l("estrofas").setAttribute("aria-label", `Estrofa ${Math.min(parte.estrofas.length, estrofa + 1)} de ${parte.estrofas.length}`);
   if (!canto.termino) $l("como").textContent = COMO[canto.paso.tipo](canto);
 }
 function avanzo() {
@@ -204,20 +205,20 @@ function presentar(p) {
   const c = $l("placa"); c.className = "lira-placa placa";
   c.innerHTML = `<h2>${p.nombre}</h2><p class="relato">${p.antes}</p><p class="lira-modo">${p.como}${COMPU && ["pelea", "sirenas"].includes(p.id) ? " La azul se sostiene con su número en el teclado, y las doradas van con el mouse." : ""}</p><button class="boton boton--oro" type="button">Tocar la lira</button>`;
   c.querySelector("button").addEventListener("click", tocar); c.scrollTop = 0;
-  escena?.lugar(p.id); escena?.avance(0);
+  escena?.lugar(p.id); escena?.avance(0); medir();
 }
 
 function tocar() {
   estrofas = componer(parte.id, NIVEL()); estrofa = 0; sonadas = [];
   $l("placa").className = "oculto"; $l("catalogo").classList.add("oculto"); $l("pie").classList.remove("oculto"); document.body.classList.add("tocando");
-  if (sonidoActivo) try { ESCALA.forEach(grabarCuerda); } catch (e) { /* sin audio */ }
+  if (sonidoActivo) try { afinacion().forEach(grabarCuerda); } catch (e) { /* sin audio */ }
   cantarSirenas(parte.id === "sirenas"); empezarEstrofa();
 }
 
 async function empezarEstrofa() {
   const mio = ++turno; dedos.clear();
   // si la pantalla lee un solo toque, lo que va junto se toca de a uno
-  canto = new Canto(estrofas[estrofa], NIVEL(), !COMPU && navigator.maxTouchPoints < 2);
+  canto = new Canto(estrofas[estrofa], NIVEL(), !COMPU && navigator.maxTouchPoints < 2, cuantas());
   $l("guia").textContent = parte.estrofas[estrofa]; mostrarPie(); medir();
   const v = $l("verso"); v.textContent = parte.estrofas[estrofa]; v.classList.remove("oculto");
   await pausaConToque(2600); if (mio !== turno) return;
@@ -227,16 +228,17 @@ async function empezarEstrofa() {
 async function terminarEstrofa() {
   const mio = turno; escena?.festeja();
   await pausaConToque(900); if (mio !== turno) return;
-  if (++estrofa < 3) return empezarEstrofa();
+  if (++estrofa < parte.estrofas.length) return empezarEstrofa();
   // la lira toca sola la canción entera; un toque la saltea
-  const n = ++turno; canto = null; cantarSirenas(false); $l("como").textContent = "Escuchá la canción que armaste"; $l("estrofas").innerHTML = "<i style='--va:100%'></i>".repeat(3);
+  const n = ++turno; canto = null; cantarSirenas(false); $l("como").textContent = parte.id === "sicilo" ? "Así suena entera" : "Escuchá la canción que armaste"; $l("estrofas").innerHTML = "<i style='--va:100%'></i>".repeat(parte.estrofas.length);
   let corta = false; const cortar = () => { corta = true; }; addEventListener("pointerdown", cortar);
-  for (const s of sonadas.slice(-60)) { await new Promise(ok => setTimeout(ok, s.ligada ? 65 : 190)); if (corta || n !== turno) break; mover(s.cuerda); pulsar(s.cuerda, .4); destello(s.cuerda, .5); escena?.nota(s.cuerda / 6); }
+  let espera = 190;
+  for (const s of sonadas.slice(-60)) { await new Promise(ok => setTimeout(ok, s.ligada ? 65 : espera)); espera = s.dura ? s.dura * 400 : 190; if (corta || n !== turno) break; mover(s.cuerda); pulsar(s.cuerda, .4); destello(s.cuerda, .5); escena?.nota(s.cuerda / (cuantas() - 1)); }
   removeEventListener("pointerdown", cortar); if (n !== turno) return;
   sonar("fanfarria"); terminadas.add(parte.id); await pausaConToque(700); if (n !== turno) return;
   document.body.classList.remove("tocando"); $l("pie").classList.add("oculto"); $l("catalogo").classList.remove("oculto"); $l("guia").textContent = ""; verCatalogo();
   const { partes } = datosLira, sigue = partes.find(p => !terminadas.has(p.id)), esta = parte;
-  hojaCuento($l("hoja"), { previo: "Cómo sigue la historia", ...parte.final, botones: [...(sigue ? [{ texto: `Seguir con ${sigue.nombre}`, alTocar: () => presentar(sigue) }] : []), { texto: "Tocar otra canción acá", alTocar: () => presentar(esta) }] });
+  hojaCuento($l("hoja"), { previo: parte.id === "sicilo" ? "La historia de esta canción" : "Cómo sigue la historia", ...parte.final, botones: [...(sigue ? [{ texto: `Seguir con ${sigue.nombre}`, alTocar: () => presentar(sigue) }] : []), { texto: esta.id === "sicilo" ? "Tocarla otra vez" : "Tocar otra canción acá", alTocar: () => presentar(esta) }] });
 }
 
 /* ---------- Arranque ---------- */

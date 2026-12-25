@@ -585,6 +585,7 @@ function abrirDetalle(id, cara = "frente", girando = false) {
   const completa = historiaCompleta(p);
 
   detalle.dataset.personajeId = id;
+  ambiente(p.mitologia);
   detalle.style.setProperty("--luz-carta", MITOLOGIAS.find(m => m.id === p.mitologia)?.acento || "#ffd867");
   detalle.classList.toggle("con-carta3d", cara === "frente" && girando && !!vitrina && !!p.imagen);
   detalle.classList.remove("oculto");
@@ -691,6 +692,7 @@ function quitarDetalle() {
     detalle.classList.add("oculto");
     detalle.classList.remove("con-carta3d");
     detalle.dataset.personajeId = "";
+    ambiente("mundo");
     document.getElementById("detalle-contenido").innerHTML = "";
     document.getElementById("pantalla").inert = false;
     if (vitrina) vitrina.cierra();

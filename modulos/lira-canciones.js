@@ -1,8 +1,8 @@
 /* La Lira de Orfeo — las canciones, sin pantalla: qué cuerdas hay que tocar y qué
    pasa con cada dedo. Lo usan modulos/lira.js y herramientas/validar_juegos.js.
 
-   componer(parte, nivel)      arma una canción al azar: tres estrofas de pasos
-   new Canto(estrofa, nivel, unDedo)   sigue los dedos y dice cuándo sonó cada nota
+   componer(parte, nivel)      arma una canción al azar: tres estrofas de pasos (la de Sícilo es siempre la misma: cuatro)
+   new Canto(estrofa, nivel, unDedo, cuerdas)   sigue los dedos y dice cuándo sonó cada nota
 
    Pasos:
      toca      una cuerda, en la luz
@@ -19,6 +19,11 @@ const LIRA = {
   normal:  { cuerdas: 6, largo: 1, sosten: .65, punteria: .26, anuncio: 1 },
   dificil: { cuerdas: 7, largo: 2, sosten: .85, punteria: .18, anuncio: 0 },
 };
+
+/* La canción de Sícilo no se inventa: usa las ocho notas de la partitura (CANCION_SICILO,
+   en ambiente.js), de la más grave a la más aguda, y por eso su lira tiene ocho cuerdas. */
+const CUERDAS_SICILO = ["E3", "F#3", "G3", "A3", "B3", "C#4", "D4", "E4"];
+const cuerdasDe = (parte, nivel) => parte === "sicilo" ? CUERDAS_SICILO.length : LIRA[nivel].cuerdas;
 
 const dado = n => Math.floor(Math.random() * n);
 
@@ -64,11 +69,13 @@ const PARTES_LIRA = {
     return [...mano(), remo(Math.random() < .5), ...frase(3 + largo, cuerdas).map(toca), ...mano(), largo > 1 ? abre() : juntas(cuerdas)];
   },
 };
-const componer = (parte, nivel) => [0, 1, 2].map(e => PARTES_LIRA[parte](e, LIRA[nivel]));
+const componer = (parte, nivel) => parte === "sicilo"
+  ? CANCION_SICILO.map(verso => verso.map(([nota, dura]) => ({ ...toca(CUERDAS_SICILO.indexOf(nota)), dura })))
+  : [0, 1, 2].map(e => PARTES_LIRA[parte](e, LIRA[nivel]));
 
 class Canto {
-  constructor(pasos, nivel, unDedo = false) {
-    this.pasos = pasos; this.nivel = LIRA[nivel]; this.punteria = LIRA[nivel].punteria; this.unDedo = unDedo; this.dedos = new Map(); this.i = -1; this.sigue();
+  constructor(pasos, nivel, unDedo = false, cuerdas = LIRA[nivel].cuerdas) {
+    this.pasos = pasos; this.nivel = { ...LIRA[nivel], cuerdas }; this.punteria = LIRA[nivel].punteria; this.unDedo = unDedo; this.dedos = new Map(); this.i = -1; this.sigue();
   }
   get paso() { return this.pasos[this.i]; }
   get termino() { return this.i >= this.pasos.length; }
