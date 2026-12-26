@@ -3089,10 +3089,22 @@
     "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
     "cita": "Presently father Jove drove his chariot to Olympus, and entered the assembly of gods.",
     "respalda": "la asamblea de los dioses"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "settled by force their struggle for honours with the Titans, they pressed far-seeing Olympian Zeus to reign",
+    "respalda": "ganaron la guerra y Zeus reina"
+   },
+   {
+    "obra": "Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "Time was when she fooled Jove himself, who they say is greatest whether of gods or men",
+    "respalda": "Zeus también se equivoca"
    }
   ],
   "sin_confirmar": [],
-  "huella": "7ba73fddb7e3cceb"
+  "huella": "4ffb2b7f5c07e275"
  },
  "cap:zeus|boda_cielo": {
   "estado": "verificado",
@@ -3138,10 +3150,22 @@
     "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
     "cita": "Hera appears to be the sublime embodiment of strict matronly virtue, and is on that account the protectress of purity and married women.",
     "respalda": "Hera protege el matrimonio"
+   },
+   {
+    "obra": "Lemprière, Classical Dictionary",
+    "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
+    "cita": "The nuptials of Jupiter and Juno were celebrated with the greatest solemnity: the gods, all mankind, and all the brute creation, attended.",
+    "respalda": "fiesta enorme"
+   },
+   {
+    "obra": "Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "with Juno of the golden throne by his side",
+    "respalda": "Hera a su lado en trono de oro"
    }
   ],
   "sin_confirmar": [],
-  "huella": "dcae1670ba422c05"
+  "huella": "256dbda32c714901"
  },
  "cap:zeus|vision_panoramica": {
   "estado": "verificado",
@@ -3321,6 +3345,18 @@
     "url": "https://www.gutenberg.org/cache/epub/8604/pg8604.txt",
     "cita": "I only of all goddesses do know. To ope the chamber where his thunderbolts",
     "respalda": "otra diosa accede a los rayos"
+   },
+   {
+    "obra": "Edda menor (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Odin is the highest and oldest of the asas. He rules all things",
+    "respalda": "Odín gobierna a los dioses"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "His union with Themis typifies the bond which exists between divine majesty and justice, law, and order.",
+    "respalda": "Zeus y la ley"
    }
   ],
   "sin_confirmar": [],
@@ -3358,10 +3394,22 @@
     "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
     "cita": "Would you pluck this mortal whose doom has long been decreed out of the jaws of death? Do as you will, but we others shall not be of a mind with you.",
     "respalda": "respuesta de Atenea"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "in her right hand she holds the sword of justice, and in her left the scales",
+    "respalda": "la justicia se representa con balanza"
+   },
+   {
+    "obra": "Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "and now I see noble Achilles in full pursuit of him round the city of Priam. What say you? Consider among",
+    "respalda": "Zeus consulta a los dioses"
    }
   ],
   "sin_confirmar": [],
-  "huella": "4c41996d8bb03210"
+  "huella": "128d26315c243d28"
  },
  "cap:zeus|reliquia_rayo": {
   "estado": "verificado",
@@ -3413,9 +3461,33 @@
     "url": "https://www.theoi.com/Text/Apollodorus1.html",
     "cita": "Earth prophesied victory 14 to Zeus if he should have as allies those who had been hurled down to Tartarus.",
     "respalda": "el consejo de Gea de buscar aliados entre los encerrados"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "Brontes is the Thunderer; Steropes, the Lightener; and Arges, the Vivid One.",
+    "respalda": "significado de los nombres"
+   },
+   {
+    "obra": "Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "I will hurl him down into dark Tartarus far into the deepest pit under the earth",
+    "respalda": "el Tártaro está muy hondo"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "settled by force their struggle for honours with the Titans, they pressed far-seeing Olympian Zeus to reign",
+    "respalda": "ganaron la guerra"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "And he declared that he who was without office and rights under Cronos, should be raised to both office and rights as is just.",
+    "respalda": "Zeus suma a los que Cronos dejó afuera"
    }
   ],
   "sin_confirmar": [],
-  "huella": "bf0a7f2407d42e1b"
+  "huella": "8001ed466cc0a35c"
  }
 }

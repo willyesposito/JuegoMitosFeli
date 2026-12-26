@@ -177,7 +177,7 @@
     "respalda": "Hera pone los ojos en el pavo real"
    }
   ],
-  "huella": "3c12cffc87a6c828"
+  "huella": "e0fd0be0f2e2d4ed"
  },
  "cap:hera|espejo_frigg": {
   "estado": "verificado",
@@ -563,6 +563,18 @@
     "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
     "cita": "mighty Laomedon robbed us of all our hire and sent us off with nothing but abuse",
     "respalda": "nunca le pagaron"
+   },
+   {
+    "obra": "Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "Earth-shaker, look to this matter yourself, and consider concerning Aeneas, whether you will save him",
+    "respalda": "Hera le dice que haga lo que quiera"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "the head of that Greek colony which settled in Italy, and from which arose the city of Rome",
+    "respalda": "Eneas y el origen de Roma"
    }
   ],
   "huella": "05f3f53b0d9f453d"
@@ -647,10 +659,16 @@
     "url": "https://www.theoi.com/Text/Pausanias1B.html",
     "cita": "On the rock is the outline of a trident.",
     "respalda": "la marca del tridente en la roca, dentro del Erecteón"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca (theoi.com)",
+    "url": "https://www.theoi.com/Text/Apollodorus3.html",
+    "cita": "with a blow of his trident on the middle of the acropolis, he produced a sea",
+    "respalda": "clavó el tridente en la Acrópolis y brotó agua de mar"
    }
   ],
   "sin_confirmar": [],
-  "huella": "e3ad839e53116f52"
+  "huella": "f2f71f5bf0d21fb8"
  },
  "ficha:hades": {
   "estado": "verificado",
@@ -792,9 +810,15 @@
     "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
     "cita": "bidding me come back from Erebus that you might see me with your eyes and so cease from your anger and fearful wrath against the gods",
     "respalda": "Zeus manda a Hermes"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "Yet no one was able to persuade her mind and will, so wrath was she in her heart",
+    "respalda": "ningún dios logra convencer a Deméter"
    }
   ],
-  "huella": "97c9db178d43b0d1"
+  "huella": "06c67b34e9e81a2f"
  },
  "cap:hades|contrato_booleano": {
   "estado": "verificado",
@@ -992,10 +1016,16 @@
     "url": "https://www.theoi.com/Text/Apollodorus2.html",
     "cita": "Theseus, indeed, he took by the hand and raised up, but when he would have brought up Pirithous, the earth quaked and he let go",
     "respalda": "suelta a Teseo, la tierra tiembla con Pirítoo"
+   },
+   {
+    "obra": "Odisea (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/1727/pg1727.txt",
+    "cita": "for all strangers and beggars are from Jove",
+    "respalda": "regla de recibir bien al que llega"
    }
   ],
   "sin_confirmar": [],
-  "huella": "b00ccde64337d0e2"
+  "huella": "bf868c059bc3d6b1"
  },
  "cap:hades|reliquia_casco": {
   "estado": "verificado",
@@ -1062,7 +1092,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "1a582d1b7dffdd18"
+  "huella": "c1789f4667387cb7"
  },
  "ficha:demeter": {
   "estado": "verificado",
@@ -1369,6 +1399,18 @@
     "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
     "cita": "had not well-girded Metaneira in her heedlessness kept watch by night from her sweet-smelling chamber and spied.",
     "respalda": "la madre descubre"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "And she would have made him deathless and unageing",
+    "respalda": "Deméter quiso volverlo inmortal"
+   },
+   {
+    "obra": "Plutarco, De Iside et Osiride",
+    "url": "https://www.gutenberg.org/cache/epub/79588/pg79588.txt",
+    "cita": "Her search for her husband, 77. Finds the body of Osiris",
+    "respalda": "Isis busca a su esposo Osiris"
    }
   ],
   "huella": "4b24b867b47c8d4e"
@@ -1799,10 +1841,16 @@
     "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
     "cita": "Selene-Artemis, and in order fully to comprehend the worship of this divinity, we must consider her under each aspect. A",
     "respalda": "con el tiempo a Artemisa se la unió con la luna (Selene-Artemisa)"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "he is also the god of poetry, and acts as the special patron of the arts and sciences",
+    "respalda": "dios de la poesía"
    }
   ],
   "sin_confirmar": [],
-  "huella": "3583a870d65d49b5"
+  "huella": "a6fd09849854ac89"
  },
  "cap:apolo|armonia_lyra": {
   "estado": "verificado",
@@ -2076,7 +2124,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "12eb3099efd0259c"
+  "huella": "3aed89f2781a8d58"
  },
  "cap:artemisa|metamorfosis": {
   "estado": "verificado",
@@ -2160,7 +2208,7 @@
     "respalda": "caza, soltería pedida al padre"
    }
   ],
-  "huella": "2a6920416e9971be"
+  "huella": "02a9978653a6e7eb"
  },
  "cap:artemisa|espejo_bastet": {
   "estado": "verificado",
@@ -2194,6 +2242,12 @@
     "url": "https://www.gutenberg.org/cache/epub/2707/pg2707.txt",
     "cita": "some of the women have rattles and rattle with them, while some of the men play the flute during the",
     "respalda": "barcos con música"
+   },
+   {
+    "obra": "Encyclopædia Britannica 1911, Bubastis",
+    "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Bubastis",
+    "cita": "BUBASTIS, the Graecized name of the Egyptian goddess Ubasti",
+    "respalda": "la diosa de Bubastis es Ubasti o Bast"
    }
   ],
   "huella": "29f35da4406bba6d"
@@ -2304,7 +2358,7 @@
     "respalda": "crecían muy rápido"
    }
   ],
-  "huella": "9fb9d459c735e7e5"
+  "huella": "a0126136c36253c2"
  },
  "cap:ares|espejo_tyr": {
   "estado": "verificado",
@@ -2346,7 +2400,7 @@
     "respalda": "Zeus lo desprecia"
    }
   ],
-  "huella": "b246bf3773de158a"
+  "huella": "e5390a988dfe97a6"
  },
  "ficha:afrodita": {
   "estado": "verificado",
@@ -2521,6 +2575,12 @@
     "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
     "cita": "it has not been given you to be a warrior. Attend, henceforth, to your own delightful matrimonial duties, and leave all",
     "respalda": "Afrodita no es para la guerra"
+   },
+   {
+    "obra": "Edda menor (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "when she rides to the battle, one half of the slain belong to her, and the other half to Odin",
+    "respalda": "Freya va a la batalla"
    }
   ],
   "sin_confirmar": [],
@@ -2570,10 +2630,16 @@
     "url": "https://www.gutenberg.org/cache/epub/15932/pg15932.txt",
     "cita": "At every festival of Hathor ever after",
     "respalda": "cerveza de sueño en las fiestas de Hathor"
+   },
+   {
+    "obra": "Hesíodo, Teogonía (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "and came forth an awful and lovely goddess, and grass grew up about her beneath her shapely feet.",
+    "respalda": "la hierba crece bajo sus pies"
    }
   ],
   "sin_confirmar": [],
-  "huella": "29a65fd0e51b5078"
+  "huella": "726b3243e53636e1"
  },
  "ficha:hefesto": {
   "estado": "verificado",
@@ -2651,7 +2717,7 @@
     "respalda": "renguea"
    }
   ],
-  "huella": "3f66c09b65d8eccf"
+  "huella": "1c7d5e402e263139"
  },
  "cap:hefesto|escudo_mundo": {
   "estado": "verificado",
@@ -2723,7 +2789,7 @@
     "respalda": "el favor antiguo a Tetis"
    }
   ],
-  "huella": "ed8ad8886e3cbdbb"
+  "huella": "43af978ea9e22e89"
  },
  "cap:hefesto|talos": {
   "estado": "verificado",
@@ -2771,7 +2837,7 @@
     "respalda": "Medea lo vence"
    }
   ],
-  "huella": "07bdddd13f7ad836"
+  "huella": "72cc0301c1d7d725"
  },
  "ficha:hermes": {
   "estado": "verificado",
@@ -2860,10 +2926,16 @@
     "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
     "cita": "was, therefore, the mediator between the living and the dead",
     "respalda": "almas"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "Hermes was the swift-footed messenger, and trusted ambassador of all the gods",
+    "respalda": "mensajero de pies veloces"
    }
   ],
   "sin_confirmar": [],
-  "huella": "dd7756fc51f16033"
+  "huella": "f92792635a28fc62"
  },
  "cap:hermes|robo_ganado": {
   "estado": "verificado",
@@ -3043,6 +3115,12 @@
     "url": "https://www.gutenberg.org/cache/epub/9411/pg9411.txt",
     "cita": "Thoth, the Scribe of Truth, to write down on his tablets the names of all who were therein, and to p",
     "respalda": "Thot escribe"
+   },
+   {
+    "obra": "Murray, Ancient Egyptian Legends",
+    "url": "https://www.gutenberg.org/cache/epub/74354/pg74354.txt",
+    "cita": "god of magic and learning and wisdom, he whom the Greeks called Hermes Trismegistos",
+    "respalda": "Thot es Hermes para los griegos"
    }
   ],
   "sin_confirmar": [],
@@ -3104,6 +3182,18 @@
     "url": "https://www.gutenberg.org/cache/epub/1727/pg1727.txt",
     "cita": "he bound on his glittering golden sandals with which he could fly like the wind over land and sea.",
     "respalda": "cómo describe Homero las sandalias: de oro, veloces como el viento"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "he was popularly believed to be also god of thieves, and of all persons who live by their wits",
+    "respalda": "pícaros"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "As the patron of commerce, Hermes was naturally supposed to be the promoter of intercourse among nations; hence, he is essentially the god of travellers",
+    "respalda": "comerciantes y viajeros"
    }
   ],
   "sin_confirmar": [],
@@ -3222,7 +3312,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "0729f382ee70cb2e"
+  "huella": "e73e167e4ca7338d"
  },
  "cap:dioniso|don_midas": {
   "estado": "verificado",
@@ -3270,7 +3360,7 @@
     "respalda": "el poder pasa al río"
    }
   ],
-  "huella": "f392d25c3518db63"
+  "huella": "41b1b877060d7b16"
  },
  "cap:dioniso|espejo_osiris": {
   "estado": "verificado",
@@ -3438,6 +3528,24 @@
     "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
     "cita": "These have no house apart from Zeus, nor any dwelling nor path except that wherein God leads them, but they dwell always with Zeus the loud-thunderer.",
     "respalda": "viven con Zeus"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "And he declared that he who was without office and rights under Cronos, should be raised to both office and rights as is just.",
+    "respalda": "quien no tenía honores los recibiría"
+   },
+   {
+    "obra": "Lemprière, Classical Dictionary",
+    "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
+    "cita": "=Styx=, a daughter of Oceanus and Tethys. She married Pallas",
+    "respalda": "Estigia, hija del Océano"
+   },
+   {
+    "obra": "Lemprière, Classical Dictionary",
+    "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
+    "cita": "A celebrated river of hell, round which it flows nine times",
+    "respalda": "Estigia también es un río"
    }
   ],
   "huella": "315f8fd6244d38a5"
@@ -3546,10 +3654,16 @@
     "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
     "cita": "Heimdal stands up, blows with all his might in the Gjallar-horn and awakens all the gods",
     "respalda": "el cuerno de Heimdall suena en el Ragnarök"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "Most primitive nations have regarded the rainbow as a bridge of communication between heaven and earth",
+    "respalda": "el arcoíris como camino de Iris"
    }
   ],
   "sin_confirmar": [],
-  "huella": "cc7ceac7292c3fb8"
+  "huella": "6406d09fa5e58497"
  },
  "cap:iris|mandados_argo": {
   "estado": "verificado",
