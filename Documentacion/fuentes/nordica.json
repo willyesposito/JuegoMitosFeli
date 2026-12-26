@@ -1929,7 +1929,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "41b9d140141f9544"
+  "huella": "cbca4ef35d573550"
  },
  "cap:sif|apuesta_enanos": {
   "estado": "verificado",
@@ -2002,7 +2002,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "f004f2cb714c87b1"
+  "huella": "7dfdcc2ba415faa3"
  },
  "cap:sif|espejo_demeter": {
   "estado": "verificado",
@@ -2042,6 +2042,12 @@
     "url": "https://www.theoi.com/Text/Apollodorus1.html",
     "cita": "But for Triptolemus, the elder of Metanira's children, she made a chariot of winged dragons, and gave him wheat",
     "respalda": "Triptólemo recibe el grano y el carro de serpientes aladas"
+   },
+   {
+    "obra": "Guerber, Myths of the Norsemen",
+    "url": "https://www.gutenberg.org/cache/epub/28497/pg28497.txt",
+    "cita": "Thor's wife, Sif, with her luxuriant golden hair, is, as we have already stated, an emblem of the earth, and her hair of its rich vegetation.",
+    "respalda": "Sif como figura de la tierra y la vegetación"
    }
   ],
   "sin_confirmar": [],
@@ -2176,10 +2182,22 @@
     "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
     "cita": "My hand do I lack, | but Hrothvitnir thou, And the loss brings longing to both; Ill fares the wolf",
     "respalda": "Tyr contesta"
+   },
+   {
+    "obra": "Edda menor (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "When the gods saw how much he grew every day, and all prophecies declared that he was predestined to become fatal to them",
+    "respalda": "el lobo crecía cada día"
+   },
+   {
+    "obra": "Edda menor (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "But when the asas would not loose the Fenris-wolf, he bit Tyr’s hand off",
+    "respalda": "el lobo quedó atado y Tyr perdió la mano"
    }
   ],
   "sin_confirmar": [],
-  "huella": "a7f7e44c518abb34"
+  "huella": "2b3ce0c0d75aa830"
  },
  "cap:tyr|fenrir_paradoja": {
   "estado": "verificado",

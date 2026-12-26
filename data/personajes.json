@@ -1399,7 +1399,7 @@
       {
         "id": "base",
         "titulo": "La diosa del cabello de oro",
-        "texto": "Sif es una diosa de Asgard famosa por su hermoso cabello dorado. Una vez, Loki se lo cortó como broma... y la broma le salió carísima. Para arreglar el lío, Loki tuvo que viajar hasta los enanos, los mejores herreros de los nueve mundos, y conseguir que forjaran para Sif un cabello nuevo de oro puro. Los enanos hicieron algo increíble: un cabello de oro verdadero que brilla al sol y crece como pelo real.",
+        "texto": "Sif es una diosa de Asgard famosa por su hermoso cabello dorado. Una vez, Loki se lo cortó como broma... y la broma le salió carísima. Para arreglar el lío, Loki tuvo que viajar hasta los enanos, unos herreros habilísimos, y conseguir que forjaran para Sif un cabello nuevo de oro puro. Los enanos hicieron algo increíble: un cabello de oro verdadero que brilla al sol y crece como pelo real.",
         "porque": "Hoy algunos comparan el cabello dorado de Sif con los campos de trigo maduro que brillan al sol. Y la historia enseña que las bromas sin cuidado traen consecuencias... aunque a veces terminen en algo hermoso.",
         "fuente": "descubrimiento",
         "estado": "publicado"
@@ -1407,7 +1407,7 @@
       {
         "id": "apuesta_enanos",
         "titulo": "La Apuesta de los Enanos",
-        "texto": "Después de conseguirle a Sif su nuevo cabello de oro, Loki no pudo resistirse a presumir, y terminó apostando su propia cabeza a que dos hermanos enanos no podrían forjar nada mejor. Los hermanos crearon el martillo de Thor y otros tesoros — y ganaron la apuesta, aunque Loki logró escapar del castigo final con un tecnicismo ingenioso.",
+        "texto": "Después de conseguirle a Sif su nuevo cabello de oro, Loki no pudo con su genio y apostó su propia cabeza a que dos hermanos enanos no podrían hacer tesoros tan buenos. Los hermanos forjaron el martillo de Thor y otras maravillas, y ganaron la apuesta. Pero Loki se escabulló con un juego de palabras: podían quedarse con su cabeza, dijo, pero el cuello no lo había apostado.",
         "porque": "Una travesura que empieza mal puede terminar dándoles a los dioses sus tesoros más importantes. Y competir por hacer algo bien puede dar resultados extraordinarios.",
         "fuente": "ordena:apuesta_enanos",
         "estado": "publicado"
@@ -1487,9 +1487,9 @@
     "capitulos": [
       {
         "id": "base",
-        "titulo": "El más valiente de los dioses",
+        "titulo": "El dios que se animó",
         "texto": "Los dioses necesitaban sujetar a Fenrir, un lobo gigante que crecía sin parar, con una cinta mágica hecha por los enanos. Pero el lobo desconfiaba y solo aceptaba si un dios ponía la mano dentro de su boca como prenda de confianza mientras lo ataban. Nadie se animaba... excepto Tyr. Fenrir quedó sujeto con la cinta mágica, y Tyr perdió la mano en el trato. Sabía que podía pasar, y lo hizo igual, porque era lo necesario para proteger a todos.",
-        "porque": "Valentía no es no tener miedo: es hacer lo necesario aun sabiendo lo que puede costar. Por eso los nórdicos decían que Tyr era el más valiente de todos los dioses.",
+        "porque": "Valentía no es no tener miedo: es hacer lo necesario aun sabiendo lo que puede costar. Por eso los nórdicos contaban que Tyr era audaz y de corazón firme, y de quien superaba a otros en valor decían que era fuerte como Tyr.",
         "fuente": "descubrimiento",
         "estado": "publicado"
       },
@@ -1577,7 +1577,7 @@
       {
         "id": "base",
         "titulo": "El rey del Olimpo",
-        "texto": "Zeus lideró a los dioses del Olimpo en la gran guerra contra los titanes, y ganaron. Cuando repartieron el mundo con sus hermanos, a él le tocó gobernar el cielo. Desde ahí lanza el rayo, su arma más temida, y pone orden cuando dioses o mortales se pelean demasiado. Es el rey del Olimpo, pero no gobierna solo: escucha consejos, se enoja, y a veces también se equivoca.",
+        "texto": "Zeus lideró a los dioses del Olimpo en la gran guerra contra los titanes, y ganaron. Cuando repartieron el mundo con sus hermanos, a él le tocó gobernar el cielo. Desde ahí lanza el rayo, su arma poderosa, y pone orden cuando dioses o mortales se pelean demasiado. Es el rey del Olimpo, pero no gobierna solo: escucha consejos, se enoja, y a veces también se equivoca.",
         "porque": "Los griegos explicaban los truenos y los rayos como la voz y el arma de Zeus. El mito también mostraba que hasta el rey de los dioses necesita poner límites y mantener el orden entre tantas personalidades fuertes.",
         "fuente": "descubrimiento",
         "estado": "publicado"
@@ -1585,8 +1585,8 @@
       {
         "id": "boda_cielo",
         "titulo": "La boda del cielo",
-        "texto": "Cuando Zeus se casó con Hera, la fiesta fue tan enorme que hasta la Tierra trajo regalo: Gea hizo brotar un árbol de manzanas de oro que un jardín entero cuidaría para siempre. Pero lo importante no fue la fiesta, fue el trato. Zeus gobierna el cielo, y Hera se sienta a su lado en un trono propio, no atrás. Discuten seguido — él lanza truenos, ella no baja la mirada — aunque Zeus no siempre le cuenta sus planes. Zeus tiene el rayo, pero Hera es la diosa del matrimonio, la que protege los compromisos.",
-        "porque": "Los griegos no imaginaron el poder máximo como un dios solitario, sino como un matrimonio: el cielo y el compromiso gobernando juntos. Era su manera de decir que ningún poder, por enorme que sea, funciona sin alguien de igual peso que lo discuta, lo frene y lo equilibre. Las chispas entre Zeus y Hera no eran un defecto del mito: mostraban que ahí nadie mandaba del todo solo.",
+        "texto": "Cuando Zeus se casó con Hera, la fiesta fue enorme: fueron los dioses, los humanos y hasta los animales. Gea, la Tierra, le regaló a la novia un árbol de manzanas de oro, que las Hespérides cuidaban en una isla lejana. Zeus reina en el cielo y Hera se sienta a su lado, en su propio trono de oro. Discuten seguido, y Zeus no siempre le cuenta sus planes. Él tiene el rayo, pero ella es la diosa del matrimonio, la que protege los compromisos.",
+        "porque": "Los griegos no imaginaron al rey de los dioses solo: a su lado pusieron a una reina que cuida los compromisos y que también le hace preguntas. Las chispas entre Zeus y Hera muestran que hasta en el Olimpo convivir trae sus peleas.",
         "fuente": "vinculo:hera",
         "estado": "publicado"
       },
@@ -1617,16 +1617,16 @@
       {
         "id": "encrucijada_balanza",
         "titulo": "La balanza de oro",
-        "texto": "Héctor corría alrededor de las murallas de Troya y Aquiles lo perseguía. Desde el Olimpo, Zeus los miraba con el corazón apretado. Héctor nunca se había olvidado de él: le había hecho ofrendas toda la vida. Zeus les preguntó a los dioses si lo salvaban.\n\nAtenea le contestó con respeto y sin rodeos: hacelo, si querés, pero no esperes que estemos de acuerdo. Ese final estaba decidido desde hacía mucho. Zeus era el rey, nadie podía impedírselo. Y sin embargo no lo hizo.\n\nCuando los dos corredores pasaron por cuarta vez junto a los manantiales, sacó su balanza de oro. Puso en un plato el destino de Aquiles y en el otro el de Héctor, la agarró del medio y la levantó. Bajó el lado de Héctor. Zeus sintió pena, y respetó lo que marcaba.",
-        "porque": "Los griegos imaginaron un rey de los dioses que lo puede casi todo, y le pusieron un límite: ni siquiera él cambia las reglas para favorecer a quien quiere. Es una idea muy moderna. Hoy la justicia se dibuja con una balanza por lo mismo, porque una regla solo es justa si vale también para el que manda, incluso el día que le duele.",
+        "texto": "Héctor corría alrededor de las murallas de Troya y Aquiles lo perseguía. Desde el Olimpo, Zeus los miraba con el corazón apretado. Héctor nunca se había olvidado de él: le había hecho muchísimas ofrendas. Zeus les preguntó a los dioses si lo salvaban.\n\nAtenea le contestó con respeto y sin rodeos: hacelo, si querés, pero no esperes que estemos de acuerdo. Ese final estaba decidido desde hacía mucho. Zeus era el rey, nadie podía impedírselo. Y sin embargo no lo hizo.\n\nCuando los dos corredores pasaron por cuarta vez junto a los manantiales, sacó su balanza de oro. Puso en un plato el destino de Aquiles y en el otro el de Héctor, la agarró del medio y la levantó. Bajó el lado de Héctor. Zeus sintió pena, y respetó lo que marcaba.",
+        "porque": "Los griegos imaginaron un rey de los dioses poderosísimo y le hicieron hacer algo difícil: aunque le duele, respeta lo que marca la balanza. Hoy a la justicia todavía la dibujamos con una balanza en la mano, y acá aparece una idea linda: una regla es justa cuando se cumple aunque al que manda le duela.",
         "fuente": "encrucijada:balanza",
         "estado": "publicado"
       },
       {
         "id": "reliquia_rayo",
         "titulo": "Un regalo de agradecimiento",
-        "texto": "Antes de Zeus, el rayo existía, pero estaba escondido adentro de la tierra. Los que sabían sacarlo eran tres hermanos Cíclopes, y sus nombres ya cuentan qué hacían: Brontes, el trueno; Estéropes, el relámpago; Arges, el resplandor. Nadie los escuchaba. Estaban encerrados en el lugar más profundo que hay, y mientras Cronos reinó no salieron.\n\nLa guerra contra los titanes llevaba diez años empatada. Gea, la Tierra, le dio a Zeus un consejo: buscá aliados entre los que están encerrados. Zeus bajó y los soltó.\n\nEllos se acordaron del favor. Le dieron el trueno, el relámpago y el rayo, las tres cosas juntas. Con eso terminó la guerra. El arma más poderosa del mundo no la conquistó ni la robó: se la regalaron por haber sido justo con quienes todos habían olvidado.",
-        "porque": "Un griego que veía una tormenta sabía qué estaba mirando: primero Estéropes, después Brontes. Ponerles nombre a las partes de un rayo era una forma de observarlo con cuidado. Y Hesíodo agrega una idea política: Zeus llega a rey porque suma a los que Cronos había dejado afuera. Gobernar, para él, empieza por saber agradecer y saber incluir.",
+        "texto": "Antes de Zeus, el rayo existía, pero estaba escondido adentro de la tierra. Los que sabían fabricarlo eran tres hermanos Cíclopes, y sus nombres ya cuentan qué hacían: Brontes, el trueno; Estéropes, el relámpago; Arges, el brillante. Estaban encerrados en el Tártaro, muy hondo bajo la tierra, y mientras Cronos reinó no salieron.\n\nLa guerra contra los titanes llevaba diez años empatada. Gea, la Tierra, le dio a Zeus un consejo: buscá aliados entre los que están encerrados. Zeus bajó y los soltó.\n\nEllos se acordaron del favor. Le dieron el trueno, el relámpago y el rayo, las tres cosas juntas. Con esa ayuda Zeus y los suyos ganaron la guerra. El rayo no lo conquistó ni lo robó: se lo regalaron en agradecimiento, por haber liberado a quienes seguían encerrados.",
+        "porque": "Los griegos les pusieron nombre a las partes de una tormenta, como quien la mira con mucha atención. Y Hesíodo cuenta algo lindo: Zeus prometió un lugar a los que no habían tenido ninguno cuando reinaba Cronos. Para ser rey también hay que saber incluir y agradecer.",
         "fuente": "reliquia:rayo",
         "estado": "publicado"
       }
@@ -1706,8 +1706,8 @@
       {
         "id": "cien_ojos",
         "titulo": "El Guardián de los Cien Ojos",
-        "texto": "Hera tenía un guardián de total confianza, con cien ojos, que nunca dormía del todo porque siempre quedaban ojos despiertos. Vigilaba lo que ella más valoraba. Pero alguien lo venció con una melodía tan envolvente que logró dormir los cien ojos a la vez. Cuando Hera lo perdió, tomó sus ojos y los puso en la cola de su ave favorita, el pavo real, para que su guardián nunca se olvidara.",
-        "porque": "Ni el sistema de vigilancia más completo es infalible frente al enfoque correcto. Y honrar a quien cumplió su función, aunque haya fallado al final, es tan importante como el sistema mismo.",
+        "texto": "Hera tenía un guardián de total confianza, Argos, con cien ojos. Nunca dormía del todo, porque siempre quedaban ojos despiertos, y Hera le encargó cuidar a una ternera blanca que no quería perder de vista. Pero llegó Hermes disfrazado de pastor, tocó su flauta y le contó una historia, hasta que los cien ojos se cerraron a la vez. Así lo venció, y Hera se quedó sin su guardián. Para recordarlo, puso sus cien ojos en la cola de su ave favorita, el pavo real.",
+        "porque": "Hasta el guardián más atento puede quedarse dormido si le encuentran la vuelta. Y Hera enseña algo lindo: a quien cuidó lo tuyo se lo recuerda con cariño, aunque la última vez no haya podido.",
         "fuente": "ordena:argos",
         "estado": "publicado"
       },
@@ -1829,7 +1829,7 @@
         "id": "reliquia_tridente",
         "titulo": "La marca en la roca",
         "texto": "El tridente no salió del agua. Lo hicieron los Cíclopes, gigantes de un solo ojo, cuando Zeus los sacó del pozo donde estaban encerrados. Agradecidos, les regalaron a los tres hermanos lo mejor que sabían hacer: a Zeus el rayo, a Hades el casco, a Poseidón el tridente.\n\nCon él abría la tierra, hacía brotar manantiales y calmaba tormentas. Cuando compitió con Atenea por una ciudad, lo clavó en lo alto de la Acrópolis, y de la piedra salió agua de mar.\n\nPerdió el concurso, pero la marca quedó, dentro de un edificio sagrado llamado Erecteón. Siglos después, un viajero llamado Pausanias lo fue a ver y anotó dos cosas en su libro. Que en la roca estaba el dibujo de un tridente. Y que adentro había un pozo de agua salada donde, cuando soplaba el viento del sur, se escuchaban olas.",
-        "porque": "Los atenienses eligieron a Atenea, y sin embargo la marca de Poseidón siguió a la vista, dentro de un edificio sagrado. Vivían del mar y sabían que no convenía olvidarse del que perdió. Además, el tridente se parece a una herramienta real, el arpón de los pescadores.",
+        "porque": "Los atenienses eligieron a Atenea, y sin embargo la marca de Poseidón siguió a la vista, dentro de un edificio sagrado, como para que nadie se olvidara del que perdió. Además, el tridente se parece a una herramienta real, la horquilla de los pescadores.",
         "fuente": "reliquia:tridente",
         "estado": "publicado"
       }
@@ -1909,7 +1909,7 @@
       {
         "id": "acuerdo_estaciones",
         "titulo": "El acuerdo de las estaciones",
-        "texto": "En el reino de abajo no crecían flores, y Hades gobernaba solo. Cuando Perséfone llegó a su mundo, todo cambió: él quiso que se quedara como reina. Pero arriba Deméter la extrañaba tanto que la tierra entera dejó de florecer, y ningún dios sabía cómo arreglarlo. Entonces Zeus propuso un acuerdo. Como Perséfone había probado unos granos de granada del reino subterráneo, una parte de ella ya pertenecía a ese mundo: pasaría la mitad del año abajo, como reina, y la otra mitad arriba, con su madre. Hades, que cumple las reglas al pie de la letra, respeta el acuerdo cada año sin fallar. Por eso las estaciones vuelven siempre puntuales.",
+        "texto": "En el reino de abajo, Hades gobernaba sin una reina. Cuando Perséfone llegó a su mundo, todo cambió: él quiso que se quedara como reina. Pero arriba Deméter la extrañaba tanto que la tierra entera dejó de florecer, y ningún dios sabía cómo arreglarlo. Entonces Zeus propuso un acuerdo. Como Perséfone había probado unos granos de granada del reino subterráneo, una parte de ella ya pertenecía a ese mundo: pasaría la mitad del año abajo, como reina, y la otra mitad arriba, con su madre. Hades, que cumple las reglas al pie de la letra, respeta el acuerdo cada año sin fallar. Por eso las estaciones vuelven siempre puntuales.",
         "porque": "Los griegos necesitaban confiar en que el invierno siempre termina, y lo explicaron con un pacto: si las estaciones vuelven puntuales cada año, es porque alguien serio lo cumple sin fallar. Este mito también guarda otra idea: cuando dos mundos quieren lo mismo, la salida no es que uno gane, sino un acuerdo donde cada uno cede una parte.",
         "fuente": "vinculo:persefone",
         "estado": "publicado"
@@ -1941,7 +1941,7 @@
       {
         "id": "encrucijada_silla",
         "titulo": "La silla del olvido",
-        "texto": "Teseo y su amigo Pirítoo hicieron una vez la peor promesa de sus vidas: ayudarse a conseguir por esposa a una hija de Zeus. Pirítoo eligió a Perséfone, que ya estaba casada, y con Hades. Los dos bajaron al mundo subterráneo a llevársela.\n\nHades los recibió en su palacio. No gritó ni llamó a Cerbero. Escuchó todo con educación y les señaló dos asientos de piedra: que se sentaran, que ya les traían algo.\n\nSe sentaron. Era la silla del olvido. Quisieron levantarse y no pudieron: se habían quedado pegados al asiento. Así pasaron muchísimo tiempo, hasta que Hércules bajó por otro motivo y vio a su amigo. Tiró con todas sus fuerzas y logró soltar a Teseo. Cuando quiso soltar a Pirítoo, la tierra tembló, y entendió que ahí no debía insistir.",
+        "texto": "Teseo y su amigo Pirítoo hicieron una vez la peor promesa de sus vidas: ayudarse a conseguir por esposa a una hija de Zeus. Pirítoo eligió a Perséfone, que ya estaba casada, y con Hades. Los dos bajaron al mundo subterráneo a llevársela.\n\nHades los recibió en su palacio. No gritó ni llamó a Cerbero. Los trató como a invitados y les señaló dos asientos de piedra: que se sentaran, que ya les traían algo.\n\nSe sentaron. Era la silla del olvido. Quisieron levantarse y no pudieron: se habían quedado pegados al asiento. Así pasaron muchísimo tiempo, hasta que Hércules bajó por otro motivo y vio a su amigo. Tiró con todas sus fuerzas y logró soltar a Teseo. Cuando quiso soltar a Pirítoo, la tierra tembló, y entendió que ahí no debía insistir.",
         "porque": "Los griegos cuidaban mucho una regla: al que llega a tu casa se lo recibe bien, y el que llega respeta la casa. Hades cumple su parte, son los visitantes los que la rompen. Por eso no necesita pelear: su castigo tiene la forma de un gesto amable. El mito también frena a Teseo, el gran héroe, y le recuerda que ser valiente no te da permiso para todo.",
         "fuente": "encrucijada:intrusos",
         "estado": "publicado"
@@ -1949,8 +1949,8 @@
       {
         "id": "reliquia_casco",
         "titulo": "El casco que usaron otros",
-        "texto": "Los Cíclopes le dieron a Zeus un arma que se ve desde todos lados. A Hades le dieron lo contrario: un casco que hace que no te vea nadie. Quien se lo pone queda envuelto en una oscuridad como la de la noche.\n\nEn las historias que quedaron, los que lo usan son otros, y ahí está lo interesante. Hermes lo llevó puesto en la batalla contra los gigantes. Atenea se lo puso para subirse a un carro en Troya, y así ni Ares, el dios de la guerra, supo de dónde venía el golpe. Perseo lo usó para escapar cuando las hermanas de Medusa salieron a perseguirlo.\n\nTodos volvieron contando sus hazañas. El casco aparece ahí apenas como un detalle, y casi nadie recuerda de quién era.",
-        "porque": "Los griegos escuchaban en el nombre de Hades la palabra «invisible», así que el casco es casi su nombre convertido en objeto. Y le queda bien: es el hermano que no se ve, el que no está en las fiestas del Olimpo ni en los grandes desfiles. El mito muestra que se puede ser importantísimo para una historia sin aparecer en la foto.",
+        "texto": "Los Cíclopes le dieron a Zeus un arma que se ve desde todos lados. A Hades le dieron lo contrario: un casco que hace que no te vea nadie. Quien se lo pone queda envuelto en una oscuridad como la de la noche.\n\nEn las historias que quedaron, los que lo usan son otros, y ahí está lo interesante. Hermes lo llevó puesto en la batalla contra los gigantes. Atenea se lo puso para subirse a un carro en Troya, y así ni Ares, el dios de la guerra, supo de dónde venía el golpe. Perseo lo usó para escapar cuando las hermanas de Medusa salieron a perseguirlo.\n\nCada uno vivió su aventura con él. El casco aparece ahí apenas como un detalle, y su dueño sigue abajo, sin que nadie lo vea.",
+        "porque": "Los griegos escuchaban en el nombre de Hades la palabra «invisible», así que el casco es casi su nombre convertido en objeto. Y le queda bien: es el hermano al que le tocó el reino oscuro de abajo. El mito muestra que se puede ser importantísimo para una historia casi sin aparecer en ella.",
         "fuente": "reliquia:casco",
         "estado": "publicado"
       }
@@ -2287,7 +2287,7 @@
       {
         "id": "base",
         "titulo": "El dios del sol y la música",
-        "texto": "Apolo es el dios griego del sol, la música y la poesía. Con su lira tocaba la música más hermosa que se había escuchado, capaz de calmar a cualquiera. En su templo de Delfos, la gente viajaba desde lugares lejanos para hacerle preguntas sobre el futuro a través de su oráculo. Es hermano mellizo de Artemisa: con el tiempo, a él lo unieron con el sol y a ella con la luna.",
+        "texto": "Apolo es el dios griego del sol, la música y la poesía. Cuando tocaba la lira, su música calmaba hasta el corazón de los dioses. En su templo de Delfos, la gente viajaba desde lugares lejanos para hacerle preguntas sobre el futuro a través de su oráculo. Es hermano mellizo de Artemisa: con el tiempo, a él lo unieron con el sol y a ella con la luna.",
         "porque": "Apolo junta en un solo dios dos cosas que los griegos valoraban muchísimo: el arte y el conocimiento. Para ellos, la belleza y la sabiduría iban de la mano.",
         "fuente": "descubrimiento",
         "estado": "publicado"
@@ -2386,7 +2386,7 @@
         "id": "base",
         "titulo": "La diosa de la caza y la luna",
         "texto": "Artemisa es la diosa griega de la caza y de la luna, y hermana melliza de Apolo: con el tiempo, a él lo unieron con el sol y a ella con la luna. Lleva siempre su arco, con el que nunca falla un tiro, y protege a los animales salvajes del bosque. A diferencia de otras diosas, eligió vivir libre e independiente, sin atarse a nadie.",
-        "porque": "Los griegos la admiraban como un espejo distinto de la feminidad de su época: una diosa fuerte, independiente y dueña de sus propias decisiones.",
+        "porque": "Con Artemisa, los griegos imaginaron a una diosa fuerte y libre, que elige cómo quiere vivir: en los montes, con su arco y sus compañeras, sin casarse con nadie.",
         "fuente": "descubrimiento",
         "estado": "publicado"
       },
@@ -2401,7 +2401,7 @@
       {
         "id": "espejo_skadi",
         "titulo": "El espejo de la caza",
-        "texto": "En las montañas heladas del norte caza Skadi, diosa de la nieve y los esquís, tan independiente como Artemisa en sus bosques. Las dos llevan arco, andan solas y eligen la naturaleza antes que la corte de los dioses. Dos cazadoras libres, cada una en su paisaje.",
+        "texto": "En las montañas heladas del norte caza Skadi, diosa de la nieve y los esquís, tan independiente como Artemisa en sus bosques. Las dos llevan arco y se sienten en casa en plena naturaleza, lejos de todo. Dos cazadoras libres, cada una en su paisaje.",
         "porque": "Comparar a Artemisa con Skadi muestra que la idea de la mujer libre y cazadora existía en los dos mundos. La montaña y el bosque pedían una diosa que no dependiera de nadie.",
         "fuente": "espejo:skadi",
         "estado": "publicado"
@@ -2490,16 +2490,16 @@
       {
         "id": "aloadas",
         "titulo": "Atrapado en la Vasija de Bronce",
-        "texto": "Dos gigantes hermanos, crecidos y decididos a desafiar a los dioses, lograron vencer a Ares y encerrarlo dentro de una vasija de bronce. Ahí quedó atrapado más de un año, hasta que su madrastra reveló dónde estaba y Hermes fue a rescatarlo en secreto.",
-        "porque": "Ni el dios de la guerra se salva solo con fuerza. Cuando falta estrategia y aliados, hasta el más poderoso puede quedar atrapado — y necesitó que otro lo liberara con astucia, no con más fuerza.",
+        "texto": "Dos gigantes hermanos, crecidos y decididos a desafiar a los dioses, lograron vencer a Ares y encerrarlo dentro de una vasija de bronce. Ahí quedó atrapado más de un año, hasta que la madrastra de los gigantes avisó dónde estaba y Hermes fue a rescatarlo en secreto.",
+        "porque": "Ni el dios de la guerra se salva solo con fuerza. Encerrado en la vasija, Ares no pudo salir por su cuenta: hizo falta que alguien avisara dónde estaba y que Hermes lo sacara en secreto. Hasta el más poderoso a veces necesita ayuda.",
         "fuente": "ordena:aloadas",
         "estado": "publicado"
       },
       {
         "id": "espejo_tyr",
         "titulo": "El espejo de la guerra",
-        "texto": "En el norte, la guerra tenía a Tyr: no la furia ciega, sino un coraje tan grande que sacrifica su propia mano por cumplir una palabra dada. Ares es puro ímpetu de batalla; Tyr piensa en el honor. Dos dioses de la guerra que la entienden de maneras opuestas.",
-        "porque": "Comparar a Ares con Tyr muestra que ni siquiera la guerra se contaba igual en todos lados. Los nórdicos la contaron con la idea de la palabra cumplida; los griegos, la fuerza cruda. La diferencia enseña qué valoraba cada pueblo.",
+        "texto": "En el norte, la guerra tenía a Tyr: no la furia ciega, sino un coraje tan grande que pone su propia mano como prenda en la boca del lobo, y la pierde. Ares es puro ímpetu de batalla; Tyr se la juega por los demás. Dos dioses de la guerra muy distintos.",
+        "porque": "Comparar a Ares con Tyr muestra que la guerra no se contaba igual en todos lados. Los nórdicos la unieron a un dios que paga lo que dejó en prenda; los griegos, a una fuerza que no se frena. La diferencia enseña qué quería contar cada pueblo.",
         "fuente": "espejo:tyr",
         "estado": "publicado"
       }
@@ -2595,7 +2595,7 @@
       {
         "id": "espejo_hathor",
         "titulo": "La del amor en Egipto",
-        "texto": "Al contar un relato egipcio, la investigadora Margaret Murray presenta a Hathor como la diosa del amor, «a la que los griegos llaman Afrodita». Afrodita despierta el amor con solo proponérselo y hace más bello todo lo que la rodea. A Hathor se la celebraba con alegría y con una cerveza especial.",
+        "texto": "Al contar un relato egipcio, la investigadora Margaret Murray presenta a Hathor como la diosa del amor, «a la que los griegos llaman Afrodita». Afrodita despierta el amor con solo proponérselo, y cuando pisó la orilla hasta la hierba creció bajo sus pies. A Hathor se la celebraba con alegría y con una cerveza especial.",
         "porque": "El amor, la belleza y la fiesta van juntos en los dos pueblos: son cosas que hacen que la gente quiera reunirse.",
         "fuente": "espejo:hathor",
         "estado": "publicado"
@@ -2668,7 +2668,7 @@
       {
         "id": "base",
         "titulo": "El herrero de los dioses",
-        "texto": "Hefesto es el herrero de los dioses griegos: en su fragua, escondida bajo los volcanes, inventa cosas que nadie más había imaginado. Forjó el rayo de Zeus, armaduras que ningún arma podía atravesar, y hasta figuras de bronce capaces de moverse solas. Trabaja incansablemente mientras los demás dioses discuten o festejan, y ningún encargo le resulta demasiado difícil.",
+        "texto": "Hefesto es el herrero de los dioses griegos. En su fragua, escondida bajo los volcanes, los martillos no descansan: junto a los Cíclopes forjó rayos para Zeus y armas para dioses y héroes. Hasta se hizo ayudantes de oro que se movían y hablaban como muchachas de verdad. Camina rengueando, pero con las manos hace maravillas.",
         "porque": "Los griegos creían que los volcanes humeaban porque Hefesto estaba trabajando ahí abajo. Es el dios que representa el ingenio manual: la idea de que crear con las manos es también una forma de poder.",
         "fuente": "descubrimiento",
         "estado": "publicado"
@@ -2676,8 +2676,8 @@
       {
         "id": "escudo_mundo",
         "titulo": "El escudo que cuenta el mundo",
-        "texto": "Cuando Aquiles necesitó una armadura nueva, su madre le pidió a Hefesto el mejor escudo jamás forjado. Hefesto grabó en él el mundo entero: una ciudad en guerra y otra en paz, campesinos cosechando trigo, jóvenes bailando, jueces resolviendo una disputa, y el cielo con sus estrellas, junto a la tierra y el mar. En un escudo que iba a la guerra más famosa de la mitología, el herrero de los dioses mostró también todo lo que vale la pena defender.",
-        "porque": "Hefesto, que construye en vez de destruir, entendía algo que muchos guerreros olvidaban: un escudo no es solo defensa, puede ser un recordatorio. Grabar la paz en un objeto de guerra es una forma silenciosa de decir que el conflicto es pasajero, y que lo que de verdad importa —cosechar, bailar, vivir en comunidad— es lo que cualquier batalla debería proteger.",
+        "texto": "Cuando Aquiles necesitó una armadura nueva, su madre le pidió a Hefesto un escudo como ninguno. Hefesto grabó en él el mundo entero: una ciudad en guerra y otra en paz, campesinos cosechando trigo, jóvenes bailando, jueces resolviendo una disputa, y el cielo con sus estrellas, junto a la tierra y el mar. En un escudo que iba a la guerra de Troya, el herrero de los dioses mostró también todo lo que vale la pena defender.",
+        "porque": "El escudo muestra que defenderse tiene sentido cuando hay algo para cuidar: cosechar, bailar, vivir juntos. Grabar la paz en un objeto de guerra es como decir sin palabras que la pelea pasa, y que todo eso es lo que vale la pena proteger.",
         "fuente": "vinculo:aquiles",
         "estado": "publicado"
       },
@@ -2685,7 +2685,7 @@
         "id": "talos",
         "titulo": "Talos, el Gigante de Bronce",
         "texto": "Según una versión, Hefesto forjó un guardián gigante hecho enteramente de bronce para proteger la isla de Creta. Talos recorría la costa tres veces al día, alejando barcos no deseados con enormes piedras. Todo su cuerpo era prácticamente indestructible, salvo un único punto: una vena apenas protegida en el tobillo.",
-        "porque": "Toda gran creación, por poderosa que parezca, tiene un punto de mantenimiento o vulnerabilidad. Conocer ese punto — y protegerlo — es parte del trabajo de quien construye.",
+        "porque": "Hasta el guardián más fuerte puede tener un punto flojo. A Talos lo hicieron de bronce, pero en el tobillo llevaba una vena cubierta apenas por una piel finita, y por ahí se lo pudo vencer. Nadie es invencible del todo.",
         "fuente": "ordena:talos",
         "estado": "publicado"
       }
@@ -2757,7 +2757,7 @@
       {
         "id": "base",
         "titulo": "El mensajero de los dioses",
-        "texto": "Hermes es el mensajero de los dioses griegos: con sus sandalias aladas, es el más rápido de todo el Olimpo. Cuenta la leyenda que de bebé, recién nacido, se escapó de su cuna y escondió el ganado de su hermano Apolo como travesura. Ese mismo día había inventado la lira con el caparazón de una tortuga, y cuando lo descubrieron se la regaló a Apolo para hacer las paces: así lo perdonaron por su ingenio.",
+        "texto": "Hermes es el mensajero de los dioses griegos: con sus sandalias aladas, va y viene rapidísimo. Cuenta la leyenda que de bebé, recién nacido, se escapó de su cuna y escondió el ganado de su hermano Apolo como travesura. Ese mismo día había inventado la lira con el caparazón de una tortuga, y cuando lo descubrieron se la regaló a Apolo para hacer las paces: así lo perdonaron por su ingenio.",
         "porque": "Hermes representa la rapidez de mente y de pies a la vez. Los griegos lo imaginaban como el dios que conecta todos los mundos: el de los dioses, el de los humanos y hasta el de los viajeros en el camino.",
         "fuente": "descubrimiento",
         "estado": "publicado"
@@ -2860,8 +2860,8 @@
       {
         "id": "base",
         "titulo": "El dios del teatro y las fiestas",
-        "texto": "Dioniso es el dios griego del teatro y de las fiestas compartidas. En su honor, los griegos organizaban grandes festivales donde se representaban obras de teatro frente a todo el pueblo: así nació el teatro tal como lo conocemos hoy. Le gusta reunir a la gente para celebrar juntos, contar historias actuadas y disfrutar de la compañía de otros.",
-        "porque": "El teatro griego nació justamente en los festivales dedicados a Dioniso. Él representa la alegría de contar historias en comunidad, algo que los griegos valoraban tanto como cualquier otra forma de arte.",
+        "texto": "Dioniso es el dios griego del teatro y de las fiestas compartidas. En su honor, los griegos organizaban grandes festivales donde se representaban obras de teatro frente a todo el pueblo: de esas fiestas nació el teatro. Le gusta reunir a la gente para celebrar juntos, contar historias actuadas y disfrutar de la compañía de otros.",
+        "porque": "El teatro griego nació justamente en los festivales dedicados a Dioniso. Él representa la alegría de contar historias en comunidad, algo que los griegos valoraban muchísimo.",
         "fuente": "descubrimiento",
         "estado": "publicado"
       },
@@ -2869,7 +2869,7 @@
         "id": "don_midas",
         "titulo": "El Don de Midas",
         "texto": "Dioniso quiso recompensar a un rey bondadoso llamado Midas por haber cuidado a su maestro Sileno. Midas pidió que todo lo que tocara se convirtiera en oro. Al principio fue maravilloso, hasta que hasta su comida y su agua se volvieron metal. Dioniso, compasivo, le explicó cómo deshacer el don bañándose en un río.",
-        "porque": "Un regalo que parece perfecto puede convertirse en un problema si no se piensan todas sus consecuencias. Y un buen diseño también incluye la manera de deshacerlo.",
+        "porque": "Un regalo que parece perfecto puede volverse un problema si uno no piensa en todo lo que trae. Por suerte, a veces hay un camino para volver atrás, como el río donde Midas se lavó el don.",
         "fuente": "ordena:midas",
         "estado": "publicado"
       },
@@ -3029,7 +3029,7 @@
         "id": "base",
         "titulo": "La mensajera del arcoíris",
         "texto": "Iris es la mensajera de los dioses griegos, y su camino para viajar entre el cielo y la tierra es el arcoíris. Lleva noticias de un lado a otro tan rápido como aparece un arcoíris después de la lluvia. Se la puede comparar con Heimdall, de la mitología nórdica: dos culturas distintas que imaginaron algo parecido con el arcoíris.",
-        "porque": "El arcoíris era, para los griegos, el camino que usaba Iris para moverse entre los mundos. Comparar su historia con la de Heimdall muestra cómo culturas distintas pueden explicar el mismo fenómeno natural con historias diferentes.",
+        "porque": "Para los griegos, el arcoíris era Iris, que llevaba mensajes entre el cielo y la tierra. Los nórdicos, al mirar ese mismo arco de colores, vieron el puente que cuida Heimdall. Dos pueblos miraron el mismo cielo y contaron historias distintas.",
         "fuente": "descubrimiento",
         "estado": "publicado"
       },
