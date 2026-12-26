@@ -3187,7 +3187,7 @@
         "id": "base",
         "titulo": "La diosa que conduce la luna",
         "texto": "Selene es la diosa griega que conduce el carro plateado de la luna a través del cielo nocturno. Mientras Helios cruza el cielo de día, ella hace su propio recorrido de noche, iluminando el mundo con una luz mucho más suave. Es la hermana de Helios: uno ilumina el día, la otra la noche.",
-        "porque": "El recorrido de la luna cada noche, cambiando de forma poco a poco, se explicaba con la historia de Selene cruzando el cielo en su carro.",
+        "porque": "La luna cruza el cielo cada noche, y los griegos lo contaban como un viaje: el de Selene en su carro.",
         "fuente": "descubrimiento",
         "estado": "publicado"
       },
@@ -3266,8 +3266,8 @@
       {
         "id": "base",
         "titulo": "El dios de los pastores y los bosques",
-        "texto": "Pan es el dios griego de los pastores y de los bosques, mitad hombre y mitad cabra. Le encanta la música y fue él quien inventó la flauta hecha con cañas del río, un instrumento que todavía lleva su nombre en algunas culturas. Vive entre montañas y arboledas, y cuando algo lo sorprende, su grito es tan fuerte que asusta a cualquiera.",
-        "porque": "Cuando Pan gritaba de repente en el bosque, sorprendía tanto a viajeros y animales que de ahí surgió la palabra «pánico», el miedo repentino que aparece de la nada.",
+        "texto": "Pan es el dios griego de los pastores y de los bosques, mitad hombre y mitad cabra. Le encanta la música y fue él quien inventó la flauta hecha con cañas del río, un instrumento que todavía lleva su nombre en algunas culturas. Vive entre montañas y arboledas, y tiene una voz tan tremenda que asusta a cualquiera.",
+        "porque": "Cuando los viajeros oían un ruido raro en un lugar solitario, se lo atribuían a Pan. Por eso al miedo repentino, que aparece de la nada, lo llamamos «pánico».",
         "fuente": "descubrimiento",
         "estado": "publicado"
       },
@@ -3346,8 +3346,8 @@
       {
         "id": "base",
         "titulo": "El titán que regaló el fuego",
-        "texto": "Prometeo es un titán conocido por su ingenio y, sobre todo, por un regalo enorme: le llevó el fuego a los humanos, que hasta entonces vivían a oscuras y con frío. Lo robó del Olimpo escondido dentro de una caña hueca y se lo entregó a las personas sin pedir nada a cambio. Zeus se enojó muchísimo por esa decisión y lo castigó con dureza, hasta que mucho tiempo después Hércules lo liberó.",
-        "porque": "Prometeo representa a quien se sacrifica para que otros progresen. Con el fuego llegaron la cocina, la luz para las noches y las herramientas: un regalo que cambió la vida de la humanidad entera.",
+        "texto": "Prometeo es un titán conocido por su ingenio y, sobre todo, por un regalo enorme: le llevó el fuego a los humanos, que hasta entonces vivían a oscuras y con frío. Lo robó del Olimpo escondido dentro de una caña hueca y se lo entregó a las personas. Zeus se enojó muchísimo por esa decisión y lo castigó con dureza, hasta que mucho tiempo después Hércules lo liberó.",
+        "porque": "Prometeo representa a quien se sacrifica para que otros progresen. Con el fuego los humanos aprendieron muchos oficios: un regalo que les cambió la vida.",
         "fuente": "descubrimiento",
         "estado": "publicado"
       },
@@ -3370,7 +3370,7 @@
       {
         "id": "mapa_prometeo",
         "titulo": "El castigo en el borde del mundo",
-        "texto": "Prometeo hizo algo enorme: le regaló el fuego a los seres humanos, para que pudieran cocinar, calentarse y fabricar cosas. Pero lo hizo sin permiso de los dioses, y por eso lo castigaron. Lo encadenaron en las montañas del Cáucaso, tan lejos hacia el este que para los griegos era casi el fin del mundo. Ahí quedó, hasta que un día Hércules, que andaba de viaje hacia el oeste lejano, pasó por ahí y lo liberó. El fuego, ese regalo, se quedó para siempre con nosotros.",
+        "texto": "Prometeo hizo algo enorme: le regaló el fuego a los seres humanos, para que pudieran tener luz y calor y aprender a fabricar cosas. Pero lo hizo sin permiso de los dioses, y por eso lo castigaron. Lo encadenaron en las montañas del Cáucaso, tan lejos hacia el este que para los griegos era casi el fin del mundo. Ahí quedó, hasta que un día Hércules, que andaba de viaje hacia el oeste lejano, pasó por ahí y lo liberó. El fuego, ese regalo, se quedó para siempre con nosotros.",
         "porque": "Para ubicar el castigo más terrible, los griegos eligieron el lugar más lejano que conocían: el Cáucaso, en el borde este de su mundo. Poner a Prometeo ahí era decir que estaba lo más lejos posible de casa. La geografía servía para medir hasta el tamaño de un castigo.",
         "fuente": "mapa:prometeo",
         "estado": "publicado"
@@ -3442,7 +3442,7 @@
       {
         "id": "base",
         "titulo": "El guerrero casi invencible",
-        "texto": "Aquiles fue el guerrero más veloz y fuerte que peleó en la guerra de Troya. De bebé, su madre lo sumergió en unas aguas mágicas que volvían invulnerable cualquier parte del cuerpo que tocaran. Pero lo sostuvo del talón para no soltarlo, y ese fue el único lugar que quedó sin protección. Por eso, hoy en día, cuando hablamos del punto débil de alguien, decimos que es «su talón de Aquiles».",
+        "texto": "Aquiles, el de los pies veloces, fue el más valiente de los griegos que pelearon en la guerra de Troya. De bebé, su madre lo sumergió en unas aguas mágicas que volvían invulnerable cualquier parte del cuerpo que tocaran. Pero lo sostuvo del talón para no soltarlo, y ese fue el único lugar que quedó sin protección. Por eso, hoy en día, cuando hablamos del punto débil de alguien, decimos que es «su talón de Aquiles».",
         "porque": "El mito enseña que hasta el más fuerte tiene un punto débil. Esa idea quedó tan marcada que la usamos todavía hoy como una expresión de la vida diaria.",
         "fuente": "descubrimiento",
         "estado": "publicado"
@@ -3483,7 +3483,7 @@
         "id": "encrucijada_destinos",
         "titulo": "Los dos futuros de Aquiles",
         "texto": "La mamá de Aquiles, la diosa Tetis, sabía el futuro de su hijo y se lo había contado. Tenía dos. Si se quedaba en Troya, no iba a volver, pero su nombre no se iba a olvidar nunca. Si volvía a su casa, nadie iba a cantar sobre él, pero iba a vivir muchos años.\n\nCuando se peleó con Agamenón, los griegos le mandaron a Ulises con la promesa de una montaña de regalos para que regresara a la batalla. Aquiles los sorprendió a todos. Dijo que los bueyes y los caballos se pueden conseguir de nuevo, pero que una vida, cuando se va, no se consigue en ningún lado. Dijo que pensaba irse a la mañana siguiente.\n\nNo se fue. Más tarde perdió a su mejor amigo, y lo que más le dolió fue no haber estado ahí para ayudarlo. Se quedó por él.",
-        "porque": "La Ilíada es un poema de guerra, y su guerrero más grande se anima a decir que ninguna gloria vale lo que vale una vida. Homero podría haberlo sacado, y lo dejó. Muchos siglos después lo seguimos leyendo, así que el segundo futuro se cumplió: su nombre no se olvidó. Lo que el poema no contesta es si valió la pena. Eso te lo deja a vos.",
+        "porque": "La Ilíada es un poema de guerra, y su guerrero más grande se anima a decir que ninguna riqueza vale lo que vale una vida. Muchos siglos después lo seguimos leyendo, así que el primer futuro se cumplió: su nombre no se olvidó. Lo que el poema no contesta es si valió la pena. Eso te lo deja a vos.",
         "fuente": "encrucijada:dos_destinos",
         "estado": "publicado"
       }
@@ -3555,7 +3555,7 @@
       {
         "id": "base",
         "titulo": "El defensor de Troya",
-        "texto": "Héctor fue el gran defensor de la ciudad de Troya durante la guerra más famosa de la mitología griega. A diferencia de otros guerreros, no peleaba solo por la gloria: sobre todo, por proteger a su familia y a su gente. Era considerado el corazón de la defensa troyana, y hasta sus enemigos respetaban su valentía.",
+        "texto": "Héctor fue el gran defensor de la ciudad de Troya en la guerra contra los griegos. Quería ganar gloria, y también peleaba para proteger a su familia y a su gente. Era el corazón de la defensa troyana, y hasta sus enemigos respetaban su valentía.",
         "porque": "Héctor representa el héroe del deber: alguien que pone primero cuidar lo que le importa. Es el rival y el espejo de Aquiles: dos formas distintas de entender el coraje.",
         "fuente": "descubrimiento",
         "estado": "publicado"
@@ -3564,7 +3564,7 @@
         "id": "despedida",
         "titulo": "La Despedida en las Puertas Esceas",
         "texto": "En medio de la guerra, Héctor se despidió de su esposa Andrómaca y de su bebé Astianacte en las puertas de la ciudad. El niño lloró, asustado por el penacho de crin del casco de su padre. Héctor se rió, se sacó el casco, alzó a su hijo en brazos y pidió que algún día fuera aún más valiente que él.",
-        "porque": "El guerrero más grande de Troya no peleaba solo por gloria: peleaba sobre todo por la gente que dejaba atrás. El coraje y el amor por la familia no son opuestos, van juntos.",
+        "porque": "El gran defensor de Troya quería ganar gloria, pero también pensaba con mucha pena en la gente que dejaba atrás. El coraje y el amor por la familia no son opuestos, van juntos.",
         "fuente": "ordena:despedida",
         "estado": "publicado"
       }
@@ -3635,8 +3635,8 @@
       {
         "id": "base",
         "titulo": "El capitán de los Argonautas",
-        "texto": "Jasón fue el capitán de los Argonautas, un grupo con los mejores héroes de toda Grecia reunidos en un solo barco, el Argo. Navegaron hasta el fin del mundo conocido para conseguir el vellocino de oro, la piel dorada de un carnero mágico. Cada Argonauta aportaba un talento distinto —fuerza, música, velocidad— y juntos lograron lo que ninguno hubiera podido solo.",
-        "porque": "La historia de Jasón y los Argonautas es uno de los primeros grandes relatos de trabajo en equipo de la mitología: la idea de que cada persona suma algo distinto para lograr una meta común.",
+        "texto": "Jasón fue el capitán de los Argonautas, un grupo de jóvenes valientes, muchos de ellos héroes famosos de Grecia, reunidos en un solo barco, el Argo. Navegaron hasta el fin del mundo conocido para conseguir el vellocino de oro, la piel dorada de un carnero mágico. Cada Argonauta aportaba un talento distinto, como la fuerza, la música o la velocidad, y juntos lograron lo que ninguno hubiera podido solo.",
+        "porque": "La historia de Jasón y los Argonautas es un gran relato de trabajo en equipo: cada persona suma algo distinto para lograr una meta común.",
         "fuente": "descubrimiento",
         "estado": "publicado"
       },
@@ -3651,7 +3651,7 @@
       {
         "id": "alquimia_fuerza",
         "titulo": "El ungüento de Medea",
-        "texto": "Tiene que enfrentar toros que echan fuego. Las armas no sirven, así que acepta la ayuda de Medea: un ungüento mágico que lo protege de las llamas.",
+        "texto": "Para ganar el vellocino, Jasón tiene que enfrentar unos toros que echan fuego. Las armas no le alcanzan, así que acepta la ayuda de Medea: un ungüento mágico que lo protege de las llamas.",
         "porque": "La fuerza sola no alcanza: contra el fuego vale más el saber de Medea que las armas, y pedir ayuda también es coraje.",
         "fuente": "ordena:colquida",
         "estado": "publicado"
@@ -3667,7 +3667,7 @@
       {
         "id": "mapa_argonautas",
         "titulo": "El barco que llegó al borde del mapa",
-        "texto": "El Argo salió de Yolco y navegó hacia el este, más lejos de lo que casi nadie había ido. Pasó por la costa de Tracia, donde Fineo les dio una pista, y cruzó las rocas que custodiaban la entrada al mar Negro. Ese mar era, para los griegos, casi el fin del mundo. Del otro lado, en Cólquida, esperaba el vellocino de oro. En el viaje de ida, los Argonautas pasaron por aguas de verdad: el Bósforo que todavía cruzan los barcos, y un mar enorme que hoy sigue en cualquier mapa. Su aventura era el viaje más largo que un griego podía imaginar.",
+        "texto": "El Argo salió de Yolco y navegó hacia el este, muy lejos de casa. Pasó por la costa de Tracia, donde Fineo les dio una pista, y cruzó las rocas que custodiaban la entrada al mar Negro. Ese mar era, para los griegos, casi el fin del mundo. Del otro lado, en Cólquida, esperaba el vellocino de oro. En el viaje de ida, los Argonautas pasaron por aguas de verdad: el Bósforo que todavía cruzan los barcos, y un mar enorme que hoy sigue en cualquier mapa. Fue una aventura larguísima.",
         "porque": "El mar Negro era el límite del mundo conocido para Grecia: más allá empezaba lo que nadie había visto. Contar que los mejores héroes llegaron hasta ahí era una forma de decir hasta dónde alcanzaba su mundo, y de animarse a mirar del otro lado de la última puerta.",
         "fuente": "mapa:argonautas",
         "estado": "publicado"
@@ -3676,7 +3676,7 @@
         "id": "encrucijada_dientes",
         "titulo": "Una piedra contra un ejército",
         "texto": "El rey Eetes le puso a Jasón una prueba terrible: arar un campo con dos toros de fuego, sembrar dientes de dragón y vencer a lo que creciera. Lo que creció fueron guerreros. Primero asomaron las puntas de las lanzas, después los cascos, y al rato todo el campo brillaba como un cielo lleno de estrellas.\n\nJasón se acordó de lo que Medea le había explicado. Levantó una piedra redonda, tan grande que cuatro muchachos no la hubieran movido, y la tiró bien lejos, en el medio de todos. Después se agachó atrás del escudo y esperó.\n\nLos guerreros recién nacidos no vieron quién la había tirado, y empezaron a pelear entre ellos. El rey se quedó mudo. Un solo hombre estaba ganando una batalla con una piedra, y ni siquiera se la había tirado a nadie.",
-        "porque": "El mito compara a los guerreros con una cosecha: nacen de semillas, todos juntos y sin historia. Son muchos, pero no son un equipo, porque nadie confía en nadie. Los Argonautas eran pocos y se conocían. Los griegos, que vivían en ciudades chicas frente a imperios enormes, pensaban seguido en esa diferencia entre ser muchos y estar unidos.",
+        "porque": "El mito compara a los guerreros con una cosecha: nacen de semillas, todos juntos y sin historia. Son muchos, pero no son un equipo, porque nadie confía en nadie. Los Argonautas eran pocos y se conocían. No es lo mismo ser muchos que estar unidos.",
         "fuente": "encrucijada:ejercito_brota",
         "estado": "publicado"
       },
@@ -3778,7 +3778,7 @@
       {
         "id": "reliquia_lira",
         "titulo": "La lira que cambió de manos",
-        "texto": "La primera lira la hizo Hermes con el caparazón de una tortuga. Se la dio a Apolo para que lo perdonara. Y Apolo, que era el mejor músico de los dioses, se la regaló a un hombre: era Orfeo.\n\nCuentan que la lira tenía nueve cuerdas, una por cada musa, y que la mamá de Orfeo era una de ellas. Con esa lira caminaban los árboles, se quedaban quietos los ríos y hasta el rey del mundo subterráneo dijo que sí.\n\nCuando Orfeo ya no estuvo, la lira subió al cielo. Es una constelación que tiene una de las estrellas más brillantes de todas: Vega.",
+        "texto": "La primera lira la hizo Hermes con el caparazón de una tortuga. Se la dio a Apolo para que lo perdonara. Y Apolo, el gran músico de los dioses, se la regaló a un hombre: era Orfeo.\n\nCuentan que la lira tenía nueve cuerdas, una por cada musa, y que la mamá de Orfeo era una de ellas. Con esa lira caminaban los árboles, se quedaban quietos los ríos y hasta el rey del mundo subterráneo dijo que sí.\n\nCuando Orfeo ya no estuvo, la lira subió al cielo. Es una constelación con una estrella muy brillante: Vega.",
         "porque": "Los griegos ponían en el cielo lo que no querían olvidar. Eligieron la lira, el instrumento, y no a Orfeo: el músico se va, la música queda. Vega brilla tanto que fue una de las primeras estrellas a las que se les sacó una foto, en 1850.",
         "fuente": "reliquia:lira",
         "estado": "publicado"
@@ -3851,7 +3851,7 @@
         "id": "base",
         "titulo": "La princesa del hilo",
         "texto": "Ariadna era una princesa de Creta y quien le permitió a Teseo salir con vida del laberinto. Antes de que él entrara a enfrentar al Minotauro, ella le dio un ovillo de hilo para que lo fuera desenrollando por el camino. Sin ese hilo, Teseo jamás hubiera encontrado la salida, por más coraje que tuviera.",
-        "porque": "La salida del laberinto fue cosa de Ariadna: sin ella no existe la hazaña de Teseo. Su historia conecta directo con esa carta y muestra que detrás de cada gran hazaña suele haber alguien que ayudó a pensarlo.",
+        "porque": "Salir del laberinto fue posible gracias a Ariadna, y por eso su historia va de la mano con la de Teseo. Detrás de una gran hazaña suele haber alguien que ayudó a pensarla.",
         "fuente": "descubrimiento",
         "estado": "publicado"
       },
@@ -3866,8 +3866,8 @@
       {
         "id": "reliquia_hilo",
         "titulo": "El ovillo en la mano",
-        "texto": "En Creta estaba el laberinto del que nadie lograba salir. Ariadna, la hija del rey, se hizo una pregunta que nadie se hacía. Los demás pensaban cómo vencer al Minotauro. Ella pensó cómo se sale.\n\nFue a preguntarle a Dédalo, que lo había construido. La respuesta era tan simple que daba risa: un ovillo de hilo. Atás una punta en la puerta, caminás, y el hilo se va desenrollando solo. No te dice por dónde ir. Te dice por dónde viniste, y con eso alcanza.\n\nAriadna le puso el ovillo en la mano a Teseo. Pesaba menos que una manzana. No era un arma ni un mapa, y ningún guardia lo hubiera mirado dos veces. Con eso, el lugar más difícil del mundo se convirtió en un camino de ida y vuelta.",
-        "porque": "En inglés antiguo, a un ovillo le decían «clew». De esa palabra viene «clue», que quiere decir pista: cada vez que un detective sigue una, está agarrando el hilo de Ariadna. En español también hablamos del «hilo» de una historia: lo que une cada parte con la siguiente. Los griegos encontraron la mejor imagen para una idea: los problemas grandes se resuelven dejando marcas del camino.",
+        "texto": "En Creta estaba el laberinto del que nadie lograba salir. Ariadna, la hija del rey, quería ayudar a Teseo, y sabía que vencer al Minotauro no alcanzaba: después había que salir.\n\nFue a preguntarle a Dédalo, que lo había construido. La respuesta era tan simple que daba risa: un ovillo de hilo. Atás una punta en la puerta, caminás, y el hilo se va desenrollando solo. No te dice por dónde ir. Te dice por dónde viniste, y con eso alcanza.\n\nAriadna le puso el ovillo en la mano a Teseo. No era un arma ni un mapa, apenas un poco de hilo. Con eso, un lugar tan difícil se convirtió en un camino de ida y vuelta.",
+        "porque": "En inglés antiguo, a un ovillo le decían «clew». De esa palabra viene «clue», que quiere decir pista: cada vez que un detective sigue una, está agarrando el hilo de Ariadna. En español también hablamos del «hilo» de una historia: lo que une cada parte con la siguiente. Los griegos encontraron una imagen muy linda para una idea: los problemas grandes se pueden resolver dejando marcas del camino.",
         "fuente": "reliquia:hilo_ariadna",
         "estado": "publicado"
       }
@@ -3937,9 +3937,9 @@
     "capitulos": [
       {
         "id": "base",
-        "titulo": "La corredora más veloz de Grecia",
-        "texto": "Atalanta era la corredora más veloz y una cazadora extraordinaria. Solo aceptaba casarse con quien pudiera ganarle una carrera, y durante mucho tiempo nadie lo logró. Un pretendiente finalmente ganó dejando caer tres manzanas de oro en el camino para distraerla, ya que ella no podía resistirse a juntarlas. Según algunas versiones, Atalanta también navegó junto a los Argonautas, de igual a igual con los mejores héroes de Grecia.",
-        "porque": "Atalanta es una heroína en un mundo lleno de héroes varones: corrió, cazó y navegó al mismo nivel que cualquiera de ellos, algo poco común en los mitos griegos de la época.",
+        "titulo": "La corredora casi imbatible",
+        "texto": "Atalanta era una corredora casi imbatible y una cazadora extraordinaria. Solo aceptaba casarse con quien pudiera ganarle una carrera, y durante mucho tiempo nadie lo logró. Un pretendiente finalmente ganó dejando caer tres manzanas de oro en el camino: a ella le gustaron tanto que se detuvo a juntarlas. Según algunas versiones, Atalanta también navegó junto a los Argonautas, de igual a igual con grandes héroes de Grecia.",
+        "porque": "Atalanta es una heroína en un mundo lleno de héroes varones: corrió, cazó y, según algunos, navegó al mismo nivel que ellos.",
         "fuente": "descubrimiento",
         "estado": "publicado"
       },
@@ -4017,14 +4017,14 @@
         "id": "base",
         "titulo": "El jinete de Pegaso",
         "texto": "Belerofonte logró domar a Pegaso, el caballo alado, gracias a una brida de oro que le regaló la propia Atenea. Con Pegaso como compañero, se enfrentó a la Quimera, un monstruo que combinaba varias criaturas en una. En vez de pelear de frente, Belerofonte la atacó volando desde el aire, un lugar al que el monstruo no podía llegar.",
-        "porque": "Belerofonte enseña que a veces conviene cambiar el terreno del problema: algo imposible de resolver de frente puede volverse simple si se lo mira desde otro ángulo, incluso desde arriba.",
+        "porque": "Belerofonte muestra que a veces conviene mirar una dificultad desde otro lado: lo que de frente parece imposible puede resolverse desde arriba.",
         "fuente": "descubrimiento",
         "estado": "publicado"
       },
       {
         "id": "limite_vuelo",
         "titulo": "El Límite del Vuelo",
-        "texto": "Después de vencer a la Quimera, Belerofonte se sintió invencible y decidió volar con Pegaso hasta el Olimpo mismo, un lugar reservado solo para los dioses. Pegaso, sobresaltado, lo hizo caer de vuelta a la tierra y siguió solo su camino hacia el cielo, donde Zeus lo recibió como su caballo sagrado. Belerofonte nunca volvió a volar.",
+        "texto": "Después de vencer a la Quimera, Belerofonte se sintió invencible y decidió volar con Pegaso hasta el Olimpo mismo, un lugar reservado solo para los dioses. Pegaso, sobresaltado, lo hizo caer de vuelta a la tierra y siguió solo su camino hacia el cielo, donde Zeus lo recibió en sus establos. Belerofonte nunca volvió a volar.",
         "porque": "Hay límites que ni el héroe más grande puede cruzar. Confundir un logro con un derecho es uno de los errores más antiguos de la mitología.",
         "fuente": "ordena:limite_vuelo",
         "estado": "publicado"
@@ -4032,7 +4032,7 @@
       {
         "id": "mapa_belerofonte",
         "titulo": "La montaña que echa fuego",
-        "texto": "Belerofonte domó a Pegaso junto a una fuente de Corinto que todavía existe. Después lo mandaron con una carta cerrada hasta Tirinto, y de ahí lo enviaron más lejos aún, a Licia, en la costa de la actual Turquía. Ahí lo esperaba la Quimera, un monstruo que echaba fuego por la boca. Belerofonte la venció desde el aire, montado en su caballo alado. Y lo más increíble es esto: en una montaña de esa región hay un fuego que sale solo de las grietas de las rocas. Es un gas que brota de la tierra y arde, y lo llamaron Quimera, como al monstruo.",
+        "texto": "Belerofonte domó a Pegaso junto a una fuente de Corinto que todavía existe. Después llegó a Tirinto, y el rey de allí lo mandó con una carta cerrada más lejos aún, a Licia, en la costa de la actual Turquía. Ahí lo esperaba la Quimera, un monstruo que echaba fuego por la boca. Belerofonte la venció desde el aire, montado en su caballo alado. Y lo más increíble es esto: en una montaña de esa región hay un fuego que sale solo de las grietas de las rocas. Es un gas que brota de la tierra y arde, y lo llamaron Quimera, como al monstruo.",
         "porque": "Es muy probable que los griegos conocieran ese fuego y lo unieran al mito: ahí habría vivido la Quimera. Cuando algo raro pasaba en el paisaje, un volcán, un fuego que no se apaga, un remolino, solían contar una historia para entenderlo. El mito era su manera de leer la geografía.",
         "fuente": "mapa:belerofonte",
         "estado": "publicado"
@@ -4105,7 +4105,7 @@
       {
         "id": "base",
         "titulo": "La primera mujer de la mitología griega",
-        "texto": "Pandora fue la primera mujer creada por los dioses griegos, y cada uno le hizo un regalo distinto para formarla. En versiones más nuevas del mito, le entregaron una jarra con una sola orden: nunca abrirla. La curiosidad pudo más, y cuando finalmente la abrió, salieron volando todos los problemas del mundo. Pero en el fondo de la jarra quedó algo más: la esperanza, que nunca terminó de escaparse.",
+        "texto": "Pandora fue la primera mujer creada por los dioses griegos, y cada uno le hizo un regalo distinto para formarla. En su historia hay una gran jarra tapada. Versiones más nuevas cuentan que le habían advertido que no la abriera, pero la curiosidad pudo más, y cuando levantó la tapa salieron volando todos los problemas del mundo. Pero en el fondo de la jarra quedó algo más: la esperanza, que no llegó a escaparse.",
         "porque": "El mito explicaba de dónde vienen los problemas del mundo, y por qué, por más difícil que se ponga todo, la esperanza nunca se va del todo.",
         "fuente": "descubrimiento",
         "estado": "publicado"
@@ -4113,8 +4113,8 @@
       {
         "id": "caja_esperanza",
         "titulo": "La caja y la esperanza",
-        "texto": "Después de que Prometeo le regalara el fuego a la humanidad, los dioses quisieron equilibrar las cosas con un regalo propio: crearon a Pandora y, según versiones posteriores, le entregaron una jarra cerrada, con una única instrucción — nunca abrirla. Pandora la guardó durante un tiempo, pero la curiosidad terminó ganando. Al levantar la tapa, todos los males del mundo —la enfermedad, la tristeza, el cansancio— salieron volando y se esparcieron para siempre. Asustada, cerró la jarra de golpe, justo a tiempo para que quedara adentro lo único que no había llegado a escapar: la esperanza.",
-        "porque": "Los griegos podrían haber contado un mito solo sobre males que llegaron al mundo, pero eligieron guardar la esperanza en el fondo de la misma jarra. Es su manera de decir algo que todavía consuela: por más problemas que existan, siempre queda algo que no se fue — y ese algo alcanza para seguir adelante.",
+        "texto": "Después de que Prometeo le regalara el fuego a la humanidad, los dioses quisieron equilibrar las cosas con un regalo propio: crearon a Pandora y, según versiones posteriores, le entregaron una jarra cerrada, con una única instrucción: nunca abrirla. Pero la curiosidad terminó ganando. Al levantar la tapa, los males del mundo, como la enfermedad, la tristeza y el cansancio, salieron volando y se esparcieron. Pandora quiso taparla enseguida, y adentro quedó lo único que no había llegado a escapar: la esperanza.",
+        "porque": "Los griegos podrían haber contado un mito solo sobre males que llegaron al mundo, pero eligieron guardar la esperanza en el fondo de la misma jarra. Es su manera de decir algo que todavía consuela: por más problemas que existan, siempre queda algo que no se fue, y ese algo alcanza para seguir adelante.",
         "fuente": "vinculo:prometeo",
         "estado": "publicado"
       }
@@ -4192,8 +4192,8 @@
       {
         "id": "concurso_telar",
         "titulo": "El concurso de telar",
-        "texto": "Aracne tejía tan bien que ella misma empezó a decir que nadie, ni una diosa, podía superarla. Atenea, patrona del tejido entre tantas otras cosas, aceptó el desafío para demostrar que se equivocaban. El concurso fue real: dos telares, dos artistas, y un trabajo tan bueno de cada lado que resultaba imposible decidir quién había ganado. Furiosa por no poder superarla con claridad, Atenea transformó a Aracne en un animal que teje para siempre: una araña. Desde ese día, Aracne sigue tejiendo telas perfectas, colgada de cualquier rincón del mundo.",
-        "porque": "Este mito habla de un talento tan grande que hasta incomodó a una diosa, y de un castigo que —mirado con otros ojos— también se volvió un don: Aracne nunca dejó de tejer, solo cambió de forma. Es una manera antigua de decir que el talento verdadero encuentra la forma de seguir existiendo, incluso después de un castigo.",
+        "texto": "Aracne tejía tan bien que ella misma empezó a decir que nadie, ni una diosa, podía superarla. Atenea, patrona del tejido entre tantas otras cosas, aceptó el desafío para demostrar que se equivocaba. El concurso fue de verdad: dos telares y dos artistas. El trabajo de Aracne era tan bueno que ni Atenea le encontró un defecto. Furiosa, la diosa rompió el tapiz y transformó a Aracne en un animal que teje para siempre: una araña. Desde ese día, Aracne sigue tejiendo sus telas, colgada de cualquier rincón del mundo.",
+        "porque": "Este mito habla de un talento tan grande que hasta incomodó a una diosa, y de un castigo que, mirado con otros ojos, también se volvió un don: Aracne nunca dejó de tejer, solo cambió de forma. Es una manera antigua de decir que el talento verdadero encuentra la forma de seguir existiendo, incluso después de un castigo.",
         "fuente": "vinculo:atenea",
         "estado": "publicado"
       }
@@ -4352,7 +4352,7 @@
         "id": "caballo_alado",
         "titulo": "El caballo alado",
         "texto": "Pegaso es el caballo alado que nació de la historia de Perseo y Medusa. Voló libre por el mundo y ayudó al héroe Belerofonte, hasta ganarse un lugar entre las estrellas.",
-        "porque": "El Gran Cuadrado de Pegaso es una de las figuras más grandes del cielo: cuatro estrellas que dibujan el cuerpo de un caballo que nadie pudo encerrar.",
+        "porque": "El Gran Cuadrado de Pegaso es una figura del cielo formada por cuatro estrellas, que dibujan el cuerpo de un caballo con alas.",
         "fuente": "cielo:pegaso",
         "estado": "publicado"
       }
@@ -4424,7 +4424,7 @@
         "id": "base",
         "titulo": "El centauro sabio",
         "texto": "Quirón era un centauro muy distinto a los demás: paciente, culto y sabio, cuando la mayoría de los centauros eran conocidos por su carácter salvaje. Se convirtió en maestro de medicina, música, arquería y caza, y entrenó a algunos de los héroes más importantes de Grecia, como Aquiles y Jasón. Muchos grandes héroes griegos habían pasado, en algún momento, por sus enseñanzas.",
-        "porque": "La historia de Quirón recuerda que detrás de cada héroe suele haber un maestro. Saber enseñar lo que uno sabe es, para los griegos, una forma de poder tan valiosa como cualquier otra.",
+        "porque": "La historia de Quirón recuerda que detrás de cada héroe suele haber un maestro. Saber enseñar lo que uno sabe también es una forma de poder muy valiosa.",
         "fuente": "descubrimiento",
         "estado": "publicado"
       },
@@ -4582,7 +4582,7 @@
       {
         "id": "base",
         "titulo": "El guardián de tres cabezas",
-        "texto": "Cerbero es el perro guardián de tres cabezas que cuida la entrada al reino de Hades: nadie puede pasar sin su permiso. A pesar de lo imponente que resulta, tiene un punto flojo: la música lo calma. Orfeo logró que se quedara quieto tocando su lira, y Hércules lo llevó consigo, sin usar armas, como parte de uno de sus doce trabajos.",
+        "texto": "Cerbero es el perro guardián de tres cabezas del reino de Hades: deja entrar, pero vigila que nadie se escape. A pesar de lo imponente que resulta, tiene un punto flojo: la música lo calma. Orfeo logró que se quedara quieto tocando su lira, y Hércules lo llevó consigo, sin usar armas, como parte de uno de sus doce trabajos.",
         "porque": "Hasta el guardián más temible tiene su punto débil: en este caso, una buena canción. El mito enseña que la fuerza no siempre es la única manera de resolver un desafío.",
         "fuente": "descubrimiento",
         "estado": "publicado"
@@ -4663,15 +4663,15 @@
         "id": "base",
         "titulo": "El desafío del espejo",
         "texto": "Medusa vivía en una isla lejana, y su mirada tenía un poder tan fuerte que convertía en piedra a cualquiera que la mirara de frente. Nadie se animaba a acercarse a ella. Perseo fue quien finalmente logró vencerla, y lo hizo sin mirarla ni una sola vez: se guió solamente por su reflejo en un escudo brillante.",
-        "porque": "La historia de Medusa es el desafío que no se puede mirar de frente, y conecta directo con la carta de Perseo: dos formas distintas de contar la misma hazaña.",
+        "porque": "Medusa es un peligro que no se puede mirar de frente. Por eso Perseo no ganó por la fuerza: ganó porque encontró otra manera de mirar.",
         "fuente": "descubrimiento",
         "estado": "publicado"
       },
       {
         "id": "mirada_piedra",
         "titulo": "La mirada de piedra",
-        "texto": "Medusa vivía con sus dos hermanas en los límites del mundo conocido, donde nadie se acercaba sin miedo: mirarla a los ojos convertía a cualquiera en piedra. No pedía visitas, y las que llegaban nunca eran amistosas. Perseo llegó con una misión imposible y una idea mejor que enfrentarla de frente: usó su escudo pulido como espejo para verla reflejada sin cruzar su mirada directamente. Así logró vencerla. De esa historia nació algo hermoso en medio de todo lo demás: al morir Medusa surgió de ella Pegaso, el caballo alado que después ayudaría al héroe Belerofonte.",
-        "porque": "La historia de Medusa no termina en el miedo: vivía apartada con sus hermanas, y deja algo bello detrás, en Pegaso. Este mito enseña que un problema de fuerza —una mirada que nadie puede enfrentar directo— a veces se resuelve con inteligencia, no con más fuerza todavía.",
+        "texto": "Medusa vivía con sus dos hermanas en los límites del mundo conocido, donde nadie se acercaba sin miedo: mirarla a los ojos convertía a cualquiera en piedra. Perseo llegó con una misión imposible y una idea mejor que enfrentarla de frente: usó su escudo pulido como espejo para verla reflejada sin cruzar su mirada directamente. Así logró vencerla. De esa historia nació algo hermoso en medio de todo lo demás: al morir Medusa surgió de ella Pegaso, el caballo alado que después ayudaría al héroe Belerofonte.",
+        "porque": "La historia de Medusa no termina en el miedo: de ella nace algo bello, Pegaso. Y enseña que ante una mirada que nadie puede enfrentar, la inteligencia ayuda más que la fuerza.",
         "fuente": "vinculo:perseo",
         "estado": "publicado"
       }
@@ -4830,8 +4830,8 @@
       {
         "id": "casa_que_piensa",
         "titulo": "La casa que piensa",
-        "texto": "El Minotauro nunca eligió vivir encerrado. El rey Minos le pidió al mejor arquitecto de Grecia, Dédalo, que construyera un lugar que pudiera contenerlo: así nació el laberinto, una obra tan compleja que hasta a su creador le costó encontrar la salida. Pasillos que se repetían, giros que llevaban al mismo lugar, caminos que engañaban a la vista. El Minotauro vivió ahí toda su vida, en la casa más ingeniosa jamás construida y, al mismo tiempo, la cárcel más perfecta que existió.",
-        "porque": "Este mito muestra las dos caras de una misma idea: el laberinto es, a la vez, la obra maestra de ingeniería de Dédalo y el encierro de alguien que no pidió estar ahí. La historia deja pensar en el diseño y en el encierro al mismo tiempo, y en que hasta el habitante de la historia más temida puede merecer una mirada compasiva.",
+        "texto": "El Minotauro nunca eligió vivir encerrado. El rey Minos hizo que un gran arquitecto, Dédalo, construyera un lugar que pudiera contenerlo: así nació el laberinto, una obra tan compleja que hasta a su creador le costó encontrar la salida. Pasillos que se repetían, giros que llevaban al mismo lugar, caminos que engañaban a la vista. Ahí vivió el Minotauro, en una casa ingeniosísima que era, al mismo tiempo, una cárcel.",
+        "porque": "Este mito muestra las dos caras de una misma idea: el laberinto es, a la vez, el gran invento de Dédalo y el encierro de alguien que no pidió estar ahí. Hasta el habitante de una historia tan temida puede merecer una mirada compasiva.",
         "fuente": "vinculo:dedalo",
         "estado": "publicado"
       }
@@ -4910,16 +4910,16 @@
       {
         "id": "juramento",
         "titulo": "El Juramento de Todas las Cosas",
-        "texto": "Preocupada por su hijo Balder, Frigg le pidió a cada cosa que existe — el fuego, el agua, cada metal, cada piedra, cada animal, cada enfermedad — que jurara no hacerle daño jamás. Solo una plantita joven que crecía cerca de Asgard le pareció demasiado pequeña e inofensiva como para molestarse en pedirle el juramento.",
-        "porque": "Ni el plan de seguridad más completo del mundo puede cubrir absolutamente todo. Siempre puede quedar, sin querer, un detalle que parecía demasiado chico para importar.",
+        "texto": "Preocupada por su hijo Balder, Frigg le pidió a cada cosa que existe (el fuego, el agua, cada metal, cada piedra, cada animal, cada enfermedad) que jurara no hacerle daño jamás. Solo una plantita joven que crecía cerca de Asgard le pareció demasiado pequeña e inofensiva como para molestarse en pedirle el juramento.",
+        "porque": "Por más cuidado que uno ponga, es muy difícil cubrirlo todo. Siempre puede quedar, sin querer, algo que parecía demasiado chiquito para importar.",
         "fuente": "ordena:juramento",
         "estado": "publicado"
       },
       {
         "id": "espejo_hera",
         "titulo": "El espejo de la reina",
-        "texto": "Lejos del norte, los griegos tenían a Hera al lado de Zeus: reina del Olimpo, guardiana del matrimonio y la familia. Frigg comparte con ella el cuidado del hogar y el peso de reinar. Distintos nombres, la misma corona compartida.",
-        "porque": "Ver a Frigg junto a Hera enseña que la figura de la reina sabia aparece en las dos mitologías. Sostener a una familia —divina o humana— siempre fue tarea de alguien con poder propio.",
+        "texto": "Lejos del norte, los griegos tenían a Hera al lado de Zeus: reina del Olimpo, guardiana del matrimonio y la familia. Frigg, como ella, es reina junto al rey de los dioses, y también se preocupa por los suyos. Distintos nombres, la misma corona compartida.",
+        "porque": "Ver a Frigg junto a Hera muestra que las dos mitologías imaginaron una reina al lado del rey de los dioses, con un carácter propio.",
         "fuente": "espejo:hera",
         "estado": "publicado"
       }
@@ -5080,7 +5080,7 @@
       {
         "id": "base",
         "titulo": "El dios del mar calmo",
-        "texto": "Njörd es el dios nórdico del mar calmo y de los vientos favorables, y protege a quienes navegan. A diferencia de otros dioses del mar, no le gusta agitar las olas: prefiere que los barcos lleguen tranquilos a destino.",
+        "texto": "Njörd es el dios nórdico del mar calmo y de los vientos favorables, y protege a quienes navegan. Él calma la furia del mar para que los barcos lleguen tranquilos a destino.",
         "porque": "Njörd es el espejo nórdico de Poseidón, pero con un carácter opuesto: mientras uno agita el mar cuando se enoja, el otro lo calma para cuidar a los navegantes.",
         "fuente": "descubrimiento",
         "estado": "publicado"
@@ -5088,8 +5088,8 @@
       {
         "id": "convivencia",
         "titulo": "Noatún y la Montaña",
-        "texto": "Después de casarse con Skadi, intentaron vivir juntos, repartiendo el tiempo entre la costa de Njörd y las montañas de Skadi. Pero ninguno soportaba el hogar del otro: él no soportaba los aullidos de los lobos, ella no podía descansar con el griterío de las gaviotas. Decidieron vivir cada uno en su propio lugar.",
-        "porque": "Dos personas pueden respetarse e incluso quererse sin que eso signifique que deban forzar una convivencia que no funciona. Reconocer una incompatibilidad no es un fracaso.",
+        "texto": "Después de casarse, Njörd y Skadi intentaron vivir juntos, repartiendo el tiempo entre la costa de él y las montañas de ella. Pero ninguno soportaba el hogar del otro: él no soportaba los aullidos de los lobos, ella no podía descansar con el griterío de las gaviotas. Decidieron vivir cada uno en su propio lugar.",
+        "porque": "Dos personas pueden respetarse e incluso quererse sin obligarse a vivir de una manera que las hace sufrir. Que no se acomoden bajo el mismo techo no quiere decir que hayan fracasado.",
         "fuente": "ordena:convivencia",
         "estado": "publicado"
       },
@@ -5177,7 +5177,7 @@
       {
         "id": "eleccion_ciegas",
         "titulo": "La Elección a Ciegas",
-        "texto": "Como compensación de los dioses, le ofrecieron a Skadi elegir marido entre ellos, pero solo podía verles los pies detrás de una cortina. Eligió el par más hermoso, segura de que era Balder... y resultó ser Njörd, el señor del mar.",
+        "texto": "Como compensación, los dioses le ofrecieron a Skadi elegir marido entre ellos, pero mirándoles solamente los pies. Eligió el par más hermoso, segura de que era Balder... y resultó ser Njörd, el señor del mar.",
         "porque": "Decidir con información incompleta puede llevar a un resultado distinto del esperado. Y eso no siempre es un mal resultado: solo es uno diferente al que uno tenía en la cabeza.",
         "fuente": "ordena:eleccion_ciegas",
         "estado": "publicado"

@@ -275,7 +275,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "9529c1546f537a8a"
+  "huella": "c110dbd96cfc9237"
  },
  "cap:selene|endimion": {
   "estado": "verificado",
@@ -297,6 +297,12 @@
     "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
     "cita": "fiercely exulted over her",
     "respalda": "La Luna se alegra al ver huir a Medea por amor"
+   },
+   {
+    "obra": "Apollonius Rhodius, Argonautica",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "driven away by thy crafty spells, in order that in the darkness of night thou mightest work thy sorcery at ease",
+    "respalda": "los hechizos la alejaban para que la noche quedara oscura"
    }
   ],
   "sin_confirmar": [],
@@ -424,9 +430,15 @@
     "url": "https://www.gutenberg.org/cache/epub/21765/pg21765.txt",
     "cita": "In the cold mountains of Arcadia",
     "respalda": "Pan y los montes de Arcadia"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "Pan was the god of fertility, and the special patron of shepherds and huntsmen",
+    "respalda": "dios de los pastores"
    }
   ],
-  "huella": "849a7b645d87bbb4"
+  "huella": "808e9633e0727016"
  },
  "cap:pan|nacimiento": {
   "estado": "verificado",
@@ -460,6 +472,18 @@
     "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
     "cita": "Muse, tell me about Pan, the dear son of Hermes",
     "respalda": "Pan, hijo de Hermes"
+   },
+   {
+    "obra": "Hesiod, the Homeric Hymns and Homerica",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "two horns—a noisy, merry-laughing child",
+    "respalda": "risa ruidosa"
+   },
+   {
+    "obra": "Hesiod, the Homeric Hymns and Homerica",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "The name Pan is here derived from PANTES, ‘all’",
+    "respalda": "Pan quiere decir todo"
    }
   ],
   "huella": "ba9c5ec3ec5f37b8"
@@ -556,10 +580,16 @@
     "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
     "cita": "he called this woman Pandora 1302, because all they who dwelt on Olympus gave each a gift",
     "respalda": "Zeus manda a Pandora"
+   },
+   {
+    "obra": "Aeschylus, Prometheus Bound",
+    "url": "https://www.gutenberg.org/cache/epub/8714/pg8714.txt",
+    "cita": "The teacher, proven thus, and arch-resource Of every art that aideth mortal men",
+    "respalda": "con el fuego aprendieron muchos oficios"
    }
   ],
   "sin_confirmar": [],
-  "huella": "fd6a2c73bf717d24"
+  "huella": "6a17651519fcbdff"
  },
  "cap:prometeo|reparto": {
   "estado": "verificado",
@@ -750,9 +780,15 @@
     "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
     "cita": "=Caucăsus=, a celebrated mountain between the Euxine and Caspian seas",
     "respalda": "El Cáucaso, entre el mar Negro y el Caspio"
+   },
+   {
+    "obra": "Aeschylus, Prometheus Bound",
+    "url": "https://www.gutenberg.org/cache/epub/8714/pg8714.txt",
+    "cita": "The teacher, proven thus, and arch-resource Of every art that aideth mortal men",
+    "respalda": "fabricar cosas"
    }
   ],
-  "huella": "37fa6bc02b2fb130"
+  "huella": "37a34b539bb1643b"
  },
  "ficha:aquiles": {
   "estado": "verificado",
@@ -847,10 +883,16 @@
     "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Achilles",
     "cita": "Post-Homeric sources add to the legend certain picturesque details",
     "respalda": "los agregados sobre su infancia son posteriores a Homero"
+   },
+   {
+    "obra": "Bulfinch's Mythology",
+    "url": "https://www.gutenberg.org/cache/epub/4928/pg4928.txt",
+    "cita": "Thetis his mother had dipped him when an infant in the river Styx",
+    "respalda": "de bebé, en la Estigia"
    }
   ],
   "sin_confirmar": [],
-  "huella": "484be85de23619f8"
+  "huella": "ec7feab624b237aa"
  },
  "cap:aquiles|escudo_cosmologico": {
   "estado": "verificado",
@@ -1089,6 +1131,12 @@
     "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
     "cita": "Thetis plunged him in the Styx, and made every part of his body invulnerable, except the heel, by which she held him",
     "respalda": "Sumergido en la Estigia, menos el talón"
+   },
+   {
+    "obra": "The Story of the Volsungs",
+    "url": "https://www.gutenberg.org/cache/epub/1152/pg1152.txt",
+    "cita": "yea, and the Worm he slew, and Regin, and five kings beside",
+    "respalda": "Sigurd venció al dragón"
    }
   ],
   "huella": "d490b40437f00824"
@@ -1137,9 +1185,15 @@
     "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
     "cita": "All hail and welcome—you must come upon some great matter, you, who for all my anger are still dearest to me of the Achaeans",
     "respalda": "Aquiles recibe con cariño a la embajada"
+   },
+   {
+    "obra": "Homer, The Iliad",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "I will give him seven tripods that have never yet been on the fire, and ten talents of gold",
+    "respalda": "montaña de regalos"
    }
   ],
-  "huella": "22b89e9ec7907c7f"
+  "huella": "7a373c89d43de605"
  },
  "ficha:hector": {
   "estado": "verificado",
@@ -1209,10 +1263,16 @@
     "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
     "cita": "his wife came running towards him, Andromache, daughter of great Eetion",
     "respalda": "Su esposa Andrómaca"
+   },
+   {
+    "obra": "Homer, The Iliad",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "he dies with honour who dies fighting for his country; and he will leave his wife and children safe behind him",
+    "respalda": "pelear por su ciudad y su familia"
    }
   ],
   "sin_confirmar": [],
-  "huella": "4e01998f69418aa9"
+  "huella": "f6706fbcae6ac1fd"
  },
  "cap:hector|despedida": {
   "estado": "verificado",
@@ -1270,9 +1330,21 @@
     "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
     "cita": "a nurse who carried his little child in her bosom",
     "respalda": "La sirvienta lleva al bebé"
+   },
+   {
+    "obra": "Homer, The Iliad",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "for none of these do I grieve as for yourself",
+    "respalda": "le dolía lo que le pasara a Andrómaca"
+   },
+   {
+    "obra": "Homer, The Iliad",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "Then may one say of him as he comes from battle, ‘The son is far better than the father.’",
+    "respalda": "pide que su hijo sea mejor"
    }
   ],
-  "huella": "a41a6d322df5dea1"
+  "huella": "d8e1085914327954"
  },
  "ficha:jason": {
   "estado": "verificado",
@@ -1366,9 +1438,27 @@
     "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
     "cita": "He succeeded his father in the kingdom of Iolchos",
     "respalda": "Reino de Yolco"
+   },
+   {
+    "obra": "Bulfinch's Mythology",
+    "url": "https://www.gutenberg.org/cache/epub/4928/pg4928.txt",
+    "cita": "Jason sent his invitation to all the adventurous young men of Greece, and soon found himself at the head of a band of bold youths, many of whom afterwards were renowned among the heroes",
+    "respalda": "héroes famosos en el Argo"
+   },
+   {
+    "obra": "Apollodorus, Library",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "gave them a ram with a golden fleece, which she had received from Hermes",
+    "respalda": "carnero mágico"
+   },
+   {
+    "obra": "Strabo, Geography",
+    "url": "https://www.gutenberg.org/cache/epub/44885/pg44885.txt",
+    "cita": "these were the farthest places towards the east with which the people of those times were acquainted",
+    "respalda": "el este lejano"
    }
   ],
-  "huella": "722fdf6dd5afa2ab"
+  "huella": "e90c2901e3f29c0f"
  },
  "cap:jason|vellocino_protector": {
   "estado": "verificado",
@@ -1471,7 +1561,7 @@
     "respalda": "El ungüento se pone en el cuerpo"
    }
   ],
-  "huella": "d644a68414c33c85"
+  "huella": "2ec0b0b623060ba5"
  },
  "cap:jason|rocas_simplegades": {
   "estado": "verificado",
@@ -1572,10 +1662,28 @@
     "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Georgia_(Russia)",
     "cita": "though the latter placed Colchis also in the west of Georgia",
     "respalda": "la Cólquida está en la actual Georgia"
+   },
+   {
+    "obra": "Apollodorus, Library",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "Thence they put to sea and came to land at Salmydessus",
+    "respalda": "Fineo vivía en Tracia"
+   },
+   {
+    "obra": "Bulfinch's Mythology",
+    "url": "https://www.gutenberg.org/cache/epub/4928/pg4928.txt",
+    "cita": "the Euxine, the only seas with which they were acquainted",
+    "respalda": "el mar Negro como límite de lo conocido"
+   },
+   {
+    "obra": "Strabo, Geography",
+    "url": "https://www.gutenberg.org/cache/epub/44885/pg44885.txt",
+    "cita": "these were the farthest places towards the east with which the people of those times were acquainted",
+    "respalda": "el este lejano"
    }
   ],
   "sin_confirmar": [],
-  "huella": "b61eab55958b728d"
+  "huella": "4cdba63563f4f9d8"
  },
  "cap:jason|encrucijada_dientes": {
   "estado": "verificado",
@@ -1627,10 +1735,16 @@
     "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
     "cita": "a charm which men say is called the charm of Prometheus",
     "respalda": "El ungüento de Medea"
+   },
+   {
+    "obra": "Apollonius Rhodius, Argonautica",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "four stalwart youths could not have raised it from the ground even a little",
+    "respalda": "el tamaño de la piedra"
    }
   ],
   "sin_confirmar": [],
-  "huella": "b52154cad8786a6c"
+  "huella": "f070fe6c9bc81409"
  },
  "cap:jason|reliquia_vellocino": {
   "estado": "verificado",
@@ -1706,6 +1820,24 @@
     "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Georgia_(Russia)",
     "cita": "though the latter placed Colchis also in the west of Georgia",
     "respalda": "la Cólquide está en la actual Georgia"
+   },
+   {
+    "obra": "Apollonius Rhodius, Argonautica",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "seeking the huge oak tree on which was hung the fleece",
+    "respalda": "roble enorme"
+   },
+   {
+    "obra": "Apollonius Rhodius, Argonautica",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "with the fleece covering his left shoulder from the height of his neck to his feet, and now again he gathered it up in his hands",
+    "respalda": "hombro y manos"
+   },
+   {
+    "obra": "Apollonius Rhodius, Argonautica",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "Dawn was spreading over the earth when they reached the throng of heroes",
+    "respalda": "llega al amanecer"
    }
   ],
   "sin_confirmar": [],
@@ -1911,6 +2043,12 @@
     "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
     "cita": "And the west wind and the sounding wave rushing astern bore the ship on",
     "respalda": "El viento y las olas empujan el barco"
+   },
+   {
+    "obra": "Plato, Protagoras",
+    "url": "https://www.gutenberg.org/cache/epub/1591/pg1591.txt",
+    "cita": "Then they send them to the master of gymnastic, in order that their bodies may better minister to the virtuous mind",
+    "respalda": "gimnasia en la educación"
    }
   ],
   "huella": "bc9f54582fc78904"
@@ -1989,10 +2127,22 @@
     "url": "https://www.gutenberg.org/cache/epub/28247/pg28247.txt",
     "cita": "The earliest chemical star-pictures were those of Castor and Vega, obtained with the Cambridge refractor in 1850 by Whipple of Boston under the direction of W",
     "respalda": "De las primeras estrellas fotografiadas"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "Apollo is himself the heavenly musician among the Olympic gods",
+    "respalda": "el gran músico"
+   },
+   {
+    "obra": "Hesiod, the Homeric Hymns and Homerica",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "Calliope 1603, who is the chiefest of them all",
+    "respalda": "Calíope es una musa"
    }
   ],
   "sin_confirmar": [],
-  "huella": "50fdcab3205ffb3d"
+  "huella": "cb04a51365d1ca48"
  },
  "ficha:ariadna": {
   "estado": "verificado",
@@ -2070,7 +2220,7 @@
     "respalda": "Atenas enviaba jóvenes al laberinto"
    }
   ],
-  "huella": "4b35f9dd8aad33be"
+  "huella": "7c41f7513819d294"
  },
  "cap:ariadna|corona_cielo": {
   "estado": "verificado",
@@ -2185,7 +2335,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "2494e4742f39e026"
+  "huella": "6367bd7852ccaa11"
  },
  "ficha:atalanta": {
   "estado": "verificado",
@@ -2283,7 +2433,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "662b4df7973dbc03"
+  "huella": "d2035306737ea99c"
  },
  "cap:atalanta|jabali": {
   "estado": "verificado",
@@ -2397,7 +2547,7 @@
     "respalda": "Belerofonte, de Corinto"
    }
   ],
-  "huella": "fe0a61dc97e4f94c"
+  "huella": "f055e7bad62f5624"
  },
  "cap:belerofonte|limite_vuelo": {
   "estado": "verificado",
@@ -2451,7 +2601,7 @@
     "respalda": "La palabra griega hybris (desmesura)"
    }
   ],
-  "huella": "c5ba98f6da1671d7"
+  "huella": "7035db17dc0a023f"
  },
  "cap:belerofonte|mapa_belerofonte": {
   "estado": "verificado",
@@ -2539,10 +2689,16 @@
     "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Lycia",
     "cita": "is merely a stream of inflammable gas issuing from crevices in the rocks",
     "respalda": "que es un gas que sale de las grietas"
+   },
+   {
+    "obra": "Apollodorus, Library",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "Proetus believed her, and gave him a letter to take to Iobates",
+    "respalda": "la carta va de Preto a Licia"
    }
   ],
   "sin_confirmar": [],
-  "huella": "ce8b5245196b7f98"
+  "huella": "4813074b442bff2d"
  },
  "ficha:pandora": {
   "estado": "verificado",
@@ -2648,10 +2804,22 @@
     "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
     "cita": "contrived within her lies and crafty words and a deceitful nature",
     "respalda": "Hermes: palabras astutas y carácter engañoso"
+   },
+   {
+    "obra": "Hesiod, the Homeric Hymns and Homerica",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "For from her is the race of women and female kind",
+    "respalda": "primera mujer"
+   },
+   {
+    "obra": "Bulfinch's Mythology",
+    "url": "https://www.gutenberg.org/cache/epub/4928/pg4928.txt",
+    "cita": "Epimetheus had in his house a jar, in which were kept certain noxious articles",
+    "respalda": "había una jarra"
    }
   ],
   "sin_confirmar": [],
-  "huella": "51c4d24bee22ba66"
+  "huella": "95e1da5ea52d3783"
  },
  "cap:pandora|caja_esperanza": {
   "estado": "verificado",
@@ -2715,10 +2883,16 @@
     "url": "https://www.gutenberg.org/cache/epub/19328/pg19328.txt",
     "cita": "the actual grains of barley and the pease which were stored for future use still remain in the great jars",
     "respalda": "grano dentro de las grandes tinajas"
+   },
+   {
+    "obra": "Bulfinch's Mythology",
+    "url": "https://www.gutenberg.org/cache/epub/4928/pg4928.txt",
+    "cita": "Pandora hastened to replace the lid! but, alas! the whole contents of the jar had escaped, one thing only excepted",
+    "respalda": "tapó enseguida"
    }
   ],
   "sin_confirmar": [],
-  "huella": "7f97ba043cf9f5af"
+  "huella": "01bcbdf4ac3752a3"
  },
  "ficha:aracne": {
   "estado": "verificado",
@@ -2848,10 +3022,16 @@
     "url": "https://www.gutenberg.org/cache/epub/21765/pg21765.txt",
     "cita": "let the same decree of punishment be pronounced against thy race, and against thy latest posterity, that thou mayst not be free from care in time to come",
     "respalda": "También sus descendientes"
+   },
+   {
+    "obra": "Hesiod, the Homeric Hymns and Homerica",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "and Athene to teach her needlework and the weaving of the varied web",
+    "respalda": "Atenea y el tejido"
    }
   ],
   "sin_confirmar": [],
-  "huella": "6a705eecde7376bc"
+  "huella": "a4b36ea54d9eec61"
  },
  "ficha:midas": {
   "estado": "verificado",
@@ -3177,7 +3357,7 @@
     "respalda": "El Gran Cuadrado de Pegaso"
    }
   ],
-  "huella": "72988f660696a3e0"
+  "huella": "96a3fdfe4d2495a8"
  },
  "ficha:quiron": {
   "estado": "verificado",
@@ -3295,9 +3475,15 @@
     "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
     "cita": "But the hurt proving incurable, Chiron retired to the cave",
     "respalda": "La herida no se curaba"
+   },
+   {
+    "obra": "Homer, The Iliad",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "on the day when he took his revenge on the shaggy mountain savages and drove them from Mt. Pelion",
+    "respalda": "centauros salvajes"
    }
   ],
-  "huella": "1898cf10bee71a7e"
+  "huella": "29de3a641b7c2f54"
  },
  "cap:quiron|maestro_heroes": {
   "estado": "verificado",
@@ -3361,6 +3547,12 @@
     "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
     "cita": "when Pelias gave the command",
     "respalda": "Pelias ordena el viaje"
+   },
+   {
+    "obra": "Pindar, Odes",
+    "url": "https://www.gutenberg.org/cache/epub/10717/pg10717.txt",
+    "cita": "from the cave where the Centaur's pure daughters reared me up",
+    "respalda": "enseñaba en su cueva"
    }
   ],
   "huella": "2c44e4cd1918165f"
@@ -3584,9 +3776,15 @@
     "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
     "cita": "/note> and Hercules, after showing Cerberus to Eurystheus, carried him back to Hades",
     "respalda": "Se lo muestra a Euristeo y lo devuelve"
+   },
+   {
+    "obra": "Hesiod, the Homeric Hymns and Homerica",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "On those who go in he fawns with his tail and both his ears, but suffers them not to go out back again",
+    "respalda": "vigila que nadie salga"
    }
   ],
-  "huella": "ce52271d472fc338"
+  "huella": "69d9847a5e340fe8"
  },
  "cap:cerbero|torta_de_miel": {
   "estado": "verificado",
@@ -3608,6 +3806,18 @@
     "url": "https://www.gutenberg.org/cache/epub/22456/pg22456.txt",
     "cita": "Why tell of the Lapithae, of Ixion and Pirithoüs? over whom a stone hangs just slipping and just as though it fell; or the high banqueting couches gleam golden-pillared, and the feast is spread in royal luxury before their faces; couched hard by, the eldest of the F",
     "respalda": "Queda dormido y Eneas pasa"
+   },
+   {
+    "obra": "Virgil, Aeneid",
+    "url": "https://www.gutenberg.org/cache/epub/22456/pg22456.txt",
+    "cita": "sinks to earth with monstrous body outstretched, and sprawling huge over all his den",
+    "respalda": "se afloja y ocupa la cueva"
+   },
+   {
+    "obra": "Virgil, Aeneid",
+    "url": "https://www.gutenberg.org/cache/epub/22456/pg22456.txt",
+    "cita": "In such words the Sibyl of Cumae chants from the shrine her perplexing terrors",
+    "respalda": "Sibila de Cumas"
    }
   ],
   "huella": "d9f1fc8ce5c0a816"
