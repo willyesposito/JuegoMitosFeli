@@ -593,6 +593,12 @@
     "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
     "cita": "And again he begat children by Earth, to wit, the Titans as they are named: Ocean, Coeus, Hyperion, Crius, Iapetus, and, youngest of all, Cronus;",
     "respalda": "los titanes eran hijos del Cielo y la Tierra"
+   },
+   {
+    "obra": "Hesíodo, Teogonía",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "when she was ready to bear great Zeus, the youngest of her children.",
+    "respalda": "Zeus, el hijo menor"
    }
   ],
   "sin_confirmar": [],
@@ -645,7 +651,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "96e46a916048aac2"
+  "huella": "06cfa26b9d438add"
  },
  "ficha:medea": {
   "estado": "verificado",
@@ -767,7 +773,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "8b9a5c42118222c8"
+  "huella": "9023a4cb7fba5d8f"
  },
  "cap:medea|dragon_dormido": {
   "estado": "verificado",
@@ -813,10 +819,16 @@
     "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
     "cita": "And he drew his sword from the sheath and cut the hawsers at the stern.",
     "respalda": "volvieron a la nave y se hicieron al mar"
+   },
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "so huge a serpent keeps guard round and about it, deathless and sleepless",
+    "respalda": "dragón que nunca duerme ni muere"
    }
   ],
   "sin_confirmar": [],
-  "huella": "86f53b536813d245"
+  "huella": "70b8c41bfe6f24ca"
  },
  "cap:medea|encrucijada_dientes": {
   "estado": "verificado",
@@ -883,7 +895,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "05fa1401689333e6"
+  "huella": "531305c593be6d90"
  },
  "ficha:edipo": {
   "estado": "verificado",
@@ -1017,7 +1029,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "807909302fd675b8"
+  "huella": "a3b9f6ede7d5c2e7"
  },
  "cap:edipo|acertijo_esfinge": {
   "estado": "verificado",
@@ -1170,7 +1182,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "9326c24677eaa572"
+  "huella": "3dd673faa7d12ef6"
  },
  "cap:helena|promesa_afrodita": {
   "estado": "verificado",
@@ -1213,7 +1225,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "ec40737043930e57"
+  "huella": "4f873a143e742c0b"
  },
  "ficha:casandra": {
   "estado": "verificado",
@@ -1290,10 +1302,16 @@
     "url": "https://www.gutenberg.org/cache/epub/8604/pg8604.txt",
     "cita": "Ye wands, ye wreaths that cling around my neck, Ye showed me prophetess yet scorned of all— I stamp you into death, or e’er I die— Down, to destruction!",
     "respalda": "en Micenas tampoco le creen"
+   },
+   {
+    "obra": "Bulfinch, Mythology",
+    "url": "https://www.gutenberg.org/cache/epub/4928/pg4928.txt",
+    "cita": "ordaining that her predictions should never be believed",
+    "respalda": "nadie le creería"
    }
   ],
   "sin_confirmar": [],
-  "huella": "24e620f0bccf1404"
+  "huella": "9d506a133e14a0aa"
  },
  "cap:casandra|don_precio": {
   "estado": "verificado",
@@ -1336,7 +1354,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "5f1bc4191fd64ccd"
+  "huella": "efc46a15cc7b0adf"
  },
  "ficha:circe": {
   "estado": "verificado",
@@ -1470,7 +1488,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "f97b7d0902d425f9"
+  "huella": "c5e503ef39ecd246"
  },
  "cap:circe|maga_isla": {
   "estado": "verificado",
@@ -1534,10 +1552,16 @@
     "url": "https://www.gutenberg.org/cache/epub/1727/pg1727.txt",
     "cita": "second drug, whereon the bristles that the bad drug had given them fell off, and they became men again, younger than they were before, and much taller and better looking.",
     "respalda": "salieron más jóvenes y altos"
+   },
+   {
+    "obra": "Homero, Odisea",
+    "url": "https://www.gutenberg.org/cache/epub/1727/pg1727.txt",
+    "cita": "Never yet was any man able to stand so much as a taste of the herb I gave you",
+    "respalda": "nadie había resistido"
    }
   ],
   "sin_confirmar": [],
-  "huella": "e05233cf5170742b"
+  "huella": "6c34983eb0347fc2"
  },
  "ficha:agamenon": {
   "estado": "verificado",
@@ -1623,7 +1647,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "88cd5ac6a37bbc6f"
+  "huella": "9f6751cf6e93bc7e"
  },
  "cap:agamenon|ofensa_aquiles": {
   "estado": "verificado",
@@ -1684,7 +1708,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "e3712ff8e2d35486"
+  "huella": "88c3027f276978a7"
  },
  "ficha:eros": {
   "estado": "verificado",
@@ -1899,7 +1923,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "9642fa09b6377a2f"
+  "huella": "0332a28dbaee27eb"
  },
  "cap:andromeda|rescate": {
   "estado": "verificado",
@@ -2061,6 +2085,12 @@
     "url": "https://www.gutenberg.org/cache/epub/1727/pg1727.txt",
     "cita": "landed, the first thing they did was to lift Ulysses with his rug and linen sheet out of the ship, and lay him down upon the sand still fast asleep.",
     "respalda": "los feacios lo llevan a Ítaca"
+   },
+   {
+    "obra": "Homero, Odisea",
+    "url": "https://www.gutenberg.org/cache/epub/1727/pg1727.txt",
+    "cita": "Minerva put courage into her heart and took away all fear from her",
+    "respalda": "no le tuvo miedo"
    }
   ],
   "sin_confirmar": [],
@@ -2223,7 +2253,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "1421a81210ae64d5"
+  "huella": "d01f3c5318adcc66"
  },
  "cap:calipso|la_balsa": {
   "estado": "verificado",
@@ -2553,7 +2583,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "fdb6135c100972d9"
+  "huella": "3327dbb4cf9fb447"
  },
  "cap:dafne|laurel_de_apolo": {
   "estado": "verificado",
@@ -2668,6 +2698,12 @@
     "url": "https://www.gutenberg.org/cache/epub/21765/pg21765.txt",
     "cita": "because when often she might have been able to detect the Nymphs in the mountains in the embrace of her {husband}, Jupiter, she purposely used to detain[70] the Goddess with a long story, until the Nymphs had escaped.",
     "respalda": "entretenía a Juno (Hera) con charlas para que escaparan las ninfas"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis",
+    "url": "https://www.gutenberg.org/cache/epub/21765/pg21765.txt",
+    "cita": "who has neither learned to hold her tongue after another speaking, nor to speak first herself",
+    "respalda": "no empieza charlas ni calla"
    }
   ],
   "sin_confirmar": [],
@@ -2809,6 +2845,12 @@
     "url": "https://www.gutenberg.org/cache/epub/21765/pg21765.txt",
     "cita": "the prophet, expounding destiny, said, “If he never recognizes himself.”",
     "respalda": "la condición que puso Tiresias"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis",
+    "url": "https://www.gutenberg.org/cache/epub/21765/pg21765.txt",
+    "cita": "gave unerring answers to the people consulting him",
+    "respalda": "adivino que nunca se equivocaba"
    }
   ],
   "sin_confirmar": [],
@@ -2898,7 +2940,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "cf39a4bd91a77a94"
+  "huella": "db4a2e149631a88f"
  },
  "cap:pentesilea|doce_compañeras": {
   "estado": "verificado",
@@ -3039,7 +3081,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "f10b731bda5d81ba"
+  "huella": "e480c0d52e9b8214"
  },
  "cap:paris|flecha_al_talon": {
   "estado": "verificado",
@@ -3220,10 +3262,16 @@
     "url": "https://www.gutenberg.org/cache/epub/21765/pg21765.txt",
     "cita": "and pollute not the sacred springs;”",
     "respalda": "Diana la echó"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "the Bear, which men also call the Wain and which turns round ever in one place, facing Orion, and alone never dips into the stream of Oceanus.",
+    "respalda": "la Osa nunca baja al mar"
    }
   ],
   "sin_confirmar": [],
-  "huella": "ae3b08400f6f1454"
+  "huella": "c4bcd36c30e26ff5"
  },
  "ficha:casiopea": {
   "estado": "verificado",
@@ -3327,7 +3375,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "5f6bf194dc2b1c4f"
+  "huella": "086da9bcc8f5db3b"
  },
  "cap:casiopea|la_jactancia": {
   "estado": "verificado",

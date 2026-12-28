@@ -5185,8 +5185,8 @@
       {
         "id": "espejo_artemisa",
         "titulo": "El espejo de la caza",
-        "texto": "Al sur, en los bosques griegos, caza Artemisa: diosa de la caza y los animales, independiente y con su arco siempre listo. Skadi es su reflejo en la nieve, dueña de las montañas. Dos diosas que no necesitan permiso de nadie.",
-        "porque": "Ver a Skadi junto a Artemisa revela que la libertad y la caza tuvieron diosa en climas opuestos. El paisaje cambia; la independencia es la misma.",
+        "texto": "Al sur, en los bosques griegos, caza Artemisa, la diosa de la caza, con su arco siempre listo. Skadi es su reflejo en la nieve: también lleva arco y recorre las montañas detrás de los animales salvajes. Dos cazadoras que aman la montaña.",
+        "porque": "Ver a Skadi junto a Artemisa muestra que la caza tuvo diosa en climas opuestos. El paisaje cambia; el arco y la montaña se repiten.",
         "fuente": "espejo:artemisa",
         "estado": "publicado"
       }
@@ -5258,7 +5258,7 @@
       {
         "id": "base",
         "titulo": "El héroe que venció al dragón",
-        "texto": "Sigurd es el gran héroe de la mitología nórdica, conocido sobre todo por vencer al dragón Fafnir. Después de esa hazaña, descubrió que podía entender el idioma de los pájaros, que le advirtieron sobre una traición que se estaba preparando en su contra y así le salvaron la vida.",
+        "texto": "Sigurd es uno de los grandes héroes de la mitología nórdica, conocido sobre todo por vencer al dragón Fafnir. Después de esa hazaña, descubrió que podía entender el idioma de los pájaros, que le avisaron que alguien preparaba una traición contra él, y así le salvaron la vida.",
         "porque": "Sigurd es uno de los grandes héroes con dragón de las leyendas del norte: su historia se contó en poemas y sagas, y en Alemania lo llamaron Sigfrido.",
         "fuente": "descubrimiento",
         "estado": "publicado"
@@ -5274,8 +5274,8 @@
       {
         "id": "espejo_aquiles",
         "titulo": "El espejo del punto débil",
-        "texto": "Al sur, los griegos contaban a Aquiles: invencible en la batalla salvo por su talón, el único lugar por donde podían herirlo. En la versión alemana de su leyenda, donde se llama Sigfrido, Sigurd tiene una marca parecida: un punto de la espalda sin cubrir. Dos guerreros gigantes con una debilidad diminuta.",
-        "porque": "Poner a Sigurd frente a Aquiles revela que el 'héroe con un solo punto débil' es una idea que apareció sola en lugares lejanos. Habla de algo que todos sabemos: la fuerza total no existe.",
+        "texto": "Al sur, los griegos contaban de Aquiles: invencible en la batalla salvo por su talón, el único lugar por donde podían herirlo. En la versión alemana de su leyenda, donde se llama Sigfrido, Sigurd tiene una marca parecida: un punto de la espalda sin cubrir. Dos grandes guerreros con una debilidad diminuta.",
+        "porque": "Poner a Sigurd frente a Aquiles muestra que el héroe con un solo punto débil se contó en lugares muy distintos. Habla de algo que todos sabemos: nadie es fuerte del todo.",
         "fuente": "espejo:aquiles",
         "estado": "publicado"
       }
@@ -5347,7 +5347,7 @@
       {
         "id": "base",
         "titulo": "Las jinetes del cielo",
-        "texto": "Las Valquirias son jinetes del cielo con armaduras brillantes que cabalgan sobre las batallas, eligiendo a los guerreros más valientes. A quienes eligen, los llevan al Valhalla, el gran salón de Odín reservado para los héroes.",
+        "texto": "Las Valquirias son jinetes del cielo con armaduras brillantes que cabalgan sobre las batallas, eligiendo a los guerreros. A los héroes que eligen los llevan al Valhalla, el gran salón de Odín.",
         "porque": "Se cuenta que las auroras boreales eran el brillo de las armaduras de las Valquirias cruzando el cielo.",
         "fuente": "descubrimiento",
         "estado": "publicado"
@@ -5428,7 +5428,7 @@
         "id": "base",
         "titulo": "La ardilla mensajera",
         "texto": "Ratatosk es una ardilla que vive subiendo y bajando el gran árbol Yggdrasil todo el día, llevando mensajes de un extremo a otro. Lleva comentarios entre un águila que vive en la copa del árbol y un dragón que vive entre sus raíces, y los mantiene peleados con lo que les cuenta de cada uno.",
-        "porque": "Hasta en la mitología nórdica hay un personaje que muestra qué pasa cuando los mensajes se distorsionan al pasar de boca en boca.",
+        "porque": "Ratatosk muestra lo que pasa cuando alguien va y viene contando palabras hirientes: la pelea no se apaga nunca.",
         "fuente": "descubrimiento",
         "estado": "publicado"
       },
@@ -5507,15 +5507,15 @@
       {
         "id": "base",
         "titulo": "El lobo gigante",
-        "texto": "Fenrir es un lobo gigante tan fuerte que ninguna cadena común lograba sujetarlo. Los dioses, preocupados por su tamaño y su fuerza, le pidieron a los enanos que fabricaran una cinta mágica hecha de cosas imposibles: el sonido de los pasos de un gato, la barba de una mujer, las raíces de una montaña. Solo Tyr se animó a acercarse lo suficiente para que pudieran atarlo con ella.",
-        "porque": "Fenrir enseña que lo aparentemente frágil —una cinta hecha de cosas invisibles— puede terminar siendo lo más fuerte de todo. Su historia cierra junto con la carta de Tyr.",
+        "texto": "Fenrir es un lobo gigante tan fuerte que ninguna cadena común lograba sujetarlo. Los dioses, preocupados por su tamaño y su fuerza, les pidieron a los enanos que fabricaran una cinta mágica hecha de cosas imposibles: el sonido de los pasos de un gato, la barba de una mujer, las raíces de una montaña. Solo Tyr se animó a poner su mano en la boca del lobo para que se dejara atar.",
+        "porque": "La cinta parecía frágil y estaba hecha de cosas que no se ven ni se encuentran, y aun así terminó siendo lo más fuerte de todo.",
         "fuente": "descubrimiento",
         "estado": "publicado"
       },
       {
         "id": "cinta_imposible",
         "titulo": "La cinta imposible",
-        "texto": "Fenrir creció más rápido y más grande de lo que cualquiera esperaba, y ese crecimiento asustó a los dioses antes de que él hiciera nada malo. Rompió las dos cadenas que le pusieron, como si fuera un juego. Cuando llegó la cinta mágica —liviana, suave como la seda—, Fenrir dudó: pidió una garantía antes de dejarse atar. De todos los dioses que lo rodeaban, solo Tyr estuvo dispuesto a poner algo propio en juego, en vez de pedirle confianza a cambio de nada.",
+        "texto": "Fenrir creció más rápido y más grande de lo que cualquiera esperaba, y ese crecimiento asustó a los dioses antes de que él hiciera nada malo. Rompió las dos cadenas que le pusieron, como si fuera un juego. Cuando llegó la cinta mágica, liviana y suave como la seda, Fenrir dudó: pidió una garantía antes de dejarse atar. De todos los dioses que lo rodeaban, solo Tyr estuvo dispuesto a poner algo propio en juego, en vez de pedirle confianza a cambio de nada.",
         "porque": "Los nórdicos contaban esta historia desde el lado del miedo que Fenrir despertaba, pero también deja lugar para otra lectura: la de alguien que creció tanto que el mundo dejó de tolerarlo, sin que él hubiera hecho algo todavía. Tyr es el único que se hace cargo del engaño, y eso importa tanto como la cadena misma.",
         "fuente": "vinculo:tyr",
         "estado": "publicado"
@@ -5523,8 +5523,8 @@
       {
         "id": "reliquia_gleipnir",
         "titulo": "Seis cosas que no existen",
-        "texto": "Dos veces los dioses trajeron cadenas de hierro, cada una más gruesa que la anterior, y dos veces Fenrir las hizo volar en pedazos. Entonces mandaron un mensajero a los enanos del mundo subterráneo. Los enanos no usaron hierro. Pidieron seis ingredientes.\n\nEl ruido de los pasos de un gato. La barba de una mujer. Las raíces de una montaña. Los tendones de un oso. El aliento de un pez. La saliva de un pájaro.\n\nEl resultado parecía una cinta de seda. Fenrir lo miró con desconfianza, y tenía razón: si algo tan finito hacía falta con él, era porque tenía trampa. Cuanto más tiraba, más dura se ponía. El que cuenta la historia agrega, muy serio, la prueba de que es verdad: fijate que los gatos no hacen ruido al caminar, y que las montañas no tienen raíces. Se gastaron todas en la cinta.",
-        "porque": "Es una broma y es una idea profunda a la vez. Lo que una cadena no puede, lo puede algo que no se entiende. Los nórdicos sabían que las cosas más fuertes suelen no verse: una promesa, una regla, la confianza. Por eso la historia duele un poco. A Fenrir no lo venció el hierro, lo venció algo hecho con un engaño.",
+        "texto": "Dos veces los dioses trajeron una cadena, la segunda mucho más fuerte que la primera, y dos veces Fenrir la hizo volar en pedazos. Entonces mandaron un mensajero a los enanos del mundo subterráneo. Los enanos no hicieron otra cadena. Usaron seis ingredientes.\n\nEl ruido de los pasos de un gato. La barba de una mujer. Las raíces de una montaña. Los tendones de un oso. El aliento de un pez. La saliva de un pájaro.\n\nEl resultado parecía una cinta de seda. Fenrir lo miró con desconfianza, y tenía razón: si algo tan finito hacía falta con él, era porque tenía trampa. Cuanto más tiraba, más dura se ponía. El que cuenta la historia agrega, muy serio, la prueba de que es verdad: fijate que los gatos no hacen ruido al caminar, y que las montañas no tienen raíces. Se gastaron todas en la cinta.",
+        "porque": "Es una broma y es una idea profunda a la vez. Lo que una cadena no puede, lo puede algo que no se entiende. Las cosas más fuertes suelen no verse: una promesa, una regla, la confianza. Por eso la historia duele un poco. A Fenrir no lo venció una cadena, lo venció algo hecho con un engaño.",
         "fuente": "reliquia:gleipnir",
         "estado": "publicado"
       }
@@ -5603,8 +5603,8 @@
       {
         "id": "titanomaquia",
         "titulo": "La guerra que no evitó nada",
-        "texto": "Cuanto más se acercaba el momento que la profecía anunciaba, más se aferraba Cronos al trono. Reunió a los titanes y libró una guerra enorme —la Titanomaquia— contra los dioses jóvenes que crecían para reemplazarlo, un conflicto que sacudió cielo y tierra durante diez años. Puso en esa guerra toda su fuerza para no perder el poder. Pero al final la batalla la ganaron Zeus y sus hermanos, y Cronos perdió el trono de todas formas — exactamente lo que había querido evitar.",
-        "porque": "Cronos no cayó por sorpresa: cayó peleando con todo lo que tenía contra lo que más temía. El mito muestra que el esfuerzo puesto en evitar un cambio a la fuerza no lo detiene — muchas veces es ese mismo esfuerzo el que termina provocando la caída.",
+        "texto": "Cuanto más se acercaba el momento que la profecía anunciaba, más se aferraba Cronos al trono. Reunió a los titanes y libró una guerra enorme, la Titanomaquia, contra los dioses jóvenes que crecían para reemplazarlo. Durante diez años el cielo y la tierra temblaron. Cronos puso en esa guerra toda su fuerza para no perder el poder. Pero al final ganaron Zeus y sus hermanos, y Cronos perdió el trono de todas formas: justo lo que había querido evitar.",
+        "porque": "Cronos no cayó por sorpresa: cayó peleando con todo lo que tenía contra lo que más temía. El mito muestra que a veces, por querer frenar un cambio a la fuerza, uno termina apurando lo que más miedo le daba.",
         "fuente": "ordena:titanomaquia",
         "estado": "publicado"
       }
@@ -5674,9 +5674,9 @@
     "capitulos": [
       {
         "id": "base",
-        "titulo": "La mente táctica de los Argonautas",
-        "texto": "Medea era una hechicera de una lejana ciudad a la que llegó Jasón junto a los Argonautas en busca del vellocino de oro. Fue su inteligencia y su conocimiento de la magia lo que hizo posible la hazaña: ayudó a Jasón a superar las pruebas y cada obstáculo que le puso el rey que guardaba el vellocino. Sin su mente táctica, los Argonautas jamás hubieran vuelto a casa con el trofeo.",
-        "porque": "Medea muestra que las grandes hazañas de los mitos rara vez dependen de una sola persona: detrás de Jasón, la verdadera estratega era ella. Su inteligencia salta a la vista, aunque su historia después se vuelve más compleja.",
+        "titulo": "La hechicera que ayudó a los Argonautas",
+        "texto": "Medea era una hechicera de una ciudad muy lejana, adonde llegó Jasón con los Argonautas en busca del vellocino de oro. El rey que lo guardaba le puso a Jasón pruebas que parecían imposibles. Medea, que sabía de magia y de hierbas, lo ayudó a superarlas, y gracias a ella los Argonautas pudieron llevarse el tesoro.",
+        "porque": "Medea muestra que las grandes hazañas de los mitos pocas veces son de una sola persona: detrás de Jasón estaban la inteligencia y la magia de ella, aunque su historia después se vuelve más complicada.",
         "fuente": "descubrimiento",
         "estado": "publicado"
       },
@@ -5684,14 +5684,14 @@
         "id": "dragon_dormido",
         "titulo": "El dragón que nunca dormía",
         "texto": "El vellocino de oro colgaba de un árbol custodiado por un dragón que jamás cerraba los ojos. Ningún guerrero podía vencerlo peleando. Medea, que conocía las hierbas y sus efectos, preparó una pócima especial y se la puso en los ojos al dragón hasta dormirlo por primera vez en su vida. Mientras dormía, Jasón pudo acercarse y tomar el vellocino sin que nadie tuviera que pelear.",
-        "porque": "La solución de Medea no fue la fuerza, fue el conocimiento: entender cómo funciona algo —una planta, un veneno, un cuerpo— puede resolver un problema que ninguna espada resolvería. Es una clase de inteligencia que vale tanto como el coraje en batalla.",
+        "porque": "La solución de Medea no fue la fuerza, fue el conocimiento: saber cómo actúa una planta puede resolver un problema que ninguna espada resolvería. Es una clase de inteligencia que vale tanto como el coraje en la batalla.",
         "fuente": "ordena:dragon_dormido",
         "estado": "publicado"
       },
       {
         "id": "encrucijada_dientes",
         "titulo": "El plan escondido",
-        "texto": "Antes de la prueba, Medea se encontró con Jasón a escondidas en el templo de Hécate, la diosa de las encrucijadas. Ella era la hija del rey que quería verlo fracasar, y sabía exactamente qué iba a pasar en ese campo.\n\nLe dio un ungüento para que el fuego de los toros no lo quemara. Y le explicó lo más importante, lo que nadie más en el mundo le podía explicar: de los dientes van a brotar guerreros, y van a venir todos contra vos. No los enfrentes. Tirá una piedra grande entre ellos sin que te vean, y van a pelearse por ella como perros por la comida.\n\nCuando terminó de hablar, se quedó mirando el piso. Ayudar a Jasón era traicionar a su padre y tener que irse para siempre. Cuando llegó la prueba, todos vieron ganar a Jasón. El plan entero había sido de ella.",
+        "texto": "Antes de la prueba, Medea se encontró con Jasón a escondidas en el templo de Hécate, la diosa de las encrucijadas. Ella era la hija del rey que quería verlo fracasar, y sabía exactamente qué iba a pasar en ese campo.\n\nLe dio un ungüento para que el fuego de los toros no lo quemara. Y le explicó lo más importante: de los dientes van a brotar guerreros, y van a venir todos contra vos. No los enfrentes. Tirá una piedra grande entre ellos sin que te vean, y van a pelearse por ella como perros por la comida.\n\nCuando terminó de hablar, se quedó mirando el piso. Ayudar a Jasón era traicionar a su padre y tener que irse para siempre. Cuando llegó la prueba, todos vieron ganar a Jasón. El plan entero había sido de ella.",
         "porque": "Apolonio, el poeta que cuenta esta parte, le presta muchísima atención a lo que Medea piensa y duda esa noche. Le interesaba más la decisión que la pelea. El mito muestra algo que pasa seguido: detrás de una hazaña famosa suele haber alguien que tuvo la idea y no salió en la foto.",
         "fuente": "encrucijada:ejercito_brota",
         "estado": "publicado"
@@ -5762,25 +5762,25 @@
     "capitulos": [
       {
         "id": "base",
-        "titulo": "La administradora del inframundo",
-        "texto": "Hel es quien administra uno de los reinos de los muertos en la mitología nórdica, destinado a quienes no caen en batalla. Tiene un aspecto severo, pero no sale a buscar a nadie: recibe a quienes le llegan y le da a cada uno su lugar, un poco como Hades en la mitología griega. Vive en un salón propio, lejos de Asgard, y cumple su tarea con seriedad.",
-        "porque": "Hel es el espejo nórdico de Hades: a ninguno de los dos hace falta leerlo como un villano, sino como quien está a cargo de un reino que tenía que existir. Cada mitología necesitaba a alguien a cargo de ese territorio.",
+        "titulo": "La señora del reino de los muertos",
+        "texto": "Hel gobierna uno de los reinos de los muertos de la mitología nórdica: el de quienes no caen en batalla, como los que mueren de enfermedad o de viejos. Tiene una cara muy seria, y a cada uno que le mandan le da su lugar, un poco como Hades entre los griegos. Vive en un salón propio, lejos de Asgard.",
+        "porque": "Hel se parece a Hades: a ninguno de los dos hace falta leerlo como un villano, sino como quien cuida un reino que tenía que existir.",
         "fuente": "descubrimiento",
         "estado": "publicado"
       },
       {
         "id": "condicion_justa",
         "titulo": "La única condición",
-        "texto": "Cuando Balder murió, Asgard entero quedó de luto. Hel dijo que lo dejaría volver con una sola condición: que absolutamente todo en el mundo llorara por él —cada persona, cada animal, cada piedra. Se mandaron mensajeros a comprobarlo, y casi todo el mundo lloró. Pero una sola giganta se negó a derramar una lágrima. Por esa única excepción, la condición no se cumplió del todo, y Hel, fiel a su palabra, no dejó ir a Balder.",
-        "porque": "Hel no cambió la regla ni hizo una excepción, ni siquiera para calmar el dolor de todo un mundo. Ser justa significa aplicar la misma regla para todos, sin favoritismos — incluso cuando la respuesta que da duele.",
+        "texto": "Cuando Balder murió, Asgard entero quedó de luto. Hel dijo que lo dejaría volver con una sola condición: que absolutamente todo en el mundo llorara por él, cada persona, cada animal, cada piedra. Se mandaron mensajeros a pedirlo por todas partes, y casi todo el mundo lloró. Pero una sola giganta se negó a derramar una lágrima. Por esa única excepción, la condición no se cumplió del todo, y Hel, fiel a su palabra, no dejó ir a Balder.",
+        "porque": "Hel no cambió la regla ni hizo una excepción, ni siquiera para calmar el dolor de todo un mundo. Aplicó lo que había dicho, sin favoritos, aunque la respuesta doliera.",
         "fuente": "vinculo:balder",
         "estado": "publicado"
       },
       {
         "id": "espejo_hades",
         "titulo": "El espejo del inframundo",
-        "texto": "Lejos del norte, los griegos tenían a Hades cuidando su propio reino de los muertos. Hel comparte con él la calma y el peso de administrar un mundo entero. Dos figuras tranquilas, encargadas de lo que sigue.",
-        "porque": "Ver a Hel junto a Hades enseña que las dos culturas entendían ese lugar como necesario, no como amenaza. El respeto, no el miedo, es lo que las dos historias piden.",
+        "texto": "Lejos del norte, los griegos tenían a Hades cuidando su propio reino de los muertos, allá abajo de la tierra. Hel, como él, tiene un mundo entero a su cargo. Dos señores de las sombras, cada uno en su casa, recibiendo a los que llegan.",
+        "porque": "Ver a Hel junto a Hades muestra que las dos culturas imaginaron que los muertos tenían un lugar, y alguien que se ocupaba de él.",
         "fuente": "espejo:hades",
         "estado": "publicado"
       }
@@ -5853,7 +5853,7 @@
         "id": "base",
         "titulo": "El puente entre Troya y Roma",
         "texto": "Eneas era un príncipe troyano que logró escapar de su ciudad cuando esta cayó, cargando a su padre anciano sobre los hombros y llevando de la mano a su hijo pequeño. Después de un largo viaje por el mar, lleno de pruebas y desvíos, llegó a las costas de Italia. Ahí sentó las bases de un nuevo pueblo, cuyos descendientes con el tiempo fundarían la ciudad de Roma.",
-        "porque": "Eneas es el puente entre dos mitologías: empieza como héroe troyano y termina como el antepasado legendario de los romanos. Su historia explica cómo un pueblo entero podía sentirse heredero directo de los héroes griegos.",
+        "porque": "Eneas es el puente entre dos historias: empieza como héroe de Troya y termina como el antepasado legendario de los romanos. Así un pueblo entero podía sentirse heredero de los héroes de aquella famosa guerra.",
         "fuente": "descubrimiento",
         "estado": "publicado"
       },
@@ -5861,7 +5861,7 @@
         "id": "reina_cartago",
         "titulo": "La reina de Cartago",
         "texto": "Después de escapar de Troya en llamas, Eneas y su gente llegaron náufragos y agotados a las costas de África. Ahí gobernaba Dido, una reina que estaba construyendo desde cero una ciudad nueva: Cartago. En vez de rechazarlos, los recibió con generosidad, les dio comida, refugio y un lugar en su corte. Eneas podría haberse quedado para siempre en esa ciudad que crecía tan rápido y con tanta fuerza. Pero los dioses tenían otro destino para él: no fundar una ciudad ajena, sino la suya propia, muy lejos de ahí. La despedida fue el precio de un destino que no había elegido del todo.",
-        "porque": "Los romanos contaban este mito para explicar algo incómodo: a veces el deber pide dejar atrás algo bueno, incluso a alguien que te trató con generosidad total. Eneas no se va porque Cartago esté mal — se va porque su historia todavía no había terminado de escribirse, y esa historia estaba en otro lugar.",
+        "porque": "Los romanos contaban este mito para explicar algo incómodo: a veces el deber pide dejar atrás algo bueno, incluso a alguien que te trató con toda generosidad. Eneas no se va porque Cartago esté mal. Se va porque su historia todavía no había terminado, y el final estaba en otro lugar.",
         "fuente": "vinculo:dido",
         "estado": "publicado"
       },
@@ -5940,7 +5940,7 @@
       {
         "id": "base",
         "titulo": "El que resolvió el acertijo de la Esfinge",
-        "texto": "Edipo es recordado sobre todo por un desafío: llegó a las puertas de Tebas cuando la ciudad estaba bloqueada por la Esfinge, una criatura que no dejaba pasar a nadie que no resolviera su acertijo. Muchos lo habían intentado antes y habían fallado. Edipo escuchó la pregunta —qué camina en cuatro patas de mañana, en dos al mediodía y en tres a la tarde— y respondió sin dudar: el ser humano. La Esfinge, vencida por primera vez, dejó libre el camino, y Edipo fue coronado rey de Tebas por haber resuelto lo que nadie más pudo.",
+        "texto": "Edipo es recordado sobre todo por un desafío: llegó a las puertas de Tebas cuando la ciudad estaba bloqueada por la Esfinge, una criatura que no dejaba pasar a nadie que no resolviera su acertijo. Muchos lo habían intentado antes y habían fallado. Edipo escuchó la pregunta, qué camina en cuatro patas de mañana, en dos al mediodía y en tres a la tarde, y respondió: el ser humano. La Esfinge, vencida por primera vez, dejó libre el camino, y Edipo fue coronado rey de Tebas por haber resuelto lo que nadie más pudo.",
         "porque": "La historia de Edipo, en esta parte del mito, celebra el poder de una mente que no se rinde ante un problema difícil. Los griegos lo recordaban como el hombre cuyo ingenio abrió las puertas de una ciudad entera.",
         "fuente": "descubrimiento",
         "estado": "publicado"
@@ -6020,7 +6020,7 @@
       {
         "id": "base",
         "titulo": "La mujer por la que zarparon mil barcos",
-        "texto": "Helena era conocida en toda Grecia por una belleza que se convirtió en leyenda. Cuando terminó viviendo en Troya, lejos de Esparta, los reyes griegos reunieron una flota enorme —«mil barcos», dice la expresión— para ir a buscarla, y así comenzó la guerra de Troya. Ella quedó, para siempre, como el nombre que la historia asocia al inicio de ese conflicto, aunque las razones reales de una guerra siempre fueron más complicadas que una sola persona.",
+        "texto": "Helena era conocida en toda Grecia por una belleza que se convirtió en leyenda. Cuando terminó viviendo en Troya, lejos de Esparta, los reyes griegos reunieron una flota enorme para ir a buscarla («mil barcos», dice la expresión), y así comenzó la guerra de Troya. Ella quedó para siempre como el nombre que la historia une al comienzo de esa guerra, aunque las razones de una guerra siempre son más complicadas que una sola persona.",
         "porque": "La frase «el rostro que lanzó mil barcos», escrita muchos siglos después por un poeta inglés, invita a pensar en causas y consecuencias: un solo hecho, ampliado por el orgullo de los reyes, pudo desatar una guerra de diez años.",
         "fuente": "descubrimiento",
         "estado": "publicado"
@@ -6028,7 +6028,7 @@
       {
         "id": "promesa_afrodita",
         "titulo": "La promesa de Afrodita",
-        "texto": "Todo empezó lejos de Helena, en una fiesta donde tres diosas se disputaban una manzana de oro. Afrodita, para ganar el favor de un príncipe llamado Paris, le prometió algo enorme: el amor de la mujer más hermosa del mundo. Esa mujer era Helena. Ella nunca pidió ser parte de esa promesa, ni votó en esa disputa, pero terminó siendo el centro de una decisión que no tomó. Cuando Paris llegó a buscarla, una cadena de decisiones ajenas —una manzana, un juicio, una promesa— se convirtió en la guerra más grande que los griegos contaron jamás, con Helena en el medio, sin haber elegido estar ahí.",
+        "texto": "Todo empezó lejos de Helena, en una fiesta donde tres diosas se disputaban una manzana de oro. Afrodita, para ganar el favor de un príncipe llamado Paris, le prometió algo enorme: el amor de la mujer más hermosa del mundo. Esa mujer era Helena. Ella nunca pidió ser parte de esa promesa, ni tuvo nada que ver con la pelea de las diosas, pero quedó en el medio de una decisión que no tomó. Cuando Paris llegó a buscarla, todo lo que otros habían decidido (una manzana, un juicio, una promesa) terminó en una guerra enorme, con Helena en el centro sin haberlo elegido.",
         "porque": "Este mito sigue directamente la historia de la Manzana Dorada de Afrodita: una sola decisión, tomada en un instante por otras personas, puede convertir a alguien en el centro de algo enorme sin que haya elegido nada. Helena muestra un peso muy humano: cargar con las consecuencias de decisiones que otros tomaron por una.",
         "fuente": "vinculo:afrodita",
         "estado": "publicado"
@@ -6100,15 +6100,15 @@
         "id": "base",
         "titulo": "La que decía la verdad y nadie le creía",
         "texto": "Casandra recibió de Apolo el don de ver el futuro con total claridad. Pero ese regalo llegó con una condición cruel: nadie jamás le creería, sin importar cuánta razón tuviera. Advirtió sobre el peligro que se acercaba a Troya una y otra vez, y una y otra vez la ignoraron, hasta que todo lo que había predicho se cumplió.",
-        "porque": "Casandra es uno de los símbolos más potentes de la mitología griega: la experiencia de decir la verdad y que nadie la escuche. Hoy todavía se usa su nombre para hablar de advertencias reales que la gente prefiere no creer.",
+        "porque": "Casandra es un símbolo muy potente de la mitología griega: la experiencia de decir la verdad y que nadie la escuche, aunque sea para avisar de un peligro real.",
         "fuente": "descubrimiento",
         "estado": "publicado"
       },
       {
         "id": "don_precio",
         "titulo": "El don y su precio",
-        "texto": "Apolo, dios de la profecía, quiso conquistar el corazón de Casandra y le regaló algo que ningún mortal tenía: la capacidad de ver el futuro con total claridad. Pero Casandra no le correspondió, y Apolo no le quitó el don que ya le había dado. Dolido, le agregó una condición cruel: seguiría viendo el futuro exacto, pero nadie —nunca, por más que ella insistiera— le iba a creer una sola palabra. Desde ese día, Casandra ve con claridad lo que va a pasar y lo dice en voz alta, mientras todos a su alrededor sacuden la cabeza y siguen de largo.",
-        "porque": "La historia de Casandra cuenta algo que da mucho miedo: saber la verdad y no tener manera de que te crean. Es un don que se parece a un castigo porque separa el conocimiento del poder de actuar sobre él — y esa distancia es una de las tragedias más silenciosas que existen.",
+        "texto": "Apolo, dios de la profecía, quiso conquistar el corazón de Casandra y le hizo un regalo maravilloso: el don de ver el futuro. Pero Casandra no le correspondió, y Apolo no le quitó lo que ya le había dado. Dolido, le agregó una condición cruel: seguiría viendo lo que iba a pasar, pero nadie, por más que ella insistiera, le iba a creer. Desde ese día, Casandra ve lo que viene y lo dice en voz alta, mientras todos a su alrededor sacuden la cabeza y siguen de largo.",
+        "porque": "La historia de Casandra cuenta algo que da mucha angustia: saber la verdad y no tener manera de que te crean. Por eso su don se parece a un castigo: ve el peligro y no puede frenarlo.",
         "fuente": "vinculo:apolo",
         "estado": "publicado"
       }
@@ -6180,7 +6180,7 @@
       {
         "id": "base",
         "titulo": "La maga de la isla",
-        "texto": "Circe vive en una isla remota, donde domina la magia como pocas figuras de la mitología griega. Cuando Ulises y su tripulación llegaron a su isla en medio de su largo regreso a casa, ella usó sus hechizos para transformarlos, hasta que Ulises, con ayuda e ingenio, logró que los devolviera a su forma original. Después de ese comienzo tenso, Circe terminó ayudando a Ulises a seguir su camino, compartiendo con él consejos que le sirvieron para el resto del viaje.",
+        "texto": "Circe vive en una isla remota, donde domina la magia como pocas figuras de la mitología griega. Cuando Ulises y su tripulación llegaron a su isla en medio de su largo regreso a casa, ella usó sus hechizos para transformar a varios de sus hombres, hasta que Ulises, con ayuda e ingenio, logró que les devolviera su forma original. Después de ese comienzo tenso, Circe terminó ayudando a Ulises a seguir su camino, con consejos que le sirvieron para el resto del viaje.",
         "porque": "Circe muestra que en los mitos griegos la magia no es solo un peligro: también puede ser sabiduría, si se sabe cómo acercarse a ella con respeto e inteligencia.",
         "fuente": "descubrimiento",
         "estado": "publicado"
@@ -6188,7 +6188,7 @@
       {
         "id": "maga_isla",
         "titulo": "La maga de la isla",
-        "texto": "En su isla, Circe recibía a los marineros perdidos con un banquete espléndido... y una copa con hierbas mágicas que los transformaba en cerdos. Cuando Ulises llegó con su tripulación, varios de sus hombres cayeron en la misma trampa. Pero Hermes le había dado a Ulises una hierba protectora en el camino hacia la casa de la maga, y cuando Circe intentó su magia con él, no funcionó. Sorprendida —nadie había resistido su poder antes—, Circe entendió quién era: Ulises, de quien Hermes le había hablado. Él le hizo jurar que no le haría daño, y ella devolvió a los marineros su forma humana, dejando que Ulises y su gente se quedaran en la isla un tiempo, como huéspedes y no como prisioneros.",
+        "texto": "En su isla, Circe recibía a los marineros perdidos con un banquete espléndido... y una copa con hierbas mágicas que los transformaba en cerdos. Cuando Ulises llegó con su tripulación, varios de sus hombres cayeron en la misma trampa. Pero Hermes le había dado a Ulises una hierba protectora en el camino hacia la casa de la maga, y cuando Circe intentó su magia con él, no funcionó. Sorprendida, porque nadie había resistido su poder antes, Circe entendió quién era: Ulises, de quien Hermes le había hablado. Él le hizo jurar que no le haría daño, y ella devolvió a los marineros su forma humana. Ulises y su gente se quedaron en la isla un tiempo, como huéspedes y no como prisioneros.",
         "porque": "Circe no es una villana en este mito: puede leerse como una maga que solo se frena ante quien llega preparado, y que después se vuelve aliada. La historia deja pensar que el poder de verdad no está en dominar siempre, sino en reconocer cuándo alguien merece un trato de igual a igual.",
         "fuente": "vinculo:odiseo",
         "estado": "publicado"
@@ -6260,7 +6260,7 @@
       {
         "id": "base",
         "titulo": "Los hermanos fundadores de Roma",
-        "texto": "Rómulo y Remo eran hermanos gemelos que, según la leyenda, fueron abandonados de bebés cerca de un río y criados por una loba que los encontró y los cuidó como si fueran suyos. Cuando crecieron, decidieron fundar una ciudad nueva en el lugar donde habían sido rescatados. Tuvieron una diferencia muy fuerte sobre cómo debía ser esa ciudad, y finalmente fue Rómulo quien le dio forma y nombre: Roma.",
+        "texto": "Rómulo y Remo eran hermanos gemelos que, según la leyenda, fueron abandonados de bebés cerca de un río y criados por una loba que los encontró y los cuidó como si fueran suyos. Cuando crecieron, decidieron fundar una ciudad nueva cerca del lugar donde habían sido rescatados. Tuvieron una pelea muy fuerte sobre dónde levantarla, y finalmente fue Rómulo quien le dio forma y nombre: Roma.",
         "porque": "La imagen de los gemelos amamantados por una loba se convirtió en el símbolo más famoso del origen de Roma: una ciudad que, según su propio mito fundador, nació de la supervivencia y no de la comodidad.",
         "fuente": "descubrimiento",
         "estado": "publicado"
@@ -6268,8 +6268,8 @@
       {
         "id": "estirpe_troyano",
         "titulo": "La estirpe del troyano",
-        "texto": "Cuando Troya cayó en llamas, Eneas escapó cargando a su padre en la espalda y llevando de la mano a su hijo pequeño. Cruzó el mar durante años buscando la tierra que los dioses le habían prometido, hasta fundar en Italia el linaje del que, generaciones después, nacería Roma. Rómulo y Remo son parte de esa cadena: hijos de esa misma sangre troyana que un día tuvo que huir de una ciudad destruida. La ciudad más grande que conoció el mundo antiguo no nació de la nada: nació de la semilla de otra ciudad que ya no existía.",
-        "porque": "Los romanos amaban contar que su origen venía de una tragedia convertida en comienzo: Troya cae, pero de sus cenizas sale la estirpe que fundará Roma siglos después. Es la manera antigua de decir que ninguna historia empieza sola — siempre hay una causa más vieja detrás, aunque haya que cruzar generaciones para verla.",
+        "texto": "Cuando Troya cayó en llamas, Eneas escapó cargando a su padre en la espalda y llevando de la mano a su hijo pequeño. Cruzó el mar durante años buscando la tierra que los dioses le habían prometido, y en Italia empezó la familia de la que, muchas generaciones después, nacería Roma. Rómulo y Remo son parte de esa cadena: llevan la misma sangre troyana que un día tuvo que huir de una ciudad destruida. Así, Roma no salió de la nada: nació de la semilla de otra ciudad que ya no existía.",
+        "porque": "Los romanos amaban contar que su origen venía de una tragedia convertida en comienzo: Troya cae, pero de sus cenizas sale la estirpe que fundará Roma siglos después. Es la manera antigua de decir que ninguna historia empieza sola: siempre hay una causa más vieja detrás, aunque haya que cruzar generaciones para verla.",
         "fuente": "vinculo:eneas",
         "estado": "publicado"
       },
@@ -6347,17 +6347,17 @@
     "capitulos": [
       {
         "id": "base",
-        "titulo": "El líder de la gran flota",
-        "texto": "Agamenón fue el rey que logró algo que nadie más había conseguido antes: reunir a todos los reyes y héroes de Grecia bajo un solo mando para navegar juntos hacia Troya. Ser el líder de una flota tan enorme le dio un poder inmenso, pero también un orgullo que varias veces lo enfrentó con sus propios aliados, incluso con Aquiles, su guerrero más valioso. Diez años de guerra pusieron a prueba ese liderazgo una y otra vez.",
-        "porque": "Agamenón muestra el costo del orgullo en el liderazgo: reunir a tantos héroes bajo un mismo mando fue una hazaña enorme, pero mantenerlos unidos costó mucho más de lo que él esperaba.",
+        "titulo": "El rey de la gran flota",
+        "texto": "Agamenón fue el rey que logró algo que nadie había conseguido antes: reunir a todos los reyes y héroes de Grecia bajo un solo mando para navegar juntos hacia Troya. Estar al frente de una flota tan enorme lo hizo muy poderoso, pero también muy orgulloso, y más de una vez se peleó con los suyos, incluso con Aquiles, su mejor guerrero. Diez años de guerra pusieron a prueba al gran rey una y otra vez.",
+        "porque": "Agamenón muestra lo que cuesta el orgullo cuando uno manda: juntar a tantos héroes fue una hazaña enorme, pero mantenerlos unidos le costó mucho más de lo que esperaba.",
         "fuente": "descubrimiento",
         "estado": "publicado"
       },
       {
         "id": "ofensa_aquiles",
         "titulo": "La ofensa",
-        "texto": "En el décimo año de la guerra de Troya, Agamenón, el rey que comandaba a todos los griegos, tomó una decisión que cambió el curso de la guerra: le quitó a Aquiles algo que le pertenecía por derecho, solo para demostrar quién mandaba. No midió el costo. Aquiles, el mejor guerrero del ejército, se retiró ofendido a su tienda y se negó a volver a pelear. Sin él, los griegos empezaron a perder terreno, y muchos pagaron con su vida la soberbia de un líder que priorizó su orgullo por encima de su ejército entero.",
-        "porque": "Este mito es la otra cara de El Costo de la Impulsividad de Aquiles: la misma ofensa, contada desde quien la causó. La historia advierte sobre un peligro real del liderazgo: un líder que humilla a su mejor gente para probar su autoridad no gana nada — pone en riesgo a todos los que dependen de él.",
+        "texto": "En el décimo año de la guerra de Troya, Agamenón, el rey que mandaba a todos los griegos, tomó una decisión que lo cambió todo: le quitó a Aquiles un premio que era suyo, solo para demostrar quién mandaba. No pensó en lo que iba a pasar. Aquiles, el mejor guerrero del ejército, se fue ofendido a su tienda y se negó a volver a pelear. Sin él, los griegos empezaron a perder, y muchos pagaron muy caro el orgullo de su rey.",
+        "porque": "Es la pelea de Agamenón y Aquiles mirada desde quien la empezó. Quien humilla a su mejor compañero para mostrar que manda no gana nada: pone en peligro a todos los que dependen de él.",
         "fuente": "vinculo:aquiles",
         "estado": "publicado"
       }
@@ -6589,7 +6589,7 @@
         "id": "base",
         "titulo": "La princesa que llegó a las estrellas",
         "texto": "Andrómeda era una princesa cuyo destino parecía sellado frente a un peligro enorme que amenazaba su reino. Perseo, que volvía de su hazaña contra Medusa, la encontró justo a tiempo y la ayudó a salir de esa situación imposible. Su historia terminó tan bien recordada que los griegos la imaginaron para siempre entre las estrellas, formando su propia constelación.",
-        "porque": "Andrómeda conecta directo con la carta de Perseo, y muestra cómo los griegos convertían a sus personajes favoritos en constelaciones: una forma de decir que esa historia iba a poder leerse en el cielo para siempre.",
+        "porque": "La historia de Andrómeda va de la mano de la de Perseo. Los griegos la pusieron en el cielo como constelación: una forma de que esa aventura pudiera leerse en las estrellas para siempre.",
         "fuente": "descubrimiento",
         "estado": "publicado"
       },
@@ -6749,7 +6749,7 @@
         "id": "base",
         "titulo": "La ninfa de la isla lejana",
         "texto": "Calipso es una ninfa que vive en una isla remota y hermosa, escondida en medio del mar. Cuando Ulises naufragó cerca de su costa, ella lo recibió y lo cuidó durante un largo tiempo en su viaje de regreso a casa. Con el paso de los años, y con ayuda de los propios dioses, Ulises finalmente pudo retomar su camino hacia Ítaca.",
-        "porque": "Calipso forma parte del ciclo de aventuras de Ulises: cada isla de su viaje representa una prueba distinta, y la de ella es la de quedarse cómodo demasiado tiempo lejos del objetivo final.",
+        "porque": "Calipso es una de las paradas del largo viaje de Ulises: su isla era hermosa y ella quería que se quedara, pero él nunca dejó de extrañar su casa.",
         "fuente": "descubrimiento",
         "estado": "publicado"
       },
@@ -6909,7 +6909,7 @@
         "id": "base",
         "titulo": "La ninfa que se volvió laurel",
         "texto": "Dafne era una ninfa que quería vivir libre, sin atarse a nadie. Cuando Apolo, prendado de ella, la persiguió sin darle descanso, Dafne pidió ayuda a su padre, un dios del río, justo antes de que la alcanzara. Su pedido se cumplió de una manera inesperada: sus pies echaron raíces, su piel se cubrió de corteza y sus brazos se volvieron ramas, hasta convertirse en el primer árbol de laurel.",
-        "porque": "El mito de Dafne explica por qué el laurel fue desde entonces el árbol sagrado de Apolo, y por qué las coronas de laurel —como las que reciben ganadores y poetas— vienen de esta historia.",
+        "porque": "El mito de Dafne explica por qué el laurel fue desde entonces el árbol sagrado de Apolo, y de dónde vienen las coronas de laurel que se les ponían a los que ganaban.",
         "fuente": "descubrimiento",
         "estado": "publicado"
       },
@@ -7148,7 +7148,7 @@
       {
         "id": "base",
         "titulo": "La reina guerrera de las amazonas",
-        "texto": "Pentesilea era la reina de las amazonas, un pueblo legendario de guerreras extraordinarias. Cuando llegó a Troya para pelear del lado de los troyanos, se ganó el respeto de amigos y enemigos por igual gracias a su valentía y su destreza en la batalla. Su nombre quedó como uno de los símbolos más fuertes de coraje femenino en toda la mitología griega.",
+        "texto": "Pentesilea era la reina de las amazonas, un pueblo legendario de guerreras extraordinarias. Cuando llegó a Troya para pelear del lado de los troyanos, se ganó el respeto de amigos y enemigos por su valentía y su destreza en la batalla. Desde entonces, su nombre se recuerda como ejemplo de coraje.",
         "porque": "Pentesilea representa a las amazonas como un pueblo de guerreras poderosas, en un mundo de mitos donde casi todos los grandes guerreros eran varones. Su coraje la volvió leyenda propia.",
         "fuente": "descubrimiento",
         "estado": "publicado"
@@ -7228,7 +7228,7 @@
       {
         "id": "base",
         "titulo": "El juez de las tres diosas",
-        "texto": "Paris, príncipe de Troya, fue elegido para resolver una disputa entre tres diosas —Hera, Atenea y Afrodita— sobre quién era la más hermosa. Cada una le ofreció un regalo distinto a cambio de su voto, y Paris eligió el que le ofrecía Afrodita. Esa decisión, aparentemente pequeña, terminó encadenando los hechos que llevaron a la guerra de Troya.",
+        "texto": "Paris, príncipe de Troya, fue elegido para resolver una disputa entre tres diosas, Hera, Atenea y Afrodita, sobre quién era la más hermosa. Cada una le ofreció un regalo distinto a cambio de su voto, y Paris eligió el que le ofrecía Afrodita. Esa decisión, aparentemente pequeña, terminó encadenando los hechos que llevaron a la guerra de Troya.",
         "porque": "El «juicio de Paris» es un buen ejemplo de cómo una sola decisión, tomada en un momento tranquilo, puede desatar consecuencias enormes tiempo después. Hace pensar en el peso oculto de elegir.",
         "fuente": "descubrimiento",
         "estado": "publicado"
@@ -7316,7 +7316,7 @@
         "id": "vinculo_artemisa",
         "titulo": "La compañera de caza",
         "texto": "Calisto era una de las compañeras más cercanas de Artemisa, parte del grupo de cazadoras que recorría los bosques sin depender de nadie más. Compartían la misma vida salvaje, la misma libertad. Cuando la vida de Calisto cambió para siempre por decisiones que no fueron suyas, fue Zeus quien la puso entre las estrellas como la Osa Mayor, para que nunca se perdiera del todo. Artemisa, arriba en el monte, y Calisto, arriba en el cielo: dos formas distintas de quedarse para siempre en lo alto.",
-        "porque": "Así se explica por qué, desde Grecia, la Osa Mayor nunca se esconde. Se puede leer que algunas conexiones —como la de Calisto con su grupo de caza— dejan una marca tan fuerte que ni un cambio enorme logra borrarla del todo.",
+        "porque": "Desde Grecia, la Osa Mayor nunca se esconde: da vueltas en el cielo sin bajar al mar. Y su historia deja pensar que a alguien le pueden cambiar la vida sin que lo haya elegido, y aun así seguir brillando.",
         "fuente": "vinculo:artemisa",
         "estado": "publicado"
       }
@@ -7370,7 +7370,7 @@
       {
         "id": "base",
         "titulo": "La reina en su trono",
-        "texto": "Casiopea era una reina tan orgullosa que se comparaba con las diosas del mar. Como recuerdo, quedó en el cielo sentada en su trono, girando alrededor de la estrella polar para siempre.",
+        "texto": "Casiopea era una reina tan orgullosa que se comparaba con las diosas del mar. Por eso quedó en el cielo sentada en su trono, girando cerca de la estrella polar para siempre.",
         "porque": "Desde el norte, su forma de W se ve todo el año. La historia cuenta que presumir demasiado también deja marca… hasta en el cielo.",
         "fuente": "descubrimiento",
         "estado": "publicado"
