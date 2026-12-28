@@ -605,6 +605,18 @@
     "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
     "cita": "when she was ready to bear great Zeus, the youngest of her children.",
     "respalda": "Zeus, el hijo menor"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "And, having dethroned their father, they brought up their",
+    "respalda": "Cronos reemplazó a su padre"
+   },
+   {
+    "obra": "Hesíodo, Teogonía",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "But the son of Cronos and the other deathless gods whom rich-haired Rhea bare from union with Cronos",
+    "respalda": "los hijos de Cronos son inmortales"
    }
   ],
   "sin_confirmar": [],
@@ -654,10 +666,34 @@
     "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
     "cita": "but they themselves cast lots for the sovereignty, and to Zeus was allotted the dominion of the sky, to Poseidon the dominion of the sea, and to Pluto the dominion in Hades.",
     "respalda": "Zeus, Poseidón y Hades se repartieron cielo, mar y mundo de abajo"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "But he again bound and shut them up in Tartarus, and wedded his sister Rhea",
+    "respalda": "Cronos volvió a encerrarlos"
+   },
+   {
+    "obra": "Hesíodo, Teogonía",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "The boundless sea rang terribly around, and the earth crashed loudly",
+    "respalda": "la guerra sacudía tierra, mar y cielo"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca 1.1.2",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "But them Sky bound and cast into Tartarus",
+    "respalda": "Urano los encerró"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca 1.1.5",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "But he again bound and shut them up in Tartarus",
+    "respalda": "Cronos los volvió a encerrar"
    }
   ],
   "sin_confirmar": [],
-  "huella": "06cfa26b9d438add"
+  "huella": "6fb82517984b7a29"
  },
  "ficha:medea": {
   "estado": "verificado",
@@ -779,7 +815,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "9023a4cb7fba5d8f"
+  "huella": "1e0c6af0b743d7d0"
  },
  "cap:medea|dragon_dormido": {
   "estado": "verificado",
@@ -834,7 +870,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "70b8c41bfe6f24ca"
+  "huella": "80e374f8a76f0f49"
  },
  "cap:medea|encrucijada_dientes": {
   "estado": "verificado",
@@ -1090,7 +1126,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "e436a2d9319cb02a"
+  "huella": "53c64a59cf67a4ee"
  },
  "ficha:helena": {
   "estado": "verificado",
@@ -1188,7 +1224,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "3dd673faa7d12ef6"
+  "huella": "b1bf68aead5dba76"
  },
  "cap:helena|promesa_afrodita": {
   "estado": "verificado",
@@ -1231,7 +1267,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "4f873a143e742c0b"
+  "huella": "35934aee0abbf563"
  },
  "ficha:casandra": {
   "estado": "verificado",
@@ -1317,7 +1353,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "9d506a133e14a0aa"
+  "huella": "3048e016f5a1d8b1"
  },
  "cap:casandra|don_precio": {
   "estado": "verificado",
@@ -1360,7 +1396,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "efc46a15cc7b0adf"
+  "huella": "e82d375693a04e4e"
  },
  "ficha:circe": {
   "estado": "verificado",
@@ -1494,7 +1530,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "c5e503ef39ecd246"
+  "huella": "f5f58f0201c14689"
  },
  "cap:circe|maga_isla": {
   "estado": "verificado",
@@ -1564,6 +1600,12 @@
     "url": "https://www.gutenberg.org/cache/epub/1727/pg1727.txt",
     "cita": "Never yet was any man able to stand so much as a taste of the herb I gave you",
     "respalda": "nadie había resistido"
+   },
+   {
+    "obra": "Homero, Odisea (Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/1727/pg1727.txt",
+    "cita": "Eurylochus hurried back to tell me about the sad fate of our comrades",
+    "respalda": "Euríloco volvió a avisar"
    }
   ],
   "sin_confirmar": [],
@@ -1653,7 +1695,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "9f6751cf6e93bc7e"
+  "huella": "ed0988d27de9da9c"
  },
  "cap:agamenon|ofensa_aquiles": {
   "estado": "verificado",
@@ -1782,7 +1824,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "6730acda0ab4dbc5"
+  "huella": "175a45e679bba968"
  },
  "cap:eros|dos_flechas": {
   "estado": "verificado",
@@ -1929,7 +1971,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "0332a28dbaee27eb"
+  "huella": "7369812cb9f7a242"
  },
  "cap:andromeda|rescate": {
   "estado": "verificado",
@@ -1975,10 +2017,16 @@
     "url": "https://www.gutenberg.org/cache/epub/36741/pg36741.txt",
     "cita": "The four constellations to which I refer bear the names of Andromeda, Perseus, Cassiopeia, and Cepheus, and are sometimes called, collectively, the Royal Family.",
     "respalda": "las cuatro constelaciones vecinas"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "fitted the sandals to his ankles, and put the cap on his head",
+    "respalda": "Perseo vuela con sandalias aladas"
    }
   ],
   "sin_confirmar": [],
-  "huella": "57577864f60d22e8"
+  "huella": "8d5ee31d6fe7ee6b"
  },
  "ficha:nausicaa": {
   "estado": "verificado",
@@ -2439,6 +2487,12 @@
     "url": "https://www.gutenberg.org/cache/epub/1666/pg1666.txt",
     "cita": "Take this box and to Hell to Proserpina, and desire her to send me a little of her beauty, as much as will serve me the space of one day, and say that such as I had is consumed away since my sonne",
     "respalda": "bajar al reino de los muertos"
+   },
+   {
+    "obra": "Apuleyo, El asno de oro",
+    "url": "https://www.gutenberg.org/cache/epub/1666/pg1666.txt",
+    "cita": "she heard a voyce without any body, that sayd",
+    "respalda": "palacio atendido por voces"
    }
   ],
   "sin_confirmar": [],
@@ -2589,7 +2643,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "3327dbb4cf9fb447"
+  "huella": "2bc3d362980580a7"
  },
  "cap:dafne|laurel_de_apolo": {
   "estado": "verificado",
@@ -2943,10 +2997,16 @@
     "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
     "cita": "She was queen of the Amazons, who dwelt about the river Thermodon, a people great in war;",
     "respalda": "mujeres que peleaban y gobernaban"
+   },
+   {
+    "obra": "Proclo, resumen de la Etiópida",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "by the five books of the _Aethiopis_, the work of Arctinus of Miletus. Their contents are as follows",
+    "respalda": "el poema se conoce por un resumen"
    }
   ],
   "sin_confirmar": [],
-  "huella": "db4a2e149631a88f"
+  "huella": "72d9292bd516d984"
  },
  "cap:pentesilea|doce_compañeras": {
   "estado": "verificado",
@@ -3277,7 +3337,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "c4bcd36c30e26ff5"
+  "huella": "fcf022bb1135ab87"
  },
  "ficha:casiopea": {
   "estado": "verificado",
@@ -3381,7 +3441,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "086da9bcc8f5db3b"
+  "huella": "a0f1c511622a840f"
  },
  "cap:casiopea|la_jactancia": {
   "estado": "verificado",
@@ -3552,7 +3612,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "cf452f5355a4d2ea"
+  "huella": "43e510cf1159fb6c"
  },
  "cap:orion|escorpion": {
   "estado": "verificado",
@@ -3595,7 +3655,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "4ad66a52c8e0d396"
+  "huella": "27b6d1a29e2038d1"
  },
  "ficha:castor_polux": {
   "estado": "verificado",
@@ -3702,10 +3762,16 @@
     "url": "https://www.gutenberg.org/cache/epub/20769/pg20769.txt",
     "cita": "Castor and Pollux, in Gemini, point southeast to it.",
     "respalda": "las dos estrellas brillantes llevan sus nombres"
+   },
+   {
+    "obra": "Píndaro, Nemea 10",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0033/tlg003/tlg0033.tlg003.perseus-eng2.xml",
+    "cita": "Polydeuces did not have a second thought.",
+    "respalda": "Pólux no dudó"
    }
   ],
   "sin_confirmar": [],
-  "huella": "d4d5e9bcd922d1e5"
+  "huella": "a4fa4a5ec745f2ad"
  },
  "cap:castor_polux|el_puno_de_polux": {
   "estado": "verificado",

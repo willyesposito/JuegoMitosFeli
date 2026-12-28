@@ -137,7 +137,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "fc48d3d09d1b6cd9"
+  "huella": "3dceda5def4371f1"
  },
  "cap:eneas|reina_cartago": {
   "estado": "verificado",
@@ -355,7 +355,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "405358b7f1716090"
+  "huella": "f3609d51bf718624"
  },
  "ficha:romulo_remo": {
   "estado": "verificado",
@@ -477,7 +477,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "19bb439ac60a45fa"
+  "huella": "decf6cf280343175"
  },
  "cap:romulo_remo|estirpe_troyano": {
   "estado": "verificado",
@@ -532,7 +532,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "990decdb1fd3126e"
+  "huella": "ff55d61d062f02cc"
  },
  "cap:romulo_remo|mapa_romulo_remo": {
   "estado": "verificado",
@@ -727,7 +727,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "19a508903fe4146c"
+  "huella": "e230f1a949be4fa9"
  },
  "cap:dido|piel_de_toro": {
   "estado": "verificado",
@@ -901,6 +901,12 @@
     "url": "https://www.gutenberg.org/cache/epub/7145/pg7145.txt",
     "cita": "it is as dark as the darkest night, and men wander about here helplessly.",
     "respalda": "oscuridad del Duat"
+   },
+   {
+    "obra": "Budge, Legends of the Gods / Book of the Dead",
+    "url": "https://www.gutenberg.org/cache/epub/7145/pg7145.txt",
+    "cita": "It was impossible, even for the Sun-god, to destroy this",
+    "respalda": "ni un dios podía destruir a Apofis"
    }
   ],
   "sin_confirmar": [],
@@ -2171,7 +2177,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "16240744f4d936b3"
+  "huella": "1032526812ebd321"
  },
  "cap:horus|infancia_isla": {
   "estado": "verificado",
@@ -2951,7 +2957,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "62fb8dc5bb648a98"
+  "huella": "896052dee9aa9260"
  },
  "cap:anubis|puertas_nombres": {
   "estado": "verificado",
@@ -3493,7 +3499,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "ac882f6665654995"
+  "huella": "5b5353adc13006f0"
  },
  "cap:thot|cinco_dias": {
   "estado": "verificado",
@@ -3858,7 +3864,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "457c343e8cdf4ff8"
+  "huella": "297975f94a328e01"
  },
  "cap:hathor|siete_hathors": {
   "estado": "verificado",
@@ -4105,6 +4111,12 @@
     "url": "https://www.gutenberg.org/cache/epub/11277/pg11277.txt",
     "cita": "The beam is suspended by a ring upon a projection from the standard of the balance made in the form of the feather which is the symbol of Ma[=a]t, or what is right and true",
     "respalda": "La pluma de Maat en la balanza"
+   },
+   {
+    "obra": "Libro de los Muertos (Budge)",
+    "url": "https://www.gutenberg.org/cache/epub/7145/pg7145.txt",
+    "cita": "Thou art my Ka, the dweller in my body",
+    "respalda": "el corazón como ka que vive en el cuerpo"
    }
   ],
   "sin_confirmar": [],

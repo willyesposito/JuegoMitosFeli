@@ -3526,7 +3526,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "4801ea436e4dd4c0"
+  "huella": "5fc9593594e541eb"
  },
  "cap:ratatosk|el_fresno": {
   "estado": "verificado",
@@ -3679,7 +3679,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "1b109e8c183526ed"
+  "huella": "da7516d6110f4302"
  },
  "cap:fenrir|cinta_imposible": {
   "estado": "verificado",
@@ -3914,10 +3914,16 @@
     "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
     "cita": "As cold and all things grim proceeded from Niflheim",
     "respalda": "Niflheim frío"
+   },
+   {
+    "obra": "Snorri, Edda Menor",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "One-half of her is blue, and the other half is of the hue of flesh",
+    "respalda": "aspecto distinto al de los vivos"
    }
   ],
   "sin_confirmar": [],
-  "huella": "cfc64d124f089d7f"
+  "huella": "b8a9dc124ab2fc61"
  },
  "cap:hel|condicion_justa": {
   "estado": "verificado",
@@ -4014,7 +4020,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "4bb298b5e6a35116"
+  "huella": "b5dad7267f9c6b06"
  },
  "cap:hel|espejo_hades": {
   "estado": "verificado",
@@ -4081,6 +4087,6 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "5809e8ce245ee468"
+  "huella": "af9e7c2b3dd04859"
  }
 }
