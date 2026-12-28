@@ -3155,10 +3155,28 @@
     "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
     "cita": "Time was when she fooled Jove himself, who they say is greatest whether of gods or men",
     "respalda": "Zeus también se equivoca"
+   },
+   {
+    "obra": "Hesiodo e Himnos homericos",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "but one eye only was set in the midst of their fore-heads.",
+    "respalda": "Cíclopes de un ojo"
+   },
+   {
+    "obra": "Hesiodo e Himnos homericos",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "Strength and might and craft were in their works.",
+    "respalda": "fuertes y hábiles"
+   },
+   {
+    "obra": "Homero, Iliada",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "but earth and great Olympus are the common property of all",
+    "respalda": "tierra y Olimpo para todos"
    }
   ],
   "sin_confirmar": [],
-  "huella": "4ffb2b7f5c07e275"
+  "huella": "42b415ba90150574"
  },
  "cap:zeus|boda_cielo": {
   "estado": "verificado",
@@ -3216,10 +3234,28 @@
     "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
     "cita": "with Juno of the golden throne by his side",
     "respalda": "Hera a su lado en trono de oro"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "who now became the ever-watchful sentinel of these precious treasures",
+    "respalda": "Ladón nunca dormía"
+   },
+   {
+    "obra": "Homero, Iliada",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "sit down and hold your tongue as I bid you for if I once begin to lay my hands about you",
+    "respalda": "Zeus la amenaza"
+   },
+   {
+    "obra": "Homero, Iliada",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "I too am a god and of the same race with yourself.",
+    "respalda": "Hera le responde"
    }
   ],
   "sin_confirmar": [],
-  "huella": "256dbda32c714901"
+  "huella": "c8d38e92efcb5abc"
  },
  "cap:zeus|vision_panoramica": {
   "estado": "verificado",
@@ -3271,10 +3307,16 @@
     "url": "https://www.theoi.com/Text/Pausanias10A.html",
     "cita": "What is called the Omphalus (Navel) by the Delphians is made of white marble",
     "respalda": "el ónfalo u ombligo"
+   },
+   {
+    "obra": "Homero, Iliada",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "He came to them flying over the city upon their",
+    "respalda": "águila por la derecha"
    }
   ],
   "sin_confirmar": [],
-  "huella": "326bb8cc8335be6a"
+  "huella": "4328de8bd98ec6df"
  },
  "cap:zeus|prueba_xenia": {
   "estado": "verificado",
@@ -3350,10 +3392,22 @@
     "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
     "cita": "a pious old woman {named} Baucis, and Philemon of a like age",
     "respalda": "ancianos"
+   },
+   {
+    "obra": "Homero, Odisea",
+    "url": "https://www.gutenberg.org/cache/epub/1727/pg1727.txt",
+    "cita": "we know the gods go about disguised in all sorts of ways as people from foreign countries",
+    "respalda": "un viajero podía ser un dios"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis I-VII / VIII-XV",
+    "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
+    "cita": "since we have passed our years in harmony, let the same hour take us off both together",
+    "respalda": "pidieron morir juntos"
    }
   ],
   "sin_confirmar": [],
-  "huella": "6f5be2ddf5a45612"
+  "huella": "7005bb142b8ee8a2"
  },
  "cap:zeus|espejo_odin": {
   "estado": "verificado",
@@ -3411,6 +3465,12 @@
     "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
     "cita": "His union with Themis typifies the bond which exists between divine majesty and justice, law, and order.",
     "respalda": "Zeus y la ley"
+   },
+   {
+    "obra": "Guerber, Myths of the Norsemen",
+    "url": "https://www.gutenberg.org/cache/epub/28497/pg28497.txt",
+    "cita": "he hung nine days and nights from the sacred tree Yggdrasil",
+    "respalda": "nueve noches en Yggdrasil"
    }
   ],
   "sin_confirmar": [],

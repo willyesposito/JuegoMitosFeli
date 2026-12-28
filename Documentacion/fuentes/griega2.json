@@ -121,6 +121,12 @@
     "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
     "cita": "=Panoptes=, a name of Argus, from the power of his eyes.",
     "respalda": "Panoptes"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "Her principal temples were at Argos and Samos.",
+    "respalda": "gran templo en Argos"
    }
   ],
   "huella": "121bfd76e6ffbbd6"
@@ -175,9 +181,15 @@
     "url": "https://www.gutenberg.org/cache/epub/21765/pg21765.txt",
     "cita": "The daughter of Saturn takes them, and places them on the feathers of her own bird, and she fills its tail with starry gems.",
     "respalda": "Hera pone los ojos en el pavo real"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis I-VII",
+    "url": "https://www.gutenberg.org/cache/epub/21765/pg21765.txt",
+    "cita": "and he calls his son {Mercury}",
+    "respalda": "Zeus le encarga a Hermes"
    }
   ],
-  "huella": "e0fd0be0f2e2d4ed"
+  "huella": "85e84d22b448f0c2"
  },
  "cap:hera|espejo_frigg": {
   "estado": "verificado",
@@ -219,7 +231,7 @@
     "respalda": "Hera esposa de Zeus y reina"
    }
   ],
-  "huella": "5df7a034b837ee09"
+  "huella": "ee6305335c921b79"
  },
  "ficha:poseidon": {
   "estado": "verificado",
@@ -380,10 +392,28 @@
     "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
     "cita": "Aganippe and Hippocrene on Mount Helicon",
     "respalda": "Hipocrene en el Helicón"
+   },
+   {
+    "obra": "Pindaro, Odas",
+    "url": "https://www.gutenberg.org/cache/epub/10717/pg10717.txt",
+    "cita": "he longed to bridle the snaky Gorgon's son, Pegasos, at Peirene's spring, suffered many things",
+    "respalda": "le costó domarlo"
+   },
+   {
+    "obra": "Hesiodo e Himnos homericos",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "because he held a golden blade (_aor_) in his",
+    "respalda": "Crisaor guerrero"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "whom, at the command of Athene, he carried aloft, in order that he might slay the Chimaera",
+    "respalda": "aventuras"
    }
   ],
   "sin_confirmar": [],
-  "huella": "dd8b86abf3cb5e22"
+  "huella": "9640b2766fcb575a"
  },
  "cap:poseidon|valor_olivo": {
   "estado": "verificado",
@@ -438,7 +468,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "9223e3253d8e7223"
+  "huella": "97469c147f2ed8f9"
  },
  "cap:poseidon|espejo_njord": {
   "estado": "verificado",
@@ -496,10 +526,16 @@
     "url": "https://www.gutenberg.org/cache/epub/28497/pg28497.txt",
     "cita": "Nioerd was given the palace of Noatun, near the seashore",
     "respalda": "el palacio de Njörd junto al mar (el significado del nombre se quita)"
+   },
+   {
+    "obra": "Snorri, Edda menor",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "the gods had a war with the people that are called vans",
+    "respalda": "guerra entre las dos familias"
    }
   ],
   "sin_confirmar": [],
-  "huella": "2b04d4cc2cf30979"
+  "huella": "eb6c89fa93f3d99d"
  },
  "cap:poseidon|encrucijada_rival": {
   "estado": "verificado",
@@ -750,9 +786,15 @@
     "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
     "cita": "Minerva donned the helmet of Hades, that he might not see her; when, t",
     "respalda": "Atenea usa el casco"
+   },
+   {
+    "obra": "Hesiodo e Himnos homericos",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "On those who go in he fawns with his tail and both his ears, but suffers them not to go out back again",
+    "respalda": "deja entrar y no salir"
    }
   ],
-  "huella": "7b01fc4048996801"
+  "huella": "c2cfa8561c1a4de2"
  },
  "cap:hades|acuerdo_estaciones": {
   "estado": "verificado",
@@ -864,9 +906,27 @@
     "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
     "cita": "they were not far from the verge of the upper earth",
     "respalda": "cerca de la salida"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis I-VII / VIII-XV",
+    "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
+    "cita": "As he said such things, and touched the strings to his words, the bloodless spirits wept.",
+    "respalda": "los muertos escuchan"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis I-VII / VIII-XV",
+    "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
+    "cita": "The ascending path is mounted in deep silence, steep, dark",
+    "respalda": "sendero oscuro y en silencio"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis I-VII / VIII-XV",
+    "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
+    "cita": "He, enamoured, fearing lest she should flag, and impatient to behold her, turned his eyes; and immediately she sank back again.",
+    "respalda": "mira atrás y ella vuelve"
    }
   ],
-  "huella": "ff492a87086a1594"
+  "huella": "77b03bf3374ee8d1"
  },
  "cap:hades|resolucion_parametrica": {
   "estado": "verificado",
@@ -909,7 +969,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "5dc6125fc4f6bab5"
+  "huella": "5e1cf7db94f2d29e"
  },
  "cap:hades|espejo_hel": {
   "estado": "verificado",
@@ -949,10 +1009,34 @@
     "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
     "cita": "We were three brothers whom Rhea bore to Saturn—Jove, myself, and Hades who rules the world below. Heaven and earth were divided into three parts, and each of us was to have an equal share. When we cast lots, it fell to me to have my dwelling in the sea for evermore; Hades took the darkness of the r",
     "respalda": "reparto por sorteo entre los tres"
+   },
+   {
+    "obra": "Snorri, Edda menor",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "If all things, said she, both quick and dead, will weep for him, then he shall go back to the asas",
+    "respalda": "condición de Hel"
+   },
+   {
+    "obra": "Snorri, Edda menor",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "if anything refuses to shed tears, then he shall remain with Hel",
+    "respalda": "se queda"
+   },
+   {
+    "obra": "Snorri, Edda menor",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "all men who since the beginning of the world have fallen in battle have come to Odin in Valhal",
+    "respalda": "los caídos van a otra sala"
+   },
+   {
+    "obra": "Snorri, Edda menor",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Her looks are very stern and grim.",
+    "respalda": "figura severa"
    }
   ],
   "sin_confirmar": [],
-  "huella": "37fcd75405707865"
+  "huella": "88e82b1b37b41853"
  },
  "cap:hades|encrucijada_silla": {
   "estado": "verificado",
@@ -1180,9 +1264,15 @@
     "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
     "cita": "It was the most celebrated of all the religious ceremonies of Greece, whence it is often called, by",
     "respalda": "los Misterios de Eleusis"
+   },
+   {
+    "obra": "Hesiodo e Himnos homericos",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "much white barley was cast upon the land without avail",
+    "respalda": "cebada"
    }
   ],
-  "huella": "6fbe63694d95ff47"
+  "huella": "2abdfda52f341884"
  },
  "cap:demeter|triptolemo": {
   "estado": "verificado",
@@ -1240,6 +1330,30 @@
     "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
     "cita": "She also gave him her chariot, which was drawn by two dragons, and in this celestial vehicle he travelled all over the earth, and distributed corn to all the inhabitants of the world.",
     "respalda": "llevó el grano a todos los pueblos"
+   },
+   {
+    "obra": "Hesiodo e Himnos homericos",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "So the goddess nursed in the palace Demophoon, wise Celeus’ goodly son whom well-girded Metaneira bare.",
+    "respalda": "Celeo, Metanira, Demofonte"
+   },
+   {
+    "obra": "Hesiodo e Himnos homericos",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "And she would have made him deathless and unageing, had not well-girded Metaneira",
+    "respalda": "inmortal e interrupción"
+   },
+   {
+    "obra": "Hesiodo e Himnos homericos",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "the goddess changed her stature and her looks, thrusting old age away from her",
+    "respalda": "se muestra diosa"
+   },
+   {
+    "obra": "Hesiodo e Himnos homericos",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "But now, let all the people build me a great temple and an altar",
+    "respalda": "pide templo"
    }
   ],
   "sin_confirmar": [],
@@ -1301,10 +1415,16 @@
     "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Eleusis",
     "cita": "Systematic excavations, begun in 1882 by D. Philios for the Greek Archaeological Society, have laid bare the whole of the sacred precinct.",
     "respalda": "las ruinas del santuario fueron desenterradas"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "the Sicilians naturally attributing the wonderful fertility of their country",
+    "respalda": "Sicilia fértil"
    }
   ],
   "sin_confirmar": [],
-  "huella": "b6c6e4aa7d359f1e"
+  "huella": "1df25ca5a1ac76d3"
  },
  "cap:demeter|espejo_sif": {
   "estado": "verificado",
@@ -1338,10 +1458,22 @@
     "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
     "cita": "the white grain was hidden by design of trim-ankled Demeter.",
     "respalda": "Deméter esconde el grano"
+   },
+   {
+    "obra": "Snorri, Edda menor",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "the hair would grow as soon as it was placed on Sif s head",
+    "respalda": "crece apenas se la pone"
+   },
+   {
+    "obra": "Snorri, Edda menor",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "she was the fairest of all women, her hair was like gold.",
+    "respalda": "famosa por su cabellera"
    }
   ],
   "sin_confirmar": [],
-  "huella": "367e9fb0d1ed75ef"
+  "huella": "206e841acb2be4fd"
  },
  "cap:demeter|espejo_isis": {
   "estado": "verificado",
@@ -1510,7 +1642,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "90733316956eb983"
+  "huella": "eae3050d8fbe1588"
  },
  "cap:persefone|ciclo_natural": {
   "estado": "verificado",
@@ -1550,9 +1682,21 @@
     "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
     "cita": "straightway made fruit to spring up from the rich lands, so that the whole wide earth was laden with leaves and flowers.",
     "respalda": "vuelve a dar frutos"
+   },
+   {
+    "obra": "Hesiodo e Himnos homericos",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "much reluctant, because she yearned for her mother",
+    "respalda": "extrañaba a su madre"
+   },
+   {
+    "obra": "Hesiodo e Himnos homericos",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "left the chariot and horses, and leaped down to run to her, and falling upon her neck, embraced her",
+    "respalda": "el abrazo"
    }
   ],
-  "huella": "e2ca29c6c7a08983"
+  "huella": "0785ce1ce5fbdbd5"
  },
  "ficha:hestia": {
   "estado": "verificado",
@@ -1680,7 +1824,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "aae44f1f4944d43b"
+  "huella": "7dd0a058510630b2"
  },
  "cap:hestia|juramento": {
   "estado": "verificado",
@@ -1847,6 +1991,24 @@
     "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
     "cita": "he is also the god of poetry, and acts as the special patron of the arts and sciences",
     "respalda": "dios de la poesía"
+   },
+   {
+    "obra": "Hesiodo e Himnos homericos",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "at goodly Pytho under the glens of Parnassus",
+    "respalda": "ladera de montaña"
+   },
+   {
+    "obra": "Lempriere, Classical Dictionary",
+    "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
+    "cita": "His most splendid temple was at Delphi, where every nation and individual made considerable presen",
+    "respalda": "venían de todas partes"
+   },
+   {
+    "obra": "Hesiodo e Himnos homericos",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "you could no longer then be held by golden cords nor confined with bands",
+    "respalda": "creció rápido"
    }
   ],
   "sin_confirmar": [],
@@ -1892,7 +2054,7 @@
     "respalda": "el trato"
    }
   ],
-  "huella": "1222e35e5351b725"
+  "huella": "39e4b570a7243cc9"
  },
  "cap:apolo|espejo_balder": {
   "estado": "verificado",
@@ -1947,7 +2109,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "5a83288d5bf4f9f2"
+  "huella": "d3dd9e5efdf8cc95"
  },
  "cap:apolo|espejo_horus": {
   "estado": "verificado",
@@ -2121,6 +2283,12 @@
     "url": "https://www.theoi.com/Text/CallimachusHymns1.html",
     "cita": "give me for handmaidens twenty nymphs of Amnisus",
     "respalda": "pide compañeras"
+   },
+   {
+    "obra": "Calimaco, Himno a Artemisa",
+    "url": "https://www.theoi.com/Text/CallimachusHymns1.html",
+    "cita": "sitting on her father’s knees – still a little maid",
+    "respalda": "siendo muy chica"
    }
   ],
   "sin_confirmar": [],
@@ -2164,9 +2332,27 @@
     "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
     "cita": "The Great Bear.]—Hesiod says she (Callisto) was the daughter of Lycaon",
     "respalda": "Calisto es la Osa Mayor"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis I-VII",
+    "url": "https://www.gutenberg.org/cache/epub/21765/pg21765.txt",
+    "cita": "Still, her former understanding remains in her, even thus become a bear",
+    "respalda": "mente humana"
+   },
+   {
+    "obra": "Homero, Odisea",
+    "url": "https://www.gutenberg.org/cache/epub/1727/pg1727.txt",
+    "cita": "and on the Bear—which men also call the wain, and which turns round and round where it is",
+    "respalda": "no se esconde"
+   },
+   {
+    "obra": "Homero, Odisea",
+    "url": "https://www.gutenberg.org/cache/epub/1727/pg1727.txt",
+    "cita": "and alone never dipping into the stream of Oceanus",
+    "respalda": "no baja al mar"
    }
   ],
-  "huella": "f77bb282fa44afba"
+  "huella": "b95e6388d9c4ffec"
  },
  "cap:artemisa|espejo_skadi": {
   "estado": "verificado",
@@ -2208,7 +2394,7 @@
     "respalda": "caza, soltería pedida al padre"
    }
   ],
-  "huella": "02a9978653a6e7eb"
+  "huella": "27445e9fe68fd11e"
  },
  "cap:artemisa|espejo_bastet": {
   "estado": "verificado",
@@ -2332,6 +2518,18 @@
     "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
     "cita": "I hate you worst of all the gods in Olympus, for you are ever fighting and making mischief.",
     "respalda": "Zeus: el más odioso"
+   },
+   {
+    "obra": "Homero, Iliada",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "murderous Mars went about among the ranks of the Trojans, cheering them on",
+    "respalda": "del lado troyano"
+   },
+   {
+    "obra": "Homero, Iliada",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "He then bade Paeeon heal him, whereon Paeeon spread pain-killing herbs upon his wound and cured him",
+    "respalda": "lo hace curar"
    }
   ],
   "huella": "c976e1e850453fe8"
@@ -2358,7 +2556,7 @@
     "respalda": "crecían muy rápido"
    }
   ],
-  "huella": "a0126136c36253c2"
+  "huella": "5883de5d01d94d0d"
  },
  "cap:ares|espejo_tyr": {
   "estado": "verificado",
@@ -2501,10 +2699,22 @@
     "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
     "cita": "the water-drops rolled down into the beautiful {60} sea-shell in which she stood",
     "respalda": "hay relatos modernos que la imaginan sobre una concha"
+   },
+   {
+    "obra": "Hesiodo e Himnos homericos",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "and birds that fly in air and all the many creatures that the dry land rears, and all the sea",
+    "respalda": "también en los animales"
+   },
+   {
+    "obra": "Homero, Iliada",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "Venus flung herself on to the lap of her mother Dione",
+    "respalda": "Homero: hija de Dione"
    }
   ],
   "sin_confirmar": [],
-  "huella": "35d01ee20d0e0e57"
+  "huella": "28e82a08affef4a4"
  },
  "cap:afrodita|manzana_dorada": {
   "estado": "verificado",
@@ -2532,10 +2742,16 @@
     "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
     "cita": "=Helĕna=, the most beautiful woman of her age, sprung from one of the eggs which Leda the wife of king Tyndarus brought forth after her amour with Jupiter metamorphosed into a swan. _See:_ Leda. According to some authors, Helen was daughter of Nemesis by Jupiter, and Leda was only her nurse; and to",
     "respalda": "Helena, esposa de Menelao; Paris la lleva y empieza la guerra"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "who agreed to appeal to Paris for a settlement of this delicate question",
+    "respalda": "las tres acuerdan ir a Paris"
    }
   ],
   "sin_confirmar": [],
-  "huella": "069f114ed0fa692e"
+  "huella": "f747e2d392db2636"
  },
  "cap:afrodita|espejo_freya": {
   "estado": "verificado",
@@ -2584,7 +2800,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "fd3cb83c9d2b4932"
+  "huella": "48f11eb0fcd25004"
  },
  "cap:afrodita|espejo_hathor": {
   "estado": "verificado",
@@ -2721,9 +2937,21 @@
     "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
     "cita": "grasped his strong staff, and limped towards the door.",
     "respalda": "renguea"
+   },
+   {
+    "obra": "Homero, Iliada",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "Thetis came to the house of Vulcan, imperishable, star-bespangled, fairest of the abodes in heaven",
+    "respalda": "casa en el cielo"
+   },
+   {
+    "obra": "Homero, Iliada",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "brooches, spiral armlets, cups, and chains, did I make for them",
+    "respalda": "joyas"
    }
   ],
-  "huella": "aba8b962f087b0b4"
+  "huella": "052df71531a107ac"
  },
  "cap:hefesto|escudo_mundo": {
   "estado": "verificado",
@@ -2795,7 +3023,7 @@
     "respalda": "el favor antiguo a Tetis"
    }
   ],
-  "huella": "43af978ea9e22e89"
+  "huella": "99f9419a0dd842b6"
  },
  "cap:hefesto|talos": {
   "estado": "verificado",
@@ -2853,9 +3081,15 @@
     "url": "https://www.theoi.com/Text/Apollodorus1.html",
     "cita": "He had a single vein extending from his neck to his ankles",
     "respalda": "una sola vena que terminaba en el tobillo"
+   },
+   {
+    "obra": "Tucidides",
+    "url": "https://www.gutenberg.org/cache/epub/7142/pg7142.txt",
+    "cita": "But as soon as Minos had formed his navy, communication by sea became easier",
+    "respalda": "Creta potencia del mar"
    }
   ],
-  "huella": "c4ec161d951c7bcc"
+  "huella": "bcd1644fd39abae5"
  },
  "ficha:hermes": {
   "estado": "verificado",
@@ -2950,10 +3184,28 @@
     "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
     "cita": "Hermes was the swift-footed messenger, and trusted ambassador of all the gods",
     "respalda": "mensajero de pies veloces"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "He was also guardian of streets and roads, and his statues, called Hermae",
+    "respalda": "lugares de paso"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "were placed at cross-roads, and frequently in streets and public squares.",
+    "respalda": "cruces y plazas"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "also with silver wings for his feet (Talaria)",
+    "respalda": "sandalias con alas"
    }
   ],
   "sin_confirmar": [],
-  "huella": "f92792635a28fc62"
+  "huella": "ca1eef55ecf13e6b"
  },
  "cap:hermes|robo_ganado": {
   "estado": "verificado",
@@ -3017,6 +3269,12 @@
     "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
     "cita": "Apollo was seized with a longing not to be allayed",
     "respalda": "Apolo queda encantado"
+   },
+   {
+    "obra": "Hesiodo e Himnos homericos",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "neither have I seen any other who stole your cows—whatever cows may be; for I know them only by hearsay",
+    "respalda": "no sabía qué era una vaca"
    }
   ],
   "sin_confirmar": [],
@@ -3087,7 +3345,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "2b9cbd3bcf21e038"
+  "huella": "0e954bdb2202f330"
  },
  "cap:hermes|espejo_thot": {
   "estado": "verificado",
@@ -3376,9 +3634,21 @@
     "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
     "cita": "the golden virtue tinged the river, and departed from the human body into the stream.",
     "respalda": "el poder pasa al río"
+   },
+   {
+    "obra": "Lempriere, Classical Dictionary",
+    "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
+    "cita": "=Pactōlus=, a celebrated river of Lydia",
+    "respalda": "Pactolo en Lidia"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis I-VII / VIII-XV",
+    "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
+    "cita": "from which time that river has golden sands",
+    "respalda": "arenas de oro"
    }
   ],
-  "huella": "41b1b877060d7b16"
+  "huella": "55588953b6d3e59e"
  },
  "cap:dioniso|espejo_osiris": {
   "estado": "verificado",
@@ -3518,7 +3788,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "00cc4197395a1dfb"
+  "huella": "1576c9db9885f87e"
  },
  "cap:nike|primera_en_llegar": {
   "estado": "verificado",
@@ -3678,10 +3948,16 @@
     "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
     "cita": "Most primitive nations have regarded the rainbow as a bridge of communication between heaven and earth",
     "respalda": "el arcoíris como camino de Iris"
+   },
+   {
+    "obra": "Hesiodo e Himnos homericos",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "And yet again he got great Thaumas and proud Phorcys",
+    "respalda": "Taumante hijo del Mar"
    }
   ],
   "sin_confirmar": [],
-  "huella": "6406d09fa5e58497"
+  "huella": "346739fdf9a6839c"
  },
  "cap:iris|mandados_argo": {
   "estado": "verificado",

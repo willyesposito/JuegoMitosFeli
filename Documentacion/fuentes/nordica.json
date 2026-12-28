@@ -2197,7 +2197,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "2b3ce0c0d75aa830"
+  "huella": "ff5f0cc2d934e67d"
  },
  "cap:tyr|fenrir_paradoja": {
   "estado": "verificado",
@@ -2270,7 +2270,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "071a6133311bf31e"
+  "huella": "fd8843b59205f12f"
  },
  "cap:tyr|espejo_ares": {
   "estado": "verificado",
@@ -2328,10 +2328,16 @@
     "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
     "cita": "in contradistinction to her brother Ares, the god of war, who loved strife for its own sake",
     "respalda": "Atenea frente a Ares"
+   },
+   {
+    "obra": "Homero, Iliada",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "and with them came Panic, Rout, and Strife whose fury never tires, sister and friend of murderous Mars",
+    "respalda": "cortejo de Ares"
    }
   ],
   "sin_confirmar": [],
-  "huella": "67ca8f0880c01d8f"
+  "huella": "765e253344fa66a5"
  },
  "ficha:frigg": {
   "estado": "verificado",

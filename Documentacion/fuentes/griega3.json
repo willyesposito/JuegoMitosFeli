@@ -97,9 +97,21 @@
     "url": "https://www.gutenberg.org/cache/epub/21765/pg21765.txt",
     "cita": "Jupiter strikes Phaëton with a thunderbolt",
     "respalda": "Zeus detiene el carro con un rayo"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis I-VII",
+    "url": "https://www.gutenberg.org/cache/epub/21765/pg21765.txt",
+    "cita": "Apollo, having sworn, by the river Styx, to refuse him nothing that he should desire",
+    "respalda": "juramento"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis I-VII",
+    "url": "https://www.gutenberg.org/cache/epub/21765/pg21765.txt",
+    "cita": "the whole earth is set on fire by him",
+    "respalda": "la tierra arde"
    }
   ],
-  "huella": "56ac7df1bcc4ced0"
+  "huella": "ea6c5eb909a8aaa0"
  },
  "cap:helios|espejo_ra": {
   "estado": "verificado",
@@ -272,10 +284,16 @@
     "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
     "cita": "he chose to sleep for ever, remaining deathless and ageless",
     "respalda": "Endimión quedó dormido para siempre, sin envejecer"
+   },
+   {
+    "obra": "Lempriere, Classical Dictionary",
+    "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
+    "cita": "famous for the residence of Endymion, whom Diana regularly visited in the night",
+    "respalda": "visita nocturna"
    }
   ],
   "sin_confirmar": [],
-  "huella": "c110dbd96cfc9237"
+  "huella": "dabde85bb3783fc6"
  },
  "cap:selene|endimion": {
   "estado": "verificado",
@@ -586,10 +604,28 @@
     "url": "https://www.gutenberg.org/cache/epub/8714/pg8714.txt",
     "cita": "The teacher, proven thus, and arch-resource Of every art that aideth mortal men",
     "respalda": "con el fuego aprendieron muchos oficios"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "He accordingly chained him to a rock in Mount Caucasus",
+    "respalda": "encadenado en una montaña"
+   },
+   {
+    "obra": "Hesiodo e Himnos homericos",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "But the woman took off the great lid of the jar",
+    "respalda": "Pandora y los males"
+   },
+   {
+    "obra": "Hesiodo e Himnos homericos",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "For the gods keep hidden from men the me",
+    "respalda": "por qué la vida es trabajosa"
    }
   ],
   "sin_confirmar": [],
-  "huella": "6a17651519fcbdff"
+  "huella": "ec63fb5d493762b3"
  },
  "cap:prometeo|reparto": {
   "estado": "verificado",
@@ -631,7 +667,7 @@
     "respalda": "Zeus elige la grasa"
    }
   ],
-  "huella": "56423d2513d863bb"
+  "huella": "990b02a4a22f91c4"
  },
  "cap:prometeo|caucaso": {
   "estado": "verificado",
