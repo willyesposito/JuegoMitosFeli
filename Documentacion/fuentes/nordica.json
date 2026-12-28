@@ -3852,10 +3852,22 @@
     "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
     "cita": "3. Below the earth. Svartalfaheim, Niflheim and Niflhel.",
     "respalda": "los enanos, en un mundo bajo la tierra"
+   },
+   {
+    "obra": "Edda menor",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "since he had already burst large iron fetters asunder",
+    "respalda": "las cadenas eran de hierro"
+   },
+   {
+    "obra": "Edda menor",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "we will immediately loose you again",
+    "respalda": "le prometieron soltarlo"
    }
   ],
   "sin_confirmar": [],
-  "huella": "4baa3df316843a11"
+  "huella": "3eb3fa2927e332ba"
  },
  "ficha:hel": {
   "estado": "verificado",
