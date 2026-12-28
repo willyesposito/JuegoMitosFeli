@@ -92,7 +92,7 @@ Nada de acá se construye sin instrucción explícita.
   1. *La lira de Orfeo:* construida y en borrador (2026-12-23). Ver §4 ter.
   2. *El laberinto a dos manos:* un dedo lleva la luz y el otro a Teseo con el hilo (Ovidio, *Metamorfosis* 8; la luz es interpretación artística).
   3. *El vuelo de Dédalo e Ícaro:* mantener el vuelo entre el sol y el mar (Ovidio, *Metamorfosis* 8).
-  Límites: sin reloj ni perder (`MEMORY.md` §2) y nunca más de dos dedos a la vez, porque con tres muchos teléfonos sacan una captura de pantalla.
+  Límites: sin reloj ni perder (`MEMORY.md` §2) y nunca más de dos dedos a la vez, porque con tres muchos teléfonos sacan una captura de pantalla. Las Reliquias, en cambio, es de un solo dedo (Willy, 2026-12-28).
 
 * **Expansión del roster a nuevas mitologías.** Egipcia (10 personajes publicados el 22/12/2026: Ra, Osiris, Isis, Horus, Set, Anubis, Bastet, Thot, Hathor, Maat; con textos de Difícil, Ordená, Cielo, Mapa y Espejo), hindú (10 personajes publicados el 22/12/2026: Vishnu, Shiva, Brahma, Lakshmi, Saraswati, Ganesha, Hanuman, Rama, Krishna, Durga), azteca (10 personajes publicados el 22/12/2026: Quetzalcóatl, Huitzilopochtli, Tezcatlipoca, Tláloc, Coyolxauhqui, Xochiquetzal, Xólotl, Mictlantecuhtli, Conejo de la Luna, Chalchiuhtlicue), japonesa (Amaterasu como ancla, Susanoo, Raijin/Fujin, Momotarō), celta/escocesa (Fionn mac Cumhaill, selkies, Cú Chulainn, kelpie). Sin decisión de cuándo ni de cuántas entran.
 * **Modular las preguntas de los hilos por dificultad.** Hoy son iguales en las tres. Anotado como fuera de alcance por ahora.

@@ -1,5 +1,5 @@
 /* Las Reliquias — cada objeto famoso de los mitos se gana jugando otro módulo y
-   se rescata acá, sacándole la piedra con un juego de ojo y dedos (el `gesto` de
+   se rescata acá, sacándole la piedra con un juego de ojo y dedo (el `gesto` de
    cada una, en modulos/reliquias-gestos.js; doc de olas §5.1). Usa el
    núcleo compartido (nucleo.js) y las piezas comunes (pantalla.js). Los datos
    viven en data/reliquias.json, con el capítulo de cada una adentro mientras
@@ -27,7 +27,7 @@ let actual = null;
 let camara = null;
 let ocupada = false; // mientras la piedra salta
 let limpio = 0;
-let gesto = null; // el juego de dedos de la piedra que está a la vista
+let gesto = null; // el juego de la piedra que está a la vista
 
 const el = id => document.getElementById(id);
 

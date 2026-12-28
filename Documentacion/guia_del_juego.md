@@ -159,14 +159,12 @@ Una pantalla para ver quién es hijo de quién, que crece con las cartas. Se abr
 
 Algunas constelaciones encienden además un capítulo de una segunda carta. Si todavía no se tiene, queda guardado y se enciende al conseguirla: la constelación no regala cartas.
 
-**Cómo se rescata una reliquia.** Es un juego de coordinar la mirada con los dedos: sobre la piedra aparecen luces y, mientras los dedos las acompañan, la piedra se va cayendo. Hay cuatro maneras y cada reliquia tiene la suya:
+**Cómo se rescata una reliquia.** Es un juego de coordinar la mirada con el dedo: sobre la piedra aparece una luz y, mientras el dedo la acompaña, la piedra se va cayendo. Se juega siempre con un solo dedo, en las tres dificultades. Hay dos maneras y cada reliquia tiene la suya:
 
-- **Seguir:** un dedo va con una luz que pasea (el hilo de Ariadna, el rayo).
-- **Juntas:** dos luces a la vez, un dedo en cada una (el tridente, las sandalias).
-- **Ancla:** un dedo se queda quieto y el otro viaja; a la mitad se cambian (el arco de Ulises, Gungnir).
-- **Acorde:** tocar dos luces al mismo tiempo, cada vez en otro lugar (la lira, la flauta, el martillo).
+- **Seguir:** el dedo va con una luz que pasea (el hilo de Ariadna, el rayo, el tridente).
+- **Tocar:** hay dos luces y se toca cada una, sosteniendo un momento, en el orden que se quiera (la lira, la flauta, el martillo).
 
-No hay reloj. Con mouse se juega con una luz por vez. Una reliquia rescatada no se vuelve a jugar.
+No hay reloj. Una reliquia rescatada no se vuelve a jugar.
 
 En La Encrucijada, 4 desafíos tienen dos respuestas: la segunda enciende otro capítulo.
 
