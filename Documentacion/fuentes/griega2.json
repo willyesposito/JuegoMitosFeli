@@ -701,10 +701,22 @@
     "url": "https://www.theoi.com/Text/Apollodorus3.html",
     "cita": "with a blow of his trident on the middle of the acropolis, he produced a sea",
     "respalda": "clavó el tridente en la Acrópolis y brotó agua de mar"
+   },
+   {
+    "obra": "Dictionary of Classical Antiquities / Lemprière",
+    "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
+    "cita": "to cut down the olive, which had sprung from the ground and given the victory to Minerva",
+    "respalda": "Atenea gana con el olivo"
+   },
+   {
+    "obra": "Myths and Legends of Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "He directed Poseidon to calm the troubled waters",
+    "respalda": "Poseidón calma las aguas"
    }
   ],
   "sin_confirmar": [],
-  "huella": "f2f71f5bf0d21fb8"
+  "huella": "2278512018ae6f3f"
  },
  "ficha:hades": {
   "estado": "verificado",
@@ -1109,7 +1121,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "bf868c059bc3d6b1"
+  "huella": "d9e7012965a290ac"
  },
  "cap:hades|reliquia_casco": {
   "estado": "verificado",

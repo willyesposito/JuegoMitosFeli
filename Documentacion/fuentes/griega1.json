@@ -414,7 +414,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "2bac9751de20eed5"
+  "huella": "97ae8f5fa6594ab8"
  },
  "ficha:heracles": {
   "estado": "verificado",
@@ -908,7 +908,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "3ae3fcb77e9ac613"
+  "huella": "c674c0487ca8739e"
  },
  "cap:heracles|encrucijada_cielo": {
   "estado": "verificado",
@@ -1211,7 +1211,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "fac3671395f07cf0"
+  "huella": "ea357f20404e6a35"
  },
  "ficha:atlas": {
   "estado": "verificado",
@@ -2209,6 +2209,12 @@
     "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
     "cita": "Then she went back to Olympus among the other gods",
     "respalda": "Atenea volvió al Olimpo"
+   },
+   {
+    "obra": "Ilíada (Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "Nine of Jove’s years are gone; the timbers of our ships have rotted",
+    "respalda": "la guerra va por el décimo año"
    }
   ],
   "sin_confirmar": [],
@@ -2258,10 +2264,16 @@
     "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
     "cita": "she swung so swiftly round and round that it kept at a distance all antagonistic influences",
     "respalda": "al sacudirla mantiene lejos a los atacantes"
+   },
+   {
+    "obra": "Ilíada (Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "Minerva also raised her voice from afar, and spread terror unspeakable among the Trojans",
+    "respalda": "Aquiles grita y los troyanos retroceden"
    }
   ],
   "sin_confirmar": [],
-  "huella": "ec28f18637f5cbda"
+  "huella": "b60dbf77e21e5a14"
  },
  "ficha:perseo": {
   "estado": "verificado",
@@ -2686,7 +2698,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "bce7f3b5a4ad7abb"
+  "huella": "e510c4f6527f4d84"
  },
  "cap:perseo|reliquia_escudo": {
   "estado": "verificado",
@@ -3523,7 +3535,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "128d26315c243d28"
+  "huella": "16fa10da689f26a3"
  },
  "cap:zeus|reliquia_rayo": {
   "estado": "verificado",
@@ -3599,9 +3611,15 @@
     "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
     "cita": "And he declared that he who was without office and rights under Cronos, should be raised to both office and rights as is just.",
     "respalda": "Zeus suma a los que Cronos dejó afuera"
+   },
+   {
+    "obra": "Hesíodo, Teogonía",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "the lordly Titans from high Othyrs, but the gods, givers of good",
+    "respalda": "titanes en un monte y dioses en otro"
    }
   ],
   "sin_confirmar": [],
-  "huella": "8001ed466cc0a35c"
+  "huella": "ba17e80b004bc9eb"
  }
 }

@@ -523,10 +523,16 @@
     "url": "https://www.gutenberg.org/cache/epub/56168/pg56168.txt",
     "cita": "The shield of Bragi Boddason, presented to him as a gift by the famous Ragnar Lodbrók, seems to have been divided into four sections",
     "respalda": "el poeta recibió el escudo como regalo"
+   },
+   {
+    "obra": "Prose Edda (Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Hymer answered that he would get but little help from Thor, as he was so small and young",
+    "respalda": "lo ve chico y joven"
    }
   ],
   "sin_confirmar": [],
-  "huella": "71e61c2ef14b9e35"
+  "huella": "a915318ee52af24a"
  },
  "cap:thor|reliquia_mjolnir": {
   "estado": "verificado",
@@ -1349,7 +1355,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "e760578656e6f368"
+  "huella": "2b4780148023897b"
  },
  "cap:odin|reliquia_gungnir": {
   "estado": "verificado",
@@ -1407,10 +1413,16 @@
     "url": "https://www.gutenberg.org/cache/epub/56167/pg56167.txt",
     "cita": "Iron spear-point, with runes and figures inlaid with silver",
     "respalda": "puntas de lanza con runas halladas"
+   },
+   {
+    "obra": "Poetic Edda (Bellows)",
+    "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+    "cita": "the undoubted Valkyrie, Brynhild-Sigrdrifa",
+    "respalda": "quien le enseña las runas a Sigurd es una valquiria"
    }
   ],
   "sin_confirmar": [],
-  "huella": "9e0fe77de0373c3a"
+  "huella": "fe08158763a0d3e2"
  },
  "ficha:freya": {
   "estado": "verificado",

@@ -1271,7 +1271,7 @@
     "respalda": "montaña de regalos"
    }
   ],
-  "huella": "7a373c89d43de605"
+  "huella": "a1b8a4c192048760"
  },
  "ficha:hector": {
   "estado": "verificado",
@@ -1882,7 +1882,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "f070fe6c9bc81409"
+  "huella": "760c630b9565ea1d"
  },
  "cap:jason|reliquia_vellocino": {
   "estado": "verificado",
@@ -1976,10 +1976,16 @@
     "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
     "cita": "Dawn was spreading over the earth when they reached the throng of heroes",
     "respalda": "llega al amanecer"
+   },
+   {
+    "obra": "Argonáuticas",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "with his ram he was flying from the city of Orchomenus",
+    "respalda": "el carnero volaba con Frixo"
    }
   ],
   "sin_confirmar": [],
-  "huella": "682b7305719d95ce"
+  "huella": "0a25aa100bd5a512"
  },
  "ficha:orfeo": {
   "estado": "verificado",
@@ -2491,7 +2497,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "6367bd7852ccaa11"
+  "huella": "f8dc412d1fd91f62"
  },
  "ficha:atalanta": {
   "estado": "verificado",
