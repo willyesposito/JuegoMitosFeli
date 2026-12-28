@@ -8,8 +8,8 @@
      toca      una cuerda, en la luz
      juntas    dos cuerdas a la vez, sostenidas hasta que se llenan los aros
      remo      deslizar un dedo por todas las cuerdas, de un lado al otro
-     abre      dos dedos que salen del medio, cada uno hacia su lado
      ancla     una mano sostiene una cuerda y la otra toca la melodía
+   Nunca se piden dos dedos en movimiento a la vez: apretar y sostener, sí (Willy).
    Nada vence ni se pierde: la canción espera. Con `unDedo` (pantalla de un solo
    toque) las cuerdas que van juntas se tocan de a una. */
 
@@ -43,7 +43,6 @@ function juntas(cuerdas) {
   return { tipo: "juntas", cuerdas: [a, a + 2 + dado(cuerdas - a - 2)], altos: [alturaAlAzar(), alturaAlAzar()] };
 }
 const remo = derecha => ({ tipo: "remo", derecha });
-const abre = () => ({ tipo: "abre" });
 /* La mano que sostiene va en una punta y la melodía nunca pasa por la cuerda de al lado: las manos no se chocan. */
 function ancla(cuerdas, n) {
   const izquierda = Math.random() < .5;
@@ -62,11 +61,11 @@ const PARTES_LIRA = {
     return r;
   },
   remos(e, { largo }) {
-    return Array.from({ length: 6 + largo * 2 }, (_, i) => largo && e >= 3 - largo && i % 3 === 2 ? abre() : remo(i % 2 === 0));
+    return Array.from({ length: 6 + largo * 2 }, (_, i) => remo(i % 2 === 0));
   },
   sirenas(e, { cuerdas, largo }) {
-    const mano = () => largo ? [ancla(cuerdas, 2 + largo)] : [...frase(3, cuerdas).map(toca), juntas(cuerdas)];
-    return [...mano(), remo(Math.random() < .5), ...frase(3 + largo, cuerdas).map(toca), ...mano(), largo > 1 ? abre() : juntas(cuerdas)];
+    const mano = () => largo > 1 ? [ancla(cuerdas, 2 + largo)] : [...frase(3, cuerdas).map(toca), juntas(cuerdas)];
+    return [...mano(), remo(Math.random() < .5), ...frase(3 + largo, cuerdas).map(toca), ...mano(), juntas(cuerdas)];
   },
 };
 const componer = (parte, nivel) => parte === "sicilo"
@@ -82,9 +81,8 @@ class Canto {
   sigue() {
     this.i++; const p = this.paso, n = this.nivel.cuerdas; if (!p) return;
     this.va = 0; this.lleno = [0, 0]; this.sono = [false, false]; this.caminos = null;
-    const todas = Array.from({ length: n }, (_, i) => i), medio = n >> 1;
+    const todas = Array.from({ length: n }, (_, i) => i);
     if (p.tipo === "remo") this.caminos = [p.derecha ? todas : todas.reverse()];
-    if (p.tipo === "abre") this.caminos = [todas.slice(0, medio).reverse(), todas.slice(-medio)];
     if (this.caminos) this.pasa = this.caminos.map(() => 0);
   }
 

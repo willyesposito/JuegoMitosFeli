@@ -2,7 +2,7 @@
 
 Cómo funciona Mundo de Mitos hoy: qué desbloquea qué, cuándo hay premio, qué pasa al fallar y qué cambia con la dificultad.
 
-Al día con la versión **3.50.14** (27/12/2026). Describe lo que está publicado. Lo que está en borrador figura aparte, al final.
+Al día con la versión **3.50.15** (28/12/2026). Describe lo que está publicado. Lo que está en borrador figura aparte, al final.
 
 ## 1. El juego en un minuto
 
@@ -252,7 +252,9 @@ Las primeras cuatro canciones son, cada una, de un momento del viaje de Orfeo co
 - **Los robles:** seguir la luz, de cuerda en cuerda.
 - **La pelea:** tocar dos cuerdas a la vez y sostenerlas.
 - **Los remos:** deslizar el dedo por todas las cuerdas, de un lado al otro.
-- **Las sirenas:** todo mezclado. En Normal y Difícil, además, un dedo sostiene una cuerda mientras la otra mano toca.
+- **Las sirenas:** todo mezclado. En Difícil, además, un dedo sostiene una cuerda mientras la otra mano toca.
+
+Se puede apretar o sostener con varios dedos, pero nunca hay que mover dos a la vez.
 
 | | Fácil | Normal | Difícil |
 |---|---|---|---|
