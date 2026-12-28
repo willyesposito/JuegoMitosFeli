@@ -632,10 +632,16 @@
     "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
     "cita": "then came the fly and lighted on his neck and stung him still worse",
     "respalda": "picadura en el cuello"
+   },
+   {
+    "obra": "Edda menor (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "it had one fault, which was, that the handle was rather short. The decision of the gods was, that the hammer was the best of all these treasures and the greatest protection against the frost-giants, and they declared that the dwarf had fairly won the wager.",
+    "respalda": "el mango corto y que fue juzgado el mejor tesoro"
    }
   ],
   "sin_confirmar": [],
-  "huella": "8126352652457ff8"
+  "huella": "05b631b20541ef5f"
  },
  "ficha:loki": {
   "estado": "verificado",
@@ -1056,7 +1062,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "aa5c4694d3c5233c"
+  "huella": "100f0478431bfade"
  },
  "cap:odin|base": {
   "estado": "verificado",
@@ -1886,7 +1892,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "7cda5d1df0893e6e"
+  "huella": "940868c8694b0ff4"
  },
  "cap:sif|base": {
   "estado": "verificado",
@@ -2118,7 +2124,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "145b5be27accd177"
+  "huella": "a4a35a8166928bb9"
  },
  "cap:tyr|base": {
   "estado": "verificado",
@@ -2754,7 +2760,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "8635384e2c85994d"
+  "huella": "7a7cd7c08f692b95"
  },
  "cap:njord|base": {
   "estado": "verificado",

@@ -534,7 +534,7 @@
     "respalda": "Antes vivían a oscuras, sin prever el frío"
    }
   ],
-  "huella": "cf1549c820f08376"
+  "huella": "4a870e9d0ac98984"
  },
  "cap:prometeo|base": {
   "estado": "verificado",
@@ -873,7 +873,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "e0e9d8152f5e4f35"
+  "huella": "89ed88a1b738d7f2"
  },
  "cap:aquiles|base": {
   "estado": "verificado",
@@ -1299,9 +1299,15 @@
     "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
     "cita": "Wife, I too have thought upon all this, but with what face should I look upon the Trojans, men or women, if I shirked battle like a coward? I cannot do so: I know nothing save to fight bravely in the forefront of the Trojan",
     "respalda": "Héctor teme la vergüenza si no pelea"
+   },
+   {
+    "obra": "Homero, Ilíada (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "fight nine years at Troy, but in the tenth shall take the town",
+    "respalda": "Nueve años de guerra"
    }
   ],
-  "huella": "239e9916511c198e"
+  "huella": "4528b99d17f0ee25"
  },
  "cap:hector|base": {
   "estado": "verificado",
@@ -1464,7 +1470,7 @@
     "respalda": "Zetes y Calais, hijos del viento Bóreas"
    }
   ],
-  "huella": "6a7b53e0cd14804e"
+  "huella": "3e02ced931ee2a1c"
  },
  "cap:jason|base": {
   "estado": "verificado",
@@ -1821,7 +1827,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "74405bb539c806f1"
+  "huella": "e2e99c7ae879e069"
  },
  "cap:jason|encrucijada_dientes": {
   "estado": "verificado",
@@ -2442,7 +2448,7 @@
     "respalda": "Corona Boreal de siete estrellas"
    }
   ],
-  "huella": "7d47704ad977a758"
+  "huella": "bea3f78f98e8f938"
  },
  "cap:ariadna|reliquia_hilo": {
   "estado": "verificado",
@@ -2534,7 +2540,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "251fff3f27055f8f"
+  "huella": "100096a3ccc22873"
  },
  "cap:atalanta|base": {
   "estado": "verificado",
@@ -2595,7 +2601,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "4b1422aca7a064d9"
+  "huella": "84b11b9a0eb1be51"
  },
  "cap:atalanta|jabali": {
   "estado": "verificado",
@@ -3567,7 +3573,7 @@
     "respalda": "Crianza de cazador"
    }
   ],
-  "huella": "b16407ccea08b52d"
+  "huella": "64d80ababfd4ffd1"
  },
  "cap:quiron|base": {
   "estado": "verificado",

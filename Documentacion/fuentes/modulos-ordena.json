@@ -321,10 +321,16 @@
     "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
     "cita": "Loke wagered his head with the dwarf, who hight Brok, that his brother Sindre would not be able to make three other treasures equally as good as these were",
     "respalda": "Loki apuesta su cabeza contra otros dos hermanos"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Then went Loke to the dwarfs that are called Ivald’s sons, and they made the hair and Skidbladner, and the spear that Odin owned and is called Gungner",
+    "respalda": "los hijos de Ivaldi"
    }
   ],
   "sin_confirmar": [],
-  "huella": "02d095c6e7c729d3"
+  "huella": "572743fb10a17095"
  },
  "ordena:fenrir_paradoja": {
   "estado": "verificado",
@@ -664,7 +670,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "7c63fae348c61241"
+  "huella": "6452dcc63cda62c1"
  },
  "ordena:heracles": {
   "estado": "verificado",

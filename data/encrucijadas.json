@@ -19,8 +19,8 @@
         "capitulo": {
           "id": "encrucijada_camino",
           "titulo": "El camino que nadie quería",
-          "texto": "Cuando tuvo fuerza suficiente, Teseo levantó la roca donde su padre había escondido una espada y unas sandalias. Era la señal: ya podía ir a buscarlo a Atenas. Su mamá y su abuelo le rogaron que fuera en barco. Por tierra había un bandido en cada tramo, y su abuelo se los nombró uno por uno.\n\nTeseo pensó en Hércules, su héroe preferido, que limpiaba los caminos de gente así. Le dio vergüenza la idea de esquivar por mar lo que Hércules hubiera ido a buscar. Eligió la tierra. Se prometió no atacar a nadie que no lo atacara primero, y enfrentó a los bandidos de a uno. A cada uno lo venció con la misma trampa que ese bandido usaba contra los viajeros.\n\nCuando llegó a Atenas todavía no conocía a su padre. Pero la ciudad ya conocía su nombre, porque había vencido a los bandidos del camino.",
-          "porque": "Los atenienses contaban esta historia para explicar cómo se hace un héroe: no alcanza con ser hijo de un rey, hay que elegir algo difícil que les sirva a otros. También hablaban de su propia época. Un camino seguro cambia un país entero, porque permite comerciar, visitar y aprender. Para ellos, abrir una ruta era una hazaña tan grande como vencer a un monstruo.",
+          "texto": "Cuando tuvo fuerza suficiente, Teseo levantó la roca donde su padre había escondido una espada y unas sandalias. Era la señal: ya podía ir a buscarlo a Atenas. Su mamá y su abuelo le rogaron que fuera en barco. Por tierra había un bandido en cada tramo, y su abuelo se los nombró uno por uno.\n\nTeseo pensó en Hércules, su héroe preferido, que limpiaba los caminos de gente así. Le dio vergüenza la idea de esquivar por mar lo que Hércules hubiera ido a buscar. Eligió la tierra. Se prometió no atacar a nadie que no lo atacara primero, y enfrentó a los bandidos de a uno. A cada uno lo venció con la misma trampa que ese bandido usaba contra los viajeros.\n\nCuando llegó a Atenas todavía no conocía a su padre. Pero atrás quedaban, vencidos, los bandidos del camino.",
+          "porque": "Los atenienses contaban esta historia para explicar cómo se hace un héroe: no alcanza con ser hijo de un rey, hay que elegir algo difícil que les sirva a otros. También hablaban de su propia época. Un camino seguro cambia un país entero, porque permite comerciar, visitar y aprender. Por eso abrir un camino también podía ser una hazaña de héroe.",
           "fuente": "encrucijada:camino_bandidos",
           "estado": "publicado"
         }
@@ -294,7 +294,7 @@
   {
     "id": "duelo_preguntas",
     "titulo": "El duelo de preguntas",
-    "planteo": "El gigante más sabio del mundo desafía a cualquiera a un duelo: una pregunta cada uno, hasta que alguno no sepa. Conoce el origen de la tierra, de la noche y del invierno. Nadie salió de su casa habiendo ganado. ¿Quién podría hacerle una pregunta que él no pueda contestar?",
+    "planteo": "Un gigante muy sabio desafía a cualquiera a un duelo: una pregunta cada uno, hasta que alguno no sepa. Conoce el origen de la tierra, de la noche y del invierno. Nadie salió de su casa habiendo ganado. ¿Quién podría hacerle una pregunta que él no pueda contestar?",
     "pista": "Buscá a alguien capaz de entregar cualquier cosa por saber un poco más.",
     "estado": "publicado",
     "noMostrar": [
@@ -320,8 +320,8 @@
         "capitulo": {
           "id": "encrucijada_duelo",
           "titulo": "La pregunta que nadie podía contestar",
-          "texto": "Odín oyó hablar de Vafthrúdnir, el gigante más sabio, y quiso medirse con él. Frigg le pidió que no fuera. Fue igual, disfrazado de viajero y con un nombre falso, Gagnrád.\n\nEl gigante le ofreció un asiento, pero Odín se quedó de pie, y así le tomaron examen: cómo se llama el caballo que trae el día, cuál es el río que separa a los gigantes de los dioses. Odín contestó todo, y recién ahí se sentó. Entonces preguntó él. De dónde vino la tierra. De dónde el viento, que nadie ve. Quiénes van a quedar cuando termine el mundo. El gigante no falló ni una sola vez.\n\nOdín hizo la última: «¿Qué le dijo Odín al oído a su hijo Balder?». Hubo un silencio largo. El gigante lo miró y por fin entendió con quién estaba hablando. «Eso no lo sabe nadie más que vos», respondió. «Me medí con Odín, y siempre vas a ser el más sabio.»",
-          "porque": "Este poema servía para dos cosas a la vez: era un cuento con suspenso y una manera de memorizar cómo creían que era el universo, pregunta por pregunta. Y el final deja una idea para pensar. Hay cosas que se aprenden estudiando y otras que solo sabe quien las vivió. Nunca nadie contó qué le dijo Odín a Balder. El secreto sigue guardado.",
+          "texto": "Odín oyó hablar de Vafthrúdnir, un gigante muy sabio, y quiso medirse con él. Frigg le pidió que no fuera. Fue igual, disfrazado de viajero y con un nombre falso, Gagnrád.\n\nEl gigante le ofreció un asiento, pero Odín se quedó de pie, y así le tomaron examen: cómo se llama el caballo que trae el día, cuál es el río que separa a los gigantes de los dioses. Odín contestó todo, y recién ahí se sentó. Entonces preguntó él. De dónde vino la tierra. De dónde el viento, que nadie ve. Quiénes van a quedar cuando termine el mundo. El gigante no falló ni una sola vez.\n\nOdín hizo la última: «¿Qué le dijo Odín al oído a su hijo Balder?». Hubo un silencio largo. El gigante lo miró y por fin entendió con quién estaba hablando. «Eso no lo sabe nadie más que vos», respondió. «Me medí con Odín, y siempre vas a ser el más sabio.»",
+          "porque": "Este poema servía para dos cosas a la vez: era un cuento con suspenso y una manera de memorizar cómo creían que era el universo, pregunta por pregunta. Y el final deja una idea para pensar. Hay cosas que se aprenden estudiando y otras que solo sabe quien las vivió. El poema nunca cuenta qué le dijo Odín a Balder. El secreto sigue guardado.",
           "fuente": "encrucijada:duelo_preguntas",
           "estado": "publicado"
         }
@@ -361,7 +361,7 @@
           "id": "encrucijada_balanza",
           "titulo": "La balanza de oro",
           "texto": "Héctor corría alrededor de las murallas de Troya y Aquiles lo perseguía. Desde el Olimpo, Zeus los miraba con el corazón apretado. Héctor nunca se había olvidado de él: le había hecho ofrendas toda la vida. Zeus les preguntó a los dioses si lo salvaban.\n\nAtenea le contestó con respeto y sin rodeos: hacelo, si querés, pero no esperes que estemos de acuerdo. Ese final estaba decidido desde hacía mucho. Zeus era el rey, nadie podía impedírselo. Y sin embargo no lo hizo.\n\nCuando los dos corredores pasaron por cuarta vez junto a los manantiales, sacó su balanza de oro. Puso en un plato el destino de Aquiles y en el otro el de Héctor, la agarró del medio y la levantó. Bajó el lado de Héctor. Zeus sintió pena, y respetó lo que marcaba.",
-          "porque": "Los griegos imaginaron un rey de los dioses que lo puede casi todo, y le pusieron un límite: ni siquiera él cambia las reglas para favorecer a quien quiere. Es una idea muy moderna. Hoy la justicia se dibuja con una balanza por lo mismo, porque una regla solo es justa si vale también para el que manda, incluso el día que le duele.",
+          "porque": "Los griegos imaginaron un rey de los dioses que lo puede casi todo, y le pusieron un límite: ni siquiera él cambia las reglas para favorecer a quien quiere. Es una idea muy moderna. Hoy a la justicia todavía la dibujamos con una balanza. Y es que una regla solo es justa si vale también para el que manda, incluso el día que le duele.",
           "fuente": "encrucijada:balanza",
           "estado": "publicado"
         }
@@ -497,7 +497,7 @@
           "id": "encrucijada_destinos",
           "titulo": "Los dos futuros de Aquiles",
           "texto": "La mamá de Aquiles, la diosa Tetis, sabía el futuro de su hijo y se lo había contado. Tenía dos. Si se quedaba en Troya, no iba a volver, pero su nombre no se iba a olvidar nunca. Si volvía a su casa, nadie iba a cantar sobre él, pero iba a vivir muchos años.\n\nCuando se peleó con Agamenón, los griegos le mandaron a Ulises con la promesa de una montaña de regalos para que regresara a la batalla. Aquiles los sorprendió a todos. Dijo que los bueyes y los caballos se pueden conseguir de nuevo, pero que una vida, cuando se va, no se consigue en ningún lado. Dijo que pensaba irse a la mañana siguiente.\n\nNo se fue. Más tarde perdió a su mejor amigo, y lo que más le dolió fue no haber estado ahí para ayudarlo. Se quedó por él.",
-          "porque": "La Ilíada es un poema de guerra, y su guerrero más grande se anima a decir que ninguna gloria vale lo que vale una vida. Homero podría haberlo sacado, y lo dejó. Muchos siglos después lo seguimos leyendo, así que el segundo futuro se cumplió: su nombre no se olvidó. Lo que el poema no contesta es si valió la pena. Eso te lo deja a vos.",
+          "porque": "La Ilíada es un poema de guerra, y su guerrero más grande se anima a decir que ninguna riqueza vale lo que vale una vida. Muchos siglos después lo seguimos leyendo, así que el segundo futuro se cumplió: su nombre no se olvidó. Lo que el poema no contesta es si valió la pena. Eso te lo deja a vos.",
           "fuente": "encrucijada:dos_destinos",
           "estado": "publicado"
         }
@@ -537,7 +537,7 @@
           "id": "encrucijada_dientes",
           "titulo": "Una piedra contra un ejército",
           "texto": "El rey Eetes le puso a Jasón una prueba terrible: arar un campo con dos toros de fuego, sembrar dientes de dragón y vencer a lo que creciera. Lo que creció fueron guerreros. Primero asomaron las puntas de las lanzas, después los cascos, y al rato todo el campo brillaba como un cielo lleno de estrellas.\n\nJasón se acordó de lo que Medea le había explicado. Levantó una piedra redonda, tan grande que cuatro muchachos no la hubieran movido, y la tiró bien lejos, en el medio de todos. Después se agachó atrás del escudo y esperó.\n\nLos guerreros recién nacidos no vieron quién la había tirado, y empezaron a pelear entre ellos. El rey se quedó mudo. Un solo hombre estaba ganando una batalla con una piedra, y ni siquiera se la había tirado a nadie.",
-          "porque": "El mito compara a los guerreros con una cosecha: nacen de semillas, todos juntos y sin historia. Son muchos, pero no son un equipo, porque nadie confía en nadie. Los Argonautas eran pocos y se conocían. Los griegos, que vivían en ciudades chicas frente a imperios enormes, pensaban seguido en esa diferencia entre ser muchos y estar unidos.",
+          "porque": "El mito compara a los guerreros con una cosecha: nacen de semillas, todos juntos y sin historia. Son muchos, pero no son un equipo, porque nadie confía en nadie. Los Argonautas eran pocos y se conocían.",
           "fuente": "encrucijada:ejercito_brota",
           "estado": "publicado"
         }
