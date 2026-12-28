@@ -18,7 +18,6 @@ const COMO = {
   toca: () => "Tocá la luz",
   juntas: c => COMPU ? `Mantené la tecla ${c.paso.cuerdas[0] + 1} y apretá la dorada con el mouse` : c.unDedo ? "Mantené apretada cada luz" : "Las dos a la vez, y sostené",
   remo: c => c.paso.derecha ? "Deslizá hacia la derecha" : "Deslizá hacia la izquierda",
-  abre: c => COMPU || c.unDedo ? "Deslizá del medio hacia cada lado" : "Dos dedos, del medio hacia afuera",
   ancla: c => COMPU ? `Mantené la tecla ${c.paso.cuerda + 1} y tocá las doradas con el mouse` : c.unDedo ? "Tocá la azul y después las doradas" : "Sostené la azul y tocá las doradas",
 };
 
@@ -117,7 +116,7 @@ function dibujar(dt) {
     if (l.forma === "pasa") {
       pinta(T.brillo, x, y, l.primera ? R * 2.3 * late : R * 1.2, l.primera ? 1 : Math.max(.35, .8 - l.orden * .1));
       if (l.primera) aro(x, y, R * .82 * late, `rgba(${T.linea},.95)`, 2.5);
-      else { const s = haciaDonde(l.cuerda), k = R * .30; p.strokeStyle = `rgba(${T.linea},.9)`; p.lineWidth = 3; p.beginPath(); p.moveTo(x - s * k * .5, y - k); p.lineTo(x + s * k * .6, y); p.lineTo(x - s * k * .5, y + k); p.stroke(); }
+      else { const s = haciaDonde(), k = R * .30; p.strokeStyle = `rgba(${T.linea},.9)`; p.lineWidth = 3; p.beginPath(); p.moveTo(x - s * k * .5, y - k); p.lineTo(x + s * k * .6, y); p.lineTo(x - s * k * .5, y + k); p.stroke(); }
       continue;
     }
     pinta(T.brillo, x, y, R * 2.4 * late, a); aro(x, y, R * .82 * (l.forma === "toca" ? late : 1), `rgba(${T.linea},${.9 * a})`, 2.5);
@@ -128,7 +127,7 @@ function dibujar(dt) {
   for (const c of chispas) { const k = c.t / c.vida; if (c.aro) { aro(c.x, c.y, c.aro * (.4 + k * 1.5), `rgba(255,232,170,${.8 * (1 - k)})`, 3 * (1 - k) + .5); continue; } pinta(c.color, c.x + c.vx * c.t, c.y + c.vy * c.t + 160 * c.t * c.t, c.r * (1 - k * .6), 1 - k); }
   p.globalCompositeOperation = "source-over";
 }
-const haciaDonde = c => canto.paso?.tipo === "abre" ? (c < (cuantas() - 1) / 2 ? -1 : 1) : canto.paso?.derecha ? 1 : -1;
+const haciaDonde = () => canto.paso?.derecha ? 1 : -1;
 
 function destello(cuerda, alto, azul) {
   const x = xDe(cuerda), y = yDe(alto), color = (azul ? AZUL : DORADA).brillo; chispas.push({ aro: Math.min(34, medida.paso * .6), x, y, t: 0, vida: .5 });

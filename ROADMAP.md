@@ -166,11 +166,12 @@ Willy pidió hacerla en las tres dificultades. No está en la portada. Se prueba
 |---|---|---|---|
 | 1. Los robles | `robles` | Seguir la luz de cuerda en cuerda | El bosque baja del monte y se ordena en la costa |
 | 2. La pelea | `pelea` | Dos cuerdas a la vez, sostenidas | La fogata se calma y aparece el cielo que canta Orfeo |
-| 3. Los remos | `remos` | Deslizar por todas las cuerdas; en Normal y Difícil, también con dos dedos hacia afuera | El Argo avanza y lo siguen los peces |
-| 4. Las sirenas | `sirenas` | Todo mezclado; en Normal y Difícil, una mano sostiene y la otra toca | La lira tapa las voces |
+| 3. Los remos | `remos` | Deslizar un dedo por todas las cuerdas | El Argo avanza y lo siguen los peces |
+| 4. Las sirenas | `sirenas` | Todo mezclado; en Difícil, una mano sostiene y la otra toca | La lira tapa las voces |
 | 5. Una canción de verdad | `sicilo` | Tocar los cuatro versos de la canción de Sícilo, de a una nota | Se enciende un renglón de la columna por verso, y al final suena entera con su ritmo |
 
 * **Fuente de capítulos:** ninguna todavía. Orfeo ya tiene 4 capítulos, el tope de un plateado.
+* **Manos (Willy, 2026-12-28):** nunca dos dedos en movimiento a la vez; apretar y sostener con varios, sí.
 * **Excepciones:** una cuerda equivocada suena apagada; la canción espera. En la compu se sostiene con el número del teclado que muestra la luz azul y se toca con el mouse (Willy, 2026-12-23). En una pantalla de un solo toque, lo que va junto se toca de a uno.
 * **Archivos:** `lira.html`, `modulos/lira.js`, `modulos/lira-canciones.js` (reglas y melodías), `modulos/lira.css`, `modulos/carta3d/lira.js`, `data/lira.json`. Fuentes: `Documentacion/fuentes/lira.json`.
 * **Nota de suavizado:** de las sirenas se dice que a muchos les quitaron la vuelta a casa, no que los mataban. De Idas se omite el vino. Butes salta y Afrodita lo rescata, como en la obra.
