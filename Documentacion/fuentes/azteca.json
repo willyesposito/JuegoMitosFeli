@@ -180,7 +180,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "703bf5a7d9dbbbc3"
+  "huella": "b3ea603cfa30f631"
  },
  "cap:quetzalcoatl|partida": {
   "estado": "verificado",
@@ -262,10 +262,16 @@
     "url": "https://www.gutenberg.org/cache/epub/53080/pg53080.txt",
     "cita": "His heart also soared into the sky, and became the morning star.",
     "respalda": "otra versión: estrella de la mañana"
+   },
+   {
+    "obra": "Lewis Spence, The Myths of Mexico and Peru",
+    "url": "https://www.gutenberg.org/cache/epub/53080/pg53080.txt",
+    "cita": "returned to his dominions, as an old prophecy declared he would do",
+    "respalda": "una antigua profecía decía que iba a volver"
    }
   ],
   "sin_confirmar": [],
-  "huella": "4f9bca0e5518b2ee"
+  "huella": "d608b578c0cd64c8"
  },
  "cap:quetzalcoatl|reliquia_caracola": {
   "estado": "parcial",
@@ -548,7 +554,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "86dd1acb7856e245"
+  "huella": "9265a76202839db5"
  },
  "cap:huitzilopochtli|nombre": {
   "estado": "verificado",
@@ -670,7 +676,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "ebfc54fdf488f058"
+  "huella": "c294b3817e33848e"
  },
  "ficha:tezcatlipoca": {
   "estado": "verificado",
@@ -835,7 +841,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "69be334dd0fdb0ac"
+  "huella": "b90eeb6344091a37"
  },
  "cap:tezcatlipoca|anciano": {
   "estado": "verificado",
@@ -1176,7 +1182,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "f4a0390c903f6728"
+  "huella": "77ba3ec0d8849faf"
  },
  "cap:tlaloc|maiz_del_cerro": {
   "estado": "verificado",
@@ -1353,7 +1359,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "eceaba59aa6f1de4"
+  "huella": "9645aa91c5874967"
  },
  "cap:chalchiuhtlicue|sol_de_agua": {
   "estado": "verificado",
@@ -1518,7 +1524,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "a8f72011130401b3"
+  "huella": "14ce4d93a4b842f0"
  },
  "cap:xolotl|escondites": {
   "estado": "verificado",
@@ -1804,7 +1810,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "d2e8c386cbb727aa"
+  "huella": "74b82a58d5a6530a"
  },
  "cap:mictlantecuhtli|reliquia_piedra": {
   "estado": "verificado",
@@ -2387,9 +2393,21 @@
     "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
     "cita": "But the moon still remained at rest, and in this manner they became separated, so that their habit is to rise at different hours.",
     "respalda": "la luna quedó quieta; por eso se separaron"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico (1923)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "The wind then offered to discharge the function of immolating the gods",
+    "respalda": "los dioses se entregan y luego sopla el viento"
+   },
+   {
+    "obra": "Lewis Spence, The Gods of Mexico",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "both of these accounts relate the self-immolation of the gods",
+    "respalda": "los dioses deciden entregarse"
    }
   ],
   "sin_confirmar": [],
-  "huella": "a15965270a400af8"
+  "huella": "7e6fdb2e3bbd1a62"
  }
 }

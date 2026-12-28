@@ -4337,6 +4337,18 @@
     "url": "https://www.gutenberg.org/cache/epub/22456/pg22456.txt",
     "cita": "the glory hereafter to follow our Dardanian progeny, the posterity to abide in our Italian people",
     "respalda": "Anquises muestra la descendencia futura"
+   },
+   {
+    "obra": "Virgilio, Eneida, trad. J. W. Mackail",
+    "url": "https://www.gutenberg.org/cache/epub/22456/pg22456.txt",
+    "cita": "for lightly and unreluctant will it follow if thine is fate's summons; else will no strength of thine avail to conquer it",
+    "respalda": "la rama solo se deja cortar si el destino lo llama"
+   },
+   {
+    "obra": "Virgilio, Eneida, trad. J. W. Mackail",
+    "url": "https://www.gutenberg.org/cache/epub/22456/pg22456.txt",
+    "cita": "wrapped in the depth of woodland and shut in by dim dusky vales",
+    "respalda": "escondida en lo más cerrado del bosque"
    }
   ],
   "sin_confirmar": [],
@@ -4398,6 +4410,12 @@
     "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
     "cita": "Neither am I a Goddess, nor do thou honour a human being",
     "respalda": "Ella responde que no es diosa"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis, trad. H. T. Riley",
+    "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
+    "cita": "had my virginity but yielded to Phœbus, in love {with me}.",
+    "respalda": "Apolo enamorado; ella no lo acepta"
    }
   ],
   "sin_confirmar": [],
@@ -4563,6 +4581,12 @@
     "url": "https://www.gutenberg.org/cache/epub/22456/pg22456.txt",
     "cita": "Latona's daughter addressed fleet Opis, one of her maiden fellowship",
     "respalda": "Diana habla con la ninfa Opis sobre Camila"
+   },
+   {
+    "obra": "Virgilio, Eneida, trad. J. W. Mackail",
+    "url": "https://www.gutenberg.org/cache/epub/22456/pg22456.txt",
+    "cita": "he armed her hands with a sharp javelin, and hung quiver and bow from her little shoulders",
+    "respalda": "su padre le da jabalina y arco"
    }
   ],
   "sin_confirmar": [],
@@ -4630,10 +4654,22 @@
     "url": "https://www.gutenberg.org/cache/epub/22456/pg22456.txt",
     "cita": "even when forced backward in retreat, she turns in flight and [654-691]aims darts from her bow",
     "respalda": "Dispara incluso al retroceder"
+   },
+   {
+    "obra": "Virgilio, Eneida, trad. J. W. Mackail",
+    "url": "https://www.gutenberg.org/cache/epub/22456/pg22456.txt",
+    "cita": "the maiden pursued in blind chase alone of all the battle conflict",
+    "respalda": "estaba distraída persiguiendo a un guerrero"
+   },
+   {
+    "obra": "Virgilio, Eneida, trad. J. W. Mackail",
+    "url": "https://www.gutenberg.org/cache/epub/22456/pg22456.txt",
+    "cita": "carry to Turnus my last message; to take my place in battle, and repel the Trojans from the town",
+    "respalda": "último mensaje para defender la ciudad"
    }
   ],
   "sin_confirmar": [],
-  "huella": "0616b850795c8cc8"
+  "huella": "5515d278976771ad"
  },
  "ficha:numa": {
   "estado": "verificado",
