@@ -895,10 +895,16 @@
     "url": "https://www.gutenberg.org/cache/epub/9411/pg9411.txt",
     "cita": "In this legend, however, she seems to play the part of Wisdom, as described in the Book of Proverbs",
     "respalda": "Maat ayuda en la creación como Sabiduría"
+   },
+   {
+    "obra": "Budge, The Book of the Dead",
+    "url": "https://www.gutenberg.org/cache/epub/7145/pg7145.txt",
+    "cita": "it is as dark as the darkest night, and men wander about here helplessly.",
+    "respalda": "oscuridad del Duat"
    }
   ],
   "sin_confirmar": [],
-  "huella": "ef8335b4942dd844"
+  "huella": "7f65b350681510cf"
  },
  "cap:ra|ojo_cerveza": {
   "estado": "verificado",
@@ -1077,6 +1083,12 @@
     "url": "https://www.gutenberg.org/cache/epub/74354/pg74354.txt",
     "cita": "No charms or magic spells did she use, for in the snake was the divine substance of Ra himself.",
     "respalda": "la serpiente no necesitó conjuros"
+   },
+   {
+    "obra": "Murray, Ancient Egyptian Legends",
+    "url": "https://www.gutenberg.org/cache/epub/74354/pg74354.txt",
+    "cita": "she longed in her heart for that power, that thereby she should be greater than the gods",
+    "respalda": "motivo de Isis"
    }
   ],
   "sin_confirmar": [],
@@ -1135,7 +1147,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "3e960ebcadaa3791"
+  "huella": "71742a8258cdd6a1"
  },
  "cap:ra|reliquia_barca": {
   "estado": "verificado",
@@ -1175,6 +1187,18 @@
     "url": "https://www.gutenberg.org/cache/epub/9411/pg9411.txt",
     "cita": "The Metternich Stele--Obverse XVIII",
     "respalda": "Relato grabado en la estela de Metternich"
+   },
+   {
+    "obra": "Budge, Legends of the Gods",
+    "url": "https://www.gutenberg.org/cache/epub/9411/pg9411.txt",
+    "cita": "Pray that the sailors in the Boat of Ra may cease from rowing, for the Boat cannot travel onwards",
+    "respalda": "los remeros dejan de remar"
+   },
+   {
+    "obra": "Budge, Legends of the Gods",
+    "url": "https://www.gutenberg.org/cache/epub/9411/pg9411.txt",
+    "cita": "Then Isis cried out to heaven, and her voice reached the Boat of Millions of Years",
+    "respalda": "la barca oye a Isis"
    }
   ],
   "sin_confirmar": [],
@@ -1327,6 +1351,12 @@
     "url": "https://www.gutenberg.org/cache/epub/79588/pg79588.txt",
     "cita": "whence it is that the Greeks look upon him as the very same with Bacchus",
     "respalda": "Los griegos identifican a Osiris con Dioniso"
+   },
+   {
+    "obra": "Plutarco, Isis y Osiris",
+    "url": "https://www.gutenberg.org/cache/epub/79588/pg79588.txt",
+    "cita": "for Isis was very watchful and guarded him closely from harm.",
+    "respalda": "Isis vigilaba"
    }
   ],
   "sin_confirmar": [],
@@ -1738,7 +1768,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "6dc6200b957a9208"
+  "huella": "c6ef77ade1994afd"
  },
  "cap:isis|siete_escorpiones": {
   "estado": "verificado",
@@ -1866,7 +1896,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "79170ca201e4b354"
+  "huella": "3b3bdcfe94024a72"
  },
  "cap:isis|estrella_sotis": {
   "estado": "verificado",
@@ -1983,7 +2013,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "60fef381457dfdac"
+  "huella": "c0d574e2a3ae346d"
  },
  "ficha:horus": {
   "estado": "verificado",
@@ -2141,7 +2171,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "da5b34837a1fb0b5"
+  "huella": "16240744f4d936b3"
  },
  "cap:horus|infancia_isla": {
   "estado": "verificado",
@@ -2269,7 +2299,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "0f44086924d4ccb2"
+  "huella": "e024d3946e62148e"
  },
  "cap:horus|espejo_apolo": {
   "estado": "verificado",
@@ -2625,6 +2655,12 @@
     "url": "https://www.gutenberg.org/cache/epub/79588/pg79588.txt",
     "cita": "They say also that Nephthys was married unto Typhon",
     "respalda": "Neftis se casó con Set"
+   },
+   {
+    "obra": "Plutarco, Isis y Osiris",
+    "url": "https://www.gutenberg.org/cache/epub/79588/pg79588.txt",
+    "cita": "because Typhon was red-haired and of the ass’s complexion.",
+    "respalda": "Set rojizo"
    }
   ],
   "sin_confirmar": [],
@@ -2689,7 +2725,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "90d23f8c20bcbefa"
+  "huella": "733c371706350b9d"
  },
  "cap:set|hipopotamo_rojo": {
   "estado": "verificado",
@@ -3217,6 +3253,12 @@
     "url": "https://www.gutenberg.org/cache/epub/2707/pg2707.txt",
     "cita": "sail men and women together, and a great multitude of each sex in every boat; and some of the women have rattles and rattle with them, while some of the men play the flute during the whole time of the voyage, and the rest, both women and men, sing and clap their hands; and when as they",
     "respalda": "Fiesta de Bubastis: barcos, sonajas, flautas, canto"
+   },
+   {
+    "obra": "Bulfinch, The Age of Fable",
+    "url": "https://www.gutenberg.org/cache/epub/4928/pg4928.txt",
+    "cita": "He was god of the sun, as Diana, his sister, was the goddess of the moon.",
+    "respalda": "Artemisa y la luna"
    }
   ],
   "sin_confirmar": [],
@@ -3442,10 +3484,16 @@
     "url": "https://www.gutenberg.org/cache/epub/2707/pg2707.txt",
     "cita": "the hawks they carry away to the city of Buto, and the ibises to Hermopolis",
     "respalda": "los ibis se enterraban en Hermópolis"
+   },
+   {
+    "obra": "Budge, Legends of the Gods",
+    "url": "https://www.gutenberg.org/cache/epub/9411/pg9411.txt",
+    "cita": "who invented letters, mathematics, &c. He was the \"heart of Ra,\" the scribe of the gods",
+    "respalda": "Thot inventor de las letras"
    }
   ],
   "sin_confirmar": [],
-  "huella": "c7a8138b800e0f6d"
+  "huella": "ac882f6665654995"
  },
  "cap:thot|cinco_dias": {
   "estado": "verificado",
@@ -3591,7 +3639,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "e3c19f074559909f"
+  "huella": "1a328d71f5efac31"
  },
  "cap:thot|espejo_hermes": {
   "estado": "verificado",
@@ -3801,10 +3849,16 @@
     "url": "https://www.gutenberg.org/cache/epub/9411/pg9411.txt",
     "cita": "he commanded them to run like the wind to Abu, or the city of Elephantine",
     "respalda": "Mensajeros veloces a Elefantina"
+   },
+   {
+    "obra": "Murray, Ancient Egyptian Legends",
+    "url": "https://www.gutenberg.org/cache/epub/74354/pg74354.txt",
+    "cita": "the green turquoise sacred to Hathor, goddess of love and joy.",
+    "respalda": "Hathor diosa del amor y la alegría"
    }
   ],
   "sin_confirmar": [],
-  "huella": "604d1461ce0566bb"
+  "huella": "457c343e8cdf4ff8"
  },
  "cap:hathor|siete_hathors": {
   "estado": "verificado",
@@ -3899,10 +3953,16 @@
     "url": "https://www.gutenberg.org/cache/epub/74354/pg74354.txt",
     "cita": "Hathor, goddess of love, whom the Greeks call Aphrodite",
     "respalda": "Hathor igualada con Afrodita"
+   },
+   {
+    "obra": "Murray, Ancient Egyptian Legends",
+    "url": "https://www.gutenberg.org/cache/epub/74354/pg74354.txt",
+    "cita": "the green turquoise sacred to Hathor, goddess of love and joy.",
+    "respalda": "Hathor diosa del amor y la alegría"
    }
   ],
   "sin_confirmar": [],
-  "huella": "8e991b1450830bae"
+  "huella": "10582ab7d5f814e0"
  },
  "ficha:maat": {
   "estado": "verificado",

@@ -3409,6 +3409,12 @@
     "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
     "cita": "kill the monster, if he would give him the rescued damsel to wife.",
     "respalda": "Perseo prometió matar al monstruo si se la daban como esposa"
+   },
+   {
+    "obra": "Bulfinch, The Age of Fable",
+    "url": "https://www.gutenberg.org/cache/epub/4928/pg4928.txt",
+    "cita": "As Perseus looked down from his aerial height he beheld the virgin chained to a rock",
+    "respalda": "Perseo llega volando"
    }
   ],
   "sin_confirmar": [],
@@ -3531,10 +3537,16 @@
     "url": "https://www.gutenberg.org/cache/epub/70382/pg70382.txt",
     "cita": "the Belt is called the \"Ell and Yard,\" the \"Yard Wand\" and the \"Golden Yard,\" because its stars are equidistant like a measuring rod",
     "respalda": "distintos pueblos le dan nombres propios al cinturón"
+   },
+   {
+    "obra": "Olcott, A Field Book of the Stars",
+    "url": "https://www.gutenberg.org/cache/epub/20769/pg20769.txt",
+    "cita": "Orion is considered the finest constellation in the heavens.",
+    "respalda": "constelación muy bella"
    }
   ],
   "sin_confirmar": [],
-  "huella": "e327f07f1474c115"
+  "huella": "cf452f5355a4d2ea"
  },
  "cap:orion|escorpion": {
   "estado": "verificado",
@@ -3733,6 +3745,18 @@
     "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
     "cita": "Castor and Pollux, sons of Zeus and Leda, from",
     "respalda": "navegaron en la Argo"
+   },
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "bare the most arrogant of men; for even for strangers he laid down an insulting ordinance",
+    "respalda": "soberbio"
+   },
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "The one seemed to be a monstrous son of baleful Typhoeus or of Earth herself",
+    "respalda": "enorme"
    }
   ],
   "sin_confirmar": [],

@@ -198,7 +198,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "782c6753dc281f69"
+  "huella": "5d7e5d62cb1eea82"
  },
  "cap:vishnu|tres_pasos": {
   "estado": "verificado",
@@ -247,7 +247,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "cc547b9f1c3c4b18"
+  "huella": "6a7c60cf1d493589"
  },
  "cap:vishnu|reliquia_disco": {
   "estado": "verificado",
@@ -357,7 +357,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "224914ddd77f6dbc"
+  "huella": "f1c8edd032facf8f"
  },
  "ficha:shiva": {
   "estado": "verificado",
@@ -476,6 +476,24 @@
     "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
     "cita": "making Mandāra the churning-stick and Vāsuki the cord, let the deities churn (the Ocean) for ambrosia, I assisting them",
     "respalda": "Mandara y Vasuki"
+   },
+   {
+    "obra": "Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "At length the moon emerged from the ocean; then arose the Apsaras",
+    "respalda": "luna"
+   },
+   {
+    "obra": "Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "Vishnu's white steed, and the gleaming gem which the god wears on his breast.",
+    "respalda": "caballo blanco y joya"
+   },
+   {
+    "obra": "Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "Asceticism, god of, Shiva as, 146.",
+    "respalda": "Shiva vive apartado"
    }
   ],
   "sin_confirmar": [],
@@ -522,7 +540,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "8b79577d82a97c1f"
+  "huella": "0f5881e6a8ea552d"
  },
  "cap:shiva|reliquia_tridente_shiva": {
   "estado": "verificado",
@@ -1021,7 +1039,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "a56f760a5f5fa955"
+  "huella": "28fb122cf857774b"
  },
  "cap:rama|base": {
   "estado": "verificado",
@@ -1088,7 +1106,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "1dc3ef264f9dc322"
+  "huella": "ebe2bbc48a6c4977"
  },
  "cap:rama|ciervo_dorado": {
   "estado": "verificado",
