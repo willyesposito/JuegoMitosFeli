@@ -1,13 +1,12 @@
-/* Los gestos de Las Reliquias: ojo y dedos juntos para sacar la piedra.
-   Sobre la reliquia aparecen una o dos luces y hay que acompañarlas:
-     seguir   una luz pasea y un dedo va con ella
-     juntas   dos luces a la vez, cada una con su dedo
-     ancla    un dedo se queda quieto y el otro viaja; a la mitad se cambian
-     acorde   dos luces que se tocan al mismo tiempo, cada vez en otro lugar
-   Las luces solo avanzan mientras los dedos están encima: si se escapan, esperan
-   ahí. No hay reloj, no se pierde y nada vuelve atrás.
-   Nunca se piden más de dos dedos: con tres, muchos teléfonos sacan una captura.
-   Con mouse, o en pantallas de un solo toque, se juega con una luz por vez. */
+/* Los gestos de Las Reliquias: ojo y dedo juntos para sacar la piedra.
+   Siempre se juega con un solo dedo (Guille, 2026-12-28): la lateralidad todavía
+   se está formando y no se le puede pedir a cada mano que haga lo suyo.
+     seguir   una luz pasea y el dedo va con ella
+     juntas   lo mismo, por el primero de sus dos recorridos
+     ancla    la luz viaja por un arco; a la mitad pasa a salir del otro lado
+     acorde   dos luces que se tocan de a una, cada vez en otro lugar
+   Las luces solo avanzan mientras el dedo está encima: si se escapa, esperan
+   ahí. No hay reloj, no se pierde y nada vuelve atrás. */
 
 const G_TAU = Math.PI * 2;
 const G_NIVEL = {
@@ -15,7 +14,7 @@ const G_NIVEL = {
   normal:  { largo: 9,  paso: .82, cerca: 42, acordes: 8, rastro: true },
   dificil: { largo: 13, paso: 1.1, cerca: 36, acordes: 10, rastro: false }
 };
-const G_SOSTENER = .35; // segundos con los dos dedos puestos para que valga un acorde
+const G_SOSTENER = .35; // segundos con el dedo puesto para que valga un toque
 
 /* Recorridos: de 0 a 1, dónde está cada luz. El centro es 0 y el borde, 1. */
 const gZigzag = (u, n) => { const k = u * n, i = Math.floor(k), f = k - i; return (i % 2 ? 1 - f : f) * 2 - 1; };
@@ -35,11 +34,7 @@ const RECORRIDOS = {
 
 const FRASES = {
   seguir: "Seguí la luz con un dedo, sin perderla",
-  juntas: "Un dedo en cada luz, y acompañalas a las dos",
-  ancla: "Un dedo se queda quieto y el otro sigue su luz",
-  acorde: "Tocá las dos luces al mismo tiempo",
-  solo: "Tocá cada luz y sostenela un momento",
-  falta: "Falta el otro dedo: van los dos a la vez",
+  toques: "Tocá cada luz y sostenela un momento",
   espera: "La luz te espera donde la dejaste"
 };
 
@@ -51,7 +46,6 @@ function crearGesto({ escena, gesto, nivel, alAvanzar, alGuiar, alPerder = () =>
   const capa = document.createElement("div");
   capa.className = "gesto";
   escena.append(capa);
-  let unDedo = navigator.maxTouchPoints < 2;
   let caja, unidad, luces = [], camino = null, cuadro = 0, antes = 0;
   let avance = 0, impulso = 0, sostenido = 0, hechos = 0, par = null, ganados = [false, false], solos = 0, firme = 0, frase = "", tocado = false;
 
@@ -61,13 +55,13 @@ function crearGesto({ escena, gesto, nivel, alAvanzar, alGuiar, alPerder = () =>
   }
   const enPantalla = p => [caja.left + caja.width / 2 + p[0] * unidad, caja.top + caja.height / 2 + p[1] * unidad];
   const decir = que => { if (que !== frase) { frase = que; alGuiar(FRASES[que]); } };
-  const consigna = () => decir(acorde && unDedo ? "solo" : unDedo ? "seguir" : tipo);
+  const consigna = () => decir(acorde ? "toques" : "seguir");
 
-  // con una luz por vez, de las dos queda la que en ese momento viaja
+  // si el recorrido tiene dos luces, queda una sola: en "ancla", la que viaja
   function lugares() {
     if (acorde) return par;
     const p = camino.en(avance * camino.largo);
-    if (!unDedo || p.length < 2) return p;
+    if (p.length < 2) return p;
     return [tipo === "ancla" && avance < .5 ? p[1] : p[0]];
   }
 
@@ -88,7 +82,7 @@ function crearGesto({ escena, gesto, nivel, alAvanzar, alGuiar, alPerder = () =>
     };
   }
 
-  // dos lugares nuevos: a veces cerca, para el pulgar y el índice; a veces lejos, para las dos manos
+  // dos lugares nuevos: a veces cerca y a veces lejos
   function nuevoPar() {
     const anterior = par, minimo = Math.max(.62, 100 / unidad);
     for (let i = 0; i < 200; i++) {
@@ -108,7 +102,7 @@ function crearGesto({ escena, gesto, nivel, alAvanzar, alGuiar, alPerder = () =>
       camino ??= trazar();
       if (N.rastro) {
         const lineas = camino.P[0].map((_, k) => `<polyline points="${camino.P.map(p => p[k].map(n => (n * unidad).toFixed(1)).join()).join(" ")}"/>`);
-        const quedan = unDedo && lineas.length > 1 && tipo !== "ancla" ? [lineas[0]] : lineas;
+        const quedan = lineas.length > 1 && tipo !== "ancla" ? [lineas[0]] : lineas;
         capa.insertAdjacentHTML("beforeend", `<svg aria-hidden="true">${quedan.join("")}</svg>`);
       }
     }
@@ -130,18 +124,8 @@ function crearGesto({ escena, gesto, nivel, alAvanzar, alGuiar, alPerder = () =>
     });
   }
 
-  // qué luz tiene un dedo encima; un mismo dedo no sirve para las dos
-  function cubiertas() {
-    const D = [...dedos.values()], L = lugares().map(enPantalla), toca = (d, l) => d && Math.hypot(d.x - l[0], d.y - l[1]) <= N.cerca;
-    if (L.length < 2) return [D.some(d => toca(d, L[0]))];
-    let mejor = [false, false];
-    for (const a of [...D, null]) for (const b of [...D, null]) {
-      if (a && a === b) continue;
-      const r = [!!toca(a, L[0]), !!toca(b, L[1])];
-      if (r[0] + r[1] > mejor[0] + mejor[1]) mejor = r;
-    }
-    return mejor;
-  }
+  // qué luces tienen un dedo encima
+  const cubiertas = () => lugares().map(enPantalla).map(l => [...dedos.values()].some(d => Math.hypot(d.x - l[0], d.y - l[1]) <= N.cerca));
 
   function escapa() { if (firme > .3 && avance < 1) alPerder(); firme = 0; }
 
@@ -151,10 +135,10 @@ function crearGesto({ escena, gesto, nivel, alAvanzar, alGuiar, alPerder = () =>
     antes = ahora;
     const T = cubiertas(), todas = T.every(Boolean), antesDe = avance;
     if (acorde) {
-      const vale = unDedo ? T.some((t, k) => t && !ganados[k]) : todas;
-      sostenido = vale ? sostenido + dt : 0;
+      sostenido = T.some((t, k) => t && !ganados[k]) ? sostenido + dt : 0;
       if (sostenido >= G_SOSTENER) {
-        if (unDedo) { T.forEach((t, k) => { if (t) ganados[k] = true; }); sostenido = 0; } else ganados = [true, true];
+        T.forEach((t, k) => { if (t) ganados[k] = true; });
+        sostenido = 0;
         if (ganados.every(Boolean)) { hechos++; avance = hechos / N.acordes; const donde = lugares().map(enPantalla); if (avance < 1) nuevoPar(); alAvanzar(avance, donde); }
       }
     } else {
@@ -167,7 +151,6 @@ function crearGesto({ escena, gesto, nivel, alAvanzar, alGuiar, alPerder = () =>
     // la ayuda llega de a poco: primero se deja probar
     solos = todas || !tocado ? 0 : solos + dt;
     if (todas) consigna();
-    else if (solos > 1.2 && T.length > 1 && !unDedo && T.some(Boolean)) decir("falta");
     else if (solos > 1.2 && !acorde && avance > 0 && !T.some(Boolean)) decir("espera");
     if (avance >= 1) return;
     dibujar(T);
@@ -182,8 +165,6 @@ function crearGesto({ escena, gesto, nivel, alAvanzar, alGuiar, alPerder = () =>
 
   return {
     baja(e) {
-      const solo = e.pointerType === "mouse" || navigator.maxTouchPoints < 2;
-      if (solo !== unDedo) { unDedo = solo; ganados = [false, false]; armar(); consigna(); }
       medir();
       if (!dedos.size) antes = performance.now();
       tocado = true;

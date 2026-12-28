@@ -158,6 +158,7 @@ Sin cambios sobre lo spec'd en `spec_funcional.md` §5. Se ratifica su rol: cap�
 ### 5.1 Las Reliquias (`reliquia:`)
 
 > **Cómo se rescatan desde el 2026-12-22 (SW v3.23.0):** el frotado se reemplazó por un juego de coordinación de ojo y dedos (`modulos/reliquias-gestos.js`). El campo `gesto` de cada reliquia dice cuál: `acorde`, o `seguir:`, `juntas:` y `ancla:` más el nombre del recorrido.
+> **Desde el 2026-12-28 (SW v3.50.15) se juega con un solo dedo:** donde el recorrido tenía dos luces queda una, y en `acorde` las dos luces se tocan de a una.
 
 **Qué es:** los objetos míticos como micro-colección que vive **adentro de las cartas de sus dueños**, no como colección paralela. Resuelve la pregunta abierta de "¿cartas de objetos?" sin crear una segunda colección que compita con la principal.
 
