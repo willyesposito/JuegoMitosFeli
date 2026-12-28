@@ -2556,7 +2556,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "c6ae5d2391175f52"
+  "huella": "6566059e3c67a6c8"
  },
  "cap:saraswati|base": {
   "estado": "verificado",
@@ -2988,7 +2988,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "bfd31c04e6e0a36f"
+  "huella": "220c248bf6cec676"
  },
  "ficha:durga": {
   "estado": "verificado",
@@ -3203,10 +3203,16 @@
     "url": "https://www.wisdomlib.org/hinduism/book/the-markandeya-purana/d/doc117157.html",
     "cita": "And “Conquer thou!” exclaimed the gods with joy",
     "respalda": "los dioses gritan vencé"
+   },
+   {
+    "obra": "Markandeya Purana",
+    "url": "https://www.wisdomlib.org/hinduism/book/the-markandeya-purana/d/doc117157.html",
+    "cita": "The lion also that bore the goddess, enraged and with ruffled mane, stalked among the armies of Asuras",
+    "respalda": "el león se mete entre el ejército"
    }
   ],
   "sin_confirmar": [],
-  "huella": "e3e6e75527e91372"
+  "huella": "806f64f229f49b3e"
  },
  "cap:durga|bufalo": {
   "estado": "verificado",
