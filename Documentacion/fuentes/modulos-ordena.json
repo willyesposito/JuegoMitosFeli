@@ -40,7 +40,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "b0f0a6940ef61092"
+  "huella": "9a3042ab9a160abd"
  },
  "ordena:simplegades": {
   "estado": "verificado",
@@ -315,10 +315,16 @@
     "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
     "cita": "but it had one fault, which was, that the handle was rather short. The decision of the gods was, that the hammer was the best of all these treasures",
     "respalda": "mango corto; el mejor"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Loke wagered his head with the dwarf, who hight Brok, that his brother Sindre would not be able to make three other treasures equally as good as these were",
+    "respalda": "Loki apuesta su cabeza contra otros dos hermanos"
    }
   ],
   "sin_confirmar": [],
-  "huella": "7d56c6c84f37c9f2"
+  "huella": "02d095c6e7c729d3"
  },
  "ordena:fenrir_paradoja": {
   "estado": "verificado",
@@ -1329,7 +1335,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "c5f74cc422b77100"
+  "huella": "2f729e8becf13be6"
  },
  "ordena:apuesta_enanos": {
   "estado": "verificado",

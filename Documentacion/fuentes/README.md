@@ -15,7 +15,7 @@ La memoria de un modelo no es fuente. Una cita que no sostiene la frase es peor 
 
 1. Ver los textos de la unidad: `python3 herramientas/fuentes.py --texto cap:ares|aloadas`
 2. Buscar en la obra: `python3 herramientas/fuentes.py --buscar <enlace> "expresión"`
-3. Escribir o actualizar la entrada (estado `verificado`).
+3. Escribir o actualizar la entrada (estado `verificado`). Después, revisar las otras partes del juego que hablan de lo mismo (regla en `CLAUDE.md` §2.4) y corregirlas en el mismo cambio.
 4. Comprobar las frases: `python3 herramientas/fuentes.py --citas <archivo>`
 5. Pedir la segunda lectura.
 6. Recién ahí anotar la huella (la marca del texto revisado): `python3 herramientas/fuentes.py --sellar <archivo>`

@@ -228,7 +228,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "8f26690c7ce06646"
+  "huella": "3f97a12eae3d0e87"
  },
  "cap:thor|jotunheim": {
   "estado": "verificado",
@@ -794,7 +794,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "f87b15d2a5146978"
+  "huella": "af504c97f563ea38"
  },
  "cap:loki|atar_fenrir": {
   "estado": "verificado",
@@ -1050,7 +1050,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "88721b437be13d79"
+  "huella": "aa5c4694d3c5233c"
  },
  "cap:odin|base": {
   "estado": "verificado",
@@ -1703,7 +1703,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "b722ffc65824cf0b"
+  "huella": "411eb941ec18d528"
  },
  "cap:heimdall|base": {
   "estado": "verificado",
@@ -1776,7 +1776,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "12c079cbcadf317b"
+  "huella": "9a65551ebbe039fc"
  },
  "cap:heimdall|ancho_banda": {
   "estado": "verificado",
@@ -2002,7 +2002,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "9caab9485a3a0856"
+  "huella": "3429c1a623d30cd8"
  },
  "cap:sif|espejo_demeter": {
   "estado": "verificado",
@@ -2715,10 +2715,22 @@
     "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
     "cita": "He is invoked by seafarers and by fishermen",
     "respalda": "lo invocan navegantes"
+   },
+   {
+    "obra": "Snorri Sturluson, Edda menor (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Njord took to wife Skade, a daughter of the giant Thjasse.",
+    "respalda": "se casó con Skadi"
+   },
+   {
+    "obra": "Snorri Sturluson, Edda menor (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "She wished to live where her father had dwelt, that is, on the mountains in Thrymheim",
+    "respalda": "Skadi amaba las montañas"
    }
   ],
   "sin_confirmar": [],
-  "huella": "2126ae03bd651c98"
+  "huella": "8635384e2c85994d"
  },
  "cap:njord|base": {
   "estado": "verificado",
