@@ -755,10 +755,16 @@
     "url": "https://www.gutenberg.org/cache/epub/8714/pg8714.txt",
     "cita": "With stubborn links of adamantine chain",
     "respalda": "encadenado a la roca"
+   },
+   {
+    "obra": "Esquilo, Prometeo encadenado",
+    "url": "https://www.gutenberg.org/cache/epub/8714/pg8714.txt",
+    "cita": "Lo, the earth’s bound and limitary land,",
+    "respalda": "extremo del mundo"
    }
   ],
   "sin_confirmar": [],
-  "huella": "746c2c7514f4c8b3"
+  "huella": "24febd6b09fdaddc"
  },
  "cap:prometeo|mapa_prometeo": {
   "estado": "verificado",
@@ -822,9 +828,15 @@
     "url": "https://www.gutenberg.org/cache/epub/8714/pg8714.txt",
     "cita": "The teacher, proven thus, and arch-resource Of every art that aideth mortal men",
     "respalda": "fabricar cosas"
+   },
+   {
+    "obra": "Hesíodo (Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "a stout-hearted son, Atlas: also she bare very glorious Menoetius and clever Prometheus",
+    "respalda": "Atlas, hermano de Prometeo"
    }
   ],
-  "huella": "37a34b539bb1643b"
+  "huella": "4f01258ff5010530"
  },
  "ficha:aquiles": {
   "estado": "verificado",
@@ -925,10 +937,16 @@
     "url": "https://www.gutenberg.org/cache/epub/4928/pg4928.txt",
     "cita": "Thetis his mother had dipped him when an infant in the river Styx",
     "respalda": "de bebé, en la Estigia"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "When Thetis had got a babe by Peleus, she wished to make it immortal",
+    "respalda": "Tetis quiso hacerlo inmortal"
    }
   ],
   "sin_confirmar": [],
-  "huella": "ec7feab624b237aa"
+  "huella": "a70010408730ad91"
  },
  "cap:aquiles|escudo_cosmologico": {
   "estado": "verificado",
@@ -986,10 +1004,28 @@
     "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
     "cita": "Hereon there danced youths and maidens",
     "respalda": "danzas"
+   },
+   {
+    "obra": "Homero, Ilíada (Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "his eyes gleamed with a fierce light, for he was glad when he handled the splendid present",
+    "respalda": "le brillan los ojos"
+   },
+   {
+    "obra": "Homero, Ilíada (Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "All round the outermost rim of the shield he set the mighty stream of the river Oceanus",
+    "respalda": "el río Océano rodea el escudo"
+   },
+   {
+    "obra": "Homero, Ilíada (Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "He wrought also a herd of horned cattle",
+    "respalda": "rebaños"
    }
   ],
   "sin_confirmar": [],
-  "huella": "64b05910c183bf82"
+  "huella": "a8f991e4fa76ee57"
  },
  "cap:aquiles|costo_impulsividad": {
   "estado": "verificado",
@@ -1173,9 +1209,15 @@
     "url": "https://www.gutenberg.org/cache/epub/1152/pg1152.txt",
     "cita": "yea, and the Worm he slew, and Regin, and five kings beside",
     "respalda": "Sigurd venció al dragón"
+   },
+   {
+    "obra": "Cantar de los Nibelungos",
+    "url": "https://www.gutenberg.org/cache/epub/7321/pg7321.txt",
+    "cita": "A little cross full secret. / There, doughty thane, shalt thou",
+    "respalda": "Hagen se entera del punto débil"
    }
   ],
-  "huella": "d490b40437f00824"
+  "huella": "7e0f53dd12fb9879"
  },
  "cap:aquiles|encrucijada_destinos": {
   "estado": "verificado",
@@ -1305,10 +1347,16 @@
     "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
     "cita": "he dies with honour who dies fighting for his country; and he will leave his wife and children safe behind him",
     "respalda": "pelear por su ciudad y su familia"
+   },
+   {
+    "obra": "Homero, Ilíada (Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
+    "cita": "She was wife to Hector, the bravest warrior among the Trojans",
+    "respalda": "el más valiente de los troyanos"
    }
   ],
   "sin_confirmar": [],
-  "huella": "f6706fbcae6ac1fd"
+  "huella": "0fbcc4d009e1c31d"
  },
  "cap:hector|despedida": {
   "estado": "verificado",
@@ -1380,7 +1428,7 @@
     "respalda": "pide que su hijo sea mejor"
    }
   ],
-  "huella": "d8e1085914327954"
+  "huella": "7ff944d90d912642"
  },
  "ficha:jason": {
   "estado": "verificado",
@@ -1492,9 +1540,27 @@
     "url": "https://www.gutenberg.org/cache/epub/44885/pg44885.txt",
     "cita": "these were the farthest places towards the east with which the people of those times were acquainted",
     "respalda": "el este lejano"
+   },
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "choose the bravest to be our leader, who shall be careful for everything",
+    "respalda": "tarea del capitán"
+   },
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "There they were making their dusky wings quiver upon their ankles",
+    "respalda": "Zetes y Calais alados"
+   },
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "But Heracles by the might of his arms pulled the weary rowers along all together",
+    "respalda": "uno rema más fuerte"
    }
   ],
-  "huella": "e90c2901e3f29c0f"
+  "huella": "dc3147fa1ab7e764"
  },
  "cap:jason|vellocino_protector": {
   "estado": "verificado",
@@ -1540,10 +1606,22 @@
     "url": "https://www.theoi.com/Text/Apollodorus1.html",
     "cita": "No sooner did Pelias hear that than he bade him go in quest of the fleece.",
     "respalda": "Jasón va a buscarlo"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "borne through the sky by the ram they crossed land and",
+    "respalda": "el carnero vuela"
+   },
+   {
+    "obra": "Lemprière, Classical Dictionary",
+    "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
+    "cita": "=Hellespontus=, now the _Dardanelles_, a narrow strait between",
+    "respalda": "Helesponto, estrecho"
    }
   ],
   "sin_confirmar": [],
-  "huella": "3289738450f55f27"
+  "huella": "29d8f764bf26456f"
  },
  "cap:jason|alquimia_fuerza": {
   "estado": "verificado",
@@ -1595,9 +1673,21 @@
     "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
     "cita": "If a man should anoint his body therewithal",
     "respalda": "El ungüento se pone en el cuerpo"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "These creatures Aeetes ordered him to yoke and to sow dragon's teeth",
+    "respalda": "los dientes de dragón"
+   },
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "whom the goddess Hecate taught to handle magic herbs with exceeding skill",
+    "respalda": "Medea conoce hierbas y magia"
    }
   ],
-  "huella": "2ec0b0b623060ba5"
+  "huella": "f972aa50b16143f2"
  },
  "cap:jason|rocas_simplegades": {
   "estado": "verificado",
@@ -1643,10 +1733,22 @@
     "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
     "cita": "There Phineus, son of Agenor, had his home by the sea",
     "respalda": "Fineo, el adivino"
+   },
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "Wherefore Zeus sent upon him a lingering old age, and took from his eyes the pleasant light",
+    "respalda": "Zeus castiga a Fineo"
+   },
+   {
+    "obra": "Apolonio de Rodas, Argonáuticas",
+    "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+    "cita": "Now when they reached the narrow strait of the winding passage",
+    "respalda": "paso angosto"
    }
   ],
   "sin_confirmar": [],
-  "huella": "845821f4d5ee93c2"
+  "huella": "268e21ec6272489f"
  },
  "cap:jason|mapa_argonautas": {
   "estado": "verificado",
@@ -1719,7 +1821,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "4cdba63563f4f9d8"
+  "huella": "74405bb539c806f1"
  },
  "cap:jason|encrucijada_dientes": {
   "estado": "verificado",
@@ -1967,7 +2069,7 @@
     "respalda": "Condición: no mirar; mira atrás"
    }
   ],
-  "huella": "0b8da03fa9124677"
+  "huella": "459711e9fd93c88e"
  },
  "cap:orfeo|inframundo": {
   "estado": "verificado",
@@ -2013,9 +2115,21 @@
     "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
     "cita": "He, enamoured, fearing lest she should flag, and impatient to behold her, turned his eyes; and immediately she sank back again",
     "respalda": "Condición: no mirar; mira atrás"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis",
+    "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
+    "cita": "amid the phantom inhabitants and ghosts that had enjoyed the tomb, he went to Persephone",
+    "respalda": "almas del inframundo"
+   },
+   {
+    "obra": "Lemprière, Classical Dictionary",
+    "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
+    "cita": "The causes of this eternal punishment are variously explained",
+    "respalda": "castigo eterno (Tántalo)"
    }
   ],
-  "huella": "57d64260f45e21b8"
+  "huella": "b6497cecbe9b1def"
  },
  "cap:orfeo|encrucijada_sirenas": {
   "estado": "verificado",
@@ -2254,9 +2368,15 @@
     "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
     "cita": "to which the Athenians every year sent seven youths and as many damsels",
     "respalda": "Atenas enviaba jóvenes al laberinto"
+   },
+   {
+    "obra": "Plutarco, Vidas",
+    "url": "https://www.gutenberg.org/cache/epub/674/pg674.txt",
+    "cita": "offered himself for one without any lot",
+    "respalda": "Teseo se ofrece"
    }
   ],
-  "huella": "7c41f7513819d294"
+  "huella": "23322439abe6bd27"
  },
  "cap:ariadna|corona_cielo": {
   "estado": "verificado",
@@ -2316,7 +2436,7 @@
     "respalda": "Corona Boreal de siete estrellas"
    }
   ],
-  "huella": "84350ae674db3d5d"
+  "huella": "7d47704ad977a758"
  },
  "cap:ariadna|reliquia_hilo": {
   "estado": "verificado",
@@ -2469,7 +2589,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "d2035306737ea99c"
+  "huella": "4b1422aca7a064d9"
  },
  "cap:atalanta|jabali": {
   "estado": "verificado",
@@ -2583,7 +2703,7 @@
     "respalda": "Belerofonte, de Corinto"
    }
   ],
-  "huella": "f055e7bad62f5624"
+  "huella": "d724021a9147f9d3"
  },
  "cap:belerofonte|limite_vuelo": {
   "estado": "verificado",
@@ -2637,7 +2757,7 @@
     "respalda": "La palabra griega hybris (desmesura)"
    }
   ],
-  "huella": "7035db17dc0a023f"
+  "huella": "03baa5b4e067074b"
  },
  "cap:belerofonte|mapa_belerofonte": {
   "estado": "verificado",
@@ -2734,7 +2854,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "4813074b442bff2d"
+  "huella": "b90346d73284f40b"
  },
  "ficha:pandora": {
   "estado": "verificado",
@@ -2852,10 +2972,16 @@
     "url": "https://www.gutenberg.org/cache/epub/4928/pg4928.txt",
     "cita": "Epimetheus had in his house a jar, in which were kept certain noxious articles",
     "respalda": "había una jarra"
+   },
+   {
+    "obra": "Hesíodo (Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "remote and free from ills and hard toil and heavy sickness",
+    "respalda": "los males: trabajo y enfermedad"
    }
   ],
   "sin_confirmar": [],
-  "huella": "95e1da5ea52d3783"
+  "huella": "a57a54f88df2e05d"
  },
  "cap:pandora|caja_esperanza": {
   "estado": "verificado",
@@ -2928,7 +3054,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "01bcbdf4ac3752a3"
+  "huella": "a64510e00b48de14"
  },
  "ficha:aracne": {
   "estado": "verificado",
@@ -3067,7 +3193,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "a4b36ea54d9eec61"
+  "huella": "86117999624bb563"
  },
  "ficha:midas": {
   "estado": "verificado",
@@ -3391,9 +3517,15 @@
     "url": "https://www.gutenberg.org/cache/epub/20769/pg20769.txt",
     "cita": "PEGASUS 70 The great square of Pegasus is located by a line drawn from Polaris to Cassiopeia and prolonged",
     "respalda": "El Gran Cuadrado de Pegaso"
+   },
+   {
+    "obra": "Lemprière, Classical Dictionary",
+    "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
+    "cita": "Pegasus continued his flight up to heaven, and was placed among the constellations by",
+    "respalda": "Pegaso entre las constelaciones"
    }
   ],
-  "huella": "96a3fdfe4d2495a8"
+  "huella": "71192f1764f1cb4c"
  },
  "ficha:quiron": {
   "estado": "verificado",
@@ -3517,9 +3649,15 @@
     "url": "https://www.gutenberg.org/cache/epub/2199/pg2199.txt",
     "cita": "on the day when he took his revenge on the shaggy mountain savages and drove them from Mt. Pelion",
     "respalda": "centauros salvajes"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg001/tlg0548.tlg001.perseus-eng2.xml",
+    "cita": "there he wished to die, but he could not, for he was immortal",
+    "respalda": "Quirón inmortal"
    }
   ],
-  "huella": "29de3a641b7c2f54"
+  "huella": "dc06f15b163a61b1"
  },
  "cap:quiron|maestro_heroes": {
   "estado": "verificado",
@@ -3591,7 +3729,7 @@
     "respalda": "enseñaba en su cueva"
    }
   ],
-  "huella": "2c44e4cd1918165f"
+  "huella": "976d067f0e20df82"
  },
  "ficha:fenix": {
   "estado": "verificado",
@@ -3681,7 +3819,7 @@
     "respalda": "Del nido nace un Fénix nuevo"
    }
   ],
-  "huella": "6411a42c9c3d1ca3"
+  "huella": "61b55255108bdcdc"
  },
  "cap:fenix|huevo_de_mirra": {
   "estado": "verificado",
@@ -3820,7 +3958,7 @@
     "respalda": "vigila que nadie salga"
    }
   ],
-  "huella": "69d9847a5e340fe8"
+  "huella": "4911a6d78efe5821"
  },
  "cap:cerbero|torta_de_miel": {
   "estado": "verificado",

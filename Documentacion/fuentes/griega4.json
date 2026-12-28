@@ -137,7 +137,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "f7bf46a262165b29"
+  "huella": "353486664c645c68"
  },
  "cap:medusa|mirada_piedra": {
   "estado": "verificado",
@@ -210,7 +210,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "e0fc920be002c8e9"
+  "huella": "83d3fc866cf1813a"
  },
  "ficha:esfinge": {
   "estado": "verificado",
@@ -489,10 +489,16 @@
     "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg002/tlg0548.tlg002.perseus-eng2.xml",
     "cita": "But Daedalus constructed wings for himself and his son, and enjoined his son, when he took to flight, neither to fly high, lest the glue should melt in the sun and the wings should drop",
     "respalda": "para salir inventó alas"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis",
+    "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
+    "cita": "Minos resolves to remove the disgrace from his abode, and to enclose it",
+    "respalda": "Minos quiere esconderlo"
    }
   ],
   "sin_confirmar": [],
-  "huella": "bdfe3df11baf26ad"
+  "huella": "01015c3a14d06229"
  },
  "ficha:cronos": {
   "estado": "verificado",
