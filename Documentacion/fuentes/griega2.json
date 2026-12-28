@@ -2436,7 +2436,7 @@
     "respalda": "la diosa de Bubastis es Ubasti o Bast"
    }
   ],
-  "huella": "29f35da4406bba6d"
+  "huella": "d4bfa010a65360b4"
  },
  "ficha:ares": {
   "estado": "verificado",
@@ -2852,6 +2852,12 @@
     "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
     "cita": "and came forth an awful and lovely goddess, and grass grew up about her beneath her shapely feet.",
     "respalda": "la hierba crece bajo sus pies"
+   },
+   {
+    "obra": "Margaret A. Murray, Ancient Egyptian Legends",
+    "url": "https://www.gutenberg.org/cache/epub/74354/pg74354.txt",
+    "cita": "Goddess of love and beauty; often identified with all the other goddesses, including Sekhmet",
+    "respalda": "Hathor hermosa"
    }
   ],
   "sin_confirmar": [],
@@ -3397,10 +3403,16 @@
     "url": "https://www.gutenberg.org/cache/epub/74354/pg74354.txt",
     "cita": "god of magic and learning and wisdom, he whom the Greeks called Hermes Trismegistos",
     "respalda": "Thot es Hermes para los griegos"
+   },
+   {
+    "obra": "Plutarco, Isis y Osiris",
+    "url": "https://www.gutenberg.org/cache/epub/79588/pg79588.txt",
+    "cita": "when Typhon impeached Horus for being a bastard, Hermes became his advocate, and Horus was judged legitimate by all the Gods",
+    "respalda": "Thot ayuda a otros"
    }
   ],
   "sin_confirmar": [],
-  "huella": "2d78cdc1640c3f07"
+  "huella": "609042b51dc26ebc"
  },
  "cap:hermes|reliquia_sandalias": {
   "estado": "verificado",
