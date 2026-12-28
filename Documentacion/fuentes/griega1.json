@@ -87,7 +87,7 @@
     "respalda": "nadie sabía salir"
    }
   ],
-  "huella": "736afc94a403961b"
+  "huella": "27cd08c32993aba8"
  },
  "cap:teseo|hilo_ariadna": {
   "estado": "verificado",
@@ -136,7 +136,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "e73cffe96e1e523d"
+  "huella": "8729dff1b167bade"
  },
  "cap:teseo|laberinto": {
   "estado": "verificado",
@@ -188,10 +188,16 @@
     "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
     "cita": "It was the place of confinement for Dædalus himself, and the prison of the Minotaur.",
     "respalda": "el laberinto era el encierro del Minotauro"
+   },
+   {
+    "obra": "Apollodorus, Biblioteca 3",
+    "url": "https://www.theoi.com/Text/Apollodorus3.html",
+    "cita": "And she gave birth to Asterius, who was called the Minotaur.",
+    "respalda": "el Minotauro es hijo de Pasífae"
    }
   ],
   "sin_confirmar": [],
-  "huella": "f8c7d15ba4bea709"
+  "huella": "2f21e27d7be2d5d9"
  },
  "cap:teseo|despues_creta": {
   "estado": "verificado",
@@ -245,7 +251,7 @@
     "respalda": "se olvidó por la alegría del regreso"
    }
   ],
-  "huella": "d7b39e49d545f288"
+  "huella": "0907eef9030f2b56"
  },
  "cap:teseo|mapa_teseo": {
   "estado": "verificado",
@@ -311,7 +317,7 @@
     "respalda": "creció en Trecén"
    }
   ],
-  "huella": "4819cc5af6e6b096"
+  "huella": "f0fd68cb23df1200"
  },
  "cap:teseo|encrucijada_camino": {
   "estado": "verificado",
@@ -512,7 +518,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "4927089a1bda91b5"
+  "huella": "b7285538a46a10ac"
  },
  "cap:heracles|leon_nemea": {
   "estado": "verificado",
@@ -570,10 +576,16 @@
     "url": "https://www.gutenberg.org/cache/epub/36741/pg36741.txt",
     "cita": "Cancer, like Leo, is one of the twelve constellations of the Zodiac",
     "respalda": "Leo está en el zodíaco"
+   },
+   {
+    "obra": "Guía de constelaciones (Gutenberg 36741)",
+    "url": "https://www.gutenberg.org/cache/epub/36741/pg36741.txt",
+    "cita": "the imaginary zone 16 deg. degrees wide and extending completely around the heavens, the center of which is the ecliptic or annual path of the sun",
+    "respalda": "el zodíaco es la franja del recorrido del sol"
    }
   ],
   "sin_confirmar": [],
-  "huella": "cd122af32566a9cc"
+  "huella": "8d21513fde306df5"
  },
  "cap:heracles|establos_augias": {
   "estado": "verificado",
@@ -646,7 +658,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "6704fd4361c4acb3"
+  "huella": "adfeb39ec5054b11"
  },
  "cap:heracles|doce_trabajos": {
   "estado": "verificado",
@@ -683,7 +695,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "04ea5fb571972676"
+  "huella": "22ee843aa1d69668"
  },
  "cap:heracles|mapa_heracles": {
   "estado": "verificado",
@@ -756,7 +768,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "783ddaf643472d06"
+  "huella": "ad5b10a75496ff23"
  },
  "cap:heracles|espejo_thor": {
   "estado": "verificado",
@@ -811,7 +823,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "061917c16bb99819"
+  "huella": "8824ff9951ac5932"
  },
  "cap:heracles|encrucijada_caminos": {
   "estado": "verificado",
@@ -1132,7 +1144,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "7af00e64d9a84724"
+  "huella": "c5b6d709496422fa"
  },
  "cap:penelope|encrucijada_regalos": {
   "estado": "verificado",
@@ -1267,7 +1279,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "6cd015f7112977fd"
+  "huella": "f33f369331622be6"
  },
  "cap:atlas|boveda_celeste": {
   "estado": "verificado",
@@ -1322,7 +1334,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "13afc31ab3860fb1"
+  "huella": "679fa18d5b254139"
  },
  "cap:atlas|mapa_atlas": {
   "estado": "verificado",
@@ -1383,7 +1395,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "6268bbb4f5ff945f"
+  "huella": "c23b2af72f6ec4e9"
  },
  "ficha:odiseo": {
   "estado": "verificado",
@@ -1499,7 +1511,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "98a88c65b2235136"
+  "huella": "a73d95d0bbfd33e3"
  },
  "cap:odiseo|ciclope": {
   "estado": "verificado",
@@ -1566,7 +1578,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "4aa2d191a6f767e6"
+  "huella": "668ccf87c909c13f"
  },
  "cap:odiseo|caballo_troya": {
   "estado": "verificado",
@@ -1633,7 +1645,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "d718e7ed43c88dfb"
+  "huella": "8c5c8b93fce16ba6"
  },
  "cap:odiseo|vuelta_itaca": {
   "estado": "verificado",
@@ -1706,7 +1718,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "c59ddb9dc69e0f8a"
+  "huella": "678979543ae367cc"
  },
  "cap:odiseo|mapa_odisea": {
   "estado": "verificado",
@@ -1752,10 +1764,16 @@
     "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
     "cita": "a dangerous whirlpool on the coast of Sicily, opposite another whirlpool called Scylla, on the coast of Italy.",
     "respalda": "Escila y Caribdis entre Sicilia e Italia (Mesina)"
+   },
+   {
+    "obra": "Estrabón, Geografía",
+    "url": "https://www.gutenberg.org/cache/epub/44884/pg44884.txt",
+    "cita": "we must now take into consideration the reasons of those who assert that Homer makes Ulysses wander to Sicily or Italy, and also of those who denied this.",
+    "respalda": "en la antigüedad se discutía la ruta"
    }
   ],
   "sin_confirmar": [],
-  "huella": "cb9131c7bd0fedab"
+  "huella": "b55b817cfdfdb06f"
  },
  "cap:odiseo|encrucijada_sirenas": {
   "estado": "verificado",
@@ -2017,7 +2035,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "2b59507a2054b9b7"
+  "huella": "d8622e87004131f5"
  },
  "cap:atenea|red_soporte": {
   "estado": "verificado",
@@ -2072,7 +2090,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "6c36f1865717254a"
+  "huella": "932a7f59920736db"
  },
  "cap:atenea|primer_tribunal": {
   "estado": "verificado",
@@ -2151,7 +2169,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "76dd7b2621de69df"
+  "huella": "ef44020507e86749"
  },
  "cap:atenea|encrucijada_freno": {
   "estado": "verificado",
@@ -2357,7 +2375,7 @@
     "respalda": "hijo de Dánae"
    }
   ],
-  "huella": "8b3b686f09164c53"
+  "huella": "636981c84d4c4f0e"
  },
  "cap:perseo|heroe_estrellas": {
   "estado": "verificado",
@@ -2421,10 +2439,16 @@
     "url": "https://www.gutenberg.org/cache/epub/36741/pg36741.txt",
     "cita": "does not belong to Pegasus, but to the constellation Andromeda",
     "respalda": "Pegaso está junto a Andrómeda"
+   },
+   {
+    "obra": "Lemprière, Classical Dictionary",
+    "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
+    "cita": "a daughter of Cepheus king of Æthiopia by Cassiope.",
+    "respalda": "Cefeo y Casiopea, reyes de Etiopía"
    }
   ],
   "sin_confirmar": [],
-  "huella": "67ada75c3b09eaf0"
+  "huella": "1b8e482517321836"
  },
  "cap:perseo|inventario_critico": {
   "estado": "verificado",
@@ -2479,7 +2503,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "b530802f8b6762ab"
+  "huella": "1a0ef3fbc5c35a97"
  },
  "cap:perseo|ventaja_aerea": {
   "estado": "verificado",
@@ -2516,7 +2540,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "b8332ceb84fb23d6"
+  "huella": "25dda10f5417bc8d"
  },
  "cap:perseo|mapa_perseo": {
   "estado": "verificado",
@@ -2577,7 +2601,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "e51928685c2d7e6a"
+  "huella": "46f7afbd461d7e51"
  },
  "cap:perseo|encrucijada_grayas": {
   "estado": "verificado",
@@ -2825,7 +2849,7 @@
     "respalda": "llega a salvo"
    }
   ],
-  "huella": "6d897f35a0b4e5f0"
+  "huella": "9a052e4e290ba2b4"
  },
  "cap:dedalo|vuelo_icaro": {
   "estado": "verificado",
@@ -2891,7 +2915,7 @@
     "respalda": "Dédalo maldice su invento"
    }
   ],
-  "huella": "d7128d7d9f50200f"
+  "huella": "0a6e683dd1495e6b"
  },
  "cap:dedalo|hilo_caracola": {
   "estado": "verificado",
@@ -3007,7 +3031,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "80ab9797327f75b3"
+  "huella": "203e87d560e824c6"
  },
  "ficha:zeus": {
   "estado": "verificado",
