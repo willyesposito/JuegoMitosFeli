@@ -205,16 +205,28 @@ function lira() {
 
 /* ---------- El Duelo de Cartas ---------- */
 
+/* Azar que se repite: con la misma semilla salen siempre los mismos números, así el
+   control da el mismo resultado en cada corrida. */
+function azarFijo(semilla) {
+  return () => {
+    semilla = semilla + 0x6D2B79F5 | 0;
+    let t = Math.imul(semilla ^ semilla >>> 15, 1 | semilla);
+    t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t;
+    return ((t ^ t >>> 14) >>> 0) / 4294967296;
+  };
+}
+
 /* Duelos enteros jugados al azar, con mazos de distinto tamaño y toques fuera de
-   turno en el medio: siempre se llega a la sexta ronda. */
+   turno en el medio: siempre se llega a la sexta ronda. El azar es fijo. */
 function duelo() {
   const j = cargar("nucleo.js", "modulos/reliquias-gestos.js", "modulos/duelo-reglas.js", "modulos/duelo-luna.js");
+  const azar = azarFijo(1); j("a => { Math.random = a; }")(azar);
   const { DUELO, ATRIBUTOS_DUELO, repartirDuelo, Duelo, mezclar } = j("({ DUELO, ATRIBUTOS_DUELO, repartirDuelo, Duelo, mezclar })");
   pide(ATRIBUTOS_DUELO.length === DUELO.cartas, "Duelo: tiene que haber una ronda por atributo");
   pide(personajes.every(p => ATRIBUTOS_DUELO.every(a => p.atributos[a.clave] >= 1)), "Duelo: a una carta le falta un atributo");
   const caminos = leer("modulos/duelo.js").match(/const CAMINOS = (\[.*?\]);/), existen = j("Object.keys(RECORRIDOS)");
   pide(caminos && JSON.parse(caminos[1]).every(c => existen.includes(c)), "Duelo: el desempate usa un recorrido que no existe");
-  const alguno = l => l[Math.floor(Math.random() * l.length)];
+  const alguno = l => l[Math.floor(azar() * l.length)];
   for (let v = 0; v < VUELTAS * 5; v++) {
     const mazo = mezclar(personajes).slice(0, 14 + v % (personajes.length - 13)), manos = repartirDuelo(mazo);
     if (!manos) { pide(false, "Duelo: con 14 cartas no alcanza para repartir"); return; }
@@ -243,7 +255,10 @@ function duelo() {
       const d = new Duelo(repartirDuelo(mezclar(personajes).slice(0, 14 + v % (personajes.length - 13))), v % 2);
       while (!d.termino) for (const lado of [d.abre, 1 - d.abre]) {
         if (lado) { const { atributo, carta, distraida } = pensarLuna(d, nivel); if (d.abre === 1) pide(d.elegir(atributo), "Duelo: la Luna elige un atributo usado"); pide(d.poner(1, carta.id), "Duelo: la Luna pone una carta que no puede"); d.distraida = distraida; }
-        else { // ella gana la ronda con lo justo cuando puede, y si no entrega la peor
+        else if (nivel === "dificil") { // en difícil ella también piensa: juega con la misma cabeza que la Luna, con la mesa dada vuelta
+          const { atributo, carta } = pensarLuna({ abre: 1 - d.abre, atributo: d.atributo, libres: d.libres, manos: [d.manos[1], d.manos[0]], puestas: [d.puestas[1], d.puestas[0]] }, nivel);
+          if (d.abre === 0) d.elegir(atributo); d.poner(0, carta.id);
+        } else { // ella gana la ronda con lo justo cuando puede, y si no entrega la peor
           const at = d.atributo ?? alguno(d.libres); if (d.abre === 0) d.elegir(at);
           const suma = c => ATRIBUTOS_DUELO.reduce((s, x) => s + c.atributos[x.clave], 0), l = [...d.manos[0]].sort((a, b) => suma(a) - suma(b));
           d.poner(0, (d.puestas[1] ? l.find(c => c.atributos[at] > d.puestas[1].atributos[at]) || l[0] : l.sort((a, b) => b.atributos[at] - a.atributos[at])[0]).id);
