@@ -4,7 +4,7 @@
     "personaje": "odiseo",
     "escenas": [
       {
-        "texto": "Ulises deja al cíclope sin su único ojo, y Polifemo pide ayuda a los gritos.",
+        "texto": "Ulises deja al cíclope sin poder ver, y Polifemo pide ayuda a los gritos.",
         "icono": "👁️"
       },
       {
@@ -314,11 +314,11 @@
     "personaje": "thor",
     "escenas": [
       {
-        "texto": "Los enanos forjan el pelo dorado y, además, un martillo poderoso: Mjolnir.",
+        "texto": "Unos enanos forjan el pelo de oro, y Loki apuesta su cabeza a que otros dos hermanos no pueden hacer nada tan bueno.",
         "icono": "🔨"
       },
       {
-        "texto": "Aun con el mango corto, Mjolnir resulta ser el mejor regalo de todos.",
+        "texto": "Aun con el mango corto, Mjölnir resulta ser el mejor regalo de todos.",
         "icono": "🏆"
       },
       {
@@ -334,7 +334,7 @@
         "icono": "✂️"
       },
       {
-        "texto": "Durante la forja, una mosca (que en realidad es Loki) molesta al herrero y el mango sale más corto.",
+        "texto": "Los dos hermanos forjan el martillo Mjölnir, pero una mosca (que en realidad es Loki) los molesta y el mango sale corto.",
         "icono": "🪰"
       }
     ],
@@ -1317,7 +1317,7 @@
         "icono": "📯"
       },
       {
-        "texto": "Heimdall es el elegido: oye crecer el pasto y ve a cien leguas, de día y de noche.",
+        "texto": "Heimdall es el elegido: oye crecer el pasto y ve a cien millas, de día y de noche.",
         "icono": "👁️"
       },
       {

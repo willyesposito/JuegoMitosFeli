@@ -2301,9 +2301,27 @@
     "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
     "cita": "caused the chest to float safely to the island of Seriphus",
     "respalda": "llegan a salvo a una isla (pista)"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "Enraged at finding all his precautions unavailing, Acrisius commanded the mother and child to be placed in a chest and thrown into the sea.",
+    "respalda": "de bebé, su abuelo Acrisio lo encerró con Dánae en un cofre y lo tiró al mar"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "float safely to the island of Seriphus.",
+    "respalda": "llegaron a salvo a Sérifos"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "was the son of Zeus and Danae, daughter of Acrisius, king of Argos.",
+    "respalda": "Acrisio es el abuelo de Perseo"
    }
   ],
-  "huella": "435e46c453af2c67"
+  "huella": "a255729a40e1db87"
  },
  "cap:perseo|base": {
   "estado": "verificado",
@@ -2373,9 +2391,21 @@
     "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
     "cita": "=Perseus=, a son of Jupiter and Danae",
     "respalda": "hijo de Dánae"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "Enraged at finding all his precautions unavailing, Acrisius commanded the mother and child to be placed in a chest and thrown into the sea.",
+    "respalda": "de bebé, su abuelo Acrisio lo encerró con Dánae en un cofre y lo tiró al mar"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "was the son of Zeus and Danae, daughter of Acrisius, king of Argos.",
+    "respalda": "Acrisio es el abuelo de Perseo"
    }
   ],
-  "huella": "636981c84d4c4f0e"
+  "huella": "8e4ffac72ac1d853"
  },
  "cap:perseo|heroe_estrellas": {
   "estado": "verificado",
@@ -3244,7 +3274,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "c5cd329392bc0766"
+  "huella": "326bb8cc8335be6a"
  },
  "cap:zeus|prueba_xenia": {
   "estado": "verificado",

@@ -659,7 +659,7 @@
       "Escudo espejo",
       "Casco de invisibilidad"
     ],
-    "historia": "A Perseo le encargaron una misión que parecía imposible: vencer a Medusa, cuya mirada convertía en piedra a cualquiera que la mirara de frente. Los dioses lo ayudaron con regalos mágicos: sandalias voladoras, un casco de invisibilidad y un escudo brillante como un espejo. Perseo la venció sin mirarla directo ni una sola vez: se guió únicamente por el reflejo en su escudo. Así resolvió el desafío que nadie más había podido resolver.",
+    "historia": "Cuando Perseo era un bebé, su abuelo lo encerró en un cofre con su madre, Dánae, y lo tiró al mar. Las olas los llevaron a salvo hasta la isla de Sérifos. Ya grande, a Perseo le encargaron una misión que parecía imposible: vencer a Medusa, cuya mirada convertía en piedra a cualquiera que la mirara de frente. Los dioses lo ayudaron con regalos mágicos: sandalias voladoras, un casco de invisibilidad y un escudo brillante como un espejo. Perseo la venció sin mirarla directo ni una sola vez: se guió únicamente por el reflejo en su escudo. Así resolvió el desafío que nadie más había podido resolver.",
     "porque": "A veces un problema no se enfrenta de frente, sino desde otro ángulo. Perseo ganó porque encontró una manera distinta de mirar.",
     "atributos": {
       "fuerza": 7,
@@ -676,7 +676,7 @@
       {
         "id": "base",
         "titulo": "El héroe del escudo espejo",
-        "texto": "A Perseo le encargaron una misión que parecía imposible: vencer a Medusa, cuya mirada convertía en piedra a cualquiera que la mirara de frente. Los dioses lo ayudaron con regalos mágicos: sandalias voladoras, un casco de invisibilidad y un escudo brillante como un espejo. Perseo la venció sin mirarla directo ni una sola vez: se guió únicamente por el reflejo en su escudo. Así cumplió la misión que parecía imposible.",
+        "texto": "Cuando Perseo era un bebé, su abuelo lo encerró en un cofre con su madre, Dánae, y lo tiró al mar. Las olas los llevaron a salvo hasta la isla de Sérifos. Ya grande, a Perseo le encargaron una misión que parecía imposible: vencer a Medusa, cuya mirada convertía en piedra a cualquiera que la mirara de frente. Los dioses lo ayudaron con regalos mágicos: sandalias voladoras, un casco de invisibilidad y un escudo brillante como un espejo. Perseo la venció sin mirarla directo ni una sola vez: se guió únicamente por el reflejo en su escudo. Así cumplió la misión que parecía imposible.",
         "porque": "A veces un problema no se enfrenta de frente, sino desde otro ángulo. Perseo ganó porque encontró una manera distinta de mirar.",
         "fuente": "descubrimiento",
         "estado": "publicado"
@@ -900,7 +900,7 @@
       {
         "id": "mjolnir",
         "titulo": "El cabello de Sif",
-        "texto": "Cuando Loki, en una broma, le corta el pelo a Sif, la esposa de Thor, él lo obliga a conseguir un reemplazo. Loki termina apostando su propia cabeza a que dos hermanos enanos no pueden hacer nada tan bueno, y ellos forjan, entre otros tesoros, el martillo Mjölnir.",
+        "texto": "Cuando Loki, en una broma, le corta el pelo a Sif, la esposa de Thor, él lo obliga a conseguir un reemplazo. Unos enanos hacen el pelo de oro, y Loki termina apostando su propia cabeza a que otros dos, los hermanos Brokk y Sindri, no pueden hacer nada tan bueno, y ellos forjan, entre otros tesoros, el martillo Mjölnir.",
         "porque": "A veces de un lío sale algo maravilloso. Thor recibió el martillo que lo hace famoso gracias a una travesura de Loki que salió mal.",
         "fuente": "ordena:mjolnir",
         "estado": "publicado"
@@ -1021,7 +1021,7 @@
       {
         "id": "pelo_sif",
         "titulo": "La travesura del pelo de oro",
-        "texto": "Un día, Loki vio el famoso cabello dorado de Sif y no pudo resistirse: se lo cortó entero, por pura travesura. La risa le duró poco. Thor exigió que lo arreglara, y Loki tuvo que ir a ver a los enanos, herreros maravillosos, para conseguir un cabello nuevo de oro verdadero, que crece como pelo real. Pero ni ahí paró: apostó su propia cabeza a que dos hermanos enanos no podrían forjar nada igual de bueno. Perdió, porque de esa competencia salió el martillo de Thor, aunque zafó con una trampa digna de él: había apostado la cabeza, sí, pero el cuello no, y nadie podía tocar una sin tocar el otro.",
+        "texto": "Un día, Loki vio el famoso cabello dorado de Sif y no pudo resistirse: se lo cortó entero, por pura travesura. La risa le duró poco. Thor exigió que lo arreglara, y Loki tuvo que ir a ver a los enanos, herreros maravillosos, para conseguir un cabello nuevo de oro verdadero, que crece como pelo real. Pero ni ahí paró: apostó su propia cabeza a que otros enanos, los hermanos Brokk y Sindri, no podrían forjar nada igual de bueno. Perdió, porque de esa competencia salió el martillo de Thor, aunque zafó con una trampa digna de él: había apostado la cabeza, sí, pero el cuello no, y nadie podía tocar una sin tocar el otro.",
         "porque": "Los nórdicos contaban esta historia para explicar de dónde salieron los tesoros de sus dioses: hasta el martillo de Thor nació de una broma que salió mal. Y la salida de Loki muestra que, para escaparse de un apuro, él sabía buscarle la vuelta a cada palabra.",
         "fuente": "vinculo:sif",
         "estado": "publicado"
@@ -1175,7 +1175,7 @@
         "correcta": 0
       },
       {
-        "texto": "¿Cómo se llaman los dos cuervos que le cuentan todo a este dios?",
+        "texto": "¿Cómo se llaman los dos cuervos de este dios?",
         "opciones": [
           "Hugin y Munin",
           "Geri y Freki",
@@ -1303,7 +1303,7 @@
       "Ve y oye todo",
       "Guardián del puente arcoíris Bifröst"
     ],
-    "historia": "Heimdall es el guardián de Asgard: vigila el Bifröst, el puente arcoíris que conecta el mundo de los dioses con el nuestro. Sus sentidos son increíbles: ve a más de cien kilómetros de distancia, escucha crecer el pasto y necesita dormir menos que un pájaro. Si algún peligro se acerca, hace sonar su cuerno Gjallarhorn, tan potente que se escucha en los nueve mundos a la vez.",
+    "historia": "Heimdall es el guardián de Asgard: vigila el Bifröst, el puente arcoíris que conecta el mundo de los dioses con el nuestro. Sus sentidos son increíbles: ve a cien millas de distancia, escucha crecer el pasto y necesita dormir menos que un pájaro. Si algún peligro se acerca, hace sonar su cuerno Gjallarhorn, tan potente que se escucha en los nueve mundos a la vez.",
     "porque": "Para los nórdicos, el arcoíris era un puente entre el mundo de los dioses y el nuestro. Y decían que el rojo que se ve en él es fuego, para que no lo crucen los gigantes.",
     "atributos": {
       "fuerza": 7,
@@ -1320,7 +1320,7 @@
       {
         "id": "base",
         "titulo": "El guardián del arcoíris",
-        "texto": "Heimdall es el guardián de Asgard: vigila el Bifröst, el puente arcoíris que conecta el mundo de los dioses con el nuestro. Sus sentidos son increíbles: ve a más de cien kilómetros de distancia, escucha crecer el pasto y necesita dormir menos que un pájaro. Si algún peligro se acerca, hace sonar su cuerno Gjallarhorn, tan potente que se escucha en los nueve mundos a la vez.",
+        "texto": "Heimdall es el guardián de Asgard: vigila el Bifröst, el puente arcoíris que conecta el mundo de los dioses con el nuestro. Sus sentidos son increíbles: ve a cien millas de distancia, escucha crecer el pasto y necesita dormir menos que un pájaro. Si algún peligro se acerca, hace sonar su cuerno Gjallarhorn, tan potente que se escucha en los nueve mundos a la vez.",
         "porque": "Para los nórdicos, el arcoíris era un puente entre el mundo de los dioses y el nuestro. Y decían que el rojo que se ve en él es fuego, para que no lo crucen los gigantes.",
         "fuente": "descubrimiento",
         "estado": "publicado"
@@ -1407,7 +1407,7 @@
       {
         "id": "apuesta_enanos",
         "titulo": "La Apuesta de los Enanos",
-        "texto": "Después de conseguirle a Sif su nuevo cabello de oro, Loki no pudo con su genio y apostó su propia cabeza a que dos hermanos enanos no podrían hacer tesoros tan buenos. Los hermanos forjaron el martillo de Thor y otras maravillas, y ganaron la apuesta. Pero Loki se escabulló con un juego de palabras: podían quedarse con su cabeza, dijo, pero el cuello no lo había apostado.",
+        "texto": "Después de conseguirle a Sif su nuevo cabello de oro, Loki no pudo con su genio y apostó su propia cabeza a que otros enanos, los hermanos Brokk y Sindri, no podrían hacer tesoros tan buenos. Los hermanos forjaron el martillo de Thor y otras maravillas, y ganaron la apuesta. Pero Loki se escabulló con un juego de palabras: podían quedarse con su cabeza, dijo, pero el cuello no lo había apostado.",
         "porque": "Una travesura que empieza mal puede terminar dándoles a los dioses sus tesoros más importantes. Y competir por hacer algo bien puede dar resultados extraordinarios.",
         "fuente": "ordena:apuesta_enanos",
         "estado": "publicado"
@@ -1592,9 +1592,9 @@
       },
       {
         "id": "vision_panoramica",
-        "titulo": "El Águila Mensajera",
-        "texto": "Zeus tiene un águila como mensajera, que cruza el cielo y lleva sus señales.",
-        "porque": "Porque los griegos veían al águila como el ave de Zeus: cuando aparecía una en el cielo, podía ser una señal suya.",
+        "titulo": "Las águilas de Zeus",
+        "texto": "El águila es el ave de Zeus. Se contaba que él quiso saber dónde estaba el centro del mundo y soltó dos águilas, una desde cada punta de la tierra. Las dos se encontraron en Delfos, y por eso a ese lugar lo llamaban el ombligo del mundo.",
+        "porque": "Los griegos veían al águila como el ave de Zeus: cuando aparecía una en el cielo, podía ser una señal suya.",
         "fuente": "ordena:aguila",
         "estado": "publicado"
       },
@@ -1795,7 +1795,7 @@
       },
       {
         "id": "origen_pegaso",
-        "titulo": "El Origen de Pegaso",
+        "titulo": "El padre de Pegaso",
         "texto": "Poseidón es el padre de Pegaso, el caballo alado. Y Pegaso tiene su propia magia con el agua: golpea el suelo del monte Helicón con el casco y brota un manantial.",
         "porque": "Porque se decía que el agua de ese manantial, la Hipocrene, inspiraba a los poetas.",
         "fuente": "cielo:pegaso",
@@ -2649,9 +2649,9 @@
     "titulo": "El herrero de los dioses",
     "dones": [
       "El herrero de los dioses",
-      "Forjó el rayo de Zeus, armaduras legendarias y hasta robots de bronce"
+      "Hace rayos para Zeus, armaduras famosas y hasta ayudantes de oro que se mueven solos"
     ],
-    "historia": "Hefesto es el herrero de los dioses griegos: en su fragua, escondida bajo los volcanes, inventa cosas que nadie más había imaginado. Forjó el rayo de Zeus, armaduras que ningún arma podía atravesar, y hasta figuras de bronce capaces de moverse solas. Trabaja incansablemente mientras los demás dioses discuten o festejan, y ningún encargo le resulta demasiado difícil.",
+    "historia": "Hefesto es el herrero de los dioses griegos: en su fragua, escondida bajo los volcanes, inventa cosas que nadie más había imaginado. Forjó rayos para Zeus, armaduras que ningún arma podía atravesar, y hasta ayudantes de oro que se movían solos. Trabaja incansablemente mientras los demás dioses discuten o festejan, y ningún encargo le resulta demasiado difícil.",
     "porque": "Los griegos creían que los volcanes humeaban porque Hefesto estaba trabajando ahí abajo. Es el dios que representa el ingenio manual: la idea de que crear con las manos es también una forma de poder.",
     "atributos": {
       "fuerza": 8,
@@ -2668,7 +2668,7 @@
       {
         "id": "base",
         "titulo": "El herrero de los dioses",
-        "texto": "Hefesto es el herrero de los dioses griegos. En su fragua, escondida bajo los volcanes, los martillos no descansan: junto a los Cíclopes forjó rayos para Zeus y armas para dioses y héroes. Hasta se hizo ayudantes de oro que se movían y hablaban como muchachas de verdad. Camina rengueando, pero con las manos hace maravillas.",
+        "texto": "Hefesto es el herrero de los dioses griegos. En su fragua, escondida bajo los volcanes, los martillos no descansan: junto a los Cíclopes forjaba rayos para Zeus, y también armas para dioses y héroes. Hasta se hizo ayudantes de oro que se movían y hablaban como muchachas de verdad. Camina rengueando, pero con las manos hace maravillas.",
         "porque": "Los griegos creían que los volcanes humeaban porque Hefesto estaba trabajando ahí abajo. Es el dios que representa el ingenio manual: la idea de que crear con las manos es también una forma de poder.",
         "fuente": "descubrimiento",
         "estado": "publicado"
@@ -2684,8 +2684,8 @@
       {
         "id": "talos",
         "titulo": "Talos, el Gigante de Bronce",
-        "texto": "Según una versión, Hefesto forjó un guardián gigante hecho enteramente de bronce para proteger la isla de Creta. Talos recorría la costa tres veces al día, alejando barcos no deseados con enormes piedras. Todo su cuerpo era prácticamente indestructible, salvo un único punto: una vena apenas protegida en el tobillo.",
-        "porque": "Hasta el guardián más fuerte puede tener un punto flojo. A Talos lo hicieron de bronce, pero en el tobillo llevaba una vena cubierta apenas por una piel finita, y por ahí se lo pudo vencer. Nadie es invencible del todo.",
+        "texto": "Según una versión, Hefesto forjó un guardián gigante hecho enteramente de bronce para proteger la isla de Creta. Talos recorría la costa tres veces al día, alejando barcos no deseados con enormes piedras. Todo su cuerpo era prácticamente indestructible, salvo un único punto: la única vena que tenía terminaba en el tobillo, cerrada con un clavo de bronce.",
+        "porque": "Hasta el guardián más fuerte puede tener un punto flojo. A Talos lo hicieron de bronce, pero en el tobillo un clavo cerraba su única vena, y por ahí se lo pudo vencer. Nadie es invencible del todo.",
         "fuente": "ordena:talos",
         "estado": "publicado"
       }
@@ -2704,15 +2704,15 @@
         "texto": "¿Qué forjó este dios para Zeus?",
         "opciones": [
           "Su rayo",
-          "Su escudo",
+          "Su lira",
           "Su corona"
         ],
         "correcta": 0
       },
       {
-        "texto": "¿Qué inventó este dios que podía moverse solo?",
+        "texto": "¿Qué hizo este dios que podía moverse solo?",
         "opciones": [
-          "Figuras de bronce",
+          "Ayudantes de oro",
           "Caballos de piedra",
           "Barcos voladores"
         ],
@@ -2726,7 +2726,7 @@
     ],
     "pistas_historia": [
       "Trabaja sin parar mientras los demás dioses discuten o festejan.",
-      "En su fragua, bajo los volcanes, inventó figuras de bronce que se mueven solas."
+      "En su fragua, bajo los volcanes, hizo ayudantes de oro que se mueven solos."
     ]
   },
   {
@@ -3211,11 +3211,11 @@
         "correcta": 0
       },
       {
-        "texto": "¿De qué color es el carro de Selene?",
+        "texto": "¿Quién es el hermano de esta diosa?",
         "opciones": [
-          "Plateado",
-          "Dorado",
-          "Negro"
+          "Helios, el sol",
+          "Hades, el del mundo de abajo",
+          "Ares, el de la guerra"
         ],
         "correcta": 0
       },
@@ -5122,11 +5122,11 @@
         "correcta": 0
       },
       {
-        "texto": "¿Cómo prefiere el mar este dios, a diferencia de otros dioses marinos?",
+        "texto": "¿Con quién se casó este dios?",
         "opciones": [
-          "Calmo",
-          "Congelado",
-          "Agitado con tormentas"
+          "Con Skadi, que amaba las montañas",
+          "Con Sif, la del pelo de oro",
+          "Con Frigg, la reina de Asgard"
         ],
         "correcta": 0
       }
@@ -9740,7 +9740,7 @@
       "Rayo",
       "Cántaro de agua"
     ],
-    "historia": "Tláloc era el dios de la lluvia, el trueno y el rayo. En su casa había un gran patio con cuatro recipientes, cada uno lleno de un agua distinta. Una de ellas era muy buena y hacía crecer los sembrados. Para repartirla, Tláloc tenía muchos ayudantes pequeños, con forma de enanos, que llevaban en una mano un cántaro y en la otra un palo. Cuando él los mandaba a regar, sacaban agua de los recipientes y la esparcían. Cuando tronaba, decían que estaban rompiendo los cántaros a golpes, y cuando caía un rayo, era que saltaba un pedazo de vasija.",
+    "historia": "Tláloc era el dios de la lluvia, el trueno y el rayo, y su esposa era Chalchiuhtlicue, la diosa del agua. En su casa había un gran patio con cuatro recipientes, cada uno lleno de un agua distinta. Una de ellas era muy buena y hacía crecer los sembrados. Para repartirla, Tláloc tenía muchos ayudantes pequeños, con forma de enanos, que llevaban en una mano un cántaro y en la otra un palo. Cuando él los mandaba a regar, sacaban agua de los recipientes y la esparcían. Cuando tronaba, decían que estaban rompiendo los cántaros a golpes, y cuando caía un rayo, era que saltaba un pedazo de vasija.",
     "porque": "Para un pueblo que dependía de las lluvias, el clima no es azar: tiene dueño, reglas y distintos tipos de agua. La imagen explica hasta el ruido del trueno.",
     "atributos": {
       "fuerza": 8,
@@ -9757,7 +9757,7 @@
       {
         "id": "base",
         "titulo": "Los cuatro cántaros del cielo",
-        "texto": "Tláloc era el dios de la lluvia, el trueno y el rayo. En su casa había un gran patio con cuatro recipientes, cada uno lleno de un agua distinta. Una de ellas era muy buena y hacía crecer los sembrados. Para repartirla, Tláloc tenía muchos ayudantes pequeños, con forma de enanos, que llevaban en una mano un cántaro y en la otra un palo. Cuando él los mandaba a regar, sacaban agua de los recipientes y la esparcían. Cuando tronaba, decían que estaban rompiendo los cántaros a golpes, y cuando caía un rayo, era que saltaba un pedazo de vasija.",
+        "texto": "Tláloc era el dios de la lluvia, el trueno y el rayo, y su esposa era Chalchiuhtlicue, la diosa del agua. En su casa había un gran patio con cuatro recipientes, cada uno lleno de un agua distinta. Una de ellas era muy buena y hacía crecer los sembrados. Para repartirla, Tláloc tenía muchos ayudantes pequeños, con forma de enanos, que llevaban en una mano un cántaro y en la otra un palo. Cuando él los mandaba a regar, sacaban agua de los recipientes y la esparcían. Cuando tronaba, decían que estaban rompiendo los cántaros a golpes, y cuando caía un rayo, era que saltaba un pedazo de vasija.",
         "porque": "Para un pueblo que dependía de las lluvias, el clima no es azar: tiene dueño, reglas y distintos tipos de agua. La imagen explica hasta el ruido del trueno.",
         "fuente": "descubrimiento",
         "estado": "publicado"

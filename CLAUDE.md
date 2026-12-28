@@ -59,6 +59,8 @@ Si falta información para completar un capítulo, un módulo o un mapeo, decilo
 
 **Fuentes comprobadas (Willy, 2026-12-23).** Ningún texto del juego entra ni cambia sin una frase literal de una obra que lo respalde, comprobada con `python3 herramientas/fuentes.py --citas` y leída una segunda vez por una sesión o ayudante que no lo escribió. Lo que no se confirma no se publica como dato. Antes de mergear, `python3 herramientas/validar_repo.py` tiene que dar sin errores. Cómo se hace: `Documentacion/fuentes/README.md`.
 
+**Si se cambia un texto, se revisa el resto (Willy, 2026-12-28).** Antes de cerrar el cambio, buscar en todo el juego lo que habla de lo mismo y dejarlo diciendo lo mismo: la carta (dones, capítulos, pistas y preguntas), la versión de Difícil y la pregunta de lectura de cada capítulo, cada juego que lo enciende o lo nombra, el Árbol, el tutorial y la guía. Buscar por el dato y sus sinónimos, no solo por el nombre del personaje.
+
 ### 2.5 Stack
 
 HTML + CSS + JavaScript. **Se permiten librerías** (decisión de Willy, 2026-12-21) cuando mejoran lo visual, por ejemplo animación o 3D, con una condición: el archivo de la librería se guarda dentro del repo y entra en la precarga de `sw.js`, para que el juego siga andando sin conexión. No migrar a React. Mobile-first, cero dependencias de red en runtime, cero texto visible en inglés, español rioplatense sin diminutivos forzados. Los puntos de entrada HTML y el núcleo compartido viven en la raíz; los JSON de datos en `data/`; el código/estilos de cada módulo en `modulos/`; la documentación en `Documentacion/`.

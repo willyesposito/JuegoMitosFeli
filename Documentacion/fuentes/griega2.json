@@ -383,7 +383,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "97a06d188655795b"
+  "huella": "dd8b86abf3cb5e22"
  },
  "cap:poseidon|valor_olivo": {
   "estado": "verificado",
@@ -2673,9 +2673,15 @@
     "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
     "cita": "=Vulcānus=, a god of the ancients who presided over fire, and was the patron of all artists who worked iron and metal. He was son of Juno alone, who in this wished to imitate Jupiter, who had produced",
     "respalda": "herrero de los dioses"
+   },
+   {
+    "obra": "Hesíodo, Himnos homéricos y Homérica (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "Arges 1606, who gave Zeus the thunder and made the",
+    "respalda": "los Cíclopes le regalaron el rayo a Zeus"
    }
   ],
-  "huella": "50f19226f4fd2c4c"
+  "huella": "6ea7316413cb102e"
  },
  "cap:hefesto|base": {
   "estado": "verificado",
@@ -2717,7 +2723,7 @@
     "respalda": "renguea"
    }
   ],
-  "huella": "1c7d5e402e263139"
+  "huella": "aba8b962f087b0b4"
  },
  "cap:hefesto|escudo_mundo": {
   "estado": "verificado",
@@ -2835,9 +2841,21 @@
     "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
     "cita": "yielded the victory to the might of Medea the sorc",
     "respalda": "Medea lo vence"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca 1.9.26",
+    "url": "https://www.theoi.com/Text/Apollodorus1.html",
+    "cita": "a bronze nail was rammed home at the end of the vein",
+    "respalda": "la única vena terminaba cerrada con un clavo de bronce"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca 1.9.26",
+    "url": "https://www.theoi.com/Text/Apollodorus1.html",
+    "cita": "He had a single vein extending from his neck to his ankles",
+    "respalda": "una sola vena que terminaba en el tobillo"
    }
   ],
-  "huella": "72cc0301c1d7d725"
+  "huella": "c4ec161d951c7bcc"
  },
  "ficha:hermes": {
   "estado": "verificado",

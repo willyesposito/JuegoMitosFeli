@@ -50,7 +50,7 @@ Proporción nórdica: 19,75%. Eneas, Dido y Rómulo y Remo llevan `mitologia: "r
 | Personaje | Capítulos |
 |---|---|
 | Zeus | base ✅ · La boda del cielo (`vinculo:hera`) ✅ · Visión Panorámica (`ordena:aguila`) ✅ · La Prueba de la Xenia (`ordena:hospitalidad`) ✅ |
-| Poseidón | base ✅ · El Origen de Pegaso (`cielo:pegaso`) ✅ · El Valor del Olivo (`ordena:atenas_olivo`) ✅ |
+| Poseidón | base ✅ · El padre de Pegaso (`cielo:pegaso`) ✅ · El Valor del Olivo (`ordena:atenas_olivo`) ✅ |
 | Hades | base ✅ · El acuerdo de las estaciones (`vinculo:persefone`) ✅ · El Contrato Booleano (`ordena:orfeo`) ✅ · Resolución Paramétrica (`ordena:cerbero`) ✅ |
 | Atenea | base ✅ · La Red de Soporte (`cielo:andromeda`) ✅ · El Primer Tribunal (`ordena:areopago`) ✅ |
 | Heracles | base ✅ · El león de Nemea (`cielo:leo`) ✅ · Los establos de Augías (`ordena:establos_augias`) ✅ · Los doce trabajos (`ordena:heracles`) ✅ · Los trabajos que dibujaron el mundo (`mapa:heracles_doce_trabajos`) ✅ |
