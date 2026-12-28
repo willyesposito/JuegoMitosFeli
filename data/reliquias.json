@@ -12,7 +12,7 @@
       "id": "reliquia_mjolnir",
       "titulo": "El martillo del mango corto",
       "texto": "El enano Sindri trabajaba en la fragua y su hermano Brokk movía el fuelle. «No pares ni un segundo», le había dicho, «o se arruina todo». Loki, que había apostado en contra de ellos, no pensaba perder: se dice que la mosca que entró al taller era él.\n\nLa mosca le picó la mano, y Brokk siguió. Le picó el cuello, y siguió. Entonces le picó el párpado, y Brokk soltó el fuelle un instante para espantarla. Un instante nada más.\n\nDe la fragua salió Mjölnir. No se rompe nunca, no falla, vuelve siempre a la mano y se achica hasta entrar adentro de la ropa. Pero el mango quedó corto. Los dioses lo compararon con los otros tesoros y decidieron que era el mejor de todos los tesoros, con defecto y todo.",
-      "porque": "A los nórdicos les gustaba que el objeto más poderoso de Asgard tuviera una falla con historia. La gente usaba martillitos como ese a modo de amuleto, y se encontraron muchos en Dinamarca y Suecia. El mango corto no le quitaba valor: era la prueba de que alguien siguió trabajando aunque le picaran los ojos.",
+      "porque": "A los nórdicos les gustaba que el mejor tesoro de los dioses tuviera una falla con historia. La gente usaba martillitos como ese a modo de amuleto, y se encontraron muchos en Dinamarca y Suecia. El mango corto no le quitaba valor: era la prueba de que alguien siguió trabajando aunque le picaran los ojos.",
       "fuente": "reliquia:mjolnir",
       "estado": "publicado"
     }
@@ -47,8 +47,8 @@
     "capitulo": {
       "id": "reliquia_hilo",
       "titulo": "El ovillo en la mano",
-      "texto": "En Creta estaba el laberinto del que nadie lograba salir. Ariadna, la hija del rey, se hizo una pregunta que nadie se hacía. Los demás pensaban cómo vencer al Minotauro. Ella pensó cómo se sale.\n\nFue a preguntarle a Dédalo, que lo había construido. La respuesta era tan simple que daba risa: un ovillo de hilo. Atás una punta en la puerta, caminás, y el hilo se va desenrollando solo. No te dice por dónde ir. Te dice por dónde viniste, y con eso alcanza.\n\nAriadna le puso el ovillo en la mano a Teseo. Pesaba menos que una manzana. No era un arma ni un mapa, y ningún guardia lo hubiera mirado dos veces. Con eso, el lugar más difícil del mundo se convirtió en un camino de ida y vuelta.",
-      "porque": "En inglés antiguo, a un ovillo le decían «clew». De esa palabra viene «clue», que quiere decir pista: cada vez que un detective sigue una, está agarrando el hilo de Ariadna. En español también hablamos del «hilo» de una historia: lo que une cada parte con la siguiente. Los griegos encontraron la mejor imagen para una idea: los problemas grandes se resuelven dejando marcas del camino.",
+      "texto": "En Creta estaba el laberinto del que nadie lograba salir. Ariadna, la hija del rey, quería ayudar a Teseo, y sabía que vencer al Minotauro no alcanzaba: después había que salir.\n\nFue a preguntarle a Dédalo, que lo había construido. La respuesta era tan simple que daba risa: un ovillo de hilo. Atás una punta en la puerta, caminás, y el hilo se va desenrollando solo. No te dice por dónde ir. Te dice por dónde viniste, y con eso alcanza.\n\nAriadna le puso el ovillo en la mano a Teseo. No era un arma ni un mapa, apenas un poco de hilo. Con eso, un lugar tan difícil se convirtió en un camino de ida y vuelta.",
+      "porque": "En inglés antiguo, a un ovillo le decían «clew». De esa palabra viene «clue», que quiere decir pista: cada vez que un detective sigue una, está agarrando el hilo de Ariadna. En español también hablamos del «hilo» de una historia: lo que une cada parte con la siguiente. Los griegos encontraron una imagen muy linda para una idea: los problemas grandes se resuelven dejando marcas del camino.",
       "fuente": "reliquia:hilo_ariadna",
       "estado": "publicado"
     }
@@ -66,7 +66,7 @@
       "id": "reliquia_tridente",
       "titulo": "La marca en la roca",
       "texto": "El tridente no salió del agua. Lo hicieron los Cíclopes, gigantes de un solo ojo, cuando Zeus los sacó del pozo donde estaban encerrados. Agradecidos, les regalaron a los tres hermanos lo mejor que sabían hacer: a Zeus el rayo, a Hades el casco, a Poseidón el tridente.\n\nCon él abría la tierra, hacía brotar manantiales y calmaba tormentas. Cuando compitió con Atenea por una ciudad, lo clavó en lo alto de la Acrópolis, y de la piedra salió agua de mar.\n\nPerdió el concurso, pero la marca quedó, dentro de un edificio sagrado llamado Erecteón. Siglos después, un viajero llamado Pausanias lo fue a ver y anotó dos cosas en su libro. Que en la roca estaba el dibujo de un tridente. Y que adentro había un pozo de agua salada donde, cuando soplaba el viento del sur, se escuchaban olas.",
-      "porque": "Los atenienses eligieron a Atenea, y sin embargo la marca de Poseidón siguió a la vista, dentro de un edificio sagrado. Vivían del mar y sabían que no convenía olvidarse del que perdió. Además, el tridente se parece a una herramienta real, el arpón de los pescadores.",
+      "porque": "Los atenienses eligieron a Atenea, y sin embargo la marca de Poseidón siguió a la vista, dentro de un edificio sagrado, como para que nadie se olvidara del que perdió. Además, el tridente se parece a una herramienta real, la horquilla de los pescadores.",
       "fuente": "reliquia:tridente",
       "estado": "publicado"
     }
@@ -83,8 +83,8 @@
     "capitulo": {
       "id": "reliquia_rayo",
       "titulo": "Un regalo de agradecimiento",
-      "texto": "Antes de Zeus, el rayo existía, pero estaba escondido adentro de la tierra. Los que sabían sacarlo eran tres hermanos Cíclopes, y sus nombres ya cuentan qué hacían: Brontes, el trueno; Estéropes, el relámpago; Arges, el resplandor. Nadie los escuchaba. Estaban encerrados en el lugar más profundo que hay, y mientras Cronos reinó no salieron.\n\nLa guerra contra los titanes llevaba diez años empatada. Gea, la Tierra, le dio a Zeus un consejo: buscá aliados entre los que están encerrados. Zeus bajó y los soltó.\n\nEllos se acordaron del favor. Le dieron el trueno, el relámpago y el rayo, las tres cosas juntas. Con eso terminó la guerra. El arma más poderosa del mundo no la conquistó ni la robó: se la regalaron por haber sido justo con quienes todos habían olvidado.",
-      "porque": "Un griego que veía una tormenta sabía qué estaba mirando: primero Estéropes, después Brontes. Ponerles nombre a las partes de un rayo era una forma de observarlo con cuidado. Y Hesíodo agrega una idea política: Zeus llega a rey porque suma a los que Cronos había dejado afuera. Gobernar, para él, empieza por saber agradecer y saber incluir.",
+      "texto": "Antes de Zeus, el rayo existía, pero estaba escondido adentro de la tierra. Los que sabían sacarlo eran tres hermanos Cíclopes, y sus nombres ya cuentan qué hacían: Brontes, el trueno; Estéropes, el relámpago; Arges, el resplandor. Estaban encerrados en el lugar más profundo que hay, y mientras Cronos reinó no salieron.\n\nLa guerra contra los titanes llevaba diez años empatada. Gea, la Tierra, le dio a Zeus un consejo: buscá aliados entre los que están encerrados. Zeus bajó y los soltó.\n\nEllos se acordaron del favor. Le dieron el trueno, el relámpago y el rayo, las tres cosas juntas. Con eso terminó la guerra. El arma más poderosa del mundo no la conquistó ni la robó: se la regalaron por haber liberado a quienes seguían encerrados.",
+      "porque": "Los griegos les pusieron nombre a las partes de una tormenta, como quien la mira con mucha atención. Y Hesíodo agrega una idea política: Zeus llega a rey porque suma a los que Cronos había dejado afuera. Gobernar, para él, empieza por saber agradecer y saber incluir.",
       "fuente": "reliquia:rayo",
       "estado": "publicado"
     }
@@ -191,7 +191,7 @@
     "capitulo": {
       "id": "reliquia_lira",
       "titulo": "La lira que cambió de manos",
-      "texto": "La primera lira la hizo Hermes con el caparazón de una tortuga. Se la dio a Apolo para que lo perdonara. Y Apolo, que era el mejor músico de los dioses, se la regaló a un hombre: era Orfeo.\n\nCuentan que la lira tenía nueve cuerdas, una por cada musa, y que la mamá de Orfeo era una de ellas. Con esa lira caminaban los árboles, se quedaban quietos los ríos y hasta el rey del mundo subterráneo dijo que sí.\n\nCuando Orfeo ya no estuvo, la lira subió al cielo. Es una constelación que tiene una de las estrellas más brillantes de todas: Vega.",
+      "texto": "La primera lira la hizo Hermes con el caparazón de una tortuga. Se la dio a Apolo para que lo perdonara. Y Apolo, que era el gran músico de los dioses, se la regaló a un hombre: era Orfeo.\n\nCuentan que la lira tenía nueve cuerdas, una por cada musa, y que la mamá de Orfeo era una de ellas. Con esa lira caminaban los árboles, se quedaban quietos los ríos y hasta el rey del mundo subterráneo dijo que sí.\n\nCuando Orfeo ya no estuvo, la lira subió al cielo. Es una constelación que tiene una estrella muy brillante: Vega.",
       "porque": "Los griegos ponían en el cielo lo que no querían olvidar. Eligieron la lira, el instrumento, y no a Orfeo: el músico se va, la música queda. Vega brilla tanto que fue una de las primeras estrellas a las que se les sacó una foto, en 1850.",
       "fuente": "reliquia:lira",
       "estado": "publicado"
@@ -209,8 +209,8 @@
     "capitulo": {
       "id": "reliquia_casco",
       "titulo": "El casco que usaron otros",
-      "texto": "Los Cíclopes le dieron a Zeus un arma que se ve desde todos lados. A Hades le dieron lo contrario: un casco que hace que no te vea nadie. Quien se lo pone queda envuelto en una oscuridad como la de la noche.\n\nEn las historias que quedaron, los que lo usan son otros, y ahí está lo interesante. Hermes lo llevó puesto en la batalla contra los gigantes. Atenea se lo puso para subirse a un carro en Troya, y así ni Ares, el dios de la guerra, supo de dónde venía el golpe. Perseo lo usó para escapar cuando las hermanas de Medusa salieron a perseguirlo.\n\nTodos volvieron contando sus hazañas. El casco aparece ahí apenas como un detalle, y casi nadie recuerda de quién era.",
-      "porque": "Los griegos escuchaban en el nombre de Hades la palabra «invisible», así que el casco es casi su nombre convertido en objeto. Y le queda bien: es el hermano que no se ve, el que no está en las fiestas del Olimpo ni en los grandes desfiles. El mito muestra que se puede ser importantísimo para una historia sin aparecer en la foto.",
+      "texto": "Los Cíclopes le dieron a Zeus un arma que se ve desde todos lados. A Hades le dieron lo contrario: un casco que hace que no te vea nadie. Quien se lo pone queda envuelto en una oscuridad como la de la noche.\n\nEn las historias que quedaron, los que lo usan son otros, y ahí está lo interesante. Hermes lo llevó puesto en la batalla contra los gigantes. Atenea se lo puso para subirse a un carro en Troya, y así ni Ares, el dios de la guerra, supo de dónde venía el golpe. Perseo lo usó para escapar cuando las hermanas de Medusa salieron a perseguirlo.\n\nCada uno vivió su aventura con él. El casco aparece ahí apenas como un detalle, y su dueño sigue abajo, sin que nadie lo vea.",
+      "porque": "Los griegos escuchaban en el nombre de Hades la palabra «invisible», así que el casco es casi su nombre convertido en objeto. Y le queda bien: es el hermano al que le tocó el reino oscuro de abajo. El mito muestra que se puede ser importantísimo para una historia casi sin aparecer en ella.",
       "fuente": "reliquia:casco",
       "estado": "publicado"
     }
@@ -227,8 +227,8 @@
     "capitulo": {
       "id": "reliquia_gleipnir",
       "titulo": "Seis cosas que no existen",
-      "texto": "Dos veces los dioses trajeron cadenas de hierro, cada una más gruesa que la anterior, y dos veces Fenrir las hizo volar en pedazos. Entonces mandaron un mensajero a los enanos del mundo subterráneo. Los enanos no usaron hierro. Pidieron seis ingredientes.\n\nEl ruido de los pasos de un gato. La barba de una mujer. Las raíces de una montaña. Los tendones de un oso. El aliento de un pez. La saliva de un pájaro.\n\nEl resultado parecía una cinta de seda. Fenrir lo miró con desconfianza, y tenía razón: si algo tan finito hacía falta con él, era porque tenía trampa. Cuanto más tiraba, más dura se ponía. El que cuenta la historia agrega, muy serio, la prueba de que es verdad: fijate que los gatos no hacen ruido al caminar, y que las montañas no tienen raíces. Se gastaron todas en la cinta.",
-      "porque": "Es una broma y es una idea profunda a la vez. Lo que una cadena no puede, lo puede algo que no se entiende. Los nórdicos sabían que las cosas más fuertes suelen no verse: una promesa, una regla, la confianza. Por eso la historia duele un poco. A Fenrir no lo venció el hierro, lo venció algo hecho con un engaño.",
+      "texto": "Dos veces los dioses trajeron cadenas de hierro, cada una más gruesa que la anterior, y dos veces Fenrir las hizo volar en pedazos. Entonces mandaron un mensajero a los enanos del mundo subterráneo. Los enanos no usaron hierro. Usaron seis ingredientes.\n\nEl ruido de los pasos de un gato. La barba de una mujer. Las raíces de una montaña. Los tendones de un oso. El aliento de un pez. La saliva de un pájaro.\n\nEl resultado parecía una cinta de seda. Fenrir lo miró con desconfianza, y tenía razón: si algo tan finito hacía falta con él, era porque tenía trampa. Cuanto más tiraba, más dura se ponía. El que cuenta la historia agrega, muy serio, la prueba de que es verdad: fijate que los gatos no hacen ruido al caminar, y que las montañas no tienen raíces. Se gastaron todas en la cinta.",
+      "porque": "Es una broma y es una idea profunda a la vez. Lo que una cadena no puede, lo puede algo que no se entiende. Las cosas más fuertes suelen no verse: una promesa, una regla, la confianza. Por eso la historia duele un poco. A Fenrir no lo venció el hierro, lo venció algo hecho con un engaño.",
       "fuente": "reliquia:gleipnir",
       "estado": "publicado"
     }

@@ -51,7 +51,7 @@
         "id": "despues_creta",
         "titulo": "Después de Creta",
         "texto": "Antes de zarpar hacia Creta, Teseo le hizo una promesa a su padre, el rey Egeo: si volvía victorioso, cambiaría las velas negras del barco por velas blancas, para que desde lejos Atenas supiera la buena noticia. Teseo venció al Minotauro y emprendió el regreso, pero con la alegría de volver se olvidó de cambiar las velas. Egeo esperaba en lo alto de un acantilado, mirando el mar. Cuando vio aparecer el barco con las velas negras, creyó que su hijo no volvía. El dolor lo venció ahí mismo, frente a las olas. Desde entonces, ese mar lleva su nombre: el mar Egeo.",
-        "porque": "Este mito explica un nombre real del mapa: el mar Egeo, el mismo que baña las costas de Grecia hasta hoy. Y guarda una advertencia que los griegos conocían bien: en un mundo donde las noticias viajaban en señales — una vela, una fogata, una bandera —, olvidar un detalle podía pesar tanto como perder una batalla. Las promesas se cumplen enteras, hasta el final del viaje.",
+        "porque": "Este mito explica un nombre real del mapa: el mar Egeo, el mismo que baña las costas de Grecia hasta hoy. Y guarda una advertencia: en un mundo donde las noticias viajaban en señales — una vela, una fogata, una bandera —, olvidar un detalle podía pesar tanto como perder una batalla. Las promesas se cumplen enteras, hasta el final del viaje.",
         "fuente": "ordena:teseo",
         "estado": "publicado"
       },
@@ -59,7 +59,7 @@
         "id": "mapa_teseo",
         "titulo": "El héroe que le dio nombre a un mar",
         "texto": "Teseo empezó su viaje en Trecén, donde levantó una roca y encontró la espada de su padre. Recorrió por tierra un camino peligroso, llegó a Atenas y de ahí navegó al sur, hasta Creta, para entrar al laberinto. En el regreso, Ariadna quedó en la isla de Naxos. Pero le quedaba una promesa por cumplir: si volvía con bien, iba a cambiar las velas negras del barco por unas blancas. Se olvidó. Su padre, el rey Egeo, vio las velas oscuras a lo lejos y, de la tristeza, cayó al mar. Desde entonces, ese mar se llama Egeo.",
-        "porque": "Los griegos tenían un mar enorme entre ellos y Asia, y quisieron explicar su nombre con una historia que no se olvida. Por eso el mar Egeo guarda el nombre de un rey. Así, cada vez que alguien miraba ese mar, el mapa le contaba un mito: la geografía y las historias eran la misma cosa.",
+        "porque": "Los griegos tenían un mar enorme entre ellos y Asia, y quisieron explicar su nombre con una historia que no se olvida. Por eso el mar Egeo guarda el nombre de un rey. Así, mirar ese mar es acordarse de un mito: la geografía y las historias van juntas.",
         "fuente": "mapa:teseo",
         "estado": "publicado"
       },
@@ -104,7 +104,7 @@
     "pistas_deduccion": [
       "Un joven príncipe griego se ofreció a enfrentar a una bestia que nadie había logrado vencer.",
       "Es muy valiente y muy astuto. La magia no es lo suyo.",
-      "Siguió su propio hilo en la oscuridad hasta salir, tras vencer a la bestia del centro."
+      "Siguió su propio hilo hasta salir, tras vencer a la bestia del centro."
     ],
     "pistas_historia": [
       "Cuando tuvo fuerza suficiente, corrió una piedra enorme: debajo lo esperaban la espada y las sandalias de su padre.",
@@ -120,7 +120,7 @@
       "Fuerza sobrehumana",
       "Resistencia infinita"
     ],
-    "historia": "Hércules fue el héroe griego más famoso, y le encargaron doce trabajos que parecían imposibles. Venció a la Hidra, una serpiente de muchas cabezas que se volvía más difícil con cada intento. También venció al enorme león de Nemea, cuya piel nada podía atravesar. Y limpió en un solo día los establos de Augías desviando un río entero para que el agua hiciera el trabajo. Uno por uno, completó los doce desafíos que nadie creía posibles.",
+    "historia": "Hércules fue el héroe griego más famoso, y le encargaron doce trabajos que parecían imposibles. Venció a la Hidra, una serpiente de muchas cabezas que se volvía más difícil con cada intento. También venció al enorme león de Nemea, cuya piel nada podía atravesar. Y limpió en un solo día los establos de Augías desviando un río entero para que el agua hiciera el trabajo. Uno por uno, completó los doce desafíos.",
     "porque": "Cada trabajo era «imposible» y Hércules siempre encontró la manera: a veces con fuerza, a veces con ingenio. El mito enseña a perseverar cuando la tarea parece más grande que uno.",
     "atributos": {
       "fuerza": 10,
@@ -138,7 +138,7 @@
       {
         "id": "base",
         "titulo": "El héroe de los doce trabajos",
-        "texto": "Hércules fue el héroe griego más famoso, y le encargaron doce trabajos que parecían imposibles. Venció a la Hidra, una serpiente de muchas cabezas que se volvía más difícil con cada intento. También venció al enorme león de Nemea, cuya piel nada podía atravesar. Y limpió en un solo día los establos de Augías desviando un río entero para que el agua hiciera el trabajo. Uno por uno, completó los doce desafíos que nadie creía posibles.",
+        "texto": "Hércules fue el héroe griego más famoso, y le encargaron doce trabajos que parecían imposibles. Venció a la Hidra, una serpiente de muchas cabezas que se volvía más difícil con cada intento. También venció al enorme león de Nemea, cuya piel nada podía atravesar. Y limpió en un solo día los establos de Augías desviando un río entero para que el agua hiciera el trabajo. Uno por uno, completó los doce desafíos.",
         "porque": "Cada trabajo era «imposible» y Hércules siempre encontró la manera: a veces con fuerza, a veces con ingenio. El mito enseña a perseverar cuando la tarea parece más grande que uno.",
         "fuente": "descubrimiento",
         "estado": "publicado"
@@ -346,7 +346,7 @@
       "Fuerza titánica",
       "Sostiene el cielo entero"
     ],
-    "historia": "Atlas era un titán que participó en la gran guerra entre los titanes y los dioses del Olimpo. Cuando la guerra terminó, recibió una tarea única en el mundo: sostener la bóveda celeste sobre sus hombros para siempre. Desde entonces carga el cielo entero, con sus estrellas, sus nubes y sus atardeceres, sin soltarlo jamás. Por eso, cuando los griegos miraban hacia arriba, sabían quién estaba haciendo el trabajo más pesado del universo.",
+    "historia": "Atlas era un titán que participó en la gran guerra entre los titanes y los dioses del Olimpo. Cuando la guerra terminó, recibió una tarea única en el mundo: sostener la bóveda celeste sobre sus hombros para siempre. Desde entonces carga el cielo entero, con sus estrellas, sus nubes y sus atardeceres. Por eso, cuando los griegos miraban hacia arriba, sabían quién estaba haciendo el trabajo más pesado del universo.",
     "porque": "Los griegos usaban este mito para explicar por qué el cielo no se cae: alguien tenía que estar sosteniéndolo. Los mitos eran su manera de entender el mundo antes de que existiera la ciencia.",
     "atributos": {
       "fuerza": 10,
@@ -435,7 +435,7 @@
       "Un truco nuevo para cada problema"
     ],
     "historia": "Ulises fue el más astuto de todos los griegos: a él se le ocurrió el famoso caballo de madera con el que entraron a Troya. Después de la guerra tardó diez años en volver a su casa en Ítaca, sorteando cíclopes, sirenas y tormentas. Cuando el cíclope Polifemo los encerró en su cueva, Ulises lo engañó con un truco ingenioso y escaparon escondidos entre las ovejas. Siempre pensaba primero y actuaba después, y así llegó a casa donde otros no lo habían logrado.",
-    "porque": "Ulises es el héroe que gana con la cabeza donde otros pierden con la espada. Los griegos admiraban tanto la astucia que le dedicaron un héroe entero y un viaje de diez años.",
+    "porque": "Ulises es el héroe que gana con la cabeza donde otros pierden con la espada. Su astucia tiene un viaje de diez años y un poema entero.",
     "atributos": {
       "fuerza": 5,
       "astucia": 10,
@@ -659,7 +659,7 @@
       "Escudo espejo",
       "Casco de invisibilidad"
     ],
-    "historia": "Cuando Perseo era un bebé, su abuelo lo encerró en un cofre con su madre, Dánae, y lo tiró al mar. Las olas los llevaron a salvo hasta la isla de Sérifos. Ya grande, a Perseo le encargaron una misión que parecía imposible: vencer a Medusa, cuya mirada convertía en piedra a cualquiera que la mirara de frente. Los dioses lo ayudaron con regalos mágicos: sandalias voladoras, un casco de invisibilidad y un escudo brillante como un espejo. Perseo la venció sin mirarla directo ni una sola vez: se guió únicamente por el reflejo en su escudo. Así resolvió el desafío que nadie más había podido resolver.",
+    "historia": "Cuando Perseo era un bebé, su abuelo lo encerró en un cofre con su madre, Dánae, y lo tiró al mar. Las olas los llevaron a salvo hasta la isla de Sérifos. Ya grande, a Perseo le encargaron una misión que parecía imposible: vencer a Medusa, cuya mirada convertía en piedra a cualquiera que la mirara de frente. Los dioses lo ayudaron con regalos mágicos: sandalias voladoras, un casco de invisibilidad y un escudo brillante como un espejo. Perseo la venció sin mirarla directo ni una sola vez: se guió únicamente por el reflejo en su escudo. Así logró lo que parecía imposible.",
     "porque": "A veces un problema no se enfrenta de frente, sino desde otro ángulo. Perseo ganó porque encontró una manera distinta de mirar.",
     "atributos": {
       "fuerza": 7,
@@ -941,7 +941,7 @@
         "id": "reliquia_mjolnir",
         "titulo": "El martillo del mango corto",
         "texto": "El enano Sindri trabajaba en la fragua y su hermano Brokk movía el fuelle. «No pares ni un segundo», le había dicho, «o se arruina todo». Loki, que había apostado en contra de ellos, no pensaba perder: se dice que la mosca que entró al taller era él.\n\nLa mosca le picó la mano, y Brokk siguió. Le picó el cuello, y siguió. Entonces le picó el párpado, y Brokk soltó el fuelle un instante para espantarla. Un instante nada más.\n\nDe la fragua salió Mjölnir. No se rompe nunca, no falla, vuelve siempre a la mano y se achica hasta entrar adentro de la ropa. Pero el mango quedó corto. Los dioses lo compararon con los otros tesoros y decidieron que era el mejor de todos los tesoros, con defecto y todo.",
-        "porque": "A los nórdicos les gustaba que el objeto más poderoso de Asgard tuviera una falla con historia. La gente usaba martillitos como ese a modo de amuleto, y se encontraron muchos en Dinamarca y Suecia. El mango corto no le quitaba valor: era la prueba de que alguien siguió trabajando aunque le picaran los ojos.",
+        "porque": "A los nórdicos les gustaba que el mejor tesoro de los dioses tuviera una falla con historia. La gente usaba martillitos como ese a modo de amuleto, y se encontraron muchos en Dinamarca y Suecia. El mango corto no le quitaba valor: era la prueba de que alguien siguió trabajando aunque le picaran los ojos.",
         "fuente": "reliquia:mjolnir",
         "estado": "publicado"
       }
@@ -1101,7 +1101,7 @@
       "Sabiduría total",
       "Hugin y Munin, sus dos cuervos, le cuentan todo lo que pasa en el mundo"
     ],
-    "historia": "Odín es el Padre de Todos, el más sabio de los dioses nórdicos. Tiene dos cuervos, Hugin y Munin, que vuelan por el mundo entero y vuelven cada mañana a contarle todo lo que vieron. Quería tanto la sabiduría que viajó hasta el pozo de Mimir, donde estaba el agua del conocimiento más profundo. El guardián le pidió algo muy valioso a cambio: uno de sus ojos. Odín aceptó el intercambio sin dudarlo, y desde entonces ve menos con los ojos... pero entiende mucho más con la mente.",
+    "historia": "Odín es el Padre de Todos, el más sabio de los dioses nórdicos. Tiene dos cuervos, Hugin y Munin, que vuelan por el mundo entero y vuelven cada mañana a contarle todo lo que vieron. Quería tanto la sabiduría que viajó hasta el pozo de Mimir, donde estaba el agua del conocimiento más profundo. El guardián le pidió algo muy valioso a cambio: uno de sus ojos. Odín aceptó el intercambio, y desde entonces ve menos con los ojos... pero entiende mucho más con la mente.",
     "porque": "El conocimiento tiene un precio: tiempo, esfuerzo, a veces algo que nos importa mucho. Para los nórdicos la sabiduría valía más que cualquier tesoro, y Odín lo demostró.",
     "atributos": {
       "fuerza": 5,
@@ -1382,7 +1382,7 @@
     "dones": [
       "Cabellos de oro verdadero, forjados por los enanos"
     ],
-    "historia": "Sif es una diosa de Asgard famosa por su hermoso cabello dorado. Una vez, Loki se lo cortó como broma... y la broma le salió carísima. Para arreglar el lío, Loki tuvo que viajar hasta los enanos, los mejores herreros de los nueve mundos, y conseguir que forjaran para Sif un cabello nuevo de oro puro. Los enanos hicieron algo increíble: un cabello de oro verdadero que brilla al sol y crece como pelo real.",
+    "historia": "Sif es una diosa de Asgard famosa por su hermoso cabello dorado. Una vez, Loki se lo cortó como broma... y la broma le salió carísima. Para arreglar el lío, Loki tuvo que viajar hasta los enanos, unos herreros maravillosos, y conseguir que forjaran para Sif un cabello nuevo de oro puro. Los enanos hicieron algo increíble: un cabello de oro verdadero que brilla al sol y crece como pelo real.",
     "porque": "Hoy algunos comparan el cabello dorado de Sif con los campos de trigo maduro que brillan al sol. Y la historia enseña que las bromas sin cuidado traen consecuencias... aunque a veces terminen en algo hermoso.",
     "atributos": {
       "fuerza": 5,
@@ -1466,13 +1466,13 @@
     "imagen": "imagenes/tyr.jpg",
     "nombre": "Tyr",
     "mitologia": "nordica",
-    "titulo": "El más valiente de los dioses",
+    "titulo": "El dios audaz",
     "dones": [
       "Coraje que nadie más tiene",
       "Puso su mano para encadenar al lobo Fenrir"
     ],
     "historia": "Los dioses necesitaban sujetar a Fenrir, un lobo gigante que crecía sin parar, con una cinta mágica hecha por los enanos. Pero el lobo desconfiaba y solo aceptaba si un dios ponía la mano dentro de su boca como prenda de confianza mientras lo ataban. Nadie se animaba... excepto Tyr. Fenrir quedó sujeto con la cinta mágica, y Tyr perdió la mano en el trato. Sabía que podía pasar, y lo hizo igual, porque era lo necesario para proteger a todos.",
-    "porque": "Valentía no es no tener miedo: es hacer lo necesario aun sabiendo lo que puede costar. Por eso los nórdicos decían que Tyr era el más valiente de todos los dioses.",
+    "porque": "Valentía no es no tener miedo: es hacer lo necesario aun sabiendo lo que puede costar. Por eso los nórdicos decían que Tyr era audaz y de corazón firme.",
     "atributos": {
       "fuerza": 8,
       "astucia": 6,
@@ -2651,7 +2651,7 @@
       "El herrero de los dioses",
       "Hace rayos para Zeus, armaduras famosas y hasta ayudantes de oro que se mueven solos"
     ],
-    "historia": "Hefesto es el herrero de los dioses griegos: en su fragua, escondida bajo los volcanes, inventa cosas que nadie más había imaginado. Forjó rayos para Zeus, armaduras que ningún arma podía atravesar, y hasta ayudantes de oro que se movían solos. Trabaja incansablemente mientras los demás dioses discuten o festejan, y ningún encargo le resulta demasiado difícil.",
+    "historia": "Hefesto es el herrero de los dioses griegos: en su fragua, que con el tiempo se imaginó debajo de los volcanes, inventa cosas asombrosas. Forjó rayos para Zeus, armaduras magníficas, y hasta ayudantes de oro que se movían solos. Trabaja incansablemente mientras los demás dioses discuten o festejan.",
     "porque": "Los griegos creían que los volcanes humeaban porque Hefesto estaba trabajando ahí abajo. Es el dios que representa el ingenio manual: la idea de que crear con las manos es también una forma de poder.",
     "atributos": {
       "fuerza": 8,
@@ -2737,10 +2737,10 @@
     "titulo": "El mensajero de los dioses",
     "dones": [
       "Sandalias aladas",
-      "El más veloz",
+      "Rapidísimo",
       "Mensajero de los dioses, protector de viajeros"
     ],
-    "historia": "Hermes es el mensajero de los dioses griegos: con sus sandalias aladas, es el más rápido de todo el Olimpo. Cuenta la leyenda que de bebé, recién nacido, se escapó de su cuna y escondió el ganado de su hermano Apolo como travesura. Ese mismo día había inventado la lira con el caparazón de una tortuga, y cuando lo descubrieron se la regaló a Apolo para hacer las paces: así lo perdonaron por su ingenio.",
+    "historia": "Hermes es el mensajero de los dioses griegos: con sus sandalias aladas, es rapidísimo. Cuenta la leyenda que de bebé, recién nacido, se escapó de su cuna y escondió el ganado de su hermano Apolo como travesura. Ese mismo día había inventado la lira con el caparazón de una tortuga, y cuando lo descubrieron se la regaló a Apolo para hacer las paces: así lo perdonaron por su ingenio.",
     "porque": "Hermes representa la rapidez de mente y de pies a la vez. Los griegos lo imaginaban como el dios que conecta todos los mundos: el de los dioses, el de los humanos y hasta el de los viajeros en el camino.",
     "atributos": {
       "fuerza": 5,
@@ -3329,7 +3329,7 @@
       "Titán del ingenio",
       "Le regaló el fuego a los humanos"
     ],
-    "historia": "Prometeo es un titán conocido por su ingenio y, sobre todo, por un regalo enorme: le llevó el fuego a los humanos, que hasta entonces vivían a oscuras y con frío. Lo robó del Olimpo escondido dentro de una caña hueca y se lo entregó a las personas sin pedir nada a cambio. Zeus se enojó muchísimo por esa decisión y lo castigó con dureza, hasta que mucho tiempo después Hércules lo liberó.",
+    "historia": "Prometeo es un titán conocido por su ingenio y, sobre todo, por un regalo enorme: le llevó el fuego a los humanos, que hasta entonces vivían a oscuras y con frío. Lo robó del Olimpo escondido dentro de una caña hueca y se lo entregó a las personas. Zeus se enojó muchísimo por esa decisión y lo castigó con dureza, hasta que mucho tiempo después Hércules lo liberó.",
     "porque": "Prometeo representa a quien se sacrifica para que otros progresen. Con el fuego llegaron la cocina, la luz para las noches y las herramientas: un regalo que cambió la vida de la humanidad entera.",
     "atributos": {
       "fuerza": 6,
@@ -3422,10 +3422,10 @@
     "mitologia": "griega",
     "titulo": "El guerrero casi invencible",
     "dones": [
-      "El guerrero más veloz y fuerte de Troya",
+      "El más valiente de los griegos en Troya",
       "Casi invulnerable"
     ],
-    "historia": "Aquiles fue el guerrero más veloz y fuerte que peleó en la guerra de Troya. De bebé, su madre lo sumergió en unas aguas mágicas que volvían invulnerable cualquier parte del cuerpo que tocaran. Pero lo sostuvo del talón para no soltarlo, y ese fue el único lugar que quedó sin protección. Por eso, hoy en día, cuando hablamos del punto débil de alguien, decimos que es «su talón de Aquiles».",
+    "historia": "Aquiles, el de los pies veloces, fue el más valiente de los griegos que pelearon en la guerra de Troya. De bebé, su madre lo sumergió en unas aguas mágicas que volvían invulnerable cualquier parte del cuerpo que tocaran. Pero lo sostuvo del talón para no soltarlo, y ese fue el único lugar que quedó sin protección. Por eso, hoy en día, cuando hablamos del punto débil de alguien, decimos que es «su talón de Aquiles».",
     "porque": "El mito enseña que hasta el más fuerte tiene un punto débil. Esa idea quedó tan marcada que la usamos todavía hoy como una expresión de la vida diaria.",
     "atributos": {
       "fuerza": 10,
@@ -3538,7 +3538,7 @@
       "El gran defensor de Troya",
       "Peleaba por su familia y su ciudad"
     ],
-    "historia": "Héctor fue el gran defensor de la ciudad de Troya durante la guerra más famosa de la mitología griega. A diferencia de otros guerreros, no peleaba solo por la gloria: sobre todo, por proteger a su familia y a su gente. Era considerado el corazón de la defensa troyana, y hasta sus enemigos respetaban su valentía.",
+    "historia": "Héctor fue el gran defensor de la ciudad de Troya durante la guerra de Troya. No peleaba solo por la gloria: sobre todo, por proteger a su familia y a su gente. Era considerado el corazón de la defensa troyana, y hasta sus enemigos respetaban su valentía.",
     "porque": "Héctor representa el héroe del deber: alguien que pone primero cuidar lo que le importa. Es el rival y el espejo de Aquiles: dos formas distintas de entender el coraje.",
     "atributos": {
       "fuerza": 9,
@@ -3619,7 +3619,7 @@
       "Lideró a los mejores héroes de Grecia en un solo barco"
     ],
     "historia": "Jasón fue el capitán de los Argonautas, un grupo con los mejores héroes de toda Grecia reunidos en un solo barco, el Argo. Navegaron hasta el fin del mundo conocido para conseguir el vellocino de oro, la piel dorada de un carnero mágico. Cada Argonauta aportaba un talento distinto —fuerza, música, velocidad— y juntos lograron lo que ninguno hubiera podido solo.",
-    "porque": "La historia de Jasón y los Argonautas es uno de los primeros grandes relatos de trabajo en equipo de la mitología: la idea de que cada persona suma algo distinto para lograr una meta común.",
+    "porque": "La historia de Jasón y los Argonautas es un gran relato de trabajo en equipo: la idea de que cada persona suma algo distinto para lograr una meta común.",
     "atributos": {
       "fuerza": 7,
       "astucia": 8,
@@ -3668,7 +3668,7 @@
         "id": "mapa_argonautas",
         "titulo": "El barco que llegó al borde del mapa",
         "texto": "El Argo salió de Yolco y navegó hacia el este, muy lejos de casa. Pasó por la costa de Tracia, donde Fineo les dio una pista, y cruzó las rocas que custodiaban la entrada al mar Negro. Ese mar era, para los griegos, casi el fin del mundo. Del otro lado, en Cólquida, esperaba el vellocino de oro. En el viaje de ida, los Argonautas pasaron por aguas de verdad: el Bósforo que todavía cruzan los barcos, y un mar enorme que hoy sigue en cualquier mapa. Fue una aventura larguísima.",
-        "porque": "El mar Negro era el límite del mundo conocido para Grecia: más allá empezaba lo que nadie había visto. Contar que los mejores héroes llegaron hasta ahí era una forma de decir hasta dónde alcanzaba su mundo, y de animarse a mirar del otro lado de la última puerta.",
+        "porque": "El mar Negro quedaba muy lejos de casa para los griegos. Contar que los mejores héroes llegaron hasta ahí era una forma de decir hasta dónde alcanzaba su mundo, y de animarse a mirar del otro lado de la puerta.",
         "fuente": "mapa:argonautas",
         "estado": "publicado"
       },
@@ -3859,7 +3859,7 @@
         "id": "corona_cielo",
         "titulo": "La corona en el cielo",
         "texto": "Después de ayudar a Teseo, la historia de Ariadna no terminó ahí: el dios Dioniso le regaló una corona brillante. Cuando esa corona subió al cielo, se transformó en las siete estrellas que hoy se conocen como la Corona Boreal.",
-        "porque": "Los antiguos llamaban a esas estrellas la corona de Ariadna. Los griegos guardaban en el cielo a los personajes que más querían — y a Ariadna la recordaron dos veces: por el hilo, y por la corona.",
+        "porque": "Los antiguos llamaban a esas estrellas la corona de Ariadna. En estos mitos, subir al cielo es una manera de honrar a alguien, y a Ariadna la recordaron dos veces: por el hilo, y por la corona.",
         "fuente": "cielo:corona_boreal",
         "estado": "publicado"
       },
@@ -3916,13 +3916,13 @@
     "imagen": "imagenes/atalanta.jpg",
     "nombre": "Atalanta",
     "mitologia": "griega",
-    "titulo": "La corredora más veloz de Grecia",
+    "titulo": "La corredora casi imbatible",
     "dones": [
-      "La corredora más veloz de Grecia",
+      "La corredora casi imbatible",
       "Cazadora experta"
     ],
-    "historia": "Atalanta era la corredora más veloz y una cazadora extraordinaria. Solo aceptaba casarse con quien pudiera ganarle una carrera, y durante mucho tiempo nadie lo logró. Un pretendiente finalmente ganó dejando caer tres manzanas de oro en el camino para distraerla, ya que ella no podía resistirse a juntarlas. Según algunas versiones, Atalanta también navegó junto a los Argonautas, de igual a igual con los mejores héroes de Grecia.",
-    "porque": "Atalanta es una heroína en un mundo lleno de héroes varones: corrió, cazó y navegó al mismo nivel que cualquiera de ellos, algo poco común en los mitos griegos de la época.",
+    "historia": "Atalanta era una corredora casi imbatible y una cazadora extraordinaria. Solo aceptaba casarse con quien pudiera ganarle una carrera, y durante mucho tiempo nadie lo logró. Un pretendiente finalmente ganó dejando caer tres manzanas de oro en el camino para distraerla, ya que ella no podía resistirse a juntarlas. Según algunas versiones, Atalanta también navegó junto a los Argonautas, entre grandes héroes de Grecia.",
+    "porque": "Atalanta es una heroína en un mundo lleno de héroes varones: corrió y cazó como los mejores y, según algunos, también navegó con ellos.",
     "atributos": {
       "fuerza": 7,
       "astucia": 8,
@@ -3938,8 +3938,8 @@
       {
         "id": "base",
         "titulo": "La corredora casi imbatible",
-        "texto": "Atalanta era una corredora casi imbatible y una cazadora extraordinaria. Solo aceptaba casarse con quien pudiera ganarle una carrera, y durante mucho tiempo nadie lo logró. Un pretendiente finalmente ganó dejando caer tres manzanas de oro en el camino: a ella le gustaron tanto que se detuvo a juntarlas. Según algunas versiones, Atalanta también navegó junto a los Argonautas, de igual a igual con grandes héroes de Grecia.",
-        "porque": "Atalanta es una heroína en un mundo lleno de héroes varones: corrió, cazó y, según algunos, navegó al mismo nivel que ellos.",
+        "texto": "Atalanta era una corredora casi imbatible y una cazadora extraordinaria. Solo aceptaba casarse con quien pudiera ganarle una carrera, y durante mucho tiempo nadie lo logró. Un pretendiente finalmente ganó dejando caer tres manzanas de oro en el camino: a ella le gustaron tanto que se detuvo a juntarlas. Según algunas versiones, Atalanta también navegó junto a los Argonautas, entre grandes héroes de Grecia.",
+        "porque": "Atalanta es una heroína en un mundo lleno de héroes varones: corrió, cazó y, según algunos, navegó junto a ellos.",
         "fuente": "descubrimiento",
         "estado": "publicado"
       },
@@ -4407,7 +4407,7 @@
       "Maestro de medicina, música, arquería y caza"
     ],
     "historia": "Quirón era un centauro muy distinto a los demás: paciente, culto y sabio, cuando la mayoría de los centauros eran conocidos por su carácter salvaje. Se convirtió en maestro de medicina, música, arquería y caza, y entrenó a algunos de los héroes más importantes de Grecia, como Aquiles y Jasón. Muchos grandes héroes griegos habían pasado, en algún momento, por sus enseñanzas.",
-    "porque": "La historia de Quirón recuerda que detrás de cada héroe suele haber un maestro. Saber enseñar lo que uno sabe es, para los griegos, una forma de poder tan valiosa como cualquier otra.",
+    "porque": "La historia de Quirón recuerda que detrás de cada héroe suele haber un maestro. Saber enseñar lo que uno sabe también es una forma de poder muy valiosa.",
     "atributos": {
       "fuerza": 6,
       "astucia": 9,
@@ -5063,7 +5063,7 @@
       "Dios del mar calmo y los vientos favorables",
       "Protector de navegantes"
     ],
-    "historia": "Njörd es el dios nórdico del mar calmo y de los vientos favorables, y protege a quienes navegan. A diferencia de otros dioses del mar, no le gusta agitar las olas: prefiere que los barcos lleguen tranquilos a destino.",
+    "historia": "Njörd es el dios nórdico del mar calmo y de los vientos favorables, y protege a quienes navegan. Él no anda agitando las olas: frena la furia del mar, y prefiere que los barcos lleguen tranquilos a destino.",
     "porque": "Njörd es el espejo nórdico de Poseidón, pero con un carácter opuesto: mientras uno agita el mar cuando se enoja, el otro lo calma para cuidar a los navegantes.",
     "atributos": {
       "fuerza": 6,
@@ -5658,7 +5658,7 @@
       "Conocimiento de hierbas y magia",
       "Astucia estratégica sin igual"
     ],
-    "historia": "Medea era una hechicera de una lejana ciudad a la que llegó Jasón junto a los Argonautas en busca del vellocino de oro. Fue su inteligencia y su conocimiento de la magia lo que hizo posible la hazaña: ayudó a Jasón a superar las pruebas y cada obstáculo que le puso el rey que guardaba el vellocino. Sin su mente táctica, los Argonautas jamás hubieran vuelto a casa con el trofeo.",
+    "historia": "Medea era una hechicera de una lejana ciudad a la que llegó Jasón junto a los Argonautas en busca del vellocino de oro. Fue su inteligencia y su conocimiento de la magia lo que hizo posible la hazaña: ayudó a Jasón a superar las pruebas y cada obstáculo que le puso el rey que guardaba el vellocino.",
     "porque": "Medea muestra que las grandes hazañas de los mitos rara vez dependen de una sola persona: detrás de Jasón, la verdadera estratega era ella. Su inteligencia salta a la vista, aunque su historia después se vuelve más compleja.",
     "atributos": {
       "fuerza": 2,
@@ -5717,11 +5717,11 @@
         "correcta": 0
       },
       {
-        "texto": "¿Sin qué jamás hubieran vuelto a casa los Argonautas, según su historia?",
+        "texto": "¿Quién puso los obstáculos que esta hechicera ayudó a superar?",
         "opciones": [
-          "Sin la mente táctica de esta hechicera",
-          "Sin el barco Argo",
-          "Sin las armas de Hércules"
+          "El rey que guardaba el vellocino",
+          "El capitán del Argo",
+          "Un rey de Troya"
         ],
         "correcta": 0
       }
@@ -6083,7 +6083,7 @@
       "Ve el futuro con total claridad"
     ],
     "historia": "Casandra recibió de Apolo el don de ver el futuro con total claridad. Pero ese regalo llegó con una condición cruel: nadie jamás le creería, sin importar cuánta razón tuviera. Advirtió sobre el peligro que se acercaba a Troya una y otra vez, y una y otra vez la ignoraron, hasta que todo lo que había predicho se cumplió.",
-    "porque": "Casandra es uno de los símbolos más potentes de la mitología griega: la experiencia de decir la verdad y que nadie la escuche. Hoy todavía se usa su nombre para hablar de advertencias reales que la gente prefiere no creer.",
+    "porque": "Casandra es uno de los símbolos más potentes de la mitología griega: la experiencia de decir la verdad y que nadie la escuche. Hoy su historia sirve para pensar en las advertencias reales que la gente prefiere no creer.",
     "atributos": {
       "fuerza": 2,
       "astucia": 8,
@@ -7131,7 +7131,7 @@
       "Reina de las amazonas",
       "Guerrera legendaria sin miedo al combate"
     ],
-    "historia": "Pentesilea era la reina de las amazonas, un pueblo legendario de guerreras extraordinarias. Cuando llegó a Troya para pelear del lado de los troyanos, se ganó el respeto de amigos y enemigos por igual gracias a su valentía y su destreza en la batalla. Su nombre quedó como uno de los símbolos más fuertes de coraje femenino en toda la mitología griega.",
+    "historia": "Pentesilea era la reina de las amazonas, un pueblo legendario de guerreras extraordinarias. Cuando llegó a Troya para pelear del lado de los troyanos, se ganó el respeto de amigos y enemigos por igual gracias a su valentía y su destreza en la batalla. Su nombre quedó como un símbolo de coraje femenino en la mitología griega.",
     "porque": "Pentesilea representa a las amazonas como un pueblo de guerreras poderosas, en un mundo de mitos donde casi todos los grandes guerreros eran varones. Su coraje la volvió leyenda propia.",
     "atributos": {
       "fuerza": 9,
@@ -7415,7 +7415,7 @@
       "Cazador gigante",
       "Cinturón de tres estrellas"
     ],
-    "historia": "Orión era un cazador gigante, tan hábil que presumía de poder vencer a cualquier animal del mundo. Su figura quedó en el cielo con un cinturón de tres estrellas, y todavía hoy es una de las constelaciones más fáciles de encontrar.",
+    "historia": "Orión era un cazador gigante, tan hábil que presumía de poder vencer a cualquier animal del mundo. Su figura quedó en el cielo con un cinturón de tres estrellas, y todavía hoy es una de las constelaciones más lindas del cielo.",
     "porque": "Las tres estrellas del cinturón se alinean casi perfecto. Culturas de todo el mundo les dieron nombre: los griegos les pusieron la historia de su cazador más famoso.",
     "atributos": {
       "fuerza": 8,
@@ -7881,7 +7881,7 @@
       "Doble corona"
     ],
     "historia": "Osiris, ya en el mundo de los muertos, volvió a ayudar a su hijo Horus y lo entrenó para el combate. Un día le preguntó qué le parecía lo más noble que podía hacer un hombre. Horus contestó que vengar a su padre y a su madre cuando los lastiman. Después le preguntó qué animal le parecía más útil para ir a la batalla. Horus dijo que el caballo. Osiris se sorprendió: ¿por qué no un león? Horus explicó que el león sirve a quien necesita ayuda, pero que el caballo sirve para perseguir al enemigo que escapa. Osiris quedó muy conforme, porque vio que su hijo ya estaba listo para ser soldado. Muchos se pasaron al bando de Horus. Después de varios días de combate, Horus venció a Set. Cuando Set lo acusó de no ser hijo legítimo de Osiris, el dios Thot lo defendió ante el tribunal, y todos los dioses lo declararon legítimo.",
-    "porque": "El mito explica cómo un hijo recibe el trono de un padre que ya no está: no lo hereda por la fuerza sino por un entrenamiento y por un tribunal que lo reconoce. Los reyes egipcios se llamaban «Horus» al asumir el trono, y esta historia les daba un modelo: quien reina es quien sabe pensar la batalla y además es reconocido como legítimo.",
+    "porque": "El mito explica cómo un hijo recibe el trono de un padre que ya no está: con la fuerza sola no le alcanza, también necesita un entrenamiento y un tribunal que lo reconozca. Los reyes egipcios se llamaban «Horus» al asumir el trono, y esta historia les daba un modelo: quien reina es quien sabe pensar la batalla y además es reconocido como legítimo.",
     "atributos": {
       "fuerza": 8,
       "astucia": 7,
@@ -8269,7 +8269,7 @@
       "Disco lunar"
     ],
     "historia": "Thot es el escriba de los dioses y vive en la ciudad de Khemenu, que los griegos llamaron Hermópolis. Los egipcios creían que los difuntos tenían que atravesar un camino lleno de peligros, y que ni siquiera los grandes dioses podían ayudarlos sin conjuros. Esos conjuros y esos nombres mágicos los había escrito Thot. Cada mañana, el sol naciente estaba amenazado por Apofis, el monstruo que esperaba debajo del lugar del amanecer, y Ra lo detenía recitando un conjuro que Thot le había dado. En el juicio de los muertos, Thot está de pie junto a la balanza, anota el resultado y, si el corazón pasó la prueba, se lo dice a los dioses: «No se encontró maldad en él».",
-    "porque": "Para los egipcios, escribir bien era un poder: un conjuro correcto protegía al sol y al difunto. Thot hace de la escritura una herramienta de justicia, porque nadie puede mentirle a quien anota lo que realmente pasó. Es el patrón de los escribas y de todo lo que se aprende estudiando.",
+    "porque": "Para los egipcios, escribir bien era un poder: un conjuro correcto protegía al sol y al difunto. Thot hace de la escritura una herramienta de justicia, porque anota lo que de verdad pasó. Es el escriba de los dioses, y se decía que él había inventado las letras y las cuentas.",
     "atributos": {
       "fuerza": 3,
       "astucia": 10,
@@ -8366,7 +8366,7 @@
       "Jarras de cerveza roja"
     ],
     "historia": "Ra la mandó a castigar a los rebeldes y Hathor, como Ojo de Ra, salió a cumplir la orden. Recorrió el país con tanta furia que, cuando Ra le preguntó si había hecho lo que le habían encargado, ella se rió como una leona y le contestó que había cumplido su voluntad. Pero Ra se compadeció de los hombres, y ni siquiera él podía detenerla. Entonces ideó una artimaña: mandó traer del sur un fruto que da sueño y hizo que las mujeres de Heliópolis prepararan siete mil jarras de cerveza de cebada teñida de rojo. Al amanecer la derramaron sobre los campos. Cuando Hathor llegó, vio una capa de líquido rojo que cubría la tierra, creyó que era lo que había venido a buscar, se agachó a beber y bebió y bebió hasta que el fruto que da sueño le nubló la vista. Ra le dijo: «Ven en paz, dulce». Desde entonces, en la fiesta de Hathor se prepara una cerveza especial, en memoria de cómo se protegió a los hombres.",
-    "porque": "El mito cuenta que la furia más grande puede frenarse con una fiesta, y que los dioses también necesitan aprender a parar. Para los egipcios, Hathor era a la vez la leona temible y la dama dulce de la música y la cerveza: dos caras de una misma fuerza que había que saber calmar.",
+    "porque": "El mito cuenta que la furia más grande puede frenarse con ingenio, y que los dioses también necesitan aprender a parar. Para los egipcios, Hathor era a la vez la leona temible y la diosa dulce de la alegría y del amor: dos caras de una misma fuerza que había que saber calmar.",
     "atributos": {
       "fuerza": 6,
       "astucia": 6,

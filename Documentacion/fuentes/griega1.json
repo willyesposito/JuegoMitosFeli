@@ -33,7 +33,7 @@
     "respalda": "la piedra era enorme y las cosas eran de su padre, Egeo (pista)"
    }
   ],
-  "huella": "79060f09ff227741"
+  "huella": "0bf5185bddab94d2"
  },
  "cap:teseo|base": {
   "estado": "verificado",
@@ -251,7 +251,7 @@
     "respalda": "se olvidó por la alegría del regreso"
    }
   ],
-  "huella": "0907eef9030f2b56"
+  "huella": "c768f10089a19e7d"
  },
  "cap:teseo|mapa_teseo": {
   "estado": "verificado",
@@ -317,7 +317,7 @@
     "respalda": "creció en Trecén"
    }
   ],
-  "huella": "f0fd68cb23df1200"
+  "huella": "e8721236673f8750"
  },
  "cap:teseo|encrucijada_camino": {
   "estado": "verificado",
@@ -463,7 +463,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "90feac3092841fbb"
+  "huella": "f6f1513e2c53fef4"
  },
  "cap:heracles|base": {
   "estado": "verificado",
@@ -518,7 +518,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "b7285538a46a10ac"
+  "huella": "1d0dcf5a4f857e7d"
  },
  "cap:heracles|leon_nemea": {
   "estado": "verificado",
@@ -1248,7 +1248,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "6ed8a4af53c364fa"
+  "huella": "f792de37d37ac312"
  },
  "cap:atlas|base": {
   "estado": "verificado",
@@ -1453,10 +1453,16 @@
     "url": "https://www.gutenberg.org/cache/epub/1727/pg1727.txt",
     "cita": "that ingenious hero who travelled far and wide after he had sacked the famous town of Troy. Many cities did he visit",
     "respalda": "ingenioso; recorrió muchas ciudades después de la guerra (pista 1)"
+   },
+   {
+    "obra": "Homero, Odisea (trad. Butler)",
+    "url": "https://www.gutenberg.org/cache/epub/1727/pg1727.txt",
+    "cita": "I am Ulysses son of Laertes, renowned among mankind for all manner of subtlety",
+    "respalda": "rey de Ítaca, famoso por su astucia"
    }
   ],
   "sin_confirmar": [],
-  "huella": "1153e66ba7f29d0f"
+  "huella": "c17fb2dfe197ba37"
  },
  "cap:odiseo|base": {
   "estado": "verificado",
@@ -2339,7 +2345,7 @@
     "respalda": "Acrisio es el abuelo de Perseo"
    }
   ],
-  "huella": "a255729a40e1db87"
+  "huella": "8c6408d5ea669fdd"
  },
  "cap:perseo|base": {
   "estado": "verificado",

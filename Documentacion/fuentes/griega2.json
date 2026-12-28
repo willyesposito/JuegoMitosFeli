@@ -2921,7 +2921,7 @@
     "respalda": "los Cíclopes le regalaron el rayo a Zeus"
    }
   ],
-  "huella": "6ea7316413cb102e"
+  "huella": "96517bc053e3a682"
  },
  "cap:hefesto|base": {
   "estado": "verificado",
@@ -3147,10 +3147,16 @@
     "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
     "cita": "Hermes by the gift of the lyre wins Apollo’s friendship and purchases various prerogatives, a share in divination, the lordship of herds and animals, and the office of messenger from the gods to Hades.",
     "respalda": "lira por el ganado; rebaños, mensajero, guía de almas"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "Hermes was the swift-footed messenger, and trusted ambassador of all the gods",
+    "respalda": "mensajero de pies veloces"
    }
   ],
   "sin_confirmar": [],
-  "huella": "9591991c3cdf7cc5"
+  "huella": "a3b4dc0d0d06bf71"
  },
  "cap:hermes|base": {
   "estado": "verificado",

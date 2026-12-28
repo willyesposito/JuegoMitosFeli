@@ -43,10 +43,16 @@
     "url": "https://www.gutenberg.org/cache/epub/46118/pg46118.txt",
     "cita": "small figures of it were apparently used as amulets, of which a number have been found in Denmark and Sweden",
     "respalda": "martillitos usados como amuleto en Dinamarca y Suecia"
+   },
+   {
+    "obra": "Snorri, Edda en prosa (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "The decision of the gods was, that the hammer was the best of all these treasures and the greatest protection against the frost-giants",
+    "respalda": "el martillo es el mejor regalo"
    }
   ],
   "sin_confirmar": [],
-  "huella": "f5f1e5212189a6fa"
+  "huella": "d968a4c4a181c7d7"
  },
  "reliquia:gungnir": {
   "estado": "verificado",
@@ -141,10 +147,22 @@
     "url": "https://www.theoi.com/Text/Apollodorus3.html",
     "cita": "in which he who entered could not find his way out",
     "respalda": "del laberinto nadie salía"
+   },
+   {
+    "obra": "Apolodoro, Epítome (trad. Frazer)",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg002/tlg0548.tlg002.perseus-eng2.xml",
+    "cita": "And at his suggestion she gave Theseus a clue",
+    "respalda": "Le da el ovillo a Teseo por consejo de Dédalo"
+   },
+   {
+    "obra": "Webster's Unabridged Dictionary",
+    "url": "https://www.gutenberg.org/cache/epub/29765/pg29765.txt",
+    "cita": "CLEW; CLUE Clew, Clue, n. Etym: [OE. clewe, clowe, clue, AS. cleowen, cliwen, clywe ball of thread; akin to D. kluwen, OHG. chliwa, chliuwa, G. dim. kl",
+    "respalda": "«clew» viene de una voz antigua para ovillo"
    }
   ],
   "sin_confirmar": [],
-  "huella": "aa172784cb469f67"
+  "huella": "e79198b58bb0ab7b"
  },
  "reliquia:tridente": {
   "estado": "verificado",
@@ -190,10 +208,22 @@
     "url": "https://www.theoi.com/Text/Pausanias1B.html",
     "cita": "On the rock is the outline of a trident.",
     "respalda": "la marca del tridente en la roca, dentro del Erecteón"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "The symbol of his power was the fisherman's fork or trident,[37] by means of which he produced earthquakes, raised up islands from the bottom of the sea, and caused wells to spring forth out of the earth.",
+    "respalda": "tridente, terremotos, manantiales"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Ancient Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "The trident resembled the arrow-headed pronged fork, used by the fishermen of the Mediterranean Sea in the eel-fishery.",
+    "respalda": "parecido con la herramienta de pesca"
    }
   ],
   "sin_confirmar": [],
-  "huella": "7e7cbf6efe86c2c0"
+  "huella": "8e19b7a4d5f48564"
  },
  "reliquia:rayo": {
   "estado": "verificado",
@@ -251,10 +281,28 @@
     "url": "https://www.theoi.com/Text/Apollodorus1.html",
     "cita": "So he slew their jailoress Campe, and loosed their bonds. And the Cyclopes then gave Zeus thunder and lightning and a thunderbolt",
     "respalda": "Zeus los libera y le dan el rayo"
+   },
+   {
+    "obra": "Hesíodo, Teogonía (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "And he set free from their deadly bonds the brothers of his father, sons of Heaven whom his father in his foolishness had bound. And they remembered to be grateful to him for his kindness, and gave him thunder and the glowing thunderbolt and lightening:",
+    "respalda": "Zeus libera a los Cíclopes y le dan el rayo"
+   },
+   {
+    "obra": "Grote, History of Greece, vol. 1",
+    "url": "https://www.gutenberg.org/cache/epub/56342/pg56342.txt",
+    "cita": "Zeus released the other Uranids who had been imprisoned in Tartarus by their father",
+    "respalda": "Zeus libera a los Cíclopes, encerrados por Urano"
+   },
+   {
+    "obra": "Hesíodo, Teogonía (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "And again, she bare the Cyclopes, overbearing in spirit, Brontes, and Steropes and stubborn-hearted Arges 1606, who gave Zeus the thunder and made the thunderbolt:",
+    "respalda": "nombres de los Cíclopes"
    }
   ],
   "sin_confirmar": [],
-  "huella": "c68a15b7b899f3d0"
+  "huella": "86c9653b691d8b22"
  },
  "reliquia:sandalias": {
   "estado": "verificado",
@@ -551,10 +599,22 @@
     "url": "https://www.theoi.com/Ouranios/MousaKalliope.html",
     "cita": "He was carrying the lyre, which was equipped with as many notes as the number of the Mousai.",
     "respalda": "la lira tiene tantas notas como musas"
+   },
+   {
+    "obra": "Hesíodo e Himnos homéricos (trad. Evelyn-White)",
+    "url": "https://www.gutenberg.org/cache/epub/348/pg348.txt",
+    "cita": "he held out the lyre: and Phoebus Apollo took it",
+    "respalda": "Hermes le da la lira a Apolo"
+   },
+   {
+    "obra": "Lemprière, Classical Dictionary",
+    "url": "https://www.gutenberg.org/cache/epub/68769/pg68769.txt",
+    "cita": "He received a lyre from Apollo, or, according to some, from Mercury, upon which he played with such a masterly",
+    "respalda": "Orfeo recibe la lira de Apolo"
    }
   ],
   "sin_confirmar": [],
-  "huella": "ef23202ca8206d0d"
+  "huella": "9ae0083d3c12bc1b"
  },
  "reliquia:casco": {
   "estado": "verificado",
@@ -591,7 +651,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "6bb09faf11a4735a"
+  "huella": "1ffbf9df49b084ae"
  },
  "reliquia:gleipnir": {
   "estado": "verificado",
@@ -634,7 +694,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "b00bd21a7e33999f"
+  "huella": "ab5799b9f32280f0"
  },
  "reliquia:piel_leon": {
   "estado": "verificado",
@@ -1130,7 +1190,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "492bf691ffbe48c4"
+  "huella": "63b91f24ec846c23"
  },
  "encrucijada:dos_caminos": {
   "estado": "verificado",
@@ -1407,7 +1467,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "622a53db9b052d8d"
+  "huella": "3b589cdae6e48213"
  },
  "encrucijada:balanza": {
   "estado": "verificado",
@@ -1432,7 +1492,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "e889db029871c0d7"
+  "huella": "7f0d2e8a41236022"
  },
  "encrucijada:salvar_rival": {
   "estado": "verificado",
@@ -1573,7 +1633,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "cb9245e0b36b406a"
+  "huella": "e1b6ac711a86e454"
  },
  "encrucijada:ejercito_brota": {
   "estado": "verificado",
@@ -1604,7 +1664,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "7180e5b58ece6f47"
+  "huella": "e1106a12d0b7c367"
  },
  "viaje:odisea": {
   "estado": "verificado",
