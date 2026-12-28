@@ -3052,10 +3052,16 @@
     "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
     "cita": "Njord took to wife Skade, a daughter of the giant Thjasse. She wished to live where her father had dwelt, that is, on the mountains in Thrymheim",
     "respalda": "vuelve a las montañas"
+   },
+   {
+    "obra": "Berens, Myths and Legends of Greece and Rome",
+    "url": "https://www.gutenberg.org/cache/epub/22381/pg22381.txt",
+    "cita": "Like Apollo also, she is skilled in the use of the bow",
+    "respalda": "Artemisa y el arco"
    }
   ],
   "sin_confirmar": [],
-  "huella": "d503e1ee49f92ad4"
+  "huella": "7943f144dbd0c3ad"
  },
  "ficha:sigurd": {
   "estado": "verificado",
@@ -3168,10 +3174,16 @@
     "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
     "cita": "Sigurth (Siegfried), Brynhild, the sons of Gjuki, Atli (Attila), and Jormunrek",
     "respalda": "Sigurd es el Sigfrido alemán"
+   },
+   {
+    "obra": "Völsunga Saga",
+    "url": "https://www.gutenberg.org/cache/epub/1152/pg1152.txt",
+    "cita": "the child shall be the noblest and most famed of all our kin",
+    "respalda": "Sigurd, el más famoso de su linaje"
    }
   ],
   "sin_confirmar": [],
-  "huella": "bb311e782fe14c3f"
+  "huella": "6749477b64e06c46"
  },
  "cap:sigurd|traicion": {
   "estado": "verificado",
@@ -3257,7 +3269,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "5b8c984f37440794"
+  "huella": "8f677f719eac367b"
  },
  "ficha:valquirias": {
   "estado": "verificado",
@@ -3352,10 +3364,22 @@
     "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
     "cita": "Gud and Rosta, and the youngest norn, Skuld, always ride to sway the battle and choose the slain",
     "respalda": "cabalgan"
+   },
+   {
+    "obra": "Bulfinch, Mythology",
+    "url": "https://www.gutenberg.org/cache/epub/4928/pg4928.txt",
+    "cita": "they gather dead heroes from the battle-fields and carry them to Valhalla",
+    "respalda": "llevan a los héroes al Valhalla"
+   },
+   {
+    "obra": "Bulfinch, Mythology",
+    "url": "https://www.gutenberg.org/cache/epub/4928/pg4928.txt",
+    "cita": "When they ride forth on their errand, their armor sheds a strange flickering light",
+    "respalda": "cabalgan con armadura"
    }
   ],
   "sin_confirmar": [],
-  "huella": "9b1ef20d110f0529"
+  "huella": "5cba6090368144a5"
  },
  "cap:valquirias|salon_de_odin": {
   "estado": "verificado",
@@ -3451,10 +3475,16 @@
     "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
     "cita": "Four stags leap about in the branches of the ash and bite the leaves",
     "respalda": "cuatro ciervos"
+   },
+   {
+    "obra": "Poetic Edda, notas",
+    "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+    "cita": "the dragon that lies beneath the ash Yggdrasil and gnaws at its roots",
+    "respalda": "Nidhogg es un dragón bajo las raíces"
    }
   ],
   "sin_confirmar": [],
-  "huella": "f3020faf159c9e45"
+  "huella": "4801ea436e4dd4c0"
  },
  "cap:ratatosk|el_fresno": {
   "estado": "verificado",
@@ -3482,6 +3512,12 @@
     "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
     "cita": "Four stags leap about in the branches of the ash and bite the leaves",
     "respalda": "ciervos"
+   },
+   {
+    "obra": "Poetic Edda, notas",
+    "url": "https://www.gutenberg.org/cache/epub/73533/pg73533.txt",
+    "cita": "the dragon that lies beneath the ash Yggdrasil and gnaws at its roots",
+    "respalda": "Nidhogg, dragón junto a las raíces"
    }
   ],
   "sin_confirmar": [],
@@ -3592,10 +3628,16 @@
     "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
     "cita": "There he will lie until Ragnarok",
     "respalda": "hasta el Ragnarök"
+   },
+   {
+    "obra": "Snorri Sturluson, Edda menor (trad. Anderson)",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "the band grew stiffer, and the more he strained the tighter it got",
+    "respalda": "la cinta resultó más fuerte"
    }
   ],
   "sin_confirmar": [],
-  "huella": "c61d5d2f8a5642b4"
+  "huella": "1b109e8c183526ed"
  },
  "cap:fenrir|cinta_imposible": {
   "estado": "verificado",
@@ -3668,7 +3710,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "bddb1c48880590a2"
+  "huella": "a73adec0f07ff5d1"
  },
  "cap:fenrir|reliquia_gleipnir": {
   "estado": "verificado",
@@ -3744,10 +3786,22 @@
     "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
     "cita": "But when the asas would not loose the Fenris-wolf, he bit Tyr’s hand off",
     "respalda": "engaño"
+   },
+   {
+    "obra": "Prose Edda",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Then the asas made another fetter, by one-half stronger, and this they called Drome.",
+    "respalda": "segunda cadena más fuerte"
+   },
+   {
+    "obra": "Prose Edda",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "3. Below the earth. Svartalfaheim, Niflheim and Niflhel.",
+    "respalda": "los enanos, en un mundo bajo la tierra"
    }
   ],
   "sin_confirmar": [],
-  "huella": "56ee64908ff6e4c4"
+  "huella": "4baa3df316843a11"
  },
  "ficha:hel": {
   "estado": "verificado",
@@ -3821,7 +3875,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "76382d4c48487012"
+  "huella": "cfc64d124f089d7f"
  },
  "cap:hel|condicion_justa": {
   "estado": "verificado",
@@ -3909,10 +3963,16 @@
     "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
     "cita": "It is generally believed that this Thok was Loke",
     "respalda": "Thok era Loki"
+   },
+   {
+    "obra": "Prose Edda",
+    "url": "https://www.gutenberg.org/cache/epub/18947/pg18947.txt",
+    "cita": "Then the asas sent messengers over all the world, praying that Balder might be wept out of Hel",
+    "respalda": "mensajeros por todo el mundo"
    }
   ],
   "sin_confirmar": [],
-  "huella": "0875321dc0a7c975"
+  "huella": "4bb298b5e6a35116"
  },
  "cap:hel|espejo_hades": {
   "estado": "verificado",
@@ -3979,6 +4039,6 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "78feee75d28c36ff"
+  "huella": "5809e8ce245ee468"
  }
 }

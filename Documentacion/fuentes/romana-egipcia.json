@@ -137,7 +137,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "513b24a44381f925"
+  "huella": "fc48d3d09d1b6cd9"
  },
  "cap:eneas|reina_cartago": {
   "estado": "verificado",
@@ -219,10 +219,22 @@
     "url": "https://www.gutenberg.org/cache/epub/22456/pg22456.txt",
     "cita": "discloses treasures long hidden underground, an untold mass of silver and gold. Stirred thereby, Dido gathered a company for flight",
     "respalda": "Dido huye con sus seguidores y los tesoros"
+   },
+   {
+    "obra": "Virgilio, Eneida",
+    "url": "https://www.gutenberg.org/cache/epub/22456/pg22456.txt",
+    "cita": "With such speech she leads Aeneas into the royal house",
+    "respalda": "Dido lo recibe en su palacio"
+   },
+   {
+    "obra": "Virgilio, Eneida",
+    "url": "https://www.gutenberg.org/cache/epub/22456/pg22456.txt",
+    "cita": "The city I establish is yours; draw your ships ashore",
+    "respalda": "le ofrece compartir su ciudad"
    }
   ],
   "sin_confirmar": [],
-  "huella": "b483a51b6e263bc2"
+  "huella": "1520c1a5d733f90e"
  },
  "cap:eneas|mapa_eneas": {
   "estado": "verificado",
@@ -456,10 +468,16 @@
     "url": "https://www.gutenberg.org/cache/epub/19725/pg19725.txt",
     "cita": "the festival of the lupercal, as now celebrated, was even at that time solemnized on the Palatine hill",
     "respalda": "El Lupercal se relaciona con el monte Palatino"
+   },
+   {
+    "obra": "Plutarco, Vidas",
+    "url": "https://www.gutenberg.org/cache/epub/674/pg674.txt",
+    "cita": "there arose presently a difference about the place where",
+    "respalda": "discutieron el lugar"
    }
   ],
   "sin_confirmar": [],
-  "huella": "3d26af2e7ee4f2a9"
+  "huella": "19bb439ac60a45fa"
  },
  "cap:romulo_remo|estirpe_troyano": {
   "estado": "verificado",
@@ -514,7 +532,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "2b49b2a7e7c89201"
+  "huella": "990decdb1fd3126e"
  },
  "cap:romulo_remo|mapa_romulo_remo": {
   "estado": "verificado",
@@ -590,6 +608,12 @@
     "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Rome",
     "cita": "cover a great part of the top of the hill.",
     "respalda": "restos sobre el Palatino, que sigue ahí"
+   },
+   {
+    "obra": "Plutarco, Vidas",
+    "url": "https://www.gutenberg.org/cache/epub/674/pg674.txt",
+    "cita": "Remus laid out a piece of ground on the Aventine Mount",
+    "respalda": "cada uno imaginaba otro lugar"
    }
   ],
   "sin_confirmar": [],
