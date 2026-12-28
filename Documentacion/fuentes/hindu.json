@@ -1188,6 +1188,18 @@
     "url": "https://www.gutenberg.org/cache/epub/24869/pg24869.txt",
     "cita": "For twice seven years of exile wear The coat of bark and matted hair",
     "respalda": "el exilio"
+   },
+   {
+    "obra": "Valmiki, Ramayana, trad. R. T. H. Griffith",
+    "url": "https://www.gutenberg.org/cache/epub/24869/pg24869.txt",
+    "cita": "Haste to the wood with all thy speed And save thy brother in his need.",
+    "respalda": "Sita manda a Lakshmana a ayudar a Rama"
+   },
+   {
+    "obra": "Valmiki, Ramayana, trad. R. T. H. Griffith",
+    "url": "https://www.gutenberg.org/cache/epub/24869/pg24869.txt",
+    "cita": "Bore his poor helpless struggling prize: Hurrying through the air above",
+    "respalda": "Ravana se la lleva por el aire"
    }
   ],
   "sin_confirmar": [],
@@ -1334,10 +1346,28 @@
     "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
     "cita": "In five days the strait was spanned",
     "respalda": "cinco días"
+   },
+   {
+    "obra": "D. A. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "The apes and bears which composed the great attacking army leapt from island to island, shouting:",
+    "respalda": "monos y osos saltan de isla en isla gritando"
+   },
+   {
+    "obra": "D. A. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "He addressed Rama with great reverence, reminding him that according to ancient laws he must remain unfordable",
+    "respalda": "el océano lo saluda con respeto"
+   },
+   {
+    "obra": "Encyclopaedia Britannica 1911, Adam's Bridge",
+    "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Adam%27s_Bridge",
+    "cita": "a chain of sandbanks extending from the island of Manaar, near the N.W. coast of Ceylon to the island of Rameswaram, off the Indian coast",
+    "respalda": "cadena de bancos entre la India y Sri Lanka"
    }
   ],
   "sin_confirmar": [],
-  "huella": "38da60c7ef004139"
+  "huella": "1558807a29db2614"
  },
  "cap:rama|reliquia_anillo": {
   "estado": "verificado",
@@ -1383,6 +1413,12 @@
     "url": "https://www.gutenberg.org/cache/epub/24869/pg24869.txt",
     "cita": "Remember Chitrakúṭa’s peak",
     "respalda": "el recuerdo compartido"
+   },
+   {
+    "obra": "Valmiki, Ramayana, trad. R. T. H. Griffith",
+    "url": "https://www.gutenberg.org/cache/epub/24869/pg24869.txt",
+    "cita": "The golden ring he wont to wear: See, Ráma’s name engraven there.",
+    "respalda": "anillo de oro con su nombre"
    }
   ],
   "sin_confirmar": [],
@@ -1453,7 +1489,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "555d8e2d60692d5d"
+  "huella": "54934bef5b708be9"
  },
  "ficha:hanuman": {
   "estado": "verificado",
@@ -1584,6 +1620,24 @@
     "url": "https://www.gutenberg.org/cache/epub/24869/pg24869.txt",
     "cita": "Jámbaván bold and strong and tall",
     "respalda": "Jambavan"
+   },
+   {
+    "obra": "Valmiki, Ramayana, trad. R. T. H. Griffith",
+    "url": "https://www.gutenberg.org/cache/epub/24869/pg24869.txt",
+    "cita": "And, though the angered Day-God shot His fierce beams on him, feared him not.",
+    "respalda": "los rayos no lo asustan"
+   },
+   {
+    "obra": "Valmiki, Ramayana, trad. R. T. H. Griffith",
+    "url": "https://www.gutenberg.org/cache/epub/24869/pg24869.txt",
+    "cita": "The child fell smitten on a rock, His cheek was shattered by the shock",
+    "respalda": "cae sobre una roca y se lastima la mandíbula"
+   },
+   {
+    "obra": "Valmiki, Ramayana (trad. Griffith)",
+    "url": "https://www.gutenberg.org/cache/epub/24869/pg24869.txt",
+    "cita": "Hanu or Hanú means jaw. Hanumán or Hanúmán means properly one with a large jaw.",
+    "respalda": "la mandíbula"
    }
   ],
   "sin_confirmar": [],
@@ -1633,10 +1687,28 @@
     "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
     "cita": "he pounded them and made a paste which he placed under the nostrils",
     "respalda": "la pasta del segundo viaje"
+   },
+   {
+    "obra": "William Crooke, Popular Religion and Folk-Lore of Northern India, vol. 1",
+    "url": "https://www.gutenberg.org/cache/epub/43681/pg43681.txt",
+    "cita": "Their aid is invoked at the commencement of all athletic exercises",
+    "respalda": "los luchadores piden su ayuda antes de entrenar"
+   },
+   {
+    "obra": "William Crooke, Popular Religion and Folk-Lore of Northern India, vol. 1",
+    "url": "https://www.gutenberg.org/cache/epub/43681/pg43681.txt",
+    "cita": "or, as he is generally called, Mahâbîr, the \"great hero,\" the celebrated monkey chief of the Râmâyana",
+    "respalda": "Mahabir es Hanuman"
+   },
+   {
+    "obra": "William Crooke, Popular Religion and Folk-Lore of Northern India, vol. 1",
+    "url": "https://www.gutenberg.org/cache/epub/43681/pg43681.txt",
+    "cita": "he is, with Hindu wrestlers, their patron deity",
+    "respalda": "patrono de los luchadores"
    }
   ],
   "sin_confirmar": [],
-  "huella": "f55040b9228af644"
+  "huella": "f8a4c54a08bdb617"
  },
  "cap:ganesha|base": {
   "estado": "verificado",
@@ -2020,6 +2092,12 @@
     "url": "https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226138.html",
     "cita": "The divine drums were sounded. The celestial damsels danced. The Gandharva chiefs sang. Flowers were showered upon him.",
     "respalda": "tambores, danzas y flores"
+   },
+   {
+    "obra": "Shiva Purana (ed. en ingles)",
+    "url": "https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226138.html",
+    "cita": "All kinds of obstacles will certainly perish.",
+    "respalda": "con su bendición desaparecen los obstáculos"
    }
   ],
   "sin_confirmar": [],
@@ -2093,6 +2171,12 @@
     "url": "https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226139.html",
     "cita": "Śiva and Pārvatī praised their son who was clever and intelligent",
     "respalda": "la aprobación"
+   },
+   {
+    "obra": "Shiva Purana (ed. en ingles)",
+    "url": "https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226139.html",
+    "cita": "I cannot cross the earth. At best it may be possible to go a Krośa",
+    "respalda": "no podía recorrer la tierra"
    }
   ],
   "sin_confirmar": [],
@@ -2242,7 +2326,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "62abd1d4b5027634"
+  "huella": "ac66dca7cc6422f8"
  },
  "ficha:lakshmi": {
   "estado": "verificado",
@@ -2367,10 +2451,28 @@
     "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
     "cita": "never can quarrelsome Alakshmi,[217] dwell in that house where this hymn of Sri is chanted",
     "respalda": "el himno aleja la pobreza"
+   },
+   {
+    "obra": "Vishnu Purana (ed. en ingles)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "And this universe consisting of mobile and immobile, was primævally permeated by thee as well as Vishnu.",
+    "respalda": "juntos llenan el universo"
+   },
+   {
+    "obra": "Vishnu Purana (ed. en ingles)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "When he had a celestial shape, she assumed the shape of a celestial, and when he assumed a human form, she took a human shape.",
+    "respalda": "dios o persona, ella hace lo mismo"
+   },
+   {
+    "obra": "Valmiki, Ramayana, trad. R. T. H. Griffith",
+    "url": "https://www.gutenberg.org/cache/epub/24869/pg24869.txt",
+    "cita": "The bow that baffled lord and king, To him I give, as I have sworn, My Sítá",
+    "respalda": "la prueba del arco"
    }
   ],
   "sin_confirmar": [],
-  "huella": "8997bdea807a6ace"
+  "huella": "c6ae5d2391175f52"
  },
  "cap:saraswati|base": {
   "estado": "verificado",
@@ -2641,6 +2743,12 @@
     "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
     "cita": "Manu will create again all beings",
     "respalda": "vuelve a crear los seres"
+   },
+   {
+    "obra": "D. A. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "thou wilt ascend in it with the seven Rishis (the Celestial Rishis)",
+    "respalda": "sube al barco con siete sabios"
    }
   ],
   "sin_confirmar": [],
@@ -2796,7 +2904,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "4f1028bbc1d442fd"
+  "huella": "bfd31c04e6e0a36f"
  },
  "ficha:durga": {
   "estado": "verificado",
@@ -3160,6 +3268,6 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "920a3419e5463a46"
+  "huella": "fe4833695a4a25e8"
  }
 }
