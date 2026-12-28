@@ -2414,10 +2414,16 @@
     "url": "https://www.gutenberg.org/cache/epub/38538/pg38538.txt",
     "cita": "[A.S. _Frígedæg_, day of (the goddess) _Fríg_--Latinised _Frigga_--wife of Odin",
     "respalda": "día de Frig"
+   },
+   {
+    "obra": "Bulfinch, Mythology",
+    "url": "https://www.gutenberg.org/cache/epub/4928/pg4928.txt",
+    "cita": "the three Norns, goddesses, who are regarded as the dispensers of fate",
+    "respalda": "el destino en los mitos nórdicos"
    }
   ],
   "sin_confirmar": [],
-  "huella": "9944716a986f3ee9"
+  "huella": "8a1b769ecc3b6959"
  },
  "cap:frigg|juramento": {
   "estado": "verificado",
@@ -2472,7 +2478,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "9c813ed08578d8a8"
+  "huella": "d07676fd616d7f9e"
  },
  "cap:frigg|espejo_hera": {
   "estado": "verificado",
@@ -2515,7 +2521,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "54443ff0dc9472e7"
+  "huella": "dc484bb1e8a42b0c"
  },
  "ficha:balder": {
   "estado": "verificado",
@@ -2644,7 +2650,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "c6c98f1c9767d26c"
+  "huella": "2928f0fc3169881a"
  },
  "cap:balder|espejo_apolo": {
   "estado": "verificado",
@@ -2705,7 +2711,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "806b28a1ec2bb69d"
+  "huella": "ad5cf2e26e3c2381"
  },
  "ficha:njord": {
   "estado": "verificado",
@@ -2785,7 +2791,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "68ba81c6236e72ac"
+  "huella": "2b8341913bbce34f"
  },
  "cap:njord|convivencia": {
   "estado": "verificado",
@@ -2834,7 +2840,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "1f7ebf3337ad8b6a"
+  "huella": "ec16ee23215a78f5"
  },
  "cap:njord|espejo_poseidon": {
   "estado": "verificado",
@@ -2883,7 +2889,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "722ae78a06a50da3"
+  "huella": "07ee5a9dc7c7c081"
  },
  "ficha:skadi": {
   "estado": "verificado",
@@ -2975,7 +2981,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "d9edcb73d32be447"
+  "huella": "654fdce211d50f6e"
  },
  "cap:skadi|eleccion_ciegas": {
   "estado": "verificado",
@@ -3030,7 +3036,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "95dd5f4321aa146c"
+  "huella": "b6446d95395e4841"
  },
  "cap:skadi|espejo_artemisa": {
   "estado": "verificado",
@@ -3079,7 +3085,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "7943f144dbd0c3ad"
+  "huella": "ed849d45c32b3e7d"
  },
  "ficha:sigurd": {
   "estado": "verificado",
@@ -3198,6 +3204,18 @@
     "url": "https://www.gutenberg.org/cache/epub/1152/pg1152.txt",
     "cita": "the child shall be the noblest and most famed of all our kin",
     "respalda": "Sigurd, el más famoso de su linaje"
+   },
+   {
+    "obra": "Saga de los Volsungos",
+    "url": "https://www.gutenberg.org/cache/epub/1152/pg1152.txt",
+    "cita": "Now Sigurd's foster-father was hight Regin, the son of Hreidmar; he taught him all manner of arts",
+    "respalda": "Regin, su maestro"
+   },
+   {
+    "obra": "Saga de los Volsungos",
+    "url": "https://www.gutenberg.org/cache/epub/1152/pg1152.txt",
+    "cita": "along that same way wherein Fafnir was wont to creep when he fared to the water",
+    "respalda": "el camino del dragón al agua"
    }
   ],
   "sin_confirmar": [],
@@ -3250,7 +3268,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "184104fafe377214"
+  "huella": "aaf45acb14d077ef"
  },
  "cap:sigurd|espejo_aquiles": {
   "estado": "verificado",
@@ -3284,6 +3302,12 @@
     "url": "https://www.gutenberg.org/cache/epub/7321/pg7321.txt",
     "cita": "Fell down between his shoulders / full broad a linden leaf. There may he be smitten; / 'tis cause to me of mickle grief",
     "respalda": "hoja de tilo"
+   },
+   {
+    "obra": "Cantar de los Nibelungos",
+    "url": "https://www.gutenberg.org/cache/epub/7321/pg7321.txt",
+    "cita": "A little cross full secret. / There, doughty thane, shalt thou",
+    "respalda": "el secreto llega a Hagen"
    }
   ],
   "sin_confirmar": [],
@@ -3397,7 +3421,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "5cba6090368144a5"
+  "huella": "1f6748f2e005fd15"
  },
  "cap:valquirias|salon_de_odin": {
   "estado": "verificado",
