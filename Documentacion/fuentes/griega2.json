@@ -1185,10 +1185,16 @@
     "url": "https://www.theoi.com/Text/Apollodorus1.html",
     "cita": "And Hermes, wearing the helmet of Hades,",
     "respalda": "Hermes usa el casco contra los gigantes"
+   },
+   {
+    "obra": "Platón, Crátilo",
+    "url": "https://www.gutenberg.org/cache/epub/1616/pg1616.txt",
+    "cita": "his name means the giver of wealth, which comes out of the earth beneath",
+    "respalda": "Plutón, el Rico, por lo que guarda la tierra"
    }
   ],
   "sin_confirmar": [],
-  "huella": "c1789f4667387cb7"
+  "huella": "0997ac20728422f7"
  },
  "ficha:demeter": {
   "estado": "verificado",

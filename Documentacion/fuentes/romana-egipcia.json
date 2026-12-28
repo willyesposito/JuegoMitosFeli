@@ -1253,10 +1253,34 @@
     "url": "https://www.gutenberg.org/cache/epub/9411/pg9411.txt",
     "cita": "Then Isis cried out to heaven, and her voice reached the Boat of Millions of Years",
     "respalda": "la barca oye a Isis"
+   },
+   {
+    "obra": "Egyptian myths and legends",
+    "url": "https://www.gutenberg.org/cache/epub/74354/pg74354.txt",
+    "cita": "that the Boat may be wrecked and that Ra may perish. Then would the earth belong to the powers of darkness",
+    "respalda": "la barca tenía que llegar siempre"
+   },
+   {
+    "obra": "Legends of the Gods (Budge)",
+    "url": "https://www.gutenberg.org/cache/epub/9411/pg9411.txt",
+    "cita": "on returning to take Horus into my arms I found him",
+    "respalda": "cuando volvió, el chico no respiraba"
+   },
+   {
+    "obra": "Legends of the Gods (Budge)",
+    "url": "https://www.gutenberg.org/cache/epub/9411/pg9411.txt",
+    "cita": "What is the good,\" she asks, \"of all thy spells",
+    "respalda": "Isis se queja"
+   },
+   {
+    "obra": "Legends of the Gods (Budge)",
+    "url": "https://www.gutenberg.org/cache/epub/9411/pg9411.txt",
+    "cita": "treasured by the Egyptians as an infallible remedy for scorpion stings",
+    "respalda": "servía para curar picaduras"
    }
   ],
   "sin_confirmar": [],
-  "huella": "44de51cc8e690ccf"
+  "huella": "08e2a4cc5e07716e"
  },
  "ficha:osiris": {
   "estado": "verificado",
@@ -2130,10 +2154,16 @@
     "url": "https://www.gutenberg.org/cache/epub/70049/pg70049.txt",
     "cita": "the _ankh_, a girdle, or symbol of life; the _thet_, another form of girdle, with longer bow-tie in front, which, as always identified with Isis, may have been a primitive feminine girdle",
     "respalda": "nombre thet/tyet, moño largo adelante, parecido con el anj, origen incierto"
+   },
+   {
+    "obra": "Plutarco, Isis y Osiris",
+    "url": "https://www.gutenberg.org/cache/epub/79588/pg79588.txt",
+    "cita": "Isis wanders to and fro to look him out, and when she hath found him, puts him together again",
+    "respalda": "Isis busca y junta a Osiris"
    }
   ],
   "sin_confirmar": [],
-  "huella": "c0d574e2a3ae346d"
+  "huella": "833ca18b4a456467"
  },
  "ficha:horus": {
   "estado": "verificado",
@@ -2610,10 +2640,22 @@
     "url": "https://www.gutenberg.org/cache/epub/14400/pg14400.txt",
     "cita": "tied to the wrist or the arm by a slender string, protected against the evil eye",
     "respalda": "amuleto atado al brazo o la muñeca"
+   },
+   {
+    "obra": "Egyptian myths and legends",
+    "url": "https://www.gutenberg.org/cache/epub/74354/pg74354.txt",
+    "cita": "both Gods and men seek Horus to learn what shall come to pass",
+    "respalda": "dioses y personas lo buscaban"
+   },
+   {
+    "obra": "Egyptian myths and legends",
+    "url": "https://www.gutenberg.org/cache/epub/74354/pg74354.txt",
+    "cita": "thought it was a wild boar from the thickets of the North Country",
+    "respalda": "jabalí del norte"
    }
   ],
   "sin_confirmar": [],
-  "huella": "dd1d605b84ebfaf3"
+  "huella": "18bb593054c4bd28"
  },
  "cap:horus|alma_en_orion": {
   "estado": "verificado",
@@ -3506,6 +3548,30 @@
     "url": "https://www.gutenberg.org/cache/epub/2707/pg2707.txt",
     "cita": "sail men and women together, and a great multitude of each sex in every boat; and some of the women have rattles and rattle with them, while some of the men play the flute during the whole time of the voyage, and the rest, both women and men, sing and clap their hands; and when as they",
     "respalda": "Fiesta de Bubastis: barcos, sonajas, flautas, canto"
+   },
+   {
+    "obra": "Britannica 1911, Sistrum",
+    "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Sistrum",
+    "cita": "The sistrum consists of a metal frame in the shape of an egg, fastened to a handle",
+    "respalda": "tiene mango"
+   },
+   {
+    "obra": "Plutarco, Isis y Osiris",
+    "url": "https://www.gutenberg.org/cache/epub/79588/pg79588.txt",
+    "cita": "The sistrum, or timbrel, used at the feasts of Isis",
+    "respalda": "fiestas de Isis"
+   },
+   {
+    "obra": "Plutarco, Isis y Osiris",
+    "url": "https://www.gutenberg.org/cache/epub/79588/pg79588.txt",
+    "cita": "Typhon is the cause of disorder and mischief",
+    "respalda": "Set, dios del desorden"
+   },
+   {
+    "obra": "Plutarco, Isis y Osiris",
+    "url": "https://www.gutenberg.org/cache/epub/79588/pg79588.txt",
+    "cita": "because of the different colors, the night-motion and the great fecundity of this animal",
+    "respalda": "anda de noche"
    }
   ],
   "sin_confirmar": [],
@@ -4534,10 +4600,28 @@
     "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Cumae",
     "cita": "They are famous in legend as the seat of the oracle of the Cumaean Sibyl.",
     "respalda": "cueva de la Sibila"
+   },
+   {
+    "obra": "Eneida VI",
+    "url": "https://www.gutenberg.org/cache/epub/22456/pg22456.txt",
+    "cita": "over whose mind and soul the prophetic Delian breathes high inspiration",
+    "respalda": "inspirada por Apolo"
+   },
+   {
+    "obra": "Eneida III",
+    "url": "https://www.gutenberg.org/cache/epub/22456/pg22456.txt",
+    "cita": "Son of Troy, interpreter of the gods",
+    "respalda": "Héleno, adivino troyano"
+   },
+   {
+    "obra": "Eneida VI",
+    "url": "https://www.gutenberg.org/cache/epub/22456/pg22456.txt",
+    "cita": "Yield not thou to distresses, but all the bolder go forth to meet them",
+    "respalda": "se podía atravesar"
    }
   ],
   "sin_confirmar": [],
-  "huella": "3f2977ab8d8e4a40"
+  "huella": "6b101a1d333b354e"
  },
  "cap:sibila_cumas|rama_dorada": {
   "estado": "verificado",
@@ -4589,10 +4673,16 @@
     "url": "https://www.gutenberg.org/cache/epub/22456/pg22456.txt",
     "cita": "wrapped in the depth of woodland and shut in by dim dusky vales",
     "respalda": "escondida en lo más cerrado del bosque"
+   },
+   {
+    "obra": "Eneida VI",
+    "url": "https://www.gutenberg.org/cache/epub/22456/pg22456.txt",
+    "cita": "no living body may the Stygian hull convey",
+    "respalda": "Caronte duda en cruzar a un vivo"
    }
   ],
   "sin_confirmar": [],
-  "huella": "e9478b65f2d44d7b"
+  "huella": "6af15eedb4965051"
  },
  "cap:sibila_cumas|granos_de_polvo": {
   "estado": "verificado",
@@ -4656,10 +4746,22 @@
     "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
     "cita": "had my virginity but yielded to Phœbus, in love {with me}.",
     "respalda": "Apolo enamorado; ella no lo acepta"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis XIV",
+    "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
+    "cita": "and eternal youth, had I submitted to his desires",
+    "respalda": "juventud a cambio de su amor"
+   },
+   {
+    "obra": "Ovidio, Metamorfosis XIV",
+    "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
+    "cita": "Even Phœbus himself will, perhaps, not recognize me",
+    "respalda": "ni Apolo la reconocería"
    }
   ],
   "sin_confirmar": [],
-  "huella": "91c237a56ac33fdf"
+  "huella": "8705def17ba6a3a1"
  },
  "ficha:camila": {
   "estado": "verificado",
@@ -4766,10 +4868,16 @@
     "url": "https://www.gutenberg.org/cache/epub/22456/pg22456.txt",
     "cita": "Instead of gold to clasp her tresses, instead of the long skirted gown, a tiger's spoils hang down her back",
     "respalda": "En vez de broche de oro y vestido largo lleva una piel de tigre"
+   },
+   {
+    "obra": "Eneida XI",
+    "url": "https://www.gutenberg.org/cache/epub/22456/pg22456.txt",
+    "cita": "No cities ever received him within house or rampart",
+    "respalda": "ningún techo lo recibió"
    }
   ],
   "sin_confirmar": [],
-  "huella": "9033d0d0ed86e535"
+  "huella": "e69363f0aa920eff"
  },
  "cap:camila|hija_del_bosque": {
   "estado": "verificado",
@@ -4827,10 +4935,22 @@
     "url": "https://www.gutenberg.org/cache/epub/22456/pg22456.txt",
     "cita": "he armed her hands with a sharp javelin, and hung quiver and bow from her little shoulders",
     "respalda": "su padre le da jabalina y arco"
+   },
+   {
+    "obra": "Eneida VII",
+    "url": "https://www.gutenberg.org/cache/epub/22456/pg22456.txt",
+    "cita": "the pastoral myrtle shaft topped with steel",
+    "respalda": "lanza de mirto con punta de acero"
+   },
+   {
+    "obra": "Eneida XI",
+    "url": "https://www.gutenberg.org/cache/epub/22456/pg22456.txt",
+    "cita": "Would she had not plunged thus into warfare and provoked the Trojans by attack! so were she now dear to me and one of my",
+    "respalda": "Diana habría preferido tenerla a su lado"
    }
   ],
   "sin_confirmar": [],
-  "huella": "17bc8f6174bff7b5"
+  "huella": "edd276d8b93a851e"
  },
  "cap:camila|la_guerra": {
   "estado": "verificado",
@@ -4906,6 +5026,18 @@
     "url": "https://www.gutenberg.org/cache/epub/22456/pg22456.txt",
     "cita": "carry to Turnus my last message; to take my place in battle, and repel the Trojans from the town",
     "respalda": "último mensaje para defender la ciudad"
+   },
+   {
+    "obra": "Eneida VIII",
+    "url": "https://www.gutenberg.org/cache/epub/22456/pg22456.txt",
+    "cita": "When Turnus ran up the flag of war on the towers of Laurentum",
+    "respalda": "Turno llama a los pueblos a la guerra"
+   },
+   {
+    "obra": "Eneida XI",
+    "url": "https://www.gutenberg.org/cache/epub/22456/pg22456.txt",
+    "cita": "At once the light squadron of Camilla retreat now they have lost their mistress",
+    "respalda": "la caballería se desbanda"
    }
   ],
   "sin_confirmar": [],
@@ -5101,6 +5233,12 @@
     "url": "https://www.gutenberg.org/cache/epub/674/pg674.txt",
     "cita": "Many will have it, that it was Numa, also, who added the two months of January and February; for in the beginning they had had a year of ten months",
     "respalda": "año de diez meses; enero y febrero según muchos"
+   },
+   {
+    "obra": "Tito Livio I",
+    "url": "https://www.gutenberg.org/cache/epub/19725/pg19725.txt",
+    "cita": "that every twenty-fourth year, the lengths of all the intermediate years being completed",
+    "respalda": "ciclo de veinticuatro años"
    }
   ],
   "sin_confirmar": [],

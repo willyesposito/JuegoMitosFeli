@@ -323,10 +323,16 @@
     "url": "https://www.gutenberg.org/cache/epub/15474/pg15474.txt",
     "cita": "sharp-edged like the razor",
     "respalda": "borde afilado"
+   },
+   {
+    "obra": "Mahabharata",
+    "url": "https://www.gutenberg.org/cache/epub/15474/pg15474.txt",
+    "cita": "then rose up to the sky and began to utter dreadful cries. And the Danava's headless trunk, falling upon the ground",
+    "respalda": "la cabeza sube a los gritos y el cuerpo cae"
    }
   ],
   "sin_confirmar": [],
-  "huella": "a64e6092502b185f"
+  "huella": "913d302b9e78bb88"
  },
  "cap:shiva|base": {
   "estado": "verificado",
@@ -622,6 +628,24 @@
     "url": "https://www.gutenberg.org/cache/epub/61937/pg61937.txt",
     "cita": "she created Savarnā out of her own shadow",
     "respalda": "la sombra igual a ella"
+   },
+   {
+    "obra": "Vishnu Purana",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "Chāya imprecated a curse upon him and gave out to Yama and the sun that she was not in reality Sanjnā",
+    "respalda": "la sombra se enoja y habla de más"
+   },
+   {
+    "obra": "Vishnu Purana",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "the sun, by his meditation saw her as a mare",
+    "respalda": "la busca con la mente"
+   },
+   {
+    "obra": "Vishnu Purana",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "to the eighth portion, for more than which was insperable",
+    "respalda": "una parte no se pudo sacar"
    }
   ],
   "sin_confirmar": [],
@@ -1102,10 +1126,16 @@
     "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
     "cita": "by the music of his songs charmed the stubborn rocks upon the mountains and the course of rivers.",
     "respalda": "Orfeo y los ríos"
+   },
+   {
+    "obra": "Bhagavata Purana",
+    "url": "https://www.wisdomlib.org/hinduism/book/the-bhagavata-purana/d/doc1128902.html",
+    "cita": "surrounded by the cowherds and the wealth of the cattle",
+    "respalda": "sale con los otros pastores"
    }
   ],
   "sin_confirmar": [],
-  "huella": "28fb122cf857774b"
+  "huella": "5e5d975d50807a73"
  },
  "cap:rama|base": {
   "estado": "verificado",
@@ -1497,10 +1527,28 @@
     "url": "https://www.gutenberg.org/cache/epub/24869/pg24869.txt",
     "cita": "The golden ring he wont to wear: See, Ráma’s name engraven there.",
     "respalda": "anillo de oro con su nombre"
+   },
+   {
+    "obra": "Ramayana (Griffith)",
+    "url": "https://www.gutenberg.org/cache/epub/24869/pg24869.txt",
+    "cita": "A mendicant in guise he came And stood before the Maithil dame",
+    "respalda": "Ravana disfrazado de ermitaño"
+   },
+   {
+    "obra": "Ramayana (Griffith)",
+    "url": "https://www.gutenberg.org/cache/epub/24869/pg24869.txt",
+    "cita": "Must steal within the town by night",
+    "respalda": "entra de noche"
+   },
+   {
+    "obra": "Ramayana (Griffith)",
+    "url": "https://www.gutenberg.org/cache/epub/24869/pg24869.txt",
+    "cita": "There where the wild she-demons kept Their watch around, she sighed and wept",
+    "respalda": "guardianas"
    }
   ],
   "sin_confirmar": [],
-  "huella": "fbfb719d76001216"
+  "huella": "76eca3c328b46bee"
  },
  "cap:hanuman|base": {
   "estado": "verificado",

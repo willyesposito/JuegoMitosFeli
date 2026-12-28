@@ -1014,10 +1014,16 @@
     "url": "https://www.gutenberg.org/cache/epub/48155/pg48155.txt",
     "cita": "and wears the lion’s skin fastened round his waist with a belt",
     "respalda": "los pintores de vasos lo muestran con la piel de león"
+   },
+   {
+    "obra": "Teócrito, Idilio 25",
+    "url": "https://www.gutenberg.org/cache/epub/4775/pg4775.txt",
+    "cita": "for naught did the sharp arrow pierce through his flesh, but leaped back",
+    "respalda": "las flechas le rebotaban"
    }
   ],
   "sin_confirmar": [],
-  "huella": "d7f5c403a88a23a4"
+  "huella": "50c127f22fa1931f"
  },
  "ficha:penelope": {
   "estado": "verificado",
@@ -2768,6 +2774,12 @@
     "url": "https://www.gutenberg.org/cache/epub/677/pg677.txt",
     "cita": "a mighty shield of brass, polished like a mirror",
     "respalda": "escudo de bronce pulido"
+   },
+   {
+    "obra": "Apolodoro, Biblioteca",
+    "url": "https://www.theoi.com/Text/Apollodorus2.html",
+    "cita": "they turned to stone such as beheld them",
+    "respalda": "quien la miraba se volvía piedra"
    }
   ],
   "sin_confirmar": [],

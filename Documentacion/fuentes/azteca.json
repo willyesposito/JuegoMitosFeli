@@ -673,10 +673,16 @@
     "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
     "cita": "The Centzonuitznaua, or “Four Hundred Southerners,” are the stars of the Southern Hemisphere. These the new-born god puts to flight with ease.",
     "respalda": "los cuatrocientos del sur como estrellas"
+   },
+   {
+    "obra": "Gods of Mexico (Spence)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "the fire-snake weapon with which one of Uitzilopochtli’s followers had killed his rebellious sister",
+    "respalda": "con ella fue vencida Coyolxauhqui"
    }
   ],
   "sin_confirmar": [],
-  "huella": "c294b3817e33848e"
+  "huella": "82c764ec97667503"
  },
  "ficha:tezcatlipoca": {
   "estado": "verificado",
@@ -1032,10 +1038,16 @@
     "url": "https://pages.ucsd.edu/~dkjordan/nahuatl/aztecfolio/AztecFolio01-Quetzal.html",
     "cita": "then he gave him a mask of turquoise.",
     "respalda": "máscara de turquesa"
+   },
+   {
+    "obra": "Gods of Mexico (Spence)",
+    "url": "https://www.gutenberg.org/cache/epub/71503/pg71503.txt",
+    "cita": "vitreous natural glass found in the upper volcanic strata of Mexico",
+    "respalda": "obsidiana, de los volcanes"
    }
   ],
   "sin_confirmar": [],
-  "huella": "f01d2a50a040d54c"
+  "huella": "3582586ec19958bf"
  },
  "ficha:tlaloc": {
   "estado": "verificado",
@@ -1871,7 +1883,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "285f78a0125ca111"
+  "huella": "fc2cd8c197481eb8"
  },
  "ficha:coyolxauhqui": {
   "estado": "verificado",
@@ -2408,6 +2420,6 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "7e6fdb2e3bbd1a62"
+  "huella": "1c6ca15104847b23"
  }
 }
