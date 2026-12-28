@@ -73,6 +73,30 @@
     "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
     "cita": "went along with them to the Northern shore",
     "respalda": "Brahma va al frente de los dioses"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "Durvasa gives a garland to Indra; he treats it disrespectfully, and is cursed by the Muni",
+    "respalda": "falta de Indra"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "tell them,—Ye shall in common with us reap the fruit of this undertaking",
+    "respalda": "parte del premio"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "procuring various medicinal herbs, the deities, the offspring of the Daityas",
+    "respalda": "hierbas"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "remaining in one form in the midst of the immortals, and in another, in the midst of the Daityas,—began to pull the king of serpents",
+    "respalda": "otras formas tirando"
    }
   ],
   "sin_confirmar": [],
@@ -244,6 +268,12 @@
     "url": "https://www.gutenberg.org/cache/epub/39442/pg39442.txt",
     "cita": "the Asvini-kumaras and the Ribhus are the Devas. Purandara is their Indra",
     "respalda": "Purandara es Indra"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "By these seven persons, in the various Manwantaras, the created beings have been preserved",
+    "respalda": "en cada era"
    }
   ],
   "sin_confirmar": [],
@@ -354,10 +384,28 @@
     "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
     "cita": "the cleanser of sins and the giver of immortality",
     "respalda": "el Ganges limpia y da vida"
+   },
+   {
+    "obra": "D. A. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "All the sons went in search of it by digging each for the depth of a league towards the centre of the earth",
+    "respalda": "excavación"
+   },
+   {
+    "obra": "D. A. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "one wife became the mother of a single son and the other of sixty thousand sons",
+    "respalda": "muchos hijos"
+   },
+   {
+    "obra": "D. A. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "another serpent darts from his right shoulder against an enemy",
+    "respalda": "serpientes"
    }
   ],
   "sin_confirmar": [],
-  "huella": "f1c8edd032facf8f"
+  "huella": "a91b040c3cb248bb"
  },
  "ficha:shiva": {
   "estado": "verificado",
@@ -494,6 +542,12 @@
     "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
     "cita": "Asceticism, god of, Shiva as, 146.",
     "respalda": "Shiva vive apartado"
+   },
+   {
+    "obra": "D. A. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "Next arose the great elephant Airávata, which Indra took for himself",
+    "respalda": "elefante de Indra"
    }
   ],
   "sin_confirmar": [],
@@ -540,7 +594,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "0f5881e6a8ea552d"
+  "huella": "e4b0a34027e79799"
  },
  "cap:shiva|reliquia_tridente_shiva": {
   "estado": "verificado",
@@ -641,10 +695,16 @@
     "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
     "cita": "ordered the clouds to cease",
     "respalda": "Indra hace cesar las nubes"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "they fed hundreds and thousands of Brāhmans and many other guests who came to the ceremony",
+    "respalda": "invitados"
    }
   ],
   "sin_confirmar": [],
-  "huella": "527d1797fa67477b"
+  "huella": "d516b79c5a82f32b"
  },
  "ficha:krishna": {
   "estado": "verificado",
@@ -805,6 +865,12 @@
     "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
     "cita": "He is born who shall destroy thee",
     "respalda": "el aviso"
+   },
+   {
+    "obra": "Vishnu Purana (trad. M. N. Dutt)",
+    "url": "https://www.gutenberg.org/cache/epub/66208/pg66208.txt",
+    "cita": "At that time Yasoda was also influenced by Yoganidrā, whom she had given birth as her daughter",
+    "respalda": "Yashoda y la niña"
    }
   ],
   "sin_confirmar": [],
@@ -936,7 +1002,7 @@
    }
   ],
   "sin_confirmar": [],
-  "huella": "61ade5cae478b800"
+  "huella": "63badaec1c4f7263"
  },
  "cap:krishna|reliquia_flauta": {
   "estado": "verificado",
@@ -1200,10 +1266,22 @@
     "url": "https://www.gutenberg.org/cache/epub/24869/pg24869.txt",
     "cita": "Bore his poor helpless struggling prize: Hurrying through the air above",
     "respalda": "Ravana se la lleva por el aire"
+   },
+   {
+    "obra": "D. A. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "Surpa-nakha, his sister who had caused the war",
+    "respalda": "por qué Ravana ataca"
+   },
+   {
+    "obra": "D. A. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "she resolved to assume another form so as to induce him to leave the faithful Sita",
+    "respalda": "cambian de forma"
    }
   ],
   "sin_confirmar": [],
-  "huella": "5863f7d97ec895b3"
+  "huella": "27acacfb972c1767"
  },
  "ficha:rama": {
   "estado": "verificado",
@@ -1705,10 +1783,16 @@
     "url": "https://www.gutenberg.org/cache/epub/43681/pg43681.txt",
     "cita": "he is, with Hindu wrestlers, their patron deity",
     "respalda": "patrono de los luchadores"
+   },
+   {
+    "obra": "D. A. Mackenzie, Indian Myth and Legend",
+    "url": "https://www.gutenberg.org/cache/epub/47228/pg47228.txt",
+    "cita": "Indrajit, son of Ravana, hastened forth and shot a magic serpent-shaft",
+    "respalda": "armas mágicas"
    }
   ],
   "sin_confirmar": [],
-  "huella": "f8a4c54a08bdb617"
+  "huella": "cf1ad07cca6e38aa"
  },
  "cap:ganesha|base": {
   "estado": "verificado",
